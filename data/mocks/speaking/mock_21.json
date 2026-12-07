@@ -1,0 +1,35 @@
+{
+  "mock_number": 21,
+  "slug": "history-and-heritage",
+  "title": "History, Museums & Heritage",
+  "category": "History",
+  "difficulty": "Band 6.5 - 8.5",
+  "part1_questions_json": [
+    "Did you enjoy studying history when you were at school?",
+    "Have you visited any historical sites or museums recently?",
+    "Do you think historical dramas and films help people learn real history?",
+    "Are there any old family photographs or heirlooms that your relatives treasure?",
+    "Do you enjoy visiting heritage sites when traveling to another country?"
+  ],
+  "part2_cue_card_json": {
+    "prompt": "Describe a historical period or event from your country that interests you.",
+    "bullets": [
+      "What the event or period was",
+      "How you first learned about it",
+      "Why it was a turning point for society",
+      "Explain why you think young people should know about it today"
+    ],
+    "prep_seconds": 60,
+    "speak_seconds": 120,
+    "rounding_off_questions": [
+      "Would you like to visit a museum dedicated specifically to that era?",
+      "Do most people of your generation know the details of that historical period?"
+    ]
+  },
+  "part3_questions_json": [
+    "Why do societies sometimes disagree sharply about how history should be taught in schools?",
+    "Should museum admission be completely free for all citizens?",
+    "Can studying past economic or political mistakes genuinely prevent societies from repeating them?",
+    "How can interactive digital archives make historical records more accessible to the public?"
+  ]
+}

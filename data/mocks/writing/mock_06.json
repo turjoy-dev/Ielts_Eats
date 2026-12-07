@@ -1,0 +1,81 @@
+{
+  "mock_number": 6,
+  "slug": "writing-academic-mock-06",
+  "title": "Academic Writing Mock 06: Westbay Harbor Map & Public Health Taxes",
+  "exam_track": "Academic",
+  "duration_minutes": 60,
+  "task1": {
+    "slug": "t1-harbor-redevelopment-map",
+    "task_type": "TASK_1",
+    "exam_track": "Academic",
+    "category": "Map Comparison",
+    "title": "Redevelopment of Westbay Industrial Harbor (1995 vs. 2025)",
+    "prompt_text": "The two maps below show how Westbay Harbor was redeveloped between 1995 and 2025. Summarize the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.",
+    "chart_data_json": {
+      "type": "map_comparison",
+      "caption": "Westbay Harbor Waterfront Transformation (1995 vs. 2025)",
+      "before_year": "1995",
+      "after_year": "2025",
+      "zones": [
+        {
+          "position": "North Pier",
+          "before": "Coal loading cranes & rail sidings",
+          "after": "Public waterfront promenade & ferry terminal",
+          "x": 50,
+          "y": 18,
+          "category_before": "industrial",
+          "category_after": "transport"
+        },
+        {
+          "position": "East Warehouses",
+          "before": "Abandoned shipping depots",
+          "after": "Tech coworking hub & maritime design museum",
+          "x": 82,
+          "y": 50,
+          "category_before": "industrial",
+          "category_after": "commercial"
+        },
+        {
+          "position": "Central Basin",
+          "before": "Cargo freighter berths",
+          "after": "Recreational sailing marina & kayak club",
+          "x": 50,
+          "y": 50,
+          "category_before": "water",
+          "category_after": "water"
+        },
+        {
+          "position": "South Strip",
+          "before": "4-lane freight truck highway",
+          "after": "Pedestrian plaza & electric light-rail line",
+          "x": 50,
+          "y": 82,
+          "category_before": "transport",
+          "category_after": "commercial"
+        },
+        {
+          "position": "West Marsh",
+          "before": "Unfenced industrial scrap yard",
+          "after": "Restored coastal wetland & bird sanctuary",
+          "x": 18,
+          "y": 50,
+          "category_before": "industrial",
+          "category_after": "green"
+        }
+      ]
+    },
+    "min_words": 150,
+    "recommended_minutes": 20
+  },
+  "task2": {
+    "slug": "t2-sugar-tax-public-health",
+    "task_type": "TASK_2",
+    "exam_track": "Academic",
+    "category": "Opinion (Agree/Disagree)",
+    "title": "Taxing Ultra-Processed Foods to Improve Public Health",
+    "prompt_text": "Imposing heavy taxes on sugary beverages and ultra-processed foods is the best strategy for reducing obesity and chronic illness. To what extent do you agree or disagree?\n\nWrite at least 250 words.",
+    "chart_data_json": null,
+    "min_words": 250,
+    "recommended_minutes": 40
+  }
+}

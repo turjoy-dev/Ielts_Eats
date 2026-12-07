@@ -1,0 +1,41 @@
+{
+  "mock_number": 11,
+  "slug": "writing-academic-mock-11",
+  "title": "Academic Writing Mock 11: Glass Recycling Cycle & Space Funding",
+  "exam_track": "Academic",
+  "duration_minutes": 60,
+  "task1": {
+    "slug": "t1-glass-bottle-recycling",
+    "task_type": "TASK_1",
+    "exam_track": "Academic",
+    "category": "Process Cycle Diagram",
+    "title": "Closed-Loop Glass Bottle Recycling Process",
+    "prompt_text": "The diagram below illustrates the closed-loop cycle by which discarded glass bottles are collected, processed, and remanufactured into new beverage containers. Summarize the information by selecting and reporting the main stages.\n\nWrite at least 150 words.",
+    "chart_data_json": {
+      "type": "process",
+      "caption": "Six-Stage Closed-Loop Glass Bottle Recycling Cycle",
+      "is_cycle": true,
+      "steps": [
+        "1. Curbside Collection: Consumers deposit empty bottles into municipal glass recycling banks.",
+        "2. Optical Color Sorting: Automated optical sensors separate clear, green, and amber glass while magnets extract metal caps.",
+        "3. Washing & Crushing: Sterilized bottles are mechanically crushed into uniform fragments called cullet.",
+        "4. High-Temperature Furnace: Cullet is blended with minimal raw silica sand and melted at 1,500°C.",
+        "5. Blow Molding: Molten glass gobs are shaped into new bottles using precision compressed-air molds.",
+        "6. Annealing & Refilling: Newly formed bottles cool gradually in an annealing kiln before bottling and retail distribution."
+      ]
+    },
+    "min_words": 150,
+    "recommended_minutes": 20
+  },
+  "task2": {
+    "slug": "t2-space-exploration-funding",
+    "task_type": "TASK_2",
+    "exam_track": "Academic",
+    "category": "Opinion (Agree/Disagree)",
+    "title": "Public Funding for Space Exploration vs. Domestic Needs",
+    "prompt_text": "Governments should stop allocating billions of dollars to space exploration and redirect those funds entirely toward poverty alleviation and healthcare on Earth. To what extent do you agree or disagree?\n\nWrite at least 250 words.",
+    "chart_data_json": null,
+    "min_words": 250,
+    "recommended_minutes": 40
+  }
+}

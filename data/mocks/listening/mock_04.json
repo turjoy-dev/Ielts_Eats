@@ -1,0 +1,541 @@
+{
+  "mock_number": 4,
+  "exam_standard": "2026 CD-IELTS",
+  "slug": "listening-full-mock-04",
+  "title": "Listening Mock 04 — Oakridge Dental Registration, Wildlife Sanctuary & Commuting Nudges",
+  "duration_minutes": 30,
+  "sections_json": [
+    {
+      "part": 1,
+      "title": "Part 1: Oakridge Dental Clinic New Patient Registration (Q1–10)",
+      "context": "You will hear a telephone conversation between a receptionist, Nadia, and a new resident, Lucas, registering at Oakridge Dental Clinic.",
+      "script_turns": [
+        {
+          "speaker": "Nadia",
+          "text": "Good morning, Oakridge Dental Clinic, Nadia speaking. How can I help?"
+        },
+        {
+          "speaker": "Lucas",
+          "text": "Hi Nadia, I recently moved into the neighborhood and would like to register as a new patient and book a routine check-up."
+        },
+        {
+          "speaker": "Nadia",
+          "text": "Of course! Could I start with your surname and home address?"
+        },
+        {
+          "speaker": "Lucas",
+          "text": "My surname is Novak—that's N-O-V-A-K. And I live at 19 Birchwood Avenue—sorry, 29 Birchwood Avenue; 19 was my previous flat."
+        },
+        {
+          "speaker": "Nadia",
+          "text": "29 Birchwood Avenue, got it. And your mobile number for SMS reminders?"
+        },
+        {
+          "speaker": "Lucas",
+          "text": "It's 07912 440618. Also, I have private dental insurance through my employer—does the clinic accept Meridian Care?"
+        },
+        {
+          "speaker": "Nadia",
+          "text": "Yes, Meridian Care covers 80 percent of routine check-ups and cleanings. Just bring your membership card on the day. Without insurance, our new-patient exam with X-rays is 72 pounds, or 45 pounds for a standard follow-up."
+        },
+        {
+          "speaker": "Lucas",
+          "text": "Great, I'll bring my card. Do you have any medical notes I should mention now? I have a mild sensitivity to cold water on my upper left molar, and I'm allergic to latex gloves."
+        },
+        {
+          "speaker": "Nadia",
+          "text": "Thank you for flagging the latex allergy—we'll mark your file for nitrile gloves only. Now, for your appointment: Dr. Henderson is fully booked on Monday, so we can offer Tuesday at 10:20 a.m. or Thursday at 2:45 p.m."
+        },
+        {
+          "speaker": "Lucas",
+          "text": "I have a client call Tuesday morning, so Thursday at 2:45 p.m. works much better. Is there patient parking behind the clinic?"
+        },
+        {
+          "speaker": "Nadia",
+          "text": "We have six patient bays off Elm Lane—just enter keypad code 4-8-2-1 at the barrier and arrive ten minutes early to sign the consent form."
+        }
+      ],
+      "questions": [
+        {
+          "number": 1,
+          "type": "FILL_BLANK",
+          "prompt": "New patient's surname: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["Novak"],
+          "explanation": "Lucas spells his surname N-O-V-A-K."
+        },
+        {
+          "number": 2,
+          "type": "FILL_BLANK",
+          "prompt": "Corrected house number on Birchwood Avenue: ______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": ["29"],
+          "explanation": "Lucas initially says 19, then corrects himself to 29 Birchwood Avenue."
+        },
+        {
+          "number": 3,
+          "type": "FILL_BLANK",
+          "prompt": "Name of Lucas's employer dental insurance provider: ______ Care (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["Meridian"],
+          "explanation": "Lucas asks whether the clinic accepts Meridian Care."
+        },
+        {
+          "number": 4,
+          "type": "FILL_BLANK",
+          "prompt": "Percentage of routine check-ups covered by Meridian Care: ______ percent (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": ["80"],
+          "explanation": "Nadia states Meridian Care covers 80 percent of routine check-ups and cleanings."
+        },
+        {
+          "number": 5,
+          "type": "FILL_BLANK",
+          "prompt": "Uninsured cost of a new-patient examination with X-rays: £______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": ["72"],
+          "explanation": "45 pounds is for a follow-up; the new-patient exam with X-rays is 72 pounds."
+        },
+        {
+          "number": 6,
+          "type": "FILL_BLANK",
+          "prompt": "Allergy recorded on Lucas's medical file requiring nitrile gloves: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["latex"],
+          "explanation": "Lucas reports he is allergic to latex gloves."
+        },
+        {
+          "number": 7,
+          "type": "FILL_BLANK",
+          "prompt": "Surname of the dentist Lucas is booked to see: Dr. ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["Henderson"],
+          "explanation": "Nadia offers slots with Dr. Henderson."
+        },
+        {
+          "number": 8,
+          "type": "FILL_BLANK",
+          "prompt": "Confirmed appointment day and time: ______ at 2:45 p.m. (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["Thursday"],
+          "explanation": "Lucas cannot make Tuesday morning due to a client call, so he confirms Thursday at 2:45 p.m."
+        },
+        {
+          "number": 9,
+          "type": "FILL_BLANK",
+          "prompt": "Street providing access to the clinic's six patient parking bays: ______ Lane (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["Elm"],
+          "explanation": "Nadia says there are six patient bays off Elm Lane."
+        },
+        {
+          "number": 10,
+          "type": "FILL_BLANK",
+          "prompt": "Barrier keypad entry code for patient parking: ______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": ["4821", "4-8-2-1"],
+          "explanation": "Nadia gives the keypad code as 4-8-2-1."
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "title": "Part 2: Beacon Hill Wildlife Sanctuary Visitor Orientation & Trail Plan (Q11–20)",
+      "context": "You will hear the Head Ranger giving an orientation talk to visitors arriving at Beacon Hill Wildlife Sanctuary.",
+      "script_turns": [
+        {
+          "speaker": "Ranger",
+          "text": "Welcome to Beacon Hill Wildlife Sanctuary, 320 hectares of restored chalk grassland and wetland reserve. Before we open the trail gates, please remember that drones and dogs—even on leads—are barred from all nesting meadows from March through August."
+        },
+        {
+          "speaker": "Ranger",
+          "text": "Our morning guided bird walk normally leaves at 9:30, though because of mist on the lower ridge today we're departing at 10:00 sharp. You can borrow binoculars free of charge from the visitor reception by leaving a refundable 10-pound coin or ID card."
+        },
+        {
+          "speaker": "Ranger",
+          "text": "Last spring our conservation team celebrated the return of breeding ospreys after a 40-year absence, thanks to artificial timber nesting platforms erected near the reservoir."
+        },
+        {
+          "speaker": "Ranger",
+          "text": "Now let's review the five numbered stops on your Sanctuary Trail Plan. Starting from the Timber Gate at the south car park, follow the gravel track northward until it forks at the old stone well."
+        },
+        {
+          "speaker": "Ranger",
+          "text": "Taking the left-hand western boardwalk brings you to Point A, the Reedbed Observation Hide—our best spot for watching kingfishers at eye level. Continuing uphill north of the hide leads to Point B, the Wildflower Butterfly Meadow, bursting with purple orchids in June."
+        },
+        {
+          "speaker": "Ranger",
+          "text": "Returning to the stone well and turning right along the eastern creek takes you to Point C, the Otter Feeding Pool, where rangers deliver fresh trout daily at 3:15 p.m. Just past the wooden footbridge in the far east sits Point D, the Raptor Rehabilitation Aviary."
+        },
+        {
+          "speaker": "Ranger",
+          "text": "Finally, climbing the central ridge straight up from the well brings you to Point E, the Summit Viewing Tower, offering panoramic views across three counties. Please ensure all vehicles exit the car park before the automated barrier locks at 6:00 p.m."
+        }
+      ],
+      "questions": [
+        {
+          "number": 11,
+          "type": "FILL_BLANK",
+          "prompt": "Total area of Beacon Hill Wildlife Sanctuary: ______ hectares (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": ["320"],
+          "explanation": "The ranger describes the sanctuary as 320 hectares of restored grassland and wetland."
+        },
+        {
+          "number": 12,
+          "type": "FILL_BLANK",
+          "prompt": "Delayed departure time for today's guided bird walk due to mist: ______ a.m. (WRITE A NUMBER / TIME)",
+          "options": [],
+          "accepted_answers": ["10:00", "10", "10.00"],
+          "explanation": "Normally 9:30, delayed to 10:00 sharp due to mist on the lower ridge."
+        },
+        {
+          "number": 13,
+          "type": "MCQ",
+          "prompt": "How can visitors borrow binoculars at the visitor reception?",
+          "options": [
+            "A. By paying a non-refundable £10 rental fee",
+            "B. Free of charge by leaving a refundable £10 deposit or ID card",
+            "C. Only by booking onto the paid afternoon tour"
+          ],
+          "accepted_answers": ["B", "B. Free of charge by leaving a refundable £10 deposit or ID card"],
+          "explanation": "Binoculars are borrowed free by leaving a refundable 10-pound coin or ID card."
+        },
+        {
+          "number": 14,
+          "type": "FILL_BLANK",
+          "prompt": "Length of time breeding ospreys had been absent before returning last spring: ______ years (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": ["40"],
+          "explanation": "The ranger celebrates the return of breeding ospreys after a 40-year absence."
+        },
+        {
+          "number": 15,
+          "type": "FILL_BLANK",
+          "prompt": "Time the automated car park exit barrier locks in the evening: ______ p.m. (WRITE A NUMBER / TIME)",
+          "options": [],
+          "accepted_answers": ["6:00", "6", "6.00"],
+          "explanation": "All vehicles must exit before the automated barrier locks at 6:00 p.m."
+        },
+        {
+          "number": 16,
+          "type": "MAP_LABEL",
+          "prompt": "Trail Plan — Which stop on the map is the Reedbed Observation Hide?",
+          "options": ["A. Point A", "B. Point B", "C. Point C", "D. Point D", "E. Point E"],
+          "accepted_answers": ["A", "A. Point A"],
+          "explanation": "The western boardwalk leads to Point A, the Reedbed Observation Hide."
+        },
+        {
+          "number": 17,
+          "type": "MAP_LABEL",
+          "prompt": "Trail Plan — Where is the Wildflower Butterfly Meadow situated?",
+          "options": ["A. Point A", "B. Point B", "C. Point C", "D. Point D", "E. Point E"],
+          "accepted_answers": ["B", "B. Point B"],
+          "explanation": "Uphill north of the hide lies Point B, the Wildflower Butterfly Meadow."
+        },
+        {
+          "number": 18,
+          "type": "MAP_LABEL",
+          "prompt": "Trail Plan — Which stop features the Otter Feeding Pool?",
+          "options": ["A. Point A", "B. Point B", "C. Point C", "D. Point D", "E. Point E"],
+          "accepted_answers": ["C", "C. Point C"],
+          "explanation": "Turning right along the eastern creek takes visitors to Point C, the Otter Feeding Pool."
+        },
+        {
+          "number": 19,
+          "type": "MAP_LABEL",
+          "prompt": "Trail Plan — Where is the Raptor Rehabilitation Aviary located?",
+          "options": ["A. Point A", "B. Point B", "C. Point C", "D. Point D", "E. Point E"],
+          "accepted_answers": ["D", "D. Point D"],
+          "explanation": "Past the wooden footbridge in the far east sits Point D, the Raptor Rehabilitation Aviary."
+        },
+        {
+          "number": 20,
+          "type": "MAP_LABEL",
+          "prompt": "Trail Plan — Which map marker identifies the Summit Viewing Tower?",
+          "options": ["A. Point A", "B. Point B", "C. Point C", "D. Point D", "E. Point E"],
+          "accepted_answers": ["E", "E. Point E"],
+          "explanation": "Climbing the central ridge brings visitors to Point E, the Summit Viewing Tower."
+        }
+      ]
+    },
+    {
+      "part": 3,
+      "title": "Part 3: Historical Textile Dyeing Dissertation Proposal (Q21–30)",
+      "context": "You will hear a textile history student, Elena, discussing her dissertation proposal on natural pre-industrial dyes with her supervisor, Dr. Fraser.",
+      "script_turns": [
+        {
+          "speaker": "Dr. Fraser",
+          "text": "Come in, Elena. I read your draft proposal on 17th-century European textile dyes—strong archival research, though your scope is currently too broad for a 12,000-word dissertation."
+        },
+        {
+          "speaker": "Elena",
+          "text": "I suspected that! I was trying to cover wool, silk, and linen across five countries. Should I narrow it to wool dyeing in guild workshops in Flanders and northern Italy?"
+        },
+        {
+          "speaker": "Dr. Fraser",
+          "text": "Yes—focusing on two guild regions will let you compare raw pigment trade ledgers properly. Walk me through the four historical dyes you plan to recreate in the conservation lab."
+        },
+        {
+          "speaker": "Elena",
+          "text": "First is woad, a native European leaf producing muted blue. It was cheap for everyday peasant cloth, though it faded faster in strong sunlight than imported tropical indigo."
+        },
+        {
+          "speaker": "Dr. Fraser",
+          "text": "And your red pigments?"
+        },
+        {
+          "speaker": "Elena",
+          "text": "Madder root gave sturdy brick-red tones when fixed with alum mordant, making it the backbone of urban merchant guilds. By contrast, cochineal—dried scale insects shipped from Mexico—yielded luminous crimson reserved strictly for aristocratic robes because of its steep import tariff."
+        },
+        {
+          "speaker": "Dr. Fraser",
+          "text": "And what about yellow?"
+        },
+        {
+          "speaker": "Elena",
+          "text": "Weld—a tall flowering plant—produced the most lightfast lemon yellow on wool, and guild masters often over-dyed weld with woad to achieve prized Lincoln green."
+        },
+        {
+          "speaker": "Dr. Fraser",
+          "text": "Great chemical logic. Before you submit the ethics and lab safety sheet next Wednesday, remember to replace your planned iron-pot vat with glass beakers so metal ions don't darken your control swatches."
+        },
+        {
+          "speaker": "Elena",
+          "text": "Good catch! I'll also photograph each dyed swatch under a calibrated daylight lamp before and after 100 hours of UV exposure."
+        }
+      ],
+      "questions": [
+        {
+          "number": 21,
+          "type": "FILL_BLANK",
+          "prompt": "Word limit for Elena's undergraduate dissertation: ______ words (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": ["12000", "12,000"],
+          "explanation": "Dr. Fraser notes the scope is too broad for a 12,000-word dissertation."
+        },
+        {
+          "number": 22,
+          "type": "MCQ",
+          "prompt": "How does Dr. Fraser advise Elena to refine her dissertation scope?",
+          "options": [
+            "A. Eliminate laboratory reconstructions and focus purely on trade tariffs",
+            "B. Narrow her analysis to wool dyeing across two guild regions",
+            "C. Expand her timeline to include 19th-century synthetic aniline dyes"
+          ],
+          "accepted_answers": ["B", "B. Narrow her analysis to wool dyeing across two guild regions"],
+          "explanation": "Dr. Fraser agrees with narrowing to wool dyeing in Flanders and northern Italy."
+        },
+        {
+          "number": 23,
+          "type": "MATCHING",
+          "prompt": "Historical Dye Matching — Which description matches Woad?",
+          "options": [
+            "A. Native European leaf yielding affordable blue that faded faster than indigo",
+            "B. Root fixed with alum for durable everyday merchant brick-red",
+            "C. Imported Mexican insect yielding expensive aristocratic crimson",
+            "D. Lightfast yellow flower often over-dyed with blue for green"
+          ],
+          "accepted_answers": ["A", "A. Native European leaf yielding affordable blue that faded faster than indigo"],
+          "explanation": "Elena describes woad as a native leaf producing affordable blue that faded faster than indigo."
+        },
+        {
+          "number": 24,
+          "type": "MATCHING",
+          "prompt": "Historical Dye Matching — Which description matches Madder?",
+          "options": [
+            "A. Native European leaf yielding affordable blue that faded faster than indigo",
+            "B. Root fixed with alum for durable everyday merchant brick-red",
+            "C. Imported Mexican insect yielding expensive aristocratic crimson",
+            "D. Lightfast yellow flower often over-dyed with blue for green"
+          ],
+          "accepted_answers": ["B", "B. Root fixed with alum for durable everyday merchant brick-red"],
+          "explanation": "Madder root fixed with alum gave sturdy brick-red tones for urban merchant guilds."
+        },
+        {
+          "number": 25,
+          "type": "MATCHING",
+          "prompt": "Historical Dye Matching — Which description matches Cochineal?",
+          "options": [
+            "A. Native European leaf yielding affordable blue that faded faster than indigo",
+            "B. Root fixed with alum for durable everyday merchant brick-red",
+            "C. Imported Mexican insect yielding expensive aristocratic crimson",
+            "D. Lightfast yellow flower often over-dyed with blue for green"
+          ],
+          "accepted_answers": ["C", "C. Imported Mexican insect yielding expensive aristocratic crimson"],
+          "explanation": "Cochineal from dried Mexican scale insects yielded expensive aristocratic crimson."
+        },
+        {
+          "number": 26,
+          "type": "MATCHING",
+          "prompt": "Historical Dye Matching — Which description matches Weld?",
+          "options": [
+            "A. Native European leaf yielding affordable blue that faded faster than indigo",
+            "B. Root fixed with alum for durable everyday merchant brick-red",
+            "C. Imported Mexican insect yielding expensive aristocratic crimson",
+            "D. Lightfast yellow flower often over-dyed with blue for green"
+          ],
+          "accepted_answers": ["D", "D. Lightfast yellow flower often over-dyed with blue for green"],
+          "explanation": "Weld produced lightfast lemon yellow and was over-dyed with woad for Lincoln green."
+        },
+        {
+          "number": 27,
+          "type": "FILL_BLANK",
+          "prompt": "Chemical mordant used to fix madder root onto wool fibers: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["alum"],
+          "explanation": "Elena specifies madder root was fixed with alum mordant."
+        },
+        {
+          "number": 28,
+          "type": "FILL_BLANK",
+          "prompt": "Day Elena must submit her ethics and laboratory safety form: next ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["Wednesday"],
+          "explanation": "Dr. Fraser mentions submitting the ethics and lab safety sheet next Wednesday."
+        },
+        {
+          "number": 29,
+          "type": "MCQ",
+          "prompt": "Why does Dr. Fraser recommend using glass beakers instead of an iron pot?",
+          "options": [
+            "A. Iron pots heat too unevenly for wool fibers",
+            "B. Metal ions from iron can unintentionally darken control swatches",
+            "C. The university conservation lab prohibits metal cookware"
+          ],
+          "accepted_answers": ["B", "B. Metal ions from iron can unintentionally darken control swatches"],
+          "explanation": "Dr. Fraser warns metal ions would darken Elena's control swatches."
+        },
+        {
+          "number": 30,
+          "type": "FILL_BLANK",
+          "prompt": "Duration of ultraviolet light exposure Elena will test on each swatch: ______ hours (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": ["100"],
+          "explanation": "Elena will photograph swatches before and after 100 hours of UV exposure."
+        }
+      ]
+    },
+    {
+      "part": 4,
+      "title": "Part 4: University Lecture on Behavioral Economics of Urban Commuting Nudges (Q31–40)",
+      "context": "You will hear part of an urban policy lecture examining how behavioral economics nudges influence daily commuter choices.",
+      "script_turns": [
+        {
+          "speaker": "Prof. Kalu",
+          "text": "Good afternoon. For half a century, transport planners assumed commuters behaved like rational calculators—choosing whichever mode minimized travel minutes and fare cost. Yet costly highway expansions repeatedly filled back up with congestion within three years, a phenomenon economists call induced demand."
+        },
+        {
+          "speaker": "Prof. Kalu",
+          "text": "Behavioral economics offers a sharper lens: daily commuting is governed largely by automatic habits and cognitive biases rather than daily recalculation. One powerful bias is status quo inertia—once a resident buys a car and memorizes a driving route, they rarely re-evaluate bus timetables even after a new rapid-transit line opens."
+        },
+        {
+          "speaker": "Prof. Kalu",
+          "text": "Field experiments show that timing matters enormously when disrupting habits. Researchers in Stuttgart found that giving longtime drivers a free one-month transit pass barely shifted car usage—only 7 percent switched. Yet offering the exact same free pass within four weeks of a resident moving to a new apartment boosted transit adoption to 42 percent."
+        },
+        {
+          "speaker": "Prof. Kalu",
+          "text": "Another well-documented bias is waiting-time anxiety. Psychologists have proven that commuters perceive unscheduled waiting at a bus stop as nearly twice as long as actual riding time. Simply installing real-time digital countdown screens at stops cuts perceived wait frustration by 30 percent, even when bus frequency stays unchanged."
+        },
+        {
+          "speaker": "Prof. Kalu",
+          "text": "Singapore tested loss-framed financial nudges to flatten morning rail overcrowding. Instead of charging peak surcharges—which voters disliked—transit authorities offered free pre-peak rides before 7:45 a.m. plus lottery credits redeemable for train fares, shifting 14 percent of peak commuters to earlier trains."
+        },
+        {
+          "speaker": "Prof. Kalu",
+          "text": "Still, behavioral nudges are never a substitute for dependable infrastructure. If trains cancel frequently or bike lanes end abruptly at busy intersections, clever signage quickly loses public trust. Nudges succeed best when paired with punctual, safe, high-frequency networks."
+        }
+      ],
+      "questions": [
+        {
+          "number": 31,
+          "type": "FILL_BLANK",
+          "prompt": "Economic term for new highway capacity rapidly filling back up with traffic: ______ demand (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["induced"],
+          "explanation": "Prof. Kalu defines this phenomenon as induced demand."
+        },
+        {
+          "number": 32,
+          "type": "FILL_BLANK",
+          "prompt": "Cognitive bias explaining why drivers rarely re-check transit schedules after establishing a car routine: status quo ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["inertia"],
+          "explanation": "Prof. Kalu identifies status quo inertia as a key driver of commuting habits."
+        },
+        {
+          "number": 33,
+          "type": "FILL_BLANK",
+          "prompt": "Share of longtime Stuttgart drivers who switched modes after receiving a free transit pass: ______ percent (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": ["7", "seven"],
+          "explanation": "Only 7 percent of longtime drivers switched."
+        },
+        {
+          "number": 34,
+          "type": "FILL_BLANK",
+          "prompt": "Share of recently relocated Stuttgart residents who adopted transit with the same free pass: ______ percent (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": ["42"],
+          "explanation": "Offering the same pass within four weeks of moving boosted adoption to 42 percent."
+        },
+        {
+          "number": 35,
+          "type": "MCQ",
+          "prompt": "Why was the Stuttgart transit pass dramatically more effective for recent movers?",
+          "options": [
+            "A. New residents received a three-month pass instead of one month",
+            "B. Relocating temporarily disrupts automatic habits, creating a window for new choices",
+            "C. New apartment buildings prohibited private cars"
+          ],
+          "accepted_answers": ["B", "B. Relocating temporarily disrupts automatic habits, creating a window for new choices"],
+          "explanation": "Prof. Kalu cites the Stuttgart study to prove timing matters when disrupting established habits."
+        },
+        {
+          "number": 36,
+          "type": "FILL_BLANK",
+          "prompt": "Reduction in perceived waiting frustration after installing real-time countdown screens: ______ percent (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": ["30"],
+          "explanation": "Real-time digital countdown screens cut perceived wait frustration by 30 percent."
+        },
+        {
+          "number": 37,
+          "type": "FILL_BLANK",
+          "prompt": "Morning cut-off time for Singapore's free pre-peak rail travel incentive: ______ a.m. (WRITE A NUMBER / TIME)",
+          "options": [],
+          "accepted_answers": ["7:45", "7.45"],
+          "explanation": "Singapore offered free pre-peak rides before 7:45 a.m."
+        },
+        {
+          "number": 38,
+          "type": "FILL_BLANK",
+          "prompt": "Percentage of peak Singapore commuters shifted onto earlier trains by the incentive: ______ percent (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": ["14"],
+          "explanation": "The pre-peak scheme shifted 14 percent of peak commuters to earlier trains."
+        },
+        {
+          "number": 39,
+          "type": "FILL_BLANK",
+          "prompt": "Secondary reward paired with Singapore's pre-peak rides to encourage early travel: ______ credits (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["lottery"],
+          "explanation": "Authorities paired free pre-peak rides with lottery credits redeemable for train fares."
+        },
+        {
+          "number": 40,
+          "type": "MCQ",
+          "prompt": "What concluding caveat does Prof. Kalu emphasize about behavioral nudges?",
+          "options": [
+            "A. They only work in European cities with mild climates",
+            "B. They cannot replace reliable, safe physical transport infrastructure",
+            "C. Voters universally prefer peak surcharges over free incentives"
+          ],
+          "accepted_answers": ["B", "B. They cannot replace reliable, safe physical transport infrastructure"],
+          "explanation": "Prof. Kalu concludes nudges are never a substitute for dependable infrastructure."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "mock_number": 15,
+  "slug": "writing-academic-mock-15",
+  "title": "Academic Writing Mock 15: Global Broadband Access & Urban Green Spaces",
+  "exam_track": "Academic",
+  "duration_minutes": 60,
+  "task1": {
+    "slug": "t1-global-internet-adoption-table",
+    "task_type": "TASK_1",
+    "exam_track": "Academic",
+    "category": "Multi-Column Table",
+    "title": "Household Fiber Broadband & Median Download Speeds (2018 vs. 2024)",
+    "prompt_text": "The table compares household fiber-optic broadband penetration, median download speed (Mbps), and monthly subscription cost as a percentage of median income across five countries in 2018 and 2024. Summarize the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.",
+    "chart_data_json": {
+      "type": "table",
+      "caption": "Household Fiber Broadband Access & Affordability (2018 vs. 2024)",
+      "columns": [
+        "Country",
+        "Fiber Access 2018",
+        "Fiber Access 2024",
+        "Median Speed 2024",
+        "Cost (% Monthly Income)"
+      ],
+      "rows": [
+        [
+          "South Korea",
+          "81%",
+          "94%",
+          "245 Mbps",
+          "0.9%"
+        ],
+        [
+          "Spain",
+          "58%",
+          "89%",
+          "210 Mbps",
+          "1.4%"
+        ],
+        [
+          "Singapore",
+          "86%",
+          "96%",
+          "285 Mbps",
+          "0.8%"
+        ],
+        [
+          "United Kingdom",
+          "11%",
+          "62%",
+          "135 Mbps",
+          "1.3%"
+        ],
+        [
+          "Brazil",
+          "19%",
+          "57%",
+          "148 Mbps",
+          "2.6%"
+        ]
+      ]
+    },
+    "min_words": 150,
+    "recommended_minutes": 20
+  },
+  "task2": {
+    "slug": "t2-urban-green-spaces-wellbeing",
+    "task_type": "TASK_2",
+    "exam_track": "Academic",
+    "category": "Two-Part Question",
+    "title": "Loss of Urban Parks & Resident Wellbeing",
+    "prompt_text": "In many rapidly expanding cities, public parks and natural green spaces are increasingly replaced by commercial and residential developments. Why is this happening, and how important are green spaces for the physical and mental wellbeing of city residents?\n\nWrite at least 250 words.",
+    "chart_data_json": null,
+    "min_words": 250,
+    "recommended_minutes": 40
+  }
+}

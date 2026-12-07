@@ -1,0 +1,545 @@
+{
+  "mock_number": 2,
+  "exam_standard": "2026 CD-IELTS",
+  "slug": "listening-full-mock-02",
+  "title": "Listening Mock 02 — Harbourview Tenancy, Maritime Museum & Roman Concrete",
+  "duration_minutes": 30,
+  "sections_json": [
+    {
+      "part": 1,
+      "title": "Part 1: Harbourview Apartment Tenancy & Moving Enquiry (Q1–10)",
+      "context": "You will hear a telephone conversation between a prospective tenant, Priya, and a letting agent, Tom, about renting a flat near the harbour.",
+      "script_turns": [
+        {
+          "speaker": "Tom",
+          "text": "Good afternoon, Bayshore Lettings, Tom speaking. How can I help you today?"
+        },
+        {
+          "speaker": "Priya",
+          "text": "Hi Tom, I'm calling about the two-bedroom flat listed on Harbourview Terrace. Is it still available for a twelve-month lease?"
+        },
+        {
+          "speaker": "Tom",
+          "text": "Yes, Apartment 7B is still open. Let me take your details to book a viewing. Could you spell your surname for me?"
+        },
+        {
+          "speaker": "Priya",
+          "text": "Sure, it's Nair—wait, my tenancy paperwork uses my hyphenated surname, Krishnan. That's K-R-I-S-H-N-A-N."
+        },
+        {
+          "speaker": "Tom",
+          "text": "Got it, Krishnan. And when were you hoping to move in? The current tenant vacates on the 14th of September, though our cleaners need two days, so the earliest key handover is the 16th of September."
+        },
+        {
+          "speaker": "Priya",
+          "text": "September 16th suits me well. Could you confirm the monthly rent and deposit? Online it said 1,150 pounds, or has that changed?"
+        },
+        {
+          "speaker": "Tom",
+          "text": "That was for the unfurnished ground-floor unit. Apartment 7B is newly renovated on the third floor, so the rent is 1,240 pounds per month, with a refundable security deposit of 1,400 pounds."
+        },
+        {
+          "speaker": "Priya",
+          "text": "Does that rent include council tax or water bills?"
+        },
+        {
+          "speaker": "Tom",
+          "text": "Heating and water are included in the building service charge, while electricity and broadband are set up separately by the tenant. Also, if you own a car, residents' underground parking costs an extra 65 pounds a month."
+        },
+        {
+          "speaker": "Priya",
+          "text": "I cycle to work, so I won't need a parking bay—is there a secure bicycle shed?"
+        },
+        {
+          "speaker": "Tom",
+          "text": "Yes, right behind the courtyard entrance; you just need a key fob from the caretaker, Mr. Bellamy. What about pets? The landlord allows goldfish or a single indoor cat, though dogs aren't permitted in the block."
+        },
+        {
+          "speaker": "Priya",
+          "text": "No pets at all. Could we arrange a viewing tomorrow afternoon? Say around 3:15?"
+        },
+        {
+          "speaker": "Tom",
+          "text": "I have an inspection across town at 3:00, so how about 4:30 p.m.? Meet me outside the bakery on Anchor Street and bring photo ID plus your latest employment reference."
+        }
+      ],
+      "questions": [
+        {
+          "number": 1,
+          "type": "FILL_BLANK",
+          "prompt": "Applicant's surname on tenancy paperwork: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["Krishnan"],
+          "explanation": "Priya corrects herself and spells her paperwork surname as K-R-I-S-H-N-A-N."
+        },
+        {
+          "number": 2,
+          "type": "FILL_BLANK",
+          "prompt": "Apartment number available to rent: ______ (WRITE A NUMBER AND A LETTER)",
+          "options": [],
+          "accepted_answers": ["7B", "7 B"],
+          "explanation": "Tom confirms Apartment 7B is still open."
+        },
+        {
+          "number": 3,
+          "type": "FILL_BLANK",
+          "prompt": "Earliest key handover date: ______ September (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": ["16", "16th"],
+          "explanation": "Although the current tenant leaves on the 14th, cleaners need two days, making handover the 16th of September."
+        },
+        {
+          "number": 4,
+          "type": "FILL_BLANK",
+          "prompt": "Monthly rent for Apartment 7B: £______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": ["1240", "1,240"],
+          "explanation": "1,150 pounds was the ground-floor unit distractor; Apartment 7B is 1,240 pounds per month."
+        },
+        {
+          "number": 5,
+          "type": "FILL_BLANK",
+          "prompt": "Refundable security deposit required: £______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": ["1400", "1,400"],
+          "explanation": "Tom states the refundable security deposit is 1,400 pounds."
+        },
+        {
+          "number": 6,
+          "type": "FILL_BLANK",
+          "prompt": "Utility included in the service charge alongside water: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["heating"],
+          "explanation": "Tom states heating and water are included in the building service charge."
+        },
+        {
+          "number": 7,
+          "type": "FILL_BLANK",
+          "prompt": "Monthly charge for optional underground parking: £______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": ["65"],
+          "explanation": "Residents' underground parking costs an extra 65 pounds a month."
+        },
+        {
+          "number": 8,
+          "type": "FILL_BLANK",
+          "prompt": "Surname of the caretaker who issues bicycle shed key fobs: Mr. ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["Bellamy"],
+          "explanation": "Tom says tenants collect the key fob from the caretaker, Mr. Bellamy."
+        },
+        {
+          "number": 9,
+          "type": "FILL_BLANK",
+          "prompt": "Confirmed viewing time tomorrow afternoon: ______ p.m. (WRITE A NUMBER / TIME)",
+          "options": [],
+          "accepted_answers": ["4:30", "4.30"],
+          "explanation": "Priya suggested 3:15, but Tom is busy at 3:00 and confirms 4:30 p.m."
+        },
+        {
+          "number": 10,
+          "type": "FILL_BLANK",
+          "prompt": "Meeting point outside the bakery on ______ Street (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["Anchor"],
+          "explanation": "Tom asks Priya to meet him outside the bakery on Anchor Street."
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "title": "Part 2: Northgate Maritime Heritage Museum Audio Orientation & Floor Plan (Q11–20)",
+      "context": "You will hear a museum coordinator welcoming visitors to the newly refurbished Northgate Maritime Heritage Museum and explaining the ground-floor layout.",
+      "script_turns": [
+        {
+          "speaker": "Coordinator",
+          "text": "Welcome to the Northgate Maritime Heritage Museum, housed inside an 1842 brick wool warehouse right beside the historic dry dock. Before you explore, please collect a free audio handset—we retired our old paper brochures last winter to reduce waste."
+        },
+        {
+          "speaker": "Coordinator",
+          "text": "Today's highlight is our live rope-making demonstration on the outdoor slipway. Normally it runs at 11:00 a.m., but because of this morning's high tide, our riggers have shifted it to 1:30 p.m. Admission to the demonstration is included in your standard ticket."
+        },
+        {
+          "speaker": "Coordinator",
+          "text": "Families with younger visitors may also enjoy our interactive Signal Flag Studio, where children can decode Victorian naval messages. Just remember that flash photography is strictly prohibited inside the Manuscript Vault to protect faded logbooks."
+        },
+        {
+          "speaker": "Coordinator",
+          "text": "Now, let's look at your ground-floor plan so you can find every gallery easily. You are currently standing inside the Main Lobby at the southern entrance, with the cloakroom immediately to your left."
+        },
+        {
+          "speaker": "Coordinator",
+          "text": "If you walk straight ahead through the glass archway into the central courtyard, you'll see the restored 19th-century lifeboat displayed in Zone A. Directly to the west of the courtyard—in Zone B—is our Navigation Instruments Gallery, packed with brass sextants and marine chronometers."
+        },
+        {
+          "speaker": "Coordinator",
+          "text": "Heading east from the courtyard takes you into Zone C, which houses the Shipwrights' Workshop where volunteers still carve wooden hulls by hand. Just north of the courtyard in Zone D is the Harbour View Cafe, famous for its smoked haddock chowder."
+        },
+        {
+          "speaker": "Coordinator",
+          "text": "Finally, in the far northeast corner—marked Zone E on your map—sits the Dockyard Archive Reading Room, where local historians can inspect original crew manifests. Please note the museum closes promptly at 5:30 p.m., with last entry at 4:45."
+        }
+      ],
+      "questions": [
+        {
+          "number": 11,
+          "type": "FILL_BLANK",
+          "prompt": "Original year the brick warehouse housing the museum was built: ______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": ["1842"],
+          "explanation": "The coordinator states the museum is housed inside an 1842 brick wool warehouse."
+        },
+        {
+          "number": 12,
+          "type": "MCQ",
+          "prompt": "Why did the museum stop handing out paper brochures?",
+          "options": [
+            "A. Printing costs doubled after the refurbishment",
+            "B. To reduce paper waste by switching to audio handsets",
+            "C. Visitors preferred using their own smartphones"
+          ],
+          "accepted_answers": ["B", "B. To reduce paper waste by switching to audio handsets"],
+          "explanation": "The coordinator says they retired old paper brochures last winter to reduce waste."
+        },
+        {
+          "number": 13,
+          "type": "FILL_BLANK",
+          "prompt": "Rescheduled time for today's live rope-making demonstration: ______ p.m. (WRITE A NUMBER / TIME)",
+          "options": [],
+          "accepted_answers": ["1:30", "1.30"],
+          "explanation": "Normally 11:00 a.m., shifted to 1:30 p.m. because of this morning's high tide."
+        },
+        {
+          "number": 14,
+          "type": "FILL_BLANK",
+          "prompt": "Room where flash photography is strictly forbidden to protect logbooks: the ______ Vault (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["Manuscript"],
+          "explanation": "Flash photography is strictly prohibited inside the Manuscript Vault."
+        },
+        {
+          "number": 15,
+          "type": "FILL_BLANK",
+          "prompt": "Last admission time before the museum closes at 5:30 p.m.: ______ p.m. (WRITE A NUMBER / TIME)",
+          "options": [],
+          "accepted_answers": ["4:45", "4.45"],
+          "explanation": "The museum closes at 5:30 p.m., with last entry at 4:45."
+        },
+        {
+          "number": 16,
+          "type": "MAP_LABEL",
+          "prompt": "Floor Plan Labelling — Where is the restored 19th-century lifeboat displayed?",
+          "options": ["A. Zone A (Central Courtyard)", "B. Zone B (West Wing)", "C. Zone C (East Wing)", "D. Zone D (North Wing)", "E. Zone E (Northeast Corner)"],
+          "accepted_answers": ["A", "A. Zone A (Central Courtyard)"],
+          "explanation": "The restored 19th-century lifeboat is displayed in Zone A inside the central courtyard."
+        },
+        {
+          "number": 17,
+          "type": "MAP_LABEL",
+          "prompt": "Floor Plan Labelling — Which zone contains the Navigation Instruments Gallery?",
+          "options": ["A. Zone A (Central Courtyard)", "B. Zone B (West Wing)", "C. Zone C (East Wing)", "D. Zone D (North Wing)", "E. Zone E (Northeast Corner)"],
+          "accepted_answers": ["B", "B. Zone B (West Wing)"],
+          "explanation": "Directly west of the courtyard in Zone B is the Navigation Instruments Gallery."
+        },
+        {
+          "number": 18,
+          "type": "MAP_LABEL",
+          "prompt": "Floor Plan Labelling — Where can visitors watch volunteers carving wooden hulls in the Shipwrights' Workshop?",
+          "options": ["A. Zone A (Central Courtyard)", "B. Zone B (West Wing)", "C. Zone C (East Wing)", "D. Zone D (North Wing)", "E. Zone E (Northeast Corner)"],
+          "accepted_answers": ["C", "C. Zone C (East Wing)"],
+          "explanation": "Heading east from the courtyard takes visitors into Zone C, the Shipwrights' Workshop."
+        },
+        {
+          "number": 19,
+          "type": "MAP_LABEL",
+          "prompt": "Floor Plan Labelling — Which zone houses the Harbour View Cafe?",
+          "options": ["A. Zone A (Central Courtyard)", "B. Zone B (West Wing)", "C. Zone C (East Wing)", "D. Zone D (North Wing)", "E. Zone E (Northeast Corner)"],
+          "accepted_answers": ["D", "D. Zone D (North Wing)"],
+          "explanation": "Just north of the courtyard in Zone D is the Harbour View Cafe."
+        },
+        {
+          "number": 20,
+          "type": "MAP_LABEL",
+          "prompt": "Floor Plan Labelling — Where is the Dockyard Archive Reading Room located?",
+          "options": ["A. Zone A (Central Courtyard)", "B. Zone B (West Wing)", "C. Zone C (East Wing)", "D. Zone D (North Wing)", "E. Zone E (Northeast Corner)"],
+          "accepted_answers": ["E", "E. Zone E (Northeast Corner)"],
+          "explanation": "In the far northeast corner—marked Zone E—sits the Dockyard Archive Reading Room."
+        }
+      ]
+    },
+    {
+      "part": 3,
+      "title": "Part 3: Academic Tutorial on Biodegradable Food Packaging Films (Q21–30)",
+      "context": "You will hear two chemical engineering students, Hannah and Samir, discussing their laboratory trials on plant-based packaging films with their supervisor, Dr. Owen.",
+      "script_turns": [
+        {
+          "speaker": "Dr. Owen",
+          "text": "Right, Hannah and Samir, let's review your tensile and moisture-barrier tests on biodegradable food films before you write the discussion chapter."
+        },
+        {
+          "speaker": "Hannah",
+          "text": "We tested four natural polymer blends over a 28-day compost cycle. Honestly, I expected the cornstarch film to outperform everything else, because supermarkets already use it for produce bags."
+        },
+        {
+          "speaker": "Samir",
+          "text": "Same here—except once humidity crossed 75 percent in the storage chamber, the cornstarch sheets went limp and tore within hours. It's definitely too fragile for chilled salads."
+        },
+        {
+          "speaker": "Dr. Owen",
+          "text": "What about the seaweed alginate film you cast last Tuesday?"
+        },
+        {
+          "speaker": "Hannah",
+          "text": "Seaweed alginate had remarkably low oxygen permeability—almost matching conventional polyethylene—and it dissolved completely in warm soil after three weeks. Our only concern is its slightly salty odor if not rinsed twice."
+        },
+        {
+          "speaker": "Samir",
+          "text": "Then we tried chitin extracted from discarded crab shells. Mechanically it was the strongest of the four blends and resisted grease effortlessly, but processing the shells requires concentrated alkali baths, making it too expensive for mass retail right now."
+        },
+        {
+          "speaker": "Dr. Owen",
+          "text": "And the fourth candidate—cellulose nanofibers from agricultural straw?"
+        },
+        {
+          "speaker": "Hannah",
+          "text": "Cellulose straw film struck the best balance for dry bakery goods: transparent, odorless, and cheap to source locally. However, it still needs a thin beeswax coating to block liquid moisture."
+        },
+        {
+          "speaker": "Dr. Owen",
+          "text": "That's a strong comparative dataset. Before Friday's poster session, make sure you standardize your thickness measurements—Samir, remember you switched micrometers halfway through Week 2."
+        },
+        {
+          "speaker": "Samir",
+          "text": "Good point! We'll re-measure the remaining control strips with the digital laser gauge and add error bars to our tensile strength chart."
+        }
+      ],
+      "questions": [
+        {
+          "number": 21,
+          "type": "FILL_BLANK",
+          "prompt": "Duration of the laboratory compost cycle tested by the students: ______ days (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": ["28"],
+          "explanation": "Hannah states they tested four natural polymer blends over a 28-day compost cycle."
+        },
+        {
+          "number": 22,
+          "type": "FILL_BLANK",
+          "prompt": "Humidity threshold above which the cornstarch sheets lost strength and tore: ______ percent (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": ["75"],
+          "explanation": "Samir notes that once humidity crossed 75 percent, the cornstarch sheets went limp and tore."
+        },
+        {
+          "number": 23,
+          "type": "MCQ",
+          "prompt": "Why were Hannah and Samir surprised by the cornstarch film's performance?",
+          "options": [
+            "A. It failed to decompose in warm soil",
+            "B. They assumed it would excel because supermarkets already use it",
+            "C. It proved stronger than synthetic polyethylene"
+          ],
+          "accepted_answers": ["B", "B. They assumed it would excel because supermarkets already use it"],
+          "explanation": "Hannah expected cornstarch to outperform everything else because supermarkets already use it."
+        },
+        {
+          "number": 24,
+          "type": "MATCHING",
+          "prompt": "Material Matching — Which key limitation did the team identify for Cornstarch film?",
+          "options": [
+            "A. Weakens rapidly in high humidity",
+            "B. Leaves a faint salty odor if under-rinsed",
+            "C. Too costly due to chemical processing",
+            "D. Requires a beeswax coating to block liquid"
+          ],
+          "accepted_answers": ["A", "A. Weakens rapidly in high humidity"],
+          "explanation": "Cornstarch went limp and tore once chamber humidity crossed 75 percent."
+        },
+        {
+          "number": 25,
+          "type": "MATCHING",
+          "prompt": "Material Matching — Which key limitation did the team identify for Seaweed alginate film?",
+          "options": [
+            "A. Weakens rapidly in high humidity",
+            "B. Leaves a faint salty odor if under-rinsed",
+            "C. Too costly due to chemical processing",
+            "D. Requires a beeswax coating to block liquid"
+          ],
+          "accepted_answers": ["B", "B. Leaves a faint salty odor if under-rinsed"],
+          "explanation": "Hannah mentions its slightly salty odor if not rinsed twice."
+        },
+        {
+          "number": 26,
+          "type": "MATCHING",
+          "prompt": "Material Matching — Which key limitation did the team identify for Crab-shell chitin film?",
+          "options": [
+            "A. Weakens rapidly in high humidity",
+            "B. Leaves a faint salty odor if under-rinsed",
+            "C. Too costly due to chemical processing",
+            "D. Requires a beeswax coating to block liquid"
+          ],
+          "accepted_answers": ["C", "C. Too costly due to chemical processing"],
+          "explanation": "Samir notes alkali baths make chitin too expensive for mass retail right now."
+        },
+        {
+          "number": 27,
+          "type": "MATCHING",
+          "prompt": "Material Matching — Which key limitation did the team identify for Cellulose straw film?",
+          "options": [
+            "A. Weakens rapidly in high humidity",
+            "B. Leaves a faint salty odor if under-rinsed",
+            "C. Too costly due to chemical processing",
+            "D. Requires a beeswax coating to block liquid"
+          ],
+          "accepted_answers": ["D", "D. Requires a beeswax coating to block liquid"],
+          "explanation": "Hannah explains cellulose straw film needs a thin beeswax coating to block liquid moisture."
+        },
+        {
+          "number": 28,
+          "type": "FILL_BLANK",
+          "prompt": "Natural additive needed to waterproof the cellulose straw film: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["beeswax"],
+          "explanation": "Hannah states it needs a thin beeswax coating to block liquid moisture."
+        },
+        {
+          "number": 29,
+          "type": "MCQ",
+          "prompt": "What methodological issue does Dr. Owen ask the students to fix before Friday's poster session?",
+          "options": [
+            "A. Replace the 28-day compost soil with marine sediment",
+            "B. Standardize film thickness readings after switching micrometers mid-trial",
+            "C. Remove chitin from their comparative dataset"
+          ],
+          "accepted_answers": ["B", "B. Standardize film thickness readings after switching micrometers mid-trial"],
+          "explanation": "Dr. Owen reminds Samir he switched micrometers halfway through Week 2."
+        },
+        {
+          "number": 30,
+          "type": "FILL_BLANK",
+          "prompt": "Instrument Samir will use to re-measure the control strips: a digital ______ gauge (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["laser"],
+          "explanation": "Samir says they will re-measure the remaining control strips with the digital laser gauge."
+        }
+      ]
+    },
+    {
+      "part": 4,
+      "title": "Part 4: University Lecture on Ancient Roman Concrete & Marine Durability (Q31–40)",
+      "context": "You will hear part of a civil engineering lecture examining why ancient Roman harbors have survived two millennia of seawater exposure.",
+      "script_turns": [
+        {
+          "speaker": "Prof. Vance",
+          "text": "In today's materials engineering lecture, we examine a striking paradox: modern steel-reinforced Portland cement seawalls typically begin crumbling within 50 years, whereas ancient Roman piers built 2,000 years ago along the Bay of Naples remain rock-solid under relentless Mediterranean waves."
+        },
+        {
+          "speaker": "Prof. Vance",
+          "text": "For decades, historians credited the Roman architect Vitruvius, whose first-century treatise prescribed mixing slaked lime with volcanic ash excavated near the town of Pozzuoli—a material still called pozzolana today. When mixed with seawater, this volcanic ash reacts to form exceptionally cohesive calcium-aluminum-silicate hydrates."
+        },
+        {
+          "speaker": "Prof. Vance",
+          "text": "Yet volcanic ash alone did not explain how microscopic cracks inside ancient Roman breakwaters seal themselves over time. In 2023, researchers using high-resolution spectroscopy discovered tiny white mineral inclusions called lime clasts embedded throughout Roman mortar—features previously dismissed as sloppy mixing."
+        },
+        {
+          "speaker": "Prof. Vance",
+          "text": "Far from being an error, these lime clasts were produced by 'hot mixing' quicklime directly with dry ash and water at temperatures exceeding 200 degrees Celsius. Whenever a hairline fracture later develops and rainwater or seawater seeps inside, the trapped calcium-rich clasts dissolve and recrystallize as solid calcite, healing the crack within two weeks."
+        },
+        {
+          "speaker": "Prof. Vance",
+          "text": "In submerged harbor concrete, seawater triggers an even rarer reaction: it leaches volcanic ash to grow interlocking crystalline plates of aluminum tobermorite. Instead of corroding internal steel rebar—which Roman builders never used—seawater actually reinforces the mineral skeleton over centuries."
+        },
+        {
+          "speaker": "Prof. Vance",
+          "text": "Why does this matter for 21st-century climate engineering? Global Portland cement production accounts for roughly 8 percent of worldwide carbon dioxide emissions because limestone kilns burn fossil fuels at 1,450 degrees Celsius. Adopting hot-mixed Roman-inspired mortars with volcanic or recycled slag additives could slash kiln temperatures, extend bridge lifespans, and cut embodied carbon substantially."
+        }
+      ],
+      "questions": [
+        {
+          "number": 31,
+          "type": "FILL_BLANK",
+          "prompt": "Typical lifespan before modern steel-reinforced seawalls begin deteriorating: ______ years (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": ["50"],
+          "explanation": "Prof. Vance states modern steel-reinforced Portland cement seawalls typically begin crumbling within 50 years."
+        },
+        {
+          "number": 32,
+          "type": "FILL_BLANK",
+          "prompt": "Roman architect whose treatise documented mixing lime with volcanic ash: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["Vitruvius"],
+          "explanation": "Prof. Vance credits the Roman architect Vitruvius."
+        },
+        {
+          "number": 33,
+          "type": "FILL_BLANK",
+          "prompt": "Volcanic ash originally quarried near Pozzuoli is known today as ______. (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["pozzolana"],
+          "explanation": "The volcanic ash excavated near Pozzuoli is still called pozzolana today."
+        },
+        {
+          "number": 34,
+          "type": "FILL_BLANK",
+          "prompt": "Tiny white mineral inclusions inside Roman mortar once misread as poor mixing: lime ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["clasts"],
+          "explanation": "Researchers discovered tiny white mineral inclusions called lime clasts."
+        },
+        {
+          "number": 35,
+          "type": "FILL_BLANK",
+          "prompt": "Minimum temperature reached during Roman 'hot mixing' of quicklime: ______ degrees Celsius (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": ["200"],
+          "explanation": "Hot mixing occurred at temperatures exceeding 200 degrees Celsius."
+        },
+        {
+          "number": 36,
+          "type": "FILL_BLANK",
+          "prompt": "Mineral that recrystallizes inside water-filled fractures to heal Roman concrete: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["calcite"],
+          "explanation": "Trapped calcium-rich clasts dissolve and recrystallize as solid calcite."
+        },
+        {
+          "number": 37,
+          "type": "FILL_BLANK",
+          "prompt": "Interlocking crystal grown inside Roman marine piers when exposed to seawater: aluminum ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["tobermorite"],
+          "explanation": "Seawater grows interlocking crystalline plates of aluminum tobermorite."
+        },
+        {
+          "number": 38,
+          "type": "MCQ",
+          "prompt": "Why does seawater strengthen Roman piers instead of destroying them like modern concrete?",
+          "options": [
+            "A. Roman piers lack internal steel rebar that corrodes and instead grow reinforcing crystals",
+            "B. Roman builders coated piers in thick layers of waterproof tar",
+            "C. Mediterranean seawater contains less salt than Atlantic seawater"
+          ],
+          "accepted_answers": ["A", "A. Roman piers lack internal steel rebar that corrodes and instead grow reinforcing crystals"],
+          "explanation": "Roman builders never used steel rebar, and seawater reinforces the mineral skeleton via tobermorite."
+        },
+        {
+          "number": 39,
+          "type": "FILL_BLANK",
+          "prompt": "Approximate share of global carbon dioxide emissions caused by Portland cement production: ______ percent (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": ["8", "eight"],
+          "explanation": "Global Portland cement production accounts for roughly 8 percent of worldwide carbon dioxide emissions."
+        },
+        {
+          "number": 40,
+          "type": "FILL_BLANK",
+          "prompt": "Operating temperature of modern Portland cement limestone kilns: ______ degrees Celsius (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": ["1450", "1,450"],
+          "explanation": "Limestone kilns burn fossil fuels at 1,450 degrees Celsius."
+        }
+      ]
+    }
+  ]
+}

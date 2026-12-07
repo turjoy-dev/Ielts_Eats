@@ -1,0 +1,35 @@
+{
+  "mock_number": 16,
+  "slug": "music-and-arts",
+  "title": "Music, Concerts & Creativity",
+  "category": "Arts",
+  "difficulty": "Band 6.5 - 8.0",
+  "part1_questions_json": [
+    "What kind of music helps you relax or concentrate?",
+    "Have you ever tried learning a musical instrument?",
+    "How often do you attend live performances or cultural events?",
+    "Do your musical tastes today differ much from what you listened to as a teenager?",
+    "Do you prefer listening through headphones or speakers at home?"
+  ],
+  "part2_cue_card_json": {
+    "prompt": "Describe a song, album, or live performance that moved you deeply.",
+    "bullets": [
+      "What the piece of music or concert was",
+      "When and where you first heard it",
+      "What mood or message it conveyed",
+      "Explain why it remains meaningful to you"
+    ],
+    "prep_seconds": 60,
+    "speak_seconds": 120,
+    "rounding_off_questions": [
+      "Do you still listen to that artist or track regularly?",
+      "Have you ever shared that song with someone to cheer them up?"
+    ]
+  },
+  "part3_questions_json": [
+    "How have streaming platforms changed the way musicians earn a living?",
+    "Is music education just as important as mathematics in primary schools?",
+    "Can AI-generated music ever achieve the same emotional resonance as human artistry?",
+    "Should local councils subsidize independent theaters and live music venues in city centers?"
+  ]
+}

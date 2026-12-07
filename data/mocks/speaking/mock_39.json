@@ -1,0 +1,34 @@
+{
+  "mock_number": 39,
+  "slug": "sustainable-food-alternative-proteins",
+  "title": "Sustainable Food Systems & Future Diets",
+  "category": "Food & Environment",
+  "difficulty": "Band 7.0 - 8.5",
+  "part1_questions_json": [
+    "Do you check food labels for ingredients or nutritional information when buying groceries?",
+    "Are locally grown seasonal fruits and vegetables easy to find where you live?",
+    "How careful is your household about avoiding leftover food waste?",
+    "Have you ever tried plant-based meat alternatives or dairy substitutes?"
+  ],
+  "part2_cue_card_json": {
+    "prompt": "Describe a locally sourced meal, farmers' market, or food-waste initiative you find admirable.",
+    "bullets": [
+      "What the market, meal, or initiative involves",
+      "Where you encountered or learned about it",
+      "How it benefits local farmers or the environment",
+      "Explain whether you think such practices can scale to large cities"
+    ],
+    "rounding_off_questions": [
+      "Do you buy groceries from local markets often?",
+      "Would you pay slightly more for food with a verified low carbon footprint?"
+    ],
+    "prep_seconds": 60,
+    "speak_seconds": 120
+  },
+  "part3_questions_json": [
+    "Why do many consumers remain hesitant to adopt plant-based or lab-cultivated proteins?",
+    "How can agricultural supply chains reduce post-harvest food spoilage in warmer climates?",
+    "Should governments shift agricultural subsidies away from high-emission livestock toward regenerative farming?",
+    "What tension exists between keeping staple food prices affordable and paying farmers fairly for sustainable practices?"
+  ]
+}

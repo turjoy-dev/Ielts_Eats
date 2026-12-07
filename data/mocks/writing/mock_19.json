@@ -1,0 +1,76 @@
+{
+  "mock_number": 19,
+  "slug": "writing-academic-mock-19",
+  "title": "Academic Writing Mock 19: Urban Air Quality & Workplace Burnout",
+  "exam_track": "Academic",
+  "duration_minutes": 60,
+  "task1": {
+    "slug": "t1-m19-capitals-pm25-air-quality",
+    "task_type": "TASK_1",
+    "exam_track": "Academic",
+    "category": "Bar Chart",
+    "title": "Annual Mean Fine Particulate Matter (PM2.5) Across Six Capitals (2015 vs. 2024)",
+    "prompt_text": "The bar chart compares annual mean concentrations of fine particulate air pollution (PM2.5, measured in micrograms per cubic meter) across six capital cities in 2015, 2020, and 2024. Summarize the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.",
+    "chart_data_json": {
+      "type": "bar_chart",
+      "caption": "Annual Mean PM2.5 Air Pollution Across Six Capitals (µg/m³)",
+      "unit": "µg/m³",
+      "categories": [
+        "Beijing",
+        "New Delhi",
+        "Jakarta",
+        "Warsaw",
+        "London",
+        "Stockholm"
+      ],
+      "series": [
+        {
+          "name": "2015",
+          "values": [
+            81,
+            108,
+            44,
+            24,
+            15,
+            7
+          ]
+        },
+        {
+          "name": "2020",
+          "values": [
+            38,
+            84,
+            40,
+            17,
+            10,
+            5
+          ]
+        },
+        {
+          "name": "2024",
+          "values": [
+            30,
+            92,
+            46,
+            14,
+            9,
+            5
+          ]
+        }
+      ]
+    },
+    "min_words": 150,
+    "recommended_minutes": 20
+  },
+  "task2": {
+    "slug": "t2-m19-knowledge-worker-burnout",
+    "task_type": "TASK_2",
+    "exam_track": "Academic",
+    "category": "Problem & Solution",
+    "title": "Chronic Burnout in Always-On Knowledge Industries",
+    "prompt_text": "Despite flexible software tools designed to boost efficiency, chronic workplace exhaustion and burnout have risen sharply among professionals in knowledge-based industries. What are the underlying causes of this trend, and what structural measures should employers and governments adopt to address it?\n\nWrite at least 250 words.",
+    "chart_data_json": null,
+    "min_words": 250,
+    "recommended_minutes": 40
+  }
+}

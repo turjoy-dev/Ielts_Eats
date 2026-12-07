@@ -1,0 +1,34 @@
+{
+  "mock_number": 42,
+  "slug": "intergenerational-living-aging-societies",
+  "title": "Aging Societies & Intergenerational Living",
+  "category": "Society & Family",
+  "difficulty": "Band 7.0 - 8.5",
+  "part1_questions_json": [
+    "How often do you spend time talking with grandparents or older relatives?",
+    "What practical life lesson did you learn from an older family member?",
+    "Are multi-generational households common in your hometown?",
+    "What activities do older adults in your community enjoy doing together?"
+  ],
+  "part2_cue_card_json": {
+    "prompt": "Describe an older person you admire for their energy, wisdom, or outlook on life.",
+    "bullets": [
+      "Who this person is and how you know them",
+      "What activities or interests keep them active",
+      "A memorable story or piece of wisdom they shared with you",
+      "Explain why you hope to carry similar qualities later in life"
+    ],
+    "rounding_off_questions": [
+      "Have you introduced this person to any modern technology they now enjoy?",
+      "Do younger members of your family look up to them as well?"
+    ],
+    "prep_seconds": 60,
+    "speak_seconds": 120
+  },
+  "part3_questions_json": [
+    "How should cities redesign public transit and housing to support rapidly growing retired populations?",
+    "What mutual benefits arise when universities or housing projects pair students with elderly residents?",
+    "Should national pension ages rise automatically as average human life expectancy increases?",
+    "How does shifting from extended families to nuclear households change elder-care responsibilities?"
+  ]
+}

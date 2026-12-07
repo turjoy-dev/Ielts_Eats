@@ -1,0 +1,35 @@
+{
+  "mock_number": 6,
+  "slug": "travel-and-cultural-exchange",
+  "title": "Travel & Cultural Exchange",
+  "category": "Travel",
+  "difficulty": "Band 6.5 - 8.0",
+  "part1_questions_json": [
+    "Do you enjoy taking short weekend trips or longer holidays?",
+    "What form of transport do you prefer for long-distance journeys?",
+    "Do you usually plan every detail of a trip or travel spontaneously?",
+    "Do you enjoy buying local souvenirs when you visit a new place?",
+    "What is one item you never forget to pack before leaving on a trip?"
+  ],
+  "part2_cue_card_json": {
+    "prompt": "Describe a memorable journey you made to another city or region.",
+    "bullets": [
+      "Where you went and how you traveled there",
+      "Who accompanied you on the journey",
+      "What unexpected or memorable moment happened",
+      "Explain why this trip stands out in your memory"
+    ],
+    "prep_seconds": 60,
+    "speak_seconds": 120,
+    "rounding_off_questions": [
+      "Would you like to revisit that destination in a different season?",
+      "Did you stay in touch with anyone you met during that journey?"
+    ]
+  },
+  "part3_questions_json": [
+    "How does mass tourism affect the cultural authenticity of historic destinations?",
+    "Should popular tourist cities cap the number of international visitors each year?",
+    "Do people truly understand another culture better simply by visiting it as a tourist?",
+    "How can rural regions attract sustainable tourism without damaging fragile ecosystems?"
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "mock_number": 33,
+  "slug": "urban-climate-resilience-adaptation",
+  "title": "Urban Climate Resilience & Adaptation",
+  "category": "Environment & Cities",
+  "difficulty": "Band 7.0 - 8.5",
+  "part1_questions_json": [
+    "How do people in your neighborhood stay cool during the hottest weeks of the year?",
+    "Do buildings in your area collect rainwater or use solar rooftop panels?",
+    "Have you ever noticed trees being planted along local streets to provide shade?",
+    "How do you usually prepare your home before a heavy storm or monsoon?"
+  ],
+  "part2_cue_card_json": {
+    "prompt": "Describe a green building, shaded park, or climate-friendly feature in a city that impressed you.",
+    "bullets": [
+      "Where this feature or site is located",
+      "How it works to reduce heat, flooding, or energy use",
+      "When you first noticed or visited it",
+      "Explain why more cities should adopt similar designs"
+    ],
+    "rounding_off_questions": [
+      "Do local residents seem to appreciate and maintain that space?",
+      "Are similar green projects being planned elsewhere in your city?"
+    ],
+    "prep_seconds": 60,
+    "speak_seconds": 120
+  },
+  "part3_questions_json": [
+    "Why do low-income urban districts often suffer more severely from urban heat islands than wealthier suburbs?",
+    "Should urban building codes mandate permeable pavements and green roofs on all new developments?",
+    "How can governments persuade homeowners to invest in long-term flood and heat resilience?",
+    "What trade-offs arise when rapidly growing coastal megacities construct sea barriers versus relocating inland?"
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "mock_number": 9,
+  "slug": "writing-academic-mock-09",
+  "title": "Academic Writing Mock 09: Municipal Spending & Aging Populations",
+  "exam_track": "Academic",
+  "duration_minutes": 60,
+  "task1": {
+    "slug": "t1-municipal-budget-allocation-pies",
+    "task_type": "TASK_1",
+    "exam_track": "Academic",
+    "category": "Pie Charts",
+    "title": "Municipal Budget Allocation in Silverton (2010 vs. 2025)",
+    "prompt_text": "The two pie charts illustrate how the city of Silverton allocated its annual municipal budget across six public sectors in 2010 and 2025. Summarize the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.",
+    "chart_data_json": {
+      "type": "pie_chart",
+      "caption": "Silverton Annual Municipal Expenditure by Sector (%)",
+      "charts": [
+        {
+          "title": "2010 Budget ($1.2B)",
+          "slices": [
+            {
+              "label": "Healthcare & Elder Care",
+              "value": 24
+            },
+            {
+              "label": "Public Education",
+              "value": 26
+            },
+            {
+              "label": "Transport & Roads",
+              "value": 20
+            },
+            {
+              "label": "Public Safety",
+              "value": 14
+            },
+            {
+              "label": "Green Infrastructure",
+              "value": 6
+            },
+            {
+              "label": "Administration & Other",
+              "value": 10
+            }
+          ]
+        },
+        {
+          "title": "2025 Budget ($1.8B)",
+          "slices": [
+            {
+              "label": "Healthcare & Elder Care",
+              "value": 34
+            },
+            {
+              "label": "Public Education",
+              "value": 21
+            },
+            {
+              "label": "Transport & Roads",
+              "value": 16
+            },
+            {
+              "label": "Public Safety",
+              "value": 11
+            },
+            {
+              "label": "Green Infrastructure",
+              "value": 12
+            },
+            {
+              "label": "Administration & Other",
+              "value": 6
+            }
+          ]
+        }
+      ]
+    },
+    "min_words": 150,
+    "recommended_minutes": 20
+  },
+  "task2": {
+    "slug": "t2-aging-populations-economy",
+    "task_type": "TASK_2",
+    "exam_track": "Academic",
+    "category": "Problem & Solution",
+    "title": "Economic Pressures of Rapidly Aging Populations",
+    "prompt_text": "In many developed and emerging nations, the proportion of retired citizens is growing faster than the working-age population. What challenges does this demographic shift create, and how can societies adapt sustainably?\n\nWrite at least 250 words.",
+    "chart_data_json": null,
+    "min_words": 250,
+    "recommended_minutes": 40
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "mock_number": 2,
+  "slug": "hometown-and-urban-change",
+  "title": "Hometown & Urban Development",
+  "category": "Cities & Society",
+  "difficulty": "Band 6.0 - 8.0",
+  "part1_questions_json": [
+    "Can you tell me a little about the neighborhood where you currently live?",
+    "What do you enjoy most about your hometown?",
+    "Have there been any noticeable changes to the buildings or streets there recently?",
+    "Is your hometown easy to get around on foot, or do residents mostly rely on vehicles?",
+    "What seasonal festivals or local markets bring people together in your area?"
+  ],
+  "part2_cue_card_json": {
+    "prompt": "Describe a public park, café, or community space in your city that you enjoy visiting.",
+    "bullets": [
+      "Where this place is located",
+      "Who you usually go there with",
+      "What activities people do there",
+      "Explain why this place is important to you or the local community"
+    ],
+    "prep_seconds": 60,
+    "speak_seconds": 120,
+    "rounding_off_questions": [
+      "Has this community space become noticeably busier in recent years?",
+      "Do people of all age groups use it equally?"
+    ]
+  },
+  "part3_questions_json": [
+    "Why do so many young people migrate from rural areas to megacities?",
+    "How can rapidly growing cities balance affordable housing with green public spaces?",
+    "Do you think historic neighborhoods should be preserved even when land is scarce?",
+    "What role should ordinary residents play when city councils redesign public plazas and parks?"
+  ]
+}

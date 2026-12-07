@@ -1,0 +1,34 @@
+{
+  "mock_number": 37,
+  "slug": "cultural-heritage-digital-preservation",
+  "title": "Cultural Preservation & Digital Archives",
+  "category": "Culture & Heritage",
+  "difficulty": "Band 7.0 - 8.5",
+  "part1_questions_json": [
+    "What traditional craft, textile, or art form is your region famous for?",
+    "Do you ever watch virtual museum tours or cultural documentaries online?",
+    "Are traditional festivals celebrated differently today than when your parents were young?",
+    "Do you own any handmade items crafted by local artisans?"
+  ],
+  "part2_cue_card_json": {
+    "prompt": "Describe a traditional craft, folk art, or cultural custom from your country that deserves wider recognition.",
+    "bullets": [
+      "What the tradition or craft is and where it originated",
+      "How artisans or communities practice it",
+      "Why it faces pressure in the modern economy",
+      "Explain how young people or technology could help keep it alive"
+    ],
+    "rounding_off_questions": [
+      "Have you ever tried practicing any part of that craft yourself?",
+      "Are younger generations in your area showing renewed interest in it?"
+    ],
+    "prep_seconds": 60,
+    "speak_seconds": 120
+  },
+  "part3_questions_json": [
+    "Can 3D digital scanning and virtual museums ever substitute for experiencing physical heritage sites?",
+    "Why do many skilled traditional artisans struggle to pass their craft on to younger apprentices?",
+    "Should international museums return historically contested cultural artifacts to their countries of origin?",
+    "How does global commercial tourism both fund and distort indigenous cultural traditions?"
+  ]
+}

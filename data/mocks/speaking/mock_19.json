@@ -1,0 +1,35 @@
+{
+  "mock_number": 19,
+  "slug": "public-speaking-and-confidence",
+  "title": "Public Speaking & Leadership",
+  "category": "Communication",
+  "difficulty": "Band 6.5 - 8.5",
+  "part1_questions_json": [
+    "Do you feel comfortable speaking in front of a large group of people?",
+    "Have you ever had to give a presentation at school or work?",
+    "What makes a speaker engaging to listen to?",
+    "Do you prefer asking questions aloud in class or writing them down afterward?",
+    "What helps you calm your nerves before an important interview or exam?"
+  ],
+  "part2_cue_card_json": {
+    "prompt": "Describe a speech, lecture, or presentation that you found inspiring.",
+    "bullets": [
+      "Who gave the talk and what the topic was",
+      "Where you heard or watched it",
+      "What techniques the speaker used to keep attention",
+      "Explain why you still remember their message"
+    ],
+    "prep_seconds": 60,
+    "speak_seconds": 120,
+    "rounding_off_questions": [
+      "Have you watched other talks by the same speaker since then?",
+      "Have you borrowed any of their presentation techniques in your own talks?"
+    ]
+  },
+  "part3_questions_json": [
+    "Are strong leaders born with charisma, or can leadership be systematically trained?",
+    "Why is fear of public speaking so widespread across cultures?",
+    "How should schools help shy students build communication confidence?",
+    "How has video conferencing changed the skills required to persuade an audience?"
+  ]
+}

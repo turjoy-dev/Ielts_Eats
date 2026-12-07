@@ -1,0 +1,81 @@
+{
+  "mock_number": 12,
+  "slug": "writing-academic-mock-12",
+  "title": "Academic Writing Mock 12: Riverside Campus Map & Minority Languages",
+  "exam_track": "Academic",
+  "duration_minutes": 60,
+  "task1": {
+    "slug": "t1-riverside-campus-map-comparison",
+    "task_type": "TASK_1",
+    "exam_track": "Academic",
+    "category": "Map Comparison",
+    "title": "Expansion of Ashbrook University Riverside Campus (2005 vs. 2025)",
+    "prompt_text": "The two maps below illustrate how Ashbrook University's Riverside Campus was redesigned between 2005 and 2025. Summarize the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.",
+    "chart_data_json": {
+      "type": "map_comparison",
+      "caption": "Ashbrook University Riverside Campus Masterplan (2005 vs. 2025)",
+      "before_year": "2005",
+      "after_year": "2025",
+      "zones": [
+        {
+          "position": "North Lawn",
+          "before": "Open gravel surface car park (350 spaces)",
+          "after": "Solar-roofed Interdisciplinary Science Center",
+          "x": 50,
+          "y": 18,
+          "category_before": "transport",
+          "category_after": "academic"
+        },
+        {
+          "position": "West Quad",
+          "before": "Single-story timber lecture huts",
+          "after": "Four-story Digital Library & Media Commons",
+          "x": 20,
+          "y": 48,
+          "category_before": "academic",
+          "category_after": "academic"
+        },
+        {
+          "position": "Central Green",
+          "before": "Two-lane campus ring road",
+          "after": "Car-free botanical courtyard & cycle plaza",
+          "x": 50,
+          "y": 50,
+          "category_before": "transport",
+          "category_after": "green"
+        },
+        {
+          "position": "East Bank",
+          "before": "Unused scrubland beside river",
+          "after": "Eco-certified student residence halls",
+          "x": 80,
+          "y": 48,
+          "category_before": "green",
+          "category_after": "residential"
+        },
+        {
+          "position": "South Riverfront",
+          "before": "Fenced storage sheds & boat ramp",
+          "after": "Pedestrian footbridge & public rowing pavilion",
+          "x": 50,
+          "y": 82,
+          "category_before": "industrial",
+          "category_after": "water"
+        }
+      ]
+    },
+    "min_words": 150,
+    "recommended_minutes": 20
+  },
+  "task2": {
+    "slug": "t2-endangered-languages",
+    "task_type": "TASK_2",
+    "exam_track": "Academic",
+    "category": "Discussion (Both Views)",
+    "title": "Preserving Minority Languages in a Globalized World",
+    "prompt_text": "Some people think that governments should invest public money in preserving minority languages with few speakers, while others believe having fewer languages makes international communication easier. Discuss both views and give your own opinion.\n\nWrite at least 250 words.",
+    "chart_data_json": null,
+    "min_words": 250,
+    "recommended_minutes": 40
+  }
+}

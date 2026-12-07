@@ -1,0 +1,35 @@
+{
+  "mock_number": 23,
+  "slug": "volunteering-and-charity",
+  "title": "Volunteering & Social Responsibility",
+  "category": "Society",
+  "difficulty": "Band 6.5 - 8.0",
+  "part1_questions_json": [
+    "Have you ever volunteered for a community event or charity?",
+    "What kinds of social causes do young people in your country care about most?",
+    "Do you think helping neighbors is less common in big cities today?",
+    "Do people in your neighborhood often donate clothes or books to local drives?",
+    "Would you prefer donating time or money to a cause you care about?"
+  ],
+  "part2_cue_card_json": {
+    "prompt": "Describe a time when you helped someone or volunteered for a good cause.",
+    "bullets": [
+      "Who you helped or what the activity was",
+      "Why your help was needed",
+      "What exactly you did",
+      "Explain how the experience made you feel"
+    ],
+    "prep_seconds": 60,
+    "speak_seconds": 120,
+    "rounding_off_questions": [
+      "Have you volunteered with that same group again since then?",
+      "Did any friends join you after hearing about your experience?"
+    ]
+  },
+  "part3_questions_json": [
+    "Should high school students be required to complete community service hours before graduating?",
+    "Are charitable donations more effective when given directly to individuals or through large NGOs?",
+    "What responsibility do wealthy corporations have toward the communities where they operate?",
+    "How can transparency reports improve public trust in international charitable organizations?"
+  ]
+}

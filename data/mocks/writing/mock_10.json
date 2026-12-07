@@ -1,0 +1,70 @@
+{
+  "mock_number": 10,
+  "slug": "writing-academic-mock-10",
+  "title": "Academic Writing Mock 10: Graduate Salaries & Social Media News",
+  "exam_track": "Academic",
+  "duration_minutes": 60,
+  "task1": {
+    "slug": "t1-university-graduate-salaries",
+    "task_type": "TASK_1",
+    "exam_track": "Academic",
+    "category": "Multi-Column Table",
+    "title": "Graduate Employment Rate & Median Starting Salary by Faculty",
+    "prompt_text": "The table compares the 6-month employment rate, median annual starting salary (in USD), and postgraduate study rate of graduates from five university faculties in 2024. Summarize the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.",
+    "chart_data_json": {
+      "type": "table",
+      "caption": "2024 University Graduate Outcomes by Academic Faculty",
+      "columns": [
+        "Faculty",
+        "Employed Within 6 Months",
+        "Median Starting Salary",
+        "Further Study (%)"
+      ],
+      "rows": [
+        [
+          "Computer Science",
+          "91%",
+          "$78,500",
+          "6%"
+        ],
+        [
+          "Nursing & Health",
+          "95%",
+          "$68,000",
+          "3%"
+        ],
+        [
+          "Civil Engineering",
+          "88%",
+          "$71,200",
+          "7%"
+        ],
+        [
+          "Business & Finance",
+          "84%",
+          "$64,500",
+          "9%"
+        ],
+        [
+          "Humanities & Arts",
+          "67%",
+          "$46,800",
+          "21%"
+        ]
+      ]
+    },
+    "min_words": 150,
+    "recommended_minutes": 20
+  },
+  "task2": {
+    "slug": "t2-social-media-journalism",
+    "task_type": "TASK_2",
+    "exam_track": "Academic",
+    "category": "Two-Part Question",
+    "title": "Short-Form Social Media Replacing Traditional News",
+    "prompt_text": "A growing majority of young adults now get their daily news from short-form social media clips rather than newspapers or television broadcasts. Why has this shift occurred, and is it a positive or negative development?\n\nWrite at least 250 words.",
+    "chart_data_json": null,
+    "min_words": 250,
+    "recommended_minutes": 40
+  }
+}

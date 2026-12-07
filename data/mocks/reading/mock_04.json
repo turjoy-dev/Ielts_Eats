@@ -1,0 +1,486 @@
+{
+  "mock_number": 4,
+  "exam_standard": "2026 CD-IELTS",
+  "slug": "academic-full-mock-04",
+  "title": "Reading Mock 04 — Marine Chronometers, Atmospheric Rivers & Bilingual Executive Control",
+  "exam_track": "Academic",
+  "duration_minutes": 60,
+  "passages_json": [
+    {
+      "id": "p1",
+      "title": "Passage 1: Marine Chronometers and the Eighteenth-Century Race to Solve Longitude at Sea (Q1–13)",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "For centuries of transoceanic exploration, European navigators could determine latitude—their north-south position—with respectable accuracy simply by measuring the noon altitude of the sun or the angle of the North Star above the horizon using a sextant or backstaff. Determining longitude, or east-west displacement across featureless ocean swells, remained an intractable and lethal mystery. Because Earth completes a full three-hundred-and-sixty-degree rotation every twenty-four hours, every single hour of time difference between a vessel's local solar noon and noon at a fixed reference meridian such as Greenwich corresponds to fifteen degrees of longitude—roughly one thousand nautical miles at the equator. Without a reliable shipboard clock, even seasoned captains relied on error-prone dead reckoning, estimating speed with knotted ropes tossed over the stern while guessing the unseen push of ocean currents. Over a six-week Atlantic crossing, cumulative dead-reckoning errors routinely drifted by hundreds of miles, turning routine coastal landfalls into deadly gambles."
+        },
+        {
+          "label": "B",
+          "text": "The human and economic toll of navigational blindness reached crisis proportions in October 1707, when Admiral Sir Cloudesley Shovell's British naval fleet miscalculated its eastward progress through thick Atlantic fog and slammed onto the jagged western rocks of the Isles of Scilly. Four warships sank within minutes and nearly two thousand sailors drowned within sight of British territory. Seven years later, spurred by outraged merchants and maritime insurers, the British Parliament enacted the Longitude Act of 1714, establishing a staggering prize of twenty thousand pounds for any method capable of pinpointing a ship's longitude to within half a degree after a six-week voyage to the West Indies. Smaller graduated rewards were also promised for methods achieving accuracy within two-thirds or one full degree, drawing hundreds of eccentric proposals ranging from floating signal ships to wounded-dog sympathy powders."
+        },
+        {
+          "label": "C",
+          "text": "Eminent astronomers sitting on the newly formed Board of Longitude—including Sir Isaac Newton and later Astronomer Royal Nevil Maskelyne—strongly favored celestial solutions over mechanical timepieces. Their preferred 'lunar distance' method tracked the shifting angular gap between the Moon and bright background stars against printed almanac tables computed for Greenwich. Although mathematically sound in clear weather, lunar observations required delicate nighttime measurements from a pitching wooden deck followed by nearly four hours of error-prone spherical trigonometry—hardly practical during stormy approaches to rocky coasts. Moreover, skeptics doubted any metal clockwork could survive violent rolling seas, corrosive salt humidity, and tropical temperature swings that expanded brass gears and congealed lubricating oil. To university-trained mathematicians, entrusting imperial fleets to fragile springs rather than eternal celestial mechanics struck many commissioners as implausible."
+        },
+        {
+          "label": "D",
+          "text": "The decisive mechanical breakthrough came not from an academic astronomer but from John Harrison, a self-taught Yorkshire carpenter who had already built remarkably accurate pendulum tower clocks out of lignum vitae, a dense tropical hardwood that naturally exuded its own oily resin and required no external lubrication. Between 1730 and 1759, Harrison spent nearly three decades constructing three massive brass marine clocks—H1, H2, and H3—incorporating bimetallic temperature strips and caged roller bearings to eliminate friction. Yet Harrison eventually realized that large oscillating balances remained vulnerable to centrifugal distortion when ships yawed sharply, prompting a radical miniaturization gamble. His relentless focus on frictionless motion and thermal compensation laid conceptual groundwork that precision mechanical engineers still apply inside modern aerospace gyroscopes."
+        },
+        {
+          "label": "E",
+          "text": "Harrison's fourth sea watch, H4, resembled an oversized silver pocket watch measuring just thirteen centimeters across and driven by a rapidly ticking diamond-pallet balance wheel that resisted shipboard jolts. During its official 1761 sea trial aboard HMS Deptford bound for Jamaica, H4 lost merely five seconds after eighty-one days at sea—corresponding to a navigational error of barely one nautical mile, far surpassing Parliament's thirty-mile threshold. Despite this triumph, Maskelyne and members of the Board withheld the full prize for over a decade, demanding exhaustive replication drawings and commissioning clockmaker Larcum Kendall to build an exact copy (K1), which Captain James Cook later praised as his 'never failing guide' throughout his Pacific voyages. A second transatlantic trial to Barbados in 1764 repeated the feat with equally astonishing consistency."
+        },
+        {
+          "label": "F",
+          "text": "Ultimately, intervention by King George III secured Harrison overdue parliamentary compensation in 1773, three years before his death at eighty-three. While Harrison's hand-built H4 remained too intricate and costly for ordinary merchant fleets, subsequent British and French horologists—notably John Arnold and Thomas Earnshaw—simplified the detached spring detent escapement into a standardized marine chronometer that workshops could produce by the thousands. By the mid-nineteenth century, carrying two or three synchronized chronometers had transformed global maritime commerce, shrinking insurance premiums, preventing countless shipwrecks, and anchoring the universal time zones still governing modern navigation. Today, atomic clocks orbiting aboard GPS satellites still solve longitude through Harrison's exact mathematical insight: converting ultra-precise time differences into exact earthly coordinates."
+        }
+      ],
+      "questions": [
+        {
+          "number": 1,
+          "type": "TFNG",
+          "prompt": "A one-hour difference between local solar noon and Greenwich noon equals fifteen degrees of longitude.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["TRUE"],
+          "explanation": "Paragraph A states every single hour of time difference corresponds to fifteen degrees of longitude."
+        },
+        {
+          "number": 2,
+          "type": "TFNG",
+          "prompt": "The 1707 Isles of Scilly shipwreck occurred because Admiral Shovell lacked a working magnetic compass.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["FALSE"],
+          "explanation": "Paragraph B attributes the disaster to miscalculating eastward progress (longitude) through thick Atlantic fog."
+        },
+        {
+          "number": 3,
+          "type": "TFNG",
+          "prompt": "Astronomer Royal Nevil Maskelyne preferred celestial lunar distance calculations over mechanical clocks.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["TRUE"],
+          "explanation": "Paragraph C notes astronomers including Nevil Maskelyne strongly favored celestial solutions and the lunar distance method."
+        },
+        {
+          "number": 4,
+          "type": "TFNG",
+          "prompt": "John Harrison trained as an apprentice under French horologists in Paris before building H1.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["FALSE"],
+          "explanation": "Paragraph D describes Harrison as a self-taught Yorkshire carpenter rather than a Paris-trained apprentice."
+        },
+        {
+          "number": 5,
+          "type": "TFNG",
+          "prompt": "Captain James Cook's crew lost their copy of H4 during a Pacific typhoon.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["NOT GIVEN"],
+          "explanation": "Paragraph E mentions Captain Cook praising Kendall's copy K1 as his never-failing guide, with no mention of losing it in a typhoon."
+        },
+        {
+          "number": 6,
+          "type": "FILL_BLANK",
+          "prompt": "Before marine clocks existed, sailors estimated ship position through error-prone dead ______. (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["reckoning"],
+          "explanation": "Paragraph A states captains relied on error-prone dead reckoning."
+        },
+        {
+          "number": 7,
+          "type": "FILL_BLANK",
+          "prompt": "Parliament's 1714 Longitude Act offered a top prize of ______ thousand pounds for an accurate method. (WRITE A NUMBER OR WORD)",
+          "options": [],
+          "accepted_answers": ["20", "twenty"],
+          "explanation": "Paragraph B states the Longitude Act established a prize of twenty thousand pounds."
+        },
+        {
+          "number": 8,
+          "type": "FILL_BLANK",
+          "prompt": "Harrison built early lubrication-free tower clocks using dense tropical wood called lignum ______. (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["vitae"],
+          "explanation": "Paragraph D identifies the self-lubricating tropical hardwood as lignum vitae."
+        },
+        {
+          "number": 9,
+          "type": "FILL_BLANK",
+          "prompt": "During its eighty-one-day voyage to Jamaica, Harrison's H4 watch lost only ______ seconds. (WRITE A NUMBER OR WORD)",
+          "options": [],
+          "accepted_answers": ["5", "five"],
+          "explanation": "Paragraph E states H4 lost merely five seconds after eighty-one days at sea."
+        },
+        {
+          "number": 10,
+          "type": "FILL_BLANK",
+          "prompt": "Horologists John Arnold and Thomas Earnshaw simplified the spring detent ______ for mass production. (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["escapement"],
+          "explanation": "Paragraph F notes Arnold and Earnshaw simplified the detached spring detent escapement."
+        },
+        {
+          "number": 11,
+          "type": "MCQ",
+          "prompt": "Why was the lunar distance method impractical during coastal storms (Paragraph C)?",
+          "options": [
+            "A. Almanac tables were illegal outside Britain.",
+            "B. It required clear skies, delicate deck sightings, and nearly four hours of trigonometry.",
+            "C. Star positions shifted unpredictably every week.",
+            "D. Brass sextants could not measure angles at night."
+          ],
+          "accepted_answers": ["B", "B. It required clear skies, delicate deck sightings, and nearly four hours of trigonometry."],
+          "explanation": "Paragraph C explains lunar observations needed clear nighttime sightings and nearly four hours of spherical trigonometry."
+        },
+        {
+          "number": 12,
+          "type": "MCQ",
+          "prompt": "What prompted Harrison to abandon large marine clocks like H3 in favor of a compact pocket-watch design (Paragraph D)?",
+          "options": [
+            "A. Parliament mandated watches under fifteen centimeters wide.",
+            "B. Large oscillating balances suffered centrifugal distortion when ships yawed sharply.",
+            "C. Brass became unavailable during European wars.",
+            "D. Wooden gears rotted inside damp cabins."
+          ],
+          "accepted_answers": ["B", "B. Large oscillating balances suffered centrifugal distortion when ships yawed sharply."],
+          "explanation": "Paragraph D notes large oscillating balances remained vulnerable to centrifugal distortion during sharp ship yawing."
+        },
+        {
+          "number": 13,
+          "type": "MCQ",
+          "prompt": "Who intervened in 1773 to help secure overdue parliamentary compensation for John Harrison (Paragraph F)?",
+          "options": [
+            "A. Sir Isaac Newton",
+            "B. King George III",
+            "C. Nevil Maskelyne",
+            "D. Admiral Cloudesley Shovell"
+          ],
+          "accepted_answers": ["B", "B. King George III"],
+          "explanation": "Paragraph F states intervention by King George III secured Harrison overdue parliamentary compensation in 1773."
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "title": "Passage 2: Atmospheric Rivers — Skyborne Moisture Corridors Shaping Floods and Droughts (Q14–26)",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "High above Earth's mid-latitude oceans, invisible ribbons of concentrated water vapor stretch thousands of kilometers from tropical seas toward continental coastlines. Coined 'atmospheric rivers' by meteorologists Reginald Newell and Yong Zhu in the early 1990s, these narrow corridors typically measure only four hundred to six hundred kilometers wide yet transport more than ninety percent of all poleward water vapor outside the tropics. An intense atmospheric river carries a moisture flux equivalent to fifteen to twenty-five times the average liquid discharge of the Mississippi River, quietly dominating the hydrological balance of western North America, western Europe, Chile, and New Zealand. Satellite microwave radiometers orbiting several hundred kilometers overhead now allow forecasters to visualize these vapor plumes in real time against dry surrounding air masses."
+        },
+        {
+          "label": "B",
+          "text": "As long as an atmospheric river glides over open ocean, its moisture remains suspended largely as harmless vapor and mid-level cloud decks. The transformation occurs abruptly upon landfall when fast-moving low-level jet winds collide with coastal mountain chains such as California's Sierra Nevada or Norway's western fjords. Forced violently upward along steep slopes—a mechanism meteorologists call orographic lift—the warm vapor expands, cools rapidly, and condenses into torrential rain at lower elevations and meter-deep snowpacks across alpine peaks. Within forty-eight hours, a single stalled plume can unleash half an entire region's normal annual precipitation. Conversely, valleys situated downwind of the mountain crest often remain eerily dry inside the rain shadow once the ascending air wrings out its moisture load."
+        },
+        {
+          "label": "C",
+          "text": "Because atmospheric rivers occupy a narrow knife-edge between lifeline and catastrophe, water managers view them with deep ambivalence. Across California, roughly thirty to fifty percent of annual freshwater supply arrives via just a handful of moderate winter storms—often nicknamed the 'Pineapple Express' when moisture plumes originate near Hawaii. In dry years, the absence of three or four storms can plunge reservoirs into multi-year drought. Conversely, consecutive extreme atmospheric rivers falling onto saturated soil or warm snowpack trigger catastrophic levee breaches, debris flows, and billion-dollar urban flooding, as witnessed across western Europe and British Columbia during the early 2020s. Paleoclimate sediment cores from California lakes even reveal a prehistoric 1862 megaflood that transformed the Central Valley into an inland sea."
+        },
+        {
+          "label": "D",
+          "text": "To communicate this spectrum of risk more clearly to emergency planners and the public, oceanographer Marty Ralph and colleagues at Scripps Institution of Oceanography introduced a five-tier Atmospheric River Scale in 2019 modeled conceptually on hurricane categories. Category 1 and Category 2 events are classified as primarily beneficial, replenishing mountain snowpack and agricultural aquifers with minimal damage. Category 3 storms deliver an equal mix of water supply benefits and localized flood hazards, whereas Category 4 and Category 5 events—defined by both extreme vapor transport intensity and prolonged duration exceeding forty-eight hours—signal predominantly hazardous flooding requiring preemptive evacuations. By explicitly separating welcome winter replenishment from rare destructive deluges, the scale curbs public warning fatigue across storm-prone coastlines."
+        },
+        {
+          "label": "E",
+          "text": "Forecasting exactly where a narrow five-hundred-kilometer vapor corridor will make landfall five days ahead remains challenging because sparse weather buoys leave vast data gaps across the North Pacific and North Atlantic. To close this blind spot, research agencies now fly reconnaissance aircraft directly above developing storms, dropping GPS-equipped sensors known as dropsondes that radio back vertical profiles of temperature, wind speed, and humidity every half-second as they parachute to the sea. Assimilating dropsonde measurements into numerical weather models has reduced three-day landfall position errors by nearly fifteen percent, enabling reservoir operators to execute Forecast-Informed Reservoir Operations—releasing water safely ahead of extreme Category 5 deluges while retaining precious supply during mild storms. At California's Lake Mendocino alone, adopting this adaptive strategy boosted dry-season water storage by nearly twenty percent."
+        },
+        {
+          "label": "F",
+          "text": "Climate physics adds urgency to these forecasting upgrades. Under the Clausius-Clapeyron relation, every one-degree-Celsius rise in atmospheric temperature enables air to hold roughly seven percent more water vapor. High-resolution climate simulations project that while the total number of winter storms may shift only modestly by 2100, individual atmospheric rivers will grow wider, warmer, and dramatically wetter—increasing the share of precipitation falling as rain rather than mountain snow. Adapting regional water grids will therefore require both sharper aerial forecasting and restored floodplain aquifers capable of capturing brief, intense deluges safely underground. Hydrologists refer to this groundwater-banking strategy as managed aquifer recharge, turning destructive winter runoff into a strategic summer drought buffer."
+        }
+      ],
+      "questions": [
+        {
+          "number": 14,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the most suitable heading for Paragraph A of 'Atmospheric Rivers'.",
+          "options": [
+            "i. How mountain barriers convert vapor ribbons into extreme rainfall",
+            "ii. Aerial sensor missions improving reservoir flood decisions",
+            "iii. Scale and global water-transport volume of atmospheric rivers",
+            "iv. Why warmer air amplifies future storm wetness and rain ratios"
+          ],
+          "accepted_answers": ["iii", "iii. Scale and global water-transport volume of atmospheric rivers"],
+          "explanation": "Paragraph A defines atmospheric rivers, their dimensions, and their massive water vapor transport volume."
+        },
+        {
+          "number": 15,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the most suitable heading for Paragraph B of 'Atmospheric Rivers'.",
+          "options": [
+            "i. How mountain barriers convert vapor ribbons into extreme rainfall",
+            "ii. Aerial sensor missions improving reservoir flood decisions",
+            "iii. Scale and global water-transport volume of atmospheric rivers",
+            "iv. Why warmer air amplifies future storm wetness and rain ratios"
+          ],
+          "accepted_answers": ["i", "i. How mountain barriers convert vapor ribbons into extreme rainfall"],
+          "explanation": "Paragraph B explains how coastal mountains force orographic lift, turning suspended vapor into intense rain and snow."
+        },
+        {
+          "number": 16,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the most suitable heading for Paragraph E of 'Atmospheric Rivers'.",
+          "options": [
+            "i. How mountain barriers convert vapor ribbons into extreme rainfall",
+            "ii. Aerial sensor missions improving reservoir flood decisions",
+            "iii. Scale and global water-transport volume of atmospheric rivers",
+            "iv. Why warmer air amplifies future storm wetness and rain ratios"
+          ],
+          "accepted_answers": ["ii", "ii. Aerial sensor missions improving reservoir flood decisions"],
+          "explanation": "Paragraph E details reconnaissance aircraft dropping dropsondes to shrink forecast errors and guide reservoir operations."
+        },
+        {
+          "number": 17,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the most suitable heading for Paragraph F of 'Atmospheric Rivers'.",
+          "options": [
+            "i. How mountain barriers convert vapor ribbons into extreme rainfall",
+            "ii. Aerial sensor missions improving reservoir flood decisions",
+            "iii. Scale and global water-transport volume of atmospheric rivers",
+            "iv. Why warmer air amplifies future storm wetness and rain ratios"
+          ],
+          "accepted_answers": ["iv", "iv. Why warmer air amplifies future storm wetness and rain ratios"],
+          "explanation": "Paragraph F explains the Clausius-Clapeyron vapor increase and shift from mountain snow toward heavier rain."
+        },
+        {
+          "number": 18,
+          "type": "FILL_BLANK",
+          "prompt": "The forced upward push of warm maritime vapor along coastal mountain slopes is termed ______ lift. (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["orographic"],
+          "explanation": "Paragraph B identifies this mountain-driven upward cooling mechanism as orographic lift."
+        },
+        {
+          "number": 19,
+          "type": "FILL_BLANK",
+          "prompt": "Atmospheric rivers originating near Hawaii that deliver winter moisture to California are nicknamed the ______ Express. (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["Pineapple"],
+          "explanation": "Paragraph C notes plumes originating near Hawaii are nicknamed the 'Pineapple Express'."
+        },
+        {
+          "number": 20,
+          "type": "FILL_BLANK",
+          "prompt": "Oceanographer Marty Ralph introduced a ______-tier Atmospheric River Scale in 2019. (WRITE A NUMBER OR WORD)",
+          "options": [],
+          "accepted_answers": ["5", "five"],
+          "explanation": "Paragraph D states Marty Ralph and colleagues introduced a five-tier Atmospheric River Scale in 2019."
+        },
+        {
+          "number": 21,
+          "type": "FILL_BLANK",
+          "prompt": "Parachuting GPS weather sensors released from reconnaissance planes into storms are called ______. (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["dropsondes"],
+          "explanation": "Paragraph E describes GPS-equipped sensors known as dropsondes."
+        },
+        {
+          "number": 22,
+          "type": "FILL_BLANK",
+          "prompt": "Under the Clausius-Clapeyron relation, air holds roughly ______ percent more water vapor per degree Celsius of warming. (WRITE A NUMBER OR WORD)",
+          "options": [],
+          "accepted_answers": ["7", "seven"],
+          "explanation": "Paragraph F states every one-degree-Celsius rise enables air to hold roughly seven percent more water vapor."
+        },
+        {
+          "number": 23,
+          "type": "TFNG",
+          "prompt": "Atmospheric rivers account for more than ninety percent of poleward water vapor transport outside the tropics.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["TRUE"],
+          "explanation": "Paragraph A confirms these corridors transport more than ninety percent of all poleward water vapor outside the tropics."
+        },
+        {
+          "number": 24,
+          "type": "TFNG",
+          "prompt": "On Marty Ralph's scale, Category 1 and Category 2 atmospheric rivers are considered primarily hazardous.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["FALSE"],
+          "explanation": "Paragraph D classifies Category 1 and Category 2 events as primarily beneficial."
+        },
+        {
+          "number": 25,
+          "type": "TFNG",
+          "prompt": "Dropsonde data has completely eliminated landfall forecast errors across the North Atlantic.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["FALSE"],
+          "explanation": "Paragraph E reports dropsonde data reduced three-day landfall position errors by nearly fifteen percent, not completely."
+        },
+        {
+          "number": 26,
+          "type": "MCQ",
+          "prompt": "How do Forecast-Informed Reservoir Operations benefit water managers (Paragraph E)?",
+          "options": [
+            "A. They drain every dam permanently before winter begins.",
+            "B. They release water safely ahead of extreme storms while retaining supply during milder events.",
+            "C. They divert atmospheric rivers away from coastal mountains.",
+            "D. They replace ocean buoys with underwater submarines."
+          ],
+          "accepted_answers": ["B", "B. They release water safely ahead of extreme storms while retaining supply during milder events."],
+          "explanation": "Paragraph E explains operators release water safely ahead of extreme Category 5 deluges while retaining supply during mild storms."
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "title": "Passage 3: Bilingual Executive Control — Debating Cognitive Advantages Across the Lifespan (Q27–40)",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "During the first half of the twentieth century, educational psychologists widely discouraged immigrant families from raising children with two languages, warning that maintaining dual vocabularies caused 'mental confusion' and delayed school attainment. Those early verdicts rested on deeply flawed comparisons that tested working-class bilingual children in their weaker school language against affluent monolingual peers without controlling for socioeconomic status or parental education. Beginning with Elizabeth Peal and Wallace Lambert's carefully matched 1962 Montreal study of French-English schoolchildren, the scientific consensus pivoted sharply, revealing that balanced bilinguals outperformed monolinguals on several measures of verbal flexibility and abstract reasoning. Their landmark methodology demonstrated that earlier deficit theories had mistaken social inequality and unfamiliar test administration for inherent linguistic handicap."
+        },
+        {
+          "label": "B",
+          "text": "Over the subsequent four decades, cognitive neuroscientists led by Ellen Bialystok proposed an influential mechanistic explanation known as the 'bilingual executive-control advantage.' Neuroimaging studies using functional MRI demonstrated that both languages inside a bilingual brain remain continuously active even when the speaker communicates solely in one language. Selecting the intended word while suppressing the competing translation equivalent recruits frontoparietal brain networks responsible for inhibitory control, task switching, and selective attention. Proponents hypothesized that exercising this neural selection circuit thousands of times daily fortifies general-purpose executive functioning beyond language itself. In particular, researchers looked toward the anterior cingulate cortex and dorsolateral prefrontal cortex as anatomical hubs adapting structurally to lifelong dual-language management."
+        },
+        {
+          "label": "C",
+          "text": "Early laboratory experiments appeared to bolster this domain-general transfer hypothesis. In behavioral tasks such as the Flanker test—where participants must indicate the direction of a central arrow while ignoring distracting flanking arrows—or the Simon task measuring spatial conflict resolution, several small-sample studies reported faster reaction times among lifelong bilinguals than among monolinguals. Even more strikingly, retrospective hospital chart reviews in Toronto and Hyderabad suggested that lifelong bilingual patients developed clinical symptoms of dementia an average of four to five years later than monolingual patients, despite showing comparable levels of physical brain pathology on CT scans. Media outlets enthusiastically condensed these nuanced clinical findings into headlines claiming that a second language functioned like a guaranteed cognitive shield."
+        },
+        {
+          "label": "D",
+          "text": "Since 2014, however, the bilingual advantage thesis has encountered rigorous methodological pushback from replication researchers including Kenneth Paap, Angela de Bruin, and Minna Lehtonen. Large-scale meta-analyses pooling over one hundred and fifty empirical studies uncovered pronounced publication bias: small studies reporting positive bilingual advantages were accepted by academic journals at nearly double the rate of equally sound studies finding null results. Once researchers corrected statistically for publication bias and tested larger samples exceeding several hundred healthy young adults, average performance gaps on standard Flanker and Simon tasks shrank virtually to zero. Critics further noted that young university students already operate near peak cognitive speed, making subtle reaction-time gains statistically elusive under standard button-press paradigms."
+        },
+        {
+          "label": "E",
+          "text": "Rather than declaring the debate settled as an all-or-nothing verdict, contemporary psycholinguists argue that treating 'bilingualism' as a crude binary checkbox obscured crucial experiential differences. According to David Green and Jubin Abutalebi's Adaptive Control Hypothesis, a speaker who separates two languages strictly by setting—using Mandarin exclusively at home and English strictly at work—trains very different attentional circuits than a dense code-switcher who blends both languages fluidly within single conversations in Singapore or Miami. Measuring bilingualism along a continuous spectrum of daily language entropy, age of acquisition, and switching frequency predicts neural white-matter integrity far better than crude group averages. Longitudinal infant brain-imaging cohorts are now tracking how early interactional environments sculpt neural efficiency across decades."
+        },
+        {
+          "label": "F",
+          "text": "Even prominent skeptics of universal young-adult reaction-time advantages acknowledge two enduring insights from fifty years of research. First, speaking two languages carries zero cognitive penalty for child development; apparent early vocabulary gaps vanish immediately once conceptual vocabulary across both languages is counted jointly. Second, lifelong dual-language engagement remains a plausible contributor to cognitive reserve in older adulthood—alongside formal education, cardiovascular fitness, and social engagement—reminding policymakers that linguistic diversity merits robust educational support for its cultural, communicative, and social richness without needing exaggerated laboratory promises. Framing bilingualism around human connection, heritage continuity, and cross-cultural empathy ultimately provides a far sturdier foundation for public schools than contested millisecond reaction differences."
+        }
+      ],
+      "questions": [
+        {
+          "number": 27,
+          "type": "YNNG",
+          "prompt": "Early twentieth-century studies warning of bilingual 'mental confusion' failed to control adequately for socioeconomic differences.",
+          "options": ["YES", "NO", "NOT GIVEN"],
+          "accepted_answers": ["YES"],
+          "explanation": "Paragraph A states early verdicts rested on flawed comparisons without controlling for socioeconomic status or parental education."
+        },
+        {
+          "number": 28,
+          "type": "YNNG",
+          "prompt": "Functional MRI scans show that a bilingual speaker completely switches off their unused language during conversation.",
+          "options": ["YES", "NO", "NOT GIVEN"],
+          "accepted_answers": ["NO"],
+          "explanation": "Paragraph B states neuroimaging shows both languages remain continuously active even when communicating solely in one language."
+        },
+        {
+          "number": 29,
+          "type": "YNNG",
+          "prompt": "Large meta-analyses published after 2014 confirmed substantial Flanker-task speed advantages among healthy young bilingual adults.",
+          "options": ["YES", "NO", "NOT GIVEN"],
+          "accepted_answers": ["NO"],
+          "explanation": "Paragraph D notes that after correcting for publication bias in larger young-adult samples, average gaps on Flanker and Simon tasks shrank virtually to zero."
+        },
+        {
+          "number": 30,
+          "type": "YNNG",
+          "prompt": "The Adaptive Control Hypothesis argues that different patterns of daily language switching train different attentional networks.",
+          "options": ["YES", "NO", "NOT GIVEN"],
+          "accepted_answers": ["YES"],
+          "explanation": "Paragraph E explains single-context speakers train very different attentional circuits than dense code-switchers."
+        },
+        {
+          "number": 31,
+          "type": "YNNG",
+          "prompt": "Trilingual children display significantly greater white-matter integrity than bilingual children by age ten.",
+          "options": ["YES", "NO", "NOT GIVEN"],
+          "accepted_answers": ["NOT GIVEN"],
+          "explanation": "Paragraph E mentions continuous bilingual measures predicting white-matter integrity, without comparing trilingual children."
+        },
+        {
+          "number": 32,
+          "type": "FILL_BLANK",
+          "prompt": "Elizabeth Peal and Wallace Lambert's influential 1962 study compared French-English schoolchildren in ______. (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["Montreal"],
+          "explanation": "Paragraph A cites Elizabeth Peal and Wallace Lambert's carefully matched 1962 Montreal study."
+        },
+        {
+          "number": 33,
+          "type": "FILL_BLANK",
+          "prompt": "Hospital chart reviews in Toronto and ______ linked lifelong bilingualism to a four-to-five-year delay in clinical dementia symptoms. (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["Hyderabad"],
+          "explanation": "Paragraph C cites retrospective hospital chart reviews in Toronto and Hyderabad."
+        },
+        {
+          "number": 34,
+          "type": "FILL_BLANK",
+          "prompt": "Meta-analyses pooling over one hundred and fifty studies uncovered strong ______ bias favoring positive bilingual results. (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["publication"],
+          "explanation": "Paragraph D states large-scale meta-analyses uncovered pronounced publication bias."
+        },
+        {
+          "number": 35,
+          "type": "FILL_BLANK",
+          "prompt": "Measuring bilingual experience via daily language ______, acquisition age, and switching frequency outperforms binary labels. (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["entropy"],
+          "explanation": "Paragraph E highlights measuring daily language entropy, age of acquisition, and switching frequency."
+        },
+        {
+          "number": 36,
+          "type": "FILL_BLANK",
+          "prompt": "Lifelong dual-language use may contribute to cognitive ______ in older adulthood alongside education and exercise. (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["reserve"],
+          "explanation": "Paragraph F notes lifelong dual-language engagement remains a plausible contributor to cognitive reserve."
+        },
+        {
+          "number": 37,
+          "type": "MCQ",
+          "prompt": "What does the Flanker task require participants to do in laboratory experiments (Paragraph C)?",
+          "options": [
+            "A. Translate spoken sentences under time pressure",
+            "B. Identify the direction of a central arrow while ignoring distracting surrounding arrows",
+            "C. Memorize lists of unrelated foreign vocabulary",
+            "D. Switch languages whenever a screen changes color"
+          ],
+          "accepted_answers": ["B", "B. Identify the direction of a central arrow while ignoring distracting surrounding arrows"],
+          "explanation": "Paragraph C explains participants indicate the direction of a central arrow while ignoring distracting flanking arrows."
+        },
+        {
+          "number": 38,
+          "type": "MCQ",
+          "prompt": "According to Paragraph D, how did journal editorial patterns distort early perceptions of the bilingual advantage?",
+          "options": [
+            "A. Journals rejected all studies conducted outside North America.",
+            "B. Small studies reporting positive effects were published nearly twice as often as sound null-result studies.",
+            "C. Reviewers banned neuroimaging evidence from psychology journals.",
+            "D. Researchers refused to test monolingual control groups."
+          ],
+          "accepted_answers": ["B", "B. Small studies reporting positive effects were published nearly twice as often as sound null-result studies."],
+          "explanation": "Paragraph D notes positive small studies were accepted at nearly double the rate of equally sound null studies."
+        },
+        {
+          "number": 39,
+          "type": "MCQ",
+          "prompt": "Why do apparent early vocabulary deficits in bilingual toddlers disappear under fair assessment (Paragraph F)?",
+          "options": [
+            "A. Bilingual toddlers stop speaking their home language by age four.",
+            "B. Counting conceptual vocabulary jointly across both languages eliminates the apparent gap.",
+            "C. Monolingual children catch up only after secondary school.",
+            "D. Standardized tests award extra points for accent clarity."
+          ],
+          "accepted_answers": ["B", "B. Counting conceptual vocabulary jointly across both languages eliminates the apparent gap."],
+          "explanation": "Paragraph F states apparent early vocabulary gaps vanish immediately once conceptual vocabulary across both languages is counted jointly."
+        },
+        {
+          "number": 40,
+          "type": "MCQ",
+          "prompt": "What overarching takeaway does the author offer policymakers in Paragraph F?",
+          "options": [
+            "A. Schools should fund bilingual programs only if reaction-time tests improve.",
+            "B. Bilingual education merits strong support for its cultural and communicative richness without needing exaggerated cognitive claims.",
+            "C. Immigrant families should delay teaching heritage languages until adulthood.",
+            "D. Only dense code-switching yields any measurable social value."
+          ],
+          "accepted_answers": ["B", "B. Bilingual education merits strong support for its cultural and communicative richness without needing exaggerated cognitive claims."],
+          "explanation": "Paragraph F argues linguistic diversity merits robust support for its cultural, communicative, and social richness without exaggerated laboratory promises."
+        }
+      ]
+    }
+  ]
+}

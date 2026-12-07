@@ -1,0 +1,34 @@
+{
+  "mock_number": 35,
+  "slug": "smart-urban-mobility-microtransit",
+  "title": "Smart Urban Mobility & Car-Free Districts",
+  "category": "Cities & Transport",
+  "difficulty": "Band 6.5 - 8.5",
+  "part1_questions_json": [
+    "Have you ever ridden an electric scooter, shared bicycle, or metro train in a city?",
+    "Are pedestrian walkways safe and pleasant in your neighborhood?",
+    "Do you use live map apps to check traffic or transit arrival times before leaving?",
+    "What kind of street noise bothers you most when you are outdoors?"
+  ],
+  "part2_cue_card_json": {
+    "prompt": "Describe a car-free street, cycling lane, or efficient transit system you have experienced or read about.",
+    "bullets": [
+      "Where it is located and how it is designed",
+      "Who uses it during different times of the day",
+      "How it affects noise, safety, and local shops",
+      "Explain whether a similar project would work in your own hometown"
+    ],
+    "rounding_off_questions": [
+      "Would you cycle more often if protected bike lanes connected your home to work or school?",
+      "Do local shop owners in your area generally support pedestrian-only streets?"
+    ],
+    "prep_seconds": 60,
+    "speak_seconds": 120
+  },
+  "part3_questions_json": [
+    "Why do proposals to remove curbside car parking for bike lanes often spark fierce local debates?",
+    "How can city planners design shared micro-mobility schemes so e-scooters do not obstruct sidewalks?",
+    "Does subsidizing electric private cars solve urban congestion, or must cities shrink total car volume?",
+    "How might integrated single-ticket transit apps change commuting behavior across sprawling metropolitan regions?"
+  ]
+}

@@ -1,0 +1,486 @@
+{
+  "mock_number": 2,
+  "exam_standard": "2026 CD-IELTS",
+  "slug": "academic-full-mock-02",
+  "title": "Reading Mock 02 — The Amber Road, Mycorrhizal Networks & The Paradox of Choice",
+  "exam_track": "Academic",
+  "duration_minutes": 60,
+  "passages_json": [
+    {
+      "id": "p1",
+      "title": "Passage 1: The Amber Road — Prehistoric Baltic-to-Mediterranean Trade Networks (Q1–13)",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Long before Roman paved highways linked northern Europe with the Mediterranean basin, a braided network of river corridors, alpine passes, and coastal anchorages carried fossilized tree resin southward from the Baltic Sea. Formed more than forty million years ago from ancient conifers along what is now the Samland Peninsula, Baltic amber—technically termed succinite because of its high succinic acid concentration—was prized by Bronze Age elites from Mycenae to Egypt. Its warm translucence, astonishing lightness in seawater, and peculiar electrostatic ability to attract lint when rubbed against wool convinced early societies that the substance possessed protective medicinal powers. Classical Greek writers even named it elektron, associating its golden glow with solar warmth and burial rites intended to safeguard noble travelers across the afterlife."
+        },
+        {
+          "label": "B",
+          "text": "Archaeologists once envisioned the Amber Road as a single grand overland caravan highway controlled by imperial merchants. Modern provenance analysis using infrared spectroscopy has overturned that tidy picture. By matching the distinct chemical signature of succinic acid inside excavated beads, researchers have confirmed that Baltic amber moved through dozens of decentralized regional exchanges rather than direct long-distance expeditions. Coastal gatherers traded raw nodules collected after autumn storms to inland agrarian settlements along the Vistula and Elbe rivers, where local artisans shaped pendants before passing surplus stock further south across the Moravian Gate. Each intermediary community extracted a modest margin in copper ingots, salt cakes, or woven woolens, turning long-distance prestige trade into a chain of interlocking neighborhood economies."
+        },
+        {
+          "label": "C",
+          "text": "The scale of this prehistoric commerce was far from trivial. At the fortified Bronze Age settlement of Bernstorf in southern Bavaria, excavations uncovered an amber seal inscribed with Linear B characters alongside gold foil originating from the Aegean world. Even earlier, roughly around 1600 BCE, shaft graves at Mycenae contained necklaces composed of hundreds of graded Baltic amber beads perforated with remarkable precision. Chemical assays confirm that over eighty percent of the amber buried in early Greek royal tombs originated on Baltic beaches more than two thousand kilometers away, demonstrating sustained continental integration millennia before coinage existed. Similar spacer-plate necklaces unearthed in Wessex barrows in southern Britain reveal that northern resin circulated simultaneously along western maritime channels and central European valleys. Because raw Baltic lumps lose weight minimally during transport and never spoil in damp river barges, they functioned almost like a portable prehistoric store of value across linguistic borders."
+        },
+        {
+          "label": "D",
+          "text": "When the Roman Empire stabilized the Danube frontier during the first century CE, trade volumes surged dramatically and shifted from informal gift exchange to regulated commercial supply. The Roman naturalist Pliny the Elder remarked with irritation that a tiny carved amber figurine fetched a higher price in Rome than a healthy adult laborer. Under Emperor Nero, an equestrian envoy traveled directly from Carnuntum on the Danube to the Baltic coast and returned with more than five metric tons of raw resin—enough to decorate the nets, weapons, and gladiatorial stretchers of an entire imperial amphitheater festival. Border customs posts along the frontier began recording bulk resin shipments alongside iron ore and furs, embedding northern tribes deeper into Roman monetary markets."
+        },
+        {
+          "label": "E",
+          "text": "The Adriatic port of Aquileia emerged as the premier manufacturing hub of this classical trade. Excavated workshops reveal specialized lathes, iron chisels, and stockpiles of raw lumps sorted by color, from pale cloudy honey to deep translucent cherry. Skilled carvers fashioned cosmetic boxes, perfume flasks, spindle whorls, and miniature sculptures of actors and fruit. Because amber softens gently when warmed in oil, craftspeople could also repair cracks or clarify opaque pieces by boiling them slowly in rapeseed or pine oil, a technique rediscovered by modern conservation scientists. Finished luxury items were packed in wool-lined cedar crates and shipped across the Adriatic to patrician villas in Campania, Syria, and Roman North Africa."
+        },
+        {
+          "label": "F",
+          "text": "By the fifth century CE, political fragmentation along the Danube border and the collapse of urban luxury demand in Italy severed Aquileia's direct workshops, yet Baltic amber never vanished from Eurasian trade. Medieval merchants of the Hanseatic League later monopolized northern coastal harvesting, restricting collection rights under severe legal penalties while exporting rosary beads as far east as Persia. Today, the ancient river routes still guide archaeologists tracing how non-essential prestige goods—rather than staple grain or timber—first stitched together disparate European cultures into an interconnected economic sphere. Even contemporary rail freight corridors linking Gdansk with northern Italy trace remarkably similar alpine valleys to the footpaths worn by prehistoric resin carriers."
+        }
+      ],
+      "questions": [
+        {
+          "number": 1,
+          "type": "TFNG",
+          "prompt": "Baltic amber is scientifically referred to as succinite due to its elevated levels of succinic acid.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["TRUE"],
+          "explanation": "Paragraph A states Baltic amber is technically termed succinite because of its high succinic acid concentration."
+        },
+        {
+          "number": 2,
+          "type": "TFNG",
+          "prompt": "Infrared spectroscopy confirmed that single imperial caravans transported amber directly from the Baltic to Greece.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["FALSE"],
+          "explanation": "Paragraph B explains infrared spectroscopy overturned the single-caravan view, proving amber moved through dozens of decentralized regional exchanges."
+        },
+        {
+          "number": 3,
+          "type": "TFNG",
+          "prompt": "Over eighty percent of the amber discovered in early Greek royal tombs came from Baltic shores.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["TRUE"],
+          "explanation": "Paragraph C reports chemical assays confirm over eighty percent of amber in early Greek royal tombs originated on Baltic beaches."
+        },
+        {
+          "number": 4,
+          "type": "TFNG",
+          "prompt": "Pliny the Elder personally oversaw the emperor's amber workshops in Aquileia.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["NOT GIVEN"],
+          "explanation": "Paragraph D quotes Pliny the Elder's complaint about amber prices, and Paragraph E covers Aquileia, but no supervision by Pliny is mentioned."
+        },
+        {
+          "number": 5,
+          "type": "TFNG",
+          "prompt": "Warming cloudy amber slowly in plant oils allowed Roman artisans to make it clearer.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["TRUE"],
+          "explanation": "Paragraph E notes craftspeople clarified opaque pieces by boiling them slowly in rapeseed or pine oil."
+        },
+        {
+          "number": 6,
+          "type": "FILL_BLANK",
+          "prompt": "Ancient conifers along the ______ Peninsula produced Baltic amber over forty million years ago. (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["Samland"],
+          "explanation": "Paragraph A identifies the Samland Peninsula as the source of ancient conifer resin."
+        },
+        {
+          "number": 7,
+          "type": "FILL_BLANK",
+          "prompt": "Coastal gatherers traded raw amber nodules inland along the Vistula and ______ rivers. (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["Elbe"],
+          "explanation": "Paragraph B cites settlements along the Vistula and Elbe rivers."
+        },
+        {
+          "number": 8,
+          "type": "FILL_BLANK",
+          "prompt": "An amber seal inscribed with Linear B script was excavated at the Bavarian settlement of ______. (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["Bernstorf"],
+          "explanation": "Paragraph C notes excavations at Bernstorf in southern Bavaria uncovered a Linear B amber seal."
+        },
+        {
+          "number": 9,
+          "type": "FILL_BLANK",
+          "prompt": "Under Emperor Nero, an envoy departed from the Danube town of ______ and returned with over five metric tons of amber. (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["Carnuntum"],
+          "explanation": "Paragraph D states the equestrian envoy traveled directly from Carnuntum on the Danube."
+        },
+        {
+          "number": 10,
+          "type": "FILL_BLANK",
+          "prompt": "The Adriatic port of ______ became the leading classical manufacturing center for carved amber goods. (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["Aquileia"],
+          "explanation": "Paragraph E states the Adriatic port of Aquileia emerged as the premier manufacturing hub."
+        },
+        {
+          "number": 11,
+          "type": "MCQ",
+          "prompt": "According to Paragraph A, which physical trait helped convince early societies that amber held protective powers?",
+          "options": [
+            "A. Its metallic sheen when struck by flint",
+            "B. Its electrostatic ability to attract lint after rubbing against wool",
+            "C. Its resistance to melting even inside bronze furnaces",
+            "D. Its bitter fragrance when dissolved in freshwater"
+          ],
+          "accepted_answers": ["B", "B. Its electrostatic ability to attract lint after rubbing against wool"],
+          "explanation": "Paragraph A mentions its peculiar electrostatic ability to attract lint when rubbed against wool."
+        },
+        {
+          "number": 12,
+          "type": "MCQ",
+          "prompt": "Which group later enforced strict legal monopolies over medieval Baltic amber harvesting (Paragraph F)?",
+          "options": [
+            "A. The Mycenaean palace guilds",
+            "B. The Hanseatic League",
+            "C. Roman imperial envoys",
+            "D. Bavarian fortified settlements"
+          ],
+          "accepted_answers": ["B", "B. The Hanseatic League"],
+          "explanation": "Paragraph F notes medieval merchants of the Hanseatic League monopolized northern coastal harvesting."
+        },
+        {
+          "number": 13,
+          "type": "MCQ",
+          "prompt": "What broader historical lesson do archaeologists draw from the Amber Road in Paragraph F?",
+          "options": [
+            "A. Staple grain exports drove Europe's earliest continental trade links.",
+            "B. Luxury prestige goods initially connected distant European societies economically.",
+            "C. Overland Roman highways eliminated all river-based commerce.",
+            "D. Amber lost all value outside Italy after the fifth century."
+          ],
+          "accepted_answers": ["B", "B. Luxury prestige goods initially connected distant European societies economically."],
+          "explanation": "Paragraph F highlights how non-essential prestige goods stitched together disparate European cultures."
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "title": "Passage 2: Mycorrhizal Networks — Fungal Symbiosis and Resource Exchange in Temperate Forests (Q14–26)",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Beneath every mature temperate woodland lies an unseen biological marketplace vastly denser than the tree canopy overhead. A single teaspoon of healthy forest topsoil can contain several kilometers of microscopic fungal filaments called hyphae. Rather than merely decaying fallen timber, specialized mycorrhizal fungi fuse intimately with the fine root tips of living trees, forming a partnership that evolved more than four hundred million years ago when ancestral plants first colonized barren continental rock lacking developed soils. Botanists distinguish two dominant architectural classes of this alliance: arbuscular fungi that penetrate directly inside root cells and ectomycorrhizal species that wrap a velvety protective sheath around the outer cortex of conifers, oaks, and beeches. Fossilized Devonian plant roots preserved in Scottish chert show nearly identical fungal coils, confirming that terrestrial forests emerged jointly with symbiotic fungi."
+        },
+        {
+          "label": "B",
+          "text": "The foundation of this alliance is straightforward biochemical trade. Trees harness sunlight through photosynthesis to manufacture energy-rich carbon sugars, yet their comparatively thick roots struggle to scavenge immobile mineral nutrients locked in tiny soil crevices. Fungal hyphae, being roughly one hundred times thinner than plant root hairs, penetrate microscopic mineral pores effortlessly, secreting organic acids that liberate bound phosphorus and nitrogen. In return for delivering these dissolved minerals and supplemental groundwater, the fungal partner receives between twenty and thirty percent of the host tree's photosynthetic carbon. Without this constant sugar subsidy, most ectomycorrhizal forest mushrooms could never assemble their seasonal fruiting bodies above the leaf litter. Remarkably, fungal strands also bind fine clay particles together with sticky glycoproteins, stabilizing hillside soils against heavy autumn erosion."
+        },
+        {
+          "label": "C",
+          "text": "Because a single fungal mycelium frequently colonizes the roots of multiple neighboring trees—even across distinct botanical species—ecologists refer to these overlapping conduits as common mycorrhizal networks. In landmark isotope-tracing experiments during the late 1990s, forest ecologist Suzanne Simard enclosed pairs of paper birch and Douglas fir saplings in sealed plastic bags injected with distinct carbon isotopes. Within days, mass spectrometry detected labeled carbon moving bidirectionally between the two species through shared fungal threads, with net flow shifting seasonally toward whichever tree stood temporarily shaded. Follow-up DNA genotyping of mature Pacific Northwest stands later mapped individual fungal colonies linking dozens of neighboring trunks across distances exceeding thirty meters. Parallel greenhouse work also suggested that chemical defense signals triggered by aphid attacks can travel rapidly through linked hyphae to warn adjacent hosts."
+        },
+        {
+          "label": "D",
+          "text": "Popular science journalism quickly embraced the metaphor of the 'Wood Wide Web,' portraying ancient hub trees as benevolent guardians consciously nurturing vulnerable seedlings. Over the past five years, however, a cohort of quantitative forest ecologists has urged sharp caution against anthropomorphic storytelling. Comprehensive meta-analyses published in 2023 revealed that peer-reviewed field studies documenting improved seedling survival due specifically to underground fungal carbon transfer remain surprisingly scarce, and in several trials shared fungal links actually intensified belowground resource competition rather than alleviating it. Reviewers also pointed out that many widely cited papers had measured tiny chemical traces without proving those molecules altered actual sapling growth rates in wild soils."
+        },
+        {
+          "label": "E",
+          "text": "Critics emphasize that fungal behavior follows evolutionary self-interest rather than maternal altruism. Laboratory microcosm trials using fluorescent quantum-dot phosphorus tags show that mycorrhizal fungi hoard scarce nutrients inside high-demand fungal zones and allocate larger mineral shipments to whichever host tree offers the richest carbon return—a pattern economists recognize as biological market dynamics. Under severe drought, fungi may even retain moisture for their own spore development instead of subsidizing stressed saplings, challenging simplistic claims of universal woodland cooperation. Viewing the mycelium as an independent organism negotiating with multiple plant suppliers resolves many empirical puzzles that sentimental metaphors inadvertently obscure."
+        },
+        {
+          "label": "F",
+          "text": "Despite heated debate over how much carbon moves from tree to tree, foresters across all camps agree on the urgent practical stakes for silviculture and climate restoration. Industrial clear-cutting followed by heavy mechanical plowing shatters mycorrhizal hyphae networks, leaving commercial monoculture seedlings vulnerable to fungal pathogens and heat stress. Leaving scattered retention trees intact and inoculating nursery saplings with native local soil microbes consistently accelerates forest regeneration, confirming that preserving belowground biodiversity is indispensable even without romanticizing how trees interact. In an era of intensifying woodland droughts and ambitious carbon-planting pledges, protecting intact living soils may prove just as consequential as counting newly planted saplings overhead. Long-term forestry plots in Scandinavia and Oregon confirm that mixed-species stands with undisturbed fungal communities recover canopy biomass markedly faster after windstorms than sterilized plantations."
+        }
+      ],
+      "questions": [
+        {
+          "number": 14,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the most suitable heading for Paragraph A of 'Mycorrhizal Networks'.",
+          "options": [
+            "i. Ancient origins and density of underground fungal filaments",
+            "ii. How industrial clear-cutting harms woodland recovery",
+            "iii. Media metaphors challenged by recent field reviews",
+            "iv. Isotope experiments proving carbon movement between species"
+          ],
+          "accepted_answers": ["i", "i. Ancient origins and density of underground fungal filaments"],
+          "explanation": "Paragraph A introduces the density of fungal hyphae in topsoil and their 400-million-year evolutionary partnership with plants."
+        },
+        {
+          "number": 15,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the most suitable heading for Paragraph C of 'Mycorrhizal Networks'.",
+          "options": [
+            "i. Ancient origins and density of underground fungal filaments",
+            "ii. How industrial clear-cutting harms woodland recovery",
+            "iii. Media metaphors challenged by recent field reviews",
+            "iv. Isotope experiments proving carbon movement between species"
+          ],
+          "accepted_answers": ["iv", "iv. Isotope experiments proving carbon movement between species"],
+          "explanation": "Paragraph C details Suzanne Simard's carbon-isotope experiments between paper birch and Douglas fir saplings."
+        },
+        {
+          "number": 16,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the most suitable heading for Paragraph D of 'Mycorrhizal Networks'.",
+          "options": [
+            "i. Ancient origins and density of underground fungal filaments",
+            "ii. How industrial clear-cutting harms woodland recovery",
+            "iii. Media metaphors challenged by recent field reviews",
+            "iv. Isotope experiments proving carbon movement between species"
+          ],
+          "accepted_answers": ["iii", "iii. Media metaphors challenged by recent field reviews"],
+          "explanation": "Paragraph D contrasts the popular 'Wood Wide Web' metaphor with 2023 meta-analyses urging caution."
+        },
+        {
+          "number": 17,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the most suitable heading for Paragraph F of 'Mycorrhizal Networks'.",
+          "options": [
+            "i. Ancient origins and density of underground fungal filaments",
+            "ii. How industrial clear-cutting harms woodland recovery",
+            "iii. Media metaphors challenged by recent field reviews",
+            "iv. Isotope experiments proving carbon movement between species"
+          ],
+          "accepted_answers": ["ii", "ii. How industrial clear-cutting harms woodland recovery"],
+          "explanation": "Paragraph F examines how clear-cutting shatters hyphae networks and how retention trees aid regeneration."
+        },
+        {
+          "number": 18,
+          "type": "FILL_BLANK",
+          "prompt": "Microscopic thread-like fungal filaments filling healthy forest soil are called ______. (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["hyphae"],
+          "explanation": "Paragraph A defines microscopic fungal filaments as hyphae."
+        },
+        {
+          "number": 19,
+          "type": "FILL_BLANK",
+          "prompt": "Fungal filaments secrete organic acids to release bound nitrogen and ______ from tiny soil pores. (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["phosphorus"],
+          "explanation": "Paragraph B states fungal hyphae secrete organic acids that liberate bound phosphorus and nitrogen."
+        },
+        {
+          "number": 20,
+          "type": "FILL_BLANK",
+          "prompt": "Host trees typically allocate between twenty and ______ percent of their photosynthetic carbon to mycorrhizal fungi. (WRITE A NUMBER OR WORD)",
+          "options": [],
+          "accepted_answers": ["30", "thirty"],
+          "explanation": "Paragraph B specifies between twenty and thirty percent of the host tree's photosynthetic carbon."
+        },
+        {
+          "number": 21,
+          "type": "FILL_BLANK",
+          "prompt": "Suzanne Simard tracked bidirectional carbon exchange between Douglas fir and paper ______ saplings. (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["birch"],
+          "explanation": "Paragraph C describes isotope trials on pairs of paper birch and Douglas fir saplings."
+        },
+        {
+          "number": 22,
+          "type": "FILL_BLANK",
+          "prompt": "Leaving scattered ______ trees standing during logging helps preserve belowground fungal networks. (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["retention"],
+          "explanation": "Paragraph F notes leaving scattered retention trees intact accelerates forest regeneration."
+        },
+        {
+          "number": 23,
+          "type": "TFNG",
+          "prompt": "Fungal hyphae are roughly one hundred times narrower than typical plant root hairs.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["TRUE"],
+          "explanation": "Paragraph B explicitly states fungal hyphae are roughly one hundred times thinner than plant root hairs."
+        },
+        {
+          "number": 24,
+          "type": "TFNG",
+          "prompt": "2023 meta-analyses proved that underground fungal transfers consistently boost seedling survival in every woodland.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["FALSE"],
+          "explanation": "Paragraph D states 2023 meta-analyses found field proof of improved survival remains scarce and links sometimes intensified competition."
+        },
+        {
+          "number": 25,
+          "type": "TFNG",
+          "prompt": "Tropical rainforests rely on entirely different fungal species than temperate woodlands.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["NOT GIVEN"],
+          "explanation": "Paragraph A and the rest of the passage discuss temperate woodlands and make no comparison with tropical rainforest species."
+        },
+        {
+          "number": 26,
+          "type": "MCQ",
+          "prompt": "What conclusion do fluorescent quantum-dot trials support in Paragraph E?",
+          "options": [
+            "A. Fungi sacrifice their own spore reproduction to keep weak saplings alive during droughts.",
+            "B. Fungi trade minerals strategically with host trees offering the highest carbon return.",
+            "C. Phosphorus cannot travel more than two centimeters through fungal filaments.",
+            "D. Trees sever fungal links whenever soil nitrogen rises."
+          ],
+          "accepted_answers": ["B", "B. Fungi trade minerals strategically with host trees offering the highest carbon return."],
+          "explanation": "Paragraph E explains fungi allocate larger mineral shipments to whichever host tree offers the richest carbon return."
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "title": "Passage 3: The Paradox of Choice and Decision Fatigue in Digital Markets (Q27–40)",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "For most of the twentieth century, neoclassical economic theory treated expanding consumer choice as an unalloyed social good. The logic appeared self-evident: adding extra variants of retirement funds, breakfast cereals, or streaming movies cannot leave a rational individual worse off, because anyone content with an earlier option can simply ignore the newcomers. Yet as e-commerce platforms and subscription libraries swelled from dozens of items into millions of algorithmically sorted listings, behavioral psychologists began observing an unsettling counter-pattern in which abundant options triggered hesitation, regret, and lower post-purchase satisfaction. Rather than liberating shoppers, frictionless digital abundance frequently converted routine errands into unexpectedly taxing analytical exercises. Economists had long modeled decision-making as costless, overlooking the finite mental energy human brains possess after a long workday."
+        },
+        {
+          "label": "B",
+          "text": "The most cited illustration remains a 2000 field study by Sheena Iyengar and Mark Lepper inside an upscale California grocery store. On alternate Saturdays, researchers set up tasting booths displaying either six or twenty-four varieties of gourmet jam. Although sixty percent of passing shoppers paused at the larger display compared with forty percent at the smaller booth, actual buying behavior inverted dramatically: thirty percent of tasters at the six-jam table purchased a jar, whereas only three percent bought from the twenty-four-jam assortment. Too many similar alternatives appeared to paralyze rather than empower shoppers. Subsequent classroom experiments by the same researchers found university students also wrote slightly higher-quality extra-credit essays when selecting from six assigned prompts rather than thirty. Even tasting chocolates produced parallel results: volunteers picking from six pralines rated their chosen sweet noticeably higher than peers choosing from thirty."
+        },
+        {
+          "label": "C",
+          "text": "Psychologist Barry Schwartz later popularized this phenomenon as the 'paradox of choice,' attributing choice overload to three intertwined cognitive costs. First, evaluating dozens of unfamiliar attributes consumes scarce working memory and induces decision fatigue, leaving shoppers mentally depleted for subsequent judgments. Second, abundant alternatives raise opportunity-cost salience: selecting one hotel room forces buyers to imagine the attractive amenities forfeited in twenty rejected listings. Third, high expectations bred by seemingly endless variety inflate self-blame whenever a product turns out merely satisfactory instead of flawless. Schwartz contrasted 'maximizers'—who exhaustively hunt for the single best option—with 'satisficers,' who stop searching as soon as a good-enough choice appears and consistently report greater contentment. Online comparison spreadsheets and star ratings often nudge otherwise relaxed buyers into exhausting maximizing habits."
+        },
+        {
+          "label": "D",
+          "text": "Subsequent replication science, however, has painted a far more nuanced picture than early popular summaries suggested. When Benjamin Scheibehenne and colleagues meta-analyzed fifty independent choice-overload experiments in 2010, they discovered an average effect size hovering near zero—some studies reproduced consumer paralysis, while others showed shoppers happily welcoming broad catalogs. Later synthesis by Alexander Chernev resolved this apparent contradiction by identifying four decisive moderators: choice overload strikes hardest when shoppers lack clear prior preferences, face complex attribute trade-offs, struggle to categorize options, and aim to maximize rather than simply find an adequate solution. Experienced wine collectors or hardware engineers, by contrast, navigate large inventories smoothly because clear mental hierarchies filter out irrelevant items instantly."
+        },
+        {
+          "label": "E",
+          "text": "This conditional understanding explains why modern digital platforms rarely shrink their underlying inventories yet invest billions in interface curation. A traveler browsing three thousand flights without filters quickly abandons the checkout funnel; the same catalog organized into three clear tabs—Cheapest, Fastest, and Best Value—restores decisive action without sacrificing breadth. Similarly, pension regulators in several countries have trimmed mandatory default investment menus from over forty funds down to five transparent risk tiers, lifting employee enrollment rates substantially among younger workers who previously deferred signing up altogether. Healthcare insurance exchanges have adopted comparable comparison badges so households can weigh deductibles against monthly premiums without drowning in actuarial jargon."
+        },
+        {
+          "label": "F",
+          "text": "Critics of algorithmic curation nonetheless warn that offloading selection entirely onto automated recommendation engines introduces subtler risks. While pre-filtered 'Top Picks' undeniably reduce cognitive friction, they also quietly narrow cultural discovery and concentrate revenue around already dominant brands. The enduring challenge for behavioral design is therefore neither eliminating variety nor flooding users with raw abundance, but constructing transparent choice architectures that preserve genuine autonomy while shielding human attention from unnecessary exhaustion. Giving users visible sorting controls—and explaining why specific items appear first—helps reconcile commercial efficiency with informed, independent decision-making across modern digital life. Striking that calibration respects both the genuine value of consumer freedom and the biological limits of human cognition."
+        }
+      ],
+      "questions": [
+        {
+          "number": 27,
+          "type": "YNNG",
+          "prompt": "Twentieth-century neoclassical economics assumed additional consumer options could never reduce a rational buyer's welfare.",
+          "options": ["YES", "NO", "NOT GIVEN"],
+          "accepted_answers": ["YES"],
+          "explanation": "Paragraph A explains neoclassical theory held that adding variants cannot leave a rational individual worse off."
+        },
+        {
+          "number": 28,
+          "type": "YNNG",
+          "prompt": "In the California jam experiment, fewer passersby stopped to sample at the twenty-four-jam booth than at the six-jam booth.",
+          "options": ["YES", "NO", "NOT GIVEN"],
+          "accepted_answers": ["NO"],
+          "explanation": "Paragraph B reports sixty percent paused at the larger display compared with forty percent at the smaller booth."
+        },
+        {
+          "number": 29,
+          "type": "YNNG",
+          "prompt": "The 2010 meta-analysis by Benjamin Scheibehenne proved that choice overload occurs uniformly across all retail categories.",
+          "options": ["YES", "NO", "NOT GIVEN"],
+          "accepted_answers": ["NO"],
+          "explanation": "Paragraph D notes Scheibehenne's 2010 meta-analysis found an average effect size near zero with mixed outcomes."
+        },
+        {
+          "number": 30,
+          "type": "YNNG",
+          "prompt": "Automated recommendation feeds reduce mental effort while potentially narrowing users' exposure to lesser-known creators.",
+          "options": ["YES", "NO", "NOT GIVEN"],
+          "accepted_answers": ["YES"],
+          "explanation": "Paragraph F states pre-filtered picks reduce cognitive friction yet quietly narrow cultural discovery and favor dominant brands."
+        },
+        {
+          "number": 31,
+          "type": "YNNG",
+          "prompt": "Older employees are less likely than younger workers to enroll in pension schemes offering five risk tiers.",
+          "options": ["YES", "NO", "NOT GIVEN"],
+          "accepted_answers": ["NOT GIVEN"],
+          "explanation": "Paragraph E mentions lifted enrollment among younger workers but gives no data comparing older employees."
+        },
+        {
+          "number": 32,
+          "type": "FILL_BLANK",
+          "prompt": "Only ______ percent of tasters at the twenty-four-jam display actually purchased a jar. (WRITE A NUMBER OR WORD)",
+          "options": [],
+          "accepted_answers": ["3", "three"],
+          "explanation": "Paragraph B states only three percent bought from the twenty-four-jam assortment."
+        },
+        {
+          "number": 33,
+          "type": "FILL_BLANK",
+          "prompt": "Weighing numerous unfamiliar product features drains working memory and triggers decision ______. (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["fatigue"],
+          "explanation": "Paragraph C identifies decision fatigue as the first cognitive cost of choice overload."
+        },
+        {
+          "number": 34,
+          "type": "FILL_BLANK",
+          "prompt": "Benjamin Scheibehenne's 2010 meta-analysis reviewed ______ independent choice-overload experiments. (WRITE A NUMBER OR WORD)",
+          "options": [],
+          "accepted_answers": ["50", "fifty"],
+          "explanation": "Paragraph D specifies fifty independent choice-overload experiments."
+        },
+        {
+          "number": 35,
+          "type": "FILL_BLANK",
+          "prompt": "Alexander Chernev identified ______ decisive moderators explaining when choice overload is most severe. (WRITE A NUMBER OR WORD)",
+          "options": [],
+          "accepted_answers": ["4", "four"],
+          "explanation": "Paragraph D notes Alexander Chernev identified four decisive moderators."
+        },
+        {
+          "number": 36,
+          "type": "FILL_BLANK",
+          "prompt": "Pension regulators boosted enrollment by condensing default investment menus down to five transparent risk ______. (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["tiers"],
+          "explanation": "Paragraph E cites trimming default menus down to five transparent risk tiers."
+        },
+        {
+          "number": 37,
+          "type": "MCQ",
+          "prompt": "Why does Barry Schwartz argue abundant options increase buyer self-blame in Paragraph C?",
+          "options": [
+            "A. Retail clerks pressure customers to buy the most expensive item.",
+            "B. Endless variety inflates expectations so merely satisfactory products feel like personal mistakes.",
+            "C. Consumers forget which product attributes they compared earlier.",
+            "D. Digital stores hide customer reviews on smaller catalogs."
+          ],
+          "accepted_answers": ["B", "B. Endless variety inflates expectations so merely satisfactory products feel like personal mistakes."],
+          "explanation": "Paragraph C notes high expectations bred by endless variety inflate self-blame when an item is merely satisfactory."
+        },
+        {
+          "number": 38,
+          "type": "MCQ",
+          "prompt": "According to Alexander Chernev (Paragraph D), which shopper is MOST susceptible to choice overload?",
+          "options": [
+            "A. A repeat buyer who already knows their exact preferred brand",
+            "B. A novice shopper with unclear preferences trying to select the absolute optimal option",
+            "C. A shopper choosing between two clearly labeled budget tiers",
+            "D. A buyer prioritizing speed over attribute comparisons"
+          ],
+          "accepted_answers": ["B", "B. A novice shopper with unclear preferences trying to select the absolute optimal option"],
+          "explanation": "Paragraph D notes overload strikes hardest when shoppers lack clear prior preferences and aim to maximize."
+        },
+        {
+          "number": 39,
+          "type": "MCQ",
+          "prompt": "How do travel booking platforms handle huge flight inventories without deleting options (Paragraph E)?",
+          "options": [
+            "A. By hiding all flights departing before noon",
+            "B. By grouping results into intuitive tabs such as Cheapest, Fastest, and Best Value",
+            "C. By charging a browsing fee after five minutes",
+            "D. By randomly showing only six airlines per user"
+          ],
+          "accepted_answers": ["B", "B. By grouping results into intuitive tabs such as Cheapest, Fastest, and Best Value"],
+          "explanation": "Paragraph E describes organizing three thousand flights into Cheapest, Fastest, and Best Value tabs."
+        },
+        {
+          "number": 40,
+          "type": "MCQ",
+          "prompt": "What balanced goal does the author advocate for behavioral design in Paragraph F?",
+          "options": [
+            "A. Eliminating product diversity across online marketplaces",
+            "B. Turning every purchasing decision over to opaque recommendation algorithms",
+            "C. Building transparent choice architectures that safeguard user autonomy without causing exhaustion",
+            "D. Returning to unregulated raw listings with zero filtering"
+          ],
+          "accepted_answers": ["C", "C. Building transparent choice architectures that safeguard user autonomy without causing exhaustion"],
+          "explanation": "Paragraph F calls for transparent choice architectures preserving genuine autonomy while preventing exhaustion."
+        }
+      ]
+    }
+  ]
+}

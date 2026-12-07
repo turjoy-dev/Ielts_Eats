@@ -1,0 +1,54 @@
+# Dependencies & build artifacts
+node_modules/
+apps/web/.next/
+apps/web/out/
+apps/web/tsconfig.tsbuildinfo
+*.tsbuildinfo
+apps/api/.venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+coverage/
+
+# Local SQLite databases & WAL/SHM/journal files
+data/*.db
+data/*.db-journal
+data/*.db-wal
+data/*.db-shm
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Audio recordings, uploads & generator checkpoints
+data/audio/*.wav
+data/audio/*.webm
+data/audio/*.mp3
+data/audio/*.ogg
+data/audio/*.m4a
+data/uploads/
+data/audio_cache/
+**/.checkpoint_*.json
+data/vocab/.checkpoints/
+*.checkpoint.json
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+data/ai_settings.json
+*.pem
+*.key
+
+# Agent / OS / scratch
+.agents/
+.playwright-mcp/
+.DS_Store
+Thumbs.db
+*.tmp
+*.bak
+*.log
+design-system/ielts-eats/.*.tmp

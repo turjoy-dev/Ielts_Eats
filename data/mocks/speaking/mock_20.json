@@ -1,0 +1,35 @@
+{
+  "mock_number": 20,
+  "slug": "wildlife-and-nature-conservation",
+  "title": "Wildlife & Nature Conservation",
+  "category": "Nature",
+  "difficulty": "Band 7.0 - 8.5",
+  "part1_questions_json": [
+    "Do you have any pets, or did you grow up around animals?",
+    "What wild animals or birds are common in your country?",
+    "Have you ever visited a national park or wildlife sanctuary?",
+    "Do you enjoy watching nature documentaries about oceans or forests?",
+    "Are there any botanical gardens or wetlands near your city?"
+  ],
+  "part2_cue_card_json": {
+    "prompt": "Describe a wild animal or natural landscape in your country that you find fascinating.",
+    "bullets": [
+      "What the animal or landscape is and where it is found",
+      "What makes it ecologically unique",
+      "Whether it faces any threats from human activity",
+      "Explain why you think it should be protected"
+    ],
+    "prep_seconds": 60,
+    "speak_seconds": 120,
+    "rounding_off_questions": [
+      "Have you ever seen that species or habitat in person rather than on screen?",
+      "Are local schools teaching students about protecting it?"
+    ]
+  },
+  "part3_questions_json": [
+    "Do modern zoos play a vital role in conservation, or are they ethically outdated?",
+    "How can developing countries protect biodiversity without slowing economic growth?",
+    "Why do urban children know far less about local wildlife than past generations?",
+    "Should international treaties enforce strict fishing quotas in open-ocean waters?"
+  ]
+}

@@ -1,0 +1,28 @@
+[project]
+name = "ielts-eats-api"
+version = "0.1.0"
+description = "Offline-first local IELTS preparation backend with Ollama, faster-whisper, and deterministic CBT grading"
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi>=0.115.0",
+    "uvicorn[standard]>=0.32.0",
+    "sqlalchemy>=2.0.36",
+    "pydantic>=2.10.0",
+    "pydantic-settings>=2.6.0",
+    "httpx>=0.28.0",
+    "python-multipart>=0.0.17",
+]
+
+[project.optional-dependencies]
+audio = [
+    "faster-whisper>=1.1.0",
+]
+dev = [
+    "pytest>=8.3.0",
+    "pytest-asyncio>=0.24.0",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+asyncio_default_fixture_loop_scope = "function"

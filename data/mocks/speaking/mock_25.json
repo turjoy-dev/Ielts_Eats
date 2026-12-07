@@ -1,0 +1,35 @@
+{
+  "mock_number": 25,
+  "slug": "hobbies-and-creative-leisure",
+  "title": "Hobbies & Creative Leisure",
+  "category": "Lifestyle",
+  "difficulty": "Band 6.0 - 8.0",
+  "part1_questions_json": [
+    "What hobby helps you unwind after a stressful day?",
+    "Is there a hobby you enjoyed as a child that you no longer have time for?",
+    "Do you think hobbies should stay purely for fun or become side incomes?",
+    "Do you prefer creative hobbies you can do alone or social pastimes with others?",
+    "How do you usually discover new hobbies or weekend activities?"
+  ],
+  "part2_cue_card_json": {
+    "prompt": "Describe a creative hobby or craft you enjoy or would like to try.",
+    "bullets": [
+      "What the hobby involves",
+      "What tools or materials it requires",
+      "How much time it takes to get good at it",
+      "Explain why you find it rewarding"
+    ],
+    "prep_seconds": 60,
+    "speak_seconds": 120,
+    "rounding_off_questions": [
+      "Have you ever gifted something you made through that hobby to someone else?",
+      "Do you plan to dedicate more time to it this year?"
+    ]
+  },
+  "part3_questions_json": [
+    "Why is having a non-work hobby essential for preventing burnout?",
+    "How has social media turned everyday hobbies into competitive performances?",
+    "Do retired people benefit differently from hobbies compared to teenagers?",
+    "Should employers provide wellness stipends that staff can spend on creative classes or sports?"
+  ]
+}

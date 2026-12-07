@@ -1,0 +1,34 @@
+{
+  "mock_number": 47,
+  "slug": "civic-participation-neighborhood-resilience",
+  "title": "Civic Engagement & Neighborhood Resilience",
+  "category": "Society & Governance",
+  "difficulty": "Band 7.0 - 8.5",
+  "part1_questions_json": [
+    "Do you know the names of most neighbors living on your street or apartment floor?",
+    "Have you ever attended a neighborhood meeting, school council, or local town hall?",
+    "How do residents in your area usually share urgent local alerts or community updates?",
+    "What public facility—such as a library or clinic—do you think every neighborhood needs most?"
+  ],
+  "part2_cue_card_json": {
+    "prompt": "Describe a community initiative, local clean-up, or neighborhood event that brought people together.",
+    "bullets": [
+      "What the event or initiative was and who organized it",
+      "How residents contributed their time or resources",
+      "What visible improvement it achieved",
+      "Explain why grassroots civic effort is valuable alongside government action"
+    ],
+    "rounding_off_questions": [
+      "Does that group still run activities in your neighborhood?",
+      "Would you take on an organizing role in a similar local project?"
+    ],
+    "prep_seconds": 60,
+    "speak_seconds": 120
+  },
+  "part3_questions_json": [
+    "Why do younger citizens often engage more actively in online petitions than in traditional local council meetings?",
+    "How does participatory budgeting—where residents vote on local public projects—affect civic trust?",
+    "What role do strong neighborhood ties play when cities face power outages, floods, or public emergencies?",
+    "Should schools incorporate hands-on civic problem-solving projects into the national curriculum?"
+  ]
+}

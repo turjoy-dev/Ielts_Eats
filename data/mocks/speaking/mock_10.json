@@ -1,0 +1,35 @@
+{
+  "mock_number": 10,
+  "slug": "communication-and-languages",
+  "title": "Communication & Foreign Languages",
+  "category": "Language",
+  "difficulty": "Band 7.0 - 8.5",
+  "part1_questions_json": [
+    "How many languages can you speak or understand at least a little?",
+    "What aspect of learning English have you found most challenging?",
+    "Do you prefer voice calls or text messages when contacting friends?",
+    "Do you enjoy watching videos or listening to podcasts in another language?",
+    "Have you ever noticed yourself adopting slang or expressions from another region?"
+  ],
+  "part2_cue_card_json": {
+    "prompt": "Describe a conversation you had with someone who spoke a different native language or came from another culture.",
+    "bullets": [
+      "Who the person was and where you met",
+      "What topics you talked about",
+      "Whether there were any communication difficulties",
+      "Explain what you learned from that conversation"
+    ],
+    "prep_seconds": 60,
+    "speak_seconds": 120,
+    "rounding_off_questions": [
+      "Are you still in contact with the person you spoke with?",
+      "Did that exchange motivate you to learn more about their language or country?"
+    ]
+  },
+  "part3_questions_json": [
+    "Will real-time AI translation earbuds eventually remove the need to learn foreign languages?",
+    "What cognitive and social benefits do bilingual children gain?",
+    "How does language shape a society's cultural identity?",
+    "Why do some governments invest heavily in broadcasting media in minority regional languages?"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "mock_number": 17,
+  "slug": "time-management-and-routine",
+  "title": "Time Management & Daily Routines",
+  "category": "Productivity",
+  "difficulty": "Band 6.5 - 8.0",
+  "part1_questions_json": [
+    "Are you usually punctual for appointments, or do you sometimes run late?",
+    "Do you use to-do lists or digital calendars to organize your week?",
+    "What part of your daily routine would you most like to improve?",
+    "Do you feel stressed when your schedule changes unexpectedly?",
+    "How do you usually spend a free weekend morning with no obligations?"
+  ],
+  "part2_cue_card_json": {
+    "prompt": "Describe a time when you had to manage a very tight deadline.",
+    "bullets": [
+      "What the task or deadline was",
+      "Why time was so limited",
+      "What strategy you used to finish on schedule",
+      "Explain what that experience taught you about planning"
+    ],
+    "prep_seconds": 60,
+    "speak_seconds": 120,
+    "rounding_off_questions": [
+      "Were you satisfied with the final quality of your work despite the rush?",
+      "Do you still use that same planning method for demanding projects today?"
+    ]
+  },
+  "part3_questions_json": [
+    "Why do modern people feel busier than previous generations despite time-saving appliances?",
+    "Is multitasking an effective workplace skill or a productivity myth?",
+    "How do cultural attitudes toward punctuality differ around the world?",
+    "How do flexible working hours affect team coordination in multinational organizations?"
+  ]
+}

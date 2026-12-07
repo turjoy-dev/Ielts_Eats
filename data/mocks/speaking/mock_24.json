@@ -1,0 +1,35 @@
+{
+  "mock_number": 24,
+  "slug": "film-cinema-and-streaming",
+  "title": "Cinema, Documentaries & Streaming",
+  "category": "Entertainment",
+  "difficulty": "Band 6.0 - 8.0",
+  "part1_questions_json": [
+    "Do you prefer watching movies in a cinema theater or streaming at home?",
+    "What genres of films or series do you enjoy most?",
+    "Do you like watching foreign-language films with subtitles?",
+    "Do you ever rewatch favorite movies multiple times, or do you always choose something new?",
+    "Do you check critic ratings before deciding what to watch?"
+  ],
+  "part2_cue_card_json": {
+    "prompt": "Describe a documentary or film that taught you something surprising.",
+    "bullets": [
+      "What the film or documentary was about",
+      "When and with whom you watched it",
+      "What surprising fact or story stood out",
+      "Explain why you would recommend it to others"
+    ],
+    "prep_seconds": 60,
+    "speak_seconds": 120,
+    "rounding_off_questions": [
+      "Did that documentary prompt you to research the topic further afterward?",
+      "Have you watched other films made by the same director?"
+    ]
+  },
+  "part3_questions_json": [
+    "How have streaming algorithms changed the diversity of films people watch?",
+    "Will traditional movie theaters survive over the next twenty years?",
+    "How much responsibility do filmmakers have to portray historical facts accurately?",
+    "Why do short-form vertical videos sometimes compete with feature-length cinema for young viewers?"
+  ]
+}

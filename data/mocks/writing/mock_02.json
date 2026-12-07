@@ -1,0 +1,77 @@
+{
+  "mock_number": 2,
+  "slug": "writing-academic-mock-02",
+  "title": "Academic Writing Mock 02: Specialty Coffee Exports & AI Work",
+  "exam_track": "Academic",
+  "duration_minutes": 60,
+  "task1": {
+    "slug": "t1-coffee-export-volumes",
+    "task_type": "TASK_1",
+    "exam_track": "Academic",
+    "category": "Bar Chart",
+    "title": "Annual Specialty Coffee Exports by Region (2010–2025)",
+    "prompt_text": "The bar chart compares annual specialty coffee exports (in thousand metric tons) from four major producing regions across four selected years between 2010 and 2025. Summarize the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.",
+    "chart_data_json": {
+      "type": "bar_chart",
+      "caption": "Annual Specialty Coffee Exports by Region (Thousand Metric Tons)",
+      "unit": "k tonnes",
+      "categories": [
+        "South America",
+        "East Africa",
+        "Southeast Asia",
+        "Central America"
+      ],
+      "series": [
+        {
+          "name": "2010",
+          "values": [
+            420,
+            145,
+            110,
+            210
+          ]
+        },
+        {
+          "name": "2015",
+          "values": [
+            480,
+            190,
+            165,
+            220
+          ]
+        },
+        {
+          "name": "2020",
+          "values": [
+            530,
+            240,
+            205,
+            215
+          ]
+        },
+        {
+          "name": "2025",
+          "values": [
+            610,
+            315,
+            270,
+            225
+          ]
+        }
+      ]
+    },
+    "min_words": 150,
+    "recommended_minutes": 20
+  },
+  "task2": {
+    "slug": "t2-ai-automation-jobs",
+    "task_type": "TASK_2",
+    "exam_track": "Academic",
+    "category": "Discussion (Both Views)",
+    "title": "Artificial Intelligence & The Future of Work",
+    "prompt_text": "Some people believe that rapid advances in artificial intelligence will lead to widespread unemployment and social instability, while others argue it will create more productive and fulfilling careers. Discuss both views and give your own opinion.\n\nWrite at least 250 words.",
+    "chart_data_json": null,
+    "min_words": 250,
+    "recommended_minutes": 40
+  }
+}

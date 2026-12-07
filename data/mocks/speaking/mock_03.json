@@ -1,0 +1,35 @@
+{
+  "mock_number": 3,
+  "slug": "education-and-lifelong-learning",
+  "title": "Education & Lifelong Learning",
+  "category": "Education",
+  "difficulty": "Band 6.5 - 8.5",
+  "part1_questions_json": [
+    "What subject did you enjoy studying most when you were in school?",
+    "Do you prefer learning independently or in a structured classroom?",
+    "Is there a practical skill you would like to learn in the near future?",
+    "Do you prefer studying early in the morning or late at night?",
+    "How do you usually take notes when you are learning something unfamiliar?"
+  ],
+  "part2_cue_card_json": {
+    "prompt": "Describe a challenging skill you taught yourself outside of a formal classroom.",
+    "bullets": [
+      "What the skill was and why you decided to learn it",
+      "What resources or methods you used",
+      "What obstacles you faced along the way",
+      "Explain how mastering this skill has benefited you"
+    ],
+    "prep_seconds": 60,
+    "speak_seconds": 120,
+    "rounding_off_questions": [
+      "Have you ever tried teaching that skill to a friend or family member?",
+      "Do you still practice it regularly today?"
+    ]
+  },
+  "part3_questions_json": [
+    "Are traditional university degrees losing value compared to online certifications and portfolios?",
+    "What qualities distinguish an inspiring teacher from an average one?",
+    "Should employers be legally required to fund ongoing training for their staff?",
+    "How does continuous lifelong learning help older workers remain competitive in changing job markets?"
+  ]
+}

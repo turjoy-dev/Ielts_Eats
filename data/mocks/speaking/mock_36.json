@@ -1,0 +1,34 @@
+{
+  "mock_number": 36,
+  "slug": "career-pivots-continuous-reskilling",
+  "title": "Career Pivots & Continuous Reskilling",
+  "category": "Work & Learning",
+  "difficulty": "Band 7.0 - 8.5",
+  "part1_questions_json": [
+    "When you were a child, what job did you dream of doing as an adult?",
+    "Do you know anyone in your family who changed careers completely later in life?",
+    "Have you ever taken a short online course purely out of personal curiosity?",
+    "Do you think practical internships teach more than classroom textbooks?"
+  ],
+  "part2_cue_card_json": {
+    "prompt": "Describe someone you know—or have heard about—who successfully switched to a completely different career.",
+    "bullets": [
+      "Who the person is and what job they originally did",
+      "Why they decided to make a major career change",
+      "How they trained or prepared for their new field",
+      "Explain what qualities helped them succeed in making that transition"
+    ],
+    "rounding_off_questions": [
+      "Would you ever consider switching to an unrelated industry later in your own life?",
+      "Did their family support the decision from the beginning?"
+    ],
+    "prep_seconds": 60,
+    "speak_seconds": 120
+  },
+  "part3_questions_json": [
+    "Why is the traditional model of holding one single profession for forty years becoming increasingly rare?",
+    "What financial and social barriers prevent mid-career workers from retraining when industries decline?",
+    "Should governments offer universal mid-life education vouchers to support workforce reskilling?",
+    "How can employers evaluate transferable skills fairly when hiring applicants without traditional sector experience?"
+  ]
+}

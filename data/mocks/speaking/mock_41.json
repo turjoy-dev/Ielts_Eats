@@ -1,0 +1,34 @@
+{
+  "mock_number": 41,
+  "slug": "creator-economy-short-form-media",
+  "title": "Short-Form Video & The Creator Economy",
+  "category": "Media & Culture",
+  "difficulty": "Band 6.5 - 8.5",
+  "part1_questions_json": [
+    "What kinds of educational or entertaining videos do you enjoy watching online?",
+    "Have you ever recorded and edited a short video for school, work, or friends?",
+    "Do you prefer following independent content creators or established television channels?",
+    "How often do you share interesting video clips with people you know?"
+  ],
+  "part2_cue_card_json": {
+    "prompt": "Describe an independent online creator, educator, or podcaster whose content you genuinely respect.",
+    "bullets": [
+      "Who the creator is and what subject they cover",
+      "How you first discovered their channel or podcast",
+      "What distinguishes their work from clickbait content",
+      "Explain something valuable you have learned from them"
+    ],
+    "rounding_off_questions": [
+      "Have you ever left a comment or supported an independent creator financially?",
+      "Do your friends follow the same creator?"
+    ],
+    "prep_seconds": 60,
+    "speak_seconds": 120
+  },
+  "part3_questions_json": [
+    "Why do so many teenagers today aspire to become online content creators rather than traditional professionals?",
+    "How has the dominance of sixty-second video formats altered public debate on complex social issues?",
+    "What financial instability do independent creators face when platform recommendation algorithms change overnight?",
+    "Should online influencers be held to the same advertising transparency laws as mainstream broadcasters?"
+  ]
+}

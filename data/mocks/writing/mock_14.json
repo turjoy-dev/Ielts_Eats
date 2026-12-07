@@ -1,0 +1,72 @@
+{
+  "mock_number": 14,
+  "slug": "writing-academic-mock-14",
+  "title": "Academic Writing Mock 14: Solar Grid Capacity & Urban Housing",
+  "exam_track": "Academic",
+  "duration_minutes": 60,
+  "task1": {
+    "slug": "t1-global-solar-capacity-bars",
+    "task_type": "TASK_1",
+    "exam_track": "Academic",
+    "category": "Bar Chart",
+    "title": "Installed Utility-Scale Solar Capacity Across Five Regions (2018 vs. 2024)",
+    "prompt_text": "The bar chart compares installed utility-scale solar electricity generation capacity (in gigawatts) across five global regions in 2018, 2021, and 2024. Summarize the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.",
+    "chart_data_json": {
+      "type": "bar_chart",
+      "caption": "Installed Utility-Scale Solar Capacity by Region (Gigawatts)",
+      "unit": "GW",
+      "categories": [
+        "East Asia",
+        "Europe",
+        "North America",
+        "South Asia",
+        "Latin America"
+      ],
+      "series": [
+        {
+          "name": "2018",
+          "values": [
+            235,
+            128,
+            66,
+            31,
+            12
+          ]
+        },
+        {
+          "name": "2021",
+          "values": [
+            410,
+            192,
+            124,
+            64,
+            34
+          ]
+        },
+        {
+          "name": "2024",
+          "values": [
+            790,
+            315,
+            218,
+            125,
+            78
+          ]
+        }
+      ]
+    },
+    "min_words": 150,
+    "recommended_minutes": 20
+  },
+  "task2": {
+    "slug": "t2-affordable-housing-cities",
+    "task_type": "TASK_2",
+    "exam_track": "Academic",
+    "category": "Problem & Solution",
+    "title": "Housing Affordability Crisis in Major Cities",
+    "prompt_text": "In many metropolitan areas, housing prices have risen far faster than average wages, making home ownership unattainable for young families. What are the main causes of this problem, and what policies could make urban housing more affordable?\n\nWrite at least 250 words.",
+    "chart_data_json": null,
+    "min_words": 250,
+    "recommended_minutes": 40
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "mock_number": 31,
+  "slug": "ai-assistants-and-daily-decisions",
+  "title": "AI Assistants & Everyday Decision-Making",
+  "category": "AI & Society",
+  "difficulty": "Band 7.0 - 8.5",
+  "part1_questions_json": [
+    "Have you used any voice assistants or AI chatbots to help with everyday questions?",
+    "What small routine task would you happily hand over to a smart home device?",
+    "Do you trust automated recommendations when choosing music, recipes, or travel routes?",
+    "How has smartphone automation changed the way you organize reminders or alarms?"
+  ],
+  "part2_cue_card_json": {
+    "prompt": "Describe a time when an automated tool or AI assistant gave you helpful—or surprisingly unhelpful—advice.",
+    "bullets": [
+      "What task or question you were trying to handle",
+      "Which automated tool or AI system you used",
+      "How accurate or useful its response turned out to be",
+      "Explain what that experience taught you about relying on automation"
+    ],
+    "rounding_off_questions": [
+      "Do you still use that tool regularly for similar tasks?",
+      "Would you feel comfortable letting an AI book travel or manage bills for you?"
+    ],
+    "prep_seconds": 60,
+    "speak_seconds": 120
+  },
+  "part3_questions_json": [
+    "How might widespread use of generative AI reshape entry-level jobs for university graduates?",
+    "Should companies be legally obligated to disclose when customers are interacting with an AI rather than a human?",
+    "Could over-reliance on AI writing and coding assistants weaken foundational human critical thinking?",
+    "What ethical standards should guide the deployment of AI systems in medical diagnosis and hiring?"
+  ]
+}

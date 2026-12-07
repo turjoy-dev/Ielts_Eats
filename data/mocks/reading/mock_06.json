@@ -1,0 +1,623 @@
+{
+  "mock_number": 6,
+  "exam_standard": "2026 CD-IELTS",
+  "slug": "academic-full-mock-06",
+  "title": "Reading Mock 06 — Inca Suspension Bridges, Bioluminescent Plankton & Algorithmic Pricing",
+  "exam_track": "Academic",
+  "duration_minutes": 60,
+  "passages_json": [
+    {
+      "id": "p1",
+      "title": "Passage 1: Inca Grass-Fiber Suspension Bridges Across Andean Gorges (Q1–13)",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "When sixteenth-century Spanish chroniclers crossed the high cordillera of the Andes, few sights unsettled them more than the chaka—hanging suspension bridges woven entirely from mountain bunchgrass suspended above vertical river canyons. Accustomed to Roman stone arches anchored in masonry vaults, European soldiers initially dismissed fibrous footbridges as fragile improvisations. Yet these seemingly pliant spans routinely carried fully laden llama caravans, couriers, and military detachments across chasms exceeding forty metres in width where brittle stone arches would have shattered under recurrent Andean earthquakes. Because the Inca state had neither iron smelting nor wheeled wagons, its road engineers transformed a ubiquitous highland grass called ichu into high-tensile cables that flexed harmlessly with seismic tremors while remaining light enough to erect without timber scaffolding. Along the forty-thousand-kilometre Qhapaq Ñan highway network, more than two hundred such suspension spans stitched together ecological zones ranging from arid coastal plains to snowbound mountain passes."
+        },
+        {
+          "label": "B",
+          "text": "Structural endurance began with meticulous botanical selection and coordinated regional labour. Harvested by hand during the dry winter months, ichu stalks were beaten with smooth river cobbles to soften their outer silica sheath, soaked briefly in cold mountain streams to increase pliability, and then twisted by household teams into thin, two-ply cords. Dozens of these cords were subsequently braided into wrist-thick ropes, which in turn were plaited together to form four massive deck cables and two overhead handrail cables. Unlike industrial steel cables, whose failure often occurs abruptly once corrosion penetrates a critical strand, hand-braided grass ropes distributed tension across thousands of overlapping plant fibres so that gradual fraying gave unmistakable visual warning months before collapse."
+        },
+        {
+          "label": "C",
+          "text": "Rather than treating a bridge as a permanent monument built once and neglected until decay, Inca imperial governance embedded annual renewal into a reciprocal tax system known as mita. Communities clustered near each gorge owed labour tribute not in currency, which the empire did not circulate, but in spun grass rope and collective engineering work. Every June, following the harvest, specialists known as chakakamayuq supervised the ceremonial severing of weathered cables and the hauling of fresh deck ropes across the gorge using lighter guide lines. Once anchored to stone abutments buried deep in bedrock, the floor was lashed with eucalyptus or willow twigs and carpeted with small branches so pack animals could walk steadily without snagging their hooves."
+        },
+        {
+          "label": "D",
+          "text": "Modern civil engineers who have modelled the surviving Q'eswachaka bridge over the Apurímac River near Cusco note that its geometry anticipates principles formally codified in Europe only during the nineteenth century. Because the cables hang in a natural catenary curve under their own distributed weight, vertical loads imposed by travellers translate primarily into axial tension along the anchored ropes rather than bending stress at mid-span. Wind-tunnel tests conducted by structural researchers at MIT demonstrated that the open weave of the side netting reduces aerodynamic lift during fierce canyon gusts, preventing the violent twisting oscillations that famously destroyed rigid suspension bridges such as Tacoma Narrows centuries later. Finite-element models further reveal that the slightly staggered tension across the four main deck cables damps rhythmic footfall resonance, keeping the span navigable even when fifty pedestrians traverse it simultaneously in brisk mountain squalls."
+        },
+        {
+          "label": "E",
+          "text": "Beyond mechanical ingenuity, suspension bridges functioned as instruments of political integration and strategic control across Tawantinsuyu, an empire stretching over four thousand kilometres along South America's Pacific spine. Imperial relays of runners called chasquis depended on uninterrupted crossings to transmit knotted census records, known as quipu, between coastal provinces and highland capitals in a matter of days. Conversely, when rebellious factions threatened imperial frontiers, garrison commanders could cut a single canyon bridge within minutes, isolating entire valleys without expending soldiers. Chroniclers remarked that the psychological authority of the Inca ruler rested visibly on the state's capacity to bridge terrain that outsiders considered impassable."
+        },
+        {
+          "label": "F",
+          "text": "Although colonial authorities gradually replaced most fibre spans with masonry viaducts and later steel trusses, four Quechua communities still rebuild Q'eswachaka by hand every year using ancestral techniques recognized by UNESCO as intangible cultural heritage. Contemporary material scientists studying these annual reconstructions caution against romanticising grass engineering as a universal replacement for modern steel; organic fibres still degrade rapidly in humid climates and cannot support heavy freight trucks. Nevertheless, the Andean model challenges modern infrastructure planners to reconsider lifecycle maintenance: durability need not depend solely on inert, energy-intensive materials when social stewardship and modular renewability are built directly into a structure's design. In an era of ageing concrete bridges and tightening municipal maintenance budgets, Q'eswachaka offers a rare living archive of circular engineering sustained across five unbroken centuries."
+        }
+      ],
+      "questions": [
+        {
+          "number": 1,
+          "type": "TFNG",
+          "prompt": "Sixteenth-century European observers immediately recognized grass bridges as superior to stone arches in earthquake zones.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "FALSE"
+          ],
+          "explanation": "Paragraph A notes European soldiers initially dismissed the fibrous bridges as fragile improvisations."
+        },
+        {
+          "number": 2,
+          "type": "TFNG",
+          "prompt": "Worn plant-fibre ropes tended to show visible signs of deterioration well ahead of snapping completely.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "TRUE"
+          ],
+          "explanation": "Paragraph B explains that gradual fraying gave unmistakable visual warning months before collapse."
+        },
+        {
+          "number": 3,
+          "type": "TFNG",
+          "prompt": "Villagers fulfilled their bridge-maintenance obligation by paying silver coins to imperial overseers.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "FALSE"
+          ],
+          "explanation": "Paragraph C states communities owed labour and spun rope under mita because the empire did not circulate currency."
+        },
+        {
+          "number": 4,
+          "type": "TFNG",
+          "prompt": "The Q'eswachaka bridge has remained untouched without rebuilding since the colonial era.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "FALSE"
+          ],
+          "explanation": "Paragraph F clarifies that four Quechua communities still rebuild Q'eswachaka by hand every year."
+        },
+        {
+          "number": 5,
+          "type": "TFNG",
+          "prompt": "Inca road builders exported braided ichu cables by sea to Mesoamerican trading partners.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "NOT GIVEN"
+          ],
+          "explanation": "Paragraph A through Paragraph F contain no mention of exporting grass cables to Mesoamerica."
+        },
+        {
+          "number": 6,
+          "type": "FILL_BLANK",
+          "prompt": "Native Andean bunchgrass twisted into high-tensile bridge cables: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "ichu"
+          ],
+          "explanation": "Paragraph A identifies the highland grass as ichu."
+        },
+        {
+          "number": 7,
+          "type": "FILL_BLANK",
+          "prompt": "Outer mineral layer softened by beating harvested stalks with river cobbles: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "silica"
+          ],
+          "explanation": "Paragraph B states stalks were beaten with cobbles to soften their outer silica sheath."
+        },
+        {
+          "number": 8,
+          "type": "FILL_BLANK",
+          "prompt": "Reciprocal Inca labour-tax system funding annual bridge replacement: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "mita"
+          ],
+          "explanation": "Paragraph C names the reciprocal tax system mita."
+        },
+        {
+          "number": 9,
+          "type": "FILL_BLANK",
+          "prompt": "Natural curved geometry formed by hanging cables under their own weight: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "catenary"
+          ],
+          "explanation": "Paragraph D describes the cables hanging in a natural catenary curve."
+        },
+        {
+          "number": 10,
+          "type": "FILL_BLANK",
+          "prompt": "Knotted cord records carried rapidly across bridges by relay runners: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "quipu"
+          ],
+          "explanation": "Paragraph E explains chasquis transmitted knotted census records known as quipu."
+        },
+        {
+          "number": 11,
+          "type": "MCQ",
+          "prompt": "What did wind-tunnel testing at MIT reveal about the bridge's side netting?",
+          "options": [
+            "A. Its open weave dissipates aerodynamic lift during strong canyon winds",
+            "B. It doubles the maximum weight limit for pack llamas",
+            "C. It prevents rainwater from soaking the wooden deck twigs"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Its open weave dissipates aerodynamic lift during strong canyon winds"
+          ],
+          "explanation": "Paragraph D notes MIT tests showed the open weave reduces aerodynamic lift and twisting oscillations."
+        },
+        {
+          "number": 12,
+          "type": "MCQ",
+          "prompt": "How did imperial garrisons use suspension bridges defensively during frontier uprisings?",
+          "options": [
+            "A. By dismantling stone abutments permanently",
+            "B. By severing cables swiftly to cut off rebellious valleys",
+            "C. By charging toll fees to advancing armies"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. By severing cables swiftly to cut off rebellious valleys"
+          ],
+          "explanation": "Paragraph E states commanders could cut a canyon bridge within minutes to isolate entire valleys."
+        },
+        {
+          "number": 13,
+          "type": "MCQ",
+          "prompt": "What broader lesson do contemporary material scientists draw from Q'eswachaka?",
+          "options": [
+            "A. Organic grass should replace steel on modern freight highways",
+            "B. Long-term resilience can arise from planned renewal and community stewardship",
+            "C. Bridges built in humid regions last longer than dry highland spans"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Long-term resilience can arise from planned renewal and community stewardship"
+          ],
+          "explanation": "Paragraph F concludes that durability can rely on social stewardship and modular renewability rather than inert materials alone."
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "title": "Passage 2: Bioluminescent Marine Dinoflagellates and Predatory Defense (Q14–26)",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "On warm moonless nights along tropical bays from Puerto Rico to the Maldives, breaking waves occasionally ignite in ribbons of electric-blue light. The phenomenon is produced not by dissolved minerals or electricity, but by dense blooms of single-celled marine algae called dinoflagellates—most famously Lingulodinium polyedra and Pyrodinium bahamense. Measuring scarcely fifty micrometres across, each organism converts chemical energy into visible photons with almost zero waste heat, a cold-light efficiency that still eclipses commercial light-emitting diodes. For marine biologists, however, the central puzzle was never the sparkle itself, which sailors had documented for millennia, but why a microscopic alga would invest precious metabolic energy in broadcasting its exact position in open water."
+        },
+        {
+          "label": "B",
+          "text": "At the cellular level, dinoflagellate flashing relies on a tightly regulated biochemical reaction inside tiny membrane-bound organelles known as scintillons. When shear stress from a passing wave, boat oar, or swimming crustacean deforms the cell membrane, voltage-gated proton channels open instantaneously, dropping local acidity inside the scintillon. That sudden shift in pH activates an enzyme called luciferase, which catalyses the oxidation of a light-emitting molecule named luciferin. The entire flash lasts barely one-tenth of a second, yet it is strictly gated by an internal circadian clock: even if cells are agitated vigorously at noon, they suppress luminescence by disassembling most of their scintillons during daylight hours to conserve cellular nitrogen. As dusk descends, fresh protein synthesis restores thousands of scintillons along the cytoplasmic periphery, priming the population for nocturnal agitation once ambient skylight dips below a strict photochemical threshold."
+        },
+        {
+          "label": "C",
+          "text": "For decades, ecologists debated two rival evolutionary explanations for nocturnal flashing. The first, termed the startle hypothesis, proposed that a sudden burst of blue light blinds or disorients grazing zooplankton such as copepods just long enough for the alga to drift clear of feeding appendages. Laboratory video recordings using infrared cameras partially confirmed this mechanism: copepods frequently halted swimming movements and backed away immediately after triggering a flash. Yet startle alone struggled to explain why flashes were bright enough to travel several metres through seawater—far wider than a tiny crustacean's immediate visual field. Moreover, repeated mechanical stimulation in crowded blooms caused some copepod species to habituate partially to faint flashes, suggesting that blinding alone offered an incomplete account of the trait's remarkable evolutionary persistence."
+        },
+        {
+          "label": "D",
+          "text": "A more elaborate explanation, known as the burglar-alarm hypothesis, argues that dinoflagellates illuminate their grazers specifically to attract larger secondary predators such as small fish and squid. Because copepods are normally translucent and virtually invisible in darkness, coating them in a halo of blue light turns them into unmistakable targets for visual hunters patrolling nearby. Controlled aquarium experiments in Sweden provided compelling support: when juvenile sticklebacks hunted copepods in tanks containing luminescent dinoflagellates, predation rates on the copepods rose significantly compared with dark control tanks seeded with non-luminous algae. By sacrificing a single flashing cell, nearby genetically identical clones gain indirect survival benefits."
+        },
+        {
+          "label": "E",
+          "text": "Despite its elegance, the burglar-alarm model has attracted nuanced ecological scrutiny. Field oceanographers point out that dinoflagellate blooms rarely consist of pure clonal lineages; instead, turbulent coastal currents mix competing strains and unrelated phytoplankton species within the same litre of water. Under those mixed conditions, an altruistic flash might shield neighbouring competitors that bear none of the biochemical cost of synthesizing luciferin. Recent evolutionary game-theory simulations suggest that both hypotheses likely operate in tandem: immediate startling provides direct individual protection against copepods, whereas the burglar-alarm effect delivers a secondary advantage whenever blooms grow dense enough to remain spatially clustered. Field measurements in sheltered fjords corroborate this dual interpretation, demonstrating that luminescence intensity peaks precisely during late-summer stratification when grazing pressure and cell density coincide."
+        },
+        {
+          "label": "F",
+          "text": "Beyond evolutionary ecology, bioluminescent bays now serve as sensitive living barometers of coastal disturbance. Because dinoflagellates depend on calm, sheltered lagoons flushed gently by tidal exchange, unchecked shoreline dredging, artificial beachfront floodlighting, and agricultural nutrient runoff can collapse glowing populations within a single season. Conversely, bioengineers have begun embedding shear-sensitive dinoflagellate cultures into microfluidic channels to visualize microscopic turbulence around experimental hydrofoils without injecting synthetic fluorescent dyes. What began as a maritime curiosity thus bridges fundamental marine ecology, coastal conservation policy, and non-invasive fluid-dynamics instrumentation. Protecting these luminous sanctuaries therefore safeguards not only charismatic ecotourism sites, but also living biochemical libraries whose sensory mechanics engineers have only begun to translate into soft optical sensors."
+        }
+      ],
+      "questions": [
+        {
+          "number": 14,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the best heading for Paragraph B (Dinoflagellates):",
+          "options": [
+            "i. Mechanical triggers and circadian economy behind each flash",
+            "ii. How coastal tourism funds bay conservation",
+            "iii. Why marine algae glow brightest at midday",
+            "iv. Rival hypotheses tested with stickleback fish"
+          ],
+          "accepted_answers": [
+            "i",
+            "i. Mechanical triggers and circadian economy behind each flash"
+          ],
+          "explanation": "Paragraph B details shear-triggered proton channels, luciferase/luciferin chemistry, and daytime circadian suppression."
+        },
+        {
+          "number": 15,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the best heading for Paragraph C (Dinoflagellates):",
+          "options": [
+            "i. Limits of explaining flashing purely as a grazer deterrent",
+            "ii. Using bioluminescent cells inside engineering labs",
+            "iii. How tidal flushing destroys fragile coral lagoons",
+            "iv. Genetic cloning techniques in tropical bays"
+          ],
+          "accepted_answers": [
+            "i",
+            "i. Limits of explaining flashing purely as a grazer deterrent"
+          ],
+          "explanation": "Paragraph C evaluates the startle hypothesis and notes it cannot explain why flashes travel several metres."
+        },
+        {
+          "number": 16,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the best heading for Paragraph D (Dinoflagellates):",
+          "options": [
+            "i. Recruiting larger hunters by exposing translucent grazers",
+            "ii. Why copepods prefer non-luminous algae",
+            "iii. How artificial beachfront lights boost plankton blooms",
+            "iv. Measuring ocean currents with satellite radar"
+          ],
+          "accepted_answers": [
+            "i",
+            "i. Recruiting larger hunters by exposing translucent grazers"
+          ],
+          "explanation": "Paragraph D presents the burglar-alarm hypothesis and Swedish stickleback aquarium evidence."
+        },
+        {
+          "number": 17,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the best heading for Paragraph F (Dinoflagellates):",
+          "options": [
+            "i. Environmental vulnerability alongside emerging fluid-sensing uses",
+            "ii. Why synthetic dyes outperform marine algae",
+            "iii. Historical accounts of glowing tides in antiquity",
+            "iv. The exact chemical formula of seawater nitrogen"
+          ],
+          "accepted_answers": [
+            "i",
+            "i. Environmental vulnerability alongside emerging fluid-sensing uses"
+          ],
+          "explanation": "Paragraph F covers coastal threats to glowing bays and microfluidic turbulence visualization."
+        },
+        {
+          "number": 18,
+          "type": "FILL_BLANK",
+          "prompt": "Tiny membrane-bound cellular organelles where bioluminescent reactions occur: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "scintillons"
+          ],
+          "explanation": "Paragraph B identifies these organelles as scintillons."
+        },
+        {
+          "number": 19,
+          "type": "FILL_BLANK",
+          "prompt": "Nutrient conserved by disassembling light-producing structures during daylight: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "nitrogen"
+          ],
+          "explanation": "Paragraph B states cells disassemble most scintillons in daylight to conserve cellular nitrogen."
+        },
+        {
+          "number": 20,
+          "type": "FILL_BLANK",
+          "prompt": "Grazing zooplankton observed halting and retreating on infrared video after a flash: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "copepods"
+          ],
+          "explanation": "Paragraph C reports copepods frequently halted swimming and backed away after triggering a flash."
+        },
+        {
+          "number": 21,
+          "type": "FILL_BLANK",
+          "prompt": "Predatory fish species used in Swedish tank experiments supporting the burglar-alarm theory: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "sticklebacks"
+          ],
+          "explanation": "Paragraph D describes juvenile sticklebacks hunting copepods in Swedish aquarium trials."
+        },
+        {
+          "number": 22,
+          "type": "FILL_BLANK",
+          "prompt": "Experimental marine surfaces whose microscopic turbulence bioengineers map using living algae: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "hydrofoils"
+          ],
+          "explanation": "Paragraph F mentions visualizing turbulence around experimental hydrofoils."
+        },
+        {
+          "number": 23,
+          "type": "TFNG",
+          "prompt": "Dinoflagellates generate visible light while releasing considerably less waste heat than modern commercial LEDs.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "TRUE"
+          ],
+          "explanation": "Paragraph A states their cold-light efficiency still eclipses commercial light-emitting diodes."
+        },
+        {
+          "number": 24,
+          "type": "TFNG",
+          "prompt": "Vigorous wave action at noon triggers bright flashes equal in intensity to midnight blooms.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "FALSE"
+          ],
+          "explanation": "Paragraph B clarifies that an internal circadian clock suppresses luminescence during daylight even under vigorous agitation."
+        },
+        {
+          "number": 25,
+          "type": "TFNG",
+          "prompt": "Game-theory studies conclude that the startle theory must be discarded in favour of the burglar-alarm model.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "FALSE"
+          ],
+          "explanation": "Paragraph E explains simulations suggest both hypotheses likely operate in tandem."
+        },
+        {
+          "number": 26,
+          "type": "MCQ",
+          "prompt": "Why do field oceanographers question the pure burglar-alarm model in open coastal waters?",
+          "options": [
+            "A. Turbulent currents blend non-flashing rivals into the same water volume",
+            "B. Small fish cannot perceive blue wavelengths at night",
+            "C. Luciferin oxidises only inside enclosed aquariums"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Turbulent currents blend non-flashing rivals into the same water volume"
+          ],
+          "explanation": "Paragraph E notes currents mix competing strains and unrelated species that share protection without paying metabolic costs."
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "title": "Passage 3: Dynamic Algorithmic Pricing and Consumer Fairness in Retail (Q27–40)",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "For most of the twentieth century, retail prices changed slowly because altering paper stickers across thousands of supermarket aisles incurred tangible printing and labour expenses—a friction economists termed menu costs. Digital commerce and electronic shelf labels have virtually erased that friction. Today, machine-learning pricing engines ingest real-time competitor quotes, warehouse inventory, local rainfall, and browsing velocity to recalibrate millions of product prices every hour. Proponents celebrate this agility as textbook market efficiency, arguing that responsive prices clear perishable stock before spoilage and channel scarce capacity toward buyers who value immediate delivery most highly. In industries characterized by high fixed costs and perishable seats—such as commercial aviation and long-distance rail—yield-management software has long been credited with expanding off-peak travel access for budget-conscious passengers."
+        },
+        {
+          "label": "B",
+          "text": "Yet consumer anger over algorithmic pricing reveals a sharp divide between narrow economic efficiency and perceived social fairness. Behavioural experiments pioneered by Daniel Kahneman and colleagues decades ago showed that shoppers readily tolerate price increases triggered by rising wholesale costs, whereas raising prices purely to exploit sudden demand spikes feels morally illegitimate. When ride-hailing algorithms triple fares during a torrential downpour or hotel software doubles rates after a rail cancellation, households rarely applaud efficient allocation; instead, they experience the surge as opportunistic extraction during vulnerability. Psychologists explain this backlash through reference-price theory: consumers anchor expectations to a familiar baseline cost, so abrupt upward deviations untethered to visible supply expenses register intuitively as a breach of civic reciprocity."
+        },
+        {
+          "label": "C",
+          "text": "A subtler regulatory concern arises when pricing software shifts from uniform dynamic adjustments—where every customer sees the same hourly price—toward personalised surveillance pricing tailored to individual digital profiles. By correlating device type, postal code, battery level, or past purchase urgency, algorithms can infer a shopper's willingness to pay and quietly hide promotional discounts from less price-sensitive buyers. Defenders counter that targeted discounts can expand affordability for budget-constrained households who would otherwise be priced out entirely. Critics reply that in practice opaque personalisation rarely favours low-income consumers, who often lack the time or comparison tools to detect inflated baseline quotes."
+        },
+        {
+          "label": "D",
+          "text": "Equally troubling to competition authorities is the emergence of tacit algorithmic collusion. Traditional cartel law requires evidence of explicit human communication—secret emails or backroom meetings where rival executives agree to fix prices. However, reinforcement-learning pricing bots trained independently to maximize long-term profit can autonomously discover that undercutting a rival triggers swift automated retaliation, whereas matching higher margins stabilizes profits for both firms. Empirical studies of German retail petrol stations following the adoption of automated pricing software detected statistically significant margin increases even without any demonstrable collusion among human managers. Legal scholars warn that existing antitrust statutes—drafted for smoky boardrooms rather than opaque neural networks—struggle to assign culpability when supra-competitive pricing emerges solely from self-adjusting code reacting to public competitor feeds."
+        },
+        {
+          "label": "E",
+          "text": "Faced with these dual threats to fairness and competition, policymakers have debated several legislative remedies, none without trade-offs. Outright bans on frequent price updates risk reintroducing rigid pricing that worsens food waste in grocery chains and reduces incentives for off-peak discounts in energy and transit. By contrast, transparency mandates—requiring retailers to disclose whenever a quote is personalised and to display a thirty-day historical median price alongside promotional claims—preserve legitimate inventory flexibility while curbing deceptive urgency tactics. Several European competition regulators have also proposed algorithmic auditing powers allowing investigators to test retail software in simulated market sandboxes. Consumer advocacy groups have likewise pressed for plain-language opt-out controls enabling shoppers to browse standard anonymised catalogues without forfeiting warranty protection or delivery speed."
+        },
+        {
+          "label": "F",
+          "text": "Ultimately, the debate over algorithmic pricing exposes a deeper truth about markets: trust is not an optional decorative layer resting atop mathematical optimization, but an economic asset in its own right. Retailers that deploy opaque surge algorithms may boost quarterly revenue briefly, yet risk eroding long-term brand loyalty and inviting blunt statutory price caps. Designing pricing systems that remain intelligible, contestable, and bounded by clear public norms may therefore prove less a constraint on digital commerce than a prerequisite for its durable social acceptance. When merchants pair real-time inventory responsiveness with predictable price ceilings and transparent markdown histories, automated retail can capture genuine efficiency without alienating the public whose confidence sustains every functioning marketplace."
+        }
+      ],
+      "questions": [
+        {
+          "number": 27,
+          "type": "YNNG",
+          "prompt": "The writer acknowledges that rapid digital price updates can help reduce spoilage of perishable merchandise.",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "YES"
+          ],
+          "explanation": "Paragraph A and Paragraph E recognize that responsive pricing helps clear perishable stock and reduce food waste."
+        },
+        {
+          "number": 28,
+          "type": "YNNG",
+          "prompt": "Shoppers generally view price hikes caused by higher supplier costs as just as unfair as surge pricing during storms.",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "NO"
+          ],
+          "explanation": "Paragraph B contrasts the two, noting shoppers readily tolerate increases from rising wholesale costs but resent demand-spike surges."
+        },
+        {
+          "number": 29,
+          "type": "YNNG",
+          "prompt": "Low-income households consistently receive the steepest automated discounts under personalised online pricing.",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "NO"
+          ],
+          "explanation": "Paragraph C notes critics find opaque personalisation rarely favours low-income consumers in practice."
+        },
+        {
+          "number": 30,
+          "type": "YNNG",
+          "prompt": "Most European supermarket chains have voluntarily abandoned electronic shelf labels due to consumer boycotts.",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "NOT GIVEN"
+          ],
+          "explanation": "Paragraph A through Paragraph F never state that European supermarkets voluntarily abandoned electronic shelf labels."
+        },
+        {
+          "number": 31,
+          "type": "YNNG",
+          "prompt": "The writer argues that preserving public trust is economically valuable for digital retailers over the long run.",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "YES"
+          ],
+          "explanation": "Paragraph F explicitly frames trust as an economic asset in its own right and a prerequisite for durable acceptance."
+        },
+        {
+          "number": 32,
+          "type": "FILL_BLANK",
+          "prompt": "Economic term for physical printing and labour expenses incurred when changing paper price tags: ______ costs (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "menu"
+          ],
+          "explanation": "Paragraph A notes economists termed this friction menu costs."
+        },
+        {
+          "number": 33,
+          "type": "FILL_BLANK",
+          "prompt": "Behavioural economist whose experiments examined fairness perceptions in retail pricing: Daniel ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "Kahneman"
+          ],
+          "explanation": "Paragraph B cites behavioural experiments pioneered by Daniel Kahneman and colleagues."
+        },
+        {
+          "number": 34,
+          "type": "FILL_BLANK",
+          "prompt": "Retail sector in Germany where empirical studies linked automated software to higher profit margins: ______ stations (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "petrol"
+          ],
+          "explanation": "Paragraph D cites empirical studies of German retail petrol stations."
+        },
+        {
+          "number": 35,
+          "type": "FILL_BLANK",
+          "prompt": "Length of historical median price benchmark proposed under transparency rules: ______ days (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "30",
+            "thirty"
+          ],
+          "explanation": "Paragraph E mentions displaying a thirty-day historical median price alongside promotional claims."
+        },
+        {
+          "number": 36,
+          "type": "FILL_BLANK",
+          "prompt": "Controlled virtual testing environments proposed by European regulators to audit retail pricing software: market ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "sandboxes"
+          ],
+          "explanation": "Paragraph E notes proposals to test retail software in simulated market sandboxes."
+        },
+        {
+          "number": 37,
+          "type": "MCQ",
+          "prompt": "How does personalised surveillance pricing differ from standard dynamic pricing?",
+          "options": [
+            "A. It varies quotes across individual shoppers based on inferred willingness to pay",
+            "B. It updates store-wide prices only once per calendar month",
+            "C. It operates exclusively inside physical brick-and-mortar shops"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. It varies quotes across individual shoppers based on inferred willingness to pay"
+          ],
+          "explanation": "Paragraph C contrasts uniform hourly prices with personalised quotes tailored to individual digital profiles."
+        },
+        {
+          "number": 38,
+          "type": "MCQ",
+          "prompt": "Why does tacit algorithmic collusion complicate traditional anti-cartel enforcement?",
+          "options": [
+            "A. Bots can stabilize inflated prices without explicit human communication",
+            "B. Pricing software operates outside national tax jurisdictions",
+            "C. Machine-learning models always lower retail margins to zero"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Bots can stabilize inflated prices without explicit human communication"
+          ],
+          "explanation": "Paragraph D explains traditional law requires explicit human communication, whereas autonomous bots learn to avoid price wars independently."
+        },
+        {
+          "number": 39,
+          "type": "MCQ",
+          "prompt": "What drawback does the author identify in banning frequent price updates outright?",
+          "options": [
+            "A. It would raise internet bandwidth costs for retailers",
+            "B. It could increase grocery food waste and curb off-peak discounts",
+            "C. It would eliminate all wholesale supply chains"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. It could increase grocery food waste and curb off-peak discounts"
+          ],
+          "explanation": "Paragraph E warns outright bans worsen food waste and reduce incentives for off-peak discounts."
+        },
+        {
+          "number": 40,
+          "type": "MCQ",
+          "prompt": "What is the central conclusion of Paragraph F?",
+          "options": [
+            "A. Mathematical optimization renders consumer goodwill obsolete",
+            "B. Transparent, norm-bounded pricing protects both brand loyalty and market freedom",
+            "C. Statutory price caps are the only reliable tool for e-commerce"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Transparent, norm-bounded pricing protects both brand loyalty and market freedom"
+          ],
+          "explanation": "Paragraph F concludes that intelligible, norm-bounded systems protect brand loyalty and prevent blunt statutory caps."
+        }
+      ]
+    }
+  ]
+}

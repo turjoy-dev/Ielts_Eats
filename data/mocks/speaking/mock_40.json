@@ -1,0 +1,34 @@
+{
+  "mock_number": 40,
+  "slug": "space-exploration-satellites-astronomy",
+  "title": "Space Exploration, Satellites & Astronomy",
+  "category": "Science & Space",
+  "difficulty": "Band 7.0 - 9.0",
+  "part1_questions_json": [
+    "Can you see many stars in the night sky from where you currently live?",
+    "Were you ever fascinated by planets, astronauts, or space travel as a child?",
+    "Do you enjoy watching science-fiction films set in outer space?",
+    "Have you ever seen a solar or lunar eclipse in person?"
+  ],
+  "part2_cue_card_json": {
+    "prompt": "Describe a space mission, astronomical discovery, or night-sky event that fascinated you.",
+    "bullets": [
+      "What the mission or celestial event was",
+      "How you heard about or observed it",
+      "What made it scientifically or visually remarkable",
+      "Explain why humanity's curiosity about space matters to you"
+    ],
+    "rounding_off_questions": [
+      "Would you ever sign up for a short orbital spaceflight if it became affordable?",
+      "Do you follow space agency updates or telescope images online?"
+    ],
+    "prep_seconds": 60,
+    "speak_seconds": 120
+  },
+  "part3_questions_json": [
+    "How do earth-observation satellites quietly improve everyday life in weather forecasting and agriculture?",
+    "Should private aerospace billionaires be permitted to launch tens of thousands of low-orbit satellites without strict global limits?",
+    "How can international treaties prevent space debris from making crucial orbital lanes unusable?",
+    "Is sending human astronauts to Mars worth the immense cost compared to robotic exploration probes?"
+  ]
+}

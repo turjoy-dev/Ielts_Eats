@@ -1,0 +1,35 @@
+{
+  "mock_number": 29,
+  "slug": "decision-making-and-advice",
+  "title": "Major Decisions & Seeking Advice",
+  "category": "Personal Growth",
+  "difficulty": "Band 6.5 - 8.5",
+  "part1_questions_json": [
+    "Who do you usually turn to first when you need advice on a difficult choice?",
+    "Do you tend to make decisions quickly or analyze every pros-and-cons list?",
+    "Has a friend ever asked you for important advice?",
+    "Do you find it easy to choose what to order at a restaurant with a huge menu?",
+    "Do you usually write down your thoughts when facing a complex choice?"
+  ],
+  "part2_cue_card_json": {
+    "prompt": "Describe an important decision you made that took a long time to think through.",
+    "bullets": [
+      "What the decision was about",
+      "What options you had to weigh",
+      "Whose advice you listened to",
+      "Explain how that choice turned out in the long run"
+    ],
+    "prep_seconds": 60,
+    "speak_seconds": 120,
+    "rounding_off_questions": [
+      "If you faced the exact same choice today, would you decide the same way?",
+      "Did anyone disagree with your decision at the time?"
+    ]
+  },
+  "part3_questions_json": [
+    "Why do young people today face more career-choice anxiety than their grandparents did?",
+    "Is advice from older family members still relevant in fast-changing modern industries?",
+    "How can having too many choices actually make decision-making harder?",
+    "In what situations can algorithmic recommendations help or distort major personal decisions?"
+  ]
+}

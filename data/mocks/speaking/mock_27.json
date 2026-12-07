@@ -1,0 +1,35 @@
+{
+  "mock_number": 27,
+  "slug": "privacy-and-cybersecurity",
+  "title": "Digital Privacy & Cybersecurity",
+  "category": "Technology & Law",
+  "difficulty": "Band 7.0 - 8.5",
+  "part1_questions_json": [
+    "How careful are you about sharing personal photos or location data online?",
+    "Have you ever received a suspicious scam message or phishing email?",
+    "Do you read privacy policies before installing new apps?",
+    "Do you use two-factor authentication or a password manager on your accounts?",
+    "How often do you review app permissions on your smartphone?"
+  ],
+  "part2_cue_card_json": {
+    "prompt": "Describe a time when you had to solve a frustrating technical or online security problem.",
+    "bullets": [
+      "What the technical issue was",
+      "How you noticed something was wrong",
+      "What steps you took to fix it",
+      "Explain how it changed the way you use digital devices"
+    ],
+    "prep_seconds": 60,
+    "speak_seconds": 120,
+    "rounding_off_questions": [
+      "Did you have to ask a specialist for help, or did you resolve it yourself?",
+      "Have you experienced a similar technical issue since then?"
+    ]
+  },
+  "part3_questions_json": [
+    "Should tech platforms be legally fined if they monetize user data without clear consent?",
+    "How can governments balance public surveillance for safety with individual privacy rights?",
+    "Why are elderly internet users especially vulnerable to online financial fraud?",
+    "How should international law address cross-border cybercrime and identity theft?"
+  ]
+}

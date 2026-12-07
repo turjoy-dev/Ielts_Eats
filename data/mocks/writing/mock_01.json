@@ -1,0 +1,87 @@
+{
+  "mock_number": 1,
+  "slug": "writing-academic-mock-01",
+  "title": "Academic Writing Mock 01: Urban Commuting & Public Transport",
+  "exam_track": "Academic",
+  "duration_minutes": 60,
+  "task1": {
+    "slug": "t1-urban-commute-modes",
+    "task_type": "TASK_1",
+    "exam_track": "Academic",
+    "category": "Line Graph",
+    "title": "Daily Commuter Mode Share in Metro Northfield (2000–2025)",
+    "prompt_text": "The line graph illustrates the percentage of daily commuters in Metro Northfield using four different modes of transport between 2000 and 2025. Summarize the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.",
+    "chart_data_json": {
+      "type": "line_graph",
+      "caption": "Metro Northfield Daily Commuter Mode Share (%), 2000–2025",
+      "unit": "%",
+      "x_labels": [
+        "2000",
+        "2005",
+        "2010",
+        "2015",
+        "2020",
+        "2025"
+      ],
+      "series": [
+        {
+          "name": "Private Car",
+          "values": [
+            62,
+            58,
+            54,
+            48,
+            41,
+            35
+          ]
+        },
+        {
+          "name": "Metro Rail",
+          "values": [
+            18,
+            21,
+            24,
+            28,
+            33,
+            39
+          ]
+        },
+        {
+          "name": "Bus Rapid Transit",
+          "values": [
+            15,
+            15,
+            14,
+            14,
+            14,
+            12
+          ]
+        },
+        {
+          "name": "Cycling & E-Bike",
+          "values": [
+            5,
+            6,
+            8,
+            10,
+            12,
+            14
+          ]
+        }
+      ]
+    },
+    "min_words": 150,
+    "recommended_minutes": 20
+  },
+  "task2": {
+    "slug": "t2-public-transit-vs-roads",
+    "task_type": "TASK_2",
+    "exam_track": "Academic",
+    "category": "Opinion (Agree/Disagree)",
+    "title": "Investing in Public Transport vs. Expanding Highways",
+    "prompt_text": "The most effective way for governments to solve growing traffic congestion in major cities is to invest exclusively in public railway and bus networks rather than building wider roads. To what extent do you agree or disagree?\n\nWrite at least 250 words.",
+    "chart_data_json": null,
+    "min_words": 250,
+    "recommended_minutes": 40
+  }
+}

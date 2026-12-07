@@ -1,0 +1,92 @@
+{
+  "mock_number": 20,
+  "slug": "writing-academic-mock-20",
+  "title": "Academic Writing Mock 20: Household Spending & Financial Literacy",
+  "exam_track": "Academic",
+  "duration_minutes": 60,
+  "task1": {
+    "slug": "t1-m20-household-expenditure-brackets",
+    "task_type": "TASK_1",
+    "exam_track": "Academic",
+    "category": "Pie Charts",
+    "title": "Household Expenditure Allocation by Income Bracket in 2025",
+    "prompt_text": "The two pie charts compare the percentage of annual disposable income spent across six household categories by lower-income and higher-income urban households in 2025. Summarize the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.",
+    "chart_data_json": {
+      "type": "pie_chart",
+      "caption": "Urban Household Expenditure Breakdown by Income Bracket (%), 2025",
+      "charts": [
+        {
+          "title": "Lower-Income Quintile",
+          "slices": [
+            {
+              "label": "Housing & Rent",
+              "value": 42
+            },
+            {
+              "label": "Food & Groceries",
+              "value": 23
+            },
+            {
+              "label": "Transport & Commuting",
+              "value": 14
+            },
+            {
+              "label": "Utilities & Healthcare",
+              "value": 12
+            },
+            {
+              "label": "Education & Childcare",
+              "value": 5
+            },
+            {
+              "label": "Savings & Leisure",
+              "value": 4
+            }
+          ]
+        },
+        {
+          "title": "Higher-Income Quintile",
+          "slices": [
+            {
+              "label": "Housing & Rent",
+              "value": 24
+            },
+            {
+              "label": "Food & Groceries",
+              "value": 11
+            },
+            {
+              "label": "Transport & Commuting",
+              "value": 12
+            },
+            {
+              "label": "Utilities & Healthcare",
+              "value": 10
+            },
+            {
+              "label": "Education & Childcare",
+              "value": 13
+            },
+            {
+              "label": "Savings & Leisure",
+              "value": 30
+            }
+          ]
+        }
+      ]
+    },
+    "min_words": 150,
+    "recommended_minutes": 20
+  },
+  "task2": {
+    "slug": "t2-m20-youth-debt-financial-literacy",
+    "task_type": "TASK_2",
+    "exam_track": "Academic",
+    "category": "Two-Part Question",
+    "title": "Rising Youth Consumer Debt & School Financial Literacy",
+    "prompt_text": "Consumer debt driven by digital credit cards and buy-now-pay-later platforms has climbed rapidly among young adults in recent years. Why is this phenomenon accelerating, and should secondary schools make practical financial literacy a compulsory core subject?\n\nWrite at least 250 words.",
+    "chart_data_json": null,
+    "min_words": 250,
+    "recommended_minutes": 40
+  }
+}

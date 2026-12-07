@@ -1,0 +1,35 @@
+{
+  "mock_number": 18,
+  "slug": "shopping-and-ecommerce",
+  "title": "Shopping Habits & E-Commerce",
+  "category": "Consumer Life",
+  "difficulty": "Band 6.0 - 8.0",
+  "part1_questions_json": [
+    "Do you prefer shopping in physical stores or ordering online?",
+    "How much attention do you pay to online product reviews before buying?",
+    "What kind of products would you never buy without seeing in person?",
+    "Do you enjoy browsing window displays even when you have nothing specific to buy?",
+    "How often do you return items that you ordered online?"
+  ],
+  "part2_cue_card_json": {
+    "prompt": "Describe a small local shop or street market you enjoy visiting.",
+    "bullets": [
+      "Where it is located and what it sells",
+      "What the atmosphere and customer service are like",
+      "How often you visit it",
+      "Explain why you prefer it to large chain stores or online platforms"
+    ],
+    "prep_seconds": 60,
+    "speak_seconds": 120,
+    "rounding_off_questions": [
+      "Have you recommended that local shop to friends or visitors?",
+      "Do you think that neighborhood market will still be thriving ten years from now?"
+    ]
+  },
+  "part3_questions_json": [
+    "What happens to local high streets when e-commerce dominates retail?",
+    "How trustworthy are customer reviews and influencer endorsements today?",
+    "Should online retailers be required to charge extra for next-day delivery to cut emissions?",
+    "How can small independent retailers compete effectively against global e-commerce marketplaces?"
+  ]
+}

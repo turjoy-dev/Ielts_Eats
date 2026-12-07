@@ -1,0 +1,34 @@
+{
+  "mock_number": 43,
+  "slug": "circular-economy-repair-minimalism",
+  "title": "Circular Economy, Repair & Minimalism",
+  "category": "Lifestyle & Sustainability",
+  "difficulty": "Band 6.5 - 8.5",
+  "part1_questions_json": [
+    "When an electronic gadget or pair of shoes breaks, do you usually repair or replace it?",
+    "Do you prefer keeping a minimalist room with few possessions or surrounding yourself with keepsakes?",
+    "Have you ever bought second-hand books, furniture, or electronics?",
+    "How often do you declutter unused items from your home?"
+  ],
+  "part2_cue_card_json": {
+    "prompt": "Describe an item you repaired, repurposed, or bought second-hand that served you well.",
+    "bullets": [
+      "What the item was and how you acquired or fixed it",
+      "Why you chose not to buy a brand-new replacement",
+      "How long it continued to work for you",
+      "Explain how that experience affected your attitude toward consumer goods"
+    ],
+    "rounding_off_questions": [
+      "Are repair shops easy to find in your neighborhood?",
+      "Do your friends share similar views on buying second-hand items?"
+    ],
+    "prep_seconds": 60,
+    "speak_seconds": 120
+  },
+  "part3_questions_json": [
+    "Why do electronics manufacturers sometimes design smartphones and appliances that are difficult for owners to repair?",
+    "How could strict right-to-repair legislation transform the global consumer electronics industry?",
+    "Why is second-hand fashion becoming socially prestigious among younger buyers after decades of stigma?",
+    "Can a modern capitalist economy thrive if citizens buy fewer physical goods and keep them far longer?"
+  ]
+}

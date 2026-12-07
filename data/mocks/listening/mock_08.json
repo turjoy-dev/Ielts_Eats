@@ -1,0 +1,696 @@
+{
+  "mock_number": 8,
+  "exam_standard": "2026 CD-IELTS",
+  "slug": "listening-full-mock-08",
+  "title": "Listening Mock 08 — Allotment Plot Rental, Canal Boat Festival & Tidal Lagoons",
+  "duration_minutes": 30,
+  "sections_json": [
+    {
+      "part": 1,
+      "title": "Part 1: Municipal Vegetable Allotment Plot Application (Q1–10)",
+      "context": "You will hear a telephone conversation between a council parks officer and a local resident applying to rent a municipal vegetable allotment plot.",
+      "script_turns": [
+        {
+          "speaker": "Officer",
+          "text": "Greenfield Council Parks Department, Martin speaking. How can I help?"
+        },
+        {
+          "speaker": "Applicant",
+          "text": "Hi Martin, I'm calling to apply for one of the council vegetable allotment plots at Meadowside."
+        },
+        {
+          "speaker": "Officer",
+          "text": "Lovely — we've actually just cleared four overgrown plots there this week! Let's get your details on the register. What's your full name?"
+        },
+        {
+          "speaker": "Applicant",
+          "text": "Nadia Kowalski — K-O-W-A-L-S-K-I."
+        },
+        {
+          "speaker": "Officer",
+          "text": "Thanks, Nadia. And your residential street address? Remember applicants must live within the borough boundary."
+        },
+        {
+          "speaker": "Applicant",
+          "text": "Yes, I live at 19 Elmwood Terrace — sorry, 19 Elmwood Crescent, not Terrace. Postcode GL4 7NP."
+        },
+        {
+          "speaker": "Officer",
+          "text": "19 Elmwood Crescent, got it. Now, we offer full-sized plots at £94 per year, or starter half-plots at £52 per year. Most first-time growers find a half-plot much easier to keep weed-free."
+        },
+        {
+          "speaker": "Applicant",
+          "text": "I'd originally thought about a full plot, actually, but since I work full time, let's go for a starter half-plot instead."
+        },
+        {
+          "speaker": "Officer",
+          "text": "Very wise choice! There's also a refundable £20 key deposit for the padlock on the main vehicle gate. Water troughs are included in your annual rent."
+        },
+        {
+          "speaker": "Applicant",
+          "text": "Brilliant. Are we allowed to put up a small wooden shed or keep chickens?"
+        },
+        {
+          "speaker": "Officer",
+          "text": "Tool sheds up to 2 metres wide are fine with written permission, and compost bins are actively encouraged. However, livestock including hens aren't permitted at Meadowside because of foxes near the brook."
+        },
+        {
+          "speaker": "Applicant",
+          "text": "Fair enough, I just want to grow tomatoes, courgettes, and herbs anyway. When can I view the available plot?"
+        },
+        {
+          "speaker": "Officer",
+          "text": "Our site steward, Brenda, does induction walk-rounds every Saturday at 10:30 — meet her beside the blue noticeboard inside the east entrance. Please bring a recent utility bill as proof of borough residency."
+        }
+      ],
+      "questions": [
+        {
+          "number": 1,
+          "type": "FILL_BLANK",
+          "prompt": "Allotment site requested by applicant: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "Meadowside"
+          ],
+          "explanation": "Nadia applies for a plot at the Meadowside allotment site."
+        },
+        {
+          "number": 2,
+          "type": "FILL_BLANK",
+          "prompt": "Applicant surname: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "Kowalski"
+          ],
+          "explanation": "She spells her surname K-O-W-A-L-S-K-I."
+        },
+        {
+          "number": 3,
+          "type": "FILL_BLANK",
+          "prompt": "Corrected residential address: 19 Elmwood ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "Crescent"
+          ],
+          "explanation": "She self-corrects from Elmwood Terrace to Elmwood Crescent."
+        },
+        {
+          "number": 4,
+          "type": "FILL_BLANK",
+          "prompt": "Applicant postcode: ______ (WRITE LETTERS AND NUMBERS)",
+          "options": [],
+          "accepted_answers": [
+            "GL4 7NP",
+            "GL47NP"
+          ],
+          "explanation": "Nadia gives her postcode as GL4 7NP."
+        },
+        {
+          "number": 5,
+          "type": "FILL_BLANK",
+          "prompt": "Annual rent for the chosen starter half-plot: £______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "52"
+          ],
+          "explanation": "She switches from a full plot (£94) to a starter half-plot at £52 per year."
+        },
+        {
+          "number": 6,
+          "type": "FILL_BLANK",
+          "prompt": "Refundable deposit for the main gate key: £______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "20"
+          ],
+          "explanation": "Martin notes a refundable £20 key deposit for the gate padlock."
+        },
+        {
+          "number": 7,
+          "type": "FILL_BLANK",
+          "prompt": "Maximum permitted width for a tool shed: ______ metres (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "2",
+            "two"
+          ],
+          "explanation": "Tool sheds up to 2 metres wide are allowed with written permission."
+        },
+        {
+          "number": 8,
+          "type": "FILL_BLANK",
+          "prompt": "Wildlife reason hens are prohibited at Meadowside: nearby ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "foxes"
+          ],
+          "explanation": "Livestock including hens are not permitted because of foxes near the brook."
+        },
+        {
+          "number": 9,
+          "type": "FILL_BLANK",
+          "prompt": "Saturday induction meeting time with site steward Brenda: ______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "10:30"
+          ],
+          "explanation": "Brenda conducts walk-rounds every Saturday at 10:30."
+        },
+        {
+          "number": 10,
+          "type": "FILL_BLANK",
+          "prompt": "Document required to confirm borough residency: recent ______ bill (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "utility"
+          ],
+          "explanation": "Martin asks her to bring a recent utility bill."
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "title": "Part 2: Annual Canal Boat Heritage Festival Briefing & Map (Q11–20)",
+      "context": "You will hear an event organiser briefing festival visitors on schedules and the basin layout at the Stourbridge Canal Boat Heritage Festival.",
+      "script_turns": [
+        {
+          "speaker": "Organiser",
+          "text": "Good morning everyone, and welcome to the 24th Annual Stourbridge Canal Boat Heritage Festival. We've got over seventy painted narrowboats moored along the basin this weekend."
+        },
+        {
+          "speaker": "Organiser",
+          "text": "A quick heads-up on transport: the free vintage shuttle bus from the railway station was advertised to run every twenty minutes, but due to bridge repairs on High Street it's actually running every 30 minutes until 17:00."
+        },
+        {
+          "speaker": "Organiser",
+          "text": "If you're hoping to join a forty-minute narrowboat cruise through the historic brick tunnel, grab a wristband early — boats depart on the hour and lifejackets are mandatory for under-tens."
+        },
+        {
+          "speaker": "Organiser",
+          "text": "We're also proud to be a single-use plastic-free festival this year, so please return your reusable festival cups to any stall to reclaim your £2 deposit."
+        },
+        {
+          "speaker": "Organiser",
+          "text": "Now let's look at the basin map in your programme. Standing at the Stone Footbridge on the south side, immediately along the western towpath is Zone A — the Floating Craft Market, where boat-dwellers sell hand-painted enamelware and knitted woollens straight from their decks."
+        },
+        {
+          "speaker": "Organiser",
+          "text": "Just north of the craft market beside the old lock gates is Zone B, the Traditional Rope & Knot Stage, hosting live demonstrations of fender weaving every afternoon."
+        },
+        {
+          "speaker": "Organiser",
+          "text": "Crossing over to the central brick island inside the basin, Zone C is our Acoustic Folk Bandstand, featuring shanty choirs and fiddle groups all weekend."
+        },
+        {
+          "speaker": "Organiser",
+          "text": "Over on the eastern quayside facing the bandstand sits Zone D, the Artisan Street Food Wharf, with wood-fired flatbreads, local cider, and vegan curries."
+        },
+        {
+          "speaker": "Organiser",
+          "text": "Finally, at the northernmost tip next to the old weighbridge cottage is Zone E, the Canal Engineering Pavilion, where scale working lock models show how nineteenth-century barges climbed steep hills."
+        }
+      ],
+      "questions": [
+        {
+          "number": 11,
+          "type": "FILL_BLANK",
+          "prompt": "Approximate number of painted narrowboats moored at the festival: over ______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "70",
+            "seventy"
+          ],
+          "explanation": "The organiser notes over seventy painted narrowboats are moored along the basin."
+        },
+        {
+          "number": 12,
+          "type": "FILL_BLANK",
+          "prompt": "Revised shuttle bus frequency from the railway station: every ______ minutes (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "30",
+            "thirty"
+          ],
+          "explanation": "Advertised every 20 minutes, but bridge repairs changed it to every 30 minutes."
+        },
+        {
+          "number": 13,
+          "type": "FILL_BLANK",
+          "prompt": "Duration of the narrowboat cruise through the brick tunnel: ______ minutes (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "40",
+            "forty"
+          ],
+          "explanation": "Each tunnel cruise lasts forty minutes."
+        },
+        {
+          "number": 14,
+          "type": "FILL_BLANK",
+          "prompt": "Refundable deposit charged on reusable festival cups: £______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "2",
+            "two"
+          ],
+          "explanation": "Returning reusable cups reclaims the £2 deposit."
+        },
+        {
+          "number": 15,
+          "type": "MCQ",
+          "prompt": "What safety requirement applies to children under ten on the tunnel cruise?",
+          "options": [
+            "A. Wearing a lifejacket is mandatory",
+            "B. Sitting inside the forward cabin only",
+            "C. Holding an adult lanyard at all times"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Wearing a lifejacket is mandatory"
+          ],
+          "explanation": "Lifejackets are mandatory for under-tens on the narrowboat cruises."
+        },
+        {
+          "number": 16,
+          "type": "MAP_LABEL",
+          "prompt": "Map Location — Floating Craft Market (enamelware & woollens):",
+          "options": [
+            "A. Zone A",
+            "B. Zone B",
+            "C. Zone C",
+            "D. Zone D",
+            "E. Zone E"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Zone A"
+          ],
+          "explanation": "Zone A stretches along the western towpath from the Stone Footbridge."
+        },
+        {
+          "number": 17,
+          "type": "MAP_LABEL",
+          "prompt": "Map Location — Traditional Rope & Knot Stage:",
+          "options": [
+            "A. Zone A",
+            "B. Zone B",
+            "C. Zone C",
+            "D. Zone D",
+            "E. Zone E"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Zone B"
+          ],
+          "explanation": "Zone B sits just north of the craft market beside the old lock gates."
+        },
+        {
+          "number": 18,
+          "type": "MAP_LABEL",
+          "prompt": "Map Location — Acoustic Folk Bandstand:",
+          "options": [
+            "A. Zone A",
+            "B. Zone B",
+            "C. Zone C",
+            "D. Zone D",
+            "E. Zone E"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Zone C"
+          ],
+          "explanation": "Zone C occupies the central brick island inside the basin."
+        },
+        {
+          "number": 19,
+          "type": "MAP_LABEL",
+          "prompt": "Map Location — Artisan Street Food Wharf:",
+          "options": [
+            "A. Zone A",
+            "B. Zone B",
+            "C. Zone C",
+            "D. Zone D",
+            "E. Zone E"
+          ],
+          "accepted_answers": [
+            "D",
+            "D. Zone D"
+          ],
+          "explanation": "Zone D lies on the eastern quayside facing the bandstand."
+        },
+        {
+          "number": 20,
+          "type": "MAP_LABEL",
+          "prompt": "Map Location — Canal Engineering Pavilion (working lock models):",
+          "options": [
+            "A. Zone A",
+            "B. Zone B",
+            "C. Zone C",
+            "D. Zone D",
+            "E. Zone E"
+          ],
+          "accepted_answers": [
+            "E",
+            "E. Zone E"
+          ],
+          "explanation": "Zone E is at the northernmost tip next to the weighbridge cottage."
+        }
+      ]
+    },
+    {
+      "part": 3,
+      "title": "Part 3: Medieval Glassmaking Kiln Reconstruction Seminar (Q21–30)",
+      "context": "You will hear two experimental archaeology students, Farah and Tom, discussing their wood-fired medieval glass kiln project with Dr. Evans.",
+      "script_turns": [
+        {
+          "speaker": "Dr. Evans",
+          "text": "Well done on firing the replica fourteenth-century forest-glass kiln, Farah and Tom. Did you manage to reach the target melting temperature?"
+        },
+        {
+          "speaker": "Farah",
+          "text": "Eventually, yes! We'd aimed for 1,100 degrees Celsius using dry oak logs, though our thermocouple plateaued at 980 until we narrowed the flue chimney — after that it climbed smoothly to 1,140 degrees."
+        },
+        {
+          "speaker": "Tom",
+          "text": "And testing four medieval raw ingredients taught us way more than reading manuscripts alone: beechwood ash, river sand, bracken ash, and crushed chalk."
+        },
+        {
+          "speaker": "Dr. Evans",
+          "text": "Walk me through what each flux and silica source actually did in the clay crucibles."
+        },
+        {
+          "speaker": "Farah",
+          "text": "Well, the beechwood ash acted as our primary potash flux, dropping the melting point dramatically, though it left a distinctive pale olive-green tint from trace iron."
+        },
+        {
+          "speaker": "Tom",
+          "text": "The local river sand provided plenty of silica cheaply, yet it contained stubborn quartz pebbles that didn't dissolve properly unless we sieved and washed it twice."
+        },
+        {
+          "speaker": "Dr. Evans",
+          "text": "And I remember you were curious about bracken ash from woodland ferns."
+        },
+        {
+          "speaker": "Farah",
+          "text": "Right — bracken ash produced a surprisingly clearer, brighter glass than beechwood, except you had to harvest enormous bundles of dried fern just to fill one small crucible."
+        },
+        {
+          "speaker": "Tom",
+          "text": "Finally, adding crushed chalk stabilized the finished vessels so they didn't turn cloudy or crack when exposed to damp air during cooling."
+        },
+        {
+          "speaker": "Dr. Evans",
+          "text": "Fascinating. How long did the slow annealing chamber take to cool your finished beakers without shattering?"
+        },
+        {
+          "speaker": "Farah",
+          "text": "We initially guessed six hours, actually, but our first two test beakers snapped in half — we had to extend annealing to 14 hours inside sealed warm embers."
+        },
+        {
+          "speaker": "Dr. Evans",
+          "text": "That failure is gold for your discussion section! Don't hide the cracked beakers — photograph their fracture lines and compare them against the medieval waste dumps excavated in Surrey."
+        }
+      ],
+      "questions": [
+        {
+          "number": 21,
+          "type": "FILL_BLANK",
+          "prompt": "Peak kiln temperature achieved after narrowing the flue chimney: ______ degrees Celsius (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "1140",
+            "1,140"
+          ],
+          "explanation": "It plateaued at 980°C before climbing to 1,140°C after narrowing the chimney."
+        },
+        {
+          "number": 22,
+          "type": "FILL_BLANK",
+          "prompt": "Type of seasoned firewood burned in the replica kiln: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "oak"
+          ],
+          "explanation": "Farah mentions firing the kiln using dry oak logs."
+        },
+        {
+          "number": 23,
+          "type": "MATCHING",
+          "prompt": "Match ingredient role — Beechwood ash:",
+          "options": [
+            "A. Cheap silica source requiring double sieving",
+            "B. Primary potash flux producing an olive-green tint",
+            "C. Clearer glass but required huge harvest volumes",
+            "D. Stabilized glass against damp-air clouding"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Primary potash flux producing an olive-green tint"
+          ],
+          "explanation": "Farah explains beechwood ash lowered the melting point but left a pale olive-green tint."
+        },
+        {
+          "number": 24,
+          "type": "MATCHING",
+          "prompt": "Match ingredient role — Local river sand:",
+          "options": [
+            "A. Cheap silica source requiring double sieving",
+            "B. Primary potash flux producing an olive-green tint",
+            "C. Clearer glass but required huge harvest volumes",
+            "D. Stabilized glass against damp-air clouding"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Cheap silica source requiring double sieving"
+          ],
+          "explanation": "Tom notes river sand had stubborn quartz pebbles requiring double sieving and washing."
+        },
+        {
+          "number": 25,
+          "type": "MATCHING",
+          "prompt": "Match ingredient role — Bracken ash:",
+          "options": [
+            "A. Cheap silica source requiring double sieving",
+            "B. Primary potash flux producing an olive-green tint",
+            "C. Clearer glass but required huge harvest volumes",
+            "D. Stabilized glass against damp-air clouding"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Clearer glass but required huge harvest volumes"
+          ],
+          "explanation": "Farah notes bracken ash gave clearer glass but needed enormous bundles of dried fern."
+        },
+        {
+          "number": 26,
+          "type": "MATCHING",
+          "prompt": "Match ingredient role — Crushed chalk:",
+          "options": [
+            "A. Cheap silica source requiring double sieving",
+            "B. Primary potash flux producing an olive-green tint",
+            "C. Clearer glass but required huge harvest volumes",
+            "D. Stabilized glass against damp-air clouding"
+          ],
+          "accepted_answers": [
+            "D",
+            "D. Stabilized glass against damp-air clouding"
+          ],
+          "explanation": "Tom states crushed chalk prevented clouding or cracking in damp air."
+        },
+        {
+          "number": 27,
+          "type": "FILL_BLANK",
+          "prompt": "Trace mineral responsible for the olive-green colour in beechwood glass: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "iron"
+          ],
+          "explanation": "Farah attributes the olive-green tint to trace iron."
+        },
+        {
+          "number": 28,
+          "type": "FILL_BLANK",
+          "prompt": "Extended annealing time required to stop beakers snapping: ______ hours (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "14",
+            "fourteen"
+          ],
+          "explanation": "After 6-hour trials snapped, they extended annealing to 14 hours in warm embers."
+        },
+        {
+          "number": 29,
+          "type": "MCQ",
+          "prompt": "What does Dr. Evans advise the students to do with their cracked test beakers?",
+          "options": [
+            "A. Discard them and only display intact replicas",
+            "B. Photograph the fractures and compare them with excavated waste",
+            "C. Remelt them to measure recycled glass purity"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Photograph the fractures and compare them with excavated waste"
+          ],
+          "explanation": "Dr. Evans urges them to photograph the fracture lines and compare them with Surrey waste dumps."
+        },
+        {
+          "number": 30,
+          "type": "FILL_BLANK",
+          "prompt": "English county where comparable medieval glass waste dumps were excavated: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "Surrey"
+          ],
+          "explanation": "Dr. Evans references excavated medieval waste dumps in Surrey."
+        }
+      ]
+    },
+    {
+      "part": 4,
+      "title": "Part 4: Tidal Barrage & Lagoon Renewable Power Engineering (Q31–40)",
+      "context": "You will hear an engineering lecture comparing tidal barrages and offshore tidal lagoons as predictable renewable electricity sources.",
+      "script_turns": [
+        {
+          "speaker": "Lecturer",
+          "text": "Good morning. Unlike wind and solar generation, which fluctuate with passing clouds and pressure systems, ocean tides follow lunar gravitational cycles predictable to the minute centuries in advance. Firstly, let's distinguish the two main tidal-range architectures: estuary barrages and coastal lagoons."
+        },
+        {
+          "speaker": "Lecturer",
+          "text": "A tidal barrage spans the entire width of a river estuary with a concrete dam housing reversible bulb turbines. The world's oldest large-scale example, at La Rance in France, has operated reliably since 1966, proving that marine concrete and stainless-steel runners can endure decades of salt corrosion."
+        },
+        {
+          "speaker": "Lecturer",
+          "text": "However, spanning an entire estuary carries serious ecological consequences. By throttling tidal flushing, barrages trap upstream river sediment, shrink intertidal mudflats vital to migratory wading birds, and obstruct migratory fish such as Atlantic salmon."
+        },
+        {
+          "speaker": "Lecturer",
+          "text": "Turning now to coastal tidal lagoons: instead of damming a whole river mouth, engineers construct a U-shaped rock-fill seawall attached to a shallow stretch of coastline. Water flows in through sluice gates on the rising tide, is held briefly at high water to create a height difference, and then drives turbines on both the ebb and flood cycles."
+        },
+        {
+          "speaker": "Lecturer",
+          "text": "Because the main river channel remains completely unobstructed, lagoons preserve natural fish migration routes and dramatically lower siltation risks. Furthermore, their rock-armour bunds can double as coastal flood defences and public promenade walkways."
+        },
+        {
+          "speaker": "Lecturer",
+          "text": "Nevertheless, tidal lagoons face one formidable hurdle: upfront capital cost. Constructing a ten-kilometre marine seawall requires millions of tonnes of quarried granite and years of heavy offshore dredging before a single kilowatt-hour is sold. Consequently, even though a lagoon's operational lifespan exceeds 120 years — four times that of an offshore wind turbine — private investors often shy away from multi-decade payback horizons."
+        },
+        {
+          "speaker": "Lecturer",
+          "text": "In conclusion, tidal range power makes the strongest financial sense when co-funded as multi-purpose public infrastructure, combining predictable baseload electricity with long-term sea-level flood protection."
+        }
+      ],
+      "questions": [
+        {
+          "number": 31,
+          "type": "FILL_BLANK",
+          "prompt": "Astronomical force making ocean tides predictable centuries ahead: ______ gravity (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "lunar"
+          ],
+          "explanation": "Tides follow lunar gravitational cycles predictable to the minute."
+        },
+        {
+          "number": 32,
+          "type": "FILL_BLANK",
+          "prompt": "Year when the La Rance tidal barrage in France began operating: ______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "1966"
+          ],
+          "explanation": "The La Rance barrage has operated reliably since 1966."
+        },
+        {
+          "number": 33,
+          "type": "FILL_BLANK",
+          "prompt": "Coastal bird habitat reduced when barrages trap upstream sediment: intertidal ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "mudflats"
+          ],
+          "explanation": "Barrages shrink intertidal mudflats vital to migratory wading birds."
+        },
+        {
+          "number": 34,
+          "type": "FILL_BLANK",
+          "prompt": "Migratory fish species obstructed by full-estuary barrages: Atlantic ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "salmon"
+          ],
+          "explanation": "Barrages obstruct migratory fish such as Atlantic salmon."
+        },
+        {
+          "number": 35,
+          "type": "MCQ",
+          "prompt": "How does a coastal tidal lagoon differ physically from an estuary barrage?",
+          "options": [
+            "A. It uses a U-shaped seawall along the coast without blocking the river mouth",
+            "B. It floats offshore anchored by steel chains",
+            "C. It relies on deep-ocean thermal currents instead of tide height"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. It uses a U-shaped seawall along the coast without blocking the river mouth"
+          ],
+          "explanation": "Engineers build a U-shaped rock-fill seawall attached to the coast, leaving the river channel unobstructed."
+        },
+        {
+          "number": 36,
+          "type": "FILL_BLANK",
+          "prompt": "Water-control openings admitting incoming tides into a lagoon: ______ gates (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "sluice"
+          ],
+          "explanation": "Water flows in through sluice gates on the rising tide."
+        },
+        {
+          "number": 37,
+          "type": "FILL_BLANK",
+          "prompt": "Quarried stone needed in millions of tonnes to construct a marine lagoon seawall: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "granite"
+          ],
+          "explanation": "Constructing a ten-kilometre seawall requires millions of tonnes of quarried granite."
+        },
+        {
+          "number": 38,
+          "type": "FILL_BLANK",
+          "prompt": "Expected operational lifespan of a tidal lagoon exceeds ______ years (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "120"
+          ],
+          "explanation": "A lagoon's operational lifespan exceeds 120 years."
+        },
+        {
+          "number": 39,
+          "type": "FILL_BLANK",
+          "prompt": "Secondary civic benefit offered by rock-armour lagoon walls alongside public walkways: coastal ______ defences (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "flood"
+          ],
+          "explanation": "Rock-armour bunds double as coastal flood defences."
+        },
+        {
+          "number": 40,
+          "type": "MCQ",
+          "prompt": "According to the lecturer, how can tidal range projects become financially viable?",
+          "options": [
+            "A. By replacing concrete with biodegradable composites",
+            "B. By co-funding them as multi-purpose electricity and flood-protection infrastructure",
+            "C. By operating turbines only during spring equinox tides"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. By co-funding them as multi-purpose electricity and flood-protection infrastructure"
+          ],
+          "explanation": "In conclusion, co-funding them as multi-purpose infrastructure combining power and flood protection makes the strongest financial sense."
+        }
+      ]
+    }
+  ]
+}

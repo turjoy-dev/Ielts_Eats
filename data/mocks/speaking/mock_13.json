@@ -1,0 +1,35 @@
+{
+  "mock_number": 13,
+  "slug": "sports-and-teamwork",
+  "title": "Sports, Competition & Teamwork",
+  "category": "Sports",
+  "difficulty": "Band 6.0 - 8.0",
+  "part1_questions_json": [
+    "Do you follow any live sports on television or online?",
+    "Did you play any team sports when you were younger?",
+    "Why do you think cricket or football attracts such passionate fans?",
+    "Do you prefer individual physical activities like swimming or group games?",
+    "Are public sports courts or running tracks easy to access near your home?"
+  ],
+  "part2_cue_card_json": {
+    "prompt": "Describe an exciting sporting event or competition you watched or took part in.",
+    "bullets": [
+      "What the event was and when it happened",
+      "Who was competing",
+      "What made the match or race so tense",
+      "Explain how you felt at the end of the event"
+    ],
+    "prep_seconds": 60,
+    "speak_seconds": 120,
+    "rounding_off_questions": [
+      "Did that event inspire you to follow the sport more closely afterward?",
+      "Would you like to attend a similar competition live in a stadium again?"
+    ]
+  },
+  "part3_questions_json": [
+    "Do professional athletes deserve the enormous salaries and sponsorships they earn?",
+    "How can hosting international events like the Olympics help or harm a host city?",
+    "Does competitive sport teach children healthy discipline or unhealthy pressure?",
+    "How has data analytics changed coaching strategies in modern professional athletics?"
+  ]
+}

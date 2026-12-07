@@ -1,0 +1,96 @@
+{
+  "mock_number": 6,
+  "slug": "writing-hard-practice-06",
+  "title": "Hard Practice Writing 06: Tidal Estuary Barrage Map & Wetland Rights",
+  "exam_track": "Academic",
+  "pool_type": "practice_bank",
+  "difficulty_tier": "hard_band9",
+  "duration_minutes": 60,
+  "task1": {
+    "slug": "t1-p06-dunmouth-tidal-estuary-redevelopment",
+    "task_type": "TASK_1",
+    "exam_track": "Academic",
+    "pool_type": "practice_bank",
+    "difficulty_tier": "hard_band9",
+    "category": "Map Comparison",
+    "title": "Ecological and Hydrological Transformation of Dunmouth Tidal Estuary (1992 vs 2026)",
+    "prompt_text": "The two maps compare the spatial layout and land use of the Dunmouth Tidal Estuary in 1992 and after a major coastal energy and ecological restoration program completed in 2026.\n\nSummarize the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.",
+    "chart_data_json": {
+      "type": "map_comparison",
+      "caption": "Spatial Redevelopment of Dunmouth Tidal Estuary (1992 vs 2026)",
+      "before_year": "1992",
+      "after_year": "2026",
+      "zones": [
+        {
+          "position": "Northern Mudflats",
+          "before": "Unprotected intertidal mudflats with seasonal gravel dredging",
+          "after": "Protected saltmarsh bird sanctuary with elevated timber boardwalk",
+          "x": 50,
+          "y": 18,
+          "category_before": "industrial",
+          "category_after": "green"
+        },
+        {
+          "position": "Western Estuary Mouth",
+          "before": "Open shipping channel with aging timber seawall",
+          "after": "Bi-directional tidal turbine barrage with automated fish-passage sluices",
+          "x": 20,
+          "y": 50,
+          "category_before": "water",
+          "category_after": "transport"
+        },
+        {
+          "position": "Central River Island",
+          "before": "Disused coal-transfer jetty and derelict storage sheds",
+          "after": "Marine hydrology research station and solar battery microgrid",
+          "x": 50,
+          "y": 50,
+          "category_before": "industrial",
+          "category_after": "academic"
+        },
+        {
+          "position": "Eastern Bank",
+          "before": "Single-lane coastal road and low-lying cattle pasture",
+          "after": "Terraced flood-resilient housing estate and public riverside promenade",
+          "x": 80,
+          "y": 46,
+          "category_before": "green",
+          "category_after": "residential"
+        },
+        {
+          "position": "South-West Headland",
+          "before": "Open-air fuel oil tank farm",
+          "after": "Eco-ferry passenger terminal and visitor exhibition pavilion",
+          "x": 26,
+          "y": 80,
+          "category_before": "industrial",
+          "category_after": "commercial"
+        },
+        {
+          "position": "South-East Upstream Basin",
+          "before": "Drainage ditches discharging untreated farm runoff",
+          "after": "Constructed reed-bed biofiltration wetlands and kayak launch",
+          "x": 74,
+          "y": 80,
+          "category_before": "water",
+          "category_after": "green"
+        }
+      ]
+    },
+    "min_words": 150,
+    "recommended_minutes": 20
+  },
+  "task2": {
+    "slug": "t2-p06-legal-personhood-rivers-wetlands",
+    "task_type": "TASK_2",
+    "exam_track": "Academic",
+    "pool_type": "practice_bank",
+    "difficulty_tier": "hard_band9",
+    "category": "Opinion (Agree/Disagree)",
+    "title": "Granting Legally Enforceable Personhood Rights to Threatened Rivers & Wetlands",
+    "prompt_text": "Several jurisdictions have begun granting rivers, estuaries, and old-growth forests formal legal personhood, empowering court-appointed ecological guardians to sue industrial polluters and municipal developers on a watershed's behalf. Critics contend that existing environmental statutes are preferable and that nature-rights rulings create crippling legal uncertainty for housing and energy infrastructure.\n\nTo what extent do you agree or disagree that threatened rivers and wetlands should be granted legal personhood?\n\nWrite at least 250 words.",
+    "chart_data_json": null,
+    "min_words": 250,
+    "recommended_minutes": 40
+  }
+}

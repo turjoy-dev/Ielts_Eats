@@ -1,0 +1,46 @@
+{
+  "mock_number": 7,
+  "slug": "writing-hard-practice-07",
+  "title": "Hard Practice Writing 07: Antimicrobial Resistance Curves & Pharma Incentives",
+  "exam_track": "Academic",
+  "pool_type": "practice_bank",
+  "difficulty_tier": "hard_band9",
+  "duration_minutes": 60,
+  "task1": {
+    "slug": "t1-p07-antimicrobial-resistance-trajectories",
+    "task_type": "TASK_1",
+    "exam_track": "Academic",
+    "pool_type": "practice_bank",
+    "difficulty_tier": "hard_band9",
+    "category": "Line Graph",
+    "title": "Hospital Antimicrobial Resistance Prevalence Across Four Priority Pathogens (2012–2030)",
+    "prompt_text": "The line graph tracks the percentage of hospital bloodstream isolates exhibiting first-line antibiotic resistance across four priority bacterial pathogens across monitored European and Asian tertiary clinics between 2012 and 2024, alongside epidemiological projections to 2030.\n\nSummarize the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.",
+    "chart_data_json": {
+      "type": "line_graph",
+      "caption": "Hospital Bloodstream Isolates Resistant to First-Line Antibiotics (%, 2012–2030)",
+      "unit": "% resistant isolates",
+      "x_labels": ["2012", "2015", "2018", "2021", "2024", "2027 (proj.)", "2030 (proj.)"],
+      "series": [
+        { "name": "Carbapenem-Resistant K. pneumoniae", "values": [9.4, 14.2, 21.8, 29.5, 36.1, 41.4, 46.8] },
+        { "name": "MRSA (S. aureus)", "values": [31.5, 28.4, 24.9, 21.2, 18.6, 16.9, 15.4] },
+        { "name": "ESBL-Producing E. coli", "values": [18.2, 22.7, 27.4, 31.8, 34.0, 35.6, 36.9] },
+        { "name": "Multidrug-Resistant P. aeruginosa", "values": [14.8, 16.1, 15.5, 19.4, 22.8, 25.1, 27.9] }
+      ]
+    },
+    "min_words": 150,
+    "recommended_minutes": 20
+  },
+  "task2": {
+    "slug": "t2-p07-public-consortia-vs-patents-antibiotics",
+    "task_type": "TASK_2",
+    "exam_track": "Academic",
+    "pool_type": "practice_bank",
+    "difficulty_tier": "hard_band9",
+    "category": "Discussion (Both Views)",
+    "title": "Publicly Owned Antibiotic R&D Consortia vs Private Patent-Driven Discovery",
+    "prompt_text": "Because novel antibiotics must be prescribed sparingly to delay resistance, commercial pharmaceutical companies earn low sales revenues and have largely withdrawn from antibacterial discovery. Some health policy analysts argue that governments should replace patent-driven private development with publicly owned international research consortia. Others believe private biotech firms remain indispensable if states introduce fixed annual subscription payouts delinked from sales volume.\n\nDiscuss both these views and give your own opinion.\n\nWrite at least 250 words.",
+    "chart_data_json": null,
+    "min_words": 250,
+    "recommended_minutes": 40
+  }
+}

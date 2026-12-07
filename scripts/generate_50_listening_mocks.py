@@ -40,11 +40,12 @@ from _mock_gen_common import (  # noqa: E402
 from app.application.content_factory import ContentFactoryService  # noqa: E402
 from app.infrastructure.content.listening_loader import (  # noqa: E402
     LISTENING_MOCKS_DIR,
+    LISTENING_PRACTICE_DIR,
     validate_listening_mock,
     validate_listening_part,
 )
 from app.infrastructure.db import Base, SessionLocal, engine  # noqa: E402
-from app.infrastructure.llm_factory import get_llm_factory  # noqa: E402
+from app.infrastructure.llm_factory import get_dynamic_grader, get_llm_factory  # noqa: E402
 from app.infrastructure.question_bank_store import QuestionBankStore  # noqa: E402
 from app.infrastructure.seed_data import seed_database  # noqa: E402
 
@@ -313,41 +314,332 @@ BLUEPRINTS_50: tuple[MockBlueprint, ...] = (
                   "High-temperature superconducting magnets in tokamak fusion"),
 )
 
+# 50 completely separate, non-overlapping Hard-Mode Practice blueprints (Pool B: practice_01..practice_50)
+PRACTICE_BLUEPRINTS_50: tuple[MockBlueprint, ...] = (
+    MockBlueprint(1, "Bespoke Violin Insurance, Tidal Observatory & Bio-Mineralised Concrete",
+                  "Insuring a restored 19th-century concert violin for an overseas orchestral tour",
+                  "Estuarine tidal research station visitor walkway and laboratory map",
+                  "Postgraduate seminar debating adaptive dynamic pricing in municipal transit",
+                  "Bacterial calcite precipitation and self-healing bio-mineralised concrete"),
+    MockBlueprint(2, "Rare Manuscript Conservation, Geothermal Botanical Dome & Paleoclimate Ice Cores",
+                  "Commissioning archival paper restoration for water-damaged family atlases",
+                  "Sub-arctic geothermal botanical glasshouse complex orientation and zone map",
+                  "Economics tutorial dissecting behavioral rebound effects in domestic smart meters",
+                  "Trapped atmospheric isotopes in Antarctic deep ice-core paleoclimatology"),
+    MockBlueprint(3, "Expedition Kayak Freight, Acoustic Concert Hall & Synthetic Enzyme Recycling",
+                  "Arranging customs clearance and air-freight crating for tandem expedition kayaks",
+                  "Newly renovated symphony hall architectural orientation and acoustic map",
+                  "Urban geography tutorial contesting walkability indices in polycentric suburbs",
+                  "Engineered PET-hydrolase enzymes for closed-loop polymer depolymerisation"),
+    MockBlueprint(4, "Clinical Sleep Lab Intake, Subterranean Aqueduct & Ferroelectric Memory",
+                  "Scheduling a three-night diagnostic polysomnography stay at a sleep institute",
+                  "Restored Byzantine subterranean aqueduct museum route and cistern floor plan",
+                  "Sociolinguistics seminar critiquing courtroom interpreter cognitive load studies",
+                  "Non-volatile ferroelectric tunnel junctions in ultra-low-power edge computing"),
+    MockBlueprint(5, "Commercial Apiary Inspection, Historic Observatory Dome & Ocean Alkalinity",
+                  "Registering urban rooftop beehives and scheduling a seasonal brood inspection",
+                  "Hillside Victorian meteorological observatory compound orientation and map",
+                  "Architectural engineering tutorial debating phase-change drywall thermal lag",
+                  "Enhanced marine weathering and coastal ocean alkalinity carbon drawdown"),
+    MockBlueprint(6, "Antiquarian Map Appraisal, Salt-Mine Sanatorium & Magnetoreception",
+                  "Booking a provenance verification and auction valuation for maritime charts",
+                  "Converted subterranean rock-salt mine visitor gallery and lift map",
+                  "Cognitive ergonomics tutorial analyzing cockpit alert fatigue in regional aviation",
+                  "Cryptochrome quantum spin dynamics in migratory avian magnetoreception"),
+    MockBlueprint(7, "Hydroponic Lease Negotiation, Lighthouse Foghorn Station & Thermoelectric Fabrics",
+                  "Leasing a disused warehouse bay for commercial culinary mushroom cultivation",
+                  "Heritage headland fog-signal station guided briefing and compound plan",
+                  "Public health tutorial debating sugar-tax pass-through elasticity across regions",
+                  "Wearable bismuth-telluride thermoelectric textiles for body-heat harvesting"),
+    MockBlueprint(8, "Ceramic Kiln Relocation, Floating Harbour Dockyard & Atmospheric Rivers",
+                  "Contracting specialist riggers to relocate a three-phase electric pottery kiln",
+                  "Historic floating drydock maritime engineering park orientation and plan",
+                  "Educational psychology seminar contesting spaced-interleaving transfer in physics",
+                  "Orographic precipitation extremes driven by Pacific atmospheric rivers"),
+    MockBlueprint(9, "Precision Watch Servicing, Monastic Herb Garden & Piezoelectric Roadways",
+                  "Booking a mechanical chronograph overhaul with pressure-seal testing",
+                  "Walled medieval monastic apothecary garden orientation and plot map",
+                  "Transport planning tutorial debating night-time autonomous freight consolidation",
+                  "Embedded piezoelectric ceramics for highway structural health monitoring"),
+    MockBlueprint(10, "Glacier Trek Permit, Wind-Tunnel Facility & Mycorrhizal Carbon Trade",
+                  "Applying for an alpine glacier-crossing permit and avalanche beacon hire",
+                  "Historic aerodynamic wind-tunnel research heritage centre tour and floor plan",
+                  "Media ethics tutorial debating synthetic voice cloning disclosure standards",
+                  "Subterranean ectomycorrhizal fungal networks and reciprocal phosphorus exchange"),
+    MockBlueprint(11, "Custom Wheelchair Fitting, Tidal Mill Complex & Perovskite Tandem Cells",
+                  "Scheduling a biomechanical seating assessment for a lightweight sports wheelchair",
+                  "Restored 18th-century estuarine tidal grain mill orientation and millrace map",
+                  "Development studies seminar critiquing micro-insurance uptake among pastoralists",
+                  "Moisture-encapsulation barriers in perovskite-silicon tandem photovoltaics"),
+    MockBlueprint(12, "Import Quarantine Booking, Alpine Railway Viaduct & Bioluminescent Forestry",
+                  "Arranging animal-health quarantine clearance for relocating two rescue greyhounds",
+                  "High-altitude stone railway viaduct engineering visitor trail and map",
+                  "Industrial design tutorial debating right-to-repair modularity in hearing aids",
+                  "Luciferin metabolic engineering and bioluminescent street-canopy trials"),
+    MockBlueprint(13, "Pipe Organ Restoration, Limestone Quarry Park & Deep-Ocean Nodules",
+                  "Coordinating bellows and reed-pipe tuning for a civic hall pipe organ",
+                  "Reclaimed limestone quarry geological amphitheatre orientation and map",
+                  "Environmental law seminar contesting precautionary moratoria on seabed mining",
+                  "Polymetallic abyssal manganese nodules and benthic plume persistence"),
+    MockBlueprint(14, "Documentary Film Permit, Historic Mint Building & Photonic Interconnects",
+                  "Securing municipal street-closure and drone filming permits for a documentary",
+                  "Former royal coinage mint heritage gallery orientation and vault map",
+                  "Operations research tutorial debating emergency ambulance dynamic staging",
+                  "Silicon-photonic optical waveguides for low-latency data-centre interconnects"),
+    MockBlueprint(15, "Bespoke Orthotics Clinic, Coastal Radar Bunker & Glacial Isostatic Rebound",
+                  "Booking a 3D gait-analysis consultation for custom marathon orthotic insoles",
+                  "Decommissioned coastal cliffside radar bunker museum orientation and plan",
+                  "Agricultural economics seminar debating parametric drought triggers in lending",
+                  "Post-glacial isostatic rebound and relative sea-level divergence in Scandinavia"),
+    MockBlueprint(16, "Sailcloth Loft Repair, Botanical Dye Works & Acoustic Metamaterials",
+                  "Ordering storm-jib recutting and UV-stitch reinforcement at a marine sail loft",
+                  "Restored Victorian indigo and madder textile dye-works museum floor plan",
+                  "Urban acoustics tutorial debating porous asphalt longevity in freeze-thaw climates",
+                  "Sub-wavelength Helmholtz acoustic metamaterials for low-frequency noise shielding"),
+    MockBlueprint(17, "Genealogy Archive Access, Cable-Car Depot & Epigenetic Stress Inheritance",
+                  "Reserving microfilm readers and parish-register vaults at a county archive",
+                  "Mountain funicular railway heritage winding-house tour and station map",
+                  "Bioethics seminar debating informed consent in longitudinal biobank cohorts",
+                  "Transgenerational DNA methylation signatures in plant abiotic stress memory"),
+    MockBlueprint(18, "Commercial Espresso Setup, Fenland Pumping Station & Aerogel Insulation",
+                  "Scheduling water-filtration plumbing and pressure calibration for a roastery bar",
+                  "Steam-driven fenland land-drainage pumping station museum layout and map",
+                  "Supply-chain seminar critiquing dual-sourcing resilience in semiconductor fabs",
+                  "Hydrophobic silica-cellulose hybrid aerogels for cryogenic industrial piping"),
+    MockBlueprint(19, "Equine Physiotherapy Visit, Volcanic Crater Rim & CRISPR Gene Drives",
+                  "Booking post-operative hydrotherapy sessions for a retired eventing horse",
+                  "Dormant volcanic caldera national geopark visitor centre and rim trail map",
+                  "Conservation biology tutorial debating island rodent-eradication gene drives",
+                  "Homing-endonuclease split gene drives and resistance-allele dynamics"),
+    MockBlueprint(20, "Bookbinding Commission, Historic Dry-Stone Village & Supercritical CO2 Turbines",
+                  "Commissioning linen-board thesis binding and foil lettering for five volumes",
+                  "Upland limestone pastoral heritage hamlet walking route and courtyard map",
+                  "Energy policy seminar debating capacity-market auctions for long-duration storage",
+                  "Closed-loop supercritical carbon-dioxide Brayton cycles in compact turbines"),
+    MockBlueprint(21, "Scuba Compressor Service, Maritime Signal Tower & Urban Micro-Hydro",
+                  "Arranging statutory hydrostatic cylinder testing at a commercial dive centre",
+                  "19th-century harbour semaphore signal tower museum orientation and map",
+                  "Civil engineering tutorial debating in-pipe pressure-reducing hydro turbines",
+                  "Conduit micro-hydropower energy recovery in municipal gravity water mains"),
+    MockBlueprint(22, "Artisan Cheese Export, Peatland Bog Reserve & Organic Redox Flow Batteries",
+                  "Completing cold-chain veterinary export certificates for farmhouse aged cheeses",
+                  "Raised lowland peatland boardwalk nature reserve orientation and hide map",
+                  "Sustainability accounting seminar debating Scope-3 supplier verification audits",
+                  "Aqueous quinone-based organic redox flow batteries for seasonal grid balancing"),
+    MockBlueprint(23, "Acoustic Piano Removals, Ironworks Blast Furnace & Synthetic Aperture Radar",
+                  "Booking crane-assisted second-floor delivery for a baby grand piano",
+                  "Preserved 19th-century ironworks blast-furnace heritage park layout and map",
+                  "Remote-sensing tutorial debating radar speckle filtering over tropical wetlands",
+                  "Interferometric synthetic aperture radar for millimetre-scale urban subsidence"),
+    MockBlueprint(24, "Custom Eyewear Dispensing, River Weir Fish Pass & Paleogenomic Diets",
+                  "Ordering high-index prism lenses with anti-reflective coating at a specialist optician",
+                  "Restored river navigation weir and salmon fish-ladder viewing gallery map",
+                  "Archaeology seminar contesting dental-calculus starch bias in prehistoric diets",
+                  "Ancient shotgun metagenomics and Neolithic pastoralist lactase persistence"),
+    MockBlueprint(25, "Theatre Costume Hire, Granite Lighthouse Pier & Magnetocaloric Cooling",
+                  "Hiring 18th-century period military uniforms for an amateur opera production",
+                  "Exposed granite breakwater and lighthouse keeper's quay visitor map",
+                  "Mechanical engineering tutorial debating refrigerant GWP phase-down bottlenecks",
+                  "Solid-state gadolinium-free magnetocaloric heat pumps for commercial cold storage"),
+    MockBlueprint(26, "Soil Contamination Assay, Historic Rope Walk & Swarm Satellite Interferometry",
+                  "Submitting urban brownfield soil cores for heavy-metal laboratory screening",
+                  "Covered Georgian naval rope-making gallery orientation and workshop map",
+                  "Space-policy seminar debating orbital debris active-removal liability treaties",
+                  "Formation-flying CubeSat interferometry for exoplanet atmospheric spectroscopy"),
+    MockBlueprint(27, "Solar Inverter Warranty, Chalk Escarpment Reserve & Circadian Chronopharmacology",
+                  "Filing a warranty replacement claim for a fault-tripping hybrid solar inverter",
+                  "Chalk downland orchid reserve orientation centre and ridge footpath map",
+                  "Clinical pharmacy tutorial debating evening vs morning antihypertensive dosing",
+                  "Hepatic clock-gene oscillations and time-dependent oncology chronopharmacology"),
+    MockBlueprint(28, "Vintage Typewriter Repair, Historic Wool Exchange & Graphene Desalination",
+                  "Booking escapement calibration and platen resurfacing for a mechanical typewriter",
+                  "Victorian wool-merchant exchange hall architectural tour and mezzanine map",
+                  "Chemical engineering tutorial debating biofouling flux decline in reverse osmosis",
+                  "Sub-nanometre nanoporous graphene membranes for low-pressure brackish desalination"),
+    MockBlueprint(29, "Marine Hull Survey, Estuary Oyster Hatchery & Cognitive Load in Subtitling",
+                  "Commissioning an ultrasonic osmosis hull survey prior to buying a timber yacht",
+                  "Intertidal native-oyster restoration hatchery boardwalk orientation and map",
+                  "Translation studies seminar debating eye-fixation latency in live respoken captions",
+                  "Working-memory bottleneck models in simultaneous multilingual broadcast subtitling"),
+    MockBlueprint(30, "Emergency Generator Hire, Coastal Salt Pans & Engineered Wood Adhesives",
+                  "Hiring a silenced three-phase backup generator for a rural festival medical tent",
+                  "Traditional solar-evaporation coastal salt-pan heritage trail and sluice map",
+                  "Materials chemistry tutorial debating formaldehyde-free lignin plywood resins",
+                  "Bio-inspired catechol-tannin adhesives for structural moisture-resistant timber"),
+    MockBlueprint(31, "Choral Score Licensing, Historic Grain Silo & Urban Subsurface Heat Islands",
+                  "Clearing orchestral performance royalties and part rentals with a music publisher",
+                  "Converted waterfront concrete grain-silo contemporary gallery layout and map",
+                  "Hydrogeology seminar debating shallow geothermal borehole thermal interference",
+                  "Anthropogenic subsurface urban heat islands and aquifer biogeochemical shifts"),
+    MockBlueprint(32, "Taxidermy Museum Loan, Slate Cavern Tramway & Bio-Electrochemical Sensors",
+                  "Arranging climate-crated inter-museum courier insurance for botanical specimens",
+                  "Historic underground Welsh slate-cavern incline tramway tour and level map",
+                  "Analytical chemistry tutorial debating enzyme drift in continuous sweat biosensors",
+                  "Microbial fuel-cell bio-electrochemical sensors for real-time river toxicity telemetry"),
+    MockBlueprint(33, "Commercial Laundry Lease, Tidal Barrage Visitor Hub & Haptic Prosthetics",
+                  "Negotiating an ozone-wash commercial linen contract for a boutique coastal hotel",
+                  "Estuarine tidal-gate engineering visitor pavilion orientation and gallery map",
+                  "Biomedical design tutorial debating phantom-limb sensory encoding bandwidth",
+                  "Bidirectional peripheral-nerve interfaces in closed-loop bionic hand prosthetics"),
+    MockBlueprint(34, "Specialist Tree Nursery, Historic Watermill Forge & Atmospheric Methane Sinks",
+                  "Ordering bare-root heritage cider apple saplings with deer-guard stakes",
+                  "Water-powered tilt-hammer iron forge heritage museum layout and millpond map",
+                  "Atmospheric chemistry seminar debating iron-salt aerosol methane oxidation",
+                  "Tropospheric hydroxyl radical variability and wetland methane feedback loops"),
+    MockBlueprint(35, "Archival Digitisation Quote, Mountain Weather Station & Programmable Matter",
+                  "Requesting overhead flatbed scanning for fragile glass-plate photographic negatives",
+                  "Summit alpine meteorological research station heritage trail and compound map",
+                  "Robotics seminar critiquing actuation energy density in soft-pneumatic grippers",
+                  "Shape-memory alloy lattice metamaterials for deployable aerospace structures"),
+    MockBlueprint(36, "Private Mooring Permit, Historic Linen Bleachfield & Neuro-Symbolic AI",
+                  "Applying for a winter swinging-mooring permit and dinghy rack in a tidal creek",
+                  "Restored 18th-century riverside linen bleachfield heritage trail and weir map",
+                  "Computer science tutorial debating hallucination bounds in hybrid theorem provers",
+                  "Differentiable neuro-symbolic reasoning architectures for clinical triage auditing"),
+    MockBlueprint(37, "Catering Cold-Van Lease, Chalk-Stream Hatchery & Marine Soundscape Ecology",
+                  "Leasing a dual-compartment refrigerated van for a regional farm-shop cooperative",
+                  "Spring-fed chalk-stream trout conservation visitor centre and channel map",
+                  "Marine biology seminar debating shipping-lane speed limits on whale masking",
+                  "Anthropogenic low-frequency shipping noise and larval reef-fish phonotaxis"),
+    MockBlueprint(38, "Stone Masonry Quotation, Historic Lead-Mining Moor & Solid-Oxide Electrolysers",
+                  "Commissioning hydraulic lime repointing for a listed sandstone garden retaining wall",
+                  "Upland historic lead-smelting flue heritage trail and moorland map",
+                  "Electrochemistry tutorial debating thermal-cycling degradation in ceramic stacks",
+                  "High-temperature solid-oxide co-electrolysis of steam and captured industrial CO2"),
+    MockBlueprint(39, "Custom Tent Waterproofing, Harbour Lifeboat Slipway & Precision Fermentation",
+                  "Booking canvas reproofing and brass-eyelet repairs for a heritage bell tent",
+                  "Coastal all-weather lifeboat station visitor gallery and slipway plan",
+                  "Food-systems seminar debating whey-protein parity in microbial fermentation",
+                  "Downstream chromatography bottlenecks in precision-fermented dairy casein"),
+    MockBlueprint(40, "Industrial Chimney Sweep, Historic Silk Loom Mill & Cryogenic Wind Tunnels",
+                  "Scheduling annual flue-liner camera inspection for a biomass community boiler",
+                  "Water-powered silk-throwing heritage mill multi-floor orientation and map",
+                  "Aerospace engineering tutorial debating laminar-flow wing dust contamination",
+                  "Liquid-nitrogen cryogenic wind tunnels for full-scale Reynolds-number testing"),
+    MockBlueprint(41, "Acoustic Studio Calibration, Coastal Martello Tower & Urban Sponge Parks",
+                  "Booking room-mode bass-trap measurement for a voice-over mastering booth",
+                  "Napoleonic coastal Martello defensive tower heritage tour and casemate map",
+                  "Urban hydrology seminar debating bioswale heavy-metal retention saturation",
+                  "Distributed urban sponge-city infiltration basins and flash-flood attenuation"),
+    MockBlueprint(42, "Heritage Clock Servicing, River Dredger Museum & Spintronic Logic Gates",
+                  "Arranging escapement oiling and pendulum regulation for a town-hall turret clock",
+                  "Restored steam-bucket harbour dredger floating museum deck orientation map",
+                  "Physics tutorial debating Joule-heating limits in sub-two-nanometre transistors",
+                  "Spin-orbit torque magnetic tunnel junctions for non-volatile spintronic logic"),
+    MockBlueprint(43, "Veterinary Dental Referral, Limestone Gorge Railway & Bio-Cement Dust Control",
+                  "Booking a specialist feline endodontic consultation and pre-anaesthetic blood panel",
+                  "Narrow-gauge limestone gorge heritage steam line station layout and trail map",
+                  "Geotechnical seminar debating urease-induced crust durability on mine tailings",
+                  "Enzymatic carbonate bio-cementation for arid-zone fugitive dust suppression"),
+    MockBlueprint(44, "Mobile Sauna Booking, Historic Brickworks Kiln & Federated Clinical Learning",
+                  "Reserving a wood-fired coastal barrel sauna with cold-plunge tubs for a club",
+                  "Preserved Hoffmann continuous brickmaking kiln heritage park orientation map",
+                  "Health informatics tutorial debating differential-privacy utility loss in radiology",
+                  "Cross-silo federated learning protocols for rare-disease multimodal diagnostics"),
+    MockBlueprint(45, "Specialist Bicycle Fit, Estuary Bird-Ringing Lab & Direct Lithium Extraction",
+                  "Booking a dynamic motion-capture saddle and cleat alignment for touring endurance",
+                  "Coastal headland ornithological ringing observatory orientation and hide map",
+                  "Resource-geology seminar debating brine reinjection subsidence in Andean salars",
+                  "Ion-sieve adsorption membranes for direct lithium extraction from geothermal brines"),
+    MockBlueprint(46, "Commercial Awning Repair, Historic Tanning Yard & Synthetic Myelin Repair",
+                  "Replacing motorised wind-sensor fabric on a street-front bakery awning",
+                  "Restored medieval oak-bark leather tanning yard archaeological site map",
+                  "Neuroscience tutorial debating oligodendrocyte remyelination biomarkers in MRI",
+                  "Small-molecule remyelinating therapeutics and axonal metabolic support"),
+    MockBlueprint(47, "Glasshouse Glazing Quote, Coastal Cable Station & Urban Freight Cableways",
+                  "Ordering toughened horticultural panes and vent-opener pistons for a conservatory",
+                  "Victorian transatlantic submarine-telegraph cable station museum layout map",
+                  "Logistics engineering tutorial debating aerial ropeways for steep hillside cities",
+                  "Grade-separated urban aerial cableways and multimodal last-mile freight transfer"),
+    MockBlueprint(48, "Bespoke Carpet Restoration, Historic Alum Quarry & Quantum Gravimetry",
+                  "Arranging vegetable-dye pile reweaving for an heirloom Persian hallway runner",
+                  "Coastal cliffside historic alum-shale extraction heritage trail and quarry map",
+                  "Geophysics seminar debating atom-interferometer drift in mobile survey trucks",
+                  "Cold-atom quantum gravimeters for non-invasive subterranean void detection"),
+    MockBlueprint(49, "Ferry Group Charter, Alpine Cheese Cellar & Enzymatic Carbon Fixation",
+                  "Chartering a hybrid catamaran for a 45-delegate coastal geology field excursion",
+                  "High-valley cooperative rock-cut cheese maturing cave orientation and map",
+                  "Synthetic biology tutorial debating ATP efficiency in artificial Calvin-cycle loops",
+                  "Cell-free CETCH enzymatic cascades for accelerated synthetic carbon fixation"),
+    MockBlueprint(50, "Museum Lighting Retrofit, Historic Tin Smelter & Adaptive Thermal Facades",
+                  "Specifying low-UV track spotlights for light-sensitive watercolour galleries",
+                  "Restored Cornish coastal tin-smelting house heritage site orientation and map",
+                  "Building-physics seminar debating glare overrides in electrochromic office glazing",
+                  "Thermochromic vanadium-dioxide smart glazing for passive seasonal solar modulation"),
+)
 
-def _build_part_prompts(bp: MockBlueprint, part_num: int) -> tuple[str, str]:
+
+def _build_part_prompts(
+    bp: MockBlueprint,
+    part_num: int,
+    *,
+    difficulty_tier: str = "standard",
+    pool_type: str = "full_mock",
+) -> tuple[str, str]:
     q_start = (part_num - 1) * 10 + 1
     q_end = q_start + 9
+    is_hard = str(difficulty_tier).strip().lower() == "hard_band9"
+
+    hard_part1 = (
+        "HARD-MODE BAND 8.5-9.0 STRESS-TEST: Everyday transaction dialogue between exactly 2 distinct speakers (NO played example). "
+        "Embed AT LEAST 4 TRIPLE-DISTRACTOR & SELF-CORRECTION TRAPS across 12-14 brisk turns: speakers state a plausible decoy price/date/postcode/surname/option, "
+        "revise or negate it naturally ('actually', 'wait', 'originally', 'rather than', 'sorry, that was last quarter'), and sometimes introduce a second decoy before confirming the true final answer. "
+        "Include fast phonetic spelling of an uncommon surname/code and dense numerical data. "
+        "Questions: mix 8-9 FILL_BLANK (strict word/number limits like '(ONE WORD ONLY)', '(WRITE A NUMBER)', or '(WRITE LETTERS AND NUMBERS)') and 1-2 nuanced MCQ."
+    )
+    hard_part2 = (
+        "HARD-MODE BAND 8.5-9.0 STRESS-TEST: Fast-paced public/institutional orientation monologue by 1 speaker (7-9 rich turns) packed with at least 3 schedule/relocation self-correction traps. "
+        "Questions Q11-Q15: mix challenging FILL_BLANK (paraphrased stems, strict word/number limits) and attitude/detail MCQ with closely competing distractors. "
+        "Questions Q16-Q20: 5 challenging MAP_LABEL questions referencing Zones/Points A, B, C, D, E using multi-step relative landmark navigation ('directly opposite the former...', 'just past...', 'relocated from... to...'), each with 5 options ['A. ...', 'B. ...', 'C. ...', 'D. ...', 'E. ...']."
+    )
+    hard_part3 = (
+        "HARD-MODE BAND 8.5-9.0 STRESS-TEST: Fast, dense academic university tutorial debate between 2-3 distinct speakers (tutor + 1-2 postgraduate students, 10-12 turns) featuring implicit agreement/disagreement, hedged reservations, shifting stances, and tutor redirection traps. "
+        "Questions: 4 challenging MATCHING questions (4 lettered options A-D testing subtle attribution/method critiques), 3 inference/attitude MCQ questions, and 3 heavily paraphrased FILL_BLANK questions (explicit word/number limits)."
+    )
+    hard_part4 = (
+        "HARD-MODE BAND 8.5-9.0 STRESS-TEST: Dense C2 university lecture delivered by 1 lecturer (Prof./Dr.) across 6-8 substantive paragraphs with rich academic signposting ('Firstly', 'However', 'Nevertheless', 'Consequently', 'Turning now to', 'In conclusion') and ZERO obvious copy-paste wording between script and question stems (heavy synonym/structural paraphrasing required). "
+        "Questions: 8 heavily paraphrased FILL_BLANK (explicit word/number limits where accepted_answers[0] appears verbatim in the script) and 2 C2 inference MCQ questions."
+    )
 
     part_specs = {
         1: (
             bp.part1_topic,
-            "Everyday social dialogue between exactly 2 distinct speakers (NO played example at the start). "
-            "Use natural spoken contractions (I'm, don't, that's, we'll) across 10-12 turns with at least 2 authentic IELTS distractor & self-correction traps (speaker states an initial price/date/option, then corrects or rejects it before stating the final answer). "
-            "Questions: mix 8-10 FILL_BLANK (every FILL_BLANK prompt MUST end with an explicit limit like '(ONE WORD ONLY)', '(WRITE A NUMBER)', or '(WRITE LETTERS AND NUMBERS)') and 0-2 MCQ.",
+            hard_part1 if is_hard else (
+                "Everyday social dialogue between exactly 2 distinct speakers (NO played example at the start). "
+                "Use natural spoken contractions (I'm, don't, that's, we'll) across 10-12 turns with at least 2 authentic IELTS distractor & self-correction traps (speaker states an initial price/date/option, then corrects or rejects it before stating the final answer). "
+                "Questions: mix 8-10 FILL_BLANK (every FILL_BLANK prompt MUST end with an explicit limit like '(ONE WORD ONLY)', '(WRITE A NUMBER)', or '(WRITE LETTERS AND NUMBERS)') and 0-2 MCQ."
+            ),
         ),
         2: (
             bp.part2_topic,
-            "Everyday public orientation monologue by 1 speaker (Guide/Coordinator/Ranger) using natural spoken contractions and at least 1 schedule/location correction distractor. "
-            "Include 6-8 rich turns. Questions Q11-Q15: mix FILL_BLANK (explicit word/number limits) and MCQ. "
-            "Questions Q16-Q20: 5 MAP_LABEL questions referencing Zones/Points A, B, C, D, E clearly described in the script, each with 5 options ['A. ...', 'B. ...', 'C. ...', 'D. ...', 'E. ...'].",
+            hard_part2 if is_hard else (
+                "Everyday public orientation monologue by 1 speaker (Guide/Coordinator/Ranger) using natural spoken contractions and at least 1 schedule/location correction distractor. "
+                "Include 6-8 rich turns. Questions Q11-Q15: mix FILL_BLANK (explicit word/number limits) and MCQ. "
+                "Questions Q16-Q20: 5 MAP_LABEL questions referencing Zones/Points A, B, C, D, E clearly described in the script, each with 5 options ['A. ...', 'B. ...', 'C. ...', 'D. ...', 'E. ...']."
+            ),
         ),
         3: (
             bp.part3_topic,
-            "Academic university tutorial discussion between 2-3 distinct speakers (tutor + 1-2 students) with natural spoken contractions, genuine academic disagreement, and tutor self-correction/redirection traps. "
-            "Include 8-10 turns debating research methods, findings, and tutor corrections. "
-            "Questions: mix 4 MATCHING questions (each with 4 lettered options A-D), 2 MCQ questions, and 4 FILL_BLANK questions (explicit word/number limits).",
+            hard_part3 if is_hard else (
+                "Academic university tutorial discussion between 2-3 distinct speakers (tutor + 1-2 students) with natural spoken contractions, genuine academic disagreement, and tutor self-correction/redirection traps. "
+                "Include 8-10 turns debating research methods, findings, and tutor corrections. "
+                "Questions: mix 4 MATCHING questions (each with 4 lettered options A-D), 2 MCQ questions, and 4 FILL_BLANK questions (explicit word/number limits)."
+            ),
         ),
         4: (
             bp.part4_topic,
-            "Dense Band 8-9 academic university lecture delivered by 1 lecturer (Prof./Dr.) in 5-7 structured paragraphs with explicit academic signposting ('Firstly', 'Turning now to', 'However', 'Consequently', 'In conclusion'). "
-            "Questions: mix 8 FILL_BLANK (explicit word/number limits like '(ONE WORD ONLY)' or '(WRITE A NUMBER)') and 2 MCQ questions.",
+            hard_part4 if is_hard else (
+                "Dense Band 8-9 academic university lecture delivered by 1 lecturer (Prof./Dr.) in 5-7 structured paragraphs with explicit academic signposting ('Firstly', 'Turning now to', 'However', 'Consequently', 'In conclusion'). "
+                "Questions: mix 8 FILL_BLANK (explicit word/number limits like '(ONE WORD ONLY)' or '(WRITE A NUMBER)') and 2 MCQ questions."
+            ),
         ),
     }
     topic_desc, role_rules = part_specs[part_num]
+    pool_label = "Hard Practice Bank" if pool_type == "practice_bank" else "Full Mock Pool"
 
     sys_prompt = (
-        "You are a senior Cambridge 2026 Computer-Delivered IELTS Listening test author. "
-        f"Write Part {part_num} (Questions {q_start} to {q_end}, exact 10 questions) on the specified topic.\n"
+        "You are a Chief Cambridge 2026 Computer-Delivered IELTS Listening Examiner. "
+        f"Write Part {part_num} (Questions {q_start} to {q_end}, exact 10 questions) for the {pool_label} ({difficulty_tier}).\n"
         f"PART {part_num} RULES:\n{role_rules}\n\n"
         "NON-NEGOTIABLE VALIDATION RULES:\n"
         f"- Question numbers MUST be exact integers {q_start} through {q_end} in ascending order.\n"
@@ -355,7 +647,7 @@ def _build_part_prompts(bp: MockBlueprint, part_num: int) -> tuple[str, str]:
         "- EVERY FILL_BLANK prompt MUST include an explicit word/number limit such as (ONE WORD ONLY) or (WRITE A NUMBER).\n"
         "- EVERY FILL_BLANK accepted_answers[0] MUST appear VERBATIM inside script_turns text.\n"
         "- EVERY MCQ/MATCHING/MAP_LABEL question MUST have >=3 lettered options (e.g. 'A. ...') and accepted_answers including the letter and full option.\n"
-        "- Zero placeholders (no TODO, TBD, '...'). Every explanation must quote/cite the speaker.\n"
+        "- Zero placeholders (no TODO, TBD, '...'). Every explanation must quote/cite the speaker and identify the distractor trap where applicable.\n"
         "Return ONLY valid JSON matching:\n"
         f'{{"part":{part_num},"title":"Part {part_num}: ... (Q{q_start}–{q_end})","context":"You will hear...",'
         '"script_turns":[{"speaker":"...","text":"..."}],'
@@ -363,7 +655,7 @@ def _build_part_prompts(bp: MockBlueprint, part_num: int) -> tuple[str, str]:
         '"accepted_answers":["..."],"explanation":"..."}}]}}'
     )
     user_prompt = (
-        f"Mock #{bp.number:02d} — Part {part_num} Topic: {topic_desc}\n"
+        f"{pool_label} #{bp.number:02d} ({difficulty_tier}) — Part {part_num} Topic: {topic_desc}\n"
         "Ensure all names, numbers, venues, and academic facts are 100% original and internally consistent."
     )
     return sys_prompt, user_prompt
@@ -378,16 +670,32 @@ async def generate_part(
     max_retries: int = 3,
     existing_prompts: set[str] | None = None,
     enforce_authenticity: bool = False,
+    pool_type: str = "full_mock",
+    difficulty_tier: str = "standard",
 ) -> dict[str, Any]:
-    """Generate and strictly validate a single Listening Part with 429 backoff, dedup & error-guided retries."""
-    sys_p, base_user_p = _build_part_prompts(bp, part_num)
-    slug = f"listening-full-mock-{bp.number:02d}"
+    """Generate and strictly validate a single Listening Part with 429 backoff, cross-pool dedup & error-guided retries."""
+    sys_p, base_user_p = _build_part_prompts(bp, part_num, difficulty_tier=difficulty_tier, pool_type=pool_type)
+    slug = (
+        f"listening-hard-practice-{bp.number:02d}"
+        if pool_type == "practice_bank"
+        else f"listening-full-mock-{bp.number:02d}"
+    )
     prompt_to_send = base_user_p
     last_errors: list[str] = []
 
+    async def _call_llm() -> Any:
+        if hasattr(grader, "generate_json_with_meta"):
+            data, _meta = await grader.generate_json_with_meta(
+                model=model,
+                system_prompt=sys_p,
+                user_prompt=prompt_to_send,
+            )
+            return data
+        return await grader.generate_json(model=model, system_prompt=sys_p, user_prompt=prompt_to_send)
+
     for attempt in range(1, max_retries + 1):
         raw = await call_with_rate_limit_backoff(
-            lambda: grader.generate_json(model=model, system_prompt=sys_p, user_prompt=prompt_to_send),
+            _call_llm,
             label=f"{slug} Part {part_num}",
         )
         if not isinstance(raw, dict):
@@ -396,12 +704,19 @@ async def generate_part(
             raw["part"] = part_num
             errs = validate_listening_part(raw, expected_part=part_num, slug=slug)
             if enforce_authenticity and not errs:
-                errs.extend(check_listening_authenticity(raw, part_num=part_num, ctx=f"{slug} Part {part_num}"))
+                errs.extend(
+                    check_listening_authenticity(
+                        raw,
+                        part_num=part_num,
+                        ctx=f"{slug} Part {part_num}",
+                        difficulty_tier=difficulty_tier,
+                    )
+                )
             if existing_prompts and not errs:
                 for q in raw.get("questions", []):
                     norm_p = str(q.get("prompt", "")).strip().lower()
                     if norm_p in existing_prompts:
-                        errs.append(f"Q{q.get('number')}: prompt duplicates an existing Listening mock ('{q.get('prompt')}')")
+                        errs.append(f"Q{q.get('number')}: prompt duplicates an existing Listening test ('{q.get('prompt')}')")
             if not errs:
                 return raw
             last_errors = errs
@@ -418,19 +733,41 @@ async def generate_single_mock(
     grader: Any,
     model: str,
     bp: MockBlueprint,
-    output_dir: Path = LISTENING_MOCKS_DIR,
+    output_dir: Path | None = None,
     max_retries: int = 3,
     enforce_authenticity: bool = False,
+    pool_type: str = "full_mock",
+    difficulty_tier: str = "standard",
+    cross_pool_dirs: tuple[Path, ...] | None = None,
 ) -> dict[str, Any]:
-    """Generate a full 40-question Listening Mock (Parts 1-4) with per-Part checkpointing & dedup."""
-    existing_prompts = collect_existing_listening_prompts(output_dir, exclude_mock=bp.number)
-    cp_state = load_checkpoint(output_dir, bp.number)
+    """Generate a full 40-question Listening test (Parts 1-4) with per-Part checkpointing & cross-pool dedup."""
+    is_practice = pool_type == "practice_bank"
+    resolved_out_dir = output_dir or (LISTENING_PRACTICE_DIR if is_practice else LISTENING_MOCKS_DIR)
+    file_prefix = "practice" if is_practice else "mock"
+    slug = f"listening-hard-practice-{bp.number:02d}" if is_practice else f"listening-full-mock-{bp.number:02d}"
+    title = (
+        f"Hard Practice {bp.number:02d} — {bp.short_title}"
+        if is_practice
+        else f"Listening Mock {bp.number:02d} — {bp.short_title}"
+    )
+    target_path = resolved_out_dir / f"{file_prefix}_{bp.number:02d}.json"
+    other_dirs = (
+        cross_pool_dirs
+        if cross_pool_dirs is not None
+        else ((LISTENING_MOCKS_DIR,) if is_practice else (LISTENING_PRACTICE_DIR,))
+    )
+    existing_prompts = collect_existing_listening_prompts(
+        resolved_out_dir,
+        extra_dirs=other_dirs,
+        exclude_file=target_path,
+    )
+    cp_state = load_checkpoint(resolved_out_dir, bp.number)
     saved_parts: dict[str, dict[str, Any]] = cp_state.get("parts", {}) if isinstance(cp_state.get("parts"), dict) else {}
 
     parts: list[dict[str, Any]] = []
     for p_num in (1, 2, 3, 4):
         p_key = str(p_num)
-        if p_key in saved_parts and not validate_listening_part(saved_parts[p_key], expected_part=p_num, slug=f"listening-full-mock-{bp.number:02d}"):
+        if p_key in saved_parts and not validate_listening_part(saved_parts[p_key], expected_part=p_num, slug=slug):
             part_data = saved_parts[p_key]
         else:
             part_data = await generate_part(
@@ -441,9 +778,15 @@ async def generate_single_mock(
                 max_retries=max_retries,
                 existing_prompts=existing_prompts,
                 enforce_authenticity=enforce_authenticity,
+                pool_type=pool_type,
+                difficulty_tier=difficulty_tier,
             )
             saved_parts[p_key] = part_data
-            save_checkpoint(output_dir, bp.number, {"mock_number": bp.number, "parts": saved_parts})
+            save_checkpoint(
+                resolved_out_dir,
+                bp.number,
+                {"mock_number": bp.number, "pool_type": pool_type, "difficulty_tier": difficulty_tier, "parts": saved_parts},
+            )
         for q in part_data.get("questions", []):
             existing_prompts.add(str(q.get("prompt", "")).strip().lower())
         parts.append(part_data)
@@ -451,32 +794,33 @@ async def generate_single_mock(
     mock_obj = {
         "mock_number": bp.number,
         "exam_standard": "2026 CD-IELTS",
-        "slug": f"listening-full-mock-{bp.number:02d}",
-        "title": f"Listening Mock {bp.number:02d} — {bp.short_title}",
+        "pool_type": pool_type,
+        "difficulty_tier": difficulty_tier,
+        "slug": slug,
+        "title": title,
         "duration_minutes": 30,
         "sections_json": parts,
     }
     full_errors = validate_listening_mock(mock_obj)
     if full_errors:
-        raise ValueError(f"Mock {bp.number:02d} failed full validation: {'; '.join(full_errors[:6])}")
+        raise ValueError(f"{slug} failed full validation: {'; '.join(full_errors[:6])}")
 
-    output_dir.mkdir(parents=True, exist_ok=True)
-    target_path = output_dir / f"mock_{bp.number:02d}.json"
+    resolved_out_dir.mkdir(parents=True, exist_ok=True)
     tmp_path = target_path.with_suffix(".json.tmp")
     tmp_path.write_text(json.dumps(mock_obj, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     tmp_path.replace(target_path)
-    clear_checkpoint(output_dir, bp.number)
+    clear_checkpoint(resolved_out_dir, bp.number)
     return mock_obj
 
 
 def sync_mocks_to_databases(qb_path: Path | None = None) -> int:
-    """Sync all validated `data/mocks/listening/mock_XX.json` into both ielts_prep.db & question_bank.db."""
+    """Sync all validated Listening full mocks & practice tests into both ielts_prep.db & question_bank.db."""
     Base.metadata.create_all(bind=engine)
     db = SessionLocal()
     try:
-        seed_database(db)
+        seed_database(db, force=True)
         qb = QuestionBankStore(db_path=qb_path) if qb_path else QuestionBankStore()
-        qb.sync_builtin_banks()
+        qb.sync_builtin_banks(force=True)
         ContentFactoryService(qb_store=qb).sync_app_db_ids(db)
         return len(qb.list_items("listening").get("listening", []))
     finally:
@@ -484,17 +828,27 @@ def sync_mocks_to_databases(qb_path: Path | None = None) -> int:
 
 
 async def _run_cli(args: argparse.Namespace) -> int:
-    if len(BLUEPRINTS_50) != 50:
-        print(f"[FAIL] Expected 50 blueprints, found {len(BLUEPRINTS_50)}")
+    pool_type = args.pool
+    is_practice = pool_type == "practice_bank"
+    difficulty_tier = args.difficulty or ("hard_band9" if is_practice else "standard")
+    blueprints = PRACTICE_BLUEPRINTS_50 if is_practice else BLUEPRINTS_50
+    target_dir = LISTENING_PRACTICE_DIR if is_practice else LISTENING_MOCKS_DIR
+    file_prefix = "practice" if is_practice else "mock"
+    item_label = "Hard Practice" if is_practice else "Mock"
+
+    if len(blueprints) != 50:
+        print(f"[FAIL] Expected 50 blueprints for {pool_type}, found {len(blueprints)}")
         return 1
 
-    bp_map = {bp.number: bp for bp in BLUEPRINTS_50}
-    selected = [bp_map[n] for n in range(args.start, args.end + 1) if n in bp_map]
+    bp_map = {bp.number: bp for bp in blueprints}
+    start_num = args.start if args.start is not None else (1 if is_practice else 6)
+    selected = [bp_map[n] for n in range(start_num, args.end + 1) if n in bp_map]
 
     if args.dry_run:
         existing = 0
+        print(f"\nPool: {pool_type} | Difficulty: {difficulty_tier} | Dir: {target_dir}")
         for bp in selected:
-            fp = LISTENING_MOCKS_DIR / f"mock_{bp.number:02d}.json"
+            fp = target_dir / f"{file_prefix}_{bp.number:02d}.json"
             status = "MISSING"
             if fp.exists():
                 try:
@@ -504,64 +858,86 @@ async def _run_cli(args: argparse.Namespace) -> int:
                         existing += 1
                 except Exception:
                     status = "CORRUPT"
-            print(f"  Mock {bp.number:02d} [{status:<7}] {bp.short_title}")
-        print(f"\nDry-run summary: {existing}/{len(selected)} valid mocks present in {LISTENING_MOCKS_DIR}")
+            print(f"  {item_label} {bp.number:02d} [{status:<7}] {bp.short_title}")
+        print(f"\nDry-run summary: {existing}/{len(selected)} valid {pool_type} tests present in {target_dir}")
         return 0
 
-    factory = get_llm_factory()
-    resolved = factory.resolve(provider_override=args.provider or None, model_override=args.model or None)
-    print(f"Using AI provider: {resolved.provider_label} ({resolved.model})")
+    if args.provider:
+        factory = get_llm_factory()
+        resolved = factory.resolve(provider_override=args.provider, model_override=args.model or None)
+        grader = resolved.adapter
+        model = resolved.model
+        print(f"Using explicit AI provider: {resolved.provider_label} ({model})")
+    else:
+        grader = get_dynamic_grader()
+        target = grader.current_target(model_override=args.model or None)
+        model = target.model
+        print(f"Using active AI provider with Zero-Cost Auto-Failover: {target.provider_label} ({model})")
 
     generated = 0
     skipped = 0
     failed = 0
 
     for bp in selected:
-        fp = LISTENING_MOCKS_DIR / f"mock_{bp.number:02d}.json"
+        fp = target_dir / f"{file_prefix}_{bp.number:02d}.json"
         if fp.exists() and not args.overwrite:
             try:
                 errs = validate_listening_mock(json.loads(fp.read_text(encoding="utf-8")))
                 if not errs:
-                    print(f"[SKIP] Mock {bp.number:02d} already valid at {fp.name}")
+                    print(f"[SKIP] {item_label} {bp.number:02d} already valid at {fp.name}")
                     skipped += 1
                     continue
             except Exception:
                 pass
 
-        print(f"[GEN ] Generating Mock {bp.number:02d}: {bp.short_title} ...")
+        print(f"[GEN ] Generating {item_label} {bp.number:02d} ({difficulty_tier}): {bp.short_title} ...", flush=True)
         try:
             await generate_single_mock(
-                grader=resolved.adapter,
-                model=resolved.model,
+                grader=grader,
+                model=model,
                 bp=bp,
-                output_dir=LISTENING_MOCKS_DIR,
+                output_dir=target_dir,
                 max_retries=args.max_retries,
                 enforce_authenticity=True,
+                pool_type=pool_type,
+                difficulty_tier=difficulty_tier,
             )
             generated += 1
             total_synced = sync_mocks_to_databases()
-            print(f"[OK  ] Saved mock_{bp.number:02d}.json & synced ({total_synced} listening tests in SQLite)")
+            print(f"[OK  ] Saved {fp.name} & synced ({total_synced} total listening tests in SQLite)", flush=True)
         except Exception as exc:
             failed += 1
-            print(f"[FAIL] Mock {bp.number:02d}: {exc}")
+            print(f"[FAIL] {item_label} {bp.number:02d}: {exc}", flush=True)
             if not args.continue_on_error:
                 break
 
-    print(f"\nFinished: generated={generated}, skipped={skipped}, failed={failed}")
+    print(f"\nFinished ({pool_type}): generated={generated}, skipped={skipped}, failed={failed}")
     return 0 if failed == 0 else 1
 
 
-def main() -> int:
-    parser = argparse.ArgumentParser(description="Resumable 50-Mock 2026 CD-IELTS Listening Generator")
-    parser.add_argument("--start", type=int, default=6, help="First mock number to generate (1-50, default: 6)")
-    parser.add_argument("--end", type=int, default=50, help="Last mock number to generate (1-50, default: 50)")
+def main(argv: list[str] | None = None) -> int:
+    parser = argparse.ArgumentParser(description="Resumable Dual-Pool 2026 CD-IELTS Listening Generator (50 Mocks + 50 Hard Practice)")
+    parser.add_argument(
+        "--pool",
+        choices=("full_mock", "practice_bank"),
+        default="full_mock",
+        help="Target pool: 'full_mock' (data/mocks/listening) or 'practice_bank' (data/practice/listening)",
+    )
+    parser.add_argument(
+        "--difficulty",
+        choices=("standard", "hard_band9"),
+        default="",
+        help="Difficulty calibration (default: 'hard_band9' for practice_bank, 'standard' for full_mock)",
+    )
+    parser.add_argument("--start", type=int, default=None, help="First test number to generate (1-50)")
+    parser.add_argument("--end", type=int, default=50, help="Last test number to generate (1-50, default: 50)")
     parser.add_argument("--provider", type=str, default="", help="Override AI provider (gemini|groq|openrouter|ollama)")
     parser.add_argument("--model", type=str, default="", help="Override AI model name")
     parser.add_argument("--max-retries", type=int, default=3, help="Auto-retry count per Part on validation failure")
-    parser.add_argument("--overwrite", action="store_true", help="Regenerate even if mock_XX.json is already valid")
-    parser.add_argument("--continue-on-error", action="store_true", help="Continue to next mock if one fails")
+    parser.add_argument("--overwrite", action="store_true", help="Regenerate even if target shard is already valid")
+    parser.add_argument("--continue-on-error", action="store_true", help="Continue to next test if one fails")
     parser.add_argument("--dry-run", action="store_true", help="Inspect blueprints & existing validated shards without calling LLM")
-    args = parser.parse_args()
+    args = parser.parse_args(argv)
     return asyncio.run(_run_cli(args))
 
 

@@ -177,7 +177,7 @@ def test_full_platform_endpoints_flow(tmp_path: Path):
     stats = client.get("/api/factory/stats").json()
     initial_writing_count = stats["writing"]["total_prompts"]
     assert initial_writing_count >= 30
-    assert stats["speaking"]["total_topics"] == 50
+    assert stats["speaking"]["total_topics"] >= 50
     assert stats["reading"]["full_40q_tests"] >= 1
     assert stats["listening"]["full_40q_tests"] >= 1
 

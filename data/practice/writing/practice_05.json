@@ -1,0 +1,48 @@
+{
+  "mock_number": 5,
+  "slug": "writing-hard-practice-05",
+  "title": "Hard Practice Writing 05: Green Ammonia Haber-Bosch & Maritime Fuels",
+  "exam_track": "Academic",
+  "pool_type": "practice_bank",
+  "difficulty_tier": "hard_band9",
+  "duration_minutes": 60,
+  "task1": {
+    "slug": "t1-p05-green-ammonia-synthesis-bunkering",
+    "task_type": "TASK_1",
+    "exam_track": "Academic",
+    "pool_type": "practice_bank",
+    "difficulty_tier": "hard_band9",
+    "category": "Process",
+    "title": "Seven-Stage Electrolytic Green Ammonia Synthesis and Maritime Bunkering Cycle",
+    "prompt_text": "The process diagram illustrates the seven sequential stages involved in producing zero-carbon green ammonia from offshore wind electricity and seawater, including an unreacted gas recirculation loop and refrigerated maritime fuel bunkering.\n\nSummarize the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.",
+    "chart_data_json": {
+      "type": "process",
+      "caption": "Electrolytic Green Ammonia Production, Gas Recirculation & Maritime Bunkering Workflow",
+      "is_cycle": true,
+      "steps": [
+        "1. Offshore Wind & Desalination Intake: Variable electricity from coastal wind turbines powers reverse-osmosis membranes that purify seawater into deionized feedstock water.",
+        "2. Parallel Electrolysis & Air Separation: Proton-exchange electrolyzers split purified water into green hydrogen while cryogenic air-separation units isolate 99.9% pure nitrogen from ambient air.",
+        "3. High-Pressure Gas Compression: Hydrogen and nitrogen are blended at a strict 3:1 molar ratio and compressed to 180 bar before entering the synthesis reactor.",
+        "4. Catalytic Haber-Bosch Synthesis: The compressed gas mixture passes over an iron-ruthenium catalyst bed at 420°C, converting roughly 22% of the feedstock per pass into gaseous ammonia.",
+        "5. Cryogenic Condensation & Unreacted Gas Loop: Cooling coils chill the reactor effluent to -33°C so liquid ammonia separates out, while unreacted hydrogen and nitrogen are scrubbed and recycled back to Stage 3.",
+        "6. Insulated Cryogenic Storage & Toxicity Scrubbing: Liquid green ammonia is piped into double-walled spherical storage tanks fitted with water-curtain vapor scrubbers to prevent atmospheric leaks.",
+        "7. Closed-Line Maritime Bunkering: Automated articulated loading arms transfer pressurized green ammonia into dual-fuel cargo vessels equipped with selective catalytic NOx reduction units."
+      ]
+    },
+    "min_words": 150,
+    "recommended_minutes": 20
+  },
+  "task2": {
+    "slug": "t2-p05-maritime-shipping-decarbonization-policy",
+    "task_type": "TASK_2",
+    "exam_track": "Academic",
+    "pool_type": "practice_bank",
+    "difficulty_tier": "hard_band9",
+    "category": "Two-Part Question",
+    "title": "Decarbonizing Heavy Maritime Shipping & Policy Mechanisms",
+    "prompt_text": "International maritime shipping carries over four-fifths of global merchandise trade, yet its transition away from heavy bunker fuel oil has lagged far behind passenger road transport and domestic electricity generation.\n\nWhy does heavy maritime shipping remain uniquely difficult to decarbonize, and which international regulatory or financial mechanisms are most likely to accelerate the adoption of clean marine fuels?\n\nWrite at least 250 words.",
+    "chart_data_json": null,
+    "min_words": 250,
+    "recommended_minutes": 40
+  }
+}

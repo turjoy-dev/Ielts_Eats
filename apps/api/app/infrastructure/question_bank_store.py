@@ -15,10 +15,14 @@ from typing import Any
 
 from app.config import DATA_DIR
 from app.domain.scoring import compute_overall_band
-from app.infrastructure.content.listening_loader import load_listening_mocks
-from app.infrastructure.content.reading_loader import load_reading_mocks
-from app.infrastructure.content.speaking_loader import load_speaking_mocks
-from app.infrastructure.content.writing_loader import load_all_writing_prompts, load_writing_mocks
+from app.infrastructure.content.listening_loader import load_listening_mocks, load_listening_practice
+from app.infrastructure.content.reading_loader import load_reading_mocks, load_reading_practice
+from app.infrastructure.content.speaking_loader import load_speaking_mocks, load_speaking_practice
+from app.infrastructure.content.writing_loader import (
+    load_all_writing_prompts,
+    load_writing_mocks,
+    load_writing_practice,
+)
 
 
 QUESTION_BANK_DB_PATH = DATA_DIR / "question_bank.db"
@@ -30,6 +34,7 @@ _AUTH_MIGRATION_COLUMNS = (
     ("content_sha256", "TEXT NOT NULL DEFAULT ''"),
 )
 _MOCK_SUBDIRS = ("reading", "listening", "writing", "speaking")
+_PRACTICE_SUBDIRS = ("reading", "listening", "writing", "speaking")
 _CONTENT_DIR = Path(__file__).resolve().parent / "content"
 _STATIC_BANK_FILES = (
     "reading_bank.py",
@@ -63,6 +68,23 @@ def compute_builtin_shards_fingerprint() -> str:
         for name, size, mtime_ns in entries:
             hasher.update(f"{name}:{size}:{mtime_ns}\n".encode("utf-8"))
 
+    practice_root = DATA_DIR / "practice"
+    for subdir in _PRACTICE_SUBDIRS:
+        d = practice_root / subdir
+        if not d.exists():
+            hasher.update(f"practice:{subdir}:missing\n".encode("utf-8"))
+            continue
+        p_entries: list[tuple[str, int, int]] = []
+        with os.scandir(d) as it:
+            for entry in it:
+                if entry.is_file() and entry.name.startswith("practice_") and entry.name.endswith(".json"):
+                    st = entry.stat()
+                    p_entries.append((entry.name, st.st_size, st.st_mtime_ns))
+        p_entries.sort()
+        hasher.update(f"practice:{subdir}:{len(p_entries)}\n".encode("utf-8"))
+        for name, size, mtime_ns in p_entries:
+            hasher.update(f"practice:{name}:{size}:{mtime_ns}\n".encode("utf-8"))
+
     for fname in _STATIC_BANK_FILES:
         fpath = _CONTENT_DIR / fname
         if fpath.exists():
@@ -81,10 +103,14 @@ def get_cached_builtin_banks() -> tuple[str, dict[str, list[dict[str, Any]]]]:
 
     data = {
         "reading": load_reading_mocks(),
+        "reading_practice": load_reading_practice(),
         "listening": load_listening_mocks(),
+        "listening_practice": load_listening_practice(),
         "writing_mocks": load_writing_mocks(),
+        "writing_practice": load_writing_practice(),
         "writing_prompts": load_all_writing_prompts(),
         "speaking": load_speaking_mocks(),
+        "speaking_practice": load_speaking_practice(),
     }
     with _SHARD_CACHE_LOCK:
         _SHARD_CACHE_FP = fp
@@ -136,6 +162,8 @@ class QuestionBankStore:
                     title TEXT NOT NULL,
                     exam_track TEXT NOT NULL DEFAULT 'Academic',
                     duration_minutes INTEGER NOT NULL DEFAULT 60,
+                    pool_type TEXT NOT NULL DEFAULT 'full_mock',
+                    difficulty_tier TEXT NOT NULL DEFAULT 'standard',
                     passages_json TEXT NOT NULL,
                     question_count INTEGER NOT NULL DEFAULT 0,
                     source_type TEXT NOT NULL DEFAULT 'built_in',
@@ -154,6 +182,8 @@ class QuestionBankStore:
                     app_db_id INTEGER,
                     title TEXT NOT NULL,
                     duration_minutes INTEGER NOT NULL DEFAULT 30,
+                    pool_type TEXT NOT NULL DEFAULT 'full_mock',
+                    difficulty_tier TEXT NOT NULL DEFAULT 'standard',
                     sections_json TEXT NOT NULL,
                     question_count INTEGER NOT NULL DEFAULT 0,
                     source_type TEXT NOT NULL DEFAULT 'built_in',
@@ -172,6 +202,8 @@ class QuestionBankStore:
                     app_db_id INTEGER,
                     task_type TEXT NOT NULL,
                     exam_track TEXT NOT NULL DEFAULT 'Academic',
+                    pool_type TEXT NOT NULL DEFAULT 'full_mock',
+                    difficulty_tier TEXT NOT NULL DEFAULT 'standard',
                     category TEXT NOT NULL,
                     title TEXT NOT NULL,
                     prompt_text TEXT NOT NULL,
@@ -195,6 +227,8 @@ class QuestionBankStore:
                     title TEXT NOT NULL,
                     category TEXT NOT NULL,
                     difficulty TEXT NOT NULL DEFAULT 'Band 7-8',
+                    pool_type TEXT NOT NULL DEFAULT 'full_mock',
+                    difficulty_tier TEXT NOT NULL DEFAULT 'standard',
                     part1_questions_json TEXT NOT NULL,
                     part2_cue_card_json TEXT NOT NULL,
                     part3_questions_json TEXT NOT NULL,
@@ -243,6 +277,34 @@ class QuestionBankStore:
             conn.execute(f"CREATE INDEX IF NOT EXISTS idx_{tbl}_app_db_id ON {tbl}(app_db_id)")
             conn.execute(f"CREATE INDEX IF NOT EXISTS idx_{tbl}_source_type ON {tbl}(source_type)")
 
+        r_cols = {row[1] for row in conn.execute("PRAGMA table_info(reading_tests)").fetchall()}
+        if "pool_type" not in r_cols:
+            conn.execute("ALTER TABLE reading_tests ADD COLUMN pool_type TEXT NOT NULL DEFAULT 'full_mock'")
+        if "difficulty_tier" not in r_cols:
+            conn.execute("ALTER TABLE reading_tests ADD COLUMN difficulty_tier TEXT NOT NULL DEFAULT 'standard'")
+        conn.execute("CREATE INDEX IF NOT EXISTS idx_reading_tests_pool_type ON reading_tests(pool_type)")
+
+        l_cols = {row[1] for row in conn.execute("PRAGMA table_info(listening_tests)").fetchall()}
+        if "pool_type" not in l_cols:
+            conn.execute("ALTER TABLE listening_tests ADD COLUMN pool_type TEXT NOT NULL DEFAULT 'full_mock'")
+        if "difficulty_tier" not in l_cols:
+            conn.execute("ALTER TABLE listening_tests ADD COLUMN difficulty_tier TEXT NOT NULL DEFAULT 'standard'")
+        conn.execute("CREATE INDEX IF NOT EXISTS idx_listening_tests_pool_type ON listening_tests(pool_type)")
+
+        w_cols = {row[1] for row in conn.execute("PRAGMA table_info(writing_prompts)").fetchall()}
+        if "pool_type" not in w_cols:
+            conn.execute("ALTER TABLE writing_prompts ADD COLUMN pool_type TEXT NOT NULL DEFAULT 'full_mock'")
+        if "difficulty_tier" not in w_cols:
+            conn.execute("ALTER TABLE writing_prompts ADD COLUMN difficulty_tier TEXT NOT NULL DEFAULT 'standard'")
+        conn.execute("CREATE INDEX IF NOT EXISTS idx_writing_prompts_pool_type ON writing_prompts(pool_type)")
+
+        s_cols = {row[1] for row in conn.execute("PRAGMA table_info(speaking_sets)").fetchall()}
+        if "pool_type" not in s_cols:
+            conn.execute("ALTER TABLE speaking_sets ADD COLUMN pool_type TEXT NOT NULL DEFAULT 'full_mock'")
+        if "difficulty_tier" not in s_cols:
+            conn.execute("ALTER TABLE speaking_sets ADD COLUMN difficulty_tier TEXT NOT NULL DEFAULT 'standard'")
+        conn.execute("CREATE INDEX IF NOT EXISTS idx_speaking_sets_pool_type ON speaking_sets(pool_type)")
+
         conn.execute("CREATE INDEX IF NOT EXISTS idx_meb_bundle_number ON mock_exam_bundles(bundle_number, id)")
         conn.execute("CREATE INDEX IF NOT EXISTS idx_meb_status ON mock_exam_bundles(status)")
         conn.execute("CREATE INDEX IF NOT EXISTS idx_meb_listening_test_id ON mock_exam_bundles(listening_test_id)")
@@ -277,76 +339,111 @@ class QuestionBankStore:
 
             _, banks = get_cached_builtin_banks()
             r_mocks = banks["reading"]
+            r_practice = banks.get("reading_practice", [])
             l_mocks = banks["listening"]
+            l_practice = banks.get("listening_practice", [])
             w_prompts = banks["writing_prompts"]
             w_mocks = banks["writing_mocks"]
             s_mocks = banks["speaking"]
+            s_practice = banks.get("speaking_practice", [])
 
             now = _utcnow_iso()
-            for item in r_mocks:
+            for item in [*r_mocks, *r_practice]:
                 q_count = sum(len(p.get("questions", [])) for p in item["passages_json"])
                 checksum = _content_checksum(item["passages_json"])
                 src_url = item.get("_source_file") or "local://reading_bank.py"
+                pool_type = item.get("pool_type", "full_mock")
+                diff_tier = item.get("difficulty_tier", "standard")
+                diff_label = "Band 8.5-9.0" if diff_tier == "hard_band9" else "Band 7-8"
+                attribution = (
+                    "IELTS Eats Hard-Mode Academic Reading Practice Bank (Band 8.5-9.0)"
+                    if pool_type == "practice_bank"
+                    else "IELTS Eats Official 2026 CD-IELTS Academic Reading Bank"
+                )
                 conn.execute(
                     """
                     INSERT INTO reading_tests (
-                        slug, title, exam_track, duration_minutes, passages_json, question_count,
+                        slug, title, exam_track, duration_minutes, pool_type, difficulty_tier, passages_json, question_count,
                         source_type, source_attribution, source_url, fetched_at, content_sha256,
                         difficulty, validated, created_at
-                    ) VALUES (?, ?, ?, ?, ?, ?, 'built_in', 'IELTS Eats Official 2026 CD-IELTS Academic Reading Bank', ?, ?, ?, 'Band 7-8', 1, ?)
+                    ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, 'built_in', ?, ?, ?, ?, ?, 1, ?)
                     ON CONFLICT(slug) DO UPDATE SET
                         title = excluded.title,
                         exam_track = excluded.exam_track,
                         duration_minutes = excluded.duration_minutes,
+                        pool_type = excluded.pool_type,
+                        difficulty_tier = excluded.difficulty_tier,
                         passages_json = excluded.passages_json,
                         question_count = excluded.question_count,
+                        source_attribution = excluded.source_attribution,
                         source_url = excluded.source_url,
                         fetched_at = CASE WHEN reading_tests.fetched_at = '' THEN excluded.fetched_at ELSE reading_tests.fetched_at END,
-                        content_sha256 = excluded.content_sha256
+                        content_sha256 = excluded.content_sha256,
+                        difficulty = excluded.difficulty
                     """,
                     (
                         item["slug"],
                         item["title"],
                         item["exam_track"],
                         item["duration_minutes"],
+                        pool_type,
+                        diff_tier,
                         json.dumps(item["passages_json"], ensure_ascii=False),
                         q_count,
+                        attribution,
                         src_url,
                         now,
                         checksum,
+                        diff_label,
                         now,
                     ),
                 )
 
-            for item in l_mocks:
+            for item in [*l_mocks, *l_practice]:
                 q_count = sum(len(s.get("questions", [])) for s in item["sections_json"])
                 checksum = _content_checksum(item["sections_json"])
                 src_url = item.get("_source_file") or "local://listening_bank.py"
+                pool_type = item.get("pool_type", "full_mock")
+                diff_tier = item.get("difficulty_tier", "standard")
+                diff_label = "Band 8.5-9.0" if diff_tier == "hard_band9" else "Band 7-8"
+                attribution = (
+                    "IELTS Eats Hard-Mode Listening Practice Bank (Band 8.5-9.0)"
+                    if pool_type == "practice_bank"
+                    else "IELTS Eats Official 2026 CD-IELTS Listening Bank"
+                )
                 conn.execute(
                     """
                     INSERT INTO listening_tests (
-                        slug, title, duration_minutes, sections_json, question_count,
+                        slug, title, duration_minutes, pool_type, difficulty_tier, sections_json, question_count,
                         source_type, source_attribution, source_url, fetched_at, content_sha256,
                         difficulty, validated, created_at
-                    ) VALUES (?, ?, ?, ?, ?, 'built_in', 'IELTS Eats Official 2026 CD-IELTS Listening Bank', ?, ?, ?, 'Band 7-8', 1, ?)
+                    ) VALUES (?, ?, ?, ?, ?, ?, ?, 'built_in', ?, ?, ?, ?, ?, 1, ?)
                     ON CONFLICT(slug) DO UPDATE SET
                         title = excluded.title,
                         duration_minutes = excluded.duration_minutes,
+                        pool_type = excluded.pool_type,
+                        difficulty_tier = excluded.difficulty_tier,
                         sections_json = excluded.sections_json,
                         question_count = excluded.question_count,
+                        source_attribution = excluded.source_attribution,
                         source_url = excluded.source_url,
                         fetched_at = CASE WHEN listening_tests.fetched_at = '' THEN excluded.fetched_at ELSE listening_tests.fetched_at END,
-                        content_sha256 = excluded.content_sha256
+                        content_sha256 = excluded.content_sha256,
+                        difficulty = excluded.difficulty
                     """,
                     (
                         item["slug"],
                         item["title"],
                         item["duration_minutes"],
+                        pool_type,
+                        diff_tier,
                         json.dumps(item["sections_json"], ensure_ascii=False),
                         q_count,
+                        attribution,
                         src_url,
                         now,
                         checksum,
+                        diff_label,
                         now,
                     ),
                 )
@@ -356,44 +453,60 @@ class QuestionBankStore:
                     {"title": item["title"], "prompt_text": item["prompt_text"], "chart_data_json": item.get("chart_data_json")}
                 )
                 src_url = item.get("_source_file") or "local://writing_bank.py"
+                pool_type = item.get("pool_type", "full_mock")
+                diff_tier = item.get("difficulty_tier", "standard")
+                diff_label = "Band 8.5-9.0" if diff_tier == "hard_band9" else "Band 7-8"
+                attribution = (
+                    "IELTS Eats Hard-Mode Academic Writing Practice Bank (Band 8.5-9.0)"
+                    if pool_type == "practice_bank" and diff_tier == "hard_band9"
+                    else "IELTS Eats Official 2026 CD-IELTS Writing Bank"
+                )
                 conn.execute(
                     """
                     INSERT INTO writing_prompts (
-                        slug, task_type, exam_track, category, title, prompt_text, chart_data_json,
+                        slug, task_type, exam_track, pool_type, difficulty_tier, category, title, prompt_text, chart_data_json,
                         min_words, recommended_minutes, source_type, source_attribution,
                         source_url, fetched_at, content_sha256, difficulty, validated, created_at
-                    ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, 'built_in', 'IELTS Eats Official 2026 CD-IELTS Writing Bank', ?, ?, ?, 'Band 7-8', 1, ?)
+                    ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, 'built_in', ?, ?, ?, ?, ?, 1, ?)
                     ON CONFLICT(slug) DO UPDATE SET
                         task_type = excluded.task_type,
                         title = excluded.title,
                         category = excluded.category,
                         exam_track = excluded.exam_track,
+                        pool_type = excluded.pool_type,
+                        difficulty_tier = excluded.difficulty_tier,
                         prompt_text = excluded.prompt_text,
                         chart_data_json = excluded.chart_data_json,
                         min_words = excluded.min_words,
                         recommended_minutes = excluded.recommended_minutes,
+                        source_attribution = excluded.source_attribution,
                         source_url = excluded.source_url,
                         fetched_at = CASE WHEN writing_prompts.fetched_at = '' THEN excluded.fetched_at ELSE writing_prompts.fetched_at END,
-                        content_sha256 = excluded.content_sha256
+                        content_sha256 = excluded.content_sha256,
+                        difficulty = excluded.difficulty
                     """,
                     (
                         item["slug"],
                         item["task_type"],
                         item["exam_track"],
+                        pool_type,
+                        diff_tier,
                         item["category"],
                         item["title"],
                         item["prompt_text"],
                         json.dumps(item["chart_data_json"], ensure_ascii=False) if item.get("chart_data_json") else None,
                         item["min_words"],
                         item["recommended_minutes"],
+                        attribution,
                         src_url,
                         now,
                         checksum,
+                        diff_label,
                         now,
                     ),
                 )
 
-            for item in s_mocks:
+            for item in [*s_mocks, *s_practice]:
                 checksum = _content_checksum(
                     {
                         "title": item["title"],
@@ -403,20 +516,31 @@ class QuestionBankStore:
                     }
                 )
                 src_url = item.get("_source_file") or "local://speaking_bank.py"
+                pool_type = item.get("pool_type", "full_mock")
+                diff_tier = item.get("difficulty_tier", "standard")
+                attribution = (
+                    "IELTS Eats Hard-Mode Speaking Practice Bank (Band 8.5-9.0)"
+                    if pool_type == "practice_bank"
+                    else "IELTS Eats Official 2026 Speaking Bank"
+                )
                 conn.execute(
                     """
                     INSERT INTO speaking_sets (
-                        slug, title, category, difficulty, part1_questions_json, part2_cue_card_json,
-                        part3_questions_json, source_type, source_attribution,
-                        source_url, fetched_at, content_sha256, validated, created_at
-                    ) VALUES (?, ?, ?, ?, ?, ?, ?, 'built_in', 'IELTS Eats Official 2026 Speaking Bank', ?, ?, ?, 1, ?)
+                        slug, title, category, difficulty, pool_type, difficulty_tier,
+                        part1_questions_json, part2_cue_card_json, part3_questions_json,
+                        source_type, source_attribution, source_url, fetched_at, content_sha256,
+                        validated, created_at
+                    ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, 'built_in', ?, ?, ?, ?, 1, ?)
                     ON CONFLICT(slug) DO UPDATE SET
                         title = excluded.title,
                         category = excluded.category,
                         difficulty = excluded.difficulty,
+                        pool_type = excluded.pool_type,
+                        difficulty_tier = excluded.difficulty_tier,
                         part1_questions_json = excluded.part1_questions_json,
                         part2_cue_card_json = excluded.part2_cue_card_json,
                         part3_questions_json = excluded.part3_questions_json,
+                        source_attribution = excluded.source_attribution,
                         source_url = excluded.source_url,
                         fetched_at = CASE WHEN speaking_sets.fetched_at = '' THEN excluded.fetched_at ELSE speaking_sets.fetched_at END,
                         content_sha256 = excluded.content_sha256
@@ -425,10 +549,13 @@ class QuestionBankStore:
                         item["slug"],
                         item["title"],
                         item["category"],
-                        item.get("difficulty", "Band 7-8"),
+                        item.get("difficulty", "Band 8.5-9.0" if diff_tier == "hard_band9" else "Band 7-8"),
+                        pool_type,
+                        diff_tier,
                         json.dumps(item["part1_questions_json"], ensure_ascii=False),
                         json.dumps(item["part2_cue_card_json"], ensure_ascii=False),
                         json.dumps(item["part3_questions_json"], ensure_ascii=False),
+                        attribution,
                         src_url,
                         now,
                         checksum,
@@ -702,7 +829,7 @@ class QuestionBankStore:
             if mod in ("all", "reading"):
                 rows = conn.execute(
                     """
-                    SELECT id, slug, app_db_id, title, exam_track, duration_minutes, question_count,
+                    SELECT id, slug, app_db_id, title, exam_track, duration_minutes, pool_type, difficulty_tier, question_count,
                            source_type, source_attribution, source_url, fetched_at, content_sha256,
                            difficulty, validated, created_at
                     FROM reading_tests ORDER BY id DESC
@@ -713,7 +840,7 @@ class QuestionBankStore:
             if mod in ("all", "listening"):
                 rows = conn.execute(
                     """
-                    SELECT id, slug, app_db_id, title, duration_minutes, question_count,
+                    SELECT id, slug, app_db_id, title, duration_minutes, pool_type, difficulty_tier, question_count,
                            source_type, source_attribution, source_url, fetched_at, content_sha256,
                            difficulty, validated, created_at
                     FROM listening_tests ORDER BY id DESC
@@ -724,7 +851,7 @@ class QuestionBankStore:
             if mod in ("all", "writing"):
                 rows = conn.execute(
                     """
-                    SELECT id, slug, app_db_id, task_type, exam_track, category, title, min_words,
+                    SELECT id, slug, app_db_id, task_type, exam_track, pool_type, difficulty_tier, category, title, min_words,
                            recommended_minutes, source_type, source_attribution, source_url, fetched_at,
                            content_sha256, difficulty, validated, created_at
                     FROM writing_prompts ORDER BY id DESC
@@ -735,7 +862,7 @@ class QuestionBankStore:
             if mod in ("all", "speaking"):
                 rows = conn.execute(
                     """
-                    SELECT id, slug, app_db_id, title, category, difficulty,
+                    SELECT id, slug, app_db_id, title, category, difficulty, pool_type, difficulty_tier,
                            source_type, source_attribution, source_url, fetched_at, content_sha256,
                            validated, created_at
                     FROM speaking_sets ORDER BY id DESC
@@ -904,6 +1031,12 @@ class QuestionBankStore:
                 "reading": len(r_mocks),
                 "writing": len(w_mocks),
                 "speaking": len(s_mocks),
+            },
+            "practice_counts": {
+                "listening": len(banks.get("listening_practice", [])),
+                "reading": len(banks.get("reading_practice", [])),
+                "writing": len(banks.get("writing_practice", [])),
+                "speaking": len(banks.get("speaking_practice", [])),
             },
             "slots": slots,
             "custom_bundles": custom_bundles,

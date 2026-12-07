@@ -1,0 +1,717 @@
+{
+  "mock_number": 3,
+  "exam_standard": "2026 CD-IELTS",
+  "pool_type": "practice_bank",
+  "difficulty_tier": "hard_band9",
+  "slug": "listening-hard-practice-03",
+  "title": "Hard Practice 03 — Expedition Kayak Freight, Acoustic Concert Hall & Synthetic Enzyme Recycling",
+  "duration_minutes": 30,
+  "sections_json": [
+    {
+      "part": 1,
+      "title": "Part 1: International Air-Freight Crating for Expedition Kayaks (Q1–10)",
+      "context": "You will hear a phone conversation between a freight forwarding coordinator and an expedition leader arranging air cargo crating for folding sea kayaks bound for Greenland.",
+      "script_turns": [
+        {
+          "speaker": "Coordinator",
+          "text": "Good morning, Meridian Specialist Cargo, Priya speaking. How can I help you?"
+        },
+        {
+          "speaker": "Leader",
+          "text": "Hi Priya, I'm coordinating an Arctic coastline survey and need customs crating for three tandem folding sea kayaks flying to Nuuk. The invoice should be issued to our expedition charity—originally called Northstar Marine, though we rebranded last month to Borealis Fieldwork. Actually, keep the booking contact surname as my co-leader's: Pellegrini—P-E-L-L-E-G-R-I-N-I."
+        },
+        {
+          "speaker": "Coordinator",
+          "text": "Pellegrini, got it. Let's verify the consolidated crate dimensions so we don't trigger out-of-gauge penalties. Your quote sheet listed 2.4 metres long and 195 kilograms gross."
+        },
+        {
+          "speaker": "Leader",
+          "text": "Ah, 195 kilograms included our spare aluminium paddles and expedition stoves. We're shipping the stoves separately as hazmat, so the kayak crate dropped to 168 kilograms—wait, once we added the neoprene spray decks back in this morning, the scale read exactly 174 kilograms."
+        },
+        {
+          "speaker": "Coordinator",
+          "text": "174 kilograms—and because you're sending timber-framed crates into Greenland, every wooden pallet must carry an ISPM-15 heat-treatment stamp. Did your carpenter use untreated pine?"
+        },
+        {
+          "speaker": "Leader",
+          "text": "No, we avoided timber altogether because of customs fumigation delays. The hulls are packed inside riveted plywood—sorry, marine-grade fibreglass flight cases rather than plywood, lined with closed-cell foam."
+        },
+        {
+          "speaker": "Coordinator",
+          "text": "Smart choice, fibreglass skips quarantine inspection completely. Now for routing: our direct Reykjavik freighter departs Tuesday, or there's a Wednesday consolidation via Copenhagen. Which flight window suits your customs broker?"
+        },
+        {
+          "speaker": "Leader",
+          "text": "Tuesday via Reykjavik is too tight because the waterproof drybags arrive Monday evening. I'd initially circled Wednesday via Copenhagen, yet our Nuuk port agent just emailed saying Wednesday's cargo customs desk closes early for a local holiday, so Friday morning's Copenhagen freighter is the only workable option."
+        },
+        {
+          "speaker": "Coordinator",
+          "text": "Friday morning via Copenhagen it is. Let's check air-freight pricing: standard priority rate is £1,480, while deferred economy runs £990. Because you're shipping under a registered scientific research ATA carnet, you qualify for our academic charter tier at £1,120—including airport security screening."
+        },
+        {
+          "speaker": "Leader",
+          "text": "£1,120 is right inside our grant ceiling. Is there any extra charge for weekend cold-store holding if sea fog delays our landing?"
+        },
+        {
+          "speaker": "Coordinator",
+          "text": "The first 48 hours of bonded storage at Nuuk are free. After that, standard dry storage is £32 per day, or £55 if temperature-controlled—you won't need refrigeration for kayaks, obviously."
+        },
+        {
+          "speaker": "Leader",
+          "text": "Good to know. Where should our driver drop the three flight cases on Thursday afternoon?"
+        },
+        {
+          "speaker": "Coordinator",
+          "text": "Don't send them to Terminal 4 Cargo Gate—that's strictly perishables now. Use East Perimeter Gate 7, ask for bay 19, and tell your driver to bring his photographic driving licence plus the printed airway bill reference, code ZQ-804."
+        }
+      ],
+      "questions": [
+        {
+          "number": 1,
+          "type": "FILL_BLANK",
+          "prompt": "Co-leader's surname listed as the primary booking contact: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "Pellegrini"
+          ],
+          "explanation": "The leader spells the co-leader's surname P-E-L-L-E-G-R-I-N-I."
+        },
+        {
+          "number": 2,
+          "type": "FILL_BLANK",
+          "prompt": "Final weighed mass of the kayak shipment including spray decks: ______ kilograms (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "174",
+            "one hundred seventy-four"
+          ],
+          "explanation": "195 kg included stoves and 168 kg excluded spray decks; the final scale weight is 174 kilograms."
+        },
+        {
+          "number": 3,
+          "type": "FILL_BLANK",
+          "prompt": "Outer material of the flight cases chosen to bypass timber quarantine delays: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "fibreglass",
+            "fiberglass"
+          ],
+          "explanation": "He rejects pine and corrects himself from plywood to marine-grade fibreglass flight cases."
+        },
+        {
+          "number": 4,
+          "type": "FILL_BLANK",
+          "prompt": "Confirmed departure day for the Copenhagen cargo flight: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "Friday"
+          ],
+          "explanation": "Tuesday is too tight and Wednesday hits a Nuuk customs holiday, leaving Friday morning."
+        },
+        {
+          "number": 5,
+          "type": "MCQ",
+          "prompt": "Why was the Wednesday Copenhagen consolidation flight rejected?",
+          "options": [
+            "A. Waterproof drybags would not arrive from the supplier in time",
+            "B. The destination customs office has shortened hours for a holiday",
+            "C. Hazmat regulations prohibit expedition kayaks on midweek freighters"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. The destination customs office has shortened hours for a holiday"
+          ],
+          "explanation": "Drybags ruled out Tuesday; Wednesday was ruled out because Nuuk's cargo customs desk closes early for a local holiday."
+        },
+        {
+          "number": 6,
+          "type": "FILL_BLANK",
+          "prompt": "Quoted academic charter freight price including security screening: £______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "1,120",
+            "1120"
+          ],
+          "explanation": "£1,480 is priority and £990 is deferred economy; the research carnet charter rate is £1,120."
+        },
+        {
+          "number": 7,
+          "type": "FILL_BLANK",
+          "prompt": "Complimentary bonded storage window at Nuuk airport upon arrival: ______ hours (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "48",
+            "forty-eight"
+          ],
+          "explanation": "The coordinator states the first 48 hours of bonded storage at Nuuk are free."
+        },
+        {
+          "number": 8,
+          "type": "FILL_BLANK",
+          "prompt": "Daily fee for standard unrefrigerated airport storage after the free window: £______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "32",
+            "thirty-two"
+          ],
+          "explanation": "£55 is temperature-controlled; standard dry storage is £32 per day."
+        },
+        {
+          "number": 9,
+          "type": "FILL_BLANK",
+          "prompt": "Correct perimeter gate number for non-perishable cargo drop-off: East Perimeter Gate ______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "7",
+            "seven"
+          ],
+          "explanation": "Terminal 4 is for perishables; non-perishable cargo drops at East Perimeter Gate 7."
+        },
+        {
+          "number": 10,
+          "type": "FILL_BLANK",
+          "prompt": "Airway bill reference code required by the driver at reception: ______ (WRITE LETTERS AND NUMBERS)",
+          "options": [],
+          "accepted_answers": [
+            "ZQ-804",
+            "ZQ804"
+          ],
+          "explanation": "The coordinator gives the printed airway bill reference code ZQ-804."
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "title": "Part 2: Renovated Symphony Hall Acoustic Architecture Tour (Q11–20)",
+      "context": "You will hear an acoustic engineer guiding architectural students through the newly refurbished Northern Symphony Hall and explaining its redesigned floor plan.",
+      "script_turns": [
+        {
+          "speaker": "Acoustic Engineer",
+          "text": "Welcome to the newly renovated Northern Symphony Hall. You've probably read in older architecture journals that our main auditorium holds 2,100 seats. Actually, during the 2025 acoustic overhaul we removed two rear balcony rows to install broadband bass traps, bringing final capacity down to 1,860—not 1,920 as printed on the temporary foyer banner."
+        },
+        {
+          "speaker": "Acoustic Engineer",
+          "text": "The hallmark of this refurbishment is our variable reverberation system. For Romantic symphonies we target two point one seconds of decay, whereas amplified jazz or spoken lectures demand barely one point two seconds. Rather than hanging heavy velvet curtains like older venues, we motorised thirty-six perforated beechwood ceiling baffles that tilt silently in ninety seconds."
+        },
+        {
+          "speaker": "Acoustic Engineer",
+          "text": "Perhaps our toughest structural challenge lay directly underneath us: a commuter subway line runs just fourteen metres below the orchestra pit. Originally engineers proposed digging a deep perimeter trench, which threatened neighbouring Victorian foundations. Instead, we floated the entire concrete auditorium box on 420 laminated neoprene bearings, cutting low-frequency train rumble below human audibility."
+        },
+        {
+          "speaker": "Acoustic Engineer",
+          "text": "A quick word about the stage floor before we inspect the plan: percussionists complained for years that our previous maple decking absorbed too much dry resonance. We replaced it with kiln-dried Alaskan cedar mounted over an air cavity, and interestingly, cellists immediately noticed their double-stop harmonics projecting cleanly all the way to the top gallery."
+        },
+        {
+          "speaker": "Acoustic Engineer",
+          "text": "Now glance at your mezzanine floor plan showing five lettered spaces, Zones A through E, radiating from the Grand Atrium Staircase. Directly ahead of the staircase, facing the riverfront facade, is Zone A—the Chamber Recital Studio, which actually occupies what used to be the administrative boardroom before staff moved off-site."
+        },
+        {
+          "speaker": "Acoustic Engineer",
+          "text": "Turn right down the glazed eastern colonnade and you'll encounter two sound-isolated suites. The first door on your outer right wall, Zone B, is the Broadcast Mastering Control Room, fitted with triple-pane angled glass so engineers can observe stage rehearsals directly. Directly opposite Zone B on the inner auditorium wall sits Zone C, the Percussion & Harp Tuning Vault."
+        },
+        {
+          "speaker": "Acoustic Engineer",
+          "text": "Now trace back across the atrium toward the western wing. Passing the historic organ-pipe display brings you to Zone D—the Climate-Controlled Instrument Lockers, where visiting orchestras store string cases at fifty percent humidity. Finally, tucked at the far southwest corner behind the box-office concourse is Zone E, our Public Acoustic Exhibition Gallery—relocated from the basement foyer after flood sensors flagged river seepage last winter."
+        }
+      ],
+      "questions": [
+        {
+          "number": 11,
+          "type": "FILL_BLANK",
+          "prompt": "Verified post-renovation seating capacity of the main auditorium: ______ seats (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "1,860",
+            "1860"
+          ],
+          "explanation": "2,100 was the old count and 1,920 was a banner error; removing two rows left 1,860 seats."
+        },
+        {
+          "number": 12,
+          "type": "FILL_BLANK",
+          "prompt": "Wood species used for the motorised ceiling baffles adjusting reverberation: perforated ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "beechwood"
+          ],
+          "explanation": "They installed thirty-six motorised perforated beechwood ceiling baffles instead of velvet curtains."
+        },
+        {
+          "number": 13,
+          "type": "MCQ",
+          "prompt": "Why did engineers abandon the idea of excavating a deep isolation trench?",
+          "options": [
+            "A. It failed to attenuate low-frequency subway vibrations",
+            "B. Excavation risked destabilising adjacent historic buildings",
+            "C. Groundwater seepage from the river flooded the test borehole"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Excavation risked destabilising adjacent historic buildings"
+          ],
+          "explanation": "The engineer states the proposed perimeter trench threatened neighbouring Victorian foundations, so they used neoprene bearings instead."
+        },
+        {
+          "number": 14,
+          "type": "FILL_BLANK",
+          "prompt": "Number of laminated neoprene bearings supporting the floated auditorium box: ______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "420",
+            "four hundred twenty"
+          ],
+          "explanation": "The entire concrete auditorium box floats on 420 laminated neoprene bearings."
+        },
+        {
+          "number": 15,
+          "type": "FILL_BLANK",
+          "prompt": "New timber selected for the resonant hollow-cavity stage floor: Alaskan ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "cedar"
+          ],
+          "explanation": "Previous maple decking was replaced with kiln-dried Alaskan cedar."
+        },
+        {
+          "number": 16,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Where is the Chamber Recital Studio located?",
+          "options": [
+            "A. Zone A (Riverfront facade opposite Grand Atrium Staircase)",
+            "B. Zone B (Eastern Colonnade outer right wall)",
+            "C. Zone C (Eastern Colonnade inner auditorium wall)",
+            "D. Zone D (Western Wing past organ-pipe display)",
+            "E. Zone E (Southwest corner behind box-office concourse)"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Zone A (Riverfront facade opposite Grand Atrium Staircase)"
+          ],
+          "explanation": "Zone A (former administrative boardroom facing the riverfront) is now the Chamber Recital Studio."
+        },
+        {
+          "number": 17,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Where is the Broadcast Mastering Control Room positioned?",
+          "options": [
+            "A. Zone A (Riverfront facade opposite Grand Atrium Staircase)",
+            "B. Zone B (Eastern Colonnade outer right wall)",
+            "C. Zone C (Eastern Colonnade inner auditorium wall)",
+            "D. Zone D (Western Wing past organ-pipe display)",
+            "E. Zone E (Southwest corner behind box-office concourse)"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Zone B (Eastern Colonnade outer right wall)"
+          ],
+          "explanation": "Down the eastern colonnade, the first door on the outer right wall (Zone B) is the Broadcast Mastering Control Room."
+        },
+        {
+          "number": 18,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Which zone houses the Percussion & Harp Tuning Vault?",
+          "options": [
+            "A. Zone A (Riverfront facade opposite Grand Atrium Staircase)",
+            "B. Zone B (Eastern Colonnade outer right wall)",
+            "C. Zone C (Eastern Colonnade inner auditorium wall)",
+            "D. Zone D (Western Wing past organ-pipe display)",
+            "E. Zone E (Southwest corner behind box-office concourse)"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Zone C (Eastern Colonnade inner auditorium wall)"
+          ],
+          "explanation": "Directly opposite Zone B on the inner auditorium wall sits Zone C, the Percussion & Harp Tuning Vault."
+        },
+        {
+          "number": 19,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Where are the Climate-Controlled Instrument Lockers situated?",
+          "options": [
+            "A. Zone A (Riverfront facade opposite Grand Atrium Staircase)",
+            "B. Zone B (Eastern Colonnade outer right wall)",
+            "C. Zone C (Eastern Colonnade inner auditorium wall)",
+            "D. Zone D (Western Wing past organ-pipe display)",
+            "E. Zone E (Southwest corner behind box-office concourse)"
+          ],
+          "accepted_answers": [
+            "D",
+            "D. Zone D (Western Wing past organ-pipe display)"
+          ],
+          "explanation": "In the western wing past the organ-pipe display lies Zone D, the Climate-Controlled Instrument Lockers."
+        },
+        {
+          "number": 20,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Where was the Public Acoustic Exhibition Gallery relocated?",
+          "options": [
+            "A. Zone A (Riverfront facade opposite Grand Atrium Staircase)",
+            "B. Zone B (Eastern Colonnade outer right wall)",
+            "C. Zone C (Eastern Colonnade inner auditorium wall)",
+            "D. Zone D (Western Wing past organ-pipe display)",
+            "E. Zone E (Southwest corner behind box-office concourse)"
+          ],
+          "accepted_answers": [
+            "E",
+            "E. Zone E (Southwest corner behind box-office concourse)"
+          ],
+          "explanation": "Moved out of the basement due to river seepage, the Exhibition Gallery is now at Zone E behind the box-office concourse."
+        }
+      ]
+    },
+    {
+      "part": 3,
+      "title": "Part 3: Urban Geography Tutorial on Suburban Walkability Indices (Q21–30)",
+      "context": "You will hear two urban-planning students, Mei and Callum, critiquing automated walkability scoring indices with their tutor, Professor Okafor.",
+      "script_turns": [
+        {
+          "speaker": "Prof. Okafor",
+          "text": "Welcome back, both of you. Last week Callum was convinced that commercial walkability scores offer a reliable shortcut for municipal zoning decisions, whereas Mei had doubts. Where have you landed after testing the outer-ring districts?"
+        },
+        {
+          "speaker": "Callum",
+          "text": "Honestly, Mei was right to push back. On paper, the commercial index gave the Eastbrook business park a glowing 82 out of 100 because supermarkets and clinics lie within six hundred metres as the crow flies. Yet when we actually walked it, a six-lane ring road with no pedestrian underpass turned that six-hundred-metre hop into a twenty-minute detour."
+        },
+        {
+          "speaker": "Mei",
+          "text": "And it isn't just missing crossings—micro-scale streetscapes barely register in GIS layers. A shaded tree-lined footpath with benches feels completely different from a narrow unlit kerb beside speeding lorries, even if both yield identical intersection-density ratios."
+        },
+        {
+          "speaker": "Prof. Okafor",
+          "text": "That's the classic Euclidean versus experiential gap. Still, don't dismiss GIS completely—it's indispensable for screening forty neighbourhoods before dispatching field auditors. Let's review the four alternative audit frameworks you compared. First, the Zurich Street-Friction Matrix—Mei?"
+        },
+        {
+          "speaker": "Mei",
+          "text": "It models steep elevation gradients and kerb-cut slopes brilliantly, which is vital for wheelchair users, though its heavy reliance on municipal LiDAR scans makes it unaffordable for smaller towns without aerial mapping budgets."
+        },
+        {
+          "speaker": "Callum",
+          "text": "By contrast, the Portland Micro-Audit Checklist is practically free because trained volunteers score block faces on clipboards, yet inter-rater reliability suffered badly—two volunteers rated the exact same cracked pavement two full points apart."
+        },
+        {
+          "speaker": "Prof. Okafor",
+          "text": "Fair criticism. What did you make of the Seoul Crowd-Sourced GPS Trace model?"
+        },
+        {
+          "speaker": "Callum",
+          "text": "Initially I thought passive smartphone traces solved observer subjectivity, until I noticed the demographic skew: fitness-tracker datasets over-represent young joggers while practically erasing parents pushing buggies or older shoppers."
+        },
+        {
+          "speaker": "Mei",
+          "text": "Whereas the Copenhagen Thermal-Comfort Overlay actually captures seasonal shading and wind-tunnel chill around high-rises—my only reservation is that it ignores retail diversity, so an empty wind-sheltered plaza still scores near the top."
+        },
+        {
+          "speaker": "Prof. Okafor",
+          "text": "Strong comparative analysis. For your joint fieldwork across the three rail-corridor suburbs next month, you originally proposed filming 360-degree helmet videos to train a computer-vision classifier. Skip the machine-learning detour—you'll burn four weeks labelling kerb ramps. Instead, run structured shadow-walks with twelve local residents using portable audio diaries."
+        },
+        {
+          "speaker": "Mei",
+          "text": "Audio diaries will give us rich perceptual quotes. Should we recruit participants via the council's online consultation portal?"
+        },
+        {
+          "speaker": "Callum",
+          "text": "Wait—council portals mostly attract retired homeowners who already attend planning meetings. Let's recruit directly outside primary-school gates and commuter bus interchanges instead so we capture mixed age brackets."
+        },
+        {
+          "speaker": "Prof. Okafor",
+          "text": "Much wiser sampling frame. Remember to submit your risk-assessment appendix to the fieldwork coordinator by 11 March—not 18 March, which is the deadline for travel-reimbursement receipts."
+        }
+      ],
+      "questions": [
+        {
+          "number": 21,
+          "type": "MCQ",
+          "prompt": "Why did Callum abandon his earlier trust in commercial walkability scores?",
+          "options": [
+            "A. The database omitted newly opened supermarkets in Eastbrook",
+            "B. Straight-line proximity scores ignored an impassable six-lane road barrier",
+            "C. Intersection-density formulas penalized compact historic centres"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Straight-line proximity scores ignored an impassable six-lane road barrier"
+          ],
+          "explanation": "Eastbrook scored 82/100 on paper, yet a six-lane ring road with no underpass forced a 20-minute detour."
+        },
+        {
+          "number": 22,
+          "type": "MCQ",
+          "prompt": "What nuanced stance does Professor Okafor take toward GIS walkability metrics?",
+          "options": [
+            "A. They remain useful for initial large-scale screening prior to on-foot audits",
+            "B. They should be replaced entirely by resident audio diaries",
+            "C. They are only accurate in flat cities without elevation gradients"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. They remain useful for initial large-scale screening prior to on-foot audits"
+          ],
+          "explanation": "Prof. Okafor warns not to dismiss GIS completely because it is indispensable for screening forty neighbourhoods before field audits."
+        },
+        {
+          "number": 23,
+          "type": "MATCHING",
+          "prompt": "Match the Zurich Street-Friction Matrix to its primary drawback:",
+          "options": [
+            "A. Inconsistent scoring between human field volunteers",
+            "B. Expensive aerial LiDAR data requirements beyond small-town budgets",
+            "C. Demographic bias favouring athletic fitness-app users",
+            "D. High ratings awarded to barren plazas lacking shops or amenities"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Expensive aerial LiDAR data requirements beyond small-town budgets"
+          ],
+          "explanation": "Mei notes Zurich's reliance on municipal LiDAR scans makes it unaffordable for smaller towns."
+        },
+        {
+          "number": 24,
+          "type": "MATCHING",
+          "prompt": "Match the Portland Micro-Audit Checklist to its primary drawback:",
+          "options": [
+            "A. Inconsistent scoring between human field volunteers",
+            "B. Expensive aerial LiDAR data requirements beyond small-town budgets",
+            "C. Demographic bias favouring athletic fitness-app users",
+            "D. High ratings awarded to barren plazas lacking shops or amenities"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Inconsistent scoring between human field volunteers"
+          ],
+          "explanation": "Callum cites poor inter-rater reliability, with two volunteers scoring the same pavement two points apart."
+        },
+        {
+          "number": 25,
+          "type": "MATCHING",
+          "prompt": "Match the Seoul Crowd-Sourced GPS Trace model to its primary drawback:",
+          "options": [
+            "A. Inconsistent scoring between human field volunteers",
+            "B. Expensive aerial LiDAR data requirements beyond small-town budgets",
+            "C. Demographic bias favouring athletic fitness-app users",
+            "D. High ratings awarded to barren plazas lacking shops or amenities"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Demographic bias favouring athletic fitness-app users"
+          ],
+          "explanation": "Fitness-tracker traces over-represent young joggers while erasing parents with buggies and older shoppers."
+        },
+        {
+          "number": 26,
+          "type": "MATCHING",
+          "prompt": "Match the Copenhagen Thermal-Comfort Overlay to its primary drawback:",
+          "options": [
+            "A. Inconsistent scoring between human field volunteers",
+            "B. Expensive aerial LiDAR data requirements beyond small-town budgets",
+            "C. Demographic bias favouring athletic fitness-app users",
+            "D. High ratings awarded to barren plazas lacking shops or amenities"
+          ],
+          "accepted_answers": [
+            "D",
+            "D. High ratings awarded to barren plazas lacking shops or amenities"
+          ],
+          "explanation": "Mei notes it ignores retail diversity, allowing an empty sheltered plaza to score near the top."
+        },
+        {
+          "number": 27,
+          "type": "MCQ",
+          "prompt": "Why does Callum reject recruiting study participants via the municipal online portal?",
+          "options": [
+            "A. Portal surveys require a six-week council approval delay",
+            "B. Online portals skew heavily toward older homeowners already active in planning",
+            "C. Commuters rarely check local government websites during winter"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Online portals skew heavily toward older homeowners already active in planning"
+          ],
+          "explanation": "Callum warns council portals mostly attract retired homeowners who already attend planning meetings."
+        },
+        {
+          "number": 28,
+          "type": "FILL_BLANK",
+          "prompt": "Number of local residents Prof. Okafor recommends accompanying on structured shadow-walks: ______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "12",
+            "twelve"
+          ],
+          "explanation": "Prof. Okafor advises running structured shadow-walks with twelve local residents."
+        },
+        {
+          "number": 29,
+          "type": "FILL_BLANK",
+          "prompt": "Recording format advised for capturing resident perceptions during fieldwork walks: portable ______ diaries (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "audio"
+          ],
+          "explanation": "Prof. Okafor specifies using portable audio diaries instead of helmet computer vision."
+        },
+        {
+          "number": 30,
+          "type": "FILL_BLANK",
+          "prompt": "Submission deadline for the fieldwork risk-assessment appendix: ______ March (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "11",
+            "11th",
+            "eleven"
+          ],
+          "explanation": "18 March is for travel-reimbursement receipts; the risk-assessment appendix is due 11 March."
+        }
+      ]
+    },
+    {
+      "part": 4,
+      "title": "Part 4: Engineered PET-Hydrolase Enzymes for Closed-Loop Plastic Recycling (Q31–40)",
+      "context": "You will hear a biotechnology lecture explaining how engineered microbial enzymes break down polyethylene terephthalate (PET) waste into virgin-grade chemical monomers.",
+      "script_turns": [
+        {
+          "speaker": "Prof. Kenji Takahashi",
+          "text": "Good morning everyone. Conventional mechanical plastic recycling suffers from an unavoidable thermodynamic ceiling: each time polyethylene terephthalate—commonly known as PET—is shredded, melted, and re-extruded, thermal shearing shortens its polymer chains. Consequently, clear beverage bottles are rarely recycled into new bottles more than twice before being downcycled into low-value carpet fibres or park benches."
+        },
+        {
+          "speaker": "Prof. Kenji Takahashi",
+          "text": "Firstly, consider how biological catalysis rewrites that limitation. In 2016, Japanese microbiologists inspecting sediment outside a bottle-recycling plant in Sakai isolated a bacterium, Ideonella sakaiensis, capable of using PET as its primary carbon source. Its secret was a dual-enzyme cascade that cleaves the stubborn ester bonds holding plastic chains together, regenerating pure chemical building blocks suitable for infinite virgin-grade repolymerisation."
+        },
+        {
+          "speaker": "Prof. Kenji Takahashi",
+          "text": "However, wild-type bacterial enzymes evolved to operate at mild ambient temperatures around thirty degrees Celsius, where PET exists in a rigid, tightly packed glassy state that physically blocks enzymatic access. At that sluggish natural pace, completely digesting a thin plastic film demanded nearly six weeks—far too slow for industrial bioreactors processing thousands of tonnes annually."
+        },
+        {
+          "speaker": "Prof. Kenji Takahashi",
+          "text": "Turning now to protein engineering: to speed up reaction kinetics by three orders of magnitude, bioengineers needed enzymes stable above PET's glass-transition temperature of roughly seventy degrees Celsius, where polymer chains soften and flex like warm wax. Using machine-learning-guided mutagenesis, teams in France and Texas introduced stabilising disulfide bridges into a leaf-branch compost hydrolase, preventing the protein from unfolding at seventy-two degrees."
+        },
+        {
+          "speaker": "Prof. Kenji Takahashi",
+          "text": "The resulting industrial variant demonstrated startling velocity: depolymerising ninety percent of shredded coloured PET waste into pure terephthalic acid and ethylene glycol inside just ten hours. Furthermore, unlike mechanical sorting—which rejects opaque trays, dark dyes, and mixed polyester-cotton textiles—enzymatic hydrolysis selectively dissolves only the PET fraction, leaving intact cotton threads behind for separate textile recovery."
+        },
+        {
+          "speaker": "Prof. Kenji Takahashi",
+          "text": "Nevertheless, scaling enzymatic recycling faces two stubborn economic headwinds. As ester bonds cleave, liberated terephthalic acid rapidly acidifies the reactor broth, forcing operators to continuously dose caustic sodium hydroxide to hold neutral pH. Neutralising and subsequently crystallising the purified monomer generates substantial quantities of gypsum-like sodium sulfate salt waste unless plants adopt closed-loop electrodialysis membranes to regenerate their acid and alkali reagents."
+        },
+        {
+          "speaker": "Prof. Kenji Takahashi",
+          "text": "In conclusion, enzymatic depolymerisation currently carries an operating cost roughly forty percent higher than virgin petroleum-derived PET resin. Yet as European packaging mandates enforce strict recycled-content quotas on food-grade containers, biological recycling offers the only scalable pathway to convert mixed polyester garments and pigmented trays back into crystal-clear bottles without quality degradation."
+        }
+      ],
+      "questions": [
+        {
+          "number": 31,
+          "type": "FILL_BLANK",
+          "prompt": "Physical degradation process during melt re-extrusion that shortens PET polymer chains: thermal ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "shearing"
+          ],
+          "explanation": "Prof. Takahashi explains that thermal shearing shortens polymer chains each time PET is melted and re-extruded."
+        },
+        {
+          "number": 32,
+          "type": "FILL_BLANK",
+          "prompt": "Chemical linkages within plastic polymers cleaved by the bacterial dual-enzyme cascade: ______ bonds (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "ester"
+          ],
+          "explanation": "The dual-enzyme cascade cleaves the stubborn ester bonds holding plastic chains together."
+        },
+        {
+          "number": 33,
+          "type": "FILL_BLANK",
+          "prompt": "Duration originally required for unengineered wild-type bacteria to break down a thin plastic film: ______ weeks (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "6",
+            "six"
+          ],
+          "explanation": "At its sluggish natural pace, digesting a thin plastic film demanded nearly six weeks."
+        },
+        {
+          "number": 34,
+          "type": "FILL_BLANK",
+          "prompt": "Approximate glass-transition temperature above which PET chains soften sufficiently for rapid catalysis: ______ degrees Celsius (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "70",
+            "seventy"
+          ],
+          "explanation": "Bioengineers needed enzymes stable above PET's glass-transition temperature of roughly seventy degrees Celsius."
+        },
+        {
+          "number": 35,
+          "type": "FILL_BLANK",
+          "prompt": "Structural cross-links added via mutagenesis to stop the engineered hydrolase unfolding under heat: ______ bridges (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "disulfide"
+          ],
+          "explanation": "Teams introduced stabilising disulfide bridges into a leaf-branch compost hydrolase."
+        },
+        {
+          "number": 36,
+          "type": "FILL_BLANK",
+          "prompt": "Time taken by the engineered industrial enzyme to break down 90% of shredded coloured PET: ______ hours (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "10",
+            "ten"
+          ],
+          "explanation": "The industrial variant depolymerised ninety percent of shredded coloured PET inside just ten hours."
+        },
+        {
+          "number": 37,
+          "type": "MCQ",
+          "prompt": "What key advantage does enzymatic hydrolysis hold over mechanical sorting for blended fabrics?",
+          "options": [
+            "A. It converts both polyester and cotton simultaneously into biofuel",
+            "B. It dissolves the PET polymer selectively while preserving cotton fibres intact",
+            "C. It bleaches dark dyes without requiring any aqueous reactor fluid"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. It dissolves the PET polymer selectively while preserving cotton fibres intact"
+          ],
+          "explanation": "Enzymatic hydrolysis selectively dissolves only the PET fraction, leaving intact cotton threads for separate recovery."
+        },
+        {
+          "number": 38,
+          "type": "FILL_BLANK",
+          "prompt": "Membrane technology needed to recycle acid and alkali reagents and prevent salt-waste accumulation: ______ membranes (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "electrodialysis"
+          ],
+          "explanation": "Closed-loop electrodialysis membranes regenerate acid and alkali reagents to avoid sodium sulfate salt waste."
+        },
+        {
+          "number": 39,
+          "type": "FILL_BLANK",
+          "prompt": "Current operating cost premium of enzymatic PET over virgin fossil-fuel resin: roughly ______ percent (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "40",
+            "forty"
+          ],
+          "explanation": "Enzymatic depolymerisation currently carries an operating cost roughly forty percent higher than virgin resin."
+        },
+        {
+          "number": 40,
+          "type": "MCQ",
+          "prompt": "Why does the lecturer expect enzymatic PET recycling to gain commercial traction despite higher costs?",
+          "options": [
+            "A. Regulatory quotas require food-grade recycled content from difficult waste streams",
+            "B. Petroleum resin supplies are projected to run out before 2030",
+            "C. Mechanical shredders are being phased out across European recycling plants"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Regulatory quotas require food-grade recycled content from difficult waste streams"
+          ],
+          "explanation": "European packaging mandates enforce strict recycled-content quotas on food-grade containers, making biological recovery uniquely viable for textiles and coloured trays."
+        }
+      ]
+    }
+  ]
+}

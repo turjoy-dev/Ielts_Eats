@@ -34,13 +34,17 @@ class Base(DeclarativeBase):
 
 _HOT_PATH_INDEX_DDLS: tuple[str, ...] = (
     "CREATE INDEX IF NOT EXISTS ix_writing_prompts_task_type_id ON writing_prompts (task_type, id)",
+    "CREATE INDEX IF NOT EXISTS ix_writing_prompts_pool_id ON writing_prompts (pool_type, id)",
     "CREATE INDEX IF NOT EXISTS ix_writing_submissions_created_id ON writing_submissions (created_at, id)",
     "CREATE INDEX IF NOT EXISTS ix_speaking_sessions_created_id ON speaking_sessions (created_at, id)",
+    "CREATE INDEX IF NOT EXISTS ix_speaking_topics_pool_id ON speaking_topics (pool_type, id)",
     "CREATE INDEX IF NOT EXISTS ix_speaking_sessions_status ON speaking_sessions (status)",
     "CREATE INDEX IF NOT EXISTS ix_speaking_turns_session_created ON speaking_turns (session_id, created_at)",
     "CREATE INDEX IF NOT EXISTS ix_speaking_turns_created_id ON speaking_turns (created_at, id)",
+    "CREATE INDEX IF NOT EXISTS ix_reading_tests_pool_id ON reading_tests (pool_type, id)",
     "CREATE INDEX IF NOT EXISTS ix_reading_attempts_created_id ON reading_attempts (created_at, id)",
     "CREATE INDEX IF NOT EXISTS ix_reading_attempts_test_band ON reading_attempts (test_id, band_score)",
+    "CREATE INDEX IF NOT EXISTS ix_listening_tests_pool_id ON listening_tests (pool_type, id)",
     "CREATE INDEX IF NOT EXISTS ix_listening_attempts_created_id ON listening_attempts (created_at, id)",
     "CREATE INDEX IF NOT EXISTS ix_listening_attempts_test_band ON listening_attempts (test_id, band_score)",
     "CREATE INDEX IF NOT EXISTS ix_full_mock_exams_created_id ON full_mock_exams (created_at, id)",
@@ -55,9 +59,38 @@ _HOT_PATH_INDEX_DDLS: tuple[str, ...] = (
 )
 
 
-def ensure_indexes(target_engine: Engine | None = None) -> None:
-    """Idempotently create hot-path indexes on existing databases (safe on every boot)."""
+_SAFE_COLUMN_MIGRATIONS: tuple[tuple[str, str, str], ...] = (
+    ("reading_tests", "pool_type", "VARCHAR(24) NOT NULL DEFAULT 'full_mock'"),
+    ("reading_tests", "difficulty_tier", "VARCHAR(24) NOT NULL DEFAULT 'standard'"),
+    ("listening_tests", "pool_type", "VARCHAR(24) NOT NULL DEFAULT 'full_mock'"),
+    ("listening_tests", "difficulty_tier", "VARCHAR(24) NOT NULL DEFAULT 'standard'"),
+    ("writing_prompts", "pool_type", "VARCHAR(24) NOT NULL DEFAULT 'full_mock'"),
+    ("writing_prompts", "difficulty_tier", "VARCHAR(24) NOT NULL DEFAULT 'standard'"),
+    ("speaking_topics", "pool_type", "VARCHAR(24) NOT NULL DEFAULT 'full_mock'"),
+    ("speaking_topics", "difficulty_tier", "VARCHAR(24) NOT NULL DEFAULT 'standard'"),
+)
+
+
+def ensure_schema_migrations(target_engine: Engine | None = None) -> None:
+    """Idempotently add backward-compatible columns to existing SQLite tables without touching live data."""
     eng = target_engine or engine
+    with eng.begin() as conn:
+        for table_name, col_name, col_ddl in _SAFE_COLUMN_MIGRATIONS:
+            exists = conn.execute(
+                text("SELECT name FROM sqlite_master WHERE type='table' AND name=:tbl"),
+                {"tbl": table_name},
+            ).fetchone()
+            if not exists:
+                continue
+            cols = {row[1] for row in conn.execute(text(f"PRAGMA table_info({table_name})")).fetchall()}
+            if col_name not in cols:
+                conn.execute(text(f"ALTER TABLE {table_name} ADD COLUMN {col_name} {col_ddl}"))
+
+
+def ensure_indexes(target_engine: Engine | None = None) -> None:
+    """Idempotently run safe column migrations and create hot-path indexes on existing databases."""
+    eng = target_engine or engine
+    ensure_schema_migrations(eng)
     with eng.begin() as conn:
         for ddl in _HOT_PATH_INDEX_DDLS:
             conn.execute(text(ddl))

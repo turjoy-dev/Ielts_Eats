@@ -7,9 +7,12 @@ import {
   ArrowUp,
   CheckCircle2,
   Cpu,
+  Database,
+  Download,
   ExternalLink,
   Eye,
   EyeOff,
+  HardDriveUpload,
   KeyRound,
   Loader2,
   PlugZap,
@@ -24,10 +27,19 @@ import {
   type AIProviderId,
   type AISettingsResponse,
   type AISettingsTestResponse,
+  type BackupRestoreResponse,
+  type BackupStatusResponse,
   type FailoverChainTestResponse,
   type HealthResponse,
   type UserProfile,
 } from "@/lib/api";
+
+function formatBytes(bytes: number): string {
+  if (!Number.isFinite(bytes) || bytes <= 0) return "0 B";
+  if (bytes < 1024) return `${bytes} B`;
+  if (bytes < 1024 * 1024) return `${(bytes / 1024).toFixed(1)} KB`;
+  return `${(bytes / (1024 * 1024)).toFixed(2)} MB`;
+}
 
 const PROVIDER_ORDER: AIProviderId[] = ["gemini", "groq", "openrouter", "ollama"];
 
@@ -89,7 +101,17 @@ export default function SettingsPage() {
   const [profileError, setProfileError] = useState<string | null>(null);
   const [initialLoading, setInitialLoading] = useState(true);
 
+  // SQLite Online Backup & Safe Restore state
+  const [backupStatus, setBackupStatus] = useState<BackupStatusResponse | null>(null);
+  const [backupDownloading, setBackupDownloading] = useState(false);
+  const [restoreFile, setRestoreFile] = useState<File | null>(null);
+  const [restorePreview, setRestorePreview] = useState<BackupRestoreResponse | null>(null);
+  const [restoreBusy, setRestoreBusy] = useState(false);
+  const [backupError, setBackupError] = useState<string | null>(null);
+  const [backupMsg, setBackupMsg] = useState<string | null>(null);
+
   const mountedRef = useRef(true);
+  const backupBusyRef = useRef(false);
   const aiTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
   const profileTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
 
@@ -106,10 +128,11 @@ export default function SettingsPage() {
   useEffect(() => {
     mountedRef.current = true;
     const loadAll = async () => {
-      const [aiRes, profRes, healthRes] = await Promise.allSettled([
+      const [aiRes, profRes, healthRes, backupRes] = await Promise.allSettled([
         api.getAISettings(),
         api.getProfile(),
         api.getHealth(),
+        api.getBackupStatus(),
       ]);
       if (!mountedRef.current) return;
       if (aiRes.status === "fulfilled") {
@@ -125,6 +148,11 @@ export default function SettingsPage() {
       }
       if (healthRes.status === "fulfilled") {
         setHealth(healthRes.value);
+      }
+      if (backupRes.status === "fulfilled") {
+        setBackupStatus(backupRes.value);
+      } else {
+        setBackupError(backupRes.reason instanceof Error ? backupRes.reason.message : "Could not load backup telemetry");
       }
       setInitialLoading(false);
     };
@@ -273,6 +301,90 @@ export default function SettingsPage() {
       }
     } finally {
       if (mountedRef.current) setChainTesting(false);
+    }
+  };
+
+  const handleDownloadBackup = async () => {
+    if (backupBusyRef.current) return;
+    backupBusyRef.current = true;
+    setBackupDownloading(true);
+    setBackupError(null);
+    setBackupMsg(null);
+    try {
+      const { blob, filename } = await api.downloadBackupZip();
+      if (!mountedRef.current) return;
+      const url = URL.createObjectURL(blob);
+      try {
+        const a = document.createElement("a");
+        a.href = url;
+        a.download = filename;
+        document.body.appendChild(a);
+        a.click();
+        a.remove();
+      } finally {
+        URL.revokeObjectURL(url);
+      }
+      setBackupMsg(`Downloaded verified SQLite Online Backup: ${filename} (${formatBytes(blob.size)})`);
+      const fresh = await api.getBackupStatus().catch(() => null);
+      if (mountedRef.current && fresh) setBackupStatus(fresh);
+    } catch (err) {
+      if (mountedRef.current) {
+        setBackupError(err instanceof Error ? err.message : "Backup download failed");
+      }
+    } finally {
+      backupBusyRef.current = false;
+      if (mountedRef.current) setBackupDownloading(false);
+    }
+  };
+
+  const handleSelectRestoreFile = async (file: File | null) => {
+    setRestoreFile(file);
+    setRestorePreview(null);
+    setBackupError(null);
+    setBackupMsg(null);
+    if (!file) return;
+    if (backupBusyRef.current) return;
+    backupBusyRef.current = true;
+    setRestoreBusy(true);
+    try {
+      const preview = await api.restoreBackupZip(file, true);
+      if (!mountedRef.current) return;
+      setRestorePreview(preview);
+    } catch (err) {
+      if (mountedRef.current) {
+        setBackupError(err instanceof Error ? err.message : "Backup archive failed integrity verification");
+      }
+    } finally {
+      backupBusyRef.current = false;
+      if (mountedRef.current) setRestoreBusy(false);
+    }
+  };
+
+  const handleConfirmRestore = async () => {
+    if (!restoreFile || !restorePreview || backupBusyRef.current) return;
+    backupBusyRef.current = true;
+    setRestoreBusy(true);
+    setBackupError(null);
+    setBackupMsg(null);
+    try {
+      const res = await api.restoreBackupZip(restoreFile, false);
+      if (!mountedRef.current) return;
+      if (res.summary) setBackupStatus(res.summary);
+      setRestorePreview(null);
+      setRestoreFile(null);
+      setBackupMsg(
+        `Restore complete! All 3 SQLite databases verified (PRAGMA integrity_check = ok). Automatic safety snapshot saved: ${res.safety_backup_file || "data/backups/pre_restore_*.zip"}`
+      );
+      if (typeof window !== "undefined") {
+        window.dispatchEvent(new Event("ielts:health-refresh"));
+      }
+    } catch (err) {
+      if (mountedRef.current) {
+        setBackupError(err instanceof Error ? err.message : "Restore failed");
+      }
+    } finally {
+      backupBusyRef.current = false;
+      if (mountedRef.current) setRestoreBusy(false);
     }
   };
 
@@ -811,6 +923,227 @@ export default function SettingsPage() {
           </button>
         </div>
       </form>
+
+      {/* Data Backup & Restore (SQLite Online Snapshot) */}
+      <section className="rounded-2xl bg-white border border-slate-200 p-6 space-y-5 shadow-xs">
+        <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <div className="space-y-1">
+            <div className="flex items-center gap-2">
+              <Database className="h-5 w-5 text-indigo-600" />
+              <h2 className="text-lg font-bold text-slate-900">Data Backup &amp; Restore (SQLite Online Snapshot)</h2>
+            </div>
+            <p className="text-xs text-slate-600">
+              Uses SQLite&apos;s transactional Online Backup API across all 3 local databases.{" "}
+              <strong className="text-slate-800">API keys are never included in backups.</strong>
+            </p>
+          </div>
+          <button
+            type="button"
+            disabled={backupDownloading || restoreBusy}
+            onClick={handleDownloadBackup}
+            className="inline-flex items-center gap-2 rounded-xl bg-indigo-600 px-4 py-2.5 text-xs font-bold text-white hover:bg-indigo-700 disabled:opacity-50 cursor-pointer shrink-0 self-start"
+          >
+            {backupDownloading ? <Loader2 className="h-4 w-4 animate-spin" /> : <Download className="h-4 w-4" />}
+            {backupDownloading ? "Creating Snapshot..." : "Download Backup (.zip)"}
+          </button>
+        </div>
+
+        {/* Live Database Health Summary */}
+        {backupStatus && (
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-3">
+            {(
+              [
+                {
+                  key: "ielts_prep.db",
+                  label: "Core Progress & Coaching",
+                  metrics: (rc: Record<string, number>) => {
+                    const attempts =
+                      (rc.reading_attempts || 0) +
+                      (rc.listening_attempts || 0) +
+                      (rc.writing_submissions || 0) +
+                      (rc.speaking_sessions || 0);
+                    return `${attempts} graded attempt(s) • ${rc.study_phases || 0} phase(s) • ${rc.resolved_mistakes || 0} resolved mistake(s)`;
+                  },
+                },
+                {
+                  key: "vocab.db",
+                  label: "Band 8–9 Vocab & 1–3–7 Course",
+                  metrics: (rc: Record<string, number>) =>
+                    `${rc.vocab_items || 0} vocab items • ${rc.user_vocab_progress || 0} SM-2 tracked • ${rc.vocab_paragraph_submissions || 0} paragraph(s)`,
+                },
+                {
+                  key: "question_bank.db",
+                  label: "Unified Question Bank & Bundles",
+                  metrics: (rc: Record<string, number>) =>
+                    `${rc.mock_exam_bundles || 0} mock bundle(s) • ${(rc.reading_tests || 0) + (rc.listening_tests || 0) + (rc.writing_prompts || 0) + (rc.speaking_sets || 0)} bank items`,
+                },
+              ] as const
+            ).map((item) => {
+              const dbInfo = backupStatus.databases[item.key];
+              return (
+                <div key={item.key} className="rounded-xl border border-slate-200 bg-slate-50/70 p-4 space-y-1.5">
+                  <div className="flex items-center justify-between gap-2">
+                    <span className="text-xs font-bold text-slate-900 font-mono">{item.key}</span>
+                    <span className="text-[11px] font-bold px-2 py-0.5 rounded-full bg-indigo-50 text-indigo-700 tabular-nums">
+                      {formatBytes(dbInfo?.size_bytes || 0)}
+                    </span>
+                  </div>
+                  <div className="text-[11px] font-semibold text-slate-700">{item.label}</div>
+                  <div className="text-[11px] text-slate-500 tabular-nums">
+                    {item.metrics(dbInfo?.row_counts || {})}
+                  </div>
+                </div>
+              );
+            })}
+          </div>
+        )}
+
+        <div className="flex flex-wrap items-center justify-between gap-2 text-xs text-slate-600 rounded-xl bg-slate-50 border border-slate-200 px-4 py-2.5">
+          <span className="flex items-center gap-1.5">
+            <ShieldCheck className="h-4 w-4 text-emerald-600 shrink-0" />
+            <span>
+              Total live snapshot footprint:{" "}
+              <strong className="text-slate-900 tabular-nums">
+                {formatBytes(backupStatus?.total_size_bytes || 0)}
+              </strong>{" "}
+              • Local safety snapshots in <code className="font-mono">data/backups/</code>:{" "}
+              <strong className="text-slate-900 tabular-nums">{backupStatus?.local_backups_count ?? 0}</strong>
+            </span>
+          </span>
+          {backupStatus?.latest_local_backup && (
+            <span className="text-[11px] font-mono text-slate-500 truncate">
+              Latest: {backupStatus.latest_local_backup.filename}
+            </span>
+          )}
+        </div>
+
+        {backupError && (
+          <div className="rounded-xl border border-rose-200 bg-rose-50 px-4 py-3 text-xs font-medium text-rose-800 flex items-center gap-2">
+            <AlertCircle className="h-4 w-4 shrink-0" />
+            <span>{backupError}</span>
+          </div>
+        )}
+
+        {backupMsg && (
+          <div className="rounded-xl border border-emerald-200 bg-emerald-50 px-4 py-3 text-xs font-medium text-emerald-900 flex items-center gap-2">
+            <CheckCircle2 className="h-4 w-4 shrink-0 text-emerald-600" />
+            <span>{backupMsg}</span>
+          </div>
+        )}
+
+        {/* Safe 2-Step Restore Flow */}
+        <div className="rounded-xl border border-dashed border-slate-300 bg-slate-50/50 p-4 space-y-4">
+          <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+            <div className="space-y-0.5">
+              <div className="text-xs font-bold text-slate-900 flex items-center gap-1.5">
+                <HardDriveUpload className="h-4 w-4 text-indigo-600" />
+                Safe 2-Step Restore from Backup (.zip)
+              </div>
+              <p className="text-[11px] text-slate-600">
+                Step 1 verifies SHA-256 checksums, SQLite <code className="font-mono">PRAGMA integrity_check</code>, and row counts without modifying live data. Step 2 saves an automatic safety snapshot before restoring.
+              </p>
+            </div>
+            <label className="inline-flex items-center gap-2 rounded-xl border border-slate-300 bg-white px-3.5 py-2 text-xs font-semibold text-slate-800 hover:bg-slate-50 cursor-pointer shrink-0 self-start">
+              <HardDriveUpload className="h-3.5 w-3.5 text-indigo-600" />
+              <span>{restoreFile ? restoreFile.name : "Choose Backup .zip"}</span>
+              <input
+                type="file"
+                accept=".zip,application/zip"
+                disabled={restoreBusy}
+                onChange={(e) => void handleSelectRestoreFile(e.target.files?.[0] || null)}
+                className="sr-only"
+                aria-label="Select IELTS Eats backup zip file"
+              />
+            </label>
+          </div>
+
+          {restoreBusy && !restorePreview && (
+            <div className="flex items-center gap-2 text-xs font-semibold text-indigo-700">
+              <Loader2 className="h-4 w-4 animate-spin" />
+              Verifying ZIP structure, SHA-256 checksums, and SQLite integrity...
+            </div>
+          )}
+
+          {restorePreview && (
+            <div className="rounded-xl border border-indigo-200 bg-white p-4 space-y-4">
+              <div className="flex flex-wrap items-center justify-between gap-2">
+                <div className="flex flex-wrap items-center gap-2">
+                  <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-emerald-100 text-emerald-800 text-[11px] font-bold">
+                    <CheckCircle2 className="h-3.5 w-3.5" /> SHA-256 &amp; Integrity Verified
+                  </span>
+                  <span className="text-xs text-slate-600 tabular-nums">
+                    Snapshot UTC:{" "}
+                    <strong className="text-slate-900">
+                      {restorePreview.manifest.created_at_utc?.slice(0, 19).replace("T", " ") || "Unknown"}
+                    </strong>
+                  </span>
+                </div>
+                <button
+                  type="button"
+                  disabled={restoreBusy}
+                  onClick={() => {
+                    setRestorePreview(null);
+                    setRestoreFile(null);
+                  }}
+                  className="text-xs font-semibold text-slate-500 hover:text-slate-800 cursor-pointer"
+                >
+                  Cancel
+                </button>
+              </div>
+
+              <div className="overflow-x-auto">
+                <table className="w-full text-left border-collapse text-xs">
+                  <thead>
+                    <tr className="border-b border-slate-200 text-[11px] uppercase tracking-wider text-slate-500">
+                      <th className="py-1.5 pr-3 font-bold">Database</th>
+                      <th className="py-1.5 px-3 font-bold">Current Size</th>
+                      <th className="py-1.5 px-3 font-bold">Backup Size</th>
+                      <th className="py-1.5 px-3 font-bold">Key Records (Current → Backup)</th>
+                      <th className="py-1.5 pl-3 font-bold">SHA-256</th>
+                    </tr>
+                  </thead>
+                  <tbody className="divide-y divide-slate-100">
+                    {Object.entries(restorePreview.comparison).map(([dbName, cmp]) => {
+                      const curSum = Object.values(cmp.current_row_counts || {}).reduce((a, b) => a + b, 0);
+                      const incSum = Object.values(cmp.incoming_row_counts || {}).reduce((a, b) => a + b, 0);
+                      return (
+                        <tr key={dbName}>
+                          <td className="py-2 pr-3 font-mono font-bold text-slate-900">{dbName}</td>
+                          <td className="py-2 px-3 tabular-nums text-slate-600">{formatBytes(cmp.current_size_bytes)}</td>
+                          <td className="py-2 px-3 tabular-nums font-semibold text-indigo-700">
+                            {formatBytes(cmp.incoming_size_bytes)}
+                          </td>
+                          <td className="py-2 px-3 tabular-nums text-slate-800">
+                            {curSum} → <strong className="text-indigo-700">{incSum}</strong> rows
+                          </td>
+                          <td className="py-2 pl-3 font-mono text-[11px] text-emerald-700">
+                            {cmp.sha256.slice(0, 12)}…
+                          </td>
+                        </tr>
+                      );
+                    })}
+                  </tbody>
+                </table>
+              </div>
+
+              <div className="rounded-lg bg-amber-50 border border-amber-200 px-3.5 py-2.5 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                <span className="text-[11px] text-amber-900">
+                  An automatic safety backup (<code className="font-mono">data/backups/pre_restore_*.zip</code>) will be saved before replacing your live databases.
+                </span>
+                <button
+                  type="button"
+                  disabled={restoreBusy}
+                  onClick={handleConfirmRestore}
+                  className="inline-flex items-center gap-1.5 rounded-xl bg-emerald-600 px-4 py-2 text-xs font-bold text-white hover:bg-emerald-700 disabled:opacity-50 cursor-pointer shrink-0 self-start sm:self-auto"
+                >
+                  {restoreBusy ? <Loader2 className="h-3.5 w-3.5 animate-spin" /> : <CheckCircle2 className="h-3.5 w-3.5" />}
+                  {restoreBusy ? "Restoring..." : "Confirm & Restore Data"}
+                </button>
+              </div>
+            </div>
+          )}
+        </div>
+      </section>
 
       {/* Diagnostics */}
       <div className="rounded-2xl bg-white border border-slate-200 p-6 space-y-3 shadow-xs">

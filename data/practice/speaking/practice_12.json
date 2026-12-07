@@ -1,0 +1,38 @@
+{
+  "mock_number": 12,
+  "slug": "speaking-hard-practice-12-failure-risk-innovation",
+  "title": "Failure, Risk Tolerance & Innovation",
+  "category": "Economics & Leadership",
+  "difficulty": "Band 8.5-9.0",
+  "pool_type": "practice_bank",
+  "difficulty_tier": "hard_band9",
+  "part1_questions_json": [
+    "When you make a small mistake in a new hobby or project, do you analyze it right away or step back first?",
+    "Did your teachers at school treat wrong answers as useful learning signals or as embarrassing errors?",
+    "Are you generally willing to try an unfamiliar method if there is a real chance it might fail?",
+    "Do you prefer working under clear step-by-step instructions or open-ended experimentation?",
+    "What recent minor setback ended up saving you from a bigger mistake later?"
+  ],
+  "part2_cue_card_json": {
+    "prompt": "Describe a well-intentioned project or experiment that failed yet yielded an unexpectedly valuable insight.",
+    "bullets": [
+      "what you set out to build, organize, or test",
+      "where and why the plan broke down in practice",
+      "how you handled the immediate disappointment and communicated with others involved",
+      "and explain why that particular failure proved more instructive than an easy success"
+    ],
+    "prep_seconds": 60,
+    "speak_seconds": 120,
+    "rounding_off_questions": [
+      "Did you ever revisit that project later using a revised approach?",
+      "Would you share that failure openly during a professional interview?"
+    ]
+  },
+  "part3_questions_json": [
+    "Why do societies that heavily stigmatize personal bankruptcy or academic setbacks often produce fewer breakthrough startups?",
+    "How can public-sector bureaucracies encourage prudent policy experimentation when media scrutiny punishes any visible misstep severely?",
+    "Is the tech industry's slogan of moving fast and breaking things ethically defensible when failures harm ordinary consumers or public safety?",
+    "Why do academic journals rarely publish null or negative experimental results, and how does this bias distort scientific progress?",
+    "What distinguishes productive, disciplined risk-taking from reckless overconfidence in organizational leadership?"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "mock_number": 1,
+  "slug": "speaking-hard-practice-01-cognitive-biases",
+  "title": "Cognitive Biases & Skeptical Inquiry",
+  "category": "Psychology & Epistemology",
+  "difficulty": "Band 8.5-9.0",
+  "pool_type": "practice_bank",
+  "difficulty_tier": "hard_band9",
+  "part1_questions_json": [
+    "Do you usually rely on your first impression when meeting someone new, or do you wait for more evidence?",
+    "When you read an unexpected claim online, what is the very first thing you do to check it?",
+    "Have you ever held onto a personal opinion simply because admitting you were mistaken felt uncomfortable?",
+    "How easily do you change your daily habits when a friend recommends a more efficient method?",
+    "Do you enjoy debating topics where there is no clear consensus, or do you find that exhausting?"
+  ],
+  "part2_cue_card_json": {
+    "prompt": "Describe an occasion when compelling new evidence forced you to overturn a deeply held assumption.",
+    "bullets": [
+      "what the original assumption was and why you trusted it",
+      "what concrete evidence or conversation challenged your view",
+      "how you reacted emotionally and intellectually at that moment",
+      "and explain how revising that belief altered your judgment afterwards"
+    ],
+    "prep_seconds": 60,
+    "speak_seconds": 120,
+    "rounding_off_questions": [
+      "Did anyone else who shared your earlier view also change their mind?",
+      "Would you say revising strong beliefs has become easier for you over time?"
+    ]
+  },
+  "part3_questions_json": [
+    "Why do highly educated professionals often remain just as vulnerable to confirmation bias as the general public?",
+    "In what ways can institutional hierarchies discourage employees from challenging flawed consensus assumptions?",
+    "Should public leaders be rewarded or penalized when they publicly reverse an earlier policy position in light of new data?",
+    "How does algorithmic content curation intensify epistemic echo chambers compared to traditional print media?",
+    "To what extent can formal schooling cultivate intellectual humility without undermining students' decisive confidence?"
+  ]
+}

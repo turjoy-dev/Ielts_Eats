@@ -1,0 +1,733 @@
+{
+  "mock_number": 2,
+  "exam_standard": "2026 CD-IELTS",
+  "pool_type": "practice_bank",
+  "difficulty_tier": "hard_band9",
+  "slug": "listening-hard-practice-02",
+  "title": "Hard Practice 02 — Rare Manuscript Conservation, Geothermal Botanical Dome & Paleoclimate Ice Cores",
+  "duration_minutes": 30,
+  "sections_json": [
+    {
+      "part": 1,
+      "title": "Part 1: Archival Atlas Conservation Intake (Q1–10)",
+      "context": "You will hear a conversation between a senior paper conservator and a private collector booking restoration for a water-damaged 17th-century maritime atlas.",
+      "script_turns": [
+        {
+          "speaker": "Conservator",
+          "text": "Good morning, Bodleian Conservation Associates, Martin speaking. How can I help you?"
+        },
+        {
+          "speaker": "Collector",
+          "text": "Hello Martin, I need an intake slot to stabilize a 1692 Dutch maritime atlas that suffered burst-pipe water damage last week. My surname is Beauregard—actually, I'm calling on behalf of my aunt's estate, so the accession receipt has to be under her surname, Alcock. That's A-L-C-O-C-K."
+        },
+        {
+          "speaker": "Conservator",
+          "text": "Alcock, got it. First thing—don't try drying it near a radiator or interleaving ordinary kitchen paper, because that transfers bleach. Did you seal it in a plastic bag?"
+        },
+        {
+          "speaker": "Collector",
+          "text": "I almost wrapped it in clingfilm, then read your emergency sheet and placed it flat inside an unbleached cardboard archive box with blotting sheets instead. Wait—before that I'd put silica gel packets in, though I removed them this morning when I noticed the vellum curling."
+        },
+        {
+          "speaker": "Conservator",
+          "text": "Thank goodness you took the silica out—rapid desiccation cracks vellum spines. How many folio plates show active ink bleeding or mould spotting?"
+        },
+        {
+          "speaker": "Collector",
+          "text": "The volume holds 84 double-page charts in total. Around 32 pages felt damp along the gutter, but under magnification only 19 plates have visible iron-gall feathering."
+        },
+        {
+          "speaker": "Conservator",
+          "text": "Nineteen plates is very manageable. Our standard diagnostic condition report costs £145, or £210 with multispectral ultraviolet imaging. Since iron-gall ink can hide subsurface acid burn, I strongly recommend the UV scan."
+        },
+        {
+          "speaker": "Collector",
+          "text": "Let's definitely include the ultraviolet imaging—wait, does the £210 fee get deducted if we proceed with full leaf-casting and rebinding?"
+        },
+        {
+          "speaker": "Conservator",
+          "text": "Normally we credit £75 toward full treatment, though for estates holding National Art Pass membership—no, sorry, that ended in March; we now credit £100 off any conservation invoice exceeding £1,500."
+        },
+        {
+          "speaker": "Collector",
+          "text": "Brilliant, we'll likely cross £1,500 anyway. When is the earliest drop-off window at your studio?"
+        },
+        {
+          "speaker": "Conservator",
+          "text": "Our courier bay is booked solid on Monday and Tuesday. I had a Wednesday 10:00 a.m. gap, wait—my colleague just reserved the fume hood then for parchment flattening. Could you manage Thursday at 2:15 p.m.?"
+        },
+        {
+          "speaker": "Collector",
+          "text": "Thursday at 2:15 works. Should I bring it to your main street entrance on Broadgate?"
+        },
+        {
+          "speaker": "Conservator",
+          "text": "No, Broadgate is pedestrianized after 10 a.m. Drive round the back to the loading courtyard off Turl Lane—T-U-R-L—and press buzzer 14, not buzzer 4 which rings the binding shop."
+        },
+        {
+          "speaker": "Collector",
+          "text": "Turl Lane, buzzer 14. And how long will complete aqueous de-acidification and Japanese tissue mending take?"
+        },
+        {
+          "speaker": "Conservator",
+          "text": "Single maps take four weeks, and routine octavo books run about eight weeks. For a large folio atlas with copperplate hand-colouring, realistically budget fourteen weeks before final return."
+        }
+      ],
+      "questions": [
+        {
+          "number": 1,
+          "type": "FILL_BLANK",
+          "prompt": "Surname to be recorded on the estate accession receipt: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "Alcock"
+          ],
+          "explanation": "Beauregard is the caller's own surname; the accession receipt must be under her aunt's surname Alcock (A-L-C-O-C-K)."
+        },
+        {
+          "number": 2,
+          "type": "MCQ",
+          "prompt": "How is the damp atlas currently stored ahead of drop-off?",
+          "options": [
+            "A. Sealed in clingfilm with silica gel sachets",
+            "B. Flat in an unbleached cardboard box with blotting sheets",
+            "C. Pressed vertically between kitchen towels away from radiators"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Flat in an unbleached cardboard box with blotting sheets"
+          ],
+          "explanation": "She rejected clingfilm and removed the silica gel packets, keeping it flat in an unbleached archive box with blotting sheets."
+        },
+        {
+          "number": 3,
+          "type": "FILL_BLANK",
+          "prompt": "Part of the binding at risk of cracking from rapid drying: the ______ spine (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "vellum"
+          ],
+          "explanation": "The conservator warns that rapid desiccation cracks vellum spines."
+        },
+        {
+          "number": 4,
+          "type": "FILL_BLANK",
+          "prompt": "Number of folio plates exhibiting visible iron-gall feathering: ______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "19",
+            "nineteen"
+          ],
+          "explanation": "84 is the total chart count and 32 felt damp; only 19 plates show visible iron-gall feathering."
+        },
+        {
+          "number": 5,
+          "type": "FILL_BLANK",
+          "prompt": "Diagnostic fee including multispectral ultraviolet imaging: £______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "210",
+            "two hundred ten"
+          ],
+          "explanation": "£145 is the standard report; the selected UV imaging report costs £210."
+        },
+        {
+          "number": 6,
+          "type": "FILL_BLANK",
+          "prompt": "Credit deducted from treatment invoices exceeding £1,500: £______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "100",
+            "one hundred"
+          ],
+          "explanation": "£75 is the regular credit; the updated policy credits £100 off conservation invoices above £1,500."
+        },
+        {
+          "number": 7,
+          "type": "FILL_BLANK",
+          "prompt": "Confirmed studio drop-off day: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "Thursday"
+          ],
+          "explanation": "Monday and Tuesday are full and Wednesday's fume hood was taken; they confirm Thursday at 2:15 p.m."
+        },
+        {
+          "number": 8,
+          "type": "FILL_BLANK",
+          "prompt": "Street name for rear courtyard vehicle access: ______ Lane (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "Turl"
+          ],
+          "explanation": "Broadgate is pedestrianized; vehicle access is via Turl Lane (spelled T-U-R-L)."
+        },
+        {
+          "number": 9,
+          "type": "FILL_BLANK",
+          "prompt": "Intercom buzzer number for the conservation intake desk: ______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "14",
+            "fourteen"
+          ],
+          "explanation": "Buzzer 4 rings the binding shop; the collector must press buzzer 14."
+        },
+        {
+          "number": 10,
+          "type": "FILL_BLANK",
+          "prompt": "Estimated turnaround duration for full folio restoration: ______ weeks (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "14",
+            "fourteen"
+          ],
+          "explanation": "4 weeks is for single maps and 8 weeks for octavo books; a hand-coloured folio atlas requires fourteen weeks."
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "title": "Part 2: Reykjavik Geothermal Botanical Dome Briefing (Q11–20)",
+      "context": "You will hear a curator introducing visiting botanists to the climate-control engineering and floor layout of the Reykjavik Geothermal Botanical Dome.",
+      "script_turns": [
+        {
+          "speaker": "Curator",
+          "text": "Good morning, colleagues, and welcome to the Reykjavik Geothermal Botanical Dome. Before we step through the airlock, please note that our misting cycles have changed since last summer's brochure was printed. Instead of running every twenty minutes, the high-pressure overhead nozzles now fire every thirty-five minutes, because frequent misting was encouraging fungal rot on our highland orchids."
+        },
+        {
+          "speaker": "Curator",
+          "text": "Many first-time visitors assume we pump scalding volcanic water directly through the floor pipes. Actually, raw geothermal brine is far too corrosive—loaded with dissolved silica and hydrogen sulfide. Instead, we pass it through titanium heat exchangers outside the perimeter so clean municipal freshwater circulates beneath our root beds at a steady forty-two degrees."
+        },
+        {
+          "speaker": "Curator",
+          "text": "During Iceland's dark winter solstice, natural daylight drops below four hours, so we supplement photosynthesis with tunable LED arrays. Originally we installed amber sodium lamps, then trialled broad-spectrum white LEDs in 2022. This year we shifted to narrow-band red-blue strips, which cut winter electricity consumption by twenty-eight percent while doubling flowering rates in our Mediterranean citrus."
+        },
+        {
+          "speaker": "Curator",
+          "text": "A quick reminder on biosecurity: you do not need shoe covers inside the public walkway, unlike our quarantine nursery. However, because we rely exclusively on biological pest control—releasing predatory mites and parasitic wasps rather than chemical sprays—please keep all camera bags zipped shut so hitchhiking insects don't escape between climate bays."
+        },
+        {
+          "speaker": "Curator",
+          "text": "Let's look at the circular plan of our five lettered biomes, Zones A through E, arranged around the Central Hexagonal Rotunda. Immediately opposite the main airlock entrance, at the northern apex marked Zone A, sits our Cloud-Forest Fern Ravine—note that the brochure still prints it as the Tropical Palm Atrium, which was dismantled in January after palm crowns touched the glazing."
+        },
+        {
+          "speaker": "Curator",
+          "text": "Walking clockwise toward the northeast quadrant, Zone B holds the Arid Succulent Terrace. We sited it directly above the return-pipe manifold because dry radiated heat keeps relative humidity below thirty percent without extra dehumidifiers."
+        },
+        {
+          "speaker": "Curator",
+          "text": "Continuing south along the eastern curve brings you to Zone C, our Sub-Antarctic Moss & Lichen Vault. That glass-partitioned chamber is chilled rather than heated—originally it was a cold-storage shed for bulbs, before we added double-glazed viewing windows for bryophyte researchers."
+        },
+        {
+          "speaker": "Curator",
+          "text": "Across the rotunda on the southwest arc lies Zone D, the Medicinal Alpine Apothecary, where Icelandic birch, angelica, and arctic thyme are cultivated in basalt gravel. Finally, nestled just northwest of the entrance airlock at Zone E is the Seed-Germination & Tissue Lab—relocated there from the eastern wing so deliveries reach the sterile bench without crossing public footfall."
+        }
+      ],
+      "questions": [
+        {
+          "number": 11,
+          "type": "FILL_BLANK",
+          "prompt": "Current interval between overhead misting cycles: every ______ minutes (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "35",
+            "thirty-five"
+          ],
+          "explanation": "20 minutes was the old schedule that caused orchid rot; nozzles now fire every thirty-five minutes."
+        },
+        {
+          "number": 12,
+          "type": "FILL_BLANK",
+          "prompt": "Metal used in the external heat exchangers to prevent brine corrosion: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "titanium"
+          ],
+          "explanation": "Corrosive volcanic brine is passed through titanium heat exchangers outside the perimeter."
+        },
+        {
+          "number": 13,
+          "type": "FILL_BLANK",
+          "prompt": "Winter electricity savings achieved after adopting narrow-band red-blue LED strips: ______ percent (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "28",
+            "twenty-eight"
+          ],
+          "explanation": "Narrow-band red-blue strips cut winter electricity consumption by twenty-eight percent."
+        },
+        {
+          "number": 14,
+          "type": "MCQ",
+          "prompt": "Why must visitors keep camera bags zipped inside the dome?",
+          "options": [
+            "A. To protect lenses from corrosive geothermal steam",
+            "B. To stop beneficial pest-control insects moving between biomes",
+            "C. To prevent unauthorized harvesting of rare orchid spores"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. To stop beneficial pest-control insects moving between biomes"
+          ],
+          "explanation": "They release predatory mites and parasitic wasps and want bags zipped so hitchhiking insects don't escape between bays."
+        },
+        {
+          "number": 15,
+          "type": "MCQ",
+          "prompt": "Why was the former Tropical Palm Atrium dismantled in January?",
+          "options": [
+            "A. The palms succumbed to fungal infection from frequent misting",
+            "B. Winter daylight levels proved insufficient for palm survival",
+            "C. The trees grew tall enough to make contact with the roof glass"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. The trees grew tall enough to make contact with the roof glass"
+          ],
+          "explanation": "The curator notes the palm atrium was dismantled after palm crowns touched the glazing."
+        },
+        {
+          "number": 16,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Which zone houses the Cloud-Forest Fern Ravine?",
+          "options": [
+            "A. Zone A (Northern Apex opposite airlock)",
+            "B. Zone B (Northeast Quadrant over manifold)",
+            "C. Zone C (Eastern Curve chilled chamber)",
+            "D. Zone D (Southwest Arc basalt beds)",
+            "E. Zone E (Northwest Wing beside airlock)"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Zone A (Northern Apex opposite airlock)"
+          ],
+          "explanation": "Zone A replaced the dismantled Tropical Palm Atrium as the Cloud-Forest Fern Ravine."
+        },
+        {
+          "number": 17,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Where is the Arid Succulent Terrace positioned?",
+          "options": [
+            "A. Zone A (Northern Apex opposite airlock)",
+            "B. Zone B (Northeast Quadrant over manifold)",
+            "C. Zone C (Eastern Curve chilled chamber)",
+            "D. Zone D (Southwest Arc basalt beds)",
+            "E. Zone E (Northwest Wing beside airlock)"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Zone B (Northeast Quadrant over manifold)"
+          ],
+          "explanation": "Zone B sits in the northeast quadrant above the return-pipe manifold for dry heat."
+        },
+        {
+          "number": 18,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Where is the Sub-Antarctic Moss & Lichen Vault located?",
+          "options": [
+            "A. Zone A (Northern Apex opposite airlock)",
+            "B. Zone B (Northeast Quadrant over manifold)",
+            "C. Zone C (Eastern Curve chilled chamber)",
+            "D. Zone D (Southwest Arc basalt beds)",
+            "E. Zone E (Northwest Wing beside airlock)"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Zone C (Eastern Curve chilled chamber)"
+          ],
+          "explanation": "Zone C on the eastern curve is the chilled former bulb shed converted into the Sub-Antarctic Moss & Lichen Vault."
+        },
+        {
+          "number": 19,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Where is the Medicinal Alpine Apothecary planted?",
+          "options": [
+            "A. Zone A (Northern Apex opposite airlock)",
+            "B. Zone B (Northeast Quadrant over manifold)",
+            "C. Zone C (Eastern Curve chilled chamber)",
+            "D. Zone D (Southwest Arc basalt beds)",
+            "E. Zone E (Northwest Wing beside airlock)"
+          ],
+          "accepted_answers": [
+            "D",
+            "D. Zone D (Southwest Arc basalt beds)"
+          ],
+          "explanation": "Zone D on the southwest arc holds the Medicinal Alpine Apothecary in basalt gravel."
+        },
+        {
+          "number": 20,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Where is the relocated Seed-Germination & Tissue Lab situated?",
+          "options": [
+            "A. Zone A (Northern Apex opposite airlock)",
+            "B. Zone B (Northeast Quadrant over manifold)",
+            "C. Zone C (Eastern Curve chilled chamber)",
+            "D. Zone D (Southwest Arc basalt beds)",
+            "E. Zone E (Northwest Wing beside airlock)"
+          ],
+          "accepted_answers": [
+            "E",
+            "E. Zone E (Northwest Wing beside airlock)"
+          ],
+          "explanation": "Relocated from the eastern wing, the Seed-Germination & Tissue Lab is now at Zone E northwest of the entrance."
+        }
+      ]
+    },
+    {
+      "part": 3,
+      "title": "Part 3: Behavioral Rebound Effects in Smart Electricity Meters (Q21–30)",
+      "context": "You will hear two economics undergraduates, Tariq and Hannah, discussing their literature review on household smart-meter behavioral rebound with their lecturer, Dr. Lind.",
+      "script_turns": [
+        {
+          "speaker": "Dr. Lind",
+          "text": "Let's unpack your meta-analysis on residential smart-meter feedback. Hannah, when we spoke last Tuesday you argued that in-home displays reliably trim annual electricity consumption by five to eight percent. Do you still stand by that headline figure?"
+        },
+        {
+          "speaker": "Hannah",
+          "text": "Not really—once we separated opt-in volunteer trials from mandatory utility rollouts, that five-percent saving shrank to barely one point four percent. Volunteers were already eco-conscious, so extrapolating their habits to an entire city seriously inflates policy forecasts."
+        },
+        {
+          "speaker": "Tariq",
+          "text": "Even worse, we spotted a clear moral-licensing rebound in upper-quartile households. Once families saw their daytime kilowatt draw fall after swapping halogen bulbs, they felt justified running patio heaters or electric clothes dryers longer during winter evenings."
+        },
+        {
+          "speaker": "Dr. Lind",
+          "text": "Interesting—though be careful not to conflate moral licensing with pure price-income effects. Let's evaluate the four country studies you shortlisted. Starting with the Ontario time-of-use rollout—Tariq, what was your verdict?"
+        },
+        {
+          "speaker": "Tariq",
+          "text": "Well, it succeeded in shifting laundry loads after 7 p.m., yet total monthly consumption barely budged because off-peak rates were priced so cheaply that households actually ran air conditioning longer overnight."
+        },
+        {
+          "speaker": "Hannah",
+          "text": "By contrast, the Irish CER trial used crisp randomised control groups, but its recruitment letter accidentally informed control households they were being monitored, triggering a classic Hawthorne effect that narrowed the apparent gap between groups."
+        },
+        {
+          "speaker": "Dr. Lind",
+          "text": "Classic pitfall. What about the Dutch smart-thermostat dashboard study?"
+        },
+        {
+          "speaker": "Hannah",
+          "text": "Initially I loved their real-time appliance disaggregation, until I checked retention in month nine: over sixty percent of participants had unplugged or stuffed the tabletop display into a drawer once novelty wore off."
+        },
+        {
+          "speaker": "Tariq",
+          "text": "Whereas the Japanese critical-peak rebate experiment held engagement steady because utilities sent automated text alerts four hours ahead of heatwaves—though its results only reflect summer cooling spikes, not winter heating behaviour."
+        },
+        {
+          "speaker": "Dr. Lind",
+          "text": "That's a crisp synthesis. Now, for your own survey questionnaire next month, you originally planned to ask respondents to self-report their monthly kilowatt-hour usage. Drop that immediately—people routinely misremember utility bills by forty percent. Ask participants to upload an anonymised PDF billing summary instead."
+        },
+        {
+          "speaker": "Hannah",
+          "text": "Fair point. And rather than rewarding completion with a generic shopping voucher, which skews toward bargain-hunters, we could offer a personalised tariff-comparison sheet."
+        },
+        {
+          "speaker": "Tariq",
+          "text": "Wait—wouldn't a tariff sheet selectively attract financially anxious households? What if we pair a modest flat donation to a local charity with automatic entry into a hardware prize draw? Actually, keep it simple: a guaranteed £10 charity donation avoids prize-seeking bias altogether."
+        },
+        {
+          "speaker": "Dr. Lind",
+          "text": "Yes, a guaranteed charity donation is cleaner methodologically. Submit your revised survey instrument to the departmental ethics portal before 19 May—ignore the 26 May date on the handbook, that's for qualitative interview scripts."
+        }
+      ],
+      "questions": [
+        {
+          "number": 21,
+          "type": "MCQ",
+          "prompt": "Why did Hannah scale down her earlier estimate of smart-meter electricity savings?",
+          "options": [
+            "A. Mandatory rollouts showed much smaller reductions than eco-conscious opt-in trials",
+            "B. Hardware failures corrupted half of the smart-meter logs",
+            "C. Utilities raised standing charges during the observation period"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Mandatory rollouts showed much smaller reductions than eco-conscious opt-in trials"
+          ],
+          "explanation": "Separating mandatory rollouts from opt-in volunteers shrank the saving from 5–8% down to 1.4%."
+        },
+        {
+          "number": 22,
+          "type": "MCQ",
+          "prompt": "What reservation does Dr. Lind express about Tariq's moral-licensing explanation?",
+          "options": [
+            "A. Upper-quartile households rarely purchase electric dryers",
+            "B. He may be mistaking standard price-income effects for moral licensing",
+            "C. Winter evening demand was driven entirely by electric vehicle charging"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. He may be mistaking standard price-income effects for moral licensing"
+          ],
+          "explanation": "Dr. Lind cautions Tariq not to conflate moral licensing with pure price-income effects."
+        },
+        {
+          "number": 23,
+          "type": "MATCHING",
+          "prompt": "Match the Ontario time-of-use study to its key shortcoming:",
+          "options": [
+            "A. Control group awareness distorted baseline comparison",
+            "B. Steep drop-off as households abandoned displays after novelty faded",
+            "C. Cheap off-peak tariffs offset peak shifts by encouraging overnight cooling",
+            "D. Findings apply solely to hot-weather demand rather than winter heating"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Cheap off-peak tariffs offset peak shifts by encouraging overnight cooling"
+          ],
+          "explanation": "Tariq explains Ontario's cheap off-peak tariffs led residents to run air conditioning longer overnight."
+        },
+        {
+          "number": 24,
+          "type": "MATCHING",
+          "prompt": "Match the Irish CER trial to its key shortcoming:",
+          "options": [
+            "A. Control group awareness distorted baseline comparison",
+            "B. Steep drop-off as households abandoned displays after novelty faded",
+            "C. Cheap off-peak tariffs offset peak shifts by encouraging overnight cooling",
+            "D. Findings apply solely to hot-weather demand rather than winter heating"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Control group awareness distorted baseline comparison"
+          ],
+          "explanation": "Hannah notes the recruitment letter told control households they were monitored, triggering a Hawthorne effect."
+        },
+        {
+          "number": 25,
+          "type": "MATCHING",
+          "prompt": "Match the Dutch smart-thermostat dashboard study to its key shortcoming:",
+          "options": [
+            "A. Control group awareness distorted baseline comparison",
+            "B. Steep drop-off as households abandoned displays after novelty faded",
+            "C. Cheap off-peak tariffs offset peak shifts by encouraging overnight cooling",
+            "D. Findings apply solely to hot-weather demand rather than winter heating"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Steep drop-off as households abandoned displays after novelty faded"
+          ],
+          "explanation": "Over 60% of Dutch participants unplugged or hid the display in a drawer by month nine."
+        },
+        {
+          "number": 26,
+          "type": "MATCHING",
+          "prompt": "Match the Japanese critical-peak rebate trial to its key limitation:",
+          "options": [
+            "A. Control group awareness distorted baseline comparison",
+            "B. Steep drop-off as households abandoned displays after novelty faded",
+            "C. Cheap off-peak tariffs offset peak shifts by encouraging overnight cooling",
+            "D. Findings apply solely to hot-weather demand rather than winter heating"
+          ],
+          "accepted_answers": [
+            "D",
+            "D. Findings apply solely to hot-weather demand rather than winter heating"
+          ],
+          "explanation": "Tariq points out the Japanese trial captures summer cooling spikes but not winter heating behaviour."
+        },
+        {
+          "number": 27,
+          "type": "MCQ",
+          "prompt": "Which survey participation incentive do Tariq and Dr. Lind finally agree upon?",
+          "options": [
+            "A. A personalised electricity tariff-comparison report",
+            "B. A guaranteed £10 charitable donation",
+            "C. Automatic entry into a smart-hardware prize draw"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. A guaranteed £10 charitable donation"
+          ],
+          "explanation": "After debating tariff sheets and prize draws, Tariq settles on a guaranteed £10 charity donation and Dr. Lind agrees."
+        },
+        {
+          "number": 28,
+          "type": "FILL_BLANK",
+          "prompt": "Percentage by which householders typically misremember their electricity usage on self-reported surveys: ______ percent (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "40",
+            "forty"
+          ],
+          "explanation": "Dr. Lind says people routinely misremember utility bills by forty percent."
+        },
+        {
+          "number": 29,
+          "type": "FILL_BLANK",
+          "prompt": "Document participants should upload instead of reporting figures from memory: an anonymised ______ summary (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "billing",
+            "PDF"
+          ],
+          "explanation": "Dr. Lind advises asking participants to upload an anonymised PDF billing summary."
+        },
+        {
+          "number": 30,
+          "type": "FILL_BLANK",
+          "prompt": "Revised ethics-portal deadline for the survey questionnaire: ______ May (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "19",
+            "19th",
+            "nineteen"
+          ],
+          "explanation": "26 May is for qualitative interview scripts; the survey instrument must be submitted before 19 May."
+        }
+      ]
+    },
+    {
+      "part": 4,
+      "title": "Part 4: Antarctic Deep Ice-Core Paleoclimatology (Q31–40)",
+      "context": "You will hear a glaciology lecture exploring how microscopic air bubbles and isotopic ratios inside Antarctic ice cores reconstruct Earth's ancient atmosphere.",
+      "script_turns": [
+        {
+          "speaker": "Dr. Astrid Solberg",
+          "text": "Good afternoon. Reconstructing Earth's climate across hundreds of millennia relies on natural archives, yet none rivals the fidelity of East Antarctic ice sheets. Unlike ocean-floor sediments, which bioturbating worms blur across centuries, compacted polar snow traps tiny pristine pockets of ancient atmosphere directly inside glacial crystals."
+        },
+        {
+          "speaker": "Dr. Astrid Solberg",
+          "text": "Firstly, let us examine how snowfall becomes an airtight geochemical capsule. Fresh polar snow falls as feathery ice grains with vast interconnected pore spaces, forming an intermediate porous layer glaciologists call firn. Under accumulating overburden, this firn sinters gradually until, at depths between sixty and one hundred metres, the air channels pinch off into sealed microscopic bubbles."
+        },
+        {
+          "speaker": "Dr. Astrid Solberg",
+          "text": "However, this gradual sealing introduces a notorious chronological puzzle known as the gas-age delta. Because air continues diffusing downward through open firn pores until final closure, the trapped greenhouse gases are systematically younger than the surrounding frozen water molecules—by as much as five thousand years at arid central plateau sites where annual snowfall barely reaches three centimetres."
+        },
+        {
+          "speaker": "Dr. Astrid Solberg",
+          "text": "Turning now to paleothermometry: how do we infer ancient polar temperatures without thermometers? We measure the ratio of heavy oxygen-18 and deuterium isotopes within the melted ice. Whenever global oceans cool, heavier water isotopes condense and precipitate preferentially at lower latitudes, leaving polar snow distinctly depleted in heavy isotopes—a remarkably linear proxy for past surface temperatures."
+        },
+        {
+          "speaker": "Dr. Astrid Solberg",
+          "text": "Furthermore, ice cores preserve volcanic tephra shards and continental mineral dust blown thousands of kilometres from Patagonian steppes. During glacial maxima, exposed continental shelves and fiercer westerly winds boosted Antarctic dust fluxes up to twenty-fold, supplying bioavailable iron that fertilised Southern Ocean phytoplankton and helped draw down atmospheric carbon dioxide."
+        },
+        {
+          "speaker": "Dr. Astrid Solberg",
+          "text": "Nevertheless, drilling beyond eight hundred thousand years—the milestone reached at Dome C—poses daunting geophysical hurdles. Near the bedrock interface, geothermal heat flux from Earth's crust can melt basal ice from underneath, erasing the oldest stratigraphic layers. Consequently, the ongoing Beyond EPICA project spent five seasons surveying subglacial topography with airborne radar before selecting Little Dome C, where basal ice remains safely frozen and promises a continuous record stretching back one point five million years."
+        },
+        {
+          "speaker": "Dr. Astrid Solberg",
+          "text": "In conclusion, solving the Mid-Pleistocene Transition—why Earth's ice-age rhythm abruptly lengthened from forty-one-thousand-year cycles to one-hundred-thousand-year cycles—depends directly on retrieving unmelted basal cores. Without these frozen time capsules, our climate models would be calibrating future warming against an incomplete planetary memory."
+        }
+      ],
+      "questions": [
+        {
+          "number": 31,
+          "type": "FILL_BLANK",
+          "prompt": "Organisms whose burrowing degrades the chronological sharpness of marine sediment records: bioturbating ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "worms"
+          ],
+          "explanation": "Dr. Solberg contrasts ice sheets with ocean sediments blurred across centuries by bioturbating worms."
+        },
+        {
+          "number": 32,
+          "type": "FILL_BLANK",
+          "prompt": "Glaciological term for the porous transitional snow stratum prior to bubble sealing: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "firn"
+          ],
+          "explanation": "Fresh snow forms an intermediate porous layer that glaciologists call firn."
+        },
+        {
+          "number": 33,
+          "type": "FILL_BLANK",
+          "prompt": "Maximum age offset between trapped gases and enclosing ice crystals at arid plateau sites: ______ years (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "5,000",
+            "5000",
+            "five thousand"
+          ],
+          "explanation": "Trapped gases can be systematically younger than surrounding ice by as much as five thousand years."
+        },
+        {
+          "number": 34,
+          "type": "FILL_BLANK",
+          "prompt": "Heavy hydrogen isotope analysed alongside oxygen-18 to reconstruct past temperatures: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "deuterium"
+          ],
+          "explanation": "Paleothermometry measures ratios of heavy oxygen-18 and deuterium isotopes in melted ice."
+        },
+        {
+          "number": 35,
+          "type": "MCQ",
+          "prompt": "What causes Antarctic snow deposited during colder epochs to contain fewer heavy water isotopes?",
+          "options": [
+            "A. Heavy isotopes escape upward through open firn channels",
+            "B. Heavier water molecules rain out earlier at lower latitudes",
+            "C. Subglacial geothermal heat preferentially vaporises oxygen-18"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Heavier water molecules rain out earlier at lower latitudes"
+          ],
+          "explanation": "When oceans cool, heavier isotopes condense and precipitate preferentially at lower latitudes, depleting polar snow."
+        },
+        {
+          "number": 36,
+          "type": "FILL_BLANK",
+          "prompt": "Trace metal delivered by glacial windborne dust that stimulated Southern Ocean phytoplankton: bioavailable ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "iron"
+          ],
+          "explanation": "Dust fluxes supplied bioavailable iron that fertilised Southern Ocean phytoplankton."
+        },
+        {
+          "number": 37,
+          "type": "FILL_BLANK",
+          "prompt": "Factor of increase in Antarctic continental dust deposition during glacial peaks: up to ______ -fold (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "20",
+            "twenty"
+          ],
+          "explanation": "Exposed shelves and fiercer winds boosted Antarctic dust fluxes up to twenty-fold."
+        },
+        {
+          "number": 38,
+          "type": "FILL_BLANK",
+          "prompt": "Remote-sensing technique deployed from aircraft for five seasons to map bedrock beneath the ice: airborne ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "radar"
+          ],
+          "explanation": "The Beyond EPICA project surveyed subglacial topography using airborne radar."
+        },
+        {
+          "number": 39,
+          "type": "FILL_BLANK",
+          "prompt": "Target time span expected from the unmelted Little Dome C core: ______ million years (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "1.5",
+            "one point five"
+          ],
+          "explanation": "Little Dome C promises a continuous record stretching back one point five million years."
+        },
+        {
+          "number": 40,
+          "type": "MCQ",
+          "prompt": "What major paleoclimate mystery does the Beyond EPICA drilling project primarily aim to resolve?",
+          "options": [
+            "A. Why Earth's glacial periodicity shifted from 41,000-year to 100,000-year intervals",
+            "B. How Patagonian volcanic eruptions triggered Antarctica's initial glaciation",
+            "C. Whether modern atmospheric methane diffuses faster through firn than carbon dioxide"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Why Earth's glacial periodicity shifted from 41,000-year to 100,000-year intervals"
+          ],
+          "explanation": "The lecturer concludes that retrieving unmelted basal cores is vital to solving the Mid-Pleistocene Transition from 41,000-year to 100,000-year cycles."
+        }
+      ]
+    }
+  ]
+}

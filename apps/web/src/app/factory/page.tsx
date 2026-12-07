@@ -7,15 +7,19 @@ import {
   BookOpen,
   CheckCircle2,
   ClipboardCheck,
+  Cpu,
   Database,
   FileUp,
   Globe,
   Layers,
   Loader2,
+  Play,
   Plus,
   RefreshCw,
   ShieldCheck,
   Sparkles,
+  Square,
+  Terminal,
   Trash2,
   Upload,
 } from "lucide-react";
@@ -26,10 +30,59 @@ import {
   type OpenSourceBuildResult,
   type QuestionBankItem,
   type QuestionBankListResponse,
+  type ScalerJobType,
+  type ScalerProviderOverride,
+  type ScalerStatusResponse,
 } from "@/lib/api";
 
 type ModuleKey = "reading" | "listening" | "writing" | "speaking";
-type StudioTab = "open_source" | "import_file" | "manager";
+type StudioTab = "open_source" | "import_file" | "manager" | "scaler";
+
+interface ScalerPreset {
+  id: string;
+  label: string;
+  detail: string;
+  job_type: ScalerJobType;
+  count: number;
+}
+
+const SCALER_PRESETS: ScalerPreset[] = [
+  {
+    id: "vocab_2",
+    label: "Next 2 Vocab Topics",
+    detail: "+500 verified Band 8–9 words (resumable checkpoints)",
+    job_type: "vocab_shards",
+    count: 2,
+  },
+  {
+    id: "vocab_all",
+    label: "All Remaining Vocab",
+    detail: "Auto-scale remaining topics to 5,000 verified words",
+    job_type: "vocab_shards",
+    count: 20,
+  },
+  {
+    id: "listening_5",
+    label: "Next 5 Listening Mocks",
+    detail: "+5 full 4-Part / 40-Q Listening CBT exams",
+    job_type: "listening_mocks",
+    count: 5,
+  },
+  {
+    id: "reading_5",
+    label: "Next 5 Reading Mocks",
+    detail: "+5 full 3-Passage / 40-Q Academic Reading exams",
+    job_type: "reading_mocks",
+    count: 5,
+  },
+  {
+    id: "writing_5",
+    label: "Next 5 Writing Mocks",
+    detail: "+5 paired Task 1 + Task 2 Academic Writing sets",
+    job_type: "writing_mocks",
+    count: 5,
+  },
+];
 
 const TOPIC_SUGGESTIONS: Record<ModuleKey, string[]> = {
   reading: ["CRISPR Gene Editing", "Urban Heat Islands", "Ocean Acidification", "Quantum Cryptography"],
@@ -80,6 +133,16 @@ export default function MockFactoryPage() {
   const [bundleSpeakingId, setBundleSpeakingId] = useState<string>("");
   const [creatingBundle, setCreatingBundle] = useState(false);
   const [deletingKey, setDeletingKey] = useState<string | null>(null);
+
+  // Tab 4: Live Dataset Scaler & Background Job Monitor
+  const [scalerStatus, setScalerStatus] = useState<ScalerStatusResponse | null>(null);
+  const [scalerJobType, setScalerJobType] = useState<ScalerJobType>("vocab_shards");
+  const [scalerCount, setScalerCount] = useState<number>(2);
+  const [scalerProvider, setScalerProvider] = useState<ScalerProviderOverride>("auto");
+  const [scalerActionBusy, setScalerActionBusy] = useState(false);
+  const logContainerRef = useRef<HTMLDivElement | null>(null);
+  const prevScalerStateRef = useRef<string>("idle");
+
   const mountedRef = useRef(true);
   const actionBusyRef = useRef(false);
 
@@ -97,10 +160,18 @@ export default function MockFactoryPage() {
   const refreshAll = useCallback(async () => {
     setLoadError(null);
     try {
-      const [s, items] = await Promise.all([api.getFactoryStats(), api.getQuestionBankItems("all")]);
+      const [s, items, scaler] = await Promise.all([
+        api.getFactoryStats(),
+        api.getQuestionBankItems("all"),
+        api.getScalerStatus().catch(() => null),
+      ]);
       if (!mountedRef.current) return;
       setStats(s);
       setBankItems(items);
+      if (scaler) {
+        setScalerStatus(scaler);
+        prevScalerStateRef.current = scaler.state;
+      }
       syncSelectedId(setBundleListeningId, items.listening);
       syncSelectedId(setBundleReadingId, items.reading);
       syncSelectedId(setBundleWritingId, items.writing);
@@ -120,6 +191,105 @@ export default function MockFactoryPage() {
       mountedRef.current = false;
     };
   }, [refreshAll]);
+
+  // Poll GET /api/factory/scaler/status every 2.5s ONLY while a job is actively running
+  useEffect(() => {
+    if (scalerStatus?.state !== "running") return;
+
+    let cancelled = false;
+    let activeController: AbortController | null = null;
+
+    const pollOnce = async () => {
+      if (cancelled) return;
+      activeController?.abort();
+      const controller = new AbortController();
+      activeController = controller;
+      try {
+        const next = await api.getScalerStatus(controller.signal);
+        if (cancelled || !mountedRef.current) return;
+        const wasRunning = prevScalerStateRef.current === "running";
+        prevScalerStateRef.current = next.state;
+        setScalerStatus(next);
+        if (wasRunning && next.state !== "running") {
+          void refreshAll();
+        }
+      } catch (err) {
+        if (err instanceof DOMException && err.name === "AbortError") return;
+      }
+    };
+
+    const timer = window.setInterval(() => {
+      void pollOnce();
+    }, 2500);
+
+    return () => {
+      cancelled = true;
+      window.clearInterval(timer);
+      activeController?.abort();
+    };
+  }, [scalerStatus?.state, refreshAll]);
+
+  // Keep live terminal scrolled to newest output line
+  useEffect(() => {
+    const el = logContainerRef.current;
+    if (el) {
+      el.scrollTop = el.scrollHeight;
+    }
+  }, [scalerStatus?.logs.length]);
+
+  const handleStartScaler = async () => {
+    if (scalerActionBusy) return;
+    setScalerActionBusy(true);
+    setNotice(null);
+    try {
+      const clampedCount = Math.max(1, Math.min(50, Math.round(scalerCount) || 1));
+      const next = await api.startScalerJob({
+        job_type: scalerJobType,
+        count: clampedCount,
+        provider_override: scalerProvider,
+      });
+      if (!mountedRef.current) return;
+      prevScalerStateRef.current = next.state;
+      setScalerStatus(next);
+      setNotice({
+        kind: "ok",
+        text: `Background build started (${scalerJobType}, batch=${clampedCount}, provider=${next.effective_provider ?? scalerProvider}).`,
+      });
+    } catch (err) {
+      if (!mountedRef.current) return;
+      setNotice({
+        kind: "err",
+        text: err instanceof Error ? err.message : "Could not start background scaler job",
+      });
+    } finally {
+      if (mountedRef.current) setScalerActionBusy(false);
+    }
+  };
+
+  const handleStopScaler = async () => {
+    if (scalerActionBusy) return;
+    setScalerActionBusy(true);
+    setNotice(null);
+    try {
+      const next = await api.stopScalerJob();
+      if (!mountedRef.current) return;
+      prevScalerStateRef.current = next.state;
+      setScalerStatus(next);
+      setNotice({
+        kind: "ok",
+        text: "Background build paused safely. All completed shards & atomic checkpoints are preserved.",
+      });
+      void refreshAll();
+    } catch (err) {
+      if (!mountedRef.current) return;
+      setNotice({
+        kind: "err",
+        text: err instanceof Error ? err.message : "Could not stop background scaler job",
+      });
+    } finally {
+      if (mountedRef.current) setScalerActionBusy(false);
+    }
+  };
 
   const handleBuildOpenSource = async () => {
     if (osTopic.trim().length < 2 || actionBusyRef.current) return;
@@ -313,27 +483,37 @@ export default function MockFactoryPage() {
         </div>
       )}
 
-      {/* 3 Studio Tabs */}
-      <div className="flex flex-wrap items-center gap-2 border-b border-slate-200 pb-3">
+      {/* 4 Studio Tabs */}
+      <div className="flex flex-wrap items-center gap-2 border-b border-slate-200 pb-3" role="tablist" aria-label="Content Factory Tabs">
         {[
           { id: "open_source" as const, label: "1. Build from Real Academic Sources", icon: Globe },
           { id: "import_file" as const, label: "2. Import Local Study File", icon: FileUp },
           { id: "manager" as const, label: "3. Question Bank Manager & Bundles", icon: Layers },
+          { id: "scaler" as const, label: "4. Auto-Scale Dataset (5K Vocab & 50 Mocks)", icon: Cpu },
         ].map((t) => {
           const Icon = t.icon;
+          const isRunningBadge = t.id === "scaler" && scalerStatus?.state === "running";
           return (
             <button
               key={t.id}
               type="button"
+              role="tab"
+              aria-selected={tab === t.id}
               onClick={() => setTab(t.id)}
-              className={`inline-flex items-center gap-2 px-4 py-2 rounded-lg text-sm font-semibold cursor-pointer ${
+              className={`inline-flex items-center gap-2 px-4 py-2 rounded-lg text-sm font-semibold cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500 focus-visible:ring-offset-2 ${
                 tab === t.id
                   ? "bg-indigo-600 text-white shadow-xs"
                   : "bg-white border border-slate-200 text-slate-700 hover:bg-slate-50"
               }`}
             >
               <Icon className="h-4 w-4" />
-              {t.label}
+              <span>{t.label}</span>
+              {isRunningBadge && (
+                <span className="inline-flex items-center gap-1 rounded-full bg-emerald-500/20 px-2 py-0.5 text-[11px] font-bold text-emerald-100">
+                  <Loader2 className="h-3 w-3 animate-spin" />
+                  Live
+                </span>
+              )}
             </button>
           );
         })}
@@ -819,6 +999,331 @@ export default function MockFactoryPage() {
               </div>
             )}
           </section>
+        </div>
+      )}
+
+      {/* ================= TAB 4: AUTO-SCALE DATASET (5K VOCAB & 50 MOCKS) ================= */}
+      {tab === "scaler" && (
+        <div className="space-y-6">
+          {/* Live Inventory Progress Grid */}
+          <section className="rounded-2xl bg-white border border-slate-200 p-6 shadow-xs space-y-5">
+            <div className="flex flex-wrap items-center justify-between gap-3">
+              <div>
+                <div className="flex items-center gap-2">
+                  <Cpu className="h-5 w-5 text-indigo-600" />
+                  <h2 className="text-lg font-bold text-slate-900">
+                    Live Dataset Inventory &amp; Zero-Cost Auto-Scaler
+                  </h2>
+                </div>
+                <p className="text-xs text-slate-600 mt-1">
+                  Scale your 5,000 Band 8–9 Vocabulary shards and 50 Full Academic Mocks directly in the background with atomic checkpoints.
+                </p>
+              </div>
+              <div className="flex flex-wrap items-center gap-2">
+                <span className="inline-flex items-center gap-1.5 rounded-full border border-emerald-200 bg-emerald-50 px-3 py-1 text-xs font-bold text-emerald-800 tabular-nums">
+                  <CheckCircle2 className="h-3.5 w-3.5 text-emerald-600" />
+                  Speaking: {scalerStatus?.inventory.speaking.current ?? 50}/{scalerStatus?.inventory.speaking.target ?? 50} Complete ✓
+                </span>
+                <button
+                  type="button"
+                  onClick={() => void refreshAll()}
+                  className="inline-flex items-center gap-1.5 rounded-lg border border-slate-200 bg-white px-3 py-1.5 text-xs font-semibold text-slate-700 hover:bg-slate-50 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500"
+                >
+                  <RefreshCw className="h-3.5 w-3.5" />
+                  Refresh Counts
+                </button>
+              </div>
+            </div>
+
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+              {(() => {
+                const inv = scalerStatus?.inventory;
+                const cards = [
+                  {
+                    key: "vocab",
+                    title: "Vocabulary (5K Goal)",
+                    current: inv?.vocab.current ?? 0,
+                    target: inv?.vocab.target ?? 5000,
+                    accent: "bg-violet-600",
+                    textAccent: "text-violet-700",
+                    sub: `${inv?.vocab.completed_topics ?? 0}/${inv?.vocab.total_topics ?? 20} topics • ${inv?.vocab.phrases_current ?? 0}/${inv?.vocab.phrases_target ?? 250} phrases`,
+                    extra:
+                      inv && inv.vocab.checkpoint_words > 0
+                        ? `+${inv.vocab.checkpoint_words} in checkpoint`
+                        : null,
+                  },
+                  {
+                    key: "listening",
+                    title: "Listening Full Mocks",
+                    current: inv?.listening.current ?? 0,
+                    target: inv?.listening.target ?? 50,
+                    accent: "bg-sky-600",
+                    textAccent: "text-sky-700",
+                    sub: `${inv?.listening.remaining ?? 0} remaining • ${inv?.listening.practice_bank_current ?? 0} hard practice`,
+                    extra: null,
+                  },
+                  {
+                    key: "reading",
+                    title: "Reading Full Mocks",
+                    current: inv?.reading.current ?? 0,
+                    target: inv?.reading.target ?? 50,
+                    accent: "bg-amber-600",
+                    textAccent: "text-amber-700",
+                    sub: `${inv?.reading.remaining ?? 0} remaining • ${inv?.reading.practice_bank_current ?? 0} hard practice`,
+                    extra: null,
+                  },
+                  {
+                    key: "writing",
+                    title: "Writing Full Mocks",
+                    current: inv?.writing.current ?? 0,
+                    target: inv?.writing.target ?? 50,
+                    accent: "bg-indigo-600",
+                    textAccent: "text-indigo-700",
+                    sub: `${inv?.writing.remaining ?? 0} paired Task 1+2 sets remaining`,
+                    extra: null,
+                  },
+                ];
+
+                return cards.map((card) => {
+                  const pct = card.target > 0 ? Math.min(100, Math.round((card.current / card.target) * 100)) : 0;
+                  return (
+                    <div key={card.key} className="rounded-xl border border-slate-200 bg-slate-50/70 p-4 space-y-2.5">
+                      <div className="flex items-center justify-between gap-2">
+                        <span className="text-xs font-bold uppercase tracking-wide text-slate-600">{card.title}</span>
+                        <span className={`text-xs font-bold tabular-nums ${card.textAccent}`}>{pct}%</span>
+                      </div>
+                      <div className="text-2xl font-extrabold text-slate-900 tabular-nums">
+                        {card.current.toLocaleString()}
+                        <span className="text-sm font-semibold text-slate-500"> / {card.target.toLocaleString()}</span>
+                      </div>
+                      <div
+                        className="h-2 w-full overflow-hidden rounded-full bg-slate-200"
+                        role="progressbar"
+                        aria-valuenow={card.current}
+                        aria-valuemin={0}
+                        aria-valuemax={card.target}
+                        aria-label={card.title}
+                      >
+                        <div
+                          className={`h-full rounded-full transition-transform duration-300 origin-left ${card.accent}`}
+                          style={{ width: `${pct}%` }}
+                        />
+                      </div>
+                      <div className="text-[11px] text-slate-600 tabular-nums">
+                        {card.sub}
+                        {card.extra ? ` • ${card.extra}` : ""}
+                      </div>
+                    </div>
+                  );
+                });
+              })()}
+            </div>
+          </section>
+
+          {/* 1-Click Job Launcher & Live Terminal */}
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-6">
+            <section className="lg:col-span-5 rounded-2xl bg-white border border-slate-200 p-6 shadow-xs space-y-5">
+              <div className="flex items-center justify-between gap-2">
+                <div className="flex items-center gap-2">
+                  <Sparkles className="h-5 w-5 text-indigo-600" />
+                  <h3 className="text-base font-bold text-slate-900">1-Click Job Launcher</h3>
+                </div>
+                <span className="text-[11px] font-semibold text-slate-600">
+                  Active AI: {scalerStatus?.ai.active_provider_label ?? "Local Ollama"}
+                </span>
+              </div>
+
+              {/* Quick Presets */}
+              <div className="space-y-2">
+                <div className="text-xs font-bold uppercase tracking-wide text-slate-500">Quick Presets</div>
+                <div className="grid grid-cols-1 gap-2">
+                  {SCALER_PRESETS.map((preset) => {
+                    const selected =
+                      scalerJobType === preset.job_type && scalerCount === preset.count;
+                    return (
+                      <button
+                        key={preset.id}
+                        type="button"
+                        disabled={scalerStatus?.state === "running"}
+                        onClick={() => {
+                          setScalerJobType(preset.job_type);
+                          setScalerCount(preset.count);
+                        }}
+                        className={`w-full text-left rounded-xl border px-3.5 py-2.5 transition-colors cursor-pointer disabled:opacity-60 disabled:cursor-not-allowed focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500 ${
+                          selected
+                            ? "border-indigo-500 bg-indigo-50/80 ring-1 ring-indigo-500"
+                            : "border-slate-200 bg-white hover:bg-slate-50"
+                        }`}
+                      >
+                        <div className="flex items-center justify-between gap-2">
+                          <span className="text-sm font-bold text-slate-900">{preset.label}</span>
+                          <span className="text-[11px] font-semibold text-indigo-700 tabular-nums">
+                            {preset.job_type === "vocab_shards" ? `${preset.count} topics` : `${preset.count} tests`}
+                          </span>
+                        </div>
+                        <div className="text-xs text-slate-600 mt-0.5">{preset.detail}</div>
+                      </button>
+                    );
+                  })}
+                </div>
+              </div>
+
+              {/* Fine-tune Target + Provider */}
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-1">
+                <label className="text-xs font-semibold text-slate-700 space-y-1">
+                  <span>Batch Count (1–50)</span>
+                  <input
+                    type="number"
+                    min={1}
+                    max={50}
+                    disabled={scalerStatus?.state === "running"}
+                    value={scalerCount}
+                    onChange={(e) => {
+                      const val = Number.parseInt(e.target.value, 10);
+                      setScalerCount(Number.isNaN(val) ? 1 : Math.max(1, Math.min(50, val)));
+                    }}
+                    className="w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm text-slate-900 tabular-nums disabled:opacity-60"
+                  />
+                </label>
+
+                <label className="text-xs font-semibold text-slate-700 space-y-1">
+                  <span>AI Provider Engine</span>
+                  <select
+                    disabled={scalerStatus?.state === "running"}
+                    value={scalerProvider}
+                    onChange={(e) => setScalerProvider(e.target.value as ScalerProviderOverride)}
+                    className="w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm text-slate-900 cursor-pointer disabled:opacity-60"
+                  >
+                    <option value="auto">Auto-Failover Chain ($0 Free)</option>
+                    <option value="gemini">Google Gemini (Free Tier)</option>
+                    <option value="groq">Groq (Ultra-Fast Free Tier)</option>
+                    <option value="openrouter">OpenRouter (Free Models)</option>
+                    <option value="ollama">Local Ollama (Offline / Batch 10)</option>
+                  </select>
+                </label>
+              </div>
+
+              <div className="rounded-xl border border-slate-200 bg-slate-50 p-3 text-xs text-slate-600 space-y-1">
+                <div className="font-semibold text-slate-800 flex items-center gap-1.5">
+                  <ShieldCheck className="h-4 w-4 text-emerald-600 shrink-0" />
+                  Single-Job Lock &amp; Checkpoint Safety
+                </div>
+                <p>
+                  Only one generator runs at a time to protect GPU VRAM and SQLite WAL integrity. Stopping mid-run keeps every finished shard and atomic checkpoint intact for instant resume.
+                </p>
+              </div>
+
+              {/* Start / Pause-Stop Controls */}
+              <div className="flex flex-wrap items-center gap-3">
+                <button
+                  type="button"
+                  disabled={scalerActionBusy || scalerStatus?.state === "running"}
+                  onClick={() => void handleStartScaler()}
+                  className="flex-1 inline-flex items-center justify-center gap-2 rounded-xl bg-indigo-600 px-4 py-2.5 text-sm font-bold text-white shadow-xs hover:bg-indigo-700 disabled:opacity-50 disabled:cursor-not-allowed cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500 focus-visible:ring-offset-2"
+                >
+                  {scalerActionBusy && scalerStatus?.state !== "running" ? (
+                    <Loader2 className="h-4 w-4 animate-spin" />
+                  ) : (
+                    <Play className="h-4 w-4" />
+                  )}
+                  Start Background Build
+                </button>
+
+                <button
+                  type="button"
+                  disabled={scalerActionBusy || scalerStatus?.state !== "running"}
+                  onClick={() => void handleStopScaler()}
+                  className="inline-flex items-center justify-center gap-2 rounded-xl border border-rose-300 bg-rose-50 px-4 py-2.5 text-sm font-bold text-rose-800 hover:bg-rose-100 disabled:opacity-45 disabled:cursor-not-allowed cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-rose-500 focus-visible:ring-offset-2"
+                >
+                  {scalerActionBusy && scalerStatus?.state === "running" ? (
+                    <Loader2 className="h-4 w-4 animate-spin" />
+                  ) : (
+                    <Square className="h-4 w-4" />
+                  )}
+                  Pause / Stop Safely
+                </button>
+              </div>
+            </section>
+
+            {/* Dark Monospace Live Terminal Log Feed */}
+            <section className="lg:col-span-7 rounded-2xl bg-slate-950 border border-slate-800 p-5 shadow-sm flex flex-col min-h-[420px]">
+              <div className="flex flex-wrap items-center justify-between gap-2 pb-3 border-b border-slate-800">
+                <div className="flex items-center gap-2">
+                  <Terminal className="h-4 w-4 text-emerald-400" />
+                  <span className="text-sm font-bold text-slate-100">Live Generator Console</span>
+                  {(() => {
+                    const st = scalerStatus?.state ?? "idle";
+                    const styles: Record<string, string> = {
+                      idle: "bg-slate-800 text-slate-300 border-slate-700",
+                      running: "bg-emerald-950 text-emerald-300 border-emerald-700",
+                      completed: "bg-indigo-950 text-indigo-300 border-indigo-700",
+                      cancelled: "bg-amber-950 text-amber-300 border-amber-700",
+                      failed: "bg-rose-950 text-rose-300 border-rose-700",
+                    };
+                    return (
+                      <span
+                        className={`inline-flex items-center gap-1.5 rounded-full border px-2.5 py-0.5 text-[11px] font-bold uppercase ${styles[st] ?? styles.idle}`}
+                      >
+                        {st === "running" && <Loader2 className="h-3 w-3 animate-spin" />}
+                        {st}
+                      </span>
+                    );
+                  })()}
+                </div>
+
+                <div className="flex items-center gap-3 text-xs text-slate-400 tabular-nums">
+                  {scalerStatus?.job_type && (
+                    <span className="font-mono text-slate-300">{scalerStatus.job_type}</span>
+                  )}
+                  <span>Elapsed: {(scalerStatus?.elapsed_sec ?? 0).toFixed(1)}s</span>
+                  {scalerStatus?.exit_code !== null && scalerStatus?.exit_code !== undefined && (
+                    <span>Exit: {scalerStatus.exit_code}</span>
+                  )}
+                </div>
+              </div>
+
+              <div
+                ref={logContainerRef}
+                role="log"
+                aria-live="polite"
+                aria-label="Dataset scaler live output"
+                className="mt-3 flex-1 overflow-y-auto rounded-xl bg-slate-900/90 border border-slate-800 p-3.5 font-mono text-xs leading-relaxed text-slate-200 max-h-[340px] space-y-1"
+              >
+                {scalerStatus && scalerStatus.logs.length > 0 ? (
+                  scalerStatus.logs.map((line, idx) => (
+                    <div
+                      key={`${idx}-${line.slice(0, 24)}`}
+                      className={
+                        line.includes("[FAIL") || line.includes("[ERROR") || line.includes("FAIL (")
+                          ? "text-rose-300 whitespace-pre-wrap break-words"
+                          : line.includes("[OK") || line.includes("SAVED") || line.includes("completed cleanly")
+                            ? "text-emerald-300 whitespace-pre-wrap break-words"
+                            : line.startsWith("[SCALER]")
+                              ? "text-sky-300 whitespace-pre-wrap break-words"
+                              : "text-slate-200 whitespace-pre-wrap break-words"
+                      }
+                    >
+                      {line}
+                    </div>
+                  ))
+                ) : (
+                  <div className="text-slate-400">
+                    Idle — pick a quick preset (e.g., Next 2 Vocab Topics or Next 5 Listening Mocks) and click{" "}
+                    <span className="text-slate-200 font-semibold">Start Background Build</span> to stream real-time progress here.
+                  </div>
+                )}
+              </div>
+
+              <div className="mt-3 flex flex-wrap items-center justify-between gap-2 text-[11px] text-slate-400">
+                <span>
+                  {scalerStatus?.state === "running"
+                    ? "Auto-polling status every 2.5s (stops automatically when finished)"
+                    : "Polling paused while idle — zero wasted requests"}
+                </span>
+                <span>Ring buffer: {scalerStatus?.logs.length ?? 0}/200 lines</span>
+              </div>
+            </section>
+          </div>
         </div>
       )}
     </div>

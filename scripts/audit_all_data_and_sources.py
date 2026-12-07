@@ -326,13 +326,70 @@ def _audit_cross_db_and_bundles(ap: sqlite3.Connection, qb: sqlite3.Connection) 
             if ref_id is None:
                 errors.append(f"Bundle #{bnum} ({title}): NULL reference for {qb_tbl}")
                 continue
-            qb_row = qb.execute(f"SELECT id, app_db_id, slug FROM {qb_tbl} WHERE id = ?", (ref_id,)).fetchone()
+            qb_row = qb.execute(
+                f"SELECT id, app_db_id, slug, pool_type FROM {qb_tbl} WHERE id = ?",
+                (ref_id,),
+            ).fetchone()
             if not qb_row or qb_row[1] is None:
                 errors.append(f"Bundle #{bnum} ({title}): broken {qb_tbl} ref {ref_id}")
                 continue
+            if (qb_row[3] or "full_mock") != "full_mock":
+                errors.append(
+                    f"Bundle #{bnum} ({title}): {qb_tbl} ref {ref_id} ({qb_row[2]}) leaks non-full_mock pool '{qb_row[3]}'"
+                )
             ap_row = ap.execute(f"SELECT id FROM {ap_tbl} WHERE id = ? AND slug = ?", (qb_row[1], qb_row[2])).fetchone()
             if not ap_row:
                 errors.append(f"Bundle #{bnum} ({title}): app_db_id {qb_row[1]} missing in ielts_prep.{ap_tbl}")
+
+    # Global cross-pool zero-overlap audit across all 4 modules in live ielts_prep.db
+    for tbl, col, extractor in (
+        (
+            "listening_tests",
+            "sections_json",
+            lambda j: [str(q.get("prompt", "")).strip().lower() for s in json.loads(j) for q in s.get("questions", [])],
+        ),
+        (
+            "reading_tests",
+            "passages_json",
+            lambda j: [str(q.get("prompt", "")).strip().lower() for p in json.loads(j) for q in p.get("questions", [])],
+        ),
+    ):
+        pool_items: dict[str, set[str]] = {"full_mock": set(), "practice_bank": set()}
+        for pool_t, payload_j in ap.execute(f"SELECT pool_type, {col} FROM {tbl}").fetchall():
+            bucket = "practice_bank" if pool_t == "practice_bank" else "full_mock"
+            pool_items[bucket].update(x for x in extractor(payload_j) if x)
+        overlap = pool_items["full_mock"] & pool_items["practice_bank"]
+        if overlap:
+            errors.append(f"Cross-pool prompt overlap in {tbl}: {len(overlap)} shared prompt(s)")
+
+    w_full = {
+        str(p).strip().lower()
+        for (p,) in ap.execute("SELECT prompt_text FROM writing_prompts WHERE pool_type = 'full_mock'").fetchall()
+    }
+    w_prac = {
+        str(p).strip().lower()
+        for (p,) in ap.execute("SELECT prompt_text FROM writing_prompts WHERE pool_type = 'practice_bank'").fetchall()
+    }
+    if w_full & w_prac:
+        errors.append(f"Cross-pool prompt overlap in writing_prompts: {len(w_full & w_prac)} shared prompt(s)")
+
+    s_full: set[str] = set()
+    s_prac: set[str] = set()
+    for pool_t, p1_j, p2_j, p3_j in ap.execute(
+        "SELECT pool_type, part1_questions_json, part2_cue_card_json, part3_questions_json FROM speaking_topics"
+    ).fetchall():
+        p2_obj = json.loads(p2_j)
+        qs = [
+            *json.loads(p1_j),
+            p2_obj.get("prompt", ""),
+            *(p2_obj.get("rounding_off_questions") or []),
+            *json.loads(p3_j),
+        ]
+        target_set = s_prac if pool_t == "practice_bank" else s_full
+        target_set.update(str(q).strip().lower() for q in qs if str(q).strip())
+    if s_full & s_prac:
+        errors.append(f"Cross-pool question overlap in speaking_topics: {len(s_full & s_prac)} shared question(s)")
+
     return len(bundles), errors
 
 

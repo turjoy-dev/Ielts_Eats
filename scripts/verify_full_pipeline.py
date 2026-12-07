@@ -18,6 +18,7 @@ from __future__ import annotations
 import json
 import shutil
 import socket
+import sqlite3
 import subprocess
 import sys
 import tempfile
@@ -43,7 +44,7 @@ from app.application.writing_service import WritingService  # noqa: E402
 from app.infrastructure.content.listening_bank import LISTENING_BANK  # noqa: E402
 from app.infrastructure.content.reading_bank import READING_BANK  # noqa: E402
 from app.infrastructure.content.vocab_bank import VocabBank  # noqa: E402
-from app.infrastructure.db import Base, get_db  # noqa: E402
+from app.infrastructure.db import Base, ensure_indexes, get_db  # noqa: E402
 from app.infrastructure.question_bank_store import QuestionBankStore  # noqa: E402
 from app.main import app  # noqa: E402
 from app.presentation.routers.api import (  # noqa: E402
@@ -156,9 +157,22 @@ def verify_end_to_end_flows() -> list[tuple[str, str]]:
         ap_copy = tmp / "ielts_prep.db"
         qb_copy = tmp / "question_bank.db"
         vb_copy = tmp / "vocab.db"
-        shutil.copy2(DATA_DIR / "ielts_prep.db", ap_copy)
-        shutil.copy2(DATA_DIR / "question_bank.db", qb_copy)
-        shutil.copy2(DATA_DIR / "vocab.db", vb_copy)
+        for src_name, dst_path in (
+            ("ielts_prep.db", ap_copy),
+            ("question_bank.db", qb_copy),
+            ("vocab.db", vb_copy),
+        ):
+            src_conn = sqlite3.connect(str(DATA_DIR / src_name), timeout=15.0)
+            dst_conn = sqlite3.connect(str(dst_path), timeout=15.0)
+            try:
+                src_conn.execute("PRAGMA busy_timeout = 15000;")
+                dst_conn.execute("PRAGMA journal_mode = MEMORY;")
+                dst_conn.execute("PRAGMA synchronous = OFF;")
+                src_conn.backup(dst_conn)
+                dst_conn.commit()
+            finally:
+                dst_conn.close()
+                src_conn.close()
 
         engine = create_engine(
             f"sqlite:///{ap_copy.as_posix()}",
@@ -167,6 +181,7 @@ def verify_end_to_end_flows() -> list[tuple[str, str]]:
         )
         SessionMaker = sessionmaker(bind=engine, autoflush=False, autocommit=False, expire_on_commit=False)
         Base.metadata.create_all(bind=engine)
+        ensure_indexes(engine)
 
         def override_db():
             s = SessionMaker()
@@ -352,7 +367,7 @@ def verify_end_to_end_flows() -> list[tuple[str, str]]:
 
             # ---------------- FLOW C: Vocabulary Active Learning ----------------
             v_stats = client.get("/api/vocab/stats").json()
-            assert v_stats["total_items"] == 500
+            assert v_stats["total_items"] >= 500
             v_due = client.get("/api/vocab/due?limit=5").json()
             assert v_due["count"] == 5
             first_item = v_due["items"][0]
@@ -382,7 +397,12 @@ def verify_end_to_end_flows() -> list[tuple[str, str]]:
                 },
             )
             assert chk.status_code == 200
-            results.append(("Flow C — Vocabulary Active Learning", "PASS (500 items, SM-2 review, all 4 test modes, active-check)"))
+            results.append(
+                (
+                    "Flow C — Vocabulary Active Learning",
+                    f"PASS ({v_stats['total_items']} items, SM-2 review, all 4 test modes, active-check)",
+                )
+            )
 
             # ---------------- FLOW D: Factory Online Build & Local Import ----------------
             wb_build = client.post(
@@ -473,9 +493,10 @@ def main() -> int:
     print("AGENT 02 — FULL PIPELINE & LIVE WORKABILITY VERIFICATION")
     print("=" * 78)
     try:
+        flow_results = verify_end_to_end_flows()
         boot_msg = verify_cold_boot_uvicorn()
         print(f"[PASS] Cold-Boot & Live Health/CORS          | {boot_msg}")
-        for label, status in verify_end_to_end_flows():
+        for label, status in flow_results:
             print(f"[PASS] {label:<40} | {status}")
         print("=" * 78)
         print("RESULT: FULL PIPELINE VERIFICATION PASSED (0 ERRORS)")

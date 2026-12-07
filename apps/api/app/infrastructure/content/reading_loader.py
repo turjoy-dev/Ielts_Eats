@@ -1,4 +1,9 @@
-"""Sharded 2026 CD-IELTS Academic Reading Mock Loader & Strict Validator (data/mocks/reading/mock_01..50.json)."""
+"""Sharded 2026 CD-IELTS Academic Reading Loader & Strict Validator.
+
+Supports two strictly separated, zero-overlap pools:
+- Pool A (`full_mock`): `data/mocks/reading/mock_01..50.json`
+- Pool B (`practice_bank`): `data/practice/reading/practice_01..50.json` (Hard Band 8.5-9.0, 2,400-2,850 words)
+"""
 
 from __future__ import annotations
 
@@ -13,7 +18,10 @@ from app.infrastructure.content.reading_bank import READING_BANK
 
 
 READING_MOCKS_DIR = DATA_DIR / "mocks" / "reading"
+READING_PRACTICE_DIR = DATA_DIR / "practice" / "reading"
 
+VALID_POOL_TYPES = {"full_mock", "practice_bank"}
+VALID_DIFFICULTY_TIERS = {"standard", "hard_band9"}
 VALID_READING_TYPES = {"TFNG", "YNNG", "MCQ", "MATCHING_HEADINGS", "FILL_BLANK", "SHORT_ANSWER"}
 FORBIDDEN_PATTERNS = (
     re.compile(r"\bTODO\b", re.IGNORECASE),
@@ -183,14 +191,26 @@ def validate_reading_mock(
     if bad_t:
         errors.append(f"{slug or 'mock'} title: {bad_t}")
 
+    pool_type = mock_data.get("pool_type")
+    if pool_type is not None and str(pool_type).strip() not in VALID_POOL_TYPES:
+        errors.append(f"{slug or 'mock'}: invalid pool_type '{pool_type}' (expected one of {sorted(VALID_POOL_TYPES)})")
+
+    diff_tier = mock_data.get("difficulty_tier")
+    if diff_tier is not None and str(diff_tier).strip() not in VALID_DIFFICULTY_TIERS:
+        errors.append(
+            f"{slug or 'mock'}: invalid difficulty_tier '{diff_tier}' (expected one of {sorted(VALID_DIFFICULTY_TIERS)})"
+        )
+
     passages = mock_data.get("passages_json")
     if not isinstance(passages, list) or len(passages) != 3:
         errors.append(f"{slug or 'mock'}: expected exactly 3 passages, got {len(passages) if isinstance(passages, list) else 0}")
         return errors
 
-    # Enforce official 2,150-2,750 total words on all new mocks (Mock 02..50), while preserving baseline Mock 01 compatibility
+    is_hard = str(diff_tier or "").strip() == "hard_band9" or str(pool_type or "").strip() == "practice_bank"
+    # Enforce 2,400-2,850 words on Hard Band 9 Practice tests and 2,150-2,750 on standard 2026 mocks (preserving Mock 01)
     strict_wc = (slug != "academic-full-mock-01") if enforce_2026_word_range is None else enforce_2026_word_range
-    per_passage_min = 680 if strict_wc else 320
+    per_passage_min = 740 if (strict_wc and is_hard) else (680 if strict_wc else 320)
+    per_passage_max = 1050 if is_hard else 1100
 
     q_counts = [len(p.get("questions", [])) for p in passages if isinstance(p, dict)]
     if tuple(q_counts) not in {(13, 13, 14), (13, 14, 13)}:
@@ -204,14 +224,17 @@ def validate_reading_mock(
                 expected_start=cursor,
                 expected_count=cnt,
                 min_words=per_passage_min,
+                max_words=per_passage_max,
                 slug=slug or "reading-mock",
             )
         )
         cursor += cnt
 
     total_wc = mock_word_count(mock_data)
-    if strict_wc and not (2150 <= total_wc <= 2750):
-        errors.append(f"{slug}: total word count {total_wc} outside official 2026 CD-IELTS range (2150-2750)")
+    if strict_wc:
+        min_total, max_total = (2400, 2850) if is_hard else (2150, 2750)
+        if not (min_total <= total_wc <= max_total):
+            errors.append(f"{slug}: total word count {total_wc} outside required range ({min_total}-{max_total})")
 
     all_nums = [
         q.get("number")
@@ -236,23 +259,28 @@ def validate_reading_mock(
     return errors
 
 
-def _mock_sort_key(path: Path) -> tuple[int, str]:
-    m = re.search(r"mock_(\d+)\.json$", path.name)
+def _shard_sort_key(path: Path) -> tuple[int, str]:
+    m = re.search(r"(?:mock|practice)_(\d+)\.json$", path.name)
     return (int(m.group(1)) if m else 9999, path.name)
 
 
-def load_reading_mocks(
-    mocks_dir: Path | None = None,
+_mock_sort_key = _shard_sort_key
+
+
+def _load_reading_pool(
+    target_dir: Path,
     *,
+    glob_pattern: str,
+    default_pool_type: str,
+    default_difficulty_tier: str,
+    source_prefix: str,
     strict: bool = False,
 ) -> list[dict[str, Any]]:
-    """Load and validate all sharded Academic Reading mocks (`data/mocks/reading/mock_01..50.json`)."""
-    target_dir = mocks_dir or READING_MOCKS_DIR
     loaded: list[dict[str, Any]] = []
     seen_slugs: set[str] = set()
 
     if target_dir.exists():
-        for path in sorted(target_dir.glob("mock_*.json"), key=_mock_sort_key):
+        for path in sorted(target_dir.glob(glob_pattern), key=_shard_sort_key):
             try:
                 raw = json.loads(path.read_text(encoding="utf-8"))
             except Exception as exc:
@@ -273,17 +301,42 @@ def load_reading_mocks(
                 continue
             seen_slugs.add(slug)
 
+            raw_pool = str(raw.get("pool_type") or default_pool_type).strip()
+            pool_type = raw_pool if raw_pool in VALID_POOL_TYPES else default_pool_type
+            raw_diff = str(raw.get("difficulty_tier") or default_difficulty_tier).strip()
+            difficulty_tier = raw_diff if raw_diff in VALID_DIFFICULTY_TIERS else default_difficulty_tier
+
             loaded.append(
                 {
                     "slug": slug,
                     "title": str(raw["title"]).strip(),
                     "exam_track": str(raw.get("exam_track", "Academic")).strip(),
                     "duration_minutes": int(raw.get("duration_minutes", 60)),
+                    "pool_type": pool_type,
+                    "difficulty_tier": difficulty_tier,
                     "passages_json": raw["passages_json"],
-                    "_source_file": f"local://data/mocks/reading/{path.name}",
+                    "_source_file": f"{source_prefix}/{path.name}",
                 }
             )
 
+    return loaded
+
+
+def load_reading_mocks(
+    mocks_dir: Path | None = None,
+    *,
+    strict: bool = False,
+) -> list[dict[str, Any]]:
+    """Load and validate all Pool A (`full_mock`) Academic Reading mocks (`data/mocks/reading/mock_01..50.json`)."""
+    target_dir = mocks_dir or READING_MOCKS_DIR
+    loaded = _load_reading_pool(
+        target_dir,
+        glob_pattern="mock_*.json",
+        default_pool_type="full_mock",
+        default_difficulty_tier="standard",
+        source_prefix="local://data/mocks/reading",
+        strict=strict,
+    )
     if loaded:
         return loaded
 
@@ -293,8 +346,40 @@ def load_reading_mocks(
             "title": item["title"],
             "exam_track": item.get("exam_track", "Academic"),
             "duration_minutes": int(item.get("duration_minutes", 60)),
+            "pool_type": "full_mock",
+            "difficulty_tier": "standard",
             "passages_json": item["passages_json"],
             "_source_file": "local://reading_bank.py",
         }
         for item in READING_BANK
+    ]
+
+
+def load_reading_practice(
+    practice_dir: Path | None = None,
+    *,
+    strict: bool = False,
+) -> list[dict[str, Any]]:
+    """Load and validate all Pool B (`practice_bank`) Hard-Mode Reading tests (`data/practice/reading/practice_01..50.json`)."""
+    target_dir = practice_dir or READING_PRACTICE_DIR
+    return _load_reading_pool(
+        target_dir,
+        glob_pattern="practice_*.json",
+        default_pool_type="practice_bank",
+        default_difficulty_tier="hard_band9",
+        source_prefix="local://data/practice/reading",
+        strict=strict,
+    )
+
+
+def load_all_reading_tests(
+    *,
+    mocks_dir: Path | None = None,
+    practice_dir: Path | None = None,
+    strict: bool = False,
+) -> list[dict[str, Any]]:
+    """Return all validated Reading tests across Pool A (`full_mock`) and Pool B (`practice_bank`)."""
+    return [
+        *load_reading_mocks(mocks_dir=mocks_dir, strict=strict),
+        *load_reading_practice(practice_dir=practice_dir, strict=strict),
     ]

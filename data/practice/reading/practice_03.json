@@ -1,0 +1,497 @@
+{
+  "mock_number": 3,
+  "exam_standard": "2026 CD-IELTS",
+  "pool_type": "practice_bank",
+  "difficulty_tier": "hard_band9",
+  "slug": "academic-hard-practice-03",
+  "title": "Hard Practice 03 — Ptolemaic Canal Dredging, Acoustic Plant-Pollinator Tuning & Moral Hazard",
+  "exam_track": "Academic",
+  "duration_minutes": 60,
+  "passages_json": [
+    {
+      "id": "p1",
+      "title": "Passage 1: Silt Management and Lock Gates Along Ancient Nile-to-Red-Sea Canals (Q1–13)",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Long before Ferdinand de Lesseps cut the modern Suez Canal directly across the sandy isthmus in 1869, ancient Mediterranean and Near Eastern rulers repeatedly engineered an indirect maritime corridor linking the eastern Pelusiac branch of the Nile to the Gulf of Suez via the Wadi Tumilat valley. Classical Greek historians including Herodotus and Diodorus Siculus credited Pharaoh Necho II around 600 BCE with initiating the grand excavation—reportedly abandoning it mid-channel after heavy casualties—before Persian emperor Darius I inscribed granite stelae proclaiming its completion around 500 BCE. Yet it was under Hellenistic ruler Ptolemy II Philadelphus in the 270s BCE that the waterway underwent its most technically audacious upgrade, tackling two hydraulic dilemmas that had continually crippled earlier ditches: tidal saltwater intrusion from the Red Sea and relentless seasonal siltation. By integrating riverine locks with fortified harbour magazines along the Gulf terminus, Ptolemaic planners transformed an intermittent frontier ditch into a coordinated state logistics network."
+        },
+        {
+          "label": "B",
+          "text": "Geomorphological trenching across the Bitter Lakes depression conducted by Egyptian and French geoarchaeologists over the past two decades clarifies why pre-Ptolemaic engineers hesitated to punch straight into the Red Sea. Surveys by Aristotle's contemporaries had circulated an exaggerated belief that the Red Sea surface stood dangerously higher than the Nile Delta, threatening catastrophic saline flooding of fertile farmland if the final earthen barrier were breached. While modern levelling proves mean sea levels differed by less than a metre, spring tides in the narrow northern Gulf of Suez surge upwards of two metres—ample hydraulic head during the Nile's low-water dry season to drive corrosive brackish plumes kilometres inland across irrigated wheat basins. Sediment cores from the eastern Wadi Tumilat confirm episodic marine shell horizons interbedded with freshwater river clays, providing physical proof that unchecked coastal surges repeatedly compromised adjacent agricultural soils whenever terminal barriers failed."
+        },
+        {
+          "label": "C",
+          "text": "To neutralise that tidal backflow without halting merchant galleys, Ptolemaic engineers constructed an ingenious timber-and-ashlar barrage at the southern terminus near Arsinoe, described in surviving papyri and Strabo's Geography as an 'euripos' or double-gated water barrier. Rather than modern mitre-gate pound locks—which remained uninvented until Song-dynasty China and Renaissance Italy—the Ptolemaic device functioned as a massive reversible sluice-chamber fitted with vertical drop-planks counterweighted by stone pulleys. Harbour crews lowered the seaward planks during rising spring tides to seal out brine, raising them only during slack-water equilibrium windows when elevated Nile floodwaters could safely flush fresh river flow southward into the harbour basin. Hydraulic reconstructions indicate that even a brief daily discharge through the open sluice helped scour accumulated sandbars from the Arsinoe anchorage while protecting upstream drinking-water wells from salinisation."
+        },
+        {
+          "label": "D",
+          "text": "Equally relentless was the battle against suspended Nile alluvium and windblown desert dunes. Each autumn inundation carried millions of tonnes of nutrient-rich Ethiopian basalt silt into the canal prism; once current velocity slowed inside the broad flat-bottomed channel, sediment settled rapidly, reducing navigable draught to less than a metre within a single decade unless continually excavated. Administrative papyri preserved in dry Fayum rubbish mounds reveal a sophisticated corvée maintenance bureaucracy: local nomarchs assigned villages measured cubic-cubit dredging quotas calculated precisely according to annual flood height, dispatching surveyors armed with calibrated wooden rods to verify cleared channel profiles before certifying municipal tax remissions. Excavated spoil was heaped continuously along the northern embankment to form raised towpaths and windbreaks, slowing desert sand drift even as towering spoil mounds steadily widened the labour cost of hauling silt out of the trench."
+        },
+        {
+          "label": "E",
+          "text": "Historians of ancient trade remain divided, however, over whether the Ptolemaic canal ever served as a continuous year-round freight artery or functioned principally as a seasonal military and prestige corridor. Maritime archaeologist Lucy Blue observes that Ptolemaic elephant-transport barges returning from East African hunting posts along the Red Sea coast could only transit the Wadi Tumilat channel during the four-month peak Nile inundation between August and November, when river depth peaked. During the remaining eight months, spices, frankincense, and Indian pepper offloaded at southern Red Sea ports such as Berenike still crossed the Eastern Desert predominantly via camel caravans to Coptos on the Upper Nile—an overland route that avoided hazardous northerly headwinds inside the upper Gulf of Suez. Furthermore, state-maintained desert cistern stations along the Coptos highway offered predictable transit times for high-value, low-bulk aromatics whose margins easily absorbed pack-animal haulage fees."
+        },
+        {
+          "label": "F",
+          "text": "After silting closed during the late Ptolemaic civil wars, Roman emperor Trajan re-excavated a revised course beginning further upstream near modern Cairo around 112 CE to harness a steeper gravitational slope, and early Islamic governor Amr ibn al-As reopened the artery once more in 641 CE to ship Egyptian grain directly to Arabia. That the same desert depression required repeated monumental re-dredging across more than twelve centuries underscores an enduring truth of hydraulic history: conquering geography demands far less than a single burst of imperial excavation—it hinges on uninterrupted institutional upkeep against the quiet persistence of sand, tide, and silt. Whenever central fiscal oversight faltered during political transitions, siltation swiftly reclaimed the channel, illustrating how closely grand ancient infrastructure remained tethered to administrative continuity."
+        }
+      ],
+      "questions": [
+        {
+          "number": 1,
+          "type": "TFNG",
+          "prompt": "Pharaoh Necho II is recorded by ancient Greek writers as having fully opened the Wadi Tumilat waterway to Red Sea traffic.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["FALSE"],
+          "explanation": "Paragraph A states Herodotus and Diodorus reported Necho II abandoned the excavation mid-channel after heavy casualties, before Darius I completed it."
+        },
+        {
+          "number": 2,
+          "type": "TFNG",
+          "prompt": "Although classical anxiety about vast mean sea-level differences was overstated, high Gulf of Suez tides still posed a real saltwater hazard during dry months.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["TRUE"],
+          "explanation": "Paragraph B notes mean sea levels differed by less than a metre, yet two-metre spring tides could push brackish plumes inland during low-water Nile seasons."
+        },
+        {
+          "number": 3,
+          "type": "TFNG",
+          "prompt": "Ptolemy II's barrier at Arsinoe relied on hinged mitre-gate pound locks similar to those later used in Renaissance Italy.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["FALSE"],
+          "explanation": "Paragraph C explicitly contrasts the Ptolemaic vertical drop-plank sluice-chamber with mitre-gate pound locks, which remained uninvented until Song China and Renaissance Italy."
+        },
+        {
+          "number": 4,
+          "type": "TFNG",
+          "prompt": "Villages that completed their assigned canal-clearing volumes received documented local tax reductions once surveyors verified the work.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["TRUE"],
+          "explanation": "Paragraph D describes surveyors checking cleared channel profiles with calibrated rods before certifying municipal tax remissions."
+        },
+        {
+          "number": 5,
+          "type": "TFNG",
+          "prompt": "Emperor Trajan's redesigned upstream channel successfully stayed navigable without dredging for more than three consecutive centuries.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["NOT GIVEN"],
+          "explanation": "Paragraph F notes Trajan re-excavated an upstream course around 112 CE and Amr ibn al-As reopened it in 641 CE, without stating how long Trajan's channel stayed open undredged."
+        },
+        {
+          "number": 6,
+          "type": "FILL_BLANK",
+          "prompt": "Greek geographical term used in ancient sources for Ptolemy II's double-gated southern water barrier: an ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["euripos"],
+          "explanation": "Paragraph C states surviving papyri and Strabo refer to the barrier at Arsinoe as an 'euripos'."
+        },
+        {
+          "number": 7,
+          "type": "FILL_BLANK",
+          "prompt": "Counterweight lifting mechanism enabling harbour crews to raise and lower the barrier's vertical drop-planks: stone ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["pulleys"],
+          "explanation": "Paragraph C explains the sluice-chamber was fitted with vertical drop-planks counterweighted by stone pulleys."
+        },
+        {
+          "number": 8,
+          "type": "FILL_BLANK",
+          "prompt": "Volcanic highland mineral sediment deposited annually by autumn Nile floods that rapidly shallowed the canal: Ethiopian ______ silt (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["basalt"],
+          "explanation": "Paragraph D notes each autumn inundation carried millions of tonnes of nutrient-rich Ethiopian basalt silt."
+        },
+        {
+          "number": 9,
+          "type": "FILL_BLANK",
+          "prompt": "Number of months per year during which peak Nile inundation allowed elephant-carrying barges to navigate the Wadi Tumilat canal: ______ months (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": ["4", "four"],
+          "explanation": "Paragraph E cites Lucy Blue's observation that barges could only transit during the four-month peak inundation between August and November."
+        },
+        {
+          "number": 10,
+          "type": "FILL_BLANK",
+          "prompt": "Primary agricultural commodity shipped to Arabia after Amr ibn al-As reopened the waterway in 641 CE: Egyptian ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["grain"],
+          "explanation": "Paragraph F notes Amr ibn al-As reopened the artery in 641 CE to ship Egyptian grain directly to Arabia."
+        },
+        {
+          "number": 11,
+          "type": "MCQ",
+          "prompt": "How did Ptolemaic harbour operators decide when to open the seaward planks at Arsinoe?",
+          "options": [
+            "A. Exclusively during low-water summer droughts to maximise inward tidal speed",
+            "B. During slack-water equilibrium periods when high Nile discharge flushed southward",
+            "C. Whenever strong northerly Gulf winds cleared suspended silt from the sluice",
+            "D. Continuously throughout the year except when elephant barges required deeper draught"
+          ],
+          "accepted_answers": ["B", "B. During slack-water equilibrium periods when high Nile discharge flushed southward"],
+          "explanation": "Paragraph C explains crews raised the planks only during slack-water equilibrium windows when elevated Nile floodwaters flushed safely southward."
+        },
+        {
+          "number": 12,
+          "type": "MCQ",
+          "prompt": "Why did Red Sea luxury spices frequently bypass the canal via overland camel routes to Coptos?",
+          "options": [
+            "A. Ptolemaic nomarchs levied prohibitive transit tolls on Indian pepper vessels",
+            "B. Low canal water for eight months and dangerous northerly winds in the upper Gulf impeded ships",
+            "C. Roman engineers permanently closed the southern Bitter Lakes basin to civilian cargo",
+            "D. Brackish tidal plumes spoiled frankincense cargoes carried inside timber barges"
+          ],
+          "accepted_answers": ["B", "B. Low canal water for eight months and dangerous northerly winds in the upper Gulf impeded ships"],
+          "explanation": "Paragraph E notes the canal was only deep enough for four months and overland caravans from Berenike avoided hazardous northerly headwinds in the upper Gulf."
+        },
+        {
+          "number": 13,
+          "type": "MCQ",
+          "prompt": "What overarching conclusion does the writer draw in Paragraph F from twelve centuries of canal reopenings?",
+          "options": [
+            "A. Ancient hydraulic designs lacked the engineering precision needed to alter desert landscapes",
+            "B. Sustaining major waterways relies more on continuous institutional maintenance than initial construction",
+            "C. Moving the canal intake upstream near Cairo permanently solved Ethiopian silt deposition",
+            "D. Maritime canals only remained profitable when dedicated solely to military logistics"
+          ],
+          "accepted_answers": ["B", "B. Sustaining major waterways relies more on continuous institutional maintenance than initial construction"],
+          "explanation": "Paragraph F concludes conquering geography depends less on a single burst of imperial excavation than on uninterrupted institutional upkeep."
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "title": "Passage 2: Floral Nectar Sugar Responses to Airborne Pollinator Wingbeat Frequencies (Q14–26)",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Botanical textbooks have traditionally portrayed flowering plants as acoustically passive organisms, attracting insect pollinators exclusively through visual petal geometry, ultraviolet nectar guides, and volatile floral scents. While mechanoreception—such as the rapid snapping of a Venus flytrap or the folding of Mimosa pudica leaves upon direct physical contact—has been documented since Charles Darwin's era, the notion that blossoms might detect airborne acoustic waves emitted by approaching bees without physical touch sounded closer to folklore than plant physiology. Over the last decade, however, precision laser vibrometry and controlled ecological playback experiments have forced biologists to reconsider whether petals themselves double as biological ears. Because airborne sound travels instantaneously across complex coastal foliage without dissipating along wind currents like volatile perfumes, acoustic cues offer a remarkably rapid early-warning channel for stationary plants awaiting fleeting insect visitors."
+        },
+        {
+          "label": "B",
+          "text": "The pivotal empirical demonstration emerged from Tel Aviv University in 2019, when evolutionary theorist Lilach Hadany and marine-acoustics specialist Marine Veits investigated beach evening primroses, Oenothera drummondii. Exposing intact blossoms to recordings of honeybee flight buzzes—concentrated between 200 and 500 hertz—alongside silence and high-frequency synthetic tones above 1,000 hertz, the team measured nectar sucrose concentrations before and after playback. Remarkably, within just three minutes of hearing natural honeybee frequencies or matched low-frequency synthetic sine waves, primrose blossoms boosted their nectar sugar concentration by roughly twenty percent compared with silent or high-frequency control flowers. Crucially, the researchers replicated the trial across both wild coastal dunes and temperature-regulated indoor chambers, ruling out ambient breeze, radiant heat from loudspeakers, or accidental insect contact as confounding artefacts behind the sugar surge."
+        },
+        {
+          "label": "C",
+          "text": "Equally striking was how the flower detected those minute air-pressure oscillations without specialised animal eardrums. Scanning blossoms with laser Doppler vibrometers revealed that the bowl-shaped corolla of Oenothera drummondii vibrates mechanically in direct resonance with bee wingbeat frequencies, amplifying faint airborne signals at distances of up to ten centimetres before an insect even lands. When researchers delicately removed one or more petals—disrupting the parabolic dish geometry—mechanical resonance dampened sharply and the rapid nectar-sweetening surge vanished entirely, confirming that the whole floral architecture acts as a tuned acoustic receiver rather than a mere visual billboard. Finite-element structural models of the four-petalled cup further showed that slight curvature variations tune peak vibrational amplitude directly onto the fundamental wingbeat harmonics of local bees and hawkmoths while ignoring lower-frequency surf rumble."
+        },
+        {
+          "label": "D",
+          "text": "Evolutionary ecologists immediately saw an elegant energetic rationale behind this rapid acoustic plasticity. Synthesising concentrated sucrose nectar is metabolically expensive, and leaving sugary pools exposed continuously invites evaporation, microbial fermentation, and non-pollinating nectar robbers such as ants. By keeping baseline nectar relatively dilute during quiet periods and rapidly mobilising sugar reserves only when acoustic vibrations signal an imminent legitimate pollinator—filtering out irrelevant wind gusts or ultrasonic bat calls—a plant maximises cross-pollination duration while conserving carbon stores. Because sweeter rewards encourage bees to linger longer per visit and revisit conspecific blossoms nearby, even a modest three-minute sugar boost can materially elevate seed set. In harsh coastal dunes where evening primroses bloom for barely a single twilight cycle, dynamically concentrating resources toward confirmed flying vectors offers a decisive reproductive edge."
+        },
+        {
+          "label": "E",
+          "text": "Nevertheless, plant physiologists have voiced vigorous methodological scepticism regarding both the cellular pathway and the ecological generality of floral hearing. Critics point out that botanists have yet to pinpoint the exact stretch-activated ion channels or phloem-unloading enzymes capable of driving a twenty-percent sugar surge within one hundred and eighty seconds—an astonishingly brisk timeframe for vascular sugar transport. Furthermore, independent replication attempts across snapdragons and wild thyme yielded mixed or statistically fragile responses, prompting sensory ecologist Marc Holderied to caution that bowl-shaped resonance may be restricted to large, cup-like evening-pollinated flowers rather than representing a universal angiosperm sensory modality. Several biophysicists have also questioned whether subtle evaporative concentration driven by micro-scale acoustic streaming near the floral cup could partially explain observed sugar changes unless isotopic sucrose-flux tracers confirm active cellular secretion."
+        },
+        {
+          "label": "F",
+          "text": "Even if floral vibro-sensing proves phylogenetically selective, the discovery carries troubling conservation implications in an increasingly noisy Anthropocene landscape. Spectral analyses along busy European motorways show that low-frequency tyre and engine rumble overlaps heavily with the exact 150-to-500-hertz acoustic band occupied by bumblebee and honeybee wingbeats. Preliminary greenhouse exposures suggest that continuous simulated traffic noise either masks incoming pollinator buzzes or induces sensory habituation, causing flowers to stop modulating nectar sweetness altogether—a subtle acoustic disruption that could silently depress wildflower reproduction alongside urban roadways even where insect populations appear superficially intact. Conservation biologists consequently argue that roadside habitat-corridor assessments should monitor anthropogenic soundscapes alongside pesticide runoff and air quality rather than assuming plants remain oblivious to urban noise. Incorporating low-noise porous asphalt and dense vegetative acoustic berms along peri-urban meadow margins could therefore safeguard both insect foraging efficiency and the delicate vibro-acoustic dialogue connecting flowers with their pollinators."
+        }
+      ],
+      "questions": [
+        {
+          "number": 14,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the best heading for Paragraph B (Floral Acoustic Tuning):",
+          "options": [
+            "i. Rapid nectar enrichment triggered selectively by bee-range frequencies",
+            "ii. Corolla dish geometry verified as a resonant mechanical receiver",
+            "iii. Metabolic savings gained by matching reward richness to pollinator arrival",
+            "iv. Unresolved cellular transport kinetics and mixed cross-species replications",
+            "v. Urban roadway noise overlapping and disrupting pollinator sound bands"
+          ],
+          "accepted_answers": ["i", "i. Rapid nectar enrichment triggered selectively by bee-range frequencies"],
+          "explanation": "Paragraph B details Hadany and Veits's 2019 experiment showing a 20% nectar sugar surge within 3 minutes of 200–500 Hz playback."
+        },
+        {
+          "number": 15,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the best heading for Paragraph C (Floral Acoustic Tuning):",
+          "options": [
+            "i. Rapid nectar enrichment triggered selectively by bee-range frequencies",
+            "ii. Corolla dish geometry verified as a resonant mechanical receiver",
+            "iii. Metabolic savings gained by matching reward richness to pollinator arrival",
+            "iv. Unresolved cellular transport kinetics and mixed cross-species replications",
+            "v. Urban roadway noise overlapping and disrupting pollinator sound bands"
+          ],
+          "accepted_answers": ["ii", "ii. Corolla dish geometry verified as a resonant mechanical receiver"],
+          "explanation": "Paragraph C shows laser vibrometry and petal-removal controls proving the bowl-shaped corolla resonates as an acoustic dish."
+        },
+        {
+          "number": 16,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the best heading for Paragraph E (Floral Acoustic Tuning):",
+          "options": [
+            "i. Rapid nectar enrichment triggered selectively by bee-range frequencies",
+            "ii. Corolla dish geometry verified as a resonant mechanical receiver",
+            "iii. Metabolic savings gained by matching reward richness to pollinator arrival",
+            "iv. Unresolved cellular transport kinetics and mixed cross-species replications",
+            "v. Urban roadway noise overlapping and disrupting pollinator sound bands"
+          ],
+          "accepted_answers": ["iv", "iv. Unresolved cellular transport kinetics and mixed cross-species replications"],
+          "explanation": "Paragraph E outlines scepticism over how vascular transport achieves a 180-second surge and notes mixed replications in snapdragons and wild thyme."
+        },
+        {
+          "number": 17,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the best heading for Paragraph F (Floral Acoustic Tuning):",
+          "options": [
+            "i. Rapid nectar enrichment triggered selectively by bee-range frequencies",
+            "ii. Corolla dish geometry verified as a resonant mechanical receiver",
+            "iii. Metabolic savings gained by matching reward richness to pollinator arrival",
+            "iv. Unresolved cellular transport kinetics and mixed cross-species replications",
+            "v. Urban roadway noise overlapping and disrupting pollinator sound bands"
+          ],
+          "accepted_answers": ["v", "v. Urban roadway noise overlapping and disrupting pollinator sound bands"],
+          "explanation": "Paragraph F examines how low-frequency traffic rumble overlaps bee wingbeats (150–500 Hz), causing masking or sensory habituation."
+        },
+        {
+          "number": 18,
+          "type": "TFNG",
+          "prompt": "Beach evening primroses elevated their nectar sweetness equally when exposed to synthetic tones above 1,000 hertz and to honeybee buzzes.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["FALSE"],
+          "explanation": "Paragraph B states primroses boosted sugar concentration by ~20% in response to bee frequencies (200–500 Hz) compared with silent or >1,000 Hz controls."
+        },
+        {
+          "number": 19,
+          "type": "TFNG",
+          "prompt": "Trimming petals away from primrose blossoms eliminated both mechanical dish resonance and the subsequent sugar increase.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["TRUE"],
+          "explanation": "Paragraph C reports removing one or more petals dampened mechanical resonance sharply and caused the rapid nectar-sweetening surge to vanish."
+        },
+        {
+          "number": 20,
+          "type": "TFNG",
+          "prompt": "European highway authorities have recently installed acoustic barriers specifically to restore wildflower pollination along motorways.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["NOT GIVEN"],
+          "explanation": "Paragraph F describes traffic noise overlapping bee wingbeats along European motorways, but never mentions highway authorities installing barriers."
+        },
+        {
+          "number": 21,
+          "type": "FILL_BLANK",
+          "prompt": "Elapsed time needed for beach evening primroses to boost nectar sucrose by ~20% after bee-frequency playback: ______ minutes (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": ["3", "three"],
+          "explanation": "Paragraph B states primrose blossoms boosted nectar sugar concentration within just three minutes."
+        },
+        {
+          "number": 22,
+          "type": "FILL_BLANK",
+          "prompt": "Maximum distance from which the bowl-shaped corolla amplified airborne bee wingbeat signals before landing: up to ______ centimetres (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": ["10", "ten"],
+          "explanation": "Paragraph C notes the bowl-shaped corolla amplifies faint airborne signals at distances of up to ten centimetres."
+        },
+        {
+          "number": 23,
+          "type": "FILL_BLANK",
+          "prompt": "Non-pollinating insects cited as opportunists that exploit continuously exposed sugary nectar pools: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["ants"],
+          "explanation": "Paragraph D mentions leaving sugary pools exposed continuously invites evaporation, fermentation, and nectar robbers such as ants."
+        },
+        {
+          "number": 24,
+          "type": "FILL_BLANK",
+          "prompt": "Sensory adaptation under prolonged simulated traffic rumble that causes blossoms to cease adjusting nectar sweetness: sensory ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["habituation"],
+          "explanation": "Paragraph F reports continuous traffic noise either masks buzzes or induces sensory habituation."
+        },
+        {
+          "number": 25,
+          "type": "MCQ",
+          "prompt": "Why does Marc Holderied urge restraint before declaring airborne hearing a universal trait of flowering plants?",
+          "options": [
+            "A. Laser vibrometers cannot measure acoustic vibrations in woody shrubs",
+            "B. Replication trials in differently shaped flowers produced inconsistent results",
+            "C. Nectar sugar rises only when bees physically touch the flower's anthers",
+            "D. Ultrasonic bat calls trigger stronger sucrose surges than honeybee buzzes"
+          ],
+          "accepted_answers": ["B", "B. Replication trials in differently shaped flowers produced inconsistent results"],
+          "explanation": "Paragraph E cites mixed replications in snapdragons and wild thyme, leading Holderied to warn resonance may be limited to large cup-like blossoms."
+        },
+        {
+          "number": 26,
+          "type": "MCQ",
+          "prompt": "What hidden ecological risk along urban highways does Paragraph F highlight?",
+          "options": [
+            "A. Exhaust particulates chemically neutralise floral sucrose inside nectar glands",
+            "B. Low-frequency traffic rumble masks pollinator frequencies and may depress plant reproduction",
+            "C. Bumblebees abandon roadside wildflowers because tyres frighten away ants",
+            "D. High-frequency sirens shatter delicate bowl-shaped corollas during evening bloom"
+          ],
+          "accepted_answers": ["B", "B. Low-frequency traffic rumble masks pollinator frequencies and may depress plant reproduction"],
+          "explanation": "Paragraph F explains 150–500 Hz tyre/engine rumble overlaps bee wingbeats, potentially depressing wildflower reproduction even where insects remain present."
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "title": "Passage 3: Ex-Ante Moral Hazard in Sovereign Disaster Reinsurance Pools (Q27–40)",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "As anthropogenic warming intensifies cyclones, megadroughts, and coastal storm surges, small developing states face acute fiscal vulnerability: a single Category 5 hurricane can wipe out more than a century of gross domestic product in a single night, forcing finance ministries to divert health and education budgets into emergency borrowing at punitive bond spreads. To break that ruinous post-disaster debt spiral, international development banks pioneered multi-country sovereign parametric risk pools—most notably the Caribbean Catastrophe Risk Insurance Facility (CCRIF) launched in 2007 and the African Risk Capacity (ARC) founded in 2012. Unlike traditional indemnity insurance, which requires months of ground loss-adjustment inspections before releasing funds, parametric treaties disburse liquidity automatically within fourteen days whenever satellite rainfall indices or barometric wind thresholds breach pre-agreed physical triggers. By pooling uncorrelated regional weather hazards across dozens of sovereign treasuries, these collective facilities also cut reinsurance capital charges well below what isolated island states could ever negotiate independently."
+        },
+        {
+          "label": "B",
+          "text": "Yet rapid, unconditional sovereign payouts have sparked a sharp doctrinal debate among public-finance economists over 'ex-ante moral hazard'—the fear that knowing a guaranteed external cheque will arrive after a cyclone dulls domestic governments' political appetite for expensive pre-disaster risk reduction. Why should a cash-strapped coastal ministry endure electoral pushback by enforcing strict setback zoning, outlawing lucrative beachfront resorts, or financing unglamorous subterranean stormwater drains today if international parametric reinsurance absorbs the immediate budgetary shock tomorrow? Theoretical models by economists such as Howard Kunreuther suggest that poorly priced sovereign risk transfers can inadvertently subsidise coastal overbuilding, inflating total national exposure over successive election cycles. In donor-subsidised risk pools where foreign aid covers initial annual premiums, fiscal critics further worry that subsidised pricing severs the crucial market signal linking risky land-use choices to escalating hazard costs."
+        },
+        {
+          "label": "C",
+          "text": "Empirical scrutiny of actual parametric pools, however, paints a far more nuanced picture than textbook moral-hazard warnings imply. Cross-national econometric studies evaluating CCRIF member states between 2007 and 2022 found virtually zero statistical evidence that insured islands relaxed coastal building codes relative to uninsured peers. Researchers point to two structural dampers embedded inside sovereign parametric design: first, member governments rarely insure more than fifteen to twenty percent of total catastrophic reconstruction costs due to premium affordability limits, leaving ministries overwhelmingly exposed to residual fiscal pain; second, payouts arrive strictly for short-term emergency liquidity—restoring power grids and clearing ports—rather than underwriting long-term private real-estate losses. Because finance ministries still confront severe tax-revenue contractions and multi-year tourism slumps after major landfalls, strong domestic incentives to mitigate storm damage persist regardless of parametric membership."
+        },
+        {
+          "label": "D",
+          "text": "What has genuinely undermined sovereign risk pools in practice is not reckless moral hazard, but an almost opposite technical flaw known as 'basis risk'—the painful mismatch between modelled satellite triggers and lived humanitarian devastation on the ground. In 2016, severe drought withered maize harvests across Malawi, leaving millions dependent on food aid, yet ARC's satellite water-requirement software initially failed to trigger a payout because farmers had switched to shorter-cycle maize varieties not reflected inside the outdated crop model. Although ARC eventually issued an eight-million-dollar discretionary payment after political uproar, the episode illustrated how opaque algorithmic models can erode finance ministers' willingness to renew annual premiums far more severely than moral hazard ever did. Similar disputes erupted across eastern Caribbean islands when slow-moving tropical storms dumped catastrophic flood rains while falling marginally short of wind-speed triggers calibrated primarily for dry cyclones."
+        },
+        {
+          "label": "E",
+          "text": "Attempting to eliminate both moral hazard and basis risk simultaneously has propelled a new generation of 'resilience-linked' sovereign insurance contracts. Rather than charging flat risk premiums, reinsurers and multilateral donors increasingly discount annual parametric rates by up to twenty-five percent for countries that achieve independently audited resilience milestones—such as mapping floodplains with open LiDAR, enforcing hurricane-strap roof retrofits, or maintaining verified mangrove buffer zones. Simultaneously, blending high-resolution local rain-gauge networks with satellite radar shrinks basis-risk blind spots, turning risk-transfer contracts from passive financial cushions into active governance levers. Parallel contingency-planning covenants further require member governments to pre-register cash-transfer delivery channels for vulnerable rural households months before cyclone season opens, ensuring rapid liquidity translates smoothly into timely relief rather than bottlenecking inside treasury accounts."
+        },
+        {
+          "label": "F",
+          "text": "Ultimately, framing sovereign disaster reinsurance primarily as an invitation to fiscal laziness misdiagnoses the real constraint confronting climate-vulnerable nations. Developing governments rarely neglect seawalls or drought-tolerant irrigation out of cynical reliance on fourteen-day emergency payouts; they neglect them because sovereign borrowing costs and short electoral horizons starve preventive capital budgets. When thoughtfully structured with transparent local triggers and premium rebates rewarding physical adaptation, parametric risk pools do not weaken national resilience—they supply the breathing room required to build it before the next storm makes landfall. As climate volatility outpaces traditional foreign-aid pledges, pairing rapid parametric liquidity with verifiable adaptation incentives remains one of international finance's most pragmatic bridges between emergency survival and durable structural security."
+        }
+      ],
+      "questions": [
+        {
+          "number": 27,
+          "type": "YNNG",
+          "prompt": "Parametric sovereign insurance typically releases emergency funds much faster than traditional loss-inspection indemnity policies.",
+          "options": ["YES", "NO", "NOT GIVEN"],
+          "accepted_answers": ["YES"],
+          "explanation": "Paragraph A contrasts months of indemnity inspections with parametric payouts disbursed automatically within fourteen days of physical triggers."
+        },
+        {
+          "number": 28,
+          "type": "YNNG",
+          "prompt": "Econometric evidence from Caribbean islands between 2007 and 2022 confirmed widespread relaxation of coastal construction standards after joining CCRIF.",
+          "options": ["YES", "NO", "NOT GIVEN"],
+          "accepted_answers": ["NO"],
+          "explanation": "Paragraph C reports econometric studies found virtually zero statistical evidence that insured CCRIF islands relaxed coastal building codes."
+        },
+        {
+          "number": 29,
+          "type": "YNNG",
+          "prompt": "Malawi's finance ministry permanently withdrew from the African Risk Capacity immediately following the 2016 drought dispute.",
+          "options": ["YES", "NO", "NOT GIVEN"],
+          "accepted_answers": ["NOT GIVEN"],
+          "explanation": "Paragraph D mentions political uproar, an $8 million discretionary payout, and reduced willingness to renew, without stating Malawi permanently withdrew."
+        },
+        {
+          "number": 30,
+          "type": "YNNG",
+          "prompt": "In the writer's assessment, basis risk has posed a bigger real-world threat to sovereign risk pools than ex-ante moral hazard.",
+          "options": ["YES", "NO", "NOT GIVEN"],
+          "accepted_answers": ["YES"],
+          "explanation": "Paragraph D explicitly states basis risk eroded willingness to renew premiums far more severely than moral hazard ever did."
+        },
+        {
+          "number": 31,
+          "type": "YNNG",
+          "prompt": "The writer argues that climate-vulnerable nations usually delay flood defences because they expect parametric cheques to cover full reconstruction.",
+          "options": ["YES", "NO", "NOT GIVEN"],
+          "accepted_answers": ["NO"],
+          "explanation": "Paragraph F rejects that view, stating governments rarely neglect defences out of reliance on 14-day payouts, citing high borrowing costs and short electoral horizons instead."
+        },
+        {
+          "number": 32,
+          "type": "FILL_BLANK",
+          "prompt": "Standard disbursement timeframe for parametric sovereign liquidity once satellite or barometric triggers are breached: within ______ days (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": ["14", "fourteen"],
+          "explanation": "Paragraph A states parametric treaties disburse liquidity automatically within fourteen days."
+        },
+        {
+          "number": 33,
+          "type": "FILL_BLANK",
+          "prompt": "Maximum proportion of total reconstruction expenses typically insured by CCRIF member nations due to premium costs: ______ percent (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": ["20", "twenty"],
+          "explanation": "Paragraph C notes member governments rarely insure more than fifteen to twenty percent of total catastrophic reconstruction costs."
+        },
+        {
+          "number": 34,
+          "type": "FILL_BLANK",
+          "prompt": "Technical term for a discrepancy between modelled satellite index triggers and actual disaster losses on the ground: ______ risk (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["basis"],
+          "explanation": "Paragraph D defines the mismatch between modelled triggers and lived devastation as 'basis risk'."
+        },
+        {
+          "number": 35,
+          "type": "FILL_BLANK",
+          "prompt": "Discretionary emergency payout ARC eventually transferred to Malawi following the 2016 crop-model controversy: ______ million dollars (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": ["8", "eight"],
+          "explanation": "Paragraph D states ARC eventually issued an eight-million-dollar discretionary payment after political uproar."
+        },
+        {
+          "number": 36,
+          "type": "FILL_BLANK",
+          "prompt": "Maximum annual rate discount offered under resilience-linked contracts to states passing audited adaptation milestones: up to ______ percent (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": ["25", "twenty-five"],
+          "explanation": "Paragraph E explains reinsurers and donors increasingly discount annual parametric rates by up to twenty-five percent."
+        },
+        {
+          "number": 37,
+          "type": "MCQ",
+          "prompt": "Why do CCRIF member states remain strongly exposed to financial loss even after purchasing sovereign parametric cover?",
+          "options": [
+            "A. Payouts take several months to pass ground-level damage inspections",
+            "B. Policies only cover a modest share of total damage for immediate emergency liquidity",
+            "C. Reinsurers automatically cancel policies whenever coastal resorts expand",
+            "D. Sovereign pools prohibit using disbursements to restore power grids or ports"
+          ],
+          "accepted_answers": ["B", "B. Policies only cover a modest share of total damage for immediate emergency liquidity"],
+          "explanation": "Paragraph C notes governments insure only 15–20% of total reconstruction costs strictly for short-term emergency liquidity, leaving huge residual exposure."
+        },
+        {
+          "number": 38,
+          "type": "MCQ",
+          "prompt": "What caused ARC's software to miss Malawi's severe 2016 drought initially?",
+          "options": [
+            "A. Satellite rainfall sensors failed over southern Africa during peak harvest",
+            "B. Local farmers had adopted shorter-cycle maize crops absent from the outdated model",
+            "C. Malawi had missed its annual premium payment deadline before planting season",
+            "D. Wind-speed thresholds were mistakenly substituted for soil-moisture indices"
+          ],
+          "accepted_answers": ["B", "B. Local farmers had adopted shorter-cycle maize crops absent from the outdated model"],
+          "explanation": "Paragraph D explains farmers had switched to shorter-cycle maize varieties not reflected inside ARC's outdated crop model."
+        },
+        {
+          "number": 39,
+          "type": "MCQ",
+          "prompt": "How do resilience-linked parametric treaties attempt to tackle both moral hazard and basis risk together?",
+          "options": [
+            "A. By replacing satellite triggers completely with traditional manual damage adjusters",
+            "B. By rewarding audited physical adaptation with premium discounts and integrating local rain gauges",
+            "C. By forcing private coastal resorts to purchase mandatory sovereign catastrophe bonds",
+            "D. By capping emergency disbursements to countries with low borrowing spreads"
+          ],
+          "accepted_answers": ["B", "B. By rewarding audited physical adaptation with premium discounts and integrating local rain gauges"],
+          "explanation": "Paragraph E explains rate discounts up to 25% reward audited resilience milestones while local rain-gauge networks paired with satellite radar shrink basis risk."
+        },
+        {
+          "number": 40,
+          "type": "MCQ",
+          "prompt": "What is the writer's overarching stance in Paragraph F?",
+          "options": [
+            "A. Sovereign risk pools should be suspended until developing countries balance capital budgets",
+            "B. Well-designed parametric pools enable rather than undermine preventive climate resilience",
+            "C. Electoral cycles make audited adaptation milestones impossible to enforce in practice",
+            "D. Traditional indemnity policies remain superior for post-cyclone liquidity"
+          ],
+          "accepted_answers": ["B", "B. Well-designed parametric pools enable rather than undermine preventive climate resilience"],
+          "explanation": "Paragraph F concludes that thoughtfully structured parametric risk pools do not weaken resilience—they supply the breathing room required to build it."
+        }
+      ]
+    }
+  ]
+}

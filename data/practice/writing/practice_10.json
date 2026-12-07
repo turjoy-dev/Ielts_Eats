@@ -1,0 +1,53 @@
+{
+  "mock_number": 10,
+  "slug": "writing-hard-practice-10",
+  "title": "Hard Practice Writing 10: Deep-Sea Cable Latency & Digital Sovereignty",
+  "exam_track": "Academic",
+  "pool_type": "practice_bank",
+  "difficulty_tier": "hard_band9",
+  "duration_minutes": 60,
+  "task1": {
+    "slug": "t1-p10-subsea-fiber-corridor-metrics-table",
+    "task_type": "TASK_1",
+    "exam_track": "Academic",
+    "pool_type": "practice_bank",
+    "difficulty_tier": "hard_band9",
+    "category": "Table",
+    "title": "Capacity, Fault Frequency, and Ownership Across Five Subsea Fiber-Optic Corridors (2025)",
+    "prompt_text": "The table compares five strategic intercontinental submarine fiber-optic cable corridors in 2025 in terms of lit design capacity, annual cable fault incidents, median vessel repair duration, average round-trip latency, and the share of bandwidth owned by private hyperscale cloud firms rather than traditional telecommunications consortia.\n\nSummarize the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.",
+    "chart_data_json": {
+      "type": "table",
+      "caption": "Operational Resilience and Ownership of Five Subsea Fiber-Optic Corridors (2025)",
+      "columns": [
+        "Oceanic Corridor",
+        "Lit Capacity (Tbps)",
+        "Annual Faults",
+        "Median Repair (Days)",
+        "Round-Trip Latency (ms)",
+        "Hyperscaler Share (%)"
+      ],
+      "rows": [
+        ["Trans-Atlantic North", "3,420", "14", "9", "68", "74%"],
+        ["Trans-Pacific Direct", "2,890", "23", "16", "114", "69%"],
+        ["Europe–Red Sea–Asia", "1,940", "41", "27", "152", "48%"],
+        ["South Atlantic Link", "780", "11", "22", "139", "61%"],
+        ["East Africa–Indian Ocean", "610", "32", "31", "167", "39%"]
+      ]
+    },
+    "min_words": 150,
+    "recommended_minutes": 20
+  },
+  "task2": {
+    "slug": "t2-p10-subsea-cable-vulnerability-data-sovereignty",
+    "task_type": "TASK_2",
+    "exam_track": "Academic",
+    "pool_type": "practice_bank",
+    "difficulty_tier": "hard_band9",
+    "category": "Two-Part Question",
+    "title": "Strategic Vulnerability of Subsea Cables & Global Digital Sovereignty",
+    "prompt_text": "Over 95 percent of intercontinental financial transactions, cloud computing traffic, and academic data travel through thin fiber-optic cables resting on the ocean floor, most of which are increasingly financed and operated by a handful of private technology corporations.\n\nWhy are subsea communication networks becoming a critical geopolitical vulnerability, and how should governments balance international cooperation with national digital sovereignty in protecting this infrastructure?\n\nWrite at least 250 words.",
+    "chart_data_json": null,
+    "min_words": 250,
+    "recommended_minutes": 40
+  }
+}

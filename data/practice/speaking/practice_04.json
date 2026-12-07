@@ -1,0 +1,38 @@
+{
+  "mock_number": 4,
+  "slug": "speaking-hard-practice-04-endangered-crafts",
+  "title": "Endangered Crafts & Tactile Mastery",
+  "category": "Culture & Heritage",
+  "difficulty": "Band 8.5-9.0",
+  "pool_type": "practice_bank",
+  "difficulty_tier": "hard_band9",
+  "part1_questions_json": [
+    "Do you own any handmade everyday object that you treasure more than factory-made alternatives?",
+    "Were you taught any practical manual crafts by older relatives when you were growing up?",
+    "How patient are you when learning a physical skill that takes months before you see polished results?",
+    "When you visit craft fairs or artisan markets, what details usually catch your eye first?",
+    "Do you think slight imperfections make a handcrafted item more appealing or less desirable?"
+  ],
+  "part2_cue_card_json": {
+    "prompt": "Describe a traditional craftsperson or handmade artifact whose precision left a lasting impression on you.",
+    "bullets": [
+      "who the artisan was or where you encountered the artifact",
+      "what specialized techniques and raw materials were involved",
+      "what details convinced you of the creator's extraordinary skill",
+      "and explain why you believe such tactile traditions remain culturally significant today"
+    ],
+    "prep_seconds": 60,
+    "speak_seconds": 120,
+    "rounding_off_questions": [
+      "Would you ever consider apprenticing in a traditional craft yourself if you had the time?",
+      "Are younger generations in your region still taking up that particular craft?"
+    ]
+  },
+  "part3_questions_json": [
+    "Why do centuries-old master-apprentice craft lineages struggle to survive inside modern credential-focused economies?",
+    "Does turning endangered traditional crafts into luxury export goods preserve authentic heritage or distort its original purpose?",
+    "What cognitive and cultural losses occur when societies lose hands-on tactile knowledge in favor of fully automated fabrication?",
+    "Should national cultural ministries subsidize living craft masters directly rather than merely preserving artifacts behind museum glass?",
+    "How can digital documentation and global e-commerce assist regional artisans without exposing their designs to mass imitation?"
+  ]
+}

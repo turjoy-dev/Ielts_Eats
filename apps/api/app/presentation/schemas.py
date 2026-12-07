@@ -5,6 +5,7 @@ from __future__ import annotations
 from datetime import date
 import ipaddress
 import re
+from typing import Literal
 import urllib.parse
 
 from pydantic import BaseModel, Field, field_validator
@@ -282,6 +283,13 @@ class MistakeRetryRequest(BaseModel):
 
 class MistakeResolveRequest(BaseModel):
     resolved: bool | None = None
+
+
+class ScalerStartRequest(BaseModel):
+    job_type: Literal["vocab_shards", "listening_mocks", "reading_mocks", "writing_mocks"]
+    count: int = Field(default=2, ge=1, le=50)
+    provider_override: Literal["auto", "gemini", "groq", "openrouter", "ollama"] = "auto"
+
 
 
 

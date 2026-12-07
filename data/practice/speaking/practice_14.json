@@ -1,0 +1,38 @@
+{
+  "mock_number": 14,
+  "slug": "speaking-hard-practice-14-water-rights-diplomacy",
+  "title": "Water Rights, Rivers & Upstream Diplomacy",
+  "category": "Environmental Policy",
+  "difficulty": "Band 8.5-9.0",
+  "pool_type": "practice_bank",
+  "difficulty_tier": "hard_band9",
+  "part1_questions_json": [
+    "Does a major river, delta, or reservoir shape the geography or identity of the region you come from?",
+    "Have you ever experienced seasonal water restrictions or low tap pressure during a dry spell?",
+    "How mindful are people in your household about conserving water during daily chores?",
+    "Do you enjoy walking along waterfront promenades or riverbanks when visiting a new city?",
+    "Do you think urban residents generally know where their municipal drinking water actually originates?"
+  ],
+  "part2_cue_card_json": {
+    "prompt": "Describe a river, coastline, or water reservoir that plays a vital cultural or economic role in your region.",
+    "bullets": [
+      "where this body of water is located and how people interact with it daily",
+      "how its appearance or seasonal flow has changed within living memory",
+      "what environmental or developmental pressures currently threaten it",
+      "and explain why protecting shared waterways requires cooperation far beyond one town"
+    ],
+    "prep_seconds": 60,
+    "speak_seconds": 120,
+    "rounding_off_questions": [
+      "Are local citizens or youth groups actively involved in cleaning or monitoring that waterway?",
+      "Do you think its ecological health will improve over the next decade?"
+    ]
+  },
+  "part3_questions_json": [
+    "When a major river crosses several national borders, what diplomatic principles should govern upstream hydropower dams versus downstream agricultural livelihoods?",
+    "Should freshwater be treated strictly as an inalienable human right or priced through tiered market mechanisms to curb wasteful industrial consumption?",
+    "Why do invisible crises like deep groundwater aquifer depletion rarely trigger urgent political reform until wells run dry?",
+    "How can arid cities balance competing water demands from semiconductor fabs, data centers, farms, and growing residential populations?",
+    "Could collaborative watershed treaties become a model for peaceful regional diplomacy rather than a flashpoint for geopolitical conflict?"
+  ]
+}

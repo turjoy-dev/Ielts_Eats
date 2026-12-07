@@ -9,15 +9,24 @@ import {
   ChevronDown,
   Clock,
   Eraser,
+  Filter,
   Flag,
+  Flame,
   Highlighter,
+  Layers,
   RotateCcw,
   Search,
   Send,
   StickyNote,
   XCircle,
 } from "lucide-react";
-import { api, type ObjectiveSubmitResult, type ReadingTestDetail, type ReadingTestSummary } from "@/lib/api";
+import {
+  api,
+  type ObjectiveSubmitResult,
+  type ReadingPoolType,
+  type ReadingTestDetail,
+  type ReadingTestSummary,
+} from "@/lib/api";
 
 function extractCitedParagraph(explanation: string): string | null {
   const m = explanation.match(/Paragraph\s+([A-G])\b/i);
@@ -29,11 +38,12 @@ function extractWordLimitHint(prompt: string): string | null {
   return m ? m[1].trim() : null;
 }
 
-function groupRangeLabel(mockNum: number): string {
+function groupRangeLabel(mockNum: number, pool: ReadingPoolType): string {
   const bucket = Math.floor((Math.max(1, mockNum) - 1) / 10);
   const start = bucket * 10 + 1;
   const end = start + 9;
-  return `Mocks ${String(start).padStart(2, "0")}–${String(end).padStart(2, "0")}`;
+  const prefix = pool === "practice_bank" ? "Practice" : "Mocks";
+  return `${prefix} ${String(start).padStart(2, "0")}–${String(end).padStart(2, "0")}`;
 }
 
 function questionTypeLabel(qType: string): string {
@@ -74,7 +84,9 @@ function renderWithHighlights(text: string, phrases: string[]): React.ReactNode 
 }
 
 export default function ReadingCbtPage() {
-  const [tests, setTests] = useState<ReadingTestSummary[]>([]);
+  const [activePool, setActivePool] = useState<ReadingPoolType>("full_mock");
+  const [fullMockTests, setFullMockTests] = useState<ReadingTestSummary[]>([]);
+  const [practiceTests, setPracticeTests] = useState<ReadingTestSummary[]>([]);
   const [test, setTest] = useState<ReadingTestDetail | null>(null);
   const [mode, setMode] = useState<"full" | "part">("full");
   const [activePassageIdx, setActivePassageIdx] = useState(0);
@@ -99,7 +111,7 @@ export default function ReadingCbtPage() {
   const submittingRef = useRef(false);
   const scrollTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
 
-  const loadTest = (id: number, targetMode: "full" | "part" = mode) => {
+  const loadTest = (id: number, targetMode: "full" | "part" = mode, targetPassageIdx = 0) => {
     const seq = ++loadSeqRef.current;
     setSelectorOpen(false);
     setError(null);
@@ -107,6 +119,7 @@ export default function ReadingCbtPage() {
       .getReadingTest(id)
       .then((detail) => {
         if (seq !== loadSeqRef.current) return;
+        const clampedPassage = Math.max(0, Math.min(targetPassageIdx, Math.max(0, detail.passages.length - 1)));
         setTest(detail);
         setAnswers({});
         setFlagged({});
@@ -115,13 +128,47 @@ export default function ReadingCbtPage() {
         setPassageNotes({});
         setEvidenceParaKey(null);
         setResult(null);
-        setActivePassageIdx(0);
+        setActivePassageIdx(clampedPassage);
         setSecondsLeft(targetMode === "full" ? detail.duration_minutes * 60 : 20 * 60);
       })
       .catch((err) => {
         if (seq !== loadSeqRef.current) return;
         setError(err instanceof Error ? err.message : "Could not load Reading test");
       });
+  };
+
+  const refreshPools = () =>
+    Promise.all([
+      api.getReadingTests("full_mock"),
+      api.getReadingTests("practice_bank"),
+    ]).then(([mocks, practice]) => {
+      setFullMockTests(mocks);
+      setPracticeTests(practice);
+      return { mocks, practice };
+    });
+
+  const handleSwitchPool = (nextPool: ReadingPoolType) => {
+    if (nextPool === activePool) return;
+    setActivePool(nextPool);
+    setSearchQuery("");
+    setSelectorOpen(false);
+    const poolList = nextPool === "practice_bank" ? practiceTests : fullMockTests;
+    if (poolList.length > 0) {
+      loadTest(poolList[0].id, mode, mode === "part" ? activePassageIdx : 0);
+    }
+  };
+
+  const handlePassageDrillFilter = (pIdx: number | null) => {
+    setResult(null);
+    setEvidenceParaKey(null);
+    if (pIdx === null) {
+      setMode("full");
+      if (test) setSecondsLeft(test.duration_minutes * 60);
+    } else {
+      setMode("part");
+      setActivePassageIdx(pIdx);
+      setSecondsLeft(20 * 60);
+    }
   };
 
   useEffect(() => {
@@ -139,11 +186,20 @@ export default function ReadingCbtPage() {
 
   useEffect(() => {
     let initialMode: "full" | "part" = "full";
+    let requestedPoolParam: ReadingPoolType = "full_mock";
+    let requestedPassageIdx: number | null = null;
     let requestedId: number | null = null;
     let requestedMockNumber: number | null = null;
     if (typeof window !== "undefined") {
       const params = new URLSearchParams(window.location.search);
-      if (params.get("mode") === "part") {
+      if (params.get("pool") === "practice_bank") {
+        requestedPoolParam = "practice_bank";
+      }
+      const pNum = Number(params.get("passage"));
+      if (Number.isInteger(pNum) && pNum >= 1 && pNum <= 3) {
+        requestedPassageIdx = pNum - 1;
+        initialMode = "part";
+      } else if (params.get("mode") === "part") {
         initialMode = "part";
       } else if (params.get("mode") === "full") {
         initialMode = "full";
@@ -154,16 +210,25 @@ export default function ReadingCbtPage() {
       if (Number.isInteger(mnum) && mnum > 0) requestedMockNumber = mnum;
       setMode(initialMode);
     }
-    api
-      .getReadingTests()
-      .then((list) => {
-        setTests(list);
-        if (list.length > 0) {
-          const target =
-            (requestedId && list.find((t) => t.id === requestedId)) ||
-            (requestedMockNumber && list.find((t) => t.mock_number === requestedMockNumber)) ||
-            list[0];
-          loadTest(target.id, initialMode);
+    refreshPools()
+      .then(({ mocks, practice }) => {
+        const allList = [...mocks, ...practice];
+        const byId = requestedId ? allList.find((t) => t.id === requestedId) : undefined;
+        let resolvedPool: ReadingPoolType = requestedPoolParam;
+        if (byId?.pool_type) {
+          resolvedPool = byId.pool_type;
+        } else if (resolvedPool === "practice_bank" && practice.length === 0 && mocks.length > 0) {
+          resolvedPool = "full_mock";
+        }
+        setActivePool(resolvedPool);
+        const activeList = resolvedPool === "practice_bank" ? practice : mocks;
+        const target =
+          byId ||
+          (requestedMockNumber && activeList.find((t) => t.mock_number === requestedMockNumber)) ||
+          activeList[0] ||
+          allList[0];
+        if (target) {
+          loadTest(target.id, initialMode, requestedPassageIdx ?? 0);
         }
       })
       .catch((err) => setError(err instanceof Error ? err.message : "Could not load Reading tests"));
@@ -177,6 +242,11 @@ export default function ReadingCbtPage() {
     return () => clearInterval(t);
   }, [test, result, hasTimeLeft]);
 
+  const tests = useMemo(
+    () => (activePool === "practice_bank" ? practiceTests : fullMockTests),
+    [activePool, practiceTests, fullMockTests]
+  );
+
   const currentSummary = useMemo(
     () => tests.find((t) => t.id === test?.id) || null,
     [tests, test?.id]
@@ -189,20 +259,22 @@ export default function ReadingCbtPage() {
           (t) =>
             t.title.toLowerCase().includes(q) ||
             t.slug.toLowerCase().includes(q) ||
-            `mock ${String(t.mock_number ?? t.id).padStart(2, "0")}`.includes(q)
+            `${activePool === "practice_bank" ? "practice" : "mock"} ${String(t.mock_number ?? t.id).padStart(2, "0")}`.includes(q)
         )
       : tests;
     const map = new Map<string, ReadingTestSummary[]>();
     for (const item of filtered) {
-      const lbl = groupRangeLabel(item.mock_number ?? item.id);
+      const lbl = groupRangeLabel(item.mock_number ?? item.id, activePool);
       const bucket = map.get(lbl) || [];
       bucket.push(item);
       map.set(lbl, bucket);
     }
     return Array.from(map.entries());
-  }, [tests, searchQuery]);
+  }, [tests, searchQuery, activePool]);
 
   const completedCount = useMemo(() => tests.filter((t) => t.completed).length, [tests]);
+  const fullMockCompletedCount = useMemo(() => fullMockTests.filter((t) => t.completed).length, [fullMockTests]);
+  const practiceCompletedCount = useMemo(() => practiceTests.filter((t) => t.completed).length, [practiceTests]);
 
   const passage = test?.passages[activePassageIdx] || test?.passages[0] || null;
   if (!test || !passage) {
@@ -216,11 +288,11 @@ export default function ReadingCbtPage() {
               type="button"
               onClick={() => {
                 setError(null);
-                api
-                  .getReadingTests()
-                  .then((list) => {
-                    setTests(list);
-                    if (list.length > 0) loadTest(list[0].id, mode);
+                refreshPools()
+                  .then(({ mocks, practice }) => {
+                    const activeList = activePool === "practice_bank" ? practice : mocks;
+                    const first = activeList[0] || mocks[0] || practice[0];
+                    if (first) loadTest(first.id, mode);
                   })
                   .catch((err) => setError(err instanceof Error ? err.message : "Could not load Reading tests"));
               }}
@@ -313,8 +385,8 @@ export default function ReadingCbtPage() {
         mode === "part" ? activePassageIdx : null
       );
       setResult(res);
-      // Immediately refresh selector badges (Best Band + completion checkmark)
-      api.getReadingTests().then(setTests).catch(() => {});
+      // Immediately refresh both dual-pool selector badges (Best Band + completion checkmark)
+      refreshPools().catch(() => {});
     } catch (err) {
       setError(err instanceof Error ? err.message : "Failed to submit Reading test");
     } finally {
@@ -337,19 +409,117 @@ export default function ReadingCbtPage() {
     Object.values(paraHighlights).filter(Boolean).length +
     Object.values(phraseHighlights).reduce((acc, arr) => acc + arr.length, 0);
 
+  const isHardMode =
+    test.difficulty_tier === "hard_band9" ||
+    currentSummary?.difficulty_tier === "hard_band9" ||
+    activePool === "practice_bank";
+
   return (
     <div className="space-y-4">
-      {/* Top Bar with Searchable 50-Mock Selector + Mode Switch */}
+      {/* Top-Level Dual-Pool Switcher (Zero-Overlap Pool A vs Pool B) + Passage 1-3 Drill Pills */}
+      <div className="rounded-2xl bg-white border border-slate-200 px-5 py-3.5 shadow-xs flex flex-wrap items-center justify-between gap-3">
+        <div
+          role="tablist"
+          aria-label="Reading Test Pool Switcher"
+          className="inline-flex flex-wrap items-center gap-1.5 rounded-xl bg-slate-100 p-1"
+        >
+          <button
+            type="button"
+            role="tab"
+            aria-selected={activePool === "full_mock"}
+            onClick={() => handleSwitchPool("full_mock")}
+            className={`inline-flex items-center gap-2 rounded-lg px-3.5 py-2 text-xs font-semibold transition-all cursor-pointer ${
+              activePool === "full_mock"
+                ? "bg-white text-indigo-700 shadow-xs ring-1 ring-slate-200/80"
+                : "text-slate-600 hover:text-slate-900"
+            }`}
+          >
+            <Layers className="h-3.5 w-3.5" />
+            <span>Full Mock Pool (01–50)</span>
+            <span className="rounded-full bg-indigo-50 px-2 py-0.5 text-[10px] font-bold text-indigo-700 tabular-nums">
+              {fullMockTests.length} Verified
+            </span>
+            {fullMockCompletedCount > 0 && (
+              <span className="inline-flex items-center gap-0.5 text-[10px] font-bold text-emerald-700 tabular-nums">
+                <CheckCircle2 className="h-3 w-3" /> {fullMockCompletedCount}
+              </span>
+            )}
+          </button>
+
+          <button
+            type="button"
+            role="tab"
+            aria-selected={activePool === "practice_bank"}
+            onClick={() => handleSwitchPool("practice_bank")}
+            className={`inline-flex items-center gap-2 rounded-lg px-3.5 py-2 text-xs font-semibold transition-all cursor-pointer ${
+              activePool === "practice_bank"
+                ? "bg-white text-rose-700 shadow-xs ring-1 ring-rose-200"
+                : "text-slate-600 hover:text-slate-900"
+            }`}
+          >
+            <Flame className="h-3.5 w-3.5 text-rose-600" />
+            <span>Hard Practice Bank (01–50)</span>
+            <span className="rounded-full bg-rose-100 px-2 py-0.5 text-[10px] font-bold text-rose-800">
+              Hard Band 9
+            </span>
+            <span className="rounded-full bg-slate-100 px-2 py-0.5 text-[10px] font-bold text-slate-700 tabular-nums">
+              {practiceTests.length} Verified
+            </span>
+            {practiceCompletedCount > 0 && (
+              <span className="inline-flex items-center gap-0.5 text-[10px] font-bold text-emerald-700 tabular-nums">
+                <CheckCircle2 className="h-3 w-3" /> {practiceCompletedCount}
+              </span>
+            )}
+          </button>
+        </div>
+
+        {/* Passage 1–3 Drill Filter Pills */}
+        <div className="flex flex-wrap items-center gap-1.5" aria-label="Passage 1 to 3 Drill Filter">
+          <span className="inline-flex items-center gap-1 text-[11px] font-semibold text-slate-500 mr-1">
+            <Filter className="h-3 w-3" /> Drill:
+          </span>
+          <button
+            type="button"
+            onClick={() => handlePassageDrillFilter(null)}
+            className={`rounded-lg px-2.5 py-1.5 text-xs font-semibold transition-colors cursor-pointer ${
+              mode === "full"
+                ? "bg-slate-900 text-white"
+                : "bg-slate-100 text-slate-700 hover:bg-slate-200"
+            }`}
+          >
+            All Passages
+          </button>
+          {[0, 1, 2].map((pIdx) => {
+            const active = mode === "part" && activePassageIdx === pIdx;
+            return (
+              <button
+                key={pIdx}
+                type="button"
+                onClick={() => handlePassageDrillFilter(pIdx)}
+                className={`rounded-lg px-2.5 py-1.5 text-xs font-semibold transition-colors cursor-pointer ${
+                  active
+                    ? "bg-indigo-600 text-white shadow-xs"
+                    : "bg-slate-100 text-slate-700 hover:bg-slate-200"
+                }`}
+              >
+                Passage {pIdx + 1}
+              </button>
+            );
+          })}
+        </div>
+      </div>
+
+      {/* Top Bar with Searchable Dual-Pool Selector + Mode Switch */}
       <div className="rounded-2xl bg-white border border-slate-200 px-5 py-4 space-y-3 shadow-xs">
         <div className="flex flex-wrap items-center justify-between gap-3">
           <div className="flex flex-wrap items-center gap-2.5">
-            {/* Searchable & Grouped 50-Mock Test Selector */}
+            {/* Searchable & Grouped Dual-Pool Test Selector */}
             <div ref={selectorRef} className="relative">
               <button
                 type="button"
-                aria-label="Select Reading Mock Test"
+                aria-label="Select Reading Test"
                 onClick={() => setSelectorOpen((o) => !o)}
-                className="inline-flex items-center justify-between gap-3 min-w-[280px] max-w-[440px] rounded-xl border border-slate-300 bg-white px-3.5 py-2 text-left text-sm font-semibold text-slate-900 hover:bg-slate-50 cursor-pointer"
+                className="inline-flex items-center justify-between gap-3 min-w-[280px] max-w-[490px] rounded-xl border border-slate-300 bg-white px-3.5 py-2 text-left text-sm font-semibold text-slate-900 hover:bg-slate-50 cursor-pointer"
               >
                 <span className="flex items-center gap-2 truncate">
                   {currentSummary?.completed && (
@@ -358,6 +528,11 @@ export default function ReadingCbtPage() {
                   <span className="truncate">{test.title}</span>
                 </span>
                 <span className="flex items-center gap-1.5 shrink-0">
+                  {isHardMode && (
+                    <span className="inline-flex items-center gap-0.5 rounded-full bg-rose-100 px-2 py-0.5 text-[10px] font-bold text-rose-800">
+                      <Flame className="h-3 w-3" /> Hard Band 9
+                    </span>
+                  )}
                   {currentSummary?.best_band != null && (
                     <span className="rounded-full bg-emerald-100 px-2 py-0.5 text-[11px] font-bold text-emerald-800 tabular-nums">
                       Best {currentSummary.best_band.toFixed(1)}
@@ -368,10 +543,14 @@ export default function ReadingCbtPage() {
               </button>
 
               {selectorOpen && (
-                <div className="absolute left-0 z-30 mt-2 w-[380px] sm:w-[450px] rounded-2xl border border-slate-200 bg-white shadow-xl overflow-hidden">
+                <div className="absolute left-0 z-30 mt-2 w-[380px] sm:w-[465px] rounded-2xl border border-slate-200 bg-white shadow-xl overflow-hidden">
                   <div className="p-3 border-b border-slate-100 space-y-2 bg-slate-50/70">
                     <div className="flex items-center justify-between text-[11px] font-semibold text-slate-600">
-                      <span>2026 Academic Reading Library ({tests.length} Validated Mocks)</span>
+                      <span>
+                        {activePool === "practice_bank"
+                          ? `Hard Practice Bank (${tests.length} Verified Band 8.5–9.0 Tests)`
+                          : `Full Mock Pool (${tests.length} Verified 2026 Academic Mocks)`}
+                      </span>
                       <span className="text-emerald-700">{completedCount} Completed</span>
                     </div>
                     <div className="relative">
@@ -380,7 +559,11 @@ export default function ReadingCbtPage() {
                         type="text"
                         value={searchQuery}
                         onChange={(e) => setSearchQuery(e.target.value)}
-                        placeholder="Search by mock number or academic topic..."
+                        placeholder={
+                          activePool === "practice_bank"
+                            ? "Search hard practice number or topic..."
+                            : "Search by mock number or academic topic..."
+                        }
                         className="w-full rounded-lg border border-slate-300 bg-white pl-8 pr-3 py-1.5 text-xs text-slate-900 focus:outline-none focus:ring-2 focus:ring-indigo-500"
                       />
                     </div>
@@ -389,7 +572,7 @@ export default function ReadingCbtPage() {
                   <div className="max-h-80 overflow-y-auto p-2 space-y-3">
                     {groupedTests.length === 0 ? (
                       <div className="py-6 text-center text-xs text-slate-500">
-                        No matching validated mocks found.
+                        No matching verified tests found in this pool.
                       </div>
                     ) : (
                       groupedTests.map(([groupLabel, groupItems]) => (
@@ -399,11 +582,12 @@ export default function ReadingCbtPage() {
                           </div>
                           {groupItems.map((item) => {
                             const active = item.id === test.id;
+                            const itemHard = item.difficulty_tier === "hard_band9";
                             return (
                               <button
                                 key={item.id}
                                 type="button"
-                                onClick={() => loadTest(item.id, mode)}
+                                onClick={() => loadTest(item.id, mode, mode === "part" ? activePassageIdx : 0)}
                                 className={`w-full flex items-center justify-between gap-2 rounded-xl px-3 py-2 text-left text-xs transition-colors cursor-pointer ${
                                   active
                                     ? "bg-indigo-50 border border-indigo-200 text-indigo-950 font-semibold"
@@ -424,7 +608,12 @@ export default function ReadingCbtPage() {
                                     </div>
                                   </div>
                                 </div>
-                                <div className="shrink-0">
+                                <div className="shrink-0 flex items-center gap-1">
+                                  {itemHard && (
+                                    <span className="rounded-full bg-rose-100 px-1.5 py-0.5 text-[10px] font-bold text-rose-800">
+                                      Hard Band 9
+                                    </span>
+                                  )}
                                   {item.best_band != null ? (
                                     <span className="inline-flex items-center gap-1 rounded-full bg-emerald-100 px-2 py-0.5 text-[11px] font-bold text-emerald-800 tabular-nums">
                                       <Award className="h-3 w-3" /> {item.best_band.toFixed(1)}

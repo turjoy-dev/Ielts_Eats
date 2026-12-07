@@ -18,8 +18,11 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-sys.path.insert(0, str(ROOT / "apps" / "api"))
+for _p in (str(ROOT / "apps" / "api"), str(ROOT / "scripts")):
+    if _p not in sys.path:
+        sys.path.insert(0, _p)
 
+from _mock_gen_common import check_reading_paraphrase_authenticity  # noqa: E402
 from app.domain.grading import grade_objective_question  # noqa: E402
 from app.domain.scoring import (  # noqa: E402
     academic_reading_raw_to_band,
@@ -27,6 +30,7 @@ from app.domain.scoring import (  # noqa: E402
 )
 from app.infrastructure.content.reading_loader import (  # noqa: E402
     READING_MOCKS_DIR,
+    READING_PRACTICE_DIR,
     mock_word_count,
     validate_reading_mock,
 )
@@ -34,6 +38,7 @@ from app.infrastructure.content.writing_loader import (  # noqa: E402
     VALID_TASK1_VISUAL_TYPES,
     VALID_TASK2_CATEGORIES,
     WRITING_MOCKS_DIR,
+    WRITING_PRACTICE_DIR,
     load_all_writing_prompts,
     validate_task1_visual,
     validate_writing_mock,
@@ -47,47 +52,93 @@ VALID_READING_TYPES = {"TFNG", "YNNG", "MCQ", "FILL_BLANK", "MATCHING_HEADINGS",
 
 def audit_reading() -> tuple[dict, list[str]]:
     errors: list[str] = []
-    shard_files = sorted(
+    mock_files = sorted(
         READING_MOCKS_DIR.glob("mock_*.json"),
         key=lambda p: int(re.search(r"mock_(\d+)\.json$", p.name).group(1))
         if re.search(r"mock_(\d+)\.json$", p.name)
         else 9999,
     )
-    if not shard_files:
-        return {"tests": 0, "passages": 0, "questions": 0}, [f"No mock_XX.json files found in {READING_MOCKS_DIR}"]
+    practice_files = (
+        sorted(
+            READING_PRACTICE_DIR.glob("practice_*.json"),
+            key=lambda p: int(re.search(r"practice_(\d+)\.json$", p.name).group(1))
+            if re.search(r"practice_(\d+)\.json$", p.name)
+            else 9999,
+        )
+        if READING_PRACTICE_DIR.exists()
+        else []
+    )
+    if not mock_files:
+        return {"full_mock_tests": 0, "practice_bank_tests": 0, "passages": 0, "questions": 0}, [
+            f"No mock_XX.json files found in {READING_MOCKS_DIR}"
+        ]
 
     total_passages = 0
     total_questions = 0
     total_words = 0
-    seen_slugs: set[str] = set()
-    seen_prompts: set[str] = set()
+    seen_slugs: dict[str, str] = {}
+    seen_prompts: dict[str, str] = {}
+    seen_paragraphs: dict[str, str] = {}
+    cross_pool_overlaps = 0
 
-    for path in shard_files:
+    all_pool_files: list[tuple[str, Path]] = [
+        *[("full_mock", p) for p in mock_files],
+        *[("practice_bank", p) for p in practice_files],
+    ]
+
+    for expected_pool, path in all_pool_files:
+        label = f"{expected_pool}/{path.name}"
         try:
             test = json.loads(path.read_text(encoding="utf-8"))
         except Exception as exc:
-            errors.append(f"{path.name}: malformed JSON ({exc})")
+            errors.append(f"{label}: malformed JSON ({exc})")
             continue
 
         slug = str(test.get("slug", path.stem)).strip()
         if slug in seen_slugs:
-            errors.append(f"{path.name}: duplicate slug '{slug}'")
-        seen_slugs.add(slug)
+            errors.append(f"{label}: duplicate slug '{slug}' (already in {seen_slugs[slug]})")
+        seen_slugs[slug] = label
+
+        if expected_pool == "practice_bank":
+            if test.get("pool_type") != "practice_bank":
+                errors.append(f"{label}: expected pool_type='practice_bank', got {test.get('pool_type')!r}")
+            if test.get("difficulty_tier") != "hard_band9":
+                errors.append(f"{label}: expected difficulty_tier='hard_band9', got {test.get('difficulty_tier')!r}")
 
         errs = validate_reading_mock(test)
-        errors.extend(f"{path.name}: {e}" for e in errs)
+        errors.extend(f"{label}: {e}" for e in errs)
 
         passages = test.get("passages_json", [])
         total_passages += len(passages)
         total_words += mock_word_count(test)
 
         for p in passages:
+            # Enforce strict TFNG/YNNG paraphrase authenticity (no 8+ word verbatim stem copying) across both pools
+            errors.extend(check_reading_paraphrase_authenticity(p, ctx=f"{label} {p.get('id')}"))
+
+            for par in p.get("paragraphs", []):
+                norm_para = str(par.get("text", "")).strip().lower()
+                if len(norm_para) >= 60:
+                    if norm_para in seen_paragraphs:
+                        other_lbl = seen_paragraphs[norm_para]
+                        if not other_lbl.startswith(f"{expected_pool}/"):
+                            cross_pool_overlaps += 1
+                        errors.append(f"{label} {p.get('id')} {par.get('label')}: duplicate paragraph also in {other_lbl}")
+                    else:
+                        seen_paragraphs[norm_para] = label
+
             for q in p.get("questions", []):
                 total_questions += 1
                 norm_p = str(q.get("prompt", "")).strip().lower()
                 if norm_p in seen_prompts:
-                    errors.append(f"{path.name} Q{q.get('number')}: duplicate prompt across mocks ('{q.get('prompt')}')")
-                seen_prompts.add(norm_p)
+                    other_lbl = seen_prompts[norm_p]
+                    if not other_lbl.startswith(f"{expected_pool}/"):
+                        cross_pool_overlaps += 1
+                    errors.append(
+                        f"{label} Q{q.get('number')}: duplicate prompt across pools/tests ('{q.get('prompt')}', already in {other_lbl})"
+                    )
+                else:
+                    seen_prompts[norm_p] = label
 
     # Official 40-question Academic Reading raw-to-Band conversion table verification
     expected_bands = [
@@ -128,10 +179,12 @@ def audit_reading() -> tuple[dict, list[str]]:
             errors.append(f"Reading grading check failed: '{user_ans}' vs {acc} ({qtype}) -> expected {exp}, got {got}")
 
     stats = {
-        "tests": len(shard_files),
+        "full_mock_tests": len(mock_files),
+        "practice_bank_tests": len(practice_files),
         "passages": total_passages,
         "questions": total_questions,
         "unique_prompts": len(seen_prompts),
+        "cross_pool_overlaps": cross_pool_overlaps,
         "total_words": total_words,
     }
     return stats, errors
@@ -145,32 +198,87 @@ def audit_writing() -> tuple[dict, list[str]]:
         if re.search(r"mock_(\d+)\.json$", p.name)
         else 9999,
     )
+    practice_files = (
+        sorted(
+            WRITING_PRACTICE_DIR.glob("practice_*.json"),
+            key=lambda p: int(re.search(r"practice_(\d+)\.json$", p.name).group(1))
+            if re.search(r"practice_(\d+)\.json$", p.name)
+            else 9999,
+        )
+        if WRITING_PRACTICE_DIR.exists()
+        else []
+    )
     if len(shard_files) < 15:
         errors.append(f"Expected >= 15 paired Academic Writing mock shards in {WRITING_MOCKS_DIR}, found {len(shard_files)}")
 
-    seen_mock_slugs: set[str] = set()
+    seen_mock_slugs: dict[str, str] = {}
+    seen_pool_titles: dict[str, str] = {}
+    seen_pool_prompts: dict[str, str] = {}
+    cross_pool_overlaps = 0
     visual_counts: dict[str, int] = {}
+    practice_visual_counts: dict[str, int] = {}
     shard_t2_categories: dict[str, int] = {}
+    practice_t2_categories: dict[str, int] = {}
 
-    for path in shard_files:
+    all_pool_files: list[tuple[str, Path]] = [
+        *[("full_mock", p) for p in shard_files],
+        *[("practice_bank", p) for p in practice_files],
+    ]
+
+    for expected_pool, path in all_pool_files:
+        label = f"{expected_pool}/{path.name}"
         try:
             mock = json.loads(path.read_text(encoding="utf-8"))
         except Exception as exc:
-            errors.append(f"{path.name}: malformed JSON ({exc})")
+            errors.append(f"{label}: malformed JSON ({exc})")
             continue
         mslug = str(mock.get("slug", path.stem)).strip()
         if mslug in seen_mock_slugs:
-            errors.append(f"{path.name}: duplicate mock slug '{mslug}'")
-        seen_mock_slugs.add(mslug)
+            errors.append(f"{label}: duplicate writing set slug '{mslug}' (already in {seen_mock_slugs[mslug]})")
+        seen_mock_slugs[mslug] = label
+
+        if expected_pool == "practice_bank":
+            if mock.get("pool_type") != "practice_bank":
+                errors.append(f"{label}: expected pool_type='practice_bank', got {mock.get('pool_type')!r}")
+            if mock.get("difficulty_tier") != "hard_band9":
+                errors.append(f"{label}: expected difficulty_tier='hard_band9', got {mock.get('difficulty_tier')!r}")
 
         errs = validate_writing_mock(mock)
-        errors.extend(f"{path.name}: {e}" for e in errs)
+        errors.extend(f"{label}: {e}" for e in errs)
         vtype = str(((mock.get("task1") or {}).get("chart_data_json") or {}).get("type", "")).strip().lower()
-        if vtype:
-            visual_counts[vtype] = visual_counts.get(vtype, 0) + 1
         cat = str((mock.get("task2") or {}).get("category", "")).strip()
-        if cat:
-            shard_t2_categories[cat] = shard_t2_categories.get(cat, 0) + 1
+        if expected_pool == "practice_bank":
+            if vtype:
+                practice_visual_counts[vtype] = practice_visual_counts.get(vtype, 0) + 1
+            if cat:
+                practice_t2_categories[cat] = practice_t2_categories.get(cat, 0) + 1
+        else:
+            if vtype:
+                visual_counts[vtype] = visual_counts.get(vtype, 0) + 1
+            if cat:
+                shard_t2_categories[cat] = shard_t2_categories.get(cat, 0) + 1
+
+        # Cross-pool title & prompt zero-overlap enforcement
+        for key in ("task1", "task2"):
+            part = mock.get(key) or {}
+            t_norm = str(part.get("title", "")).strip().lower()
+            p_norm = str(part.get("prompt_text", "")).strip().lower()
+            if t_norm:
+                if t_norm in seen_pool_titles:
+                    other = seen_pool_titles[t_norm]
+                    if not other.startswith(f"{expected_pool}/"):
+                        cross_pool_overlaps += 1
+                    errors.append(f"{label}.{key}: duplicate title also in {other}")
+                else:
+                    seen_pool_titles[t_norm] = label
+            if p_norm:
+                if p_norm in seen_pool_prompts:
+                    other = seen_pool_prompts[p_norm]
+                    if not other.startswith(f"{expected_pool}/"):
+                        cross_pool_overlaps += 1
+                    errors.append(f"{label}.{key}: duplicate prompt_text also in {other}")
+                else:
+                    seen_pool_prompts[p_norm] = label
 
     missing_visuals = VALID_TASK1_VISUAL_TYPES - set(visual_counts.keys())
     if missing_visuals:
@@ -178,6 +286,14 @@ def audit_writing() -> tuple[dict, list[str]]:
     missing_cats = VALID_TASK2_CATEGORIES - set(shard_t2_categories.keys())
     if missing_cats:
         errors.append(f"Paired Academic Writing mocks missing Task 2 categories: {sorted(missing_cats)}")
+
+    if practice_files:
+        missing_p_visuals = VALID_TASK1_VISUAL_TYPES - set(practice_visual_counts.keys())
+        if missing_p_visuals:
+            errors.append(f"Hard Practice Writing Bank missing visual types: {sorted(missing_p_visuals)}")
+        missing_p_cats = VALID_TASK2_CATEGORIES - set(practice_t2_categories.keys())
+        if missing_p_cats:
+            errors.append(f"Hard Practice Writing Bank missing Task 2 categories: {sorted(missing_p_cats)}")
 
     # Verify official 2026 CD-IELTS 1/3 + 2/3 weighted Writing Band formula
     weight_checks = [
@@ -260,8 +376,11 @@ def audit_writing() -> tuple[dict, list[str]]:
         errors.append(f"Expected 5 Task 2 essay categories, found {len(task2_categories)}: {sorted(task2_categories)}")
 
     stats = {
-        "paired_mocks": len(shard_files),
+        "full_mock_sets": len(shard_files),
+        "practice_bank_sets": len(practice_files),
+        "cross_pool_overlaps": cross_pool_overlaps,
         "visual_types": visual_counts,
+        "practice_visual_types": practice_visual_counts,
         "total_prompts": len(all_prompts),
         "task_1_total": task1_count,
         "task_1_academic": task1_academic,

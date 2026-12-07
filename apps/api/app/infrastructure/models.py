@@ -27,12 +27,15 @@ class WritingPrompt(Base):
     __tablename__ = "writing_prompts"
     __table_args__ = (
         Index("ix_writing_prompts_task_type_id", "task_type", "id"),
+        Index("ix_writing_prompts_pool_id", "pool_type", "id"),
     )
 
     id: Mapped[int] = mapped_column(Integer, primary_key=True, autoincrement=True)
     slug: Mapped[str] = mapped_column(String(100), unique=True, index=True)
     task_type: Mapped[str] = mapped_column(String(16))  # TASK_1 or TASK_2
     exam_track: Mapped[str] = mapped_column(String(24), default="Academic")
+    pool_type: Mapped[str] = mapped_column(String(24), default="full_mock", index=True)
+    difficulty_tier: Mapped[str] = mapped_column(String(24), default="standard")
     category: Mapped[str] = mapped_column(String(64))
     title: Mapped[str] = mapped_column(String(200))
     prompt_text: Mapped[str] = mapped_column(Text)
@@ -70,12 +73,17 @@ class WritingSubmission(Base):
 
 class SpeakingTopic(Base):
     __tablename__ = "speaking_topics"
+    __table_args__ = (
+        Index("ix_speaking_topics_pool_id", "pool_type", "id"),
+    )
 
     id: Mapped[int] = mapped_column(Integer, primary_key=True, autoincrement=True)
     slug: Mapped[str] = mapped_column(String(100), unique=True, index=True)
     title: Mapped[str] = mapped_column(String(200))
     category: Mapped[str] = mapped_column(String(64))
     difficulty: Mapped[str] = mapped_column(String(32), default="Band 6.5-8.0")
+    pool_type: Mapped[str] = mapped_column(String(24), default="full_mock", index=True)
+    difficulty_tier: Mapped[str] = mapped_column(String(24), default="standard")
     part1_questions_json: Mapped[list] = mapped_column(JSON, default=list)
     part2_cue_card_json: Mapped[dict] = mapped_column(JSON, default=dict)
     part3_questions_json: Mapped[list] = mapped_column(JSON, default=list)
@@ -135,12 +143,17 @@ class SpeakingTurn(Base):
 
 class ReadingTest(Base):
     __tablename__ = "reading_tests"
+    __table_args__ = (
+        Index("ix_reading_tests_pool_id", "pool_type", "id"),
+    )
 
     id: Mapped[int] = mapped_column(Integer, primary_key=True, autoincrement=True)
     slug: Mapped[str] = mapped_column(String(100), unique=True, index=True)
     title: Mapped[str] = mapped_column(String(200))
     exam_track: Mapped[str] = mapped_column(String(24), default="Academic")
     duration_minutes: Mapped[int] = mapped_column(Integer, default=60)
+    pool_type: Mapped[str] = mapped_column(String(24), default="full_mock", index=True)
+    difficulty_tier: Mapped[str] = mapped_column(String(24), default="standard")
     passages_json: Mapped[list] = mapped_column(JSON, default=list)
 
 
@@ -166,11 +179,16 @@ class ReadingAttempt(Base):
 
 class ListeningTest(Base):
     __tablename__ = "listening_tests"
+    __table_args__ = (
+        Index("ix_listening_tests_pool_id", "pool_type", "id"),
+    )
 
     id: Mapped[int] = mapped_column(Integer, primary_key=True, autoincrement=True)
     slug: Mapped[str] = mapped_column(String(100), unique=True, index=True)
     title: Mapped[str] = mapped_column(String(200))
     duration_minutes: Mapped[int] = mapped_column(Integer, default=30)
+    pool_type: Mapped[str] = mapped_column(String(24), default="full_mock", index=True)
+    difficulty_tier: Mapped[str] = mapped_column(String(24), default="standard")
     sections_json: Mapped[list] = mapped_column(JSON, default=list)
 
 

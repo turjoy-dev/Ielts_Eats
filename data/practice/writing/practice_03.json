@@ -1,0 +1,60 @@
+{
+  "mock_number": 3,
+  "slug": "writing-hard-practice-03",
+  "title": "Hard Practice Writing 03: Sovereign Wealth Allocations & Intergenerational Equity",
+  "exam_track": "Academic",
+  "pool_type": "practice_bank",
+  "difficulty_tier": "hard_band9",
+  "duration_minutes": 60,
+  "task1": {
+    "slug": "t1-p03-sovereign-wealth-asset-allocation",
+    "task_type": "TASK_1",
+    "exam_track": "Academic",
+    "pool_type": "practice_bank",
+    "difficulty_tier": "hard_band9",
+    "category": "Pie Chart",
+    "title": "Asset-Class Distribution of the Nordmark Sovereign Wealth Fund (2008 vs 2026)",
+    "prompt_text": "The two pie charts compare the portfolio allocation across five major asset classes held by the Nordmark National Sovereign Wealth Fund in 2008 (total value: USD 210 billion) and in 2026 (total value: USD 680 billion).\n\nSummarize the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.",
+    "chart_data_json": {
+      "type": "pie_chart",
+      "caption": "Nordmark Sovereign Wealth Fund Asset Allocation (%, 2008 vs 2026)",
+      "charts": [
+        {
+          "title": "2008 (USD 210B Total)",
+          "slices": [
+            { "label": "Sovereign Government Bonds", "value": 44 },
+            { "label": "Global Public Equities", "value": 31 },
+            { "label": "Extractive & Energy Stocks", "value": 14 },
+            { "label": "Commercial Real Estate", "value": 8 },
+            { "label": "Clean Infrastructure & Venture", "value": 3 }
+          ]
+        },
+        {
+          "title": "2026 (USD 680B Total)",
+          "slices": [
+            { "label": "Sovereign Government Bonds", "value": 21 },
+            { "label": "Global Public Equities", "value": 46 },
+            { "label": "Extractive & Energy Stocks", "value": 4 },
+            { "label": "Commercial Real Estate", "value": 11 },
+            { "label": "Clean Infrastructure & Venture", "value": 18 }
+          ]
+        }
+      ]
+    },
+    "min_words": 150,
+    "recommended_minutes": 20
+  },
+  "task2": {
+    "slug": "t2-p03-sovereign-fund-extractive-divestment",
+    "task_type": "TASK_2",
+    "exam_track": "Academic",
+    "pool_type": "practice_bank",
+    "difficulty_tier": "hard_band9",
+    "category": "Advantages & Disadvantages",
+    "title": "Mandating Sovereign Wealth Funds to Divest Completely from Extractive Industries",
+    "prompt_text": "Several resource-rich nations are debating legislation that would legally compel their public pension and sovereign wealth funds to divest entirely from fossil-fuel extraction and heavy mining corporations, redirecting capital toward low-carbon infrastructure instead.\n\nDo the advantages of legally mandated ethical divestment by public wealth funds outweigh the disadvantages?\n\nWrite at least 250 words.",
+    "chart_data_json": null,
+    "min_words": 250,
+    "recommended_minutes": 40
+  }
+}

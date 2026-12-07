@@ -1,0 +1,34 @@
+{
+  "mock_number": 38,
+  "slug": "mental-wellbeing-digital-detox",
+  "title": "Mental Wellbeing & Digital Detox",
+  "category": "Health & Psychology",
+  "difficulty": "Band 6.5 - 8.5",
+  "part1_questions_json": [
+    "How do you usually notice when you need to step away from screens and take a break?",
+    "Do you keep your smartphone inside your bedroom while sleeping?",
+    "What simple daily habit helps you stay calm during busy exam or work weeks?",
+    "Do you find spending time in quiet natural surroundings restorative?"
+  ],
+  "part2_cue_card_json": {
+    "prompt": "Describe a day or weekend when you deliberately disconnected from phones and social media.",
+    "bullets": [
+      "When it happened and why you decided to disconnect",
+      "What offline activities filled your time instead",
+      "Whether you felt anxious or relieved without constant updates",
+      "Explain what lasting habit you kept after that break"
+    ],
+    "rounding_off_questions": [
+      "Did friends or family find it difficult to reach you during that break?",
+      "Would you like to schedule regular screen-free days every month?"
+    ],
+    "prep_seconds": 60,
+    "speak_seconds": 120
+  },
+  "part3_questions_json": [
+    "Why are stress and anxiety rates rising among university students despite greater awareness of mental health?",
+    "How do social media platforms design infinite-scroll feeds to capture user attention, and should regulators intervene?",
+    "What practical workplace policies genuinely improve employee psychological wellbeing rather than offering token perks?",
+    "How do cultural attitudes toward seeking professional counseling differ across generations?"
+  ]
+}

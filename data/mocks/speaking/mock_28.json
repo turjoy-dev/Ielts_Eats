@@ -1,0 +1,35 @@
+{
+  "mock_number": 28,
+  "slug": "weather-seasons-and-climate",
+  "title": "Seasons, Monsoons & Climate",
+  "category": "Environment",
+  "difficulty": "Band 6.0 - 8.0",
+  "part1_questions_json": [
+    "Which season of the year do you enjoy most in your country?",
+    "How does heavy rain or extreme heat affect daily life where you live?",
+    "Do you check weather forecasts regularly before leaving home?",
+    "Do you enjoy rainy afternoons indoors, or do you prefer bright sunny days?",
+    "Does seasonal weather change the kinds of food you eat?"
+  ],
+  "part2_cue_card_json": {
+    "prompt": "Describe an occasion when extreme weather changed your plans unexpectedly.",
+    "bullets": [
+      "When it happened and what the weather was like",
+      "What you had originally planned to do",
+      "How you and others adapted on the spot",
+      "Explain why that day stayed in your memory"
+    ],
+    "prep_seconds": 60,
+    "speak_seconds": 120,
+    "rounding_off_questions": [
+      "Were you eventually able to reschedule the plans that were disrupted?",
+      "Have extreme weather events like that become more frequent in your region?"
+    ]
+  },
+  "part3_questions_json": [
+    "How are changing monsoon and heatwave patterns affecting agriculture in South Asia?",
+    "Should outdoor construction and school schedules adapt legally during extreme heatwaves?",
+    "How accurately can modern meteorology prepare communities for severe storms?",
+    "How can coastal cities design affordable flood defenses without displacing low-income neighborhoods?"
+  ]
+}

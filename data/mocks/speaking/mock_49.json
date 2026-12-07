@@ -1,0 +1,34 @@
+{
+  "mock_number": 49,
+  "slug": "future-higher-education-credentials",
+  "title": "Micro-Credentials & The Future of Universities",
+  "category": "Education & Career",
+  "difficulty": "Band 7.0 - 8.5",
+  "part1_questions_json": [
+    "What qualities do you think make a university campus an inspiring place to study?",
+    "Have you ever earned a short certificate or completed an online workshop?",
+    "Do you prefer written exams, project portfolios, or oral assessments?",
+    "What academic or career advice would you give to a student finishing high school this year?"
+  ],
+  "part2_cue_card_json": {
+    "prompt": "Describe a workshop, practical course, or university module that taught you something genuinely useful.",
+    "bullets": [
+      "What the course or module covered and when you took it",
+      "How the instructor structured hands-on assignments",
+      "What specific capability you gained by the end",
+      "Explain why practical feedback mattered more than memorizing theory alone"
+    ],
+    "rounding_off_questions": [
+      "Have you applied what you learned in a real project or job?",
+      "Would you take an advanced follow-up course from the same instructor?"
+    ],
+    "prep_seconds": 60,
+    "speak_seconds": 120
+  },
+  "part3_questions_json": [
+    "How are skills-based hiring and industry micro-credentials challenging the monopoly of four-year degrees?",
+    "What irreplaceable intellectual and social value does a residential university experience still offer?",
+    "How should universities redesign student essays and assessments in an era of ubiquitous AI writing tools?",
+    "Should public funding prioritize vocational technical colleges equally alongside research universities?"
+  ]
+}

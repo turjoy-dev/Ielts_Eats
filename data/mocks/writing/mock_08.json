@@ -1,0 +1,82 @@
+{
+  "mock_number": 8,
+  "slug": "writing-academic-mock-08",
+  "title": "Academic Writing Mock 08: Urban Water Use & Cashless Societies",
+  "exam_track": "Academic",
+  "duration_minutes": 60,
+  "task1": {
+    "slug": "t1-household-water-consumption",
+    "task_type": "TASK_1",
+    "exam_track": "Academic",
+    "category": "Bar Chart",
+    "title": "Average Daily Household Water Usage Across Four Cities",
+    "prompt_text": "The bar chart compares average daily domestic water usage per person (in liters) across five household categories in four cities. Summarize the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.",
+    "chart_data_json": {
+      "type": "bar_chart",
+      "caption": "Daily Per-Capita Domestic Water Usage by Category (Liters)",
+      "unit": "L/day",
+      "categories": [
+        "Showers & Baths",
+        "Toilets",
+        "Laundry",
+        "Kitchen",
+        "Outdoor & Garden"
+      ],
+      "series": [
+        {
+          "name": "Melbourne",
+          "values": [
+            48,
+            26,
+            30,
+            18,
+            34
+          ]
+        },
+        {
+          "name": "Singapore",
+          "values": [
+            42,
+            24,
+            28,
+            22,
+            6
+          ]
+        },
+        {
+          "name": "Copenhagen",
+          "values": [
+            35,
+            20,
+            22,
+            16,
+            8
+          ]
+        },
+        {
+          "name": "Phoenix",
+          "values": [
+            55,
+            30,
+            35,
+            20,
+            110
+          ]
+        }
+      ]
+    },
+    "min_words": 150,
+    "recommended_minutes": 20
+  },
+  "task2": {
+    "slug": "t2-cashless-societies",
+    "task_type": "TASK_2",
+    "exam_track": "Academic",
+    "category": "Advantages & Disadvantages",
+    "title": "Transitioning to Completely Cashless Economies",
+    "prompt_text": "Many countries are rapidly replacing physical banknotes and coins with digital payments and mobile banking. Do the advantages of a cashless society outweigh the disadvantages?\n\nWrite at least 250 words.",
+    "chart_data_json": null,
+    "min_words": 250,
+    "recommended_minutes": 40
+  }
+}

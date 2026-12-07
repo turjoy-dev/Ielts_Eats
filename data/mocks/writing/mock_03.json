@@ -1,0 +1,84 @@
+{
+  "mock_number": 3,
+  "slug": "writing-academic-mock-03",
+  "title": "Academic Writing Mock 03: Household Energy Mix & Remote Work",
+  "exam_track": "Academic",
+  "duration_minutes": 60,
+  "task1": {
+    "slug": "t1-household-energy-mix-pies",
+    "task_type": "TASK_1",
+    "exam_track": "Academic",
+    "category": "Pie Charts",
+    "title": "Residential Energy Sources in Nordhaven (2005 vs. 2025)",
+    "prompt_text": "The two pie charts compare the proportions of energy derived from five different sources for residential consumption in Nordhaven in 2005 and 2025. Summarize the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.",
+    "chart_data_json": {
+      "type": "pie_chart",
+      "caption": "Nordhaven Residential Energy Consumption by Source (%)",
+      "charts": [
+        {
+          "title": "2005 Energy Mix",
+          "slices": [
+            {
+              "label": "Natural Gas",
+              "value": 44
+            },
+            {
+              "label": "Coal Electricity",
+              "value": 28
+            },
+            {
+              "label": "Heating Oil",
+              "value": 14
+            },
+            {
+              "label": "Hydro & Wind",
+              "value": 10
+            },
+            {
+              "label": "Rooftop Solar",
+              "value": 4
+            }
+          ]
+        },
+        {
+          "title": "2025 Energy Mix",
+          "slices": [
+            {
+              "label": "Natural Gas",
+              "value": 24
+            },
+            {
+              "label": "Coal Electricity",
+              "value": 6
+            },
+            {
+              "label": "Heating Oil",
+              "value": 4
+            },
+            {
+              "label": "Hydro & Wind",
+              "value": 42
+            },
+            {
+              "label": "Rooftop Solar",
+              "value": 24
+            }
+          ]
+        }
+      ]
+    },
+    "min_words": 150,
+    "recommended_minutes": 20
+  },
+  "task2": {
+    "slug": "t2-remote-work-cities",
+    "task_type": "TASK_2",
+    "exam_track": "Academic",
+    "category": "Advantages & Disadvantages",
+    "title": "Permanent Remote Work for Knowledge Workers",
+    "prompt_text": "An increasing number of multinational companies now allow employees to work remotely on a permanent basis. Do the advantages of this trend outweigh the disadvantages?\n\nWrite at least 250 words.",
+    "chart_data_json": null,
+    "min_words": 250,
+    "recommended_minutes": 40
+  }
+}

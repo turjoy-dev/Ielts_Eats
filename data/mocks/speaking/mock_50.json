@@ -1,0 +1,34 @@
+{
+  "mock_number": 50,
+  "slug": "urban-rewilding-biodiversity-recovery",
+  "title": "Urban Rewilding & Biodiversity Recovery",
+  "category": "Nature & Cities",
+  "difficulty": "Band 7.0 - 9.0",
+  "part1_questions_json": [
+    "Do you enjoy listening to birdsong or growing potted plants on a balcony or windowsill?",
+    "Are there any riverbanks, lakes, or wooded trails near where you live?",
+    "Have you ever planted a tree or tended a small vegetable garden?",
+    "Do you notice different birds or insects visiting your neighborhood in different seasons?"
+  ],
+  "part2_cue_card_json": {
+    "prompt": "Describe a restored natural area, urban wetland, or wild park you have visited or would like to visit.",
+    "bullets": [
+      "Where this natural area is located",
+      "What plants, birds, or wildlife thrive there",
+      "How human restoration or protection helped it recover",
+      "Explain why bringing nature back into cities benefits both people and ecosystems"
+    ],
+    "rounding_off_questions": [
+      "Do families and schoolchildren visit that area frequently?",
+      "Would you volunteer to help plant native trees or flowers in a local park?"
+    ],
+    "prep_seconds": 60,
+    "speak_seconds": 120
+  },
+  "part3_questions_json": [
+    "Why are many city councils replacing manicured grass lawns with native wildflower meadows and wetlands?",
+    "How can wildlife corridors across highways and railways help endangered species survive habitat fragmentation?",
+    "Should urban developers be legally required to achieve a net increase in local biodiversity on every construction project?",
+    "How might reconnecting city residents with local ecosystems strengthen public support for global climate treaties?"
+  ]
+}

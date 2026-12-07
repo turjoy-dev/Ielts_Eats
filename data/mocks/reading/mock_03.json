@@ -1,0 +1,486 @@
+{
+  "mock_number": 3,
+  "exam_standard": "2026 CD-IELTS",
+  "slug": "academic-full-mock-03",
+  "title": "Reading Mock 03 — Vernacular Windcatchers, Kelp Forest Cascades & Congestion Pricing",
+  "exam_track": "Academic",
+  "duration_minutes": 60,
+  "passages_json": [
+    {
+      "id": "p1",
+      "title": "Passage 1: Vernacular Windcatchers — Passive Desert Cooling Across Persian and Gulf Cities (Q1–13)",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Rising above the mud-brick skyline of Yazd in central Iran, slender rectangular chimneys known locally as badgirs—literally 'windcatchers'—have cooled desert residences for over two thousand years without a single watt of electricity. In summer months when daytime air temperatures routinely surpass forty-five degrees Celsius, interior courtyards ventilated by well-proportioned windcatchers remain twelve to fifteen degrees cooler than outside streets. Far from representing archaic folklore, these towers embody a sophisticated mastery of fluid dynamics, thermal mass, and evaporative physics adapted precisely to hyper-arid climates. Comparable vernacular ventilation shafts also flourished in historic Cairo, Hyderabad in Sindh, and coastal Dubai, demonstrating how master builders across arid trade belts converged independently on passive aerodynamic cooling. At Yazd's Dowlat Abad Garden, a thirty-three-meter octagonal badgir still cools an ornate central pavilion effortlessly every July afternoon."
+        },
+        {
+          "label": "B",
+          "text": "A traditional windcatcher operates via two complementary aerodynamic principles depending on wind conditions. When prevailing breezes blow, vents positioned near the top of the tower capture faster, cleaner, and slightly cooler air several meters above dusty street level and channel it downward into subterranean living rooms. On completely still nights, the same tower reverses direction and functions as a solar chimney: thick sun-baked adobe walls gradually release stored daytime heat into the vertical shaft, warming interior air so it rises and escapes upward while drawing cooler night air through shaded courtyard openings. Because desert nights plummet twenty degrees below afternoon highs, this nocturnal flushing pre-cools interior masonry floors thoroughly before sunrise returns. Residents could even close internal wooden shutters during blinding spring dust storms to seal living halls cleanly from airborne grit."
+        },
+        {
+          "label": "C",
+          "text": "The geometry of a windcatcher varies markedly according to local meteorology. In regions dominated by a reliable single-direction wind—such as coastal settlements along the Persian Gulf—architects built unidirectional towers facing squarely into sea breezes to block scorching desert gusts from the opposite quarter. By contrast, inland cities like Yazd experience shifting seasonal winds and therefore favor four-sided or octagonal towers divided internally by vertical mud-brick partitions. These internal baffles prevent incoming air from blowing straight out the leeward side, forcing airflow downward into inhabited vaults. Protruding wooden scaffolding poles were frequently left permanently embedded in exterior clay plaster so masons could easily re-plaster wind-scoured corners after winter rains. Taller towers generally delivered noticeably brisker indoor ventilation because wind velocity increases steadily with height above crowded courtyard walls."
+        },
+        {
+          "label": "D",
+          "text": "Maximum cooling occurred when builders coupled windcatchers with qanats, ancient gravity-fed underground aqueducts transporting snowmelt from distant mountain foothills. Downward airflow from the tower shaft passed directly over the flowing subterranean stream before rising through a decorative floor grate into the main reception hall. Because dry desert air absorbs water vapor avidly, this evaporative exchange dropped indoor air temperatures dramatically while raising indoor humidity to comfortable levels—essentially functioning as an architectural predecessor to modern swamp coolers. Wealthier merchant residences even incorporated vaulted subterranean cisterns beneath the windcatcher tower so households enjoyed chilled drinking water and quiet summer siesta chambers throughout peak July heatwaves. Careful alignment of floor vents ensured cool moist air lingered near seated occupants instead of escaping straight through high clerestory windows."
+        },
+        {
+          "label": "E",
+          "text": "During the rapid oil-financed urbanization of the mid-twentieth century, mechanical air-conditioning units swept across Middle Eastern cities, displacing vernacular passive architecture almost overnight. Sealed glass curtain-wall towers became symbols of modernity, yet they locked municipalities into soaring summer electricity demand: in several Gulf states, residential and commercial space cooling now consumes more than sixty percent of peak summer electrical generation. Many historic windcatchers were capped with concrete slabs to block dust and pigeons, severing their traditional airflow pathways. At the same time, widening paved boulevards for automobile traffic eliminated narrow shaded alleyways that had once worked hand in hand with courtyard towers to moderate neighborhood microclimates."
+        },
+        {
+          "label": "F",
+          "text": "Escalating energy costs and net-zero carbon mandates have recently sparked an engineering revival of windcatcher principles. At Masdar City in Abu Dhabi, contemporary architects erected a forty-five-meter steel-and-fabric wind tower equipped with automated louvers and fine mist nozzles that cool a public plaza below by up to ten degrees Celsius. Likewise, British school designers have adapted compact rooftop windcatchers fitted with heat-recovery dampers to ventilate classrooms passively throughout mild seasons, proving ancient desert ingenuity remains directly transferable to twenty-first-century low-carbon buildings. Computational fluid dynamics software now allows engineers to calibrate intake angles before pouring a single slab, marrying millenary vernacular wisdom with precision digital simulation."
+        }
+      ],
+      "questions": [
+        {
+          "number": 1,
+          "type": "TFNG",
+          "prompt": "Interior courtyards cooled by windcatchers in Yazd can stay twelve to fifteen degrees cooler than outside summer streets.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["TRUE"],
+          "explanation": "Paragraph A states interior courtyards ventilated by windcatchers remain twelve to fifteen degrees cooler than outside streets."
+        },
+        {
+          "number": 2,
+          "type": "TFNG",
+          "prompt": "On windless nights, a windcatcher shuts down completely until morning breezes return.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["FALSE"],
+          "explanation": "Paragraph B explains that on still nights the tower reverses direction and acts as a solar chimney exhausting warm air."
+        },
+        {
+          "number": 3,
+          "type": "TFNG",
+          "prompt": "Inland cities experiencing shifting seasonal winds prefer four-sided or octagonal windcatchers over unidirectional designs.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["TRUE"],
+          "explanation": "Paragraph C notes inland cities like Yazd experience shifting seasonal winds and favor four-sided or octagonal towers."
+        },
+        {
+          "number": 4,
+          "type": "TFNG",
+          "prompt": "Qanat tunnels in ancient Iran were powered by wind-driven wooden water pumps.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["FALSE"],
+          "explanation": "Paragraph D describes qanats as gravity-fed underground aqueducts transporting mountain snowmelt."
+        },
+        {
+          "number": 5,
+          "type": "TFNG",
+          "prompt": "British schools using modern rooftop windcatchers have banned mechanical heating during winter months.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["NOT GIVEN"],
+          "explanation": "Paragraph F notes British schools use rooftop windcatchers during mild seasons, without mentioning any ban on winter heating."
+        },
+        {
+          "number": 6,
+          "type": "FILL_BLANK",
+          "prompt": "The Persian term for a traditional mud-brick windcatcher chimney is ______. (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["badgirs", "badgir"],
+          "explanation": "Paragraph A identifies them as rectangular chimneys known locally as badgirs."
+        },
+        {
+          "number": 7,
+          "type": "FILL_BLANK",
+          "prompt": "Internal mud-brick ______ inside multi-sided towers prevent incoming wind from escaping straight out the far side. (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["baffles", "partitions"],
+          "explanation": "Paragraph C states these internal baffles (or partitions) force airflow downward into inhabited vaults."
+        },
+        {
+          "number": 8,
+          "type": "FILL_BLANK",
+          "prompt": "Ancient underground aqueducts paired with windcatchers for evaporative cooling are known as ______. (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["qanats"],
+          "explanation": "Paragraph D describes coupling windcatchers with qanats, gravity-fed underground aqueducts."
+        },
+        {
+          "number": 9,
+          "type": "FILL_BLANK",
+          "prompt": "In several Gulf states, space cooling now accounts for over ______ percent of peak summer electrical demand. (WRITE A NUMBER OR WORD)",
+          "options": [],
+          "accepted_answers": ["60", "sixty"],
+          "explanation": "Paragraph E states space cooling consumes more than sixty percent of peak summer electrical generation."
+        },
+        {
+          "number": 10,
+          "type": "FILL_BLANK",
+          "prompt": "The modern steel-and-fabric wind tower at Masdar City stands ______ meters tall. (WRITE A NUMBER OR WORD)",
+          "options": [],
+          "accepted_answers": ["45", "forty-five", "forty five"],
+          "explanation": "Paragraph F describes a forty-five-meter steel-and-fabric wind tower at Masdar City."
+        },
+        {
+          "number": 11,
+          "type": "MCQ",
+          "prompt": "Why were many historic windcatchers sealed off with concrete slabs during the mid-twentieth century (Paragraph E)?",
+          "options": [
+            "A. To strengthen rooftops against earthquakes",
+            "B. To keep out dust and pigeons after mechanical air-conditioning became widespread",
+            "C. Because municipal laws banned mud-brick chimneys",
+            "D. To convert the shafts into solar water tanks"
+          ],
+          "accepted_answers": ["B", "B. To keep out dust and pigeons after mechanical air-conditioning became widespread"],
+          "explanation": "Paragraph E states many historic windcatchers were capped with concrete slabs to block dust and pigeons."
+        },
+        {
+          "number": 12,
+          "type": "MCQ",
+          "prompt": "What additional mechanism enhances cooling inside Masdar City's contemporary wind tower (Paragraph F)?",
+          "options": [
+            "A. Subterranean snowmelt streams",
+            "B. Automated louvers combined with fine mist nozzles",
+            "C. Thick adobe thermal bricks",
+            "D. Underground geothermal coils"
+          ],
+          "accepted_answers": ["B", "B. Automated louvers combined with fine mist nozzles"],
+          "explanation": "Paragraph F notes the Masdar City tower uses automated louvers and fine mist nozzles."
+        },
+        {
+          "number": 13,
+          "type": "MCQ",
+          "prompt": "Which statement best captures the role of thermal mass on calm desert nights (Paragraph B)?",
+          "options": [
+            "A. Sun-baked adobe walls emit stored heat into the shaft, creating upward exhaust suction.",
+            "B. Mud bricks freeze overnight and chill incoming air.",
+            "C. Glass windows trap cool air inside subterranean rooms.",
+            "D. Floor grates close automatically when wind speed falls."
+          ],
+          "accepted_answers": ["A", "A. Sun-baked adobe walls emit stored heat into the shaft, creating upward exhaust suction."],
+          "explanation": "Paragraph B explains thick sun-baked adobe walls release daytime heat into the shaft, driving upward exhaust flow."
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "title": "Passage 2: Kelp Forest Collapse and Sea Otter Trophic Cascades Along the Pacific Rim (Q14–26)",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Anchoring along cold, nutrient-rich rocky reefs from Alaska to Baja California, giant kelp (Macrocystis pyrifera) forms towering underwater cathedrals capable of growing up to sixty centimeters in a single day. Far from being inert seaweed, dense kelp canopies dampen destructive coastal storm waves, shelter juvenile rockfish and abalone, and sequester dissolved carbon at rates rivaling terrestrial rainforests. Yet across stretches of northern California between 2014 and 2020, more than ninety percent of canopy-forming bull kelp vanished, leaving behind stark pale reefs stripped bare of vegetation. Commercial red abalone harvests collapsed almost simultaneously, forcing state wildlife managers to close a prized recreational fishery that coastal towns had depended upon for generations. Satellite canopy surveys confirmed that entire marine food webs dependent on floating kelp detritus unraveled within half a decade."
+        },
+        {
+          "label": "B",
+          "text": "Marine ecologists describe this abrupt transformation as a classic trophic cascade—a chain reaction triggered when top predators disappear from an ecosystem. For millennia, sea otters acted as the keystone guardian of Pacific kelp forests. Because otters lack insulating blubber, they must maintain an extraordinarily rapid metabolism, consuming roughly twenty-five percent of their own body weight daily in benthic invertebrates—above all purple sea urchins. By keeping urchin numbers in check, otters indirectly protected kelp holdfasts from overgrazing. Pioneering Alaskan island comparisons in the 1970s proved that neighboring islands identical in rock geology and water chemistry supported lush kelp forests wherever otters persisted, yet turned barren wherever otters were absent. Those landmark Aleutian findings reshaped modern conservation biology by demonstrating that losing a single predator can reorganize an entire coastal landscape."
+        },
+        {
+          "label": "C",
+          "text": "During the eighteenth and nineteenth centuries, commercial maritime fur traders hunted Pacific sea otters nearly to extinction, leaving only scattered remnant colonies. Where otters disappeared, sunflower sea stars temporarily served as secondary urchin predators along the northern California coast. That last ecological buffer shattered in 2013 when sea star wasting syndrome—a catastrophic marine epidemic exacerbated by unusually warm water—wiped out over ninety-five percent of sunflower sea stars within three years. Simultaneously, a persistent North Pacific marine heatwave starved kelp fronds of cold, nitrogen-rich upwelling currents. Without either primary mammalian predators or twenty-armed sea stars patrolling the rocky bottom, grazing pressure escalated unchecked across hundreds of kilometers of coastline."
+        },
+        {
+          "label": "D",
+          "text": "Freed from predation while kelp weakened under heat stress, purple sea urchin populations exploded sixty-fold across northern reefs, creating sprawling deserts called urchin barrens. Paradoxically, once urchins devour every blade of kelp, they do not starve to death; instead, they enter a low-metabolism dormant state sometimes nicknamed 'zombie urchins,' surviving for decades on microscopic algae films while remaining ready to nip off any new kelp spore the instant it settles. Consequently, even after ocean temperatures cool back to normal, urchin barrens lock the reef in an alternative stable state that resists natural recovery. Worse still, hollow starved urchins carry almost no edible roe, leaving neither wild otters nor commercial divers any immediate incentive to harvest them."
+        },
+        {
+          "label": "E",
+          "text": "Restoring collapsed kelp forests has forced conservationists to experiment with creative, labor-intensive interventions. In Monterey Bay and Mendocino County, teams of commercial urchin divers have manually culled millions of starved urchins along priority coves, while marine aquaculture labs test 'urchin ranching'—collecting hollow wild urchins and fattening them in onshore tanks on sustainably farmed kelp scraps for sushi markets. Although manual culling successfully sparked localized kelp regrowth across several hectares, scaling hand removal across hundreds of kilometers of jagged coastline remains prohibitively expensive. Researchers are simultaneously banking heat-tolerant kelp gametophytes inside chilled seed vaults so cleared reefs can be re-seeded swiftly after extreme marine heatwaves. Volunteers also deploy biodegradable gravel bags coated with microscopic spores along sheltered rocky ledges to accelerate natural canopy recruitment."
+        },
+        {
+          "label": "F",
+          "text": "Long-term resilience therefore hinges on rebuilding multi-layered ecological defenses rather than relying solely on human divers. Captive breeding programs in Washington have successfully reared juvenile sunflower sea stars for experimental reef releases, and federal wildlife biologists are actively assessing the gradual reintroduction of sea otters into historic northern California estuaries. While commercial crab and shellfish fishers voice understandable concerns about otter predation on lucrative harvests, economic modeling indicates that revived kelp forests boost finfish catches, coastal tourism, and shoreline flood protection far exceeding localized shellfish losses. Restoring predatory redundancy—ensuring multiple species keep grazers balanced—offers coastal ecosystems their strongest insurance against an increasingly warm Pacific. Collaborative marine monitoring between university ecologists, indigenous coastal nations, and local divers now tracks canopy recovery season by season."
+        }
+      ],
+      "questions": [
+        {
+          "number": 14,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the most suitable heading for Paragraph B of 'Kelp Forest Collapse'.",
+          "options": [
+            "i. Why starved urchins prevent spontaneous reef recovery",
+            "ii. The metabolic role of sea otters in safeguarding kelp",
+            "iii. Dual biological shocks that eliminated secondary predators",
+            "iv. Balancing predator reintroduction with commercial fishing concerns"
+          ],
+          "accepted_answers": ["ii", "ii. The metabolic role of sea otters in safeguarding kelp"],
+          "explanation": "Paragraph B explains how sea otters' rapid metabolism leads them to eat purple sea urchins and protect kelp."
+        },
+        {
+          "number": 15,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the most suitable heading for Paragraph C of 'Kelp Forest Collapse'.",
+          "options": [
+            "i. Why starved urchins prevent spontaneous reef recovery",
+            "ii. The metabolic role of sea otters in safeguarding kelp",
+            "iii. Dual biological shocks that eliminated secondary predators",
+            "iv. Balancing predator reintroduction with commercial fishing concerns"
+          ],
+          "accepted_answers": ["iii", "iii. Dual biological shocks that eliminated secondary predators"],
+          "explanation": "Paragraph C details sea star wasting syndrome and the marine heatwave hitting after historic otter hunting."
+        },
+        {
+          "number": 16,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the most suitable heading for Paragraph D of 'Kelp Forest Collapse'.",
+          "options": [
+            "i. Why starved urchins prevent spontaneous reef recovery",
+            "ii. The metabolic role of sea otters in safeguarding kelp",
+            "iii. Dual biological shocks that eliminated secondary predators",
+            "iv. Balancing predator reintroduction with commercial fishing concerns"
+          ],
+          "accepted_answers": ["i", "i. Why starved urchins prevent spontaneous reef recovery"],
+          "explanation": "Paragraph D describes dormant 'zombie urchins' locking reefs into urchin barrens that resist natural recovery."
+        },
+        {
+          "number": 17,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the most suitable heading for Paragraph F of 'Kelp Forest Collapse'.",
+          "options": [
+            "i. Why starved urchins prevent spontaneous reef recovery",
+            "ii. The metabolic role of sea otters in safeguarding kelp",
+            "iii. Dual biological shocks that eliminated secondary predators",
+            "iv. Balancing predator reintroduction with commercial fishing concerns"
+          ],
+          "accepted_answers": ["iv", "iv. Balancing predator reintroduction with commercial fishing concerns"],
+          "explanation": "Paragraph F addresses captive sea stars, otter reintroduction, and weighing shellfish fishers' worries against broader benefits."
+        },
+        {
+          "number": 18,
+          "type": "FILL_BLANK",
+          "prompt": "Giant kelp can grow by as much as ______ centimeters in a single day along nutrient-rich reefs. (WRITE A NUMBER OR WORD)",
+          "options": [],
+          "accepted_answers": ["60", "sixty"],
+          "explanation": "Paragraph A states giant kelp is capable of growing up to sixty centimeters in a single day."
+        },
+        {
+          "number": 19,
+          "type": "FILL_BLANK",
+          "prompt": "Because they lack insulating ______, sea otters must eat roughly a quarter of their body weight every day. (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["blubber"],
+          "explanation": "Paragraph B notes sea otters lack insulating blubber and therefore maintain a rapid metabolism."
+        },
+        {
+          "number": 20,
+          "type": "FILL_BLANK",
+          "prompt": "Before the 2013 wasting epidemic, ______ sea stars acted as a secondary predator controlling urchins in northern California. (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["sunflower"],
+          "explanation": "Paragraph C identifies sunflower sea stars as secondary urchin predators."
+        },
+        {
+          "number": 21,
+          "type": "FILL_BLANK",
+          "prompt": "Stripped rocky reefs dominated by dormant purple urchins are termed urchin ______. (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["barrens"],
+          "explanation": "Paragraph D refers to these sprawling underwater deserts as urchin barrens."
+        },
+        {
+          "number": 22,
+          "type": "FILL_BLANK",
+          "prompt": "Commercial aquaculture programs test urchin ______ to fatten wild urchins onshore for sushi markets. (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["ranching"],
+          "explanation": "Paragraph E describes marine labs testing 'urchin ranching'."
+        },
+        {
+          "number": 23,
+          "type": "TFNG",
+          "prompt": "More than ninety percent of northern California's bull kelp canopy disappeared between 2014 and 2020.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["TRUE"],
+          "explanation": "Paragraph A explicitly states more than ninety percent of canopy-forming bull kelp vanished between 2014 and 2020."
+        },
+        {
+          "number": 24,
+          "type": "TFNG",
+          "prompt": "Purple sea urchins quickly die of starvation once all kelp fronds have been eaten.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["FALSE"],
+          "explanation": "Paragraph D explains urchins enter a low-metabolism dormant state and survive for decades on microscopic algae."
+        },
+        {
+          "number": 25,
+          "type": "TFNG",
+          "prompt": "Manual urchin culling by divers is cheap enough to restore the entire California coastline within five years.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["FALSE"],
+          "explanation": "Paragraph E notes scaling hand removal across hundreds of kilometers remains prohibitively expensive."
+        },
+        {
+          "number": 26,
+          "type": "MCQ",
+          "prompt": "What does economic modeling in Paragraph F suggest regarding sea otter reintroduction?",
+          "options": [
+            "A. Shellfish harvest losses outweigh all environmental gains.",
+            "B. Wider gains in finfish catches, tourism, and coastal flood protection surpass localized shellfish losses.",
+            "C. Commercial crab fisheries would double immediately.",
+            "D. Captive sunflower sea stars cost more than diver culling."
+          ],
+          "accepted_answers": ["B", "B. Wider gains in finfish catches, tourism, and coastal flood protection surpass localized shellfish losses."],
+          "explanation": "Paragraph F reports economic modeling indicates revived kelp benefits far exceed localized shellfish losses."
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "title": "Passage 3: Congestion Pricing vs Public Transit Subsidies — Lessons from Stockholm, London, and Tallinn (Q27–40)",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Gridlock drains billions of productive hours annually from metropolitan economies while concentrating fine particulate air pollution along residential corridors. Facing voter resistance to highway tolls, many municipal leaders intuitively favor a politically gentler lever: slashing bus and rail fares—or abolishing fares altogether—in the hope that cheap public transit will lure drivers out of private cars. Yet two decades of natural experiments across Europe reveal a striking asymmetry between carrots and sticks in reshaping urban mobility. Understanding why fare subsidies and road-user fees produce dramatically different behavioral shifts has become central to municipal climate planning across congested capitals worldwide. Urban economists note that road space is a scarce shared resource whose underpricing inevitably breeds chronic peak-hour bottlenecks."
+        },
+        {
+          "label": "B",
+          "text": "The most closely studied fare-free experiment unfolded in Tallinn, the capital of Estonia, which eliminated public transit fares for all registered city residents in 2013. Ridership rose by roughly fourteen percent within the first year, and mobility improved meaningfully for low-income pensioners and unemployed job seekers. Nevertheless, comprehensive travel surveys conducted by transport economists Oded Cats and colleagues uncovered a sobering caveat: most new transit journeys replaced walking trips rather than private automobile commutes, reducing citywide car traffic by scarcely one to two percent. Subsequent evaluations in Luxembourg—which abolished nationwide fares in 2020—similarly confirmed social equity benefits alongside minimal reductions in peak highway congestion. Meanwhile, average trip lengths by car actually crept upward slightly as outer commuters continued driving into suburban shopping parks."
+        },
+        {
+          "label": "C",
+          "text": "Why do zero-fare policies struggle to convert confirmed motorists? Empirical travel-demand modeling consistently demonstrates that middle- and upper-income car commuters are far more sensitive to total journey duration, service reliability, and convenient transfers than to modest ticket prices. Moreover, eliminating farebox revenue strips transit agencies of funding precisely needed to buy extra electric buses, expand dedicated bus lanes, and maintain five-minute peak headways. Without parallel restrictions on car convenience, free fares risk crowding existing buses while leaving arterial highways just as jammed. Economists describe this mismatch as low cross-price elasticity: cutting the price of a slow bus rarely persuades drivers whose private parking spaces remain subsidized or free. Indeed, survey respondents routinely cite ten-minute wait uncertainty as a far bigger deterrent than a two-euro ticket."
+        },
+        {
+          "label": "D",
+          "text": "Contrast Tallinn's modest traffic shift with Stockholm's 2006 congestion pricing trial. Initially opposed by nearly seventy percent of local residents and ridiculed in tabloid headlines, Stockholm deployed overhead license-plate cameras charging modest time-varying fees—peaking at roughly two euros per crossing—to enter the historic city center on weekdays. Within days of launch, inner-city traffic dropped by twenty-two percent, queuing delays fell by a third, and childhood asthma hospital visits linked to roadside emissions declined measurably. Crucially, the city expanded suburban bus fleets months before the cameras switched on, ensuring commuters switching out of cars encountered clean, punctual seats rather than overcrowded platforms."
+        },
+        {
+          "label": "E",
+          "text": "What followed Stockholm's seven-month trial stunned political scientists: once citizens experienced quieter streets, punctual buses, and cleaner air firsthand, public approval flipped decisively, and voters ratified permanent congestion pricing by referendum. London's 2003 flat daily congestion charge similarly cut central vehicle volume by roughly twenty percent and funneled hundreds of millions of pounds directly into bus modernization—although London later saw traffic creep upward again as ride-hailing fleets and delivery vans proliferated under exemptions that policymakers were slow to close. Gothenburg and Milan subsequently documented the same 'status-quo reversal' curve, where fierce pre-launch skepticism melted into durable majority support once commuters observed real travel-time savings. Crucially, automated camera billing spared motorists from stopping at physical tollbooths, preventing secondary queues from forming at city gateways."
+        },
+        {
+          "label": "F",
+          "text": "Taken together, these municipal case studies point toward a hybrid blueprint that economists term 'push-and-pull' urban pricing. Road-use charges supply the decisive push required to deter discretionary peak driving, while ring-fencing toll proceeds exclusively for faster, cleaner, and discounted public transit delivers the essential pull—and protects lower-income commuters through targeted fare rebates. Neither free transit alone nor punitive tolls without viable alternatives achieves durable public consent; lasting congestion relief demands pairing price transparency with visible everyday transit upgrades. Cities bold enough to sequence service investment ahead of road pricing consistently earn both cleaner air and lasting electoral backing. Publishing annual dashboards showing exactly how many new buses and bike corridors each toll euro financed further cements public confidence over successive election cycles."
+        }
+      ],
+      "questions": [
+        {
+          "number": 27,
+          "type": "YNNG",
+          "prompt": "Tallinn's 2013 fare-free transit policy substantially reduced private car traffic across the city.",
+          "options": ["YES", "NO", "NOT GIVEN"],
+          "accepted_answers": ["NO"],
+          "explanation": "Paragraph B notes Tallinn's policy reduced citywide car traffic by scarcely one to two percent."
+        },
+        {
+          "number": 28,
+          "type": "YNNG",
+          "prompt": "Affluent car drivers usually prioritize journey speed and reliability over small reductions in bus ticket prices.",
+          "options": ["YES", "NO", "NOT GIVEN"],
+          "accepted_answers": ["YES"],
+          "explanation": "Paragraph C states middle- and upper-income motorists are far more sensitive to journey duration and reliability than modest ticket prices."
+        },
+        {
+          "number": 29,
+          "type": "YNNG",
+          "prompt": "Most Stockholm residents enthusiastically supported congestion pricing before the 2006 trial began.",
+          "options": ["YES", "NO", "NOT GIVEN"],
+          "accepted_answers": ["NO"],
+          "explanation": "Paragraph D states nearly seventy percent of Stockholm residents initially opposed the trial."
+        },
+        {
+          "number": 30,
+          "type": "YNNG",
+          "prompt": "Stockholm expanded its suburban bus fleet only after voters approved the permanent congestion referendum.",
+          "options": ["YES", "NO", "NOT GIVEN"],
+          "accepted_answers": ["NO"],
+          "explanation": "Paragraph D states the city expanded suburban bus fleets months before the cameras switched on."
+        },
+        {
+          "number": 31,
+          "type": "YNNG",
+          "prompt": "Estonian national lawmakers later forced Tallinn to reinstate bus fares in 2022.",
+          "options": ["YES", "NO", "NOT GIVEN"],
+          "accepted_answers": ["NOT GIVEN"],
+          "explanation": "Paragraph B discusses Tallinn's 2013 launch and first-year surveys; no 2022 legislative reversal is mentioned."
+        },
+        {
+          "number": 32,
+          "type": "FILL_BLANK",
+          "prompt": "In Tallinn, most new zero-fare transit rides substituted for ______ trips rather than car commutes. (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["walking"],
+          "explanation": "Paragraph B states most new transit journeys replaced walking trips."
+        },
+        {
+          "number": 33,
+          "type": "FILL_BLANK",
+          "prompt": "Public transit ridership in Tallinn climbed by roughly ______ percent during its first fare-free year. (WRITE A NUMBER OR WORD)",
+          "options": [],
+          "accepted_answers": ["14", "fourteen"],
+          "explanation": "Paragraph B reports ridership rose by roughly fourteen percent within the first year."
+        },
+        {
+          "number": 34,
+          "type": "FILL_BLANK",
+          "prompt": "Stockholm's 2006 trial cut inner-city vehicle traffic by ______ percent within days of launching. (WRITE A NUMBER OR WORD)",
+          "options": [],
+          "accepted_answers": ["22", "twenty-two", "twenty two"],
+          "explanation": "Paragraph D reports inner-city traffic dropped by twenty-two percent."
+        },
+        {
+          "number": 35,
+          "type": "FILL_BLANK",
+          "prompt": "Stockholm's congestion pricing trial lasted for ______ months before voters ratified it permanently. (WRITE A NUMBER OR WORD)",
+          "options": [],
+          "accepted_answers": ["7", "seven"],
+          "explanation": "Paragraph E refers to Stockholm's seven-month trial."
+        },
+        {
+          "number": 36,
+          "type": "FILL_BLANK",
+          "prompt": "Economists refer to combining road pricing with reinvested transit upgrades as a ______ urban pricing blueprint. (ONE WORD OR HYPHENATED PHRASE)",
+          "options": [],
+          "accepted_answers": ["push-and-pull", "push and pull"],
+          "explanation": "Paragraph F terms this hybrid blueprint 'push-and-pull' urban pricing."
+        },
+        {
+          "number": 37,
+          "type": "MCQ",
+          "prompt": "Which social group benefited noticeably from Tallinn's fare-free transit according to Paragraph B?",
+          "options": [
+            "A. Long-distance intercity freight drivers",
+            "B. Low-income pensioners and unemployed job seekers",
+            "C. Private ride-hailing operators",
+            "D. Suburban luxury car commuters"
+          ],
+          "accepted_answers": ["B", "B. Low-income pensioners and unemployed job seekers"],
+          "explanation": "Paragraph B states mobility improved meaningfully for low-income pensioners and unemployed job seekers."
+        },
+        {
+          "number": 38,
+          "type": "MCQ",
+          "prompt": "What financial drawback of eliminating transit fares is highlighted in Paragraph C?",
+          "options": [
+            "A. Drivers refuse to pay highway registration taxes.",
+            "B. Agencies lose farebox revenue needed to expand bus frequency and dedicated lanes.",
+            "C. Subway tunnels require more expensive ventilation.",
+            "D. Electronic ticket machines become obsolete."
+          ],
+          "accepted_answers": ["B", "B. Agencies lose farebox revenue needed to expand bus frequency and dedicated lanes."],
+          "explanation": "Paragraph C notes eliminating farebox revenue strips agencies of funding for extra buses and dedicated lanes."
+        },
+        {
+          "number": 39,
+          "type": "MCQ",
+          "prompt": "Why did central London traffic gradually rise again years after its 2003 congestion charge (Paragraph E)?",
+          "options": [
+            "A. Voters canceled the charge in a citywide referendum.",
+            "B. Exempted ride-hailing fleets and delivery vans expanded rapidly.",
+            "C. Bus networks were dismantled across central boroughs.",
+            "D. License-plate cameras malfunctioned in rainy weather."
+          ],
+          "accepted_answers": ["B", "B. Exempted ride-hailing fleets and delivery vans expanded rapidly."],
+          "explanation": "Paragraph E explains ride-hailing fleets and delivery vans proliferated under exemptions policymakers were slow to close."
+        },
+        {
+          "number": 40,
+          "type": "MCQ",
+          "prompt": "How does the hybrid model in Paragraph F ensure fairness for lower-income commuters?",
+          "options": [
+            "A. By abolishing all road fees on weekdays",
+            "B. By ring-fencing toll revenue for transit upgrades and targeted fare rebates",
+            "C. By banning private vehicles from outer suburbs",
+            "D. By subsidizing gasoline for low-wage workers"
+          ],
+          "accepted_answers": ["B", "B. By ring-fencing toll revenue for transit upgrades and targeted fare rebates"],
+          "explanation": "Paragraph F emphasizes ring-fencing toll proceeds for better transit and protecting lower-income riders via targeted fare rebates."
+        }
+      ]
+    }
+  ]
+}

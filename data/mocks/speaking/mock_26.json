@@ -1,0 +1,35 @@
+{
+  "mock_number": 26,
+  "slug": "transportation-and-commuting",
+  "title": "Public Transport & Commuting",
+  "category": "Cities & Transport",
+  "difficulty": "Band 6.5 - 8.0",
+  "part1_questions_json": [
+    "How do you usually travel to university, work, or around your city?",
+    "What is the biggest frustration about traffic in your area?",
+    "Do you enjoy walking or cycling for short trips?",
+    "Do you prefer listening to music or reading while traveling on public transit?",
+    "Has ride-hailing changed how often people in your city use taxis?"
+  ],
+  "part2_cue_card_json": {
+    "prompt": "Describe a time when a transport delay or traffic jam disrupted your plans.",
+    "bullets": [
+      "Where you were trying to go",
+      "What caused the delay",
+      "How you handled the situation",
+      "Explain what you would do differently next time"
+    ],
+    "prep_seconds": 60,
+    "speak_seconds": 120,
+    "rounding_off_questions": [
+      "Did you arrive in time for the main part of your event despite the delay?",
+      "Is that route still prone to heavy congestion today?"
+    ]
+  },
+  "part3_questions_json": [
+    "Would making public buses and metro trains completely free solve urban congestion?",
+    "How might autonomous electric vehicles change city parking and road design?",
+    "Why do many commuters still prefer private cars even when trains are faster?",
+    "What infrastructure investments encourage commuters to switch safely from cars to bicycles?"
+  ]
+}

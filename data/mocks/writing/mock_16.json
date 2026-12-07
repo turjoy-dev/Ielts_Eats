@@ -1,0 +1,40 @@
+{
+  "mock_number": 16,
+  "slug": "writing-academic-mock-16",
+  "title": "Academic Writing Mock 16: Geothermal Power & Congestion Pricing",
+  "exam_track": "Academic",
+  "duration_minutes": 60,
+  "task1": {
+    "slug": "t1-geothermal-power-plant",
+    "task_type": "TASK_1",
+    "exam_track": "Academic",
+    "category": "Process Cycle Diagram",
+    "title": "Electricity Generation in a Binary Geothermal Power Plant",
+    "prompt_text": "The diagram below illustrates how underground thermal energy is converted into grid electricity using a closed-loop binary geothermal power plant. Summarize the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.",
+    "chart_data_json": {
+      "type": "process",
+      "caption": "Closed-Loop Binary Geothermal Power Generation Cycle",
+      "is_cycle": true,
+      "steps": [
+        "1. Production Well Extraction: Pressurized geothermal brine (160°C) is pumped upward from fractured bedrock 2.5 km beneath the surface.",
+        "2. Shell-and-Tube Heat Exchanger: Thermal energy transfers from hot mineral brine to a sealed secondary low-boiling-point organic fluid without the two liquids mixing.",
+        "3. Organic Vapor Turbine: Flash-vaporized secondary fluid expands through high-speed turbine blades, driving an electrical generator connected to the regional grid.",
+        "4. Air-Cooled Condenser: Low-pressure exhaust vapor cools back into liquid form inside finned condenser coils and is pumped back to the heat exchanger.",
+        "5. Reinjection Well Return: Cooled geothermal brine (75°C) is pumped back into the deep reservoir to sustain subterranean pressure and prevent mineral discharge."
+      ]
+    },
+    "min_words": 150,
+    "recommended_minutes": 20
+  },
+  "task2": {
+    "slug": "t2-m16-urban-congestion-pricing",
+    "task_type": "TASK_2",
+    "exam_track": "Academic",
+    "category": "Opinion (Agree/Disagree)",
+    "title": "Daily Congestion Pricing Fees for Private Motorists",
+    "prompt_text": "Requiring private car drivers to pay a daily congestion fee to enter busy city centers is the fairest and most effective way to curb urban traffic and fund public transport. To what extent do you agree or disagree?\n\nWrite at least 250 words.",
+    "chart_data_json": null,
+    "min_words": 250,
+    "recommended_minutes": 40
+  }
+}

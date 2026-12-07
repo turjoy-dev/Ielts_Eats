@@ -1,0 +1,35 @@
+{
+  "mock_number": 4,
+  "slug": "environment-and-sustainability",
+  "title": "Environment & Sustainable Living",
+  "category": "Environment",
+  "difficulty": "Band 7.0 - 8.5",
+  "part1_questions_json": [
+    "What kind of weather do you find most comfortable for studying or working?",
+    "Are recycling and waste-sorting common practices in your area?",
+    "Do you spend much time outdoors in nature?",
+    "Do you carry a reusable bottle or shopping bag when you go out?",
+    "Are there many trees or green spaces near where you live?"
+  ],
+  "part2_cue_card_json": {
+    "prompt": "Describe an environmental issue in your region that concerns you.",
+    "bullets": [
+      "What the environmental issue is",
+      "What causes it in your area",
+      "How it affects local residents' daily lives",
+      "Explain what realistic steps could improve the situation"
+    ],
+    "prep_seconds": 60,
+    "speak_seconds": 120,
+    "rounding_off_questions": [
+      "Have local community groups organized any clean-up or awareness campaigns about this issue?",
+      "Do you feel optimistic that it will improve within the next decade?"
+    ]
+  },
+  "part3_questions_json": [
+    "Do individual lifestyle changes make a meaningful difference to climate change, or must action come from industry?",
+    "Why do some environmental policies face strong resistance from voters?",
+    "How might climate adaptation reshape where people live over the next fifty years?",
+    "Should wealthy industrialized nations finance green infrastructure in lower-income countries?"
+  ]
+}

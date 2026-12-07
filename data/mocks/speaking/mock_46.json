@@ -1,0 +1,34 @@
+{
+  "mock_number": 46,
+  "slug": "slow-travel-digital-nomadism",
+  "title": "Slow Travel & Digital Nomadism",
+  "category": "Travel & Lifestyle",
+  "difficulty": "Band 6.5 - 8.5",
+  "part1_questions_json": [
+    "When you visit a new city, do you try to see every famous landmark or linger in a few neighborhoods?",
+    "Would you enjoy living in another country for six months while working remotely?",
+    "Do you prefer overnight train journeys or short commercial flights?",
+    "What local detail do you notice first whenever you arrive in an unfamiliar place?"
+  ],
+  "part2_cue_card_json": {
+    "prompt": "Describe a quiet town, coastal village, or natural region where you would love to spend a whole month.",
+    "bullets": [
+      "Where this place is and what you know about it",
+      "What daily routine you would follow while staying there",
+      "What local culture, nature, or cuisine attracts you",
+      "Explain why staying longer would be better than a quick weekend visit"
+    ],
+    "rounding_off_questions": [
+      "Would you prefer going there alone or with close friends?",
+      "Could you keep up with your regular study or work responsibilities from there?"
+    ],
+    "prep_seconds": 60,
+    "speak_seconds": 120
+  },
+  "part3_questions_json": [
+    "How does an influx of higher-earning remote workers affect housing affordability for local residents in popular destinations?",
+    "Why is slow rail travel experiencing a cultural revival across parts of Europe and Asia?",
+    "Can carbon-offset fees on airline tickets meaningfully reduce aviation emissions, or are stricter policies required?",
+    "How does living temporarily abroad reshape a person's perspective on their own home country?"
+  ]
+}

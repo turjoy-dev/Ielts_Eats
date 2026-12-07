@@ -1,0 +1,1264 @@
+"use client";
+
+import { useEffect, useMemo, useRef, useState } from "react";
+import {
+  AlertCircle,
+  Award,
+  CheckCircle2,
+  ChevronDown,
+  Clock,
+  Flag,
+  Headphones,
+  Loader2,
+  Lock,
+  Pause,
+  Play,
+  RotateCcw,
+  Search,
+  Send,
+  Sparkles,
+  Square,
+  Timer,
+  Volume2,
+  XCircle,
+} from "lucide-react";
+import {
+  api,
+  type ListeningAudioManifest,
+  type ListeningTestDetail,
+  type ListeningTestSummary,
+  type ObjectiveSubmitResult,
+} from "@/lib/api";
+
+const REVIEW_WINDOW_SECONDS = 120; // Official 2026 CD-IELTS 2-minute final answer check
+
+function splitIntoChunks(text: string): string[] {
+  // Split long turns into sentence-level chunks to prevent Chrome/Edge >15s SpeechSynthesis silent cutoff
+  const sentences = text.match(/[^.!?]+[.!?]+|[^.!?]+$/g) || [text];
+  const chunks: string[] = [];
+  for (const s of sentences) {
+    const trimmed = s.trim();
+    if (trimmed.length <= 160) {
+      chunks.push(trimmed);
+    } else {
+      const parts = trimmed.split(/(?<=,|;|—)\s+/);
+      chunks.push(...parts.filter((p) => p.trim().length > 0));
+    }
+  }
+  return chunks;
+}
+
+function highlightEvidence(text: string, terms: string[]): React.ReactNode {
+  const cleanTerms = Array.from(
+    new Set(
+      terms
+        .map((t) => t.replace(/^[A-E]\.\s*/i, "").trim())
+        .filter((t) => t.length >= 2)
+    )
+  );
+  if (cleanTerms.length === 0) return text;
+
+  const escaped = cleanTerms
+    .sort((a, b) => b.length - a.length)
+    .map((t) => t.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"));
+  const regex = new RegExp(`(${escaped.join("|")})`, "gi");
+  const segments = text.split(regex);
+  return segments.map((seg, i) =>
+    i % 2 === 1 ? (
+      <mark key={i} className="rounded bg-emerald-200/80 px-1 font-semibold text-emerald-950">
+        {seg}
+      </mark>
+    ) : (
+      <span key={i}>{seg}</span>
+    )
+  );
+}
+
+function questionTypeLabel(qType: string): string {
+  switch (qType.toUpperCase()) {
+    case "FILL_BLANK":
+      return "Completion";
+    case "MCQ":
+      return "Multiple Choice";
+    case "MATCHING":
+      return "Matching";
+    case "MAP_LABEL":
+      return "Map / Plan Labelling";
+    default:
+      return qType;
+  }
+}
+
+function groupRangeLabel(mockNum: number): string {
+  const bucket = Math.floor((Math.max(1, mockNum) - 1) / 10);
+  const start = bucket * 10 + 1;
+  const end = start + 9;
+  return `Mocks ${String(start).padStart(2, "0")}–${String(end).padStart(2, "0")}`;
+}
+
+export default function ListeningCbtPage() {
+  const [tests, setTests] = useState<ListeningTestSummary[]>([]);
+  const [test, setTest] = useState<ListeningTestDetail | null>(null);
+  const [mode, setMode] = useState<"full" | "part">("full");
+  const [activePart, setActivePart] = useState(0);
+  const [answers, setAnswers] = useState<Record<string, string>>({});
+  const [flagged, setFlagged] = useState<Record<number, boolean>>({});
+
+  // Searchable / Grouped Test Selector State
+  const [selectorOpen, setSelectorOpen] = useState(false);
+  const [searchQuery, setSearchQuery] = useState("");
+  const selectorRef = useRef<HTMLDivElement | null>(null);
+
+  // Audio Engine State
+  const [isPlaying, setIsPlaying] = useState(false);
+  const [isPaused, setIsPaused] = useState(false);
+  const [activeSpeaker, setActiveSpeaker] = useState<string | null>(null);
+  const [currentTurnIdx, setCurrentTurnIdx] = useState(0);
+  const [playedParts, setPlayedParts] = useState<Record<number, boolean>>({});
+  const [rate, setRate] = useState(1.0);
+  const [ttsAvailable, setTtsAvailable] = useState(true);
+  const [neuralAvailable, setNeuralAvailable] = useState(false);
+  const [activeAudioEngine, setActiveAudioEngine] = useState<"edge_tts" | "web_speech_fallback">("web_speech_fallback");
+  const [audioLoading, setAudioLoading] = useState(false);
+  const [activeVoiceLabel, setActiveVoiceLabel] = useState<string | null>(null);
+
+  // Exam Timer & Official 2026 CD-IELTS 2-Minute Review Window State
+  const [secondsLeft, setSecondsLeft] = useState(1800);
+  const [inFinalReview, setInFinalReview] = useState(false);
+  const [reviewSecondsLeft, setReviewSecondsLeft] = useState(REVIEW_WINDOW_SECONDS);
+  const [showTranscript, setShowTranscript] = useState(false);
+  const [result, setResult] = useState<ObjectiveSubmitResult | null>(null);
+  const [submitting, setSubmitting] = useState(false);
+  const [error, setError] = useState<string | null>(null);
+
+  const playingRef = useRef(false);
+  const pausedRef = useRef(false);
+  const playSessionIdRef = useRef(0);
+  const utteranceRef = useRef<SpeechSynthesisUtterance | null>(null);
+  const audioElRef = useRef<HTMLAudioElement | null>(null);
+  const manifestCacheRef = useRef<Map<string, ListeningAudioManifest>>(new Map());
+  const keepAliveRef = useRef<ReturnType<typeof setInterval> | null>(null);
+  const loadSeqRef = useRef(0);
+  const submittingRef = useRef(false);
+  const scrollTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
+
+  const hasBrowserTts = () =>
+    typeof window !== "undefined" &&
+    "speechSynthesis" in window &&
+    Boolean(window.speechSynthesis) &&
+    typeof SpeechSynthesisUtterance !== "undefined";
+
+  const clearKeepAlive = () => {
+    if (keepAliveRef.current) {
+      clearInterval(keepAliveRef.current);
+      keepAliveRef.current = null;
+    }
+  };
+
+  const stopAudio = () => {
+    playSessionIdRef.current += 1;
+    playingRef.current = false;
+    pausedRef.current = false;
+    utteranceRef.current = null;
+    clearKeepAlive();
+    if (audioElRef.current) {
+      try {
+        audioElRef.current.onended = null;
+        audioElRef.current.onerror = null;
+        audioElRef.current.pause();
+        audioElRef.current.removeAttribute("src");
+        audioElRef.current.load();
+      } catch {
+        // ignore HTMLAudio cleanup errors
+      }
+      audioElRef.current = null;
+    }
+    setAudioLoading(false);
+    setIsPlaying(false);
+    setIsPaused(false);
+    setActiveSpeaker(null);
+    setActiveVoiceLabel(null);
+    if (hasBrowserTts()) {
+      try {
+        window.speechSynthesis.cancel();
+      } catch {
+        // ignore speechSynthesis errors on restricted browsers
+      }
+    }
+  };
+
+  const loadTest = (id: number, targetMode: "full" | "part" = mode) => {
+    const seq = ++loadSeqRef.current;
+    stopAudio();
+    setSelectorOpen(false);
+    setError(null);
+    api
+      .getListeningTest(id)
+      .then((detail) => {
+        if (seq !== loadSeqRef.current) return;
+        setTest(detail);
+        setActivePart(0);
+        setAnswers({});
+        setFlagged({});
+        setResult(null);
+        setPlayedParts({});
+        setCurrentTurnIdx(0);
+        setShowTranscript(false);
+        setInFinalReview(false);
+        setReviewSecondsLeft(REVIEW_WINDOW_SECONDS);
+        setSecondsLeft(targetMode === "full" ? detail.duration_minutes * 60 : 600);
+      })
+      .catch((err) => {
+        if (seq !== loadSeqRef.current) return;
+        setError(err instanceof Error ? err.message : "Could not load Listening test");
+      });
+  };
+
+  useEffect(() => {
+    const onDocClick = (ev: MouseEvent) => {
+      if (selectorRef.current && !selectorRef.current.contains(ev.target as Node)) {
+        setSelectorOpen(false);
+      }
+    };
+    document.addEventListener("mousedown", onDocClick);
+    return () => document.removeEventListener("mousedown", onDocClick);
+  }, []);
+
+  useEffect(() => {
+    const onVoicesChanged = () => {
+      if (hasBrowserTts()) {
+        window.speechSynthesis.getVoices();
+      }
+    };
+
+    if (typeof window !== "undefined") {
+      const hasTts = hasBrowserTts();
+      setTtsAvailable(hasTts);
+      if (hasTts) {
+        window.speechSynthesis.getVoices();
+        window.speechSynthesis.addEventListener?.("voiceschanged", onVoicesChanged);
+      }
+      const params = new URLSearchParams(window.location.search);
+      const initialMode = params.get("mode") === "part" ? "part" : "full";
+      const tid = Number(params.get("testId"));
+      const requestedId = Number.isInteger(tid) && tid > 0 ? tid : null;
+      const mnum = Number(params.get("mockNumber"));
+      const requestedMockNumber = Number.isInteger(mnum) && mnum > 0 ? mnum : null;
+      setMode(initialMode);
+      api
+        .getAudioStatus()
+        .then((st) => {
+          setNeuralAvailable(Boolean(st.neural_available));
+          setActiveAudioEngine(st.neural_available ? "edge_tts" : "web_speech_fallback");
+        })
+        .catch(() => {
+          setNeuralAvailable(false);
+          setActiveAudioEngine("web_speech_fallback");
+        });
+      api
+        .getListeningTests()
+        .then((list) => {
+          setTests(list);
+          if (list.length > 0) {
+            const target =
+              (requestedId && list.find((t) => t.id === requestedId)) ||
+              (requestedMockNumber && list.find((t) => t.mock_number === requestedMockNumber)) ||
+              list[0];
+            loadTest(target.id, initialMode);
+          }
+        })
+        .catch((err) => setError(err instanceof Error ? err.message : "Could not load Listening tests"));
+    }
+    return () => {
+      if (scrollTimerRef.current) clearTimeout(scrollTimerRef.current);
+      if (hasBrowserTts()) {
+        window.speechSynthesis.removeEventListener?.("voiceschanged", onVoicesChanged);
+      }
+      stopAudio();
+    };
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
+
+  // Main audio exam countdown (pauses once 2-minute final review takes over)
+  const hasTimeLeft = secondsLeft > 0;
+  useEffect(() => {
+    if (!test || result || inFinalReview || !hasTimeLeft) return;
+    const t = setInterval(() => setSecondsLeft((s) => Math.max(0, s - 1)), 1000);
+    return () => clearInterval(t);
+  }, [test, result, inFinalReview, hasTimeLeft]);
+
+  // Official 2026 CD-IELTS 2-minute final review countdown after Part 4 finishes
+  const hasReviewTimeLeft = reviewSecondsLeft > 0;
+  useEffect(() => {
+    if (!test || result || !inFinalReview || !hasReviewTimeLeft) return;
+    const t = setInterval(() => setReviewSecondsLeft((s) => Math.max(0, s - 1)), 1000);
+    return () => clearInterval(t);
+  }, [test, result, inFinalReview, hasReviewTimeLeft]);
+
+  const currentSummary = useMemo(
+    () => tests.find((t) => t.id === test?.id) || null,
+    [tests, test?.id]
+  );
+
+  const groupedTests = useMemo(() => {
+    const q = searchQuery.trim().toLowerCase();
+    const filtered = q
+      ? tests.filter(
+          (t) =>
+            t.title.toLowerCase().includes(q) ||
+            t.slug.toLowerCase().includes(q) ||
+            `mock ${String(t.mock_number ?? t.id).padStart(2, "0")}`.includes(q)
+        )
+      : tests;
+    const map = new Map<string, ListeningTestSummary[]>();
+    for (const item of filtered) {
+      const lbl = groupRangeLabel(item.mock_number ?? item.id);
+      const bucket = map.get(lbl) || [];
+      bucket.push(item);
+      map.set(lbl, bucket);
+    }
+    return Array.from(map.entries());
+  }, [tests, searchQuery]);
+
+  const completedCount = useMemo(() => tests.filter((t) => t.completed).length, [tests]);
+
+  const section = test?.sections[activePart] || test?.sections[0] || null;
+  const resultMap = useMemo(() => new Map((result?.results || []).map((r) => [r.number, r])), [result]);
+
+  if (!test || !section) {
+    if (error) {
+      return (
+        <div className="p-8 max-w-xl mx-auto">
+          <div className="rounded-2xl border border-rose-200 bg-rose-50 p-6 space-y-3 text-sm text-rose-800">
+            <div className="font-bold">Could not load Listening CBT Mock Test</div>
+            <p className="text-xs leading-relaxed">{error}</p>
+            <button
+              type="button"
+              onClick={() => {
+                setError(null);
+                api
+                  .getListeningTests()
+                  .then((list) => {
+                    setTests(list);
+                    if (list.length > 0) loadTest(list[0].id, mode);
+                  })
+                  .catch((err) => setError(err instanceof Error ? err.message : "Could not load Listening tests"));
+              }}
+              className="inline-flex items-center gap-1.5 rounded-lg bg-white border border-rose-200 px-3.5 py-1.5 text-xs font-semibold text-rose-800 hover:bg-rose-100 cursor-pointer"
+            >
+              Retry Load
+            </button>
+          </div>
+        </div>
+      );
+    }
+    return (
+      <div className="space-y-5 animate-pulse" role="status" aria-label="Loading Listening CBT Mock Test">
+        <div className="h-16 rounded-2xl bg-white border border-slate-200" />
+        <div className="h-28 rounded-2xl bg-white border border-slate-200" />
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-5">
+          <div className="lg:col-span-8 h-[50vh] rounded-2xl bg-white border border-slate-200 p-6 space-y-3">
+            {[1, 2, 3, 4].map((i) => (
+              <div key={i} className="h-16 rounded-xl bg-slate-100" />
+            ))}
+          </div>
+          <div className="lg:col-span-4 h-[50vh] rounded-2xl bg-white border border-slate-200" />
+        </div>
+      </div>
+    );
+  }
+
+  const allQuestions = mode === "part" ? section.questions : test.sections.flatMap((s) => s.questions);
+  const answeredCount = allQuestions.filter((q) => (answers[String(q.number)] || "").trim().length > 0).length;
+  const flaggedCount = allQuestions.filter((q) => flagged[q.number]).length;
+  const isLockedSinglePlay = mode === "full" && !result && !!playedParts[section.part];
+
+  const sectionEvidenceTerms = result
+    ? section.questions.flatMap((q) => resultMap.get(q.number)?.accepted_answers || [])
+    : [];
+
+  const formatClock = (sec: number) => {
+    const m = Math.floor(sec / 60);
+    const s = sec % 60;
+    return `${String(m).padStart(2, "0")}:${String(s).padStart(2, "0")}`;
+  };
+
+  const completePartPlayback = (currentPartNum: number) => {
+    clearKeepAlive();
+    utteranceRef.current = null;
+    audioElRef.current = null;
+    setAudioLoading(false);
+    setIsPlaying(false);
+    setIsPaused(false);
+    setActiveSpeaker(null);
+    setActiveVoiceLabel(null);
+    setPlayedParts((prev) => ({ ...prev, [currentPartNum]: true }));
+    // Trigger official 2026 CD-IELTS 2-minute review window once Part 4 completes in Full Exam Mode
+    if (mode === "full" && currentPartNum === 4 && !result) {
+      setInFinalReview(true);
+      setReviewSecondsLeft(REVIEW_WINDOW_SECONDS);
+    }
+    playingRef.current = false;
+    pausedRef.current = false;
+  };
+
+  const playWithWebSpeech = (startTurnIndex: number, existingSessionId?: number) => {
+    if (!hasBrowserTts()) {
+      stopAudio();
+      return;
+    }
+    const turns = section.script_turns || [];
+    const queue: Array<{ turnIdx: number; speaker: string; chunk: string }> = [];
+    for (let t = Math.max(0, startTurnIndex); t < turns.length; t++) {
+      for (const ch of splitIntoChunks(turns[t].text)) {
+        if (ch.trim().length > 0) {
+          queue.push({ turnIdx: t, speaker: turns[t].speaker, chunk: ch });
+        }
+      }
+    }
+    if (queue.length === 0) {
+      stopAudio();
+      return;
+    }
+
+    let mySessionId: number;
+    if (existingSessionId !== undefined && playSessionIdRef.current === existingSessionId) {
+      mySessionId = existingSessionId;
+    } else {
+      stopAudio();
+      mySessionId = playSessionIdRef.current;
+    }
+
+    setActiveAudioEngine("web_speech_fallback");
+    setActiveVoiceLabel(null);
+    setAudioLoading(false);
+    playingRef.current = true;
+    pausedRef.current = false;
+    setIsPlaying(true);
+    setIsPaused(false);
+
+    const currentPartNum = section.part;
+    const voices = window.speechSynthesis.getVoices().filter((v) => v.lang.toLowerCase().startsWith("en"));
+
+    const uniqueSpeakers = Array.from(new Set(turns.map((t) => t.speaker)));
+    const pitchPalette = [1.0, 0.9, 1.08, 0.95];
+    const speakerProfile = new Map<string, { voice: SpeechSynthesisVoice | null; pitch: number }>();
+    uniqueSpeakers.forEach((spk, idx) => {
+      speakerProfile.set(spk, {
+        voice: voices.length > 0 ? voices[idx % voices.length] : null,
+        pitch: pitchPalette[idx % pitchPalette.length],
+      });
+    });
+
+    // Chrome 15-second SpeechSynthesis keep-alive: only pulse when actively speaking and NOT user-paused
+    clearKeepAlive();
+    keepAliveRef.current = setInterval(() => {
+      if (
+        !playingRef.current ||
+        pausedRef.current ||
+        playSessionIdRef.current !== mySessionId ||
+        !hasBrowserTts()
+      ) {
+        return;
+      }
+      if (window.speechSynthesis.speaking && !window.speechSynthesis.paused) {
+        window.speechSynthesis.pause();
+        window.speechSynthesis.resume();
+      }
+    }, 10000);
+
+    const speakQueueIdx = (qIdx: number) => {
+      if (!playingRef.current || playSessionIdRef.current !== mySessionId) {
+        return;
+      }
+      if (qIdx >= queue.length) {
+        completePartPlayback(currentPartNum);
+        return;
+      }
+
+      const item = queue[qIdx];
+      setCurrentTurnIdx(item.turnIdx);
+      setActiveSpeaker(item.speaker);
+
+      const utter = new SpeechSynthesisUtterance(item.chunk);
+      utter.rate = rate;
+      utter.lang = "en-GB";
+      const prof = speakerProfile.get(item.speaker);
+      if (prof?.voice) utter.voice = prof.voice;
+      if (prof) utter.pitch = prof.pitch;
+
+      utter.onend = () => {
+        if (playSessionIdRef.current !== mySessionId || !playingRef.current) return;
+        speakQueueIdx(qIdx + 1);
+      };
+      utter.onerror = (ev) => {
+        if (playSessionIdRef.current !== mySessionId) return;
+        if (ev.error !== "interrupted" && ev.error !== "canceled") {
+          stopAudio();
+        }
+      };
+      // Retain strong reference to prevent Chrome GC from dropping onend mid-part
+      utteranceRef.current = utter;
+      window.speechSynthesis.speak(utter);
+    };
+
+    speakQueueIdx(0);
+  };
+
+  const playFromTurn = async (startTurnIndex: number) => {
+    if (isLockedSinglePlay) return;
+    const turns = section.script_turns || [];
+    if (turns.length === 0) {
+      stopAudio();
+      return;
+    }
+
+    stopAudio();
+    const mySessionId = playSessionIdRef.current;
+    const currentPartNum = section.part;
+    const cacheKey = `${test.id}:${currentPartNum}`;
+
+    setAudioLoading(true);
+    let manifest: ListeningAudioManifest | null = manifestCacheRef.current.get(cacheKey) || null;
+    if (!manifest) {
+      try {
+        manifest = await api.getListeningPartAudioManifest(test.id, currentPartNum);
+        if (manifest.engine === "edge_tts" && manifest.turns.length > 0) {
+          manifestCacheRef.current.set(cacheKey, manifest);
+        }
+      } catch {
+        manifest = null;
+      }
+    }
+
+    // Abort cleanly if user stopped, switched parts, or started another playback while awaiting manifest
+    if (playSessionIdRef.current !== mySessionId) return;
+    setAudioLoading(false);
+
+    if (!manifest || manifest.engine !== "edge_tts" || manifest.turns.length === 0) {
+      setNeuralAvailable(false);
+      playWithWebSpeech(startTurnIndex, mySessionId);
+      return;
+    }
+
+    const neuralTurns = manifest.turns.filter((t) => t.turn_index >= Math.max(0, startTurnIndex));
+    if (neuralTurns.length === 0) {
+      completePartPlayback(currentPartNum);
+      return;
+    }
+
+    setNeuralAvailable(true);
+    setActiveAudioEngine("edge_tts");
+    playingRef.current = true;
+    pausedRef.current = false;
+    setIsPlaying(true);
+    setIsPaused(false);
+
+    const playNeuralIdx = (idx: number) => {
+      if (!playingRef.current || playSessionIdRef.current !== mySessionId) return;
+      if (idx >= neuralTurns.length) {
+        completePartPlayback(currentPartNum);
+        return;
+      }
+      const turn = neuralTurns[idx];
+      setCurrentTurnIdx(turn.turn_index);
+      setActiveSpeaker(turn.speaker);
+      setActiveVoiceLabel(turn.voice);
+
+      const audio = new Audio(api.resolveAudioUrl(turn.audio_url));
+      audio.playbackRate = rate;
+      audioElRef.current = audio;
+
+      audio.onended = () => {
+        if (playSessionIdRef.current !== mySessionId || !playingRef.current) return;
+        playNeuralIdx(idx + 1);
+      };
+      audio.onerror = () => {
+        if (playSessionIdRef.current !== mySessionId || !playingRef.current) return;
+        audioElRef.current = null;
+        // Seamless runtime fallback to Web Speech API from the exact turn that failed
+        playWithWebSpeech(turn.turn_index, mySessionId);
+      };
+
+      audio.play().catch(() => {
+        if (playSessionIdRef.current !== mySessionId || !playingRef.current) return;
+        audioElRef.current = null;
+        playWithWebSpeech(turn.turn_index, mySessionId);
+      });
+    };
+
+    playNeuralIdx(0);
+  };
+
+  const togglePauseResume = () => {
+    if (!playingRef.current) return;
+    if (audioElRef.current) {
+      if (pausedRef.current) {
+        pausedRef.current = false;
+        audioElRef.current.playbackRate = rate;
+        audioElRef.current.play().catch(() => stopAudio());
+        setIsPaused(false);
+      } else {
+        pausedRef.current = true;
+        audioElRef.current.pause();
+        setIsPaused(true);
+      }
+      return;
+    }
+    if (!hasBrowserTts()) return;
+    if (pausedRef.current) {
+      pausedRef.current = false;
+      window.speechSynthesis.resume();
+      setIsPaused(false);
+    } else {
+      pausedRef.current = true;
+      window.speechSynthesis.pause();
+      setIsPaused(true);
+    }
+  };
+
+  const handleJumpToQuestion = (qNumber: number) => {
+    const pIdx = test.sections.findIndex((s) => s.questions.some((q) => q.number === qNumber));
+    if (pIdx !== -1 && pIdx !== activePart) {
+      stopAudio();
+      setActivePart(pIdx);
+      setCurrentTurnIdx(0);
+      if (mode === "part") {
+        setResult(null);
+        setSecondsLeft(600);
+      }
+    }
+    if (scrollTimerRef.current) clearTimeout(scrollTimerRef.current);
+    scrollTimerRef.current = setTimeout(() => {
+      document.getElementById(`listening-q-${qNumber}`)?.scrollIntoView({ behavior: "smooth", block: "center" });
+    }, 60);
+  };
+
+  const handleSubmit = async () => {
+    if (submittingRef.current || result) return;
+    submittingRef.current = true;
+    stopAudio();
+    setSubmitting(true);
+    setError(null);
+    try {
+      const baseSec = mode === "full" ? test.duration_minutes * 60 : 600;
+      const reviewUsed = inFinalReview ? REVIEW_WINDOW_SECONDS - reviewSecondsLeft : 0;
+      const elapsed = Math.max(1, baseSec - secondsLeft + reviewUsed);
+      const res = await api.submitListeningTest(test.id, answers, elapsed, mode === "part" ? activePart : null);
+      setResult(res);
+      setInFinalReview(false);
+      setShowTranscript(true);
+      // Refresh test selector summaries to update Best Band badge & completion checkmark
+      api.getListeningTests().then(setTests).catch(() => {});
+    } catch (err) {
+      setError(err instanceof Error ? err.message : "Failed to submit Listening exam");
+    } finally {
+      submittingRef.current = false;
+      setSubmitting(false);
+    }
+  };
+
+  const progressPct =
+    section.script_turns.length > 0
+      ? Math.round(((currentTurnIdx + (isPlaying ? 1 : 0)) / section.script_turns.length) * 100)
+      : 0;
+
+  return (
+    <div className="space-y-5">
+      {/* Sticky Exam Top Controls */}
+      <div className="rounded-2xl bg-white border border-slate-200 px-5 py-4 space-y-3 shadow-xs">
+        <div className="flex flex-wrap items-center justify-between gap-3">
+          <div className="flex flex-wrap items-center gap-2.5">
+            {/* Searchable & Grouped 50-Mock Test Selector */}
+            <div ref={selectorRef} className="relative">
+              <button
+                type="button"
+                aria-label="Select Listening Mock Test"
+                onClick={() => setSelectorOpen((o) => !o)}
+                className="inline-flex items-center justify-between gap-3 min-w-[280px] max-w-[440px] rounded-xl border border-slate-300 bg-white px-3.5 py-2 text-left text-sm font-semibold text-slate-900 hover:bg-slate-50 cursor-pointer"
+              >
+                <span className="flex items-center gap-2 truncate">
+                  {currentSummary?.completed && (
+                    <CheckCircle2 className="h-4 w-4 shrink-0 text-emerald-600" />
+                  )}
+                  <span className="truncate">{test.title}</span>
+                </span>
+                <span className="flex items-center gap-1.5 shrink-0">
+                  {currentSummary?.best_band != null && (
+                    <span className="rounded-full bg-emerald-100 px-2 py-0.5 text-[11px] font-bold text-emerald-800 tabular-nums">
+                      Best {currentSummary.best_band.toFixed(1)}
+                    </span>
+                  )}
+                  <ChevronDown className="h-4 w-4 text-slate-500" />
+                </span>
+              </button>
+
+              {selectorOpen && (
+                <div className="absolute left-0 z-30 mt-2 w-[380px] sm:w-[440px] rounded-2xl border border-slate-200 bg-white shadow-xl overflow-hidden">
+                  <div className="p-3 border-b border-slate-100 space-y-2 bg-slate-50/70">
+                    <div className="flex items-center justify-between text-[11px] font-semibold text-slate-600">
+                      <span>2026 CD-IELTS Listening Library ({tests.length} Validated Mocks)</span>
+                      <span className="text-emerald-700">{completedCount} Completed</span>
+                    </div>
+                    <div className="relative">
+                      <Search className="h-3.5 w-3.5 text-slate-400 absolute left-3 top-1/2 -translate-y-1/2" />
+                      <input
+                        type="text"
+                        value={searchQuery}
+                        onChange={(e) => setSearchQuery(e.target.value)}
+                        placeholder="Search by mock number or topic..."
+                        className="w-full rounded-lg border border-slate-300 bg-white pl-8 pr-3 py-1.5 text-xs text-slate-900 focus:outline-none focus:ring-2 focus:ring-indigo-500"
+                      />
+                    </div>
+                  </div>
+
+                  <div className="max-h-80 overflow-y-auto p-2 space-y-3">
+                    {groupedTests.length === 0 ? (
+                      <div className="py-6 text-center text-xs text-slate-500">
+                        No matching validated mocks found.
+                      </div>
+                    ) : (
+                      groupedTests.map(([groupLabel, groupItems]) => (
+                        <div key={groupLabel} className="space-y-1">
+                          <div className="px-2 text-[10px] font-bold uppercase tracking-wider text-slate-400">
+                            {groupLabel}
+                          </div>
+                          {groupItems.map((item) => {
+                            const active = item.id === test.id;
+                            return (
+                              <button
+                                key={item.id}
+                                type="button"
+                                onClick={() => loadTest(item.id, mode)}
+                                className={`w-full flex items-center justify-between gap-2 rounded-xl px-3 py-2 text-left text-xs transition-colors cursor-pointer ${
+                                  active
+                                    ? "bg-indigo-50 border border-indigo-200 text-indigo-950 font-semibold"
+                                    : "hover:bg-slate-50 text-slate-800 border border-transparent"
+                                }`}
+                              >
+                                <div className="min-w-0 flex items-center gap-2">
+                                  {item.completed ? (
+                                    <CheckCircle2 className="h-4 w-4 shrink-0 text-emerald-600" />
+                                  ) : (
+                                    <span className="h-2 w-2 rounded-full bg-slate-300 shrink-0 ml-1 mr-1" />
+                                  )}
+                                  <div className="truncate">
+                                    <div className="truncate font-semibold">{item.title}</div>
+                                    <div className="text-[11px] text-slate-500">
+                                      Parts 1–4 • {item.question_count} Qs • 30m + 2m review
+                                    </div>
+                                  </div>
+                                </div>
+                                <div className="shrink-0 flex items-center gap-1">
+                                  {item.best_band != null ? (
+                                    <span className="inline-flex items-center gap-1 rounded-full bg-emerald-100 px-2 py-0.5 text-[11px] font-bold text-emerald-800 tabular-nums">
+                                      <Award className="h-3 w-3" /> {item.best_band.toFixed(1)}
+                                    </span>
+                                  ) : (
+                                    <span className="rounded-full bg-slate-100 px-2 py-0.5 text-[10px] font-semibold text-slate-500">
+                                      New
+                                    </span>
+                                  )}
+                                </div>
+                              </button>
+                            );
+                          })}
+                        </div>
+                      ))
+                    )}
+                  </div>
+                </div>
+              )}
+            </div>
+
+            <div className="inline-flex rounded-lg border border-slate-200 bg-slate-100 p-0.5 text-xs font-semibold">
+              <button
+                type="button"
+                onClick={() => {
+                  stopAudio();
+                  setMode("full");
+                  setResult(null);
+                  setShowTranscript(false);
+                  setInFinalReview(false);
+                  setReviewSecondsLeft(REVIEW_WINDOW_SECONDS);
+                  setSecondsLeft(test.duration_minutes * 60);
+                }}
+                className={`px-3 py-1 rounded-md cursor-pointer ${
+                  mode === "full" ? "bg-white text-indigo-700 shadow-xs" : "text-slate-600"
+                }`}
+              >
+                Full Exam Mode (40 Qs • 1 Play + 2m Review)
+              </button>
+              <button
+                type="button"
+                onClick={() => {
+                  stopAudio();
+                  setMode("part");
+                  setResult(null);
+                  setInFinalReview(false);
+                  setSecondsLeft(600);
+                }}
+                className={`px-3 py-1 rounded-md cursor-pointer ${
+                  mode === "part" ? "bg-white text-indigo-700 shadow-xs" : "text-slate-600"
+                }`}
+              >
+                Part-by-Part Practice
+              </button>
+            </div>
+          </div>
+
+          <div className="flex items-center gap-3">
+            <div
+              className={`inline-flex items-center gap-1.5 rounded-lg px-3 py-1.5 font-mono text-sm font-bold tabular-nums ${
+                inFinalReview
+                  ? "bg-amber-100 text-amber-900 border border-amber-300"
+                  : "bg-slate-100 text-slate-900"
+              }`}
+            >
+              {inFinalReview ? (
+                <Timer className="h-4 w-4 text-amber-700" />
+              ) : (
+                <Clock className="h-4 w-4 text-indigo-600" />
+              )}
+              {inFinalReview ? `Review ${formatClock(reviewSecondsLeft)}` : formatClock(secondsLeft)}
+            </div>
+            {!result ? (
+              <button
+                type="button"
+                disabled={submitting}
+                onClick={handleSubmit}
+                className="inline-flex items-center gap-2 rounded-lg bg-indigo-600 px-4 py-2 text-sm font-semibold text-white hover:bg-indigo-700 disabled:opacity-50 cursor-pointer"
+              >
+                <Send className="h-4 w-4" />
+                {mode === "part" ? `Grade Part ${section.part}` : "Submit Full Exam"}
+              </button>
+            ) : (
+              <button
+                type="button"
+                onClick={() => {
+                  stopAudio();
+                  setAnswers({});
+                  setFlagged({});
+                  setResult(null);
+                  setPlayedParts({});
+                  setCurrentTurnIdx(0);
+                  setShowTranscript(false);
+                  setInFinalReview(false);
+                  setReviewSecondsLeft(REVIEW_WINDOW_SECONDS);
+                  setSecondsLeft(mode === "full" ? test.duration_minutes * 60 : 600);
+                }}
+                className="inline-flex items-center gap-2 rounded-lg border border-slate-300 bg-white px-4 py-2 text-sm font-semibold text-slate-700 hover:bg-slate-50 cursor-pointer"
+              >
+                <RotateCcw className="h-4 w-4" /> Retake
+              </button>
+            )}
+          </div>
+        </div>
+        <div className="text-xs text-slate-500">
+          Answered <strong className="text-slate-800">{answeredCount}</strong> / {allQuestions.length} • Flagged:{" "}
+          <strong className="text-amber-700">{flaggedCount}</strong> •{" "}
+          {mode === "full"
+            ? "2026 CD-IELTS Rules: No Part 1 example, 1-play audio lock per Part, transcript hidden until submit, and 2-minute on-screen final review after Part 4."
+            : "Practice Mode: Replay freely, click any transcript turn to jump, and grade Part 1–4 individually."}
+        </div>
+      </div>
+
+      {/* Official 2026 CD-IELTS 2-Minute Final Review Banner */}
+      {inFinalReview && !result && (
+        <div className="rounded-2xl border border-amber-300 bg-amber-50 px-5 py-4 flex flex-wrap items-center justify-between gap-4">
+          <div className="space-y-0.5">
+            <div className="text-xs font-bold uppercase tracking-wider text-amber-800 flex items-center gap-1.5">
+              <Timer className="h-4 w-4" />
+              2026 CD-IELTS Final Check Window (2 Minutes — Not 10-Min Paper Transfer)
+            </div>
+            <p className="text-sm text-amber-950 font-medium">
+              {reviewSecondsLeft > 0
+                ? `Part 4 audio has finished. You have ${formatClock(reviewSecondsLeft)} left to check spelling, plurals, and word limits across Parts 1–4 (${answeredCount}/${allQuestions.length} answered).`
+                : "Your 2-minute review window has ended. Please submit your final answers now."}
+            </p>
+          </div>
+          <button
+            type="button"
+            disabled={submitting}
+            onClick={handleSubmit}
+            className="inline-flex items-center gap-2 rounded-lg bg-amber-700 px-4 py-2 text-xs font-bold text-white hover:bg-amber-800 disabled:opacity-50 cursor-pointer"
+          >
+            <Send className="h-3.5 w-3.5" /> Submit Final Answers
+          </button>
+        </div>
+      )}
+
+      {error && (
+        <div className="rounded-xl border border-rose-200 bg-rose-50 px-4 py-3 text-sm text-rose-800 flex items-center gap-2">
+          <AlertCircle className="h-4 w-4 shrink-0" />
+          <span>{error}</span>
+        </div>
+      )}
+
+      {result && (
+        <div className="rounded-2xl bg-emerald-50 border border-emerald-200 p-5 flex flex-wrap items-center justify-between gap-4">
+          <div>
+            <div className="text-xs font-bold uppercase text-emerald-700">
+              Official IELTS Listening Band ({mode === "part" ? `Part ${section.part} Scaled` : "40-Question CD-IELTS Exam"})
+            </div>
+            <div className="text-2xl font-bold text-slate-900 tabular-nums mt-0.5">
+              Band {result.band_score.toFixed(1)} ({result.correct_count} / {result.total_questions} Correct)
+            </div>
+          </div>
+          <span className="text-xs text-emerald-900">
+            Transcript unlocked below with accepted answer evidence highlighted in green.
+          </span>
+        </div>
+      )}
+
+      {/* Official 2026 Part 1–4 Tabs */}
+      <div className="flex flex-wrap items-center gap-2">
+        {test.sections.map((s, idx) => {
+          const partAnswered = s.questions.filter((q) => (answers[String(q.number)] || "").trim().length > 0).length;
+          return (
+            <button
+              key={s.part}
+              type="button"
+              onClick={() => {
+                stopAudio();
+                setActivePart(idx);
+                setCurrentTurnIdx(0);
+                if (mode === "part") {
+                  setResult(null);
+                  setSecondsLeft(600);
+                }
+              }}
+              className={`px-4 py-2 rounded-lg text-sm font-semibold cursor-pointer flex items-center gap-2 ${
+                activePart === idx
+                  ? "bg-slate-900 text-white"
+                  : "bg-white border border-slate-200 text-slate-700 hover:bg-slate-50"
+              }`}
+            >
+              <span>
+                Part {s.part} ({partAnswered}/{s.questions.length})
+              </span>
+              {playedParts[s.part] && <CheckCircle2 className="h-3.5 w-3.5 text-emerald-400" />}
+            </button>
+          );
+        })}
+      </div>
+
+      {/* Multi-Speaker Audio Player Card */}
+      <div className="rounded-2xl bg-white border border-slate-200 p-5 space-y-3.5 shadow-xs">
+        <div className="flex flex-wrap items-center justify-between gap-4">
+          <div className="space-y-0.5">
+            <div className="text-sm font-bold text-slate-900 flex flex-wrap items-center gap-2">
+              <Headphones className="h-4 w-4 text-indigo-600" />
+              <span>{section.title}</span>
+              <span
+                className={`inline-flex items-center gap-1 rounded-full border px-2.5 py-0.5 text-[11px] font-semibold ${
+                  activeAudioEngine === "edge_tts"
+                    ? "border-indigo-200 bg-indigo-50 text-indigo-700"
+                    : "border-slate-200 bg-slate-100 text-slate-600"
+                }`}
+              >
+                {activeAudioEngine === "edge_tts" ? (
+                  <>
+                    <Sparkles className="h-3 w-3" /> Neural UK/AU Audio
+                  </>
+                ) : (
+                  "Browser Offline Voice"
+                )}
+              </span>
+            </div>
+            <p className="text-xs text-slate-600">{section.context}</p>
+          </div>
+          <div className="flex flex-wrap items-center gap-2">
+            <select
+              aria-label="Playback Speed"
+              value={rate}
+              disabled={audioLoading || (isPlaying && !audioElRef.current)}
+              onChange={(e) => {
+                const nextRate = Number(e.target.value);
+                setRate(nextRate);
+                if (audioElRef.current) {
+                  audioElRef.current.playbackRate = nextRate;
+                }
+              }}
+              className="rounded-lg border border-slate-300 bg-white px-2.5 py-1.5 text-xs font-semibold text-slate-700 disabled:opacity-50 cursor-pointer"
+            >
+              <option value={0.85}>0.85x (Slow)</option>
+              <option value={1.0}>1.0x (Exam)</option>
+              <option value={1.15}>1.15x (Fast)</option>
+            </select>
+
+            {!isPlaying ? (
+              <button
+                type="button"
+                disabled={(!ttsAvailable && !neuralAvailable) || isLockedSinglePlay || audioLoading}
+                onClick={() => void playFromTurn(0)}
+                className="inline-flex items-center gap-1.5 rounded-lg bg-indigo-600 px-4 py-2 text-xs font-semibold text-white hover:bg-indigo-700 disabled:opacity-50 cursor-pointer"
+              >
+                {audioLoading ? (
+                  <Loader2 className="h-3.5 w-3.5 animate-spin" />
+                ) : isLockedSinglePlay ? (
+                  <Lock className="h-3.5 w-3.5" />
+                ) : (
+                  <Play className="h-3.5 w-3.5" />
+                )}
+                {audioLoading
+                  ? `Preparing Part ${section.part} Audio...`
+                  : isLockedSinglePlay
+                  ? `Part ${section.part} Played Once (Locked)`
+                  : `Play Part ${section.part} Audio`}
+              </button>
+            ) : (
+              <>
+                <button
+                  type="button"
+                  onClick={togglePauseResume}
+                  className="inline-flex items-center gap-1.5 rounded-lg border border-indigo-300 bg-indigo-50 px-3.5 py-2 text-xs font-semibold text-indigo-800 hover:bg-indigo-100 cursor-pointer"
+                >
+                  {isPaused ? <Play className="h-3.5 w-3.5" /> : <Pause className="h-3.5 w-3.5" />}
+                  {isPaused ? "Resume" : "Pause"}
+                </button>
+                <button
+                  type="button"
+                  onClick={stopAudio}
+                  className="inline-flex items-center gap-1.5 rounded-lg bg-rose-600 px-3.5 py-2 text-xs font-semibold text-white hover:bg-rose-700 cursor-pointer"
+                >
+                  <Square className="h-3.5 w-3.5" /> Stop
+                </button>
+              </>
+            )}
+          </div>
+        </div>
+
+        {/* Live Speaker + Progress Bar */}
+        <div className="space-y-1.5">
+          <div className="flex items-center justify-between text-xs">
+            <span className="font-semibold text-slate-700 flex items-center gap-1.5">
+              <Volume2
+                className={`h-3.5 w-3.5 ${
+                  isPlaying && !isPaused ? "text-emerald-600 animate-pulse" : "text-slate-400"
+                }`}
+              />
+              {activeSpeaker
+                ? `Speaking now: ${activeSpeaker}${activeVoiceLabel ? ` (${activeVoiceLabel})` : ""}`
+                : audioLoading
+                ? "Synthesizing studio UK/AU neural clips..."
+                : activeAudioEngine === "edge_tts"
+                ? "Ready to play (Neural UK/AU/CA Voices — cached per turn)"
+                : ttsAvailable
+                ? "Ready to play (Offline Multi-Voice Browser TTS)"
+                : "Browser Text-to-Speech (SpeechSynthesis) is unavailable in this browser — switch to Practice Mode to view the transcript."}
+            </span>
+            <span className="font-mono text-slate-500 tabular-nums">
+              Segment {Math.min(currentTurnIdx + (isPlaying ? 1 : 0), section.script_turns.length)} /{" "}
+              {section.script_turns.length}
+            </span>
+          </div>
+          <div className="h-2 w-full rounded-full bg-slate-100 overflow-hidden">
+            <div
+              className="h-full bg-indigo-600 transition-all duration-300"
+              style={{ width: `${Math.min(100, progressPct)}%` }}
+            />
+          </div>
+        </div>
+      </div>
+
+      {/* Questions Grid */}
+      <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+        {section.questions.map((q) => {
+          const val = answers[String(q.number)] || "";
+          const isFlagged = !!flagged[q.number];
+          const graded = resultMap.get(q.number);
+          return (
+            <div
+              id={`listening-q-${q.number}`}
+              key={q.number}
+              className={`rounded-2xl border p-5 space-y-3 bg-white ${
+                graded
+                  ? graded.is_correct
+                    ? "border-emerald-300 bg-emerald-50/30"
+                    : "border-rose-300 bg-rose-50/30"
+                  : isFlagged
+                  ? "border-amber-300 bg-amber-50/30"
+                  : "border-slate-200"
+              }`}
+            >
+              <div className="flex items-center justify-between gap-2">
+                <div className="flex items-center gap-2">
+                  <span className="text-xs font-bold text-indigo-700">Question {q.number}</span>
+                  <span className="rounded-full bg-slate-100 px-2 py-0.5 text-[10px] font-semibold uppercase text-slate-600">
+                    {questionTypeLabel(q.type)}
+                  </span>
+                </div>
+                {!result && (
+                  <button
+                    type="button"
+                    onClick={() => setFlagged((f) => ({ ...f, [q.number]: !f[q.number] }))}
+                    className={`inline-flex items-center gap-1 px-2 py-0.5 rounded text-[11px] font-semibold cursor-pointer ${
+                      isFlagged
+                        ? "bg-amber-100 text-amber-800"
+                        : "text-slate-400 hover:text-slate-700 hover:bg-slate-100"
+                    }`}
+                    title="Flag question for review"
+                  >
+                    <Flag className="h-3 w-3" />
+                    {isFlagged ? "Flagged" : "Flag"}
+                  </button>
+                )}
+              </div>
+              <p className="text-sm font-medium text-slate-900">{q.prompt}</p>
+              {q.options.length > 0 ? (
+                <div className="space-y-1.5">
+                  {q.options.map((opt) => (
+                    <label
+                      key={opt}
+                      className={`flex items-center gap-2 rounded-lg border px-3 py-2 text-xs cursor-pointer transition-colors ${
+                        val === opt
+                          ? "border-indigo-500 bg-indigo-50 text-indigo-900 font-semibold"
+                          : "border-slate-200 hover:bg-slate-50"
+                      }`}
+                    >
+                      <input
+                        type="radio"
+                        name={`lq-${q.number}`}
+                        value={opt}
+                        disabled={!!result}
+                        checked={val === opt}
+                        onChange={(e) => setAnswers((a) => ({ ...a, [String(q.number)]: e.target.value }))}
+                        className="accent-indigo-600"
+                      />
+                      <span>{opt}</span>
+                    </label>
+                  ))}
+                </div>
+              ) : (
+                <input
+                  type="text"
+                  disabled={!!result}
+                  value={val}
+                  onChange={(e) => setAnswers((a) => ({ ...a, [String(q.number)]: e.target.value }))}
+                  placeholder="Type your exact answer..."
+                  className="w-full rounded-lg border border-slate-300 px-3 py-2 text-sm text-slate-900 focus:outline-none focus:ring-2 focus:ring-indigo-600"
+                />
+              )}
+
+              {graded && (
+                <div className="pt-2 border-t border-slate-200 text-xs space-y-1">
+                  <div className="flex items-center gap-1.5 font-semibold">
+                    {graded.is_correct ? (
+                      <CheckCircle2 className="h-4 w-4 text-emerald-600" />
+                    ) : (
+                      <XCircle className="h-4 w-4 text-rose-600" />
+                    )}
+                    <span className={graded.is_correct ? "text-emerald-800" : "text-rose-800"}>
+                      {graded.is_correct
+                        ? `Correct (${graded.accepted_answers?.[0] ?? "—"})`
+                        : `Your answer: "${graded.user_answer || "(blank)"}" → Accepted: ${graded.accepted_answers?.[0] ?? "—"}`}
+                    </span>
+                  </div>
+                  <p className="text-slate-600">{graded.explanation}</p>
+                </div>
+              )}
+            </div>
+          );
+        })}
+      </div>
+
+      {/* Interactive Q1–Q40 Question Navigator Palette (Answered / Flagged / Unanswered / Graded) */}
+      <div className="rounded-xl bg-white border border-slate-200 px-4 py-3 space-y-2 shadow-xs">
+        <div className="flex flex-wrap items-center justify-between gap-2 text-[11px] text-slate-500">
+          <span className="font-semibold text-slate-700">Question Navigator (Click to jump)</span>
+          <div className="flex items-center gap-3">
+            <span className="inline-flex items-center gap-1">
+              <span className="h-2.5 w-2.5 rounded-xs bg-indigo-600" /> Answered
+            </span>
+            <span className="inline-flex items-center gap-1">
+              <span className="h-2.5 w-2.5 rounded-xs bg-amber-400" /> Flagged
+            </span>
+            <span className="inline-flex items-center gap-1">
+              <span className="h-2.5 w-2.5 rounded-xs bg-slate-200" /> Unanswered
+            </span>
+          </div>
+        </div>
+        <div className="flex flex-wrap items-center gap-1.5">
+          {allQuestions.map((q) => {
+            const filled = (answers[String(q.number)] || "").trim().length > 0;
+            const isFlagged = !!flagged[q.number];
+            const graded = resultMap.get(q.number);
+            return (
+              <button
+                key={q.number}
+                type="button"
+                onClick={() => handleJumpToQuestion(q.number)}
+                className={`relative h-7 w-7 rounded-md text-xs font-bold flex items-center justify-center tabular-nums cursor-pointer transition-transform hover:scale-105 ${
+                  graded
+                    ? graded.is_correct
+                      ? "bg-emerald-600 text-white"
+                      : "bg-rose-600 text-white"
+                    : filled
+                    ? "bg-indigo-600 text-white"
+                    : "bg-slate-100 text-slate-700 hover:bg-slate-200"
+                } ${isFlagged && !graded ? "ring-2 ring-amber-400 ring-offset-1" : ""}`}
+                title={`Jump to Question ${q.number}${isFlagged ? " (Flagged)" : ""}`}
+              >
+                {q.number}
+                {isFlagged && !graded && (
+                  <span className="absolute -top-1 -right-1 h-2 w-2 rounded-full bg-amber-500" />
+                )}
+              </button>
+            );
+          })}
+        </div>
+      </div>
+
+      {/* Transcript Card: Locked in Full Exam Mode until submission */}
+      <div className="rounded-2xl bg-white border border-slate-200 p-5 space-y-3">
+        <div className="flex items-center justify-between">
+          <h2 className="text-sm font-bold text-slate-900 flex items-center gap-2">
+            Part {section.part} Audio Transcript (Study Review)
+            {mode === "full" && !result && (
+              <span className="inline-flex items-center gap-1 text-[11px] font-semibold text-amber-700 bg-amber-50 px-2 py-0.5 rounded-full">
+                <Lock className="h-3 w-3" /> Locked until submission
+              </span>
+            )}
+          </h2>
+          {(result || mode === "part") && (
+            <button
+              type="button"
+              onClick={() => setShowTranscript((v) => !v)}
+              className="text-xs font-semibold text-indigo-600 hover:text-indigo-800 cursor-pointer"
+            >
+              {showTranscript ? "Hide Transcript" : "Show Transcript"}
+            </button>
+          )}
+        </div>
+
+        {showTranscript && (result || mode === "part") && (
+          <div className="space-y-2 text-sm text-slate-700 leading-relaxed pt-2 border-t border-slate-100">
+            {section.script_turns.map((t, i) => (
+              <div
+                key={i}
+                className={`flex items-start justify-between gap-3 rounded-lg p-2 ${
+                  isPlaying && currentTurnIdx === i ? "bg-indigo-50 border border-indigo-200" : ""
+                }`}
+              >
+                <p>
+                  <span className="font-bold text-slate-900">{t.speaker}:</span>{" "}
+                  {result ? highlightEvidence(t.text, sectionEvidenceTerms) : t.text}
+                </p>
+                {mode === "part" && (
+                  <button
+                    type="button"
+                    onClick={() => playFromTurn(i)}
+                    className="shrink-0 text-[11px] font-semibold text-indigo-600 hover:text-indigo-800 px-2 py-1 rounded bg-indigo-50 cursor-pointer"
+                  >
+                    Play here
+                  </button>
+                )}
+              </div>
+            ))}
+          </div>
+        )}
+      </div>
+    </div>
+  );
+}

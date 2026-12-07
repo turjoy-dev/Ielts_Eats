@@ -1,0 +1,35 @@
+{
+  "mock_number": 5,
+  "slug": "work-and-career-ambitions",
+  "title": "Work, Productivity & Ambition",
+  "category": "Work & Career",
+  "difficulty": "Band 6.5 - 8.0",
+  "part1_questions_json": [
+    "Are you currently working or studying, and what does a typical day look like?",
+    "What time of day do you feel most focused and productive?",
+    "Do you prefer working alone or collaborating closely with a team?",
+    "What kind of work environment helps you stay calm and organized?",
+    "Do you prefer having a predictable daily schedule or varied tasks each week?"
+  ],
+  "part2_cue_card_json": {
+    "prompt": "Describe a project or goal you worked hard to accomplish.",
+    "bullets": [
+      "What the project or goal was",
+      "How you planned and organized your effort",
+      "Whether anyone helped you achieve it",
+      "Explain how you felt once it was finished"
+    ],
+    "prep_seconds": 60,
+    "speak_seconds": 120,
+    "rounding_off_questions": [
+      "Would you approach a similar project differently if you had to do it again?",
+      "Did completing that goal lead to new opportunities for you?"
+    ]
+  },
+  "part3_questions_json": [
+    "What factors matter more to job satisfaction today: high salary or work-life balance?",
+    "How has remote work changed how managers evaluate employee performance?",
+    "Should countries experiment with a four-day working week?",
+    "Why do some professionals choose meaningful lower-paid careers over lucrative corporate roles?"
+  ]
+}

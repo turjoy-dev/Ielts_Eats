@@ -1,0 +1,34 @@
+{
+  "mock_number": 32,
+  "slug": "remote-and-hybrid-work-culture",
+  "title": "Remote & Hybrid Work Culture",
+  "category": "Work & Economy",
+  "difficulty": "Band 6.5 - 8.5",
+  "part1_questions_json": [
+    "Do you prefer studying or working in a quiet room at home or in a busy public place like a library?",
+    "What makes a desk or workspace feel comfortable to you?",
+    "How often do you use video calls to collaborate with classmates or colleagues?",
+    "Do you find it easy to switch off from work or study at the end of the day?"
+  ],
+  "part2_cue_card_json": {
+    "prompt": "Describe an online meeting, remote class, or virtual collaboration that went particularly well.",
+    "bullets": [
+      "What the meeting or class was about",
+      "Who participated and where people were joining from",
+      "What made the session engaging and productive",
+      "Explain how it compared to meeting face to face"
+    ],
+    "rounding_off_questions": [
+      "Would you like to work with that same group remotely again?",
+      "Do you generally turn your camera on during video sessions?"
+    ],
+    "prep_seconds": 60,
+    "speak_seconds": 120
+  },
+  "part3_questions_json": [
+    "How does permanent hybrid work affect mentorship and informal learning for junior employees?",
+    "What happens to downtown commercial districts and transit revenues when offices sit half-empty?",
+    "Should workers have a legal right to disconnect from work messages outside contracted hours?",
+    "Can remote hiring genuinely narrow income gaps between capital cities and smaller regional towns?"
+  ]
+}

@@ -1,0 +1,633 @@
+{
+  "slug": "academic-full-mock-01",
+  "title": "Reading Mock 01 — Sponge Cities, Sleep Memory Consolidation & Concert Hall Acoustics",
+  "exam_track": "Academic",
+  "duration_minutes": 60,
+  "passages_json": [
+    {
+      "id": "p1",
+      "title": "Passage 1: Sponge Cities and the Redesign of Urban Water (Q1–13)",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "For more than a century, municipal engineers treated rainwater as a nuisance to be expelled from cities as rapidly as possible. Concrete storm drains, impermeable asphalt boulevards, and channelized rivers were engineered to move runoff away from commercial districts before puddles could form. Yet as extreme cloudbursts intensify and paved urban surfaces expand, this gray-infrastructure model has repeatedly overwhelmed downstream treatment plants and triggered costly flash floods."
+        },
+        {
+          "label": "B",
+          "text": "In response, landscape architect Kongjian Yu and urban hydrologists across Asia and Europe championed the 'sponge city' philosophy. Rather than fighting rainfall with higher concrete floodwalls, a sponge city absorbs, filters, and stores stormwater right where it falls. Permeable pavements replace sealed asphalt, sunken bioswales line residential streets, and restored urban wetlands act as natural retention basins during seasonal monsoons."
+        },
+        {
+          "label": "C",
+          "text": "Pilot data collected between 2016 and 2023 in Wuhan and Shenzhen demonstrate measurable financial and ecological returns. By integrating green roofs and interconnected retention parks, retrofitted districts captured over 70 percent of annual rainfall on site, reducing peak storm-drain loads and cutting municipal park irrigation bills by nearly 40 percent during dry months. Equally important, the shaded wetlands lowered surrounding street temperatures by up to 2.4 degrees Celsius during summer heatwaves."
+        },
+        {
+          "label": "D",
+          "text": "The ecological benefits extend well beyond flood control. When rainwater percolates through layered gravel beds and native reed roots, heavy metals such as zinc and copper washed off vehicle brake pads are trapped before reaching local rivers. Biologists monitoring Shenzhen's restored Dasha River corridor recorded a return of 28 native bird species and a sharp rebound in freshwater insect populations within five years of removing the concrete embankment."
+        },
+        {
+          "label": "E",
+          "text": "Critics caution, however, that green infrastructure is not a universal panacea. During rare, catastrophic typhoons that dump 300 millimeters of rain in a single day, saturated soils cannot absorb additional water fast enough without deep underground drainage tunnels. Furthermore, permeable pavers require periodic vacuum sweeping; if clogged with construction silt or fallen leaves, their drainage capacity drops sharply within three years."
+        },
+        {
+          "label": "F",
+          "text": "Consequently, leading urban planners now advocate a hybrid 'gray-and-green' strategy. Cities such as Rotterdam and Singapore pair rooftop cisterns and public water plazas—basketball courts designed to double as temporary stormwater basins—with high-capacity pumping stations. This layered resilience ensures that everyday storms nourish urban greenery while extreme weather events are still safely diverted away from hospitals and subway lines."
+        }
+      ],
+      "questions": [
+        {
+          "number": 1,
+          "type": "TFNG",
+          "prompt": "Traditional 20th-century drainage engineering aimed to keep rainwater stored beneath city streets.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "FALSE"
+          ],
+          "explanation": "Paragraph A states engineers treated rainwater as a nuisance 'to be expelled from cities as rapidly as possible'."
+        },
+        {
+          "number": 2,
+          "type": "TFNG",
+          "prompt": "Retrofitted districts in Wuhan and Shenzhen absorbed over 70 percent of their annual rainfall on site.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "TRUE"
+          ],
+          "explanation": "Paragraph C explicitly reports retrofitted districts 'captured over 70 percent of annual rainfall on site'."
+        },
+        {
+          "number": 3,
+          "type": "TFNG",
+          "prompt": "Wuhan spent a larger municipal budget on sponge-city parks than Shenzhen did.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "NOT GIVEN"
+          ],
+          "explanation": "Paragraph C cites pilot data from both cities but never compares their budgets."
+        },
+        {
+          "number": 4,
+          "type": "TFNG",
+          "prompt": "Removing concrete embankments along Shenzhen's Dasha River coincided with the return of native birds.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "TRUE"
+          ],
+          "explanation": "Paragraph D notes a return of 28 native bird species within five years of removing the concrete embankment."
+        },
+        {
+          "number": 5,
+          "type": "TFNG",
+          "prompt": "Rotterdam was the very first city in Europe to ban impermeable asphalt parking lots.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "NOT GIVEN"
+          ],
+          "explanation": "Paragraph F mentions Rotterdam's water plazas, not a ban on asphalt parking lots."
+        },
+        {
+          "number": 6,
+          "type": "FILL_BLANK",
+          "prompt": "During summer heatwaves, shaded urban wetlands lowered surrounding street temperatures by up to ______ degrees Celsius. (Write a number)",
+          "options": [],
+          "accepted_answers": [
+            "2.4"
+          ],
+          "explanation": "Paragraph C: 'lowered surrounding street temperatures by up to 2.4 degrees Celsius'."
+        },
+        {
+          "number": 7,
+          "type": "FILL_BLANK",
+          "prompt": "Municipal park irrigation costs fell by nearly ______ percent during dry months in retrofitted districts. (Write a number)",
+          "options": [],
+          "accepted_answers": [
+            "40"
+          ],
+          "explanation": "Paragraph C: 'cutting municipal park irrigation bills by nearly 40 percent'."
+        },
+        {
+          "number": 8,
+          "type": "FILL_BLANK",
+          "prompt": "Gravel beds and reed roots trap heavy metals like zinc and copper washed off vehicle ______ pads. (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "brake"
+          ],
+          "explanation": "Paragraph D: 'washed off vehicle brake pads are trapped before reaching local rivers.'"
+        },
+        {
+          "number": 9,
+          "type": "FILL_BLANK",
+          "prompt": "If permeable pavers become clogged with construction ______, their drainage performance drops steeply within three years. (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "silt"
+          ],
+          "explanation": "Paragraph E: 'if clogged with construction silt or fallen leaves'."
+        },
+        {
+          "number": 10,
+          "type": "FILL_BLANK",
+          "prompt": "Public water plazas in Rotterdam and Singapore include ______ courts designed to double as stormwater basins. (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "basketball"
+          ],
+          "explanation": "Paragraph F: 'basketball courts designed to double as temporary stormwater basins'."
+        },
+        {
+          "number": 11,
+          "type": "MCQ",
+          "prompt": "What is the main weakness of sponge-city green infrastructure during catastrophic typhoons (Paragraph E)?",
+          "options": [
+            "A. Green roofs collapse under heavy wind loads.",
+            "B. Saturated soils cannot absorb 300mm of daily rainfall fast enough without underground tunnels.",
+            "C. Native reeds die when exposed to freshwater runoff.",
+            "D. Vacuum sweepers cannot operate during winter months."
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Saturated soils cannot absorb 300mm of daily rainfall fast enough without underground tunnels."
+          ],
+          "explanation": "Paragraph E states saturated soils cannot absorb 300mm of rain in a single day without deep underground tunnels."
+        },
+        {
+          "number": 12,
+          "type": "MCQ",
+          "prompt": "Which paragraph explains how stormwater filtration prevents traffic pollutants from entering rivers?",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F"
+          ],
+          "accepted_answers": [
+            "D"
+          ],
+          "explanation": "Paragraph D describes trapping zinc and copper from brake pads before they reach local rivers."
+        },
+        {
+          "number": 13,
+          "type": "MCQ",
+          "prompt": "Why do planners now favor a hybrid 'gray-and-green' approach (Paragraph F)?",
+          "options": [
+            "A. It eliminates the need for any pumping stations.",
+            "B. It handles routine rainfall naturally while still protecting critical infrastructure during extreme storms.",
+            "C. It is less expensive than maintaining concrete embankments.",
+            "D. It replaces all subway tunnels with open retention wetlands."
+          ],
+          "accepted_answers": [
+            "B",
+            "B. It handles routine rainfall naturally while still protecting critical infrastructure during extreme storms."
+          ],
+          "explanation": "Paragraph F explains everyday storms nourish greenery while extreme events are diverted away from hospitals and subways."
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "title": "Passage 2: How Sleep Consolidates Human Memory and Insight (Q14–26)",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Long after a student closes a textbook, the sleeping brain remains intensely active. Functional neuroimaging shows that newly encoded facts initially reside in the hippocampus, a seahorse-shaped medial temporal structure ideal for rapid, temporary storage. Because hippocampal capacity is limited, the brain must regularly transfer fragile new memories into the sprawling neural networks of the neocortex for durable long-term integration."
+        },
+        {
+          "label": "B",
+          "text": "This transfer occurs largely during deep slow-wave sleep, when cortical neurons fire in broad, rhythmic oscillations. Synchronized high-frequency bursts known as sleep spindles—each lasting roughly half a second—coordinate the replay of daytime experiences at up to ten times their original speed. Researchers who gently disrupt slow-wave oscillations with soft acoustic tones consistently observe lower next-day recall of newly studied vocabulary lists."
+        },
+        {
+          "label": "C",
+          "text": "Rapid eye movement (REM) sleep appears to play a complementary but distinct cognitive role. Whereas slow-wave sleep stabilizes factual declarative memories, REM sleep strengthens distant associative links across unrelated domains. In a controlled trial in Lübeck, volunteers trained on a tedious mathematical sequence task were 32 percent more likely to uncover a hidden logical shortcut after a full night containing normal REM cycles than after an equivalent period of daytime wakefulness."
+        },
+        {
+          "label": "D",
+          "text": "Equally vital is the 'synaptic homeostasis' process proposed by neuroscientists Giulio Tononi and Chiara Cirelli. Throughout waking hours, constant sensory learning strengthens millions of synaptic connections, consuming metabolic energy and creating background neural noise. During sleep, the brain selectively prunes weak, incidental connections while preserving strongly activated pathways—effectively raising the signal-to-noise ratio so learners wake with renewed capacity to absorb fresh material."
+        },
+        {
+          "label": "E",
+          "text": "Chronic sleep restriction breaks this learning pipeline before consolidation even begins. In one university study, participants restricted to five hours of sleep for four consecutive nights exhibited a 40 percent drop in hippocampal activation when attempting to memorize new word pairs. Although moderate doses of caffeine temporarily masked their subjective drowsiness, caffeine completely failed to restore hippocampal encoding efficiency."
+        },
+        {
+          "label": "F",
+          "text": "These findings carry direct implications for school schedules and exam preparation. Districts that shifted high-school start times later by 45 minutes recorded measurable improvements in morning attendance, standardized test scores, and adolescent mood stability. For adult exam candidates as well, spacing revision across several well-slept nights reliably outperforms marathon all-night cramming sessions."
+        }
+      ],
+      "questions": [
+        {
+          "number": 14,
+          "type": "FILL_BLANK",
+          "prompt": "Newly encoded facts are stored temporarily in the ______. (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "hippocampus"
+          ],
+          "explanation": "Paragraph A: 'newly encoded facts initially reside in the hippocampus'."
+        },
+        {
+          "number": 15,
+          "type": "FILL_BLANK",
+          "prompt": "High-frequency bursts called sleep ______ coordinate neural replay during slow-wave sleep. (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "spindles"
+          ],
+          "explanation": "Paragraph B: 'Synchronized high-frequency bursts known as sleep spindles'."
+        },
+        {
+          "number": 16,
+          "type": "FILL_BLANK",
+          "prompt": "During slow-wave sleep, daytime neural patterns can replay at up to ______ times their original speed. (Write a number or word)",
+          "options": [],
+          "accepted_answers": [
+            "10",
+            "ten"
+          ],
+          "explanation": "Paragraph B: 'at up to ten times their original speed'."
+        },
+        {
+          "number": 17,
+          "type": "FILL_BLANK",
+          "prompt": "In the Lübeck study, volunteers who slept normally were ______ percent more likely to spot a hidden shortcut. (Write a number)",
+          "options": [],
+          "accepted_answers": [
+            "32"
+          ],
+          "explanation": "Paragraph C: 'were 32 percent more likely to uncover a hidden logical shortcut'."
+        },
+        {
+          "number": 18,
+          "type": "FILL_BLANK",
+          "prompt": "Tononi and Cirelli describe sleep's selective pruning of weak connections as synaptic ______. (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "homeostasis"
+          ],
+          "explanation": "Paragraph D: \"the 'synaptic homeostasis' process proposed by neuroscientists Giulio Tononi and Chiara Cirelli.\""
+        },
+        {
+          "number": 19,
+          "type": "TFNG",
+          "prompt": "REM sleep is mainly responsible for memorizing isolated vocabulary lists rather than finding creative shortcuts.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "FALSE"
+          ],
+          "explanation": "Paragraph C contrasts slow-wave sleep (factual memories) with REM sleep (distant associative links and shortcuts)."
+        },
+        {
+          "number": 20,
+          "type": "TFNG",
+          "prompt": "Disrupting slow-wave sleep with gentle acoustic tones reduces next-day vocabulary recall.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "TRUE"
+          ],
+          "explanation": "Paragraph B explicitly confirms lower next-day recall of vocabulary lists after soft acoustic disruption."
+        },
+        {
+          "number": 21,
+          "type": "TFNG",
+          "prompt": "Caffeine helped sleep-restricted students feel less sleepy and restored their memory encoding efficiency.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "FALSE"
+          ],
+          "explanation": "Paragraph E states caffeine masked subjective drowsiness 'yet completely failed to restore hippocampal encoding efficiency'."
+        },
+        {
+          "number": 22,
+          "type": "TFNG",
+          "prompt": "Older adults experience shorter sleep spindles than university students.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "NOT GIVEN"
+          ],
+          "explanation": "Paragraph B discusses sleep spindles, but age differences in sleep spindle duration are not mentioned anywhere in the passage."
+        },
+        {
+          "number": 23,
+          "type": "MCQ",
+          "prompt": "Which paragraph explains why the brain trims weaker neural connections overnight?",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F"
+          ],
+          "accepted_answers": [
+            "D"
+          ],
+          "explanation": "Paragraph D explains synaptic homeostasis and pruning weak connections to raise signal-to-noise ratio."
+        },
+        {
+          "number": 24,
+          "type": "MCQ",
+          "prompt": "In Paragraph E, limiting volunteers to five hours of sleep for four nights led to:",
+          "options": [
+            "A. A 32 percent rise in REM shortcuts",
+            "B. A 40 percent drop in hippocampal activation during learning",
+            "C. Complete elimination of sleep spindles",
+            "D. Improved focus when paired with caffeine"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. A 40 percent drop in hippocampal activation during learning"
+          ],
+          "explanation": "Paragraph E reports a 40 percent drop in hippocampal activation when memorizing new word pairs."
+        },
+        {
+          "number": 25,
+          "type": "MCQ",
+          "prompt": "What policy outcome is reported in Paragraph F when high schools started 45 minutes later?",
+          "options": [
+            "A. Students needed fewer textbooks.",
+            "B. Morning attendance, test scores, and mood stability improved.",
+            "C. Afternoon sports participation declined.",
+            "D. Teachers shortened class lengths."
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Morning attendance, test scores, and mood stability improved."
+          ],
+          "explanation": "Paragraph F cites improvements in morning attendance, standardized test scores, and adolescent mood stability."
+        },
+        {
+          "number": 26,
+          "type": "MCQ",
+          "prompt": "What is the author's main takeaway for exam candidates in Paragraph F?",
+          "options": [
+            "A. Cramming overnight works well if followed by coffee.",
+            "B. Spacing study across multiple well-rested nights beats all-night cramming.",
+            "C. Studying right before dawn improves hippocampal storage.",
+            "D. REM sleep matters more than slow-wave sleep for exams."
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Spacing study across multiple well-rested nights beats all-night cramming."
+          ],
+          "explanation": "Paragraph F concludes that spacing revision across several well-slept nights reliably outperforms marathon all-night cramming."
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "title": "Passage 3: The Lost Craft of Concert Hall Acoustics (Q27–40)",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Why do conductors and audiences still revere 19th-century 'shoebox' concert halls—such as Vienna's Musikverein and Amsterdam's Concertgebouw—despite more than a century of acoustic engineering software? Acousticians point first to lateral reflections: narrow, tall parallel sidewalls bounce sound waves toward listeners' ears from the left and right within 80 milliseconds of the direct sound, creating an enveloping warmth that wide fan-shaped auditoriums struggle to replicate."
+        },
+        {
+          "label": "B",
+          "text": "Surface ornament also performs an unexpected physical duty. Far from being mere Victorian excess, gilded caryatids, deep plaster coffers, and ornate balcony fronts act as broadband sound diffusers. They scatter high-frequency acoustic energy evenly across the hall instead of bouncing it back as harsh slap-echoes. When mid-20th-century modernist architects replaced plaster ornament with vast, flat concrete panels, orchestras immediately complained that musicians could scarcely hear one another across the stage."
+        },
+        {
+          "label": "C",
+          "text": "The cautionary tale of New York's Philharmonic Hall—opened in 1962—reshaped modern acoustic science. Seeking to maximize ticket revenue, planners expanded seating capacity to over 2,600 seats and suspended adjustable fiberglass 'clouds' from the ceiling. Unfortunately, the suspended panels scattered low-frequency bass notes unevenly, leaving cellos sounding thin and forcing multiple multimillion-dollar renovations over the following decades."
+        },
+        {
+          "label": "D",
+          "text": "In the 1960s, German architect Hans Scharoun broke cleanly with both the shoebox and fan templates in designing the Berlin Philharmonie. Placing the orchestra at the geometric center, he surrounded musicians with terraced 'vineyard' seating blocks angled toward the stage. Although critics feared sound behind the orchestra would suffer, the low parapet walls separating each seating terrace delivered strong early lateral reflections to nearly every listener."
+        },
+        {
+          "label": "E",
+          "text": "Today's acousticians combine laser-scanned 1:10 scale models with computer ray-tracing simulations before a single foundation pile is poured. In Hamburg's Elbphilharmonie, acoustician Yasuhisa Toyota worked with parametric algorithms to mill 10,000 unique gypsum-fiber wall panels—each carved with microscopic cells tailored to diffuse exact frequency bands across the vineyard auditorium."
+        },
+        {
+          "label": "F",
+          "text": "Yet even the finest digital simulation cannot fully quantify musical intimacy. Reverberation time—ideally around 2.0 seconds for Romantic symphonies—must still be balanced against clarity for rapid Baroque passages. As Toyota himself observes, a concert hall is ultimately a giant musical instrument whose true character only reveals itself once real musicians and an audience fill its seats."
+        }
+      ],
+      "questions": [
+        {
+          "number": 27,
+          "type": "YNNG",
+          "prompt": "Wide fan-shaped auditoriums easily match the lateral sound envelopment of classic 19th-century shoebox halls.",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "NO"
+          ],
+          "explanation": "Paragraph A explicitly states wide fan-shaped auditoriums 'struggle to replicate' the lateral reflections of shoebox halls."
+        },
+        {
+          "number": 28,
+          "type": "YNNG",
+          "prompt": "Decorative statues and coffered ceilings in historic halls serve a practical acoustic purpose.",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "YES"
+          ],
+          "explanation": "Paragraph B explains gilded statues and plaster coffers act as broadband sound diffusers."
+        },
+        {
+          "number": 29,
+          "type": "YNNG",
+          "prompt": "Amsterdam's Concertgebouw is more expensive to heat than Vienna's Musikverein.",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "NOT GIVEN"
+          ],
+          "explanation": "Paragraph A mentions both Amsterdam's Concertgebouw and Vienna's Musikverein, but heating costs are never mentioned anywhere in the passage."
+        },
+        {
+          "number": 30,
+          "type": "YNNG",
+          "prompt": "Replacing plaster ornament with flat concrete walls improved musicians' ability to hear each other on stage.",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "NO"
+          ],
+          "explanation": "Paragraph B states orchestras complained musicians 'could scarcely hear one another across the stage'."
+        },
+        {
+          "number": 31,
+          "type": "YNNG",
+          "prompt": "Digital simulations can now predict every subtle aspect of a hall's musical character before anyone plays inside it.",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "NO"
+          ],
+          "explanation": "Paragraph F notes digital simulation cannot fully quantify musical intimacy and true character only appears once musicians and audiences fill the hall."
+        },
+        {
+          "number": 32,
+          "type": "FILL_BLANK",
+          "prompt": "In classic shoebox halls, narrow parallel walls deliver ______ reflections within 80 milliseconds. (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "lateral"
+          ],
+          "explanation": "Paragraph A: 'Acousticians point first to lateral reflections'."
+        },
+        {
+          "number": 33,
+          "type": "FILL_BLANK",
+          "prompt": "New York's 1962 Philharmonic Hall suspended adjustable ______ panels ('clouds') that weakened bass notes. (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "fiberglass"
+          ],
+          "explanation": "Paragraph C: \"suspended adjustable fiberglass 'clouds' from the ceiling\"."
+        },
+        {
+          "number": 34,
+          "type": "FILL_BLANK",
+          "prompt": "Hans Scharoun pioneered terraced ______ seating blocks around a central orchestra in Berlin. (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "vineyard"
+          ],
+          "explanation": "Paragraph D: \"surrounded musicians with terraced 'vineyard' seating blocks\"."
+        },
+        {
+          "number": 35,
+          "type": "FILL_BLANK",
+          "prompt": "Hamburg's Elbphilharmonie uses 10,000 individually milled gypsum-______ wall panels. (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "fiber",
+            "fibre"
+          ],
+          "explanation": "Paragraph E: 'mill 10,000 unique gypsum-fiber wall panels'."
+        },
+        {
+          "number": 36,
+          "type": "FILL_BLANK",
+          "prompt": "The ideal reverberation time for Romantic symphonies is roughly ______ seconds. (Write a number)",
+          "options": [],
+          "accepted_answers": [
+            "2.0",
+            "2"
+          ],
+          "explanation": "Paragraph F: 'Reverberation time—ideally around 2.0 seconds for Romantic symphonies'."
+        },
+        {
+          "number": 37,
+          "type": "MCQ",
+          "prompt": "Why did New York's Philharmonic Hall expand capacity to over 2,600 seats in 1962?",
+          "options": [
+            "A. To copy the layout of Berlin's Philharmonie",
+            "B. To maximize ticket revenue",
+            "C. To improve low-frequency cello resonance",
+            "D. To accommodate larger Baroque choirs"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. To maximize ticket revenue"
+          ],
+          "explanation": "Paragraph C: 'Seeking to maximize ticket revenue, planners expanded seating capacity to over 2,600 seats'."
+        },
+        {
+          "number": 38,
+          "type": "MCQ",
+          "prompt": "How did the Berlin Philharmonie solve critics' worries about early reflections?",
+          "options": [
+            "A. By installing thick velvet curtains around the stage",
+            "B. By using low parapet walls between seating terraces to bounce lateral sound",
+            "C. By raising the ceiling height by ten meters",
+            "D. By hiding speakers beneath audience seats"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. By using low parapet walls between seating terraces to bounce lateral sound"
+          ],
+          "explanation": "Paragraph D explains the low parapet walls separating each seating terrace delivered strong early lateral reflections."
+        },
+        {
+          "number": 39,
+          "type": "MCQ",
+          "prompt": "What physical testing tool do modern acousticians still pair with computer ray-tracing (Paragraph E)?",
+          "options": [
+            "A. Full-size cardboard walls",
+            "B. Laser-scanned 1:10 scale models",
+            "C. Underwater sonar tanks",
+            "D. Vintage vinyl recordings"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Laser-scanned 1:10 scale models"
+          ],
+          "explanation": "Paragraph E: 'combine laser-scanned 1:10 scale models with computer ray-tracing simulations'."
+        },
+        {
+          "number": 40,
+          "type": "MCQ",
+          "prompt": "Which metaphor does Yasuhisa Toyota use to describe a concert hall in Paragraph F?",
+          "options": [
+            "A. A precision laboratory",
+            "B. A giant musical instrument",
+            "C. A marble cathedral",
+            "D. An acoustic telescope"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. A giant musical instrument"
+          ],
+          "explanation": "Paragraph F: 'a concert hall is ultimately a giant musical instrument'."
+        }
+      ]
+    }
+  ],
+  "mock_number": 1,
+  "exam_standard": "2026 CD-IELTS"
+}

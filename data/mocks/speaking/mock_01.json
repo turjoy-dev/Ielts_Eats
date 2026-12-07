@@ -1,0 +1,35 @@
+{
+  "mock_number": 1,
+  "slug": "tech-and-daily-habits",
+  "title": "Technology & Digital Habits",
+  "category": "Technology",
+  "difficulty": "Band 6.5 - 8.5",
+  "part1_questions_json": [
+    "What piece of technology do you rely on most in your daily routine, and why?",
+    "Do you prefer reading news and books on a screen or on paper?",
+    "Has your daily screen time changed over the past few years?",
+    "Do you like trying out newly released gadgets, or do you wait until they become mainstream?",
+    "How do you usually back up important personal documents and photos?"
+  ],
+  "part2_cue_card_json": {
+    "prompt": "Describe a piece of software or an app that has made your work or studies significantly easier.",
+    "bullets": [
+      "What the app or software is and when you started using it",
+      "What specific problem it helps you solve",
+      "How often you use it during a typical week",
+      "Explain why you would or would not recommend it to others"
+    ],
+    "prep_seconds": 60,
+    "speak_seconds": 120,
+    "rounding_off_questions": [
+      "Do most of your colleagues or classmates use the same tool?",
+      "Would you be willing to pay a monthly subscription for it if it were no longer free?"
+    ]
+  },
+  "part3_questions_json": [
+    "Do you think heavy reliance on digital tools is weakening people's memory and problem-solving skills?",
+    "How should governments regulate artificial intelligence in schools and universities?",
+    "Will older generations always struggle to keep up with rapid technological change?",
+    "How might constant smartphone notifications affect young people's ability to sustain deep focus?"
+  ]
+}

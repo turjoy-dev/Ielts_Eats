@@ -1,0 +1,81 @@
+{
+  "mock_number": 17,
+  "slug": "writing-academic-mock-17",
+  "title": "Academic Writing Mock 17: Historic Dockyard Map & Cultural Heritage",
+  "exam_track": "Academic",
+  "duration_minutes": 60,
+  "task1": {
+    "slug": "t1-m17-port-alder-dockyard-map",
+    "task_type": "TASK_1",
+    "exam_track": "Academic",
+    "category": "Map Comparison",
+    "title": "Transformation of Port Alder Historic Dockyard (1990 vs. 2025)",
+    "prompt_text": "The two maps compare the layout of Port Alder's former shipbuilding dockyard in 1990 and following its conversion into a mixed-use eco-district in 2025. Summarize the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.",
+    "chart_data_json": {
+      "type": "map_comparison",
+      "caption": "Port Alder Historic Dockyard Eco-District Conversion (1990 vs. 2025)",
+      "before_year": "1990",
+      "after_year": "2025",
+      "zones": [
+        {
+          "position": "North Drydocks",
+          "before": "Two concrete ship-repair drydocks & gantry cranes",
+          "after": "Sunken amphitheatre & solar-heated public lido",
+          "x": 50,
+          "y": 18,
+          "category_before": "industrial",
+          "category_after": "water"
+        },
+        {
+          "position": "West Foundry",
+          "before": "Brick iron foundry & coal storage yard",
+          "after": "Adaptive-reuse artisan food hall & craft studios",
+          "x": 18,
+          "y": 50,
+          "category_before": "industrial",
+          "category_after": "commercial"
+        },
+        {
+          "position": "Central Timber Slipway",
+          "before": "Timber launch ramp & security fence",
+          "after": "Car-free boardwalk & electric water-taxi pier",
+          "x": 50,
+          "y": 52,
+          "category_before": "transport",
+          "category_after": "transport"
+        },
+        {
+          "position": "East Container Yard",
+          "before": "Asphalt freight container depot",
+          "after": "Low-carbon timber apartments & community orchard",
+          "x": 82,
+          "y": 50,
+          "category_before": "industrial",
+          "category_after": "residential"
+        },
+        {
+          "position": "South Embankment",
+          "before": "Cargo railway spur & fuel tanks",
+          "after": "Flood-absorbing reed meadow & cycle greenway",
+          "x": 50,
+          "y": 82,
+          "category_before": "industrial",
+          "category_after": "green"
+        }
+      ]
+    },
+    "min_words": 150,
+    "recommended_minutes": 20
+  },
+  "task2": {
+    "slug": "t2-m17-historic-preservation-vs-highrises",
+    "task_type": "TASK_2",
+    "exam_track": "Academic",
+    "category": "Discussion (Both Views)",
+    "title": "Preserving Historic Architecture vs. Modern High-Density Housing",
+    "prompt_text": "Some urban planners contend that aging historic buildings in crowded cities should be replaced with modern high-rise housing to ease shortages, while others insist strict architectural preservation protects irreplaceable cultural identity. Discuss both views and give your own opinion.\n\nWrite at least 250 words.",
+    "chart_data_json": null,
+    "min_words": 250,
+    "recommended_minutes": 40
+  }
+}

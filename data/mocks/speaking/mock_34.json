@@ -1,0 +1,34 @@
+{
+  "mock_number": 34,
+  "slug": "digital-identity-biometrics-trust",
+  "title": "Digital Identity, Biometrics & Online Trust",
+  "category": "Technology & Law",
+  "difficulty": "Band 7.0 - 9.0",
+  "part1_questions_json": [
+    "Do you unlock your phone with a fingerprint, face scan, or numeric passcode?",
+    "How comfortable do you feel completing banking or government paperwork entirely online?",
+    "Have you ever forgotten a crucial password and had to recover an account?",
+    "Do you prefer receiving paper receipts and tickets or keeping everything in digital wallets?"
+  ],
+  "part2_cue_card_json": {
+    "prompt": "Describe an online public service or digital banking feature that saved you significant time.",
+    "bullets": [
+      "What service it was and why you needed it",
+      "How the process used to work in person",
+      "How smooth or reliable the digital version felt",
+      "Explain whether you think everyone can use such services equally easily"
+    ],
+    "rounding_off_questions": [
+      "Have you helped an older family member use a similar digital service?",
+      "Do you still keep printed copies of important records just in case?"
+    ],
+    "prep_seconds": 60,
+    "speak_seconds": 120
+  },
+  "part3_questions_json": [
+    "What risks arise when national identity systems rely heavily on centralized biometric databases?",
+    "How can governments ensure citizens without smartphones are not excluded from essential digital services?",
+    "Why are AI-generated deepfakes making online identity verification far more challenging for banks and courts?",
+    "Should individuals have a strict legal right to demand that private companies erase their personal digital footprint?"
+  ]
+}

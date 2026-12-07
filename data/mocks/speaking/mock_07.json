@@ -1,0 +1,35 @@
+{
+  "mock_number": 7,
+  "slug": "health-and-fitness-routines",
+  "title": "Health, Sleep & Fitness",
+  "category": "Health",
+  "difficulty": "Band 6.0 - 8.0",
+  "part1_questions_json": [
+    "What do you usually do to stay physically active during a busy week?",
+    "How many hours of sleep do you typically need to feel refreshed?",
+    "Do you think people in your country eat more healthily today than ten years ago?",
+    "Do you prefer exercising indoors at a gym or outdoors in fresh air?",
+    "What helps you relax after a physically tiring day?"
+  ],
+  "part2_cue_card_json": {
+    "prompt": "Describe a healthy habit you adopted or would like to adopt.",
+    "bullets": [
+      "What the habit is",
+      "How and when you practice it",
+      "What motivated you to start it",
+      "Explain how it improves your physical or mental wellbeing"
+    ],
+    "prep_seconds": 60,
+    "speak_seconds": 120,
+    "rounding_off_questions": [
+      "Have you encouraged any friends or relatives to try this healthy habit?",
+      "Is it easy to keep up with it when you are traveling or under exam stress?"
+    ]
+  },
+  "part3_questions_json": [
+    "Why do modern office workers struggle to maintain consistent exercise routines?",
+    "Should preventive healthcare receive more government funding than hospital treatment?",
+    "How effective are fitness wearables and health apps at changing long-term behavior?",
+    "What responsibility do food manufacturers have to reduce sugar and sodium in everyday groceries?"
+  ]
+}

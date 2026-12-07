@@ -1,0 +1,628 @@
+{
+  "mock_number": 8,
+  "exam_standard": "2026 CD-IELTS",
+  "slug": "academic-full-mock-08",
+  "title": "Reading Mock 08 — Medieval Watermills, Peatland Carbon & Universal Basic Services",
+  "exam_track": "Academic",
+  "duration_minutes": 60,
+  "passages_json": [
+    {
+      "id": "p1",
+      "title": "Passage 1: Medieval Tidal and River Watermills in European Industry (Q1–13)",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Popular histories often portray Europe's Middle Ages as a technologically stagnant interlude waiting for eighteenth-century steam engines to ignite mechanization. Yet surviving royal charters, monastic ledgers, and archaeological river surveys tell a far more vigorous story. By the time William the Conqueror's scribes compiled the Domesday Book across southern and central England in 1086, they catalogued more than six thousand operational watermills—roughly one mechanized installation for every fifty rural households. Rather than a modest curiosity limited to grinding grain, hydraulic power steadily became the industrial backbone of medieval Europe, liberating thousands of hours of manual labour previously expended at hand querns. Parallel inventories from northern France, Lombardy, and the Rhineland reveal comparably dense concentrations of timber gears, millponds, and stone races transforming river valleys into interconnected energy corridors."
+        },
+        {
+          "label": "B",
+          "text": "Engineering sophistication evolved rapidly in response to diverse hydrological landscapes. Along swift upland streams, builders favoured overshot wheels, where wooden chutes directed water onto the top buckets so gravitational weight maximized torque even from modest flow rates. Across sluggish lowland rivers, undershot wheels dipped broad paddles directly into passing currents, while along Atlantic estuaries from Brittany to Suffolk, coastal engineers built ingenious tidal mills. These coastal installations trapped incoming high-tide seawater behind sluice-gated earthen causeways and released it through turbine-like chutes at low ebb, harvesting predictable twice-daily energy independent of summer droughts. On wide navigable rivers such as the Seine and the Danube, millwrights even moored floating boat-mills beneath stone bridge piers, repositioning their wooden hulls seasonally to chase the swiftest mid-channel current."
+        },
+        {
+          "label": "C",
+          "text": "The decisive leap from agrarian milling to multi-sector proto-industry occurred through the widespread adoption of the camshaft—a rotating wooden axle fitted with projecting wooden lugs that converted smooth circular wheel motion into rhythmic reciprocating hammering. Between the eleventh and fourteenth centuries, monastic orders—most notably Cistercian abbeys—deployed water-powered trip-hammers to full woollen cloth, crush iron ore, pump mine shafts, bark-tan leather, and pulp linen rags into paper. A single water-driven fulling mill could thicken and cleanse more bolts of woollen fabric in one afternoon than forty labourers trampling cloth barefoot in wooden tubs, triggering dramatic shifts in regional textile geography. In England's Cotswolds and Yorkshire valleys, rural clothiers steadily outcompeted urban hand-fulling guilds located along sluggish lowland streams, migrating woollen manufacturing toward steeper hill catchments with abundant falling water."
+        },
+        {
+          "label": "D",
+          "text": "Expanding hydraulic networks inevitably provoked fierce legal disputes over river governance. Building a milldam raised upstream water levels, sometimes flooding neighbouring meadows or silting navigable barge channels, while diverting water into mill leats starved downstream fisheries and rival millers. Medieval court rolls are filled with meticulously negotiated water-sharing charters specifying exact weir heights, seasonal sluice opening times, and mandatory fish passes for migrating eels and salmon. Far from operating in an unregulated wilderness, medieval hydraulic industry depended on dense institutional law balancing competing riparian rights. In southern France, townspeople even formed early joint-stock milling associations—such as the Bazacle consortium in Toulouse—whose transferable shares funded collective dam repairs and distributed annual grain dividends to merchant and artisan investors alike."
+        },
+        {
+          "label": "E",
+          "text": "Waterpower also carried stark social ambiguities. Under feudal custom known as mill soke, manorial lords frequently claimed a legal monopoly compelling tenant farmers to grind all household grain at the lord's watermill in exchange for a fixed share of flour, often one-sixteenth of the batch. Tenants caught smuggling hand-mills inside cottages faced heavy fines or public confiscation of their stones. Economic historians thus caution that medieval mechanization did not automatically yield egalitarian prosperity; while it expanded aggregate output dramatically, ownership of capital-intensive hydraulic infrastructure also concentrated fiscal leverage in aristocratic and monastic hands. Chronic tensions over suspected under-weighing and lengthy harvest queues periodically erupted into local rebellions, demonstrating that energy monopolies have always carried deep political stakes."
+        },
+        {
+          "label": "F",
+          "text": "Although coal-fired steam engines eventually freed nineteenth-century factories from riverside sites, waterpower remained the dominant mechanical prime mover across much of Europe well into the 1840s. Contemporary historians of energy increasingly view the medieval watermill revolution not as a quaint prelude, but as Europe's first sustained transition to non-muscular renewable power—one whose lessons regarding grid rights, watershed stewardship, and equitable ownership resonate directly with modern debates over small-scale hydro and community wind farms. Re-examining those wooden wheels reminds modern planners that mechanical innovation rarely unfolds in isolation: its enduring economic impact always rests on legal institutions, ecological negotiation, and fair distribution of shared energy assets. Preserving these surviving medieval masonry weirs and archival charters therefore illuminates not only pre-industrial craftsmanship, but also durable civic frameworks for managing decentralised watershed power."
+        }
+      ],
+      "questions": [
+        {
+          "number": 1,
+          "type": "TFNG",
+          "prompt": "The 1086 Domesday survey recorded fewer than a thousand working watermills across England.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "FALSE"
+          ],
+          "explanation": "Paragraph A states the Domesday Book catalogued more than six thousand operational watermills."
+        },
+        {
+          "number": 2,
+          "type": "TFNG",
+          "prompt": "Coastal tidal mills were able to operate reliably even when inland rivers ran low during dry summer months.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "TRUE"
+          ],
+          "explanation": "Paragraph B notes tidal mills harvested predictable twice-daily energy independent of summer droughts."
+        },
+        {
+          "number": 3,
+          "type": "TFNG",
+          "prompt": "Cistercian monastic estates restricted hydraulic power exclusively to grinding wheat flour.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "FALSE"
+          ],
+          "explanation": "Paragraph C details Cistercian use of water-driven trip-hammers for cloth fulling, iron ore, leather tanning, and paper."
+        },
+        {
+          "number": 4,
+          "type": "TFNG",
+          "prompt": "Feudal tenants were freely permitted to grind grain on private household stones without paying fees to their lord.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "FALSE"
+          ],
+          "explanation": "Paragraph E explains that under mill soke, lords enforced a monopoly and fined tenants caught using private hand-mills."
+        },
+        {
+          "number": 5,
+          "type": "TFNG",
+          "prompt": "Medieval Venetian merchants exported wooden camshafts to timber-scarce ports in North Africa.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "NOT GIVEN"
+          ],
+          "explanation": "Paragraph A through Paragraph F never mention Venice exporting camshafts to North Africa."
+        },
+        {
+          "number": 6,
+          "type": "FILL_BLANK",
+          "prompt": "Type of vertical wheel fed from above via wooden chutes on fast upland streams: ______ wheel (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "overshot"
+          ],
+          "explanation": "Paragraph B states builders favoured overshot wheels along swift upland streams."
+        },
+        {
+          "number": 7,
+          "type": "FILL_BLANK",
+          "prompt": "Rotating mechanical shaft with wooden lugs that enabled trip-hammering motion: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "camshaft"
+          ],
+          "explanation": "Paragraph C credits the camshaft with converting circular motion into reciprocating hammering."
+        },
+        {
+          "number": 8,
+          "type": "FILL_BLANK",
+          "prompt": "Number of barefoot labourers whose cloth-fulling output a single watermill could surpass in an afternoon: ______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "40",
+            "forty"
+          ],
+          "explanation": "Paragraph C notes one fulling mill outperformed forty labourers trampling cloth barefoot."
+        },
+        {
+          "number": 9,
+          "type": "FILL_BLANK",
+          "prompt": "Feudal legal monopoly obliging peasants to use their lord's grain mill: mill ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "soke"
+          ],
+          "explanation": "Paragraph E names this feudal custom mill soke."
+        },
+        {
+          "number": 10,
+          "type": "FILL_BLANK",
+          "prompt": "Decade into which waterpower remained Europe's leading mechanical prime mover despite steam engines: the ______s (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "1840",
+            "1840s"
+          ],
+          "explanation": "Paragraph F notes waterpower remained dominant well into the 1840s."
+        },
+        {
+          "number": 11,
+          "type": "MCQ",
+          "prompt": "Why did medieval court rolls contain detailed specifications for weir heights and sluice schedules?",
+          "options": [
+            "A. To mediate disputes among millers, farmers, bargemen, and fisheries",
+            "B. To calculate royal customs taxes on imported iron",
+            "C. To standardize flour sack weights across counties"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. To mediate disputes among millers, farmers, bargemen, and fisheries"
+          ],
+          "explanation": "Paragraph D explains water-sharing charters balanced flooding, navigation, fisheries, and rival millers."
+        },
+        {
+          "number": 12,
+          "type": "MCQ",
+          "prompt": "What fraction of milled flour did manorial lords commonly collect as payment under mill soke?",
+          "options": [
+            "A. One-half",
+            "B. One-sixteenth",
+            "C. One-hundredth"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. One-sixteenth"
+          ],
+          "explanation": "Paragraph E notes a fixed share of flour, often one-sixteenth of the batch."
+        },
+        {
+          "number": 13,
+          "type": "MCQ",
+          "prompt": "Why do modern energy historians link medieval watermills to contemporary renewable debates?",
+          "options": [
+            "A. Both raise parallel questions about watershed rights and equitable infrastructure ownership",
+            "B. Modern wind turbines still rely on wooden camshafts",
+            "C. Steam engines have become illegal across European estuaries"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Both raise parallel questions about watershed rights and equitable infrastructure ownership"
+          ],
+          "explanation": "Paragraph F connects medieval lessons on grid rights, watershed stewardship, and ownership to modern hydro and wind."
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "title": "Passage 2: Northern Peatland Restoration and Methane-Carbon Trade-offs (Q14–26)",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Covering merely three percent of Earth's terrestrial surface, waterlogged northern peatlands hold roughly twice as much organic carbon as all of the planet's standing forests combined. Across Scotland, Scandinavia, Canada, and western Siberia, cool water-saturated bogs have accumulated partially decayed Sphagnum moss for up to ten millennia because oxygen-starved soil prevents microbial decomposers from digesting dead plant matter fully. As long as the water table remains within a few centimetres of the surface, intact peatlands act as quiet, durable carbon vaults. Once drained by ditches for forestry, grazing, or fuel harvesting, however, atmospheric oxygen rushes into the dry peat, transforming ancient carbon sinks into chronic sources of carbon dioxide. In addition to releasing greenhouse gases, oxidized peatlands physically subside by several centimetres per decade, buckling rural roads and exposing low-lying coastal basins to heightened storm surges."
+        },
+        {
+          "label": "B",
+          "text": "Globally, degraded peatlands account for nearly five percent of all anthropogenic greenhouse-gas emissions—more than double the annual footprint of commercial aviation—while also heightening wildfire severity and downstream flood peaks. Recognizing this disproportionate leverage, governments from Britain to Indonesia have pledged millions of hectares for peatland rewetting. Restoration teams typically install cascades of low wooden, plastic, or compressed-peat dams along historic drainage ditches, gradually raising the water table until Sphagnum carpets recolonize bare dark soil and halt aerobic carbon loss. Satellite radar interferometry now enables hydrologists to track subtle seasonal breathing—the millimetre-scale upward swell of rehydrated bog domes—across remote uplands without deploying dense networks of manual monitoring wells. Meanwhile, palaeoecological peat cores extracted from intact bogs supply continuous pollen and charcoal archives documenting ten thousand years of regional vegetation history and hydrological shifts."
+        },
+        {
+          "label": "C",
+          "text": "Yet climate scientists emphasize a nuanced biogeochemical trade-off that policy brochures frequently gloss over: rewetting a drained bog immediately suppresses carbon dioxide emissions, but simultaneously revives anaerobic microbes called methanogens, which release methane gas. Because methane traps roughly twenty-eight times more heat than carbon dioxide over a century—and over eighty times more over a twenty-year horizon—critics briefly worried that large-scale rewetting might paradoxically accelerate near-term global warming during the first decade after ditch blocking. That concern prompted cautious environmental ministries to delay large-scale damming subsidies until multi-year field telemetry could quantify the net radiative balance across contrasting boreal and temperate climates."
+        },
+        {
+          "label": "D",
+          "text": "Long-term eddy-covariance flux towers monitoring rewetted bogs across Germany, Finland, and Scotland have now clarified the physics behind this apparent paradox. Unlike carbon dioxide, which persists in the atmosphere for centuries to millennia, methane breaks down chemically via atmospheric hydroxyl radicals within roughly twelve years. Consequently, while a rewetted peatland may show a brief spike in methane output—particularly if flooded too deeply above the surface rather than held just below it—avoiding relentless cumulative carbon dioxide emissions produces an overwhelming net cooling benefit over multi-decade timescales. Atmospheric modellers therefore stress that delaying restoration merely locks in permanent carbon dioxide burdens that future generations cannot easily reverse, whereas short-lived methane pulses stabilize rapidly once hydrological equilibrium returns."
+        },
+        {
+          "label": "E",
+          "text": "Precise water-table engineering can shrink that initial methane pulse even further. Field hydrologists have found that maintaining water levels roughly ten centimetres below the moss surface strikes an optimal sweet spot: deep enough to keep the underlying peat anoxic and halt carbon dioxide release, yet leaving a thin aerated top layer where methane-eating bacteria—known as methanotrophs—oxidize a large fraction of upward-migrating methane before it escapes into the sky. Removing nutrient-rich topsoil on former agricultural fens prior to rewetting also curbs explosive sedge growth that otherwise channels methane straight out through hollow plant stems. Inoculating bare peat surfaces with lab-propagated Sphagnum fragments further accelerates canopy closure, shielding dark organic soil from wind erosion while restoring acidic conditions unfavourable to invasive lowland grasses."
+        },
+        {
+          "label": "F",
+          "text": "Despite clear atmospheric gains, scaling restoration across privately farmed lowlands demands workable rural economics. Simply paying landowners to abandon drainage rarely wins durable local support when whole parishes depend on pasture or vegetable crops. Agricultural innovators are therefore piloting paludiculture—wet-farming systems that harvest marketable biomass such as cattail insulation fibres, medicinal sundew, and Sphagnum horticultural substrate from rewetted soils without ploughing or draining. By pairing carbon stewardship with viable livelihoods, wet farming reframes peatland restoration from an economic sacrifice into a resilient rural industry. Early cooperative trials in northern Germany suggest that light-tracked harvesters and dedicated carbon-credit payments can gradually close the profitability gap between wet-cultivated reeds and conventional drained dairy pasture."
+        }
+      ],
+      "questions": [
+        {
+          "number": 14,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the best heading for Paragraph A (Peatlands):",
+          "options": [
+            "i. How oxygen-starved bogs store immense ancient carbon—and lose it when drained",
+            "ii. Comparing tropical mangrove forests with boreal timber plantations",
+            "iii. Why commercial aviation emits less carbon than railways",
+            "iv. Harvesting cattail insulation fibres on wet farms"
+          ],
+          "accepted_answers": [
+            "i",
+            "i. How oxygen-starved bogs store immense ancient carbon—and lose it when drained"
+          ],
+          "explanation": "Paragraph A explains how waterlogged bogs store twice forests' carbon and release CO2 once drained."
+        },
+        {
+          "number": 15,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the best heading for Paragraph C (Peatlands):",
+          "options": [
+            "i. The short-term methane warming puzzle raised by rewetting",
+            "ii. Why wooden dams rot faster than plastic barriers",
+            "iii. How wildfires sterilise boreal moss spores",
+            "iv. Financial subsidies for Scottish sheep farmers"
+          ],
+          "accepted_answers": [
+            "i",
+            "i. The short-term methane warming puzzle raised by rewetting"
+          ],
+          "explanation": "Paragraph C introduces the trade-off between halting CO2 and reviving methane-emitting microbes."
+        },
+        {
+          "number": 16,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the best heading for Paragraph E (Peatlands):",
+          "options": [
+            "i. Fine-tuning water depth and topsoil to curb early methane release",
+            "ii. Why hollow sedges absorb atmospheric carbon dioxide",
+            "iii. Satellite mapping of Siberian permafrost lakes",
+            "iv. Eliminating all bacteria from restored fens"
+          ],
+          "accepted_answers": [
+            "i",
+            "i. Fine-tuning water depth and topsoil to curb early methane release"
+          ],
+          "explanation": "Paragraph E details holding water 10 cm below surface for methanotrophs and removing nutrient-rich topsoil."
+        },
+        {
+          "number": 17,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the best heading for Paragraph F (Peatlands):",
+          "options": [
+            "i. Building profitable wet-farming livelihoods on restored peat",
+            "ii. Why landowners universally prefer abandoning pasture",
+            "iii. Exporting horticultural peat from Indonesia to Europe",
+            "iv. Legal bans on agricultural drainage ditches"
+          ],
+          "accepted_answers": [
+            "i",
+            "i. Building profitable wet-farming livelihoods on restored peat"
+          ],
+          "explanation": "Paragraph F introduces paludiculture to align rural income with wet peatland stewardship."
+        },
+        {
+          "number": 18,
+          "type": "FILL_BLANK",
+          "prompt": "Percentage of Earth's land area covered by northern peatlands: ______ percent (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "3",
+            "three"
+          ],
+          "explanation": "Paragraph A notes peatlands cover merely three percent of Earth's terrestrial surface."
+        },
+        {
+          "number": 19,
+          "type": "FILL_BLANK",
+          "prompt": "Dominant bog-forming moss genus accumulating for up to ten millennia: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "Sphagnum"
+          ],
+          "explanation": "Paragraph A names partially decayed Sphagnum moss."
+        },
+        {
+          "number": 20,
+          "type": "FILL_BLANK",
+          "prompt": "Approximate atmospheric lifetime of methane before chemical breakdown by hydroxyl radicals: ______ years (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "12",
+            "twelve"
+          ],
+          "explanation": "Paragraph D states methane breaks down within roughly twelve years."
+        },
+        {
+          "number": 21,
+          "type": "FILL_BLANK",
+          "prompt": "Beneficial bacteria in the thin aerated top layer that oxidize rising methane: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "methanotrophs"
+          ],
+          "explanation": "Paragraph E identifies methane-eating bacteria as methanotrophs."
+        },
+        {
+          "number": 22,
+          "type": "FILL_BLANK",
+          "prompt": "Term for wet-farming systems harvesting marketable biomass from rewetted peatlands: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "paludiculture"
+          ],
+          "explanation": "Paragraph F defines wet-farming systems as paludiculture."
+        },
+        {
+          "number": 23,
+          "type": "TFNG",
+          "prompt": "Degraded peatlands currently emit roughly half as much greenhouse gas annually as global commercial aviation.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "FALSE"
+          ],
+          "explanation": "Paragraph B states degraded peatlands emit more than double the annual footprint of commercial aviation."
+        },
+        {
+          "number": 24,
+          "type": "TFNG",
+          "prompt": "Flooding a restored peatland deep above the moss surface minimizes initial methane emissions.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "FALSE"
+          ],
+          "explanation": "Paragraph D and Paragraph E clarify deep surface flooding spikes methane, whereas holding water ~10 cm below surface is optimal."
+        },
+        {
+          "number": 25,
+          "type": "TFNG",
+          "prompt": "Hollow sedge stems can act as conduits allowing methane gas to escape directly into the air.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "TRUE"
+          ],
+          "explanation": "Paragraph E mentions explosive sedge growth channelling methane straight out through hollow plant stems."
+        },
+        {
+          "number": 26,
+          "type": "MCQ",
+          "prompt": "Why does rewetting deliver net climate cooling over multi-decade periods despite methane emissions?",
+          "options": [
+            "A. Methane decays in about twelve years while avoided CO2 would persist for centuries",
+            "B. Methanogens permanently die out after six months of flooding",
+            "C. Rewetted bogs reflect ninety percent of incoming solar radiation"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Methane decays in about twelve years while avoided CO2 would persist for centuries"
+          ],
+          "explanation": "Paragraph D contrasts methane's ~12-year atmospheric lifetime with CO2's multi-century persistence."
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "title": "Passage 3: Universal Basic Services vs Cash Transfers in Welfare Policy (Q27–40)",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "As automation, precarious gig contracts, and rising living costs strain twentieth-century social safety nets, economists have revisited a foundational question of welfare design: is poverty more effectively alleviated by handing citizens unconditional money or by guaranteeing free access to essential public infrastructure? Over the past decade, universal basic income—periodic cash stipends paid equally to every adult—has captured enormous media attention from Silicon Valley executives and anti-poverty advocates alike. Yet an influential school of social policy scholars has advanced a competing framework termed Universal Basic Services (UBS), proposing that states expand collective provision across seven core domains: healthcare, education, housing, public transport, childcare, legal aid, and digital connectivity. At stake in this debate is not merely fiscal accounting, but fundamentally divergent visions of how democratic societies secure baseline human flourishing amid rapid structural disruption."
+        },
+        {
+          "label": "B",
+          "text": "Advocates of unconditional cash transfers emphasize personal autonomy and administrative simplicity. Rather than forcing low-income families to navigate invasive means-testing questionnaires or accept standardized state services ill-suited to local realities, cash allows households to prioritize whichever need feels most urgent—whether repairing a leaking roof, settling utility arrears, or purchasing tools for self-employment. Large randomized trials in Kenya, Namibia, and Stockton, California consistently refute stereotypes of reckless spending: recipients overwhelmingly direct cash toward food, children's schooling, debt reduction, and small productive investments, accompanied by measurable declines in psychological distress. Supporters further contend that direct digital transfers strip away bureaucratic overhead, ensuring that a far larger share of every fiscal dollar reaches vulnerable citizens rather than funding complex eligibility audits."
+        },
+        {
+          "label": "C",
+          "text": "Proponents of Universal Basic Services do not dispute those findings in low-infrastructure regions, yet they argue that cash alone loses purchasing power rapidly when essential sectors remain monopolistic or supply-constrained. Giving every resident in a housing-starved metropolis an extra five hundred dollars per month does not magically construct additional apartments; without public housing investment or rent stabilization, landlords can absorb a substantial share of the stipend through higher rents. Similarly, a modest monthly transfer cannot insulate a household against catastrophic surgical bills or replace a reliable municipal bus network in suburbs lacking safe transit. In thin rural markets where private clinics or broadband operators see little commercial return, handing residents extra cash rarely induces providers to lay fibre cables or staff emergency wards."
+        },
+        {
+          "label": "D",
+          "text": "Proponents further point out that collective public services enjoy substantial economies of scale and risk-pooling efficiencies impossible for individual shoppers to replicate. National health systems negotiate pharmaceutical prices with collective bargaining power far stronger than any single patient holding a voucher, while integrated rail and bus networks lower per-passenger carbon emissions alongside household transport outlays. Crucially, universal services also cultivate cross-class solidarity: when middle-income professionals and working-class families share the same high-quality public libraries, schools, and transit lines, political support for funding those institutions remains markedly more resilient than for stigmatized means-tested benefits. Comparative welfare research across Western Europe confirms that universal childcare and healthcare programmes consistently suffer fewer austerity cuts during fiscal downturns than narrow poverty-targeted stipends."
+        },
+        {
+          "label": "E",
+          "text": "Critics of Universal Basic Services raise legitimate institutional cautions of their own. State-run monopolies can grow sluggish, bureaucratic, and unresponsive to minority preferences when citizens lack realistic exit options, and constructing nationwide affordable housing or childcare capacity takes years of capital planning compared with the speed of electronic cash disbursements. Fiscal analysts also note that universal free transit or energy subsidies disproportionately benefit higher-income commuters unless funded through genuinely progressive taxation. Poorly managed public services risk delivering equality of low quality rather than genuine opportunity. Some public-choice economists therefore propose hybrid models combining public financing with locally governed non-profit providers, seeking to preserve universal access without surrendering operational accountability to distant central ministries."
+        },
+        {
+          "label": "F",
+          "text": "Increasingly, pragmatic policy designers reject framing cash and collective services as mutually exclusive dogmas. Cash excels at cushioning idiosyncratic shocks—an unexpected bereavement, job transition, or household appliance failure—that no centralized bureaucracy can anticipate flexibly. Universal Basic Services, by contrast, anchor the structural foundations of dignity and ecological sustainability where private markets routinely under-provide. Combining a modest, non-stigmatizing cash floor with well-governed, democratically accountable public services may offer modern welfare states a far more resilient social contract than either paradigm could achieve alone. Viewed through this complementary lens, the central fiscal question shifts from choosing between money and infrastructure toward calibrating which human needs are best met through personal agency and which require collective stewardship."
+        }
+      ],
+      "questions": [
+        {
+          "number": 27,
+          "type": "YNNG",
+          "prompt": "Field trials of unconditional cash grants have generally disproved claims that recipients waste stipends irresponsibly.",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "YES"
+          ],
+          "explanation": "Paragraph B states trials in Kenya, Namibia, and Stockton consistently refute stereotypes of reckless spending."
+        },
+        {
+          "number": 28,
+          "type": "YNNG",
+          "prompt": "Expanding monthly cash transfers automatically resolves severe urban apartment shortages without housing construction.",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "NO"
+          ],
+          "explanation": "Paragraph C argues cash does not construct apartments and landlords may absorb stipends via higher rents."
+        },
+        {
+          "number": 29,
+          "type": "YNNG",
+          "prompt": "Shared high-quality public institutions tend to retain stronger long-term political backing than targeted means-tested welfare.",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "YES"
+          ],
+          "explanation": "Paragraph D states cross-class shared institutions maintain markedly more resilient political support."
+        },
+        {
+          "number": 30,
+          "type": "YNNG",
+          "prompt": "Denmark has already replaced all cash pension payments entirely with Universal Basic Services.",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "NOT GIVEN"
+          ],
+          "explanation": "Paragraph A through Paragraph F never mention Denmark."
+        },
+        {
+          "number": 31,
+          "type": "YNNG",
+          "prompt": "The writer concludes that blending targeted public services with a modest cash floor outperforms relying exclusively on either model.",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "YES"
+          ],
+          "explanation": "Paragraph F advocates combining a modest cash floor with well-governed public services as a more resilient contract."
+        },
+        {
+          "number": 32,
+          "type": "FILL_BLANK",
+          "prompt": "Number of core public domains proposed under the Universal Basic Services framework: ______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "7",
+            "seven"
+          ],
+          "explanation": "Paragraph A lists seven core domains under Universal Basic Services."
+        },
+        {
+          "number": 33,
+          "type": "FILL_BLANK",
+          "prompt": "Californian city cited alongside Kenya and Namibia for randomized cash-transfer trials: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "Stockton"
+          ],
+          "explanation": "Paragraph B cites trials in Kenya, Namibia, and Stockton, California."
+        },
+        {
+          "number": 34,
+          "type": "FILL_BLANK",
+          "prompt": "Market actors who may capture monthly cash stipends through higher housing charges when supply is tight: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "landlords"
+          ],
+          "explanation": "Paragraph C warns landlords can absorb a substantial share of stipends through higher rents."
+        },
+        {
+          "number": 35,
+          "type": "FILL_BLANK",
+          "prompt": "Product category whose prices national health systems negotiate more cheaply through collective bargaining: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "pharmaceutical",
+            "pharmaceuticals"
+          ],
+          "explanation": "Paragraph D notes national health systems negotiate pharmaceutical prices with collective bargaining power."
+        },
+        {
+          "number": 36,
+          "type": "FILL_BLANK",
+          "prompt": "Taxation approach needed so universal free services do not disproportionately subsidize affluent commuters: ______ taxation (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "progressive"
+          ],
+          "explanation": "Paragraph E notes universal subsidies favour affluent commuters unless funded through progressive taxation."
+        },
+        {
+          "number": 37,
+          "type": "MCQ",
+          "prompt": "Which strength of unconditional cash transfers is highlighted in Paragraph B?",
+          "options": [
+            "A. Households can tailor spending immediately to urgent individual needs",
+            "B. Cash transfers automatically lower hospital surgical fees",
+            "C. Electronic payments eliminate the need for any public transit"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Households can tailor spending immediately to urgent individual needs"
+          ],
+          "explanation": "Paragraph B highlights autonomy to address urgent needs like roof repair, arrears, or self-employment tools."
+        },
+        {
+          "number": 38,
+          "type": "MCQ",
+          "prompt": "What risk do critics associate with poorly governed Universal Basic Services?",
+          "options": [
+            "A. Bureaucratic rigidity and uniformly mediocre service quality",
+            "B. Excessive speed of electronic disbursements",
+            "C. Complete disappearance of household savings accounts"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Bureaucratic rigidity and uniformly mediocre service quality"
+          ],
+          "explanation": "Paragraph E warns state monopolies can become sluggish and deliver equality of low quality."
+        },
+        {
+          "number": 39,
+          "type": "MCQ",
+          "prompt": "Why does Paragraph F argue cash transfers remain useful even in a society with strong public services?",
+          "options": [
+            "A. Cash cushions sudden idiosyncratic personal shocks flexibly",
+            "B. Public services cannot operate in rural areas",
+            "C. Cash stipends always eliminate carbon emissions"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Cash cushions sudden idiosyncratic personal shocks flexibly"
+          ],
+          "explanation": "Paragraph F notes cash excels at cushioning unexpected personal shocks no bureaucracy can anticipate."
+        },
+        {
+          "number": 40,
+          "type": "MCQ",
+          "prompt": "Which title best summarizes the entire passage?",
+          "options": [
+            "A. Why Unconditional Cash Grants Failed in California",
+            "B. Weighing Cash Transfers Against Collective Public Services in Modern Welfare",
+            "C. The Historical Decline of Public Libraries and Bus Networks"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Weighing Cash Transfers Against Collective Public Services in Modern Welfare"
+          ],
+          "explanation": "Paragraph A through Paragraph F systematically evaluate strengths, limits, and synthesis of UBI cash transfers and Universal Basic Services."
+        }
+      ]
+    }
+  ]
+}

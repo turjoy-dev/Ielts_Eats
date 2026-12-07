@@ -1,0 +1,177 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #f8fafc;
+  --surface: #ffffff;
+  --fg: #0f172a;
+  --muted: #475569;
+  --border: #e2e8f0;
+  --primary: #4f46e5;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  overflow-x: clip;
+  background-color: var(--bg);
+  color: var(--fg);
+  font-family: "Plus Jakarta Sans", "Inter", "Noto Sans Bengali", "Hind Siliguri", "Nirmala UI", "Vrinda", "Kohinoor Bangla", "Bangla Sangam MN", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* WCAG 2.1 AA unmistakable keyboard focus ring across all interactive controls */
+:where(a, button, input, select, textarea, [tabindex]):focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 2px;
+}
+
+/* Subtle GPU-safe tactile press feedback for enabled buttons */
+button:not(:disabled):active {
+  transform: translateY(0.5px);
+}
+
+/* 3D Animated Premium Design System (GPU-accelerated, SSR-safe) */
+.perspective-1200 {
+  perspective: 1200px;
+}
+
+.preserve-3d {
+  transform-style: preserve-3d;
+}
+
+.backface-hidden {
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+
+.rotate-y-180 {
+  transform: rotateY(180deg);
+}
+
+.vocab-3d-flip-inner {
+  transition: transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: transform;
+}
+
+.vocab-3d-glass {
+  background: linear-gradient(145deg, rgba(255, 255, 255, 0.92), rgba(248, 250, 252, 0.84));
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  box-shadow:
+    0 20px 45px -20px rgba(30, 27, 75, 0.18),
+    0 4px 12px -2px rgba(79, 70, 229, 0.08),
+    inset 0 1px 0 rgba(255, 255, 255, 0.9);
+}
+
+.vocab-3d-hero-glass {
+  background: linear-gradient(135deg, #0f172a 0%, #1e1b4b 48%, #312e81 100%);
+  box-shadow:
+    0 28px 60px -24px rgba(30, 27, 75, 0.55),
+    inset 0 1px 0 rgba(255, 255, 255, 0.16);
+}
+
+@keyframes orbFloatA {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  50% {
+    transform: translate3d(18px, -14px, 0) scale(1.06);
+  }
+}
+
+@keyframes orbFloatB {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  50% {
+    transform: translate3d(-16px, 12px, 0) scale(1.08);
+  }
+}
+
+@keyframes pulseConnector {
+  0%, 100% {
+    opacity: 0.45;
+    transform: scaleX(0.96);
+  }
+  50% {
+    opacity: 1;
+    transform: scaleX(1.03);
+  }
+}
+
+@keyframes scoreReveal3d {
+  0% {
+    opacity: 0;
+    transform: perspective(1000px) rotateX(-14deg) translateY(14px) scale(0.97);
+  }
+  100% {
+    opacity: 1;
+    transform: perspective(1000px) rotateX(0deg) translateY(0) scale(1);
+  }
+}
+
+.animate-orb-a {
+  animation: orbFloatA 9s ease-in-out infinite;
+}
+
+.animate-orb-b {
+  animation: orbFloatB 11s ease-in-out infinite;
+}
+
+.animate-pulse-connector {
+  animation: pulseConnector 2.4s ease-in-out infinite;
+}
+
+.animate-score-reveal-3d {
+  animation: scoreReveal3d 0.55s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+  .animate-orb-a,
+  .animate-orb-b,
+  .animate-pulse-connector,
+  .animate-score-reveal-3d {
+    animation: none !important;
+  }
+  button:not(:disabled):active {
+    transform: none !important;
+  }
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: #ffffff !important;
+    color: #0f172a !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  main {
+    overflow: visible !important;
+  }
+  section,
+  article {
+    break-inside: avoid;
+    box-shadow: none !important;
+  }
+}

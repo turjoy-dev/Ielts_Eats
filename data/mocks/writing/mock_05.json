@@ -1,0 +1,40 @@
+{
+  "mock_number": 5,
+  "slug": "writing-academic-mock-05",
+  "title": "Academic Writing Mock 05: Solar Desalination & University Skills",
+  "exam_track": "Academic",
+  "duration_minutes": 60,
+  "task1": {
+    "slug": "t1-solar-desalination-process",
+    "task_type": "TASK_1",
+    "exam_track": "Academic",
+    "category": "Process Diagram",
+    "title": "How a Solar-Powered Coastal Desalination Unit Operates",
+    "prompt_text": "The diagram below illustrates the five sequential stages of a small-scale solar desalination system used to produce drinking water for coastal communities. Summarize the information by selecting and reporting the main features.\n\nWrite at least 150 words.",
+    "chart_data_json": {
+      "type": "process",
+      "caption": "Five-Stage Solar Coastal Desalination Workflow",
+      "is_cycle": false,
+      "steps": [
+        "1. Seawater Intake: Submerged stainless-steel mesh filters out marine debris and suspended sand.",
+        "2. Solar Pre-Heating: Filtered seawater circulates through blackened solar collector tubes, warming to 65°C.",
+        "3. Low-Pressure Evaporation Chamber: Heated seawater vaporizes while dense salt brine discharges via a deep return pipe.",
+        "4. Condensation Coil: Pure water vapor cools against incoming cold seawater pipes, condensing into freshwater droplets.",
+        "5. Mineralization & Storage: Distilled water passes through crushed limestone filters to balance pH before entering community tanks."
+      ]
+    },
+    "min_words": 150,
+    "recommended_minutes": 20
+  },
+  "task2": {
+    "slug": "t2-university-practical-skills",
+    "task_type": "TASK_2",
+    "exam_track": "Academic",
+    "category": "Two-Part Question",
+    "title": "Academic Research vs. Job-Ready University Curricula",
+    "prompt_text": "Many university graduates struggle to secure employment immediately after completing their degrees. Why is this happening, and should universities focus primarily on practical career training rather than theoretical knowledge?\n\nWrite at least 250 words.",
+    "chart_data_json": null,
+    "min_words": 250,
+    "recommended_minutes": 40
+  }
+}

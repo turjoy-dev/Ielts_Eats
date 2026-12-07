@@ -1,0 +1,627 @@
+{
+  "mock_number": 7,
+  "exam_standard": "2026 CD-IELTS",
+  "slug": "academic-full-mock-07",
+  "title": "Reading Mock 07 — Phoenician Tyrian Purple, Cryovolcanism & Attention Economics",
+  "exam_track": "Academic",
+  "duration_minutes": 60,
+  "passages_json": [
+    {
+      "id": "p1",
+      "title": "Passage 1: Phoenician Tyrian Purple Dye Manufacture in Antiquity (Q1–13)",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Throughout the Bronze and Iron Age Mediterranean, few commodities projected sovereign authority as unmistakably as Tyrian purple, a crimson-violet textile dye produced along the Levantine coast by Phoenician merchants. Unlike botanical pigments derived from madder root or indigo leaves, which gradually faded under intense Mediterranean sunlight and repeated washing, Tyrian purple bonded chemically with wool and silk fibres, actually deepening in brilliance with age. Classical writers such as Pliny the Elder recorded that a single pound of double-dyed Tyrian wool commanded more than its weight in silver bullion. Consequently, imperial courts from Persia to Rome enacted strict sumptuary edicts reserving specific purple borders for senators, generals, and monarchs. Across maritime trading networks stretching from Cyprus to Cadiz, sealed amphorae of dyed fleece functioned almost as portable diplomatic currency alongside cedar timber and wrought bronze."
+        },
+        {
+          "label": "B",
+          "text": "The dye's astronomical value stemmed directly from the arduous biology of its marine source: predatory sea snails of the Muricidae family, principally Bolinus brandaris and Hexaplex trunculus. Fishermen lowered baited wicker baskets onto rocky Mediterranean seabeds to trap tens of thousands of molluscs alive, because the precious precursor fluid degraded rapidly after death. Workers cracked each shell near its apex to excise a tiny hypobranchial gland containing less than a single drop of clear, colourless mucus. Archaeological middens excavated outside ancient Tyre and Sidon contain strata of crushed shells several metres thick—testimony that producing barely one gram of pure dried pigment required roughly ten thousand individual snails. Marine ecologists studying these ancient refuse heaps note that harvesters selectively targeted mature specimens during autumn and winter months when coastal waters cooled and gland volume reached its seasonal peak."
+        },
+        {
+          "label": "C",
+          "text": "Transforming translucent snail mucus into an indelible royal dye demanded empirical mastery of anaerobic fermentation and photochemical control long before modern organic chemistry existed. Excavated limestone vats lined with waterproof lime plaster show that dyers steeped salted glands in lukewarm rainwater for up to ten days. Under gentle heat and oxygen-poor conditions, natural enzymes and anaerobic bacteria reduced insoluble brominated compounds into a soluble yellow-green vat liquor. When raw fleece was immersed and then lifted into bright coastal sunshine, atmospheric oxygen and ultraviolet radiation triggered a rapid chromatic transformation from pale yellow through emerald green to rich imperial purple. Master artisans regulated vat alkalinity with wood ash and monitored slight shifts in foam aroma by experience alone, knowing that an overly oxygenated bath would precipitate the pigment prematurely into useless sludge."
+        },
+        {
+          "label": "D",
+          "text": "Because decomposing marine molluscs released suffocating sulphur compounds, ancient urban planners enforced strict spatial zoning around dye workshops. Excavations at coastal Phoenician settlements such as Tell Shiqmona and Carthage consistently locate dye vats downwind of residential quarters along rocky headlands where prevailing sea breezes carried noxious fumes away from temples and marketplaces. The Greek geographer Strabo observed candidly that while purple workshops made Tyre immensely prosperous, their stench rendered living inside the industrial district deeply unpleasant. Even so, merchant guilds guarded their vat ratios and double-dipping schedules closely, turning olfactory discomfort into an exclusive economic moat. Ceramic analysis of excavated storage jars indicates that these industrial precincts operated as tightly integrated supply hubs combining shell-crushing yards, fuel depots, freshwater cisterns, and weaving sheds within a compact seaside perimeter."
+        },
+        {
+          "label": "E",
+          "text": "For centuries after the fall of Constantinople in 1453 disrupted Byzantine imperial dye workshops, the exact recipe for authentic marine purple vanished from European memory. Chemists only decoded the molecule's structure in 1909, when Paul Friedländer processed twelve thousand snails in Vienna to isolate 1.4 grams of 6,6'-dibromoindigo. More recently, experimental archaeologists recreating ancient vats without synthetic reducing agents discovered that the hue shifted dramatically—from deep indigo-blue to blazing burgundy—depending on subtle changes in sunlight exposure and snail species ratios, explaining why ancient texts praised at least a dozen distinct shades of 'purple'."
+        },
+        {
+          "label": "F",
+          "text": "Today, molecular spectroscopy allows museum conservators to identify authentic Muricidae bromine signatures on microscopic thread fragments barely two millimetres long without destroying priceless textiles. Such analyses have unexpectedly rewritten trade history, revealing authentic marine-dyed yarns inside third-millennium-BCE tombs far inland and forcing historians to push the origins of coastal dye workshops centuries earlier than classical legends claimed. What endured across three thousand years of shifting empires was not merely an aesthetic preference for violet cloth, but a remarkable marriage of marine harvesting, biochemical intuition, and Mediterranean maritime commerce. By pairing high-resolution liquid chromatography with submerged harbour surveys, modern researchers are now mapping previously invisible Bronze Age trade corridors linking Levantine dye specialists directly to Aegean palace economies."
+        }
+      ],
+      "questions": [
+        {
+          "number": 1,
+          "type": "TFNG",
+          "prompt": "Exposure to strong sunlight caused Tyrian purple textiles to lose their vibrancy more quickly than plant-based dyes.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "FALSE"
+          ],
+          "explanation": "Paragraph A states Tyrian purple resisted fading and actually deepened in brilliance with age, unlike plant pigments."
+        },
+        {
+          "number": 2,
+          "type": "TFNG",
+          "prompt": "Harvesters needed to retrieve sea snails alive because the dye precursor deteriorated swiftly once the molluscs died.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "TRUE"
+          ],
+          "explanation": "Paragraph B explains fishermen trapped molluscs alive since the precursor fluid degraded rapidly after death."
+        },
+        {
+          "number": 3,
+          "type": "TFNG",
+          "prompt": "Phoenician cities deliberately situated dye workshops upwind of central temples to honour maritime deities.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "FALSE"
+          ],
+          "explanation": "Paragraph D notes planners placed vats downwind of residential areas so sea breezes blew fumes away from temples."
+        },
+        {
+          "number": 4,
+          "type": "TFNG",
+          "prompt": "Modern chemical analysis of ancient threads has indicated marine purple production began earlier than classical authors assumed.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "TRUE"
+          ],
+          "explanation": "Paragraph F reports spectroscopy pushed origins centuries earlier than classical legends claimed."
+        },
+        {
+          "number": 5,
+          "type": "TFNG",
+          "prompt": "Roman emperors outlawed the use of madder root and indigo leaves across all provincial markets.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "NOT GIVEN"
+          ],
+          "explanation": "Paragraph A mentions edicts reserving purple borders, but says nothing about outlawing madder or indigo."
+        },
+        {
+          "number": 6,
+          "type": "FILL_BLANK",
+          "prompt": "Precious metal exceeded in value by a single pound of double-dyed Tyrian wool: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "silver"
+          ],
+          "explanation": "Paragraph A notes a pound of double-dyed wool commanded more than its weight in silver bullion."
+        },
+        {
+          "number": 7,
+          "type": "FILL_BLANK",
+          "prompt": "Approximate number of sea snails needed to yield one gram of pure dried pigment: ______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "10000",
+            "10,000",
+            "ten thousand"
+          ],
+          "explanation": "Paragraph B states barely one gram of dried pigment required roughly ten thousand snails."
+        },
+        {
+          "number": 8,
+          "type": "FILL_BLANK",
+          "prompt": "Maximum steeping duration of salted glands in lukewarm rainwater vats: ______ days (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "10",
+            "ten"
+          ],
+          "explanation": "Paragraph C notes dyers steeped salted glands for up to ten days."
+        },
+        {
+          "number": 9,
+          "type": "FILL_BLANK",
+          "prompt": "Greek geographer who remarked on both Tyre's wealth and the unpleasant odour of its workshops: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "Strabo"
+          ],
+          "explanation": "Paragraph D quotes the Greek geographer Strabo."
+        },
+        {
+          "number": 10,
+          "type": "FILL_BLANK",
+          "prompt": "Chemical element detected by modern spectroscopy to verify authentic Muricidae dye on tiny thread samples: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "bromine"
+          ],
+          "explanation": "Paragraph F mentions identifying authentic Muricidae bromine signatures."
+        },
+        {
+          "number": 11,
+          "type": "MCQ",
+          "prompt": "What caused soaked wool lifted from the dye vat to turn from yellow-green to purple?",
+          "options": [
+            "A. Boiling the wool in crushed limestone",
+            "B. Exposure to atmospheric oxygen and ultraviolet sunlight",
+            "C. Adding crushed madder petals during drying"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Exposure to atmospheric oxygen and ultraviolet sunlight"
+          ],
+          "explanation": "Paragraph C explains atmospheric oxygen and ultraviolet radiation triggered the rapid colour shift."
+        },
+        {
+          "number": 12,
+          "type": "MCQ",
+          "prompt": "What did recent experimental vat reconstructions explain about ancient descriptions of purple?",
+          "options": [
+            "A. Why classical writers named numerous distinct shades from indigo to burgundy",
+            "B. Why snails could only be harvested during winter storms",
+            "C. Why linen absorbed more pigment than raw fleece"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Why classical writers named numerous distinct shades from indigo to burgundy"
+          ],
+          "explanation": "Paragraph E explains sunlight and species ratios shifted hues widely, accounting for a dozen praised shades."
+        },
+        {
+          "number": 13,
+          "type": "MCQ",
+          "prompt": "Which historical event interrupted European production of Byzantine imperial purple?",
+          "options": [
+            "A. The collapse of Carthage in the Punic Wars",
+            "B. The fall of Constantinople in 1453",
+            "C. The Vienna chemistry trials of 1909"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. The fall of Constantinople in 1453"
+          ],
+          "explanation": "Paragraph E cites the fall of Constantinople in 1453 as disrupting Byzantine imperial dye workshops."
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "title": "Passage 2: Cryovolcanism on Icy Outer Solar System Moons (Q14–26)",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "When planetary geologists speak of volcanism on Earth, Mars, or Jupiter's moon Io, they picture incandescent silicate magma erupting at temperatures exceeding a thousand degrees Celsius. Beyond the solar system's frost line, however, where sunlight falls to a tiny fraction of terrestrial intensity, spacecraft have revealed a radically colder geological engine known as cryovolcanism. Instead of molten rock, icy moons such as Saturn's Enceladus and Neptune's Triton erupt plumes and viscous flows of liquid water, ammonia, and methane slush through fractured ice crusts into near-vacuum space. Far from being frozen, inert relics of early planetary formation, these distant worlds remain dynamically active billions of years after their birth. Their existence has overturned mid-twentieth-century assumptions that tectonic resurfacing and internal geological renewal could persist only on large terrestrial planets warmed by radioactive decay."
+        },
+        {
+          "label": "B",
+          "text": "Maintaining liquid reservoirs hundreds of millions of kilometres from the Sun requires an alternative heat source to solar radiation. On moons orbiting gas giants, the primary driver is tidal flexing. Because gravitational tugs from neighbouring moons pull Enceladus and Jupiter's Europa into slightly elliptical orbits, the giant planet's immense gravity stretches and compresses their rocky cores and icy shells continuously during every orbital circuit. Internal mechanical friction converts orbital kinetic energy directly into subterranean heat, sustaining global saltwater oceans beneath ice shells tens of kilometres thick even where surface temperatures plunge below minus 180 degrees Celsius. Coupled with modest radiogenic warming from decaying isotopes inside their silicate interiors, this persistent tidal kneading maintains liquid interfaces stable over geological epochs spanning hundreds of millions of years."
+        },
+        {
+          "label": "C",
+          "text": "The most dramatic confirmation of active cryovolcanism arrived in 2005, when NASA's Cassini spacecraft photographed towering geysers erupting from four parallel warm fractures—dubbed tiger stripes—near Enceladus's south pole. Flying directly through these misty jets at kilometres per second, Cassini's mass spectrometers detected water vapour, molecular hydrogen, silica nanoparticles, and complex organic carbon chains. Crucially, the microscopic silica grains could only form where hot alkaline ocean water interacted with rocky seafloor vents at temperatures above 90 degrees Celsius, providing indirect chemical evidence of hydrothermal systems closely analogous to deep-sea chimneys on Earth. Much of this ejected vapour escapes Enceladus's feeble gravity entirely, replenishing Saturn's diffuse outer E ring while frosting adjacent moons with fresh, highly reflective ice crystals."
+        },
+        {
+          "label": "D",
+          "text": "Yet cryovolcanism behaves in ways that stubbornly defy simple terrestrial intuition. On Earth, molten basalt is less dense than solid crustal rock, so buoyancy naturally drives magma upward through fissures. Liquid water, by contrast, is roughly eight percent denser than water ice—the same anomaly that lets icebergs float. How, then, can denser subsurface liquid climb through kilometres of lighter solid ice to erupt at the surface? Planetary physicists invoke two complementary mechanisms: dissolved gases such as carbon dioxide exsolving like fizz inside a shaken soda bottle to lighten the fluid column, and progressive freezing of isolated pockets that builds immense internal pressurization as expanding ice squeezes remaining brine upward."
+        },
+        {
+          "label": "E",
+          "text": "Observations of dwarf planet Ceres and Saturn's largest moon Titan demonstrate that cryovolcanic landscapes are far from uniform. On Ceres, the four-kilometre-high dome Ahuna Mons appears to have extruded slowly like cold toothpaste from salty mud rather than blasting skyward as vapour plumes, before slumping gradually over millions of years through viscous relaxation. Titan's thick nitrogen atmosphere and surface methane rains further complicate geological detective work, eroding putative icy calderas until radar mapping struggles to separate ancient cryovolcanic domes from impact craters modified by fluvial erosion. Even more strikingly, thermal-infrared measurements of Pluto's Wright Mons during the New Horizons flyby hinted that episodic ammonia-water extrusion may operate even in the frigid Kuiper Belt, far beyond the tidal reach of any gas giant."
+        },
+        {
+          "label": "F",
+          "text": "For astrobiologists, cryovolcanic plumes represent a rare logistical windfall. Drilling twenty kilometres through cryogenic bedrock-hard ice on Europa or Enceladus remains far beyond current robotic engineering, yet natural geysers launch fresh samples of hidden subsurface oceans directly into orbit. Upcoming missions such as NASA's Europa Clipper and proposed Enceladus orbiter-landers aim to scoop ejected ice grains at low relative speeds so delicate amino acids remain intact during capture. Whether those grains ultimately reveal microbial biosignatures or purely abiotic chemistry, cryovolcanism has already redrawn the habitable zone of our solar system. Planetary scientists now regard tidal ocean worlds as potentially far more numerous across the Milky Way galaxy than temperate, Earth-like rocky planets warmed solely by starlight."
+        }
+      ],
+      "questions": [
+        {
+          "number": 14,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the best heading for Paragraph B (Cryovolcanism):",
+          "options": [
+            "i. Orbital stretching as an engine for subterranean oceans",
+            "ii. Comparing Earth's silicate lava with Martian canyons",
+            "iii. Why solar panels fail beyond Saturn's rings",
+            "iv. Capturing amino acids with robotic landers"
+          ],
+          "accepted_answers": [
+            "i",
+            "i. Orbital stretching as an engine for subterranean oceans"
+          ],
+          "explanation": "Paragraph B explains how elliptical orbits cause tidal flexing and internal friction heat."
+        },
+        {
+          "number": 15,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the best heading for Paragraph C (Cryovolcanism):",
+          "options": [
+            "i. Chemical clues to seafloor vents discovered in Enceladus's jets",
+            "ii. Why liquid water sinks beneath solid crustal ice",
+            "iii. Radar erosion challenges on Titan's surface",
+            "iv. Ancient meteorite craters around Neptune"
+          ],
+          "accepted_answers": [
+            "i",
+            "i. Chemical clues to seafloor vents discovered in Enceladus's jets"
+          ],
+          "explanation": "Paragraph C covers Cassini's flythrough of tiger-stripe geysers and silica nanoparticle evidence of seafloor hydrothermal vents."
+        },
+        {
+          "number": 16,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the best heading for Paragraph D (Cryovolcanism):",
+          "options": [
+            "i. Overcoming the buoyancy paradox of denser liquid beneath ice",
+            "ii. How nitrogen atmospheres dissolve icy volcanoes",
+            "iii. Measuring temperatures inside Jupiter's rocky core",
+            "iv. Engineering drills for twenty-kilometre ice shells"
+          ],
+          "accepted_answers": [
+            "i",
+            "i. Overcoming the buoyancy paradox of denser liquid beneath ice"
+          ],
+          "explanation": "Paragraph D examines how denser water erupts through lighter ice via gas exsolution and freeze pressurization."
+        },
+        {
+          "number": 17,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the best heading for Paragraph F (Cryovolcanism):",
+          "options": [
+            "i. Sampling concealed oceans without drilling through thick ice",
+            "ii. Why Europa lacks any geological fractures",
+            "iii. Proof that microbial life already thrives on Ceres",
+            "iv. Atmospheric interference on ground telescopes"
+          ],
+          "accepted_answers": [
+            "i",
+            "i. Sampling concealed oceans without drilling through thick ice"
+          ],
+          "explanation": "Paragraph F explains how natural plumes allow spacecraft to sample subsurface oceans directly in orbit."
+        },
+        {
+          "number": 18,
+          "type": "FILL_BLANK",
+          "prompt": "Neptune moon mentioned alongside Enceladus as erupting icy plumes: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "Triton"
+          ],
+          "explanation": "Paragraph A cites Saturn's Enceladus and Neptune's Triton."
+        },
+        {
+          "number": 19,
+          "type": "FILL_BLANK",
+          "prompt": "Informal name for the four warm south-polar fractures on Enceladus: ______ stripes (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "tiger"
+          ],
+          "explanation": "Paragraph C notes the four parallel fractures are dubbed tiger stripes."
+        },
+        {
+          "number": 20,
+          "type": "FILL_BLANK",
+          "prompt": "Minimum seafloor temperature required to form the microscopic silica nanoparticles detected by Cassini: ______ degrees Celsius (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "90"
+          ],
+          "explanation": "Paragraph C notes silica grains form where hot alkaline ocean water reacts at temperatures above 90 degrees Celsius."
+        },
+        {
+          "number": 21,
+          "type": "FILL_BLANK",
+          "prompt": "Approximate percentage by which liquid water is denser than solid water ice: ______ percent (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "8",
+            "eight"
+          ],
+          "explanation": "Paragraph D states liquid water is roughly eight percent denser than water ice."
+        },
+        {
+          "number": 22,
+          "type": "FILL_BLANK",
+          "prompt": "Four-kilometre cryovolcanic dome extruded slowly on dwarf planet Ceres: ______ Mons (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "Ahuna"
+          ],
+          "explanation": "Paragraph E identifies the dome on Ceres as Ahuna Mons."
+        },
+        {
+          "number": 23,
+          "type": "TFNG",
+          "prompt": "Subsurface oceans on outer-system moons remain liquid primarily because of absorbed solar heat.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "FALSE"
+          ],
+          "explanation": "Paragraph B clarifies tidal flexing and mechanical friction, not solar radiation, supply the heat."
+        },
+        {
+          "number": 24,
+          "type": "TFNG",
+          "prompt": "Titan's weather processes make it harder for scientists to distinguish volcanic domes from eroded impact craters.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "TRUE"
+          ],
+          "explanation": "Paragraph E states Titan's atmosphere and methane rains erode landforms so radar struggles to separate domes from craters."
+        },
+        {
+          "number": 25,
+          "type": "TFNG",
+          "prompt": "NASA's Europa Clipper has already detected living microbes inside captured ice grains.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "FALSE"
+          ],
+          "explanation": "Paragraph F describes Europa Clipper as an upcoming mission whose findings remain open."
+        },
+        {
+          "number": 26,
+          "type": "MCQ",
+          "prompt": "Why do upcoming missions aim to sample ejected plume grains at low relative speeds?",
+          "options": [
+            "A. To avoid shattering fragile organic molecules like amino acids on impact",
+            "B. To prevent ice grains from melting the spacecraft's solar panels",
+            "C. To redirect the moon's elliptical orbit closer to the Sun"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. To avoid shattering fragile organic molecules like amino acids on impact"
+          ],
+          "explanation": "Paragraph F states low relative capture speeds keep delicate amino acids intact."
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "title": "Passage 3: Attention Economics and Cognitive Fragmentation in Knowledge Work (Q27–40)",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "More than half a century ago, Nobel laureate Herbert Simon observed with startling foresight that a wealth of information inevitably creates a poverty of attention. In an era when printing presses and broadcast schedules once rationed media supply, scarcity resided in access to facts; today, scarcity resides almost entirely in finite human cognitive bandwidth. Knowledge workers—from software architects and legal analysts to clinical researchers—now inhabit digital workplaces engineered around continuous availability. Instant messaging channels, real-time dashboards, and algorithmic feeds compete relentlessly for brief slices of awareness, quietly reshaping not only how fast professionals work, but what kinds of complex thought remain practically achievable. Economists studying digital productivity note a stubborn paradox: despite historic investments in collaborative cloud software, measurable gains in deep analytical output have lagged persistently behind expectations."
+        },
+        {
+          "label": "B",
+          "text": "Empirical workplace telemetry paints a sobering picture of modern fragmentation. Observational studies led by informatics professor Gloria Mark across corporate offices found that knowledge employees switched active computer tasks roughly every forty-seven seconds on average, down sharply from two and a half minutes two decades earlier. Crucially, the productivity cost of an interruption extends far beyond the thirty seconds spent answering a colleague's ping. Cognitive psychologists refer to the lingering drag as attention residue: when a worker shifts abruptly from drafting an analytical report to checking an unrelated message, a substantial portion of working memory remains anchored to the abandoned task, degrading comprehension and error detection for many minutes afterward. Neuroimaging experiments corroborate these workplace diaries, showing elevated prefrontal cortex strain and measurably slower decision accuracy whenever subjects alternate rapidly between unrelated symbolic rules."
+        },
+        {
+          "label": "C",
+          "text": "Faced with mounting evidence of cognitive fatigue, technology firms and productivity gurus have promoted individual self-regulation tools—ranging from smartphone focus modes and browser blockers to mindfulness timers. While personal boundaries undeniably offer short-term relief, organizational sociologists contend that treating chronic distraction purely as a personal willpower failure misdiagnoses its root cause. Inside workplaces where rapid chat responsiveness is implicitly rewarded as visible proof of diligence, employees who silence notifications for two hours of deep analysis frequently suffer reputational penalties or subtle exclusion from informal decisions. Individual discipline seldom survives long against misaligned institutional incentives. Worse still, shifting responsibility solely onto individual workers can breed quiet burnout, as professionals spend evening hours finishing deep intellectual tasks that fragmented office schedules prevented them from completing during regular shifts."
+        },
+        {
+          "label": "D",
+          "text": "Nevertheless, some management theorists caution against swinging to the opposite extreme of banning synchronous communication altogether. High-velocity engineering incidents, hospital triage teams, and creative brainstorming often depend on fluid, low-latency exchange where waiting twenty-four hours for an email stalls entire downstream groups. What damages output most severely, researchers argue, is not collaboration itself, but unscheduled, low-priority interruptions interleaved randomly throughout analytical work. Distinguishing genuinely urgent escalations from routine status chatter requires explicit team protocols rather than blanket technological prohibition. Empirical analyses of distributed research laboratories confirm that the highest-performing teams oscillate deliberately between intense bursts of tightly coordinated dialogue and extended corridors of solitary synthesis."
+        },
+        {
+          "label": "E",
+          "text": "Encouragingly, controlled field experiments demonstrate that collective work-design reforms can reclaim sustained focus without harming responsiveness. When a Boston consulting team instituted predictable quiet blocks—designated daily windows during which internal messaging paused unless triggered by a pre-defined client emergency—analysts completed complex deliverables faster and reported noticeably lower evening exhaustion. Similarly, several software organizations have adopted asynchronous-first documentation norms, requiring project updates to be posted in structured written threads rather than scattered across ephemeral chat rooms. Because everyone abides by the same visible schedule, the anxiety of missing an unspoken expectation evaporates. Follow-up audits conducted six months later confirmed that client satisfaction remained unchanged even as internal meeting volume declined by nearly one-third across participating project teams."
+        },
+        {
+          "label": "F",
+          "text": "Viewed broadly, the challenge of attention economics mirrors earlier industrial transitions around physical safety and working hours. Just as twentieth-century factories eventually recognized that relentless overtime eroded output quality and injured workers, twenty-first-century knowledge enterprises are beginning to learn that uninterrupted cognitive depth is a renewable yet fragile resource. Protecting it will demand fewer personal willpower slogans and far more deliberate architectural choices about how organizations structure time, reward thoughtful judgment over instant replies, and measure genuine intellectual value. Institutions that treat sustained concentration as shared strategic infrastructure—rather than an individual indulgence—stand best positioned to convert abundant digital information into durable scientific, civic, and economic insight."
+        }
+      ],
+      "questions": [
+        {
+          "number": 27,
+          "type": "YNNG",
+          "prompt": "The writer agrees with Herbert Simon that abundant information reduces the amount of available human attention.",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "YES"
+          ],
+          "explanation": "Paragraph A praises Simon's 'startling foresight' and builds the essay's premise on scarce cognitive bandwidth."
+        },
+        {
+          "number": 28,
+          "type": "YNNG",
+          "prompt": "Once a worker closes an incoming message, working memory instantaneously recovers full analytical accuracy.",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "NO"
+          ],
+          "explanation": "Paragraph B describes attention residue degrading comprehension and error detection for many minutes afterward."
+        },
+        {
+          "number": 29,
+          "type": "YNNG",
+          "prompt": "Organizational sociologists believe personal focus apps alone can fix workplace distraction permanently.",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "NO"
+          ],
+          "explanation": "Paragraph C states individual discipline seldom survives misaligned institutional incentives."
+        },
+        {
+          "number": 30,
+          "type": "YNNG",
+          "prompt": "The Boston consulting team increased employee base salaries after adopting scheduled quiet blocks.",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "NOT GIVEN"
+          ],
+          "explanation": "Paragraph E discusses faster deliverables and lower exhaustion, with zero mention of salary changes."
+        },
+        {
+          "number": 31,
+          "type": "YNNG",
+          "prompt": "The author draws an explicit parallel between protecting cognitive focus today and historical factory safety reforms.",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "YES"
+          ],
+          "explanation": "Paragraph F compares modern attention protection with twentieth-century factory reforms on overtime and safety."
+        },
+        {
+          "number": 32,
+          "type": "FILL_BLANK",
+          "prompt": "Nobel laureate who warned decades ago that information abundance produces attention scarcity: Herbert ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "Simon"
+          ],
+          "explanation": "Paragraph A attributes the insight to Nobel laureate Herbert Simon."
+        },
+        {
+          "number": 33,
+          "type": "FILL_BLANK",
+          "prompt": "Average interval between active computer task switches recorded in Gloria Mark's recent studies: ______ seconds (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "47",
+            "forty-seven"
+          ],
+          "explanation": "Paragraph B reports workers switched tasks roughly every forty-seven seconds."
+        },
+        {
+          "number": 34,
+          "type": "FILL_BLANK",
+          "prompt": "Cognitive drag left behind in working memory after switching tasks abruptly: attention ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "residue"
+          ],
+          "explanation": "Paragraph B defines this lingering drag as attention residue."
+        },
+        {
+          "number": 35,
+          "type": "FILL_BLANK",
+          "prompt": "City where a consulting team successfully trialled daily scheduled quiet blocks: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "Boston"
+          ],
+          "explanation": "Paragraph E describes a Boston consulting team instituting predictable quiet blocks."
+        },
+        {
+          "number": 36,
+          "type": "FILL_BLANK",
+          "prompt": "Written communication norm adopted by software firms to replace scattered ephemeral chat rooms: ______-first documentation (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "asynchronous"
+          ],
+          "explanation": "Paragraph E mentions asynchronous-first documentation norms."
+        },
+        {
+          "number": 37,
+          "type": "MCQ",
+          "prompt": "Why do workers often hesitate to mute chat notifications even when tools exist?",
+          "options": [
+            "A. Instant replies are informally treated as evidence of commitment",
+            "B. Operating systems disable mute settings during office hours",
+            "C. Employees prefer switching screens every minute"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Instant replies are informally treated as evidence of commitment"
+          ],
+          "explanation": "Paragraph C notes rapid responsiveness is implicitly rewarded as proof of diligence, penalising silent workers."
+        },
+        {
+          "number": 38,
+          "type": "MCQ",
+          "prompt": "Why do some theorists oppose abolishing real-time communication entirely?",
+          "options": [
+            "A. Written threads take more server electricity than video calls",
+            "B. Urgent operational incidents and triage still require rapid coordination",
+            "C. Asynchronous documentation cannot be searched later"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Urgent operational incidents and triage still require rapid coordination"
+          ],
+          "explanation": "Paragraph D cites engineering incidents, hospital triage, and brainstorming needing low-latency exchange."
+        },
+        {
+          "number": 39,
+          "type": "MCQ",
+          "prompt": "Why did scheduled quiet blocks reduce anxiety among the Boston analysts?",
+          "options": [
+            "A. Shared visible rules removed fear of missing unspoken expectations",
+            "B. Clients were barred from contacting the firm permanently",
+            "C. Analysts stopped writing complex deliverables altogether"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Shared visible rules removed fear of missing unspoken expectations"
+          ],
+          "explanation": "Paragraph E explains that because everyone followed the same visible schedule, fear of missing unspoken expectations evaporated."
+        },
+        {
+          "number": 40,
+          "type": "MCQ",
+          "prompt": "What overarching solution does the writer advocate in Paragraph F?",
+          "options": [
+            "A. Mandatory personal willpower workshops for junior staff",
+            "B. Deliberate organizational restructuring of schedules and performance rewards",
+            "C. Returning to paper memos across knowledge industries"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Deliberate organizational restructuring of schedules and performance rewards"
+          ],
+          "explanation": "Paragraph F calls for deliberate architectural choices about how organizations structure time and reward judgment."
+        }
+      ]
+    }
+  ]
+}

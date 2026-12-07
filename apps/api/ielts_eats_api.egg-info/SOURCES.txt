@@ -1,0 +1,6 @@
+pyproject.toml
+ielts_eats_api.egg-info/PKG-INFO
+ielts_eats_api.egg-info/SOURCES.txt
+ielts_eats_api.egg-info/dependency_links.txt
+ielts_eats_api.egg-info/requires.txt
+ielts_eats_api.egg-info/top_level.txt

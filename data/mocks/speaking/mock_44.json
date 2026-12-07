@@ -1,0 +1,34 @@
+{
+  "mock_number": 44,
+  "slug": "ethical-consumerism-supply-chains",
+  "title": "Ethical Consumerism & Transparent Supply Chains",
+  "category": "Economics & Ethics",
+  "difficulty": "Band 7.0 - 8.5",
+  "part1_questions_json": [
+    "Do you ever check where your clothes or electronics were manufactured before purchasing them?",
+    "What makes you remain loyal to a particular brand over several years?",
+    "Have you ever stopped buying from a company because of a news story about its practices?",
+    "Do you prefer durable higher-priced basics or inexpensive seasonal styles?"
+  ],
+  "part2_cue_card_json": {
+    "prompt": "Describe a product you bought because you trusted its quality, craftsmanship, or ethical reputation.",
+    "bullets": [
+      "What the product was and who made it",
+      "How you researched its background before buying",
+      "Whether it lived up to your expectations",
+      "Explain why transparency matters when choosing brands today"
+    ],
+    "rounding_off_questions": [
+      "Have you purchased other products from that same maker?",
+      "Do you think most shoppers have enough time to research brands thoroughly?"
+    ],
+    "prep_seconds": 60,
+    "speak_seconds": 120
+  },
+  "part3_questions_json": [
+    "Is ethical consumerism a realistic way to reform global supply chains, or does it place an unfair burden on low-income shoppers?",
+    "How can independent regulators stop corporations from using misleading greenwashing labels in advertising?",
+    "Should importing countries ban goods produced under unsafe factory conditions abroad?",
+    "How does global supply-chain transparency affect pricing and competitiveness for local manufacturers?"
+  ]
+}

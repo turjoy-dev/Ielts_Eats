@@ -1,0 +1,718 @@
+{
+  "mock_number": 6,
+  "exam_standard": "2026 CD-IELTS",
+  "slug": "listening-full-mock-06",
+  "title": "Listening Mock 06 — Ferry Freight Booking, Geothermal Spa & Mycelium Architecture",
+  "duration_minutes": 30,
+  "sections_json": [
+    {
+      "part": 1,
+      "title": "Part 1: Coastal Car Ferry & Pet Cabin Booking (Q1–10)",
+      "context": "You will hear a telephone conversation between a ferry reservations clerk and a traveller booking a coastal car ferry crossing with a pet-friendly cabin.",
+      "script_turns": [
+        {
+          "speaker": "Clerk",
+          "text": "Good morning, Northsea Ferry Reservations, Hannah speaking. How can I help you today?"
+        },
+        {
+          "speaker": "Caller",
+          "text": "Hi Hannah, I'd like to book a vehicle crossing from Harwich to Esbjerg next month for myself, my partner, and our terrier."
+        },
+        {
+          "speaker": "Clerk",
+          "text": "Certainly. Can I take your surname first, please?"
+        },
+        {
+          "speaker": "Caller",
+          "text": "Yes, it's Lindqvist — that's spelled L-I-N-D-Q-V-I-S-T."
+        },
+        {
+          "speaker": "Clerk",
+          "text": "Got it, Lindqvist. And which date were you hoping to depart?"
+        },
+        {
+          "speaker": "Caller",
+          "text": "We originally planned on Tuesday the 14th of October, but actually my partner's conference runs late, so let's switch to Thursday the 16th of October instead."
+        },
+        {
+          "speaker": "Clerk",
+          "text": "Thursday the 16th of October has availability on the evening sailing. Check-in closes at 18:15, though boarding starts at 17:30. Let me note your vehicle registration plate."
+        },
+        {
+          "speaker": "Caller",
+          "text": "It's a blue estate car, registration plate YK72 BMR. Hang on — sorry, that was our old hatchback! The estate is YK24 FNP."
+        },
+        {
+          "speaker": "Clerk",
+          "text": "Thanks for double-checking — YK24 FNP. And do you have a roof box fitted? That changes the deck height tier."
+        },
+        {
+          "speaker": "Caller",
+          "text": "No roof box, just a bicycle rack mounted on the rear towbar."
+        },
+        {
+          "speaker": "Clerk",
+          "text": "Fine, I'll mark rear rack. Now, for your terrier, standard kennel deck cages are £25, whereas a dedicated pet-friendly outside cabin is £68 extra on top of the £195 vehicle fare."
+        },
+        {
+          "speaker": "Caller",
+          "text": "Definitely the pet-friendly cabin, please — he gets far too anxious in a kennel."
+        },
+        {
+          "speaker": "Clerk",
+          "text": "Lovely. One important customs requirement: your dog's rabies vaccination certificate must be stamped at least 21 days before embarkation, and we also need his microchip number on arrival."
+        },
+        {
+          "speaker": "Caller",
+          "text": "No problem, our vet signed that last month. Can I pre-book breakfast in the dining lounge too?"
+        },
+        {
+          "speaker": "Clerk",
+          "text": "Yes, the buffet breakfast is £16 per adult if booked online ahead of time, rather than £21 onboard. Would you like two vouchers added?"
+        },
+        {
+          "speaker": "Caller",
+          "text": "Yes please, add two breakfast vouchers. Oh, and what's the best postcode for the freight and passenger terminal entrance?"
+        },
+        {
+          "speaker": "Clerk",
+          "text": "Use CO12 4SR for Gate 3 — don't follow sat-navs to the old quay road because that's closed for dredging works."
+        }
+      ],
+      "questions": [
+        {
+          "number": 1,
+          "type": "FILL_BLANK",
+          "prompt": "Passenger surname: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "Lindqvist"
+          ],
+          "explanation": "The caller spells his surname L-I-N-D-Q-V-I-S-T."
+        },
+        {
+          "number": 2,
+          "type": "FILL_BLANK",
+          "prompt": "Confirmed departure day of the week: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "Thursday"
+          ],
+          "explanation": "He originally considered Tuesday the 14th, then self-corrected to Thursday the 16th."
+        },
+        {
+          "number": 3,
+          "type": "FILL_BLANK",
+          "prompt": "Departure date in October: ______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "16",
+            "16th"
+          ],
+          "explanation": "He switches from the 14th to the 16th of October."
+        },
+        {
+          "number": 4,
+          "type": "FILL_BLANK",
+          "prompt": "Final check-in deadline: ______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "18:15",
+            "6:15"
+          ],
+          "explanation": "Hannah states boarding starts at 17:30 and check-in closes at 18:15."
+        },
+        {
+          "number": 5,
+          "type": "FILL_BLANK",
+          "prompt": "Correct vehicle registration plate: ______ (WRITE LETTERS AND NUMBERS)",
+          "options": [],
+          "accepted_answers": [
+            "YK24 FNP",
+            "YK24FNP"
+          ],
+          "explanation": "He corrects his old hatchback plate YK72 BMR to the estate car's plate YK24 FNP."
+        },
+        {
+          "number": 6,
+          "type": "FILL_BLANK",
+          "prompt": "External vehicle attachment declared: rear ______ rack (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "bicycle"
+          ],
+          "explanation": "The caller confirms there is no roof box, only a bicycle rack on the rear towbar."
+        },
+        {
+          "number": 7,
+          "type": "FILL_BLANK",
+          "prompt": "Extra fee for the pet-friendly cabin: £______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "68"
+          ],
+          "explanation": "Hannah quotes £25 for a kennel cage and £68 extra for a pet-friendly outside cabin."
+        },
+        {
+          "number": 8,
+          "type": "FILL_BLANK",
+          "prompt": "Minimum days before sailing for rabies certificate stamp: ______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "21"
+          ],
+          "explanation": "The certificate must be stamped at least 21 days before embarkation."
+        },
+        {
+          "number": 9,
+          "type": "FILL_BLANK",
+          "prompt": "Pre-booked adult breakfast buffet price: £______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "16"
+          ],
+          "explanation": "Pre-booked breakfast is £16 rather than the £21 onboard price."
+        },
+        {
+          "number": 10,
+          "type": "FILL_BLANK",
+          "prompt": "Terminal Gate 3 postcode: ______ (WRITE LETTERS AND NUMBERS)",
+          "options": [],
+          "accepted_answers": [
+            "CO12 4SR",
+            "CO124SR"
+          ],
+          "explanation": "Hannah advises entering CO12 4SR to reach Gate 3 and avoid the closed quay road."
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "title": "Part 2: Geothermal Wellness Park Orientation & Map (Q11–20)",
+      "context": "You will hear a park coordinator giving an orientation talk and explaining the bathhouse map at Caldera Geothermal Wellness Park.",
+      "script_turns": [
+        {
+          "speaker": "Coordinator",
+          "text": "Welcome everyone to Caldera Geothermal Wellness Park. Before you grab your locker wristbands, let me run through a few essentials so you get the most out of your visit."
+        },
+        {
+          "speaker": "Coordinator",
+          "text": "First, our thermal pools are fed naturally from a borehole 900 metres underground. People often assume the mineral water is heated with electric boilers, but actually we only cool it down using mountain meltwater before it reaches the lagoons."
+        },
+        {
+          "speaker": "Coordinator",
+          "text": "You'll notice our wristband system covers towel hire and cafe snacks. We used to take cash at the poolside kiosks, but since April the entire park has operated strictly on wristband billing settled at exit."
+        },
+        {
+          "speaker": "Coordinator",
+          "text": "One safety rule we're strict about: please remove silver jewellery before entering the main lagoon because dissolved sulphur tarnishes silver within minutes. Also, stay hydrated — chilled spring water stations are completely free beside every terrace."
+        },
+        {
+          "speaker": "Coordinator",
+          "text": "Now, if you unfold your site map, we're currently standing at the timber Welcome Pavilion on the south edge. Directly straight ahead in the centre of the grounds is Zone A, our main 38-degree Silica Lagoon, easy to spot by its pale milky-blue water."
+        },
+        {
+          "speaker": "Coordinator",
+          "text": "Just to the west of the lagoon, tucked against the basalt cliff face, is Zone B — that's the Quiet Cedar Sauna complex, reserved strictly for silent relaxation."
+        },
+        {
+          "speaker": "Coordinator",
+          "text": "If you look to the north-east corner overlooking the valley birch trees, Zone C houses our Cold Plunge Cascade fed by 8-degree glacial runoff — popular right after a sauna session."
+        },
+        {
+          "speaker": "Coordinator",
+          "text": "Moving down the eastern walkway between the cascade and the exit, Zone D is the Botanical Tea Conservatory, where herbal infusions and sourdough lunches are served until 16:30."
+        },
+        {
+          "speaker": "Coordinator",
+          "text": "Finally, over in the north-west corner behind the saunas, Zone E is the Geothermal Geology Gallery — an indoor exhibition explaining volcanic heat exchangers, ideal if heavy rain rolls in."
+        }
+      ],
+      "questions": [
+        {
+          "number": 11,
+          "type": "FILL_BLANK",
+          "prompt": "Depth of the natural geothermal borehole: ______ metres (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "900"
+          ],
+          "explanation": "The coordinator states the pools are fed from a borehole 900 metres underground."
+        },
+        {
+          "number": 12,
+          "type": "MCQ",
+          "prompt": "How is the mineral water temperature regulated before entering the lagoons?",
+          "options": [
+            "A. Heated with electric boilers",
+            "B. Cooled using mountain meltwater",
+            "C. Pumped through solar rooftop panels"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Cooled using mountain meltwater"
+          ],
+          "explanation": "She corrects the misconception about electric boilers, noting they cool the water with mountain meltwater."
+        },
+        {
+          "number": 13,
+          "type": "FILL_BLANK",
+          "prompt": "Month when cash payments were discontinued at poolside kiosks: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "April"
+          ],
+          "explanation": "She notes they used to take cash, but since April everything runs on wristband billing."
+        },
+        {
+          "number": 14,
+          "type": "FILL_BLANK",
+          "prompt": "Mineral in the lagoon that quickly tarnishes silver jewellery: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "sulphur",
+            "sulfur"
+          ],
+          "explanation": "Dissolved sulphur tarnishes silver within minutes."
+        },
+        {
+          "number": 15,
+          "type": "FILL_BLANK",
+          "prompt": "Closing time for lunches in the Tea Conservatory: ______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "16:30",
+            "4:30"
+          ],
+          "explanation": "The conservatory serves herbal infusions and sourdough lunches until 16:30."
+        },
+        {
+          "number": 16,
+          "type": "MAP_LABEL",
+          "prompt": "Map Location — Silica Lagoon (38°C milky-blue water):",
+          "options": [
+            "A. Zone A",
+            "B. Zone B",
+            "C. Zone C",
+            "D. Zone D",
+            "E. Zone E"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Zone A"
+          ],
+          "explanation": "Zone A is directly ahead in the centre of the grounds."
+        },
+        {
+          "number": 17,
+          "type": "MAP_LABEL",
+          "prompt": "Map Location — Quiet Cedar Sauna complex:",
+          "options": [
+            "A. Zone A",
+            "B. Zone B",
+            "C. Zone C",
+            "D. Zone D",
+            "E. Zone E"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Zone B"
+          ],
+          "explanation": "Zone B sits to the west of the lagoon against the basalt cliff face."
+        },
+        {
+          "number": 18,
+          "type": "MAP_LABEL",
+          "prompt": "Map Location — Cold Plunge Cascade (8°C glacial runoff):",
+          "options": [
+            "A. Zone A",
+            "B. Zone B",
+            "C. Zone C",
+            "D. Zone D",
+            "E. Zone E"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Zone C"
+          ],
+          "explanation": "Zone C is in the north-east corner overlooking the valley birch trees."
+        },
+        {
+          "number": 19,
+          "type": "MAP_LABEL",
+          "prompt": "Map Location — Botanical Tea Conservatory:",
+          "options": [
+            "A. Zone A",
+            "B. Zone B",
+            "C. Zone C",
+            "D. Zone D",
+            "E. Zone E"
+          ],
+          "accepted_answers": [
+            "D",
+            "D. Zone D"
+          ],
+          "explanation": "Zone D lies along the eastern walkway between the cascade and the exit."
+        },
+        {
+          "number": 20,
+          "type": "MAP_LABEL",
+          "prompt": "Map Location — Geothermal Geology Gallery:",
+          "options": [
+            "A. Zone A",
+            "B. Zone B",
+            "C. Zone C",
+            "D. Zone D",
+            "E. Zone E"
+          ],
+          "accepted_answers": [
+            "E",
+            "E. Zone E"
+          ],
+          "explanation": "Zone E is in the north-west corner behind the saunas."
+        }
+      ]
+    },
+    {
+      "part": 3,
+      "title": "Part 3: Acoustic Trials with Hemp & Cork Panels Tutorial (Q21–30)",
+      "context": "You will hear two architectural engineering students, Priya and Sam, discussing their acoustic insulation lab trials with their supervisor Dr. Bell.",
+      "script_turns": [
+        {
+          "speaker": "Dr. Bell",
+          "text": "Come in, Priya and Sam. How did your reverberation chamber tests go with the bio-based acoustic panels?"
+        },
+        {
+          "speaker": "Priya",
+          "text": "Mostly really encouraging, Dr. Bell, though we hit an unexpected snag with humidity. We'd originally planned to test six wall prototypes, but the calibration mic drifted on Friday, so we focused properly on four."
+        },
+        {
+          "speaker": "Sam",
+          "text": "Right — the four composites were raw hemp fleece, granulated cork board, sheep's wool felt, and our hybrid hemp-cork laminate. Each panel was cut to an exact 40 millimetre thickness so the comparison stayed fair."
+        },
+        {
+          "speaker": "Dr. Bell",
+          "text": "Sensible decision cutting the count rather than rushing poor measurements. What stood out across the frequency bands?"
+        },
+        {
+          "speaker": "Priya",
+          "text": "Well, the raw hemp fleece absorbed high-frequency speech echoes brilliantly, which surprised me because I thought cork would beat it there. Its drawback is shedding fine fibres unless wrapped in linen."
+        },
+        {
+          "speaker": "Sam",
+          "text": "Whereas the granulated cork board was average on sharp treble noises, yet it outperformed every single material on low-frequency traffic rumble — ideal for street-facing classrooms."
+        },
+        {
+          "speaker": "Dr. Bell",
+          "text": "And how did the sheep's wool felt compare?"
+        },
+        {
+          "speaker": "Priya",
+          "text": "Honestly, its acoustic curve was strong, very balanced, except it cost nearly double the plant-based panels and needed a borate moth-proofing wash."
+        },
+        {
+          "speaker": "Sam",
+          "text": "Which brought us to the hybrid hemp-cork laminate. It didn't win either extreme frequency outright, yet it achieved the highest overall weighted absorption score across the whole speech range without shedding dust."
+        },
+        {
+          "speaker": "Dr. Bell",
+          "text": "That's a strong finding for your methods chapter. Just make sure you recalculate your air-gap backing data — you mounted the panels flush against concrete, didn't you?"
+        },
+        {
+          "speaker": "Priya",
+          "text": "Actually, we mounted them on 25 millimetre timber battens, because flush mounting choked bass absorption in our pilot run."
+        },
+        {
+          "speaker": "Dr. Bell",
+          "text": "Oh, excellent! Document that timber air cavity clearly, and for next Monday's draft seminar, drop the historical overview of fibreglass and expand your lifecycle carbon table instead."
+        }
+      ],
+      "questions": [
+        {
+          "number": 21,
+          "type": "FILL_BLANK",
+          "prompt": "Final number of panel prototypes properly tested: ______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "4",
+            "four"
+          ],
+          "explanation": "Priya explains they originally planned six prototypes, but focused on four after mic drift."
+        },
+        {
+          "number": 22,
+          "type": "FILL_BLANK",
+          "prompt": "Standardized thickness of every tested acoustic panel: ______ millimetres (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "40"
+          ],
+          "explanation": "Sam notes every panel was cut to an exact 40 millimetre thickness."
+        },
+        {
+          "number": 23,
+          "type": "MATCHING",
+          "prompt": "Match material finding — Raw hemp fleece:",
+          "options": [
+            "A. Best on low-frequency traffic rumble",
+            "B. Strong high-frequency absorption but sheds fibres",
+            "C. Balanced curve but double the price",
+            "D. Highest overall weighted speech-range score"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Strong high-frequency absorption but sheds fibres"
+          ],
+          "explanation": "Priya notes hemp fleece excelled on high-frequency echoes but sheds fine fibres."
+        },
+        {
+          "number": 24,
+          "type": "MATCHING",
+          "prompt": "Match material finding — Granulated cork board:",
+          "options": [
+            "A. Best on low-frequency traffic rumble",
+            "B. Strong high-frequency absorption but sheds fibres",
+            "C. Balanced curve but double the price",
+            "D. Highest overall weighted speech-range score"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Best on low-frequency traffic rumble"
+          ],
+          "explanation": "Sam states cork outperformed all materials on low-frequency traffic rumble."
+        },
+        {
+          "number": 25,
+          "type": "MATCHING",
+          "prompt": "Match material finding — Sheep's wool felt:",
+          "options": [
+            "A. Best on low-frequency traffic rumble",
+            "B. Strong high-frequency absorption but sheds fibres",
+            "C. Balanced curve but double the price",
+            "D. Highest overall weighted speech-range score"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Balanced curve but double the price"
+          ],
+          "explanation": "Priya points out wool had a balanced curve but cost nearly double and needed moth-proofing."
+        },
+        {
+          "number": 26,
+          "type": "MATCHING",
+          "prompt": "Match material finding — Hybrid hemp-cork laminate:",
+          "options": [
+            "A. Best on low-frequency traffic rumble",
+            "B. Strong high-frequency absorption but sheds fibres",
+            "C. Balanced curve but double the price",
+            "D. Highest overall weighted speech-range score"
+          ],
+          "accepted_answers": [
+            "D",
+            "D. Highest overall weighted speech-range score"
+          ],
+          "explanation": "Sam reports the hybrid achieved the highest overall weighted absorption score across the speech range."
+        },
+        {
+          "number": 27,
+          "type": "FILL_BLANK",
+          "prompt": "Fabric suggested to wrap raw hemp fleece against fibre shedding: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "linen"
+          ],
+          "explanation": "Priya mentions raw hemp sheds fibres unless wrapped in linen."
+        },
+        {
+          "number": 28,
+          "type": "FILL_BLANK",
+          "prompt": "Depth of timber battens creating the rear air cavity: ______ millimetres (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "25"
+          ],
+          "explanation": "Priya corrects Dr. Bell, clarifying they mounted panels on 25 millimetre timber battens."
+        },
+        {
+          "number": 29,
+          "type": "MCQ",
+          "prompt": "Why did the students avoid mounting panels flush against the concrete wall?",
+          "options": [
+            "A. Concrete moisture damaged the sensors",
+            "B. Flush mounting reduced low-frequency bass absorption",
+            "C. Fire codes prohibited flush adhesive mounting"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Flush mounting reduced low-frequency bass absorption"
+          ],
+          "explanation": "Priya states flush mounting choked bass absorption during their pilot run."
+        },
+        {
+          "number": 30,
+          "type": "MCQ",
+          "prompt": "What revision does Dr. Bell recommend before Monday's seminar?",
+          "options": [
+            "A. Remove the fibreglass history and expand lifecycle carbon data",
+            "B. Add two more prototypes in the reverberation chamber",
+            "C. Replace timber battens with aluminium framing"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Remove the fibreglass history and expand lifecycle carbon data"
+          ],
+          "explanation": "Dr. Bell advises dropping the fibreglass overview and expanding the lifecycle carbon table instead."
+        }
+      ]
+    },
+    {
+      "part": 4,
+      "title": "Part 4: Mycelium Bio-Composites in Sustainable Architecture (Q31–40)",
+      "context": "You will hear part of a university architecture lecture on the engineering and commercial adoption of mycelium bio-composites.",
+      "script_turns": [
+        {
+          "speaker": "Lecturer",
+          "text": "Good afternoon. Today we're examining one of the most intriguing shifts in low-carbon construction: mycelium bio-composites. Firstly, what exactly is mycelium? Rather than the visible mushroom cap, mycelium is the dense subterranean network of microscopic threads, known as hyphae, through which fungi digest organic waste."
+        },
+        {
+          "speaker": "Lecturer",
+          "text": "In industrial fabrication, engineers sterilise agricultural by-products — typically sawdust, wheat straw, or cotton husks — and inoculate the damp substrate with fungal spores inside custom moulds. Over roughly seven days in dark climate-controlled racks, the hyphae bind the loose agricultural fibres into a rigid, lightweight foam."
+        },
+        {
+          "speaker": "Lecturer",
+          "text": "Turning now to structural safety: once growth is complete, the blocks are baked in low-temperature kilns at about 80 degrees Celsius. This gentle drying step is vital because it renders the organism completely dormant, preventing any unwanted fruiting or spore release inside occupied buildings."
+        },
+        {
+          "speaker": "Lecturer",
+          "text": "However, mycelium bricks are no miracle substitute for steel-reinforced concrete. Their compressive strength remains comparatively modest, meaning architects currently deploy them as non-load-bearing partition walls, acoustic baffles, and thermal insulation cores rather than skyscraper columns."
+        },
+        {
+          "speaker": "Lecturer",
+          "text": "Nevertheless, their environmental advantages are remarkable. Conventional expanded polystyrene foam relies on petrochemical feedstocks and lingers in landfills for centuries, whereas mycelium panels require a fraction of the embodied energy and biodegrade cleanly in ordinary garden compost within six weeks."
+        },
+        {
+          "speaker": "Lecturer",
+          "text": "Furthermore, recent fire-engineering trials at Delft revealed an unexpected bonus: fungal cell walls are naturally rich in chitin, a biopolymer that chars into a protective carbon layer when exposed to flame, slowing combustion without toxic synthetic retardants."
+        },
+        {
+          "speaker": "Lecturer",
+          "text": "In conclusion, the main barrier to mainstream construction today is neither biology nor fire resistance, but manufacturing scale and building-code certification. Until insurers accept standardised moisture-durability ratings across decades, mycelium will flourish primarily in interior refits and temporary exhibition pavilions."
+        }
+      ],
+      "questions": [
+        {
+          "number": 31,
+          "type": "FILL_BLANK",
+          "prompt": "Microscopic fungal threads forming the mycelium network are called ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "hyphae"
+          ],
+          "explanation": "The lecturer defines mycelium as a subterranean network of threads known as hyphae."
+        },
+        {
+          "number": 32,
+          "type": "FILL_BLANK",
+          "prompt": "Agricultural waste inputs include sawdust, wheat straw, and cotton ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "husks"
+          ],
+          "explanation": "Engineers sterilise sawdust, wheat straw, or cotton husks as substrates."
+        },
+        {
+          "number": 33,
+          "type": "FILL_BLANK",
+          "prompt": "Approximate fungal growth period inside climate-controlled moulds: ______ days (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "7",
+            "seven"
+          ],
+          "explanation": "Hyphae bind the fibres over roughly seven days."
+        },
+        {
+          "number": 34,
+          "type": "FILL_BLANK",
+          "prompt": "Kiln baking temperature used to stop further biological growth: ______ degrees Celsius (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "80"
+          ],
+          "explanation": "Blocks are baked at about 80 degrees Celsius to render the organism dormant."
+        },
+        {
+          "number": 35,
+          "type": "MCQ",
+          "prompt": "Why are mycelium blocks currently restricted to non-load-bearing interior uses?",
+          "options": [
+            "A. Their compressive strength is too modest for structural columns",
+            "B. They expand dangerously under winter frost",
+            "C. They cannot be shaped inside moulds"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Their compressive strength is too modest for structural columns"
+          ],
+          "explanation": "The lecturer notes their compressive strength remains comparatively modest."
+        },
+        {
+          "number": 36,
+          "type": "FILL_BLANK",
+          "prompt": "Petrochemical insulation material directly contrasted with mycelium: expanded ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "polystyrene"
+          ],
+          "explanation": "Conventional expanded polystyrene foam relies on petrochemicals and persists in landfills."
+        },
+        {
+          "number": 37,
+          "type": "FILL_BLANK",
+          "prompt": "Time required for mycelium panels to biodegrade in garden compost: ______ weeks (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "6",
+            "six"
+          ],
+          "explanation": "Mycelium panels biodegrade cleanly in ordinary garden compost within six weeks."
+        },
+        {
+          "number": 38,
+          "type": "FILL_BLANK",
+          "prompt": "Natural biopolymer in fungal cell walls that forms a fire-retarding char layer: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "chitin"
+          ],
+          "explanation": "Delft fire trials highlighted chitin charring into a protective carbon layer."
+        },
+        {
+          "number": 39,
+          "type": "FILL_BLANK",
+          "prompt": "University city where fire-engineering trials highlighted charring resistance: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "Delft"
+          ],
+          "explanation": "The lecturer cites recent fire-engineering trials at Delft."
+        },
+        {
+          "number": 40,
+          "type": "MCQ",
+          "prompt": "According to the lecturer, what currently limits mainstream commercial adoption most?",
+          "options": [
+            "A. Shortage of agricultural waste fibres",
+            "B. Manufacturing scale and building-code certification",
+            "C. Unpleasant fungal odour inside heated rooms"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Manufacturing scale and building-code certification"
+          ],
+          "explanation": "In conclusion, the lecturer identifies manufacturing scale and building-code certification as the main barrier."
+        }
+      ]
+    }
+  ]
+}

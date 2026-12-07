@@ -1,0 +1,98 @@
+{
+  "mock_number": 18,
+  "slug": "writing-academic-mock-18",
+  "title": "Academic Writing Mock 18: Renewable Generation Trends & Carbon Tariffs",
+  "exam_track": "Academic",
+  "duration_minutes": 60,
+  "task1": {
+    "slug": "t1-m18-oecd-renewable-trajectories",
+    "task_type": "TASK_1",
+    "exam_track": "Academic",
+    "category": "Line Graph",
+    "title": "Renewable Share of Total Electricity Generation in Five Economies (2010–2024)",
+    "prompt_text": "The line graph tracks the percentage of total national electricity generated from renewable sources across five economies between 2010 and 2024. Summarize the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.",
+    "chart_data_json": {
+      "type": "line_graph",
+      "caption": "Renewable Share of Total Electricity Generation (%), 2010–2024",
+      "unit": "%",
+      "x_labels": [
+        "2010",
+        "2013",
+        "2016",
+        "2019",
+        "2022",
+        "2024"
+      ],
+      "series": [
+        {
+          "name": "United Kingdom",
+          "values": [
+            7,
+            15,
+            25,
+            37,
+            42,
+            51
+          ]
+        },
+        {
+          "name": "Spain",
+          "values": [
+            33,
+            40,
+            39,
+            38,
+            43,
+            56
+          ]
+        },
+        {
+          "name": "Australia",
+          "values": [
+            9,
+            13,
+            15,
+            21,
+            32,
+            39
+          ]
+        },
+        {
+          "name": "Japan",
+          "values": [
+            10,
+            11,
+            15,
+            19,
+            22,
+            26
+          ]
+        },
+        {
+          "name": "South Korea",
+          "values": [
+            2,
+            3,
+            4,
+            6,
+            9,
+            11
+          ]
+        }
+      ]
+    },
+    "min_words": 150,
+    "recommended_minutes": 20
+  },
+  "task2": {
+    "slug": "t2-m18-mandatory-carbon-border-tariffs",
+    "task_type": "TASK_2",
+    "exam_track": "Academic",
+    "category": "Advantages & Disadvantages",
+    "title": "Mandatory Carbon Border Tariffs on Industrial Imports",
+    "prompt_text": "Several major economies are replacing voluntary corporate climate pledges with mandatory carbon border tariffs on imported steel, cement, and manufactured goods. Do the advantages of imposing such tariffs outweigh the disadvantages?\n\nWrite at least 250 words.",
+    "chart_data_json": null,
+    "min_words": 250,
+    "recommended_minutes": 40
+  }
+}

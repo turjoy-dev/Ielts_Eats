@@ -1,0 +1,35 @@
+{
+  "mock_number": 15,
+  "slug": "friendship-and-community",
+  "title": "Friendship & Community Ties",
+  "category": "Relationships",
+  "difficulty": "Band 6.0 - 8.0",
+  "part1_questions_json": [
+    "How do you usually stay in touch with old friends from school?",
+    "Do you prefer having a small circle of close friends or a large social network?",
+    "What qualities do you value most in a good friend?",
+    "Do you enjoy meeting new people at social gatherings, or do you feel shy at first?",
+    "What activities do you usually do when catching up with close friends?"
+  ],
+  "part2_cue_card_json": {
+    "prompt": "Describe a friend or mentor who has had a positive influence on your life.",
+    "bullets": [
+      "How you first met this person",
+      "What personality traits make them special",
+      "A specific occasion when they supported or advised you",
+      "Explain how they influenced your decisions or mindset"
+    ],
+    "prep_seconds": 60,
+    "speak_seconds": 120,
+    "rounding_off_questions": [
+      "Do you still ask this person for advice when facing major choices?",
+      "Have you ever told them how much their support meant to you?"
+    ]
+  },
+  "part3_questions_json": [
+    "Why do many adults find it harder to make close new friends after university?",
+    "Can online friendships ever be as supportive as face-to-face relationships?",
+    "How has modern apartment living affected neighborhood community spirit?",
+    "What community programs are most effective at reducing loneliness among elderly residents?"
+  ]
+}

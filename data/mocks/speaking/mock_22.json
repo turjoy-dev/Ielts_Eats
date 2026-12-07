@@ -1,0 +1,35 @@
+{
+  "mock_number": 22,
+  "slug": "entrepreneurship-and-small-business",
+  "title": "Entrepreneurship & Small Business",
+  "category": "Business",
+  "difficulty": "Band 7.0 - 8.5",
+  "part1_questions_json": [
+    "Would you ever like to start your own business one day?",
+    "What kinds of small businesses are most popular in your neighborhood?",
+    "Why do you think family-run businesses are so common in South Asia?",
+    "Do you prefer supporting independent cafés or large international chains?",
+    "What skills do you think are most helpful for managing a small team?"
+  ],
+  "part2_cue_card_json": {
+    "prompt": "Describe a successful small business or startup that you admire.",
+    "bullets": [
+      "What product or service the business offers",
+      "How you first heard about it",
+      "What sets it apart from bigger competitors",
+      "Explain why you consider it a good role model for entrepreneurs"
+    ],
+    "prep_seconds": 60,
+    "speak_seconds": 120,
+    "rounding_off_questions": [
+      "Are you still a regular customer of that business?",
+      "Do you think it could successfully expand to other cities?"
+    ]
+  },
+  "part3_questions_json": [
+    "What are the biggest barriers facing young entrepreneurs when launching a startup?",
+    "Should governments offer tax breaks specifically to small local businesses?",
+    "Why do so many promising startups fail within their first three years?",
+    "How does easy access to cloud software lower the financial barrier to launching a new venture?"
+  ]
+}

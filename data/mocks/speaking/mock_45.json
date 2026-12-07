@@ -1,0 +1,34 @@
+{
+  "mock_number": 45,
+  "slug": "preventive-medicine-wearable-health",
+  "title": "Preventive Healthcare & Wearable Tech",
+  "category": "Health & Innovation",
+  "difficulty": "Band 7.0 - 8.5",
+  "part1_questions_json": [
+    "Have you ever used a smartwatch or phone app to count your daily steps or track sleep?",
+    "How often do you go for routine dental or medical check-ups even when feeling well?",
+    "Do you search symptoms online before consulting a doctor?",
+    "What health advice from childhood do you still follow today?"
+  ],
+  "part2_cue_card_json": {
+    "prompt": "Describe a health campaign, medical clinic, or wellness app that helped you or someone you know.",
+    "bullets": [
+      "What the service, app, or campaign was",
+      "How you or the person discovered it",
+      "What practical guidance or care it provided",
+      "Explain why accessible preventive care makes such a difference"
+    ],
+    "rounding_off_questions": [
+      "Do you think telemedicine video consultations are as reassuring as visiting a clinic in person?",
+      "Would you share wearable health data with your doctor if it improved early diagnosis?"
+    ],
+    "prep_seconds": 60,
+    "speak_seconds": 120
+  },
+  "part3_questions_json": [
+    "Could constant health tracking via wearable sensors increase unnecessary health anxiety among healthy people?",
+    "How can rural regions leverage telemedicine and mobile diagnostics to narrow healthcare disparities?",
+    "Who should own and control the sensitive medical data collected by consumer fitness wearables?",
+    "Why do public health vaccination and nutrition campaigns sometimes struggle to reach every demographic?"
+  ]
+}

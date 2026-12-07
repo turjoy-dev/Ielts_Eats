@@ -1,0 +1,35 @@
+{
+  "mock_number": 9,
+  "slug": "food-cooking-and-traditions",
+  "title": "Food, Cooking & Culinary Culture",
+  "category": "Lifestyle",
+  "difficulty": "Band 6.0 - 8.0",
+  "part1_questions_json": [
+    "Do you enjoy cooking at home or do you prefer eating out?",
+    "What traditional dish from your country would you serve to a foreign visitor?",
+    "Have your food preferences changed since childhood?",
+    "What kind of snacks do you usually keep nearby while studying or working?",
+    "Do you like experimenting with unfamiliar international cuisines?"
+  ],
+  "part2_cue_card_json": {
+    "prompt": "Describe a special meal you shared with family or friends.",
+    "bullets": [
+      "What the occasion was",
+      "What dishes were served and who prepared them",
+      "Where the meal took place",
+      "Explain why that meal was so enjoyable"
+    ],
+    "prep_seconds": 60,
+    "speak_seconds": 120,
+    "rounding_off_questions": [
+      "Do you still prepare any of the dishes from that gathering at home?",
+      "How often do you manage to share meals like that with the same group?"
+    ]
+  },
+  "part3_questions_json": [
+    "How has globalization changed local eating habits in your country?",
+    "Why are food delivery apps becoming so dominant among urban professionals?",
+    "Should schools teach practical cooking and nutrition as mandatory subjects?",
+    "Why do traditional family recipes often risk disappearing in fast-paced urban households?"
+  ]
+}

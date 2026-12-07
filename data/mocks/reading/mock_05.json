@@ -1,0 +1,486 @@
+{
+  "mock_number": 5,
+  "exam_standard": "2026 CD-IELTS",
+  "slug": "academic-full-mock-05",
+  "title": "Reading Mock 05 — Japanese Washi Paper, Enhanced Geothermal Systems & The Fifteen-Minute City",
+  "exam_track": "Academic",
+  "duration_minutes": 60,
+  "passages_json": [
+    {
+      "id": "p1",
+      "title": "Passage 1: Japanese Washi Paper — Mulberry Fibers and Centuries-Long Archival Resilience (Q1–13)",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Inside the Shosoin imperial repository in Nara, census registers brushed onto translucent handmade sheets in the year 702 CE remain supple, luminous, and completely legible after more than thirteen centuries. By contrast, mass-produced Western wood-pulp books printed as recently as the 1920s routinely yellow, embrittle, and crumble into acidic dust along library shelves. The extraordinary archival endurance of traditional Japanese paper—known as washi—stems neither from mystical secrecy nor synthetic coatings, but from a remarkably gentle botanical chemistry that preserves long plant cellulose chains virtually intact from winter harvest to drying board. Paper historians note that whereas industrial papermaking prioritized rapid throughput and cheap volume, Japanese artisans optimized every stage for structural purity and multi-century longevity."
+        },
+        {
+          "label": "B",
+          "text": "Unlike industrial paper mills that shred softwood logs mechanically and digest them in harsh acidic sulfite baths—leaving behind short, damaged fibers contaminated with light-sensitive lignin—traditional washi artisans harvest the inner white bark of three deciduous native shrubs: kozo (paper mulberry), mitsumata, and gampi. Of the three, kozo provides the longest, toughest fibers, often measuring up to ten millimeters compared with scarcely one to three millimeters in commercial wood pulp. Farmers cut kozo branches during midwinter dormancy when sap has retreated to the roots, steam the bundles in iron cauldrons to strip away dark outer bark, and bleach the pale bast ribbons naturally in icy mountain streams where sunlight oxidizes lingering impurities without harsh chlorine. Each species imparts distinct tactile qualities: mitsumata yields silky, insect-resistant sheets prized for banknotes, while wild gampi creates glossy, translucent surfaces favored for classical poetry."
+        },
+        {
+          "label": "C",
+          "text": "Cooking the cleaned bark in mild alkaline wood-ash lye dissolves gummy pectins while leaving cellulose fibers resilient and chemically neutral. Rather than grinding fibers to mush with steel blades, makers beat the softened pulp rhythmically on granite slabs using square wooden mallets, teasing apart individual strands without severing their length. Next comes the defining Japanese technical innovation known as nagashizuki—the discharge-sheet method. Papermakers stir mucilage extracted from the crushed root of the tororo-aoi plant (sunset hibiscus) into cold vat water, suspending the long mulberry fibers evenly so they neither tangle nor sink prematurely. Because warm water degrades tororo-aoi viscosity within hours, master workshops still reserve their finest sheet production for frigid winter mornings when vat temperatures hover barely above freezing."
+        },
+        {
+          "label": "D",
+          "text": "Dipping a flexible bamboo screen mounted inside a hinged wooden deckle frame into the icy vat, the artisan rocks the slurry forward, backward, and sideways in calibrated waves before flicking off excess liquid. This rhythmic agitation weaves the elongated fibers into a dense, multidirectional lattice—giving finished washi extraordinary tensile strength even when cast as thin as gossamer silk. Because mucilage slows drainage temporarily, freshly couched wet sheets can be stacked directly atop one another without interleaving felt blankets and later peeled apart cleanly after overnight stone pressing, before being brushed onto sunlit cedar or pine boards to dry. The subtle grain of the drying timber transfers onto one face of the paper, giving each handmade sheet a delicate, unmistakable organic texture."
+        },
+        {
+          "label": "E",
+          "text": "Historically, washi functioned far beyond calligraphy scrolls and woodblock prints. Translucent shoji sliding partitions diffused soft daylight through timber homes while insulating drafty interiors; oiled sheets became lightweight raincoats and folding umbrellas; and twisted paper cords called koyori bound ledgers and lacquerware. Today, museum conservators across Europe and North America depend heavily on ultra-thin kozo tissue—often weighing less than five grams per square meter—to mend torn Renaissance drawings, medieval illuminated parchments, and cracked oil canvases because its neutral pH and long fiber reach reinforce fragile artifacts invisibly without introducing destructive acids. Even modern bookbinders restoring nineteenth-century archival maps rely on Japanese wheat-starch paste paired with kozo strips to stabilize brittle folds cleanly."
+        },
+        {
+          "label": "F",
+          "text": "Despite UNESCO inscribing three historic Japanese washi traditions onto its Intangible Cultural Heritage list in 2014, the craft faces acute demographic headwinds. From more than sixty thousand papermaking households active in Meiji-era Japan during the late nineteenth century, fewer than three hundred family workshops survive today, with many master artisans now in their seventies and struggling to recruit apprentices willing to work bare-handed in near-freezing winter vats. Encouragingly, new collaborations pairing rural studios with architectural lighting designers, acoustic wall engineers, and international archival labs are cultivating high-value global demand that may sustain this thousand-year material science for future generations. Preserving both mulberry cultivation and bamboo screen weaving alongside sheet making remains essential if authentic regional styles are to endure."
+        }
+      ],
+      "questions": [
+        {
+          "number": 1,
+          "type": "TFNG",
+          "prompt": "Handmade census documents stored in Nara's Shosoin repository have remained readable for over thirteen centuries.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["TRUE"],
+          "explanation": "Paragraph A notes census registers from 702 CE inside Nara's Shosoin repository remain supple and completely legible after thirteen centuries."
+        },
+        {
+          "number": 2,
+          "type": "TFNG",
+          "prompt": "Industrial wood-pulp fibers are generally longer than fibers harvested from the kozo shrub.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["FALSE"],
+          "explanation": "Paragraph B states kozo fibers reach up to ten millimeters compared with scarcely one to three millimeters in commercial wood pulp."
+        },
+        {
+          "number": 3,
+          "type": "TFNG",
+          "prompt": "Traditional washi makers use steel rotary blades to chop cooked mulberry bark as finely as possible.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["FALSE"],
+          "explanation": "Paragraph C notes that rather than grinding fibers with steel blades, makers beat pulp gently with square wooden mallets."
+        },
+        {
+          "number": 4,
+          "type": "TFNG",
+          "prompt": "Tororo-aoi root mucilage allows freshly formed wet sheets to be stacked directly without felt separators.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["TRUE"],
+          "explanation": "Paragraph D explains mucilage lets wet sheets be stacked atop one another without interleaving felt blankets and peeled apart cleanly."
+        },
+        {
+          "number": 5,
+          "type": "TFNG",
+          "prompt": "UNESCO provides direct annual salary subsidies to every apprentice working in Japanese washi studios.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["NOT GIVEN"],
+          "explanation": "Paragraph F notes UNESCO's 2014 Intangible Cultural Heritage inscription but mentions no apprentice salary subsidies."
+        },
+        {
+          "number": 6,
+          "type": "FILL_BLANK",
+          "prompt": "Light-sensitive ______ left inside industrial wood-pulp paper accelerates yellowing and decay. (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["lignin"],
+          "explanation": "Paragraph B notes industrial wood pulp leaves behind short fibers contaminated with light-sensitive lignin."
+        },
+        {
+          "number": 7,
+          "type": "FILL_BLANK",
+          "prompt": "The defining Japanese discharge-sheet papermaking method using plant mucilage is known as ______. (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["nagashizuki"],
+          "explanation": "Paragraph C identifies the defining Japanese technical innovation as nagashizuki."
+        },
+        {
+          "number": 8,
+          "type": "FILL_BLANK",
+          "prompt": "Twisted paper cords traditionally used to bind Japanese ledgers and lacquerware were called ______. (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["koyori"],
+          "explanation": "Paragraph E mentions twisted paper cords called koyori."
+        },
+        {
+          "number": 9,
+          "type": "FILL_BLANK",
+          "prompt": "Ultra-thin conservation kozo tissue often weighs under ______ grams per square meter. (WRITE A NUMBER OR WORD)",
+          "options": [],
+          "accepted_answers": ["5", "five"],
+          "explanation": "Paragraph E notes museum conservators use kozo tissue often weighing less than five grams per square meter."
+        },
+        {
+          "number": 10,
+          "type": "FILL_BLANK",
+          "prompt": "Fewer than ______ hundred family washi workshops remain active across Japan today. (WRITE A NUMBER OR WORD)",
+          "options": [],
+          "accepted_answers": ["3", "three"],
+          "explanation": "Paragraph F reports fewer than three hundred family workshops survive today."
+        },
+        {
+          "number": 11,
+          "type": "MCQ",
+          "prompt": "Why do farmers harvest kozo branches specifically during midwinter dormancy (Paragraph B)?",
+          "options": [
+            "A. Winter frost dissolves woody bark automatically.",
+            "B. Sap has retreated into the roots, leaving cleaner inner bark fibers.",
+            "C. Summer insects destroy bamboo drying screens.",
+            "D. Government regulations prohibit autumn tree cutting."
+          ],
+          "accepted_answers": ["B", "B. Sap has retreated into the roots, leaving cleaner inner bark fibers."],
+          "explanation": "Paragraph B explains farmers cut kozo branches during midwinter dormancy when sap has retreated to the roots."
+        },
+        {
+          "number": 12,
+          "type": "MCQ",
+          "prompt": "Why do Western art conservators favor kozo tissue for repairing Renaissance drawings (Paragraph E)?",
+          "options": [
+            "A. It is cheaper than synthetic polyester tape.",
+            "B. Its neutral pH and elongated fibers reinforce fragile works invisibly without acid damage.",
+            "C. It turns opaque when brushed with water.",
+            "D. It glows under museum ultraviolet lamps."
+          ],
+          "accepted_answers": ["B", "B. Its neutral pH and elongated fibers reinforce fragile works invisibly without acid damage."],
+          "explanation": "Paragraph E notes its neutral pH and long fiber reach reinforce fragile artifacts invisibly without introducing destructive acids."
+        },
+        {
+          "number": 13,
+          "type": "MCQ",
+          "prompt": "What primary obstacle threatens the survival of family washi studios in Paragraph F?",
+          "options": [
+            "A. Extinction of native mulberry shrubs",
+            "B. An aging workforce struggling to attract apprentices to cold, labor-intensive winter work",
+            "C. Banning of shoji partitions in modern Japanese homes",
+            "D. Shortage of cedar drying boards"
+          ],
+          "accepted_answers": ["B", "B. An aging workforce struggling to attract apprentices to cold, labor-intensive winter work"],
+          "explanation": "Paragraph F notes master artisans in their seventies struggle to recruit apprentices willing to work bare-handed in near-freezing vats."
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "title": "Passage 2: Enhanced Geothermal Systems — Drilling into Hot Dry Rock for Baseload Clean Power (Q14–26)",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Solar photovoltaics and offshore wind turbines have plunged in cost over the past decade, yet their weather-dependent output creates a stubborn grid-engineering puzzle: keeping cities powered during calm, overcast winter weeks without burning natural gas backup fuel. Deep beneath every continent lies an immense, round-the-clock thermal reservoir capable of bridging that gap. Conventional geothermal plants—such as those powering Iceland, Kenya, and northern California—already tap natural underground pockets where volcanic magma heats porous, water-filled rock near tectonic plate boundaries. Because such rare hydrothermal sweet spots exist on only a tiny fraction of Earth's landmass, traditional geothermal currently supplies less than one percent of global electricity. Unlocking subterranean heat far away from volcanic rift zones has consequently become one of clean energy's most prized frontiers."
+        },
+        {
+          "label": "B",
+          "text": "Enhanced Geothermal Systems (EGS) aim to shatter that geographic constraint by manufacturing artificial geothermal reservoirs almost anywhere on Earth. Wherever drills bore three to five kilometers downward into impermeable crystalline basement rock—typically granite heated to between one hundred and eighty and two hundred and fifty degrees Celsius—abundant thermal energy already awaits, lacking only water and fracture pathways. Engineers pump pressurized fluid down an injection well to open hair-thin natural rock fissures, then circulate water horizontally through the heated fracture network and pull superheated brine back to the surface via a paired production well to spin electricity turbines before reinjecting it in a closed loop. Because the working fluid recirculates continuously underground, closed-loop binary turbines emit virtually zero greenhouse gases or sulfur fumes into local airsheds."
+        },
+        {
+          "label": "C",
+          "text": "For nearly forty years after pioneering US government tests at Fenton Hill, New Mexico in the 1970s, EGS stalled on two formidable engineering barriers: drilling into hard granite dulled drill bits rapidly and drove well costs into tens of millions of dollars, while uncontrolled hydraulic stimulation occasionally triggered noticeable earth tremors. In 2006, an EGS pilot beneath Basel, Switzerland induced a magnitude 3.4 earthquake that rattled residential buildings and forced immediate project cancellation; a decade later, a South Korean test site near Pohang was linked to a damaging magnitude 5.5 tremor along an unmapped fault, casting a long shadow over public acceptance. Investors grew wary of funding deep exploratory boreholes whose thermal flow rates remained unpredictable until millions had already been spent."
+        },
+        {
+          "label": "D",
+          "text": "Over the past five years, however, a quiet technological transfer from modern oil-and-gas horizontal drilling has radically rewritten geothermal economics. Polycrystalline diamond compact drill bits—originally perfected for shale basins—now slice through abrasive granite up to four times faster than legacy tungsten-carbide cones, slashing drilling times from over seventy days per well down to barely two to three weeks. Equally transformative is directional precision: engineers now drill paired horizontal wells parallel to one another two miles underground and isolate discrete fracture zones with temporary mechanical plugs, preventing runaway pressure spikes while maximizing surface contact with hot rock. Fiber-optic cables cemented along well casings simultaneously stream temperature and acoustic diagnostics back to control rooms in real time."
+        },
+        {
+          "label": "E",
+          "text": "In late 2023, a commercial-scale EGS demonstration in northern Nevada known as Project Red validated this modern playbook by operating a continuous closed-loop circuit delivering three and a half megawatts of carbon-free electricity directly onto the regional grid supplying data centers. Simultaneously, geothermal developers have adopted strict 'traffic-light' seismic protocols: dense arrays of borehole geophones monitor micro-tremors continuously, automatically throttling injection pressure downward the instant tiny sub-audible seismic readings cross conservative safety thresholds—a safeguard credited with keeping recent Utah and Nevada stimulations completely unfelt at the surface. Independent geological site mapping prior to drilling now also screens out major active tectonic faults before rigs ever mobilize."
+        },
+        {
+          "label": "F",
+          "text": "Energy economists project that if horizontal EGS drilling costs continue falling along their current learning curve, next-generation geothermal could supply up to fifteen percent of global electricity growth by 2050 while repurposing the specialized rigs and subsurface workforce of retiring fossil-fuel basins. Even more attractively, because modern EGS facilities can ramp output smoothly up or down by adjusting fluid flow rates, they pair synergistically with cheap daytime solar farms—acting as both clean baseload generator and flexible grid stabilizer with a physical land footprint a fraction the size of wind or solar arrays. For energy-hungry cloud computing campuses and industrial districts seeking uninterrupted zero-carbon power, deep hot rock is rapidly moving from speculative geology to bankable infrastructure."
+        }
+      ],
+      "questions": [
+        {
+          "number": 14,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the most suitable heading for Paragraph B of 'Enhanced Geothermal Systems'.",
+          "options": [
+            "i. How artificial subterranean reservoirs extract heat from dry granite",
+            "ii. Historical seismic setbacks and expensive hard-rock drilling",
+            "iii. Commercial Nevada pilot and real-time tremor safety controls",
+            "iv. Diamond drill bits and horizontal precision accelerating well speed"
+          ],
+          "accepted_answers": ["i", "i. How artificial subterranean reservoirs extract heat from dry granite"],
+          "explanation": "Paragraph B explains drilling into impermeable granite and circulating water between injection and production wells."
+        },
+        {
+          "number": 15,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the most suitable heading for Paragraph C of 'Enhanced Geothermal Systems'.",
+          "options": [
+            "i. How artificial subterranean reservoirs extract heat from dry granite",
+            "ii. Historical seismic setbacks and expensive hard-rock drilling",
+            "iii. Commercial Nevada pilot and real-time tremor safety controls",
+            "iv. Diamond drill bits and horizontal precision accelerating well speed"
+          ],
+          "accepted_answers": ["ii", "ii. Historical seismic setbacks and expensive hard-rock drilling"],
+          "explanation": "Paragraph C reviews slow granite drilling and earthquakes in Basel and Pohang that stalled EGS for decades."
+        },
+        {
+          "number": 16,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the most suitable heading for Paragraph D of 'Enhanced Geothermal Systems'.",
+          "options": [
+            "i. How artificial subterranean reservoirs extract heat from dry granite",
+            "ii. Historical seismic setbacks and expensive hard-rock drilling",
+            "iii. Commercial Nevada pilot and real-time tremor safety controls",
+            "iv. Diamond drill bits and horizontal precision accelerating well speed"
+          ],
+          "accepted_answers": ["iv", "iv. Diamond drill bits and horizontal precision accelerating well speed"],
+          "explanation": "Paragraph D details polycrystalline diamond drill bits and directional horizontal wells cutting drilling time."
+        },
+        {
+          "number": 17,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the most suitable heading for Paragraph E of 'Enhanced Geothermal Systems'.",
+          "options": [
+            "i. How artificial subterranean reservoirs extract heat from dry granite",
+            "ii. Historical seismic setbacks and expensive hard-rock drilling",
+            "iii. Commercial Nevada pilot and real-time tremor safety controls",
+            "iv. Diamond drill bits and horizontal precision accelerating well speed"
+          ],
+          "accepted_answers": ["iii", "iii. Commercial Nevada pilot and real-time tremor safety controls"],
+          "explanation": "Paragraph E covers Nevada's Project Red demonstration and traffic-light borehole geophone seismic protocols."
+        },
+        {
+          "number": 18,
+          "type": "FILL_BLANK",
+          "prompt": "Conventional geothermal plants currently generate less than ______ percent of global electricity due to geographic limits. (WRITE A NUMBER OR WORD)",
+          "options": [],
+          "accepted_answers": ["1", "one"],
+          "explanation": "Paragraph A states traditional geothermal supplies less than one percent of global electricity."
+        },
+        {
+          "number": 19,
+          "type": "FILL_BLANK",
+          "prompt": "Pioneering US government Enhanced Geothermal tests began in the 1970s at Fenton ______ in New Mexico. (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["Hill"],
+          "explanation": "Paragraph C cites pioneering tests at Fenton Hill, New Mexico."
+        },
+        {
+          "number": 20,
+          "type": "FILL_BLANK",
+          "prompt": "A 2006 EGS pilot beneath ______ in Switzerland was halted after triggering a magnitude 3.4 earthquake. (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["Basel"],
+          "explanation": "Paragraph C notes the 2006 EGS pilot beneath Basel, Switzerland induced a magnitude 3.4 earthquake."
+        },
+        {
+          "number": 21,
+          "type": "FILL_BLANK",
+          "prompt": "Polycrystalline ______ compact drill bits cut through granite up to four times faster than older cones. (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["diamond"],
+          "explanation": "Paragraph D identifies polycrystalline diamond compact drill bits."
+        },
+        {
+          "number": 22,
+          "type": "FILL_BLANK",
+          "prompt": "Dense borehole ______ continuously track tiny micro-tremors under modern traffic-light safety protocols. (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["geophones"],
+          "explanation": "Paragraph E notes dense arrays of borehole geophones monitor micro-tremors continuously."
+        },
+        {
+          "number": 23,
+          "type": "TFNG",
+          "prompt": "Enhanced Geothermal Systems require natural underground pools of volcanic water before drilling begins.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["FALSE"],
+          "explanation": "Paragraph B explains EGS drills into impermeable dry rock lacking water and circulates injected fluid artificially."
+        },
+        {
+          "number": 24,
+          "type": "TFNG",
+          "prompt": "Nevada's Project Red generated three and a half megawatts of carbon-free power onto the regional grid.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["TRUE"],
+          "explanation": "Paragraph E states Project Red delivered three and a half megawatts of carbon-free electricity onto the regional grid."
+        },
+        {
+          "number": 25,
+          "type": "TFNG",
+          "prompt": "Modern EGS plants can flex their electricity output up or down by altering fluid circulation rates.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["TRUE"],
+          "explanation": "Paragraph F notes modern EGS facilities can ramp output smoothly up or down by adjusting fluid flow rates."
+        },
+        {
+          "number": 26,
+          "type": "MCQ",
+          "prompt": "What socioeconomic advantage of EGS expansion is highlighted in Paragraph F?",
+          "options": [
+            "A. It eliminates the need for daytime solar farms.",
+            "B. It can redeploy drilling rigs and skilled subsurface workers from declining fossil-fuel industries.",
+            "C. It produces free drinking water as a surface byproduct.",
+            "D. It requires zero surface turbines."
+          ],
+          "accepted_answers": ["B", "B. It can redeploy drilling rigs and skilled subsurface workers from declining fossil-fuel industries."],
+          "explanation": "Paragraph F notes EGS can repurpose specialized rigs and the subsurface workforce of retiring fossil-fuel basins."
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "title": "Passage 3: The Fifteen-Minute City — Proximity Planning, Housing Equity, and Suburban Friction (Q27–40)",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "For much of the twentieth century, orthodox metropolitan zoning pursued functional separation: factories were cordoned into industrial parks, offices clustered into monolithic central business districts, and families spread across low-density residential suburbs connected by multi-lane ring roads. While this spatial segregation initially eased inner-city industrial smoke, it normalized exhausting two-hour daily commutes and hollowed out local high streets. In 2016, Franco-Colombian urbanist Carlos Moreno synthesized an influential counter-vision dubbed the 'fifteen-minute city,' proposing that every urban resident should be able to reach essential daily needs—groceries, primary schools, medical clinics, green parks, and local workplaces—within a fifteen-minute walk or bicycle ride from their doorstep. Accelerated by remote-work shifts during the early 2020s, proximity planning rapidly transitioned from academic seminars into municipal master plans worldwide. Moreno emphasized four interlocking pillars—proximity, density, diversity, and ubiquity—arguing that compact mixed-use districts reclaim hours of human time previously forfeited to traffic jams."
+        },
+        {
+          "label": "B",
+          "text": "Paris became the highest-profile testing ground for proximity planning under Mayor Anne Hidalgo, who embedded the fifteen-minute framework into her 2020 re-election manifesto. Rather than demolishing historic Haussmann boulevards, municipal planners repurposed existing civic assets through 'chrono-urbanism'—using the same physical space for multiple functions across the day. Primary school courtyards were converted into shaded public 'oasis' parks open to neighborhood families on weekends, hundreds of kilometers of curbside parking gave way to protected cycleways, and local streets outside more than two hundred schools were pedestrianized to reduce childhood exposure to exhaust fumes. Municipal kiosks were simultaneously converted into neighborhood repair hubs, community book exchanges, and shared micro-logistics depots for electric cargo bikes."
+        },
+        {
+          "label": "C",
+          "text": "Early empirical evaluations from Paris, Barcelona's 'superblocks,' and Melbourne's twenty-minute neighborhood pilots document tangible neighborhood dividends. Protected bicycle infrastructure in central Paris triggered a more than twofold surge in cycling trips between 2019 and 2023, while noise levels and nitrogen dioxide concentrations dropped sharply along pedestrianized school corridors. Retail analysts also noted that neighborhood bakeries, pharmacies, and independent cafes along calmed streets frequently recorded higher footfall and steadier weekday sales than comparable auto-centric avenues—undermining the long-standing merchant fear that removing street parking automatically ruins small shops. Public health researchers have likewise measured higher daily step counts among elderly residents living in districts with shaded benches, continuous sidewalks, and nearby clinics."
+        },
+        {
+          "label": "D",
+          "text": "Yet housing economists and urban sociologists have raised sobering structural critiques that enthusiasts sometimes gloss over. In booming global capitals, walkable, amenity-rich central neighborhoods are already the most expensive postal codes. Upgrading streets with tree-lined plazas and bike lanes without simultaneously expanding affordable housing supply risks triggering 'green gentrification'—pushing working-class renters further outward into car-dependent exurbs where fifteen-minute access remains a mirage. Urban economist Edward Glaeser has similarly cautioned that overly localized self-sufficiency can inadvertently fragment metropolitan labor markets, noting that specialized workers and low-income job seekers often rely on fast region-wide rail networks to reach distant, higher-paying employers. Without deliberate rent-stabilization and social housing investment, proximity upgrades can inadvertently sharpen spatial class segregation."
+        },
+        {
+          "label": "E",
+          "text": "Implementation has also collided with fierce suburban political friction. Outside compact historic cores—particularly in sprawling North American, Australian, and outer-ring European suburbs built entirely around private vehicles—retrofitting mixed-use clinics and grocery shops onto residential cul-de-sacs confronts rigid single-family zoning laws and resident resistance to denser mid-rise apartments. Furthermore, in cities such as Oxford, plans to introduce daytime traffic filters reducing through-traffic between neighborhoods sparked polarized grassroots protests, with critics misinterpreting traffic-calming zones as coercive restrictions on personal freedom of movement rather than congestion management. Tradespeople, home-care nurses, and commuters lacking viable bus alternatives understandably demanded clear exemptions and reliable transit links before accepting tighter street controls."
+        },
+        {
+          "label": "F",
+          "text": "Bridging these divides requires reframing the fifteen-minute city not as a walled village that forbids cross-town travel, but as a foundational layer nested inside a well-funded metropolitan transit network. When cities combine gentle mid-rise zoning near rail stations, social housing protections against displacement, and rapid buses linking outer suburbs to regional job hubs, proximity becomes an expanded freedom rather than an exclusive privilege. Ultimately, the enduring appeal of Moreno's concept lies in a modest yet radical question: whether urban streets exist merely to move vehicles swiftly through neighborhoods, or to sustain vibrant everyday life within them. Cities that pair participatory resident consultation with equitable housing reforms stand the strongest chance of making walkable proximity work for every income tier. Measured by both carbon reduction and neighborhood social cohesion, human-scale planning offers a pragmatic compass for twenty-first-century urban renewal."
+        }
+      ],
+      "questions": [
+        {
+          "number": 27,
+          "type": "YNNG",
+          "prompt": "Twentieth-century zoning intentionally separated housing, offices, and industry into distinct urban districts.",
+          "options": ["YES", "NO", "NOT GIVEN"],
+          "accepted_answers": ["YES"],
+          "explanation": "Paragraph A describes twentieth-century zoning pursuing functional separation across industrial parks, offices, and residential suburbs."
+        },
+        {
+          "number": 28,
+          "type": "YNNG",
+          "prompt": "Paris implemented its fifteen-minute strategy by demolishing historic Haussmann boulevards to build new parks.",
+          "options": ["YES", "NO", "NOT GIVEN"],
+          "accepted_answers": ["NO"],
+          "explanation": "Paragraph B states that rather than demolishing historic boulevards, planners repurposed existing civic spaces like school courtyards."
+        },
+        {
+          "number": 29,
+          "type": "YNNG",
+          "prompt": "Independent shops along pedestrianized streets consistently lost weekday revenue after curbside parking was removed.",
+          "options": ["YES", "NO", "NOT GIVEN"],
+          "accepted_answers": ["NO"],
+          "explanation": "Paragraph C notes independent shops along calmed streets frequently recorded higher footfall and steadier weekday sales."
+        },
+        {
+          "number": 30,
+          "type": "YNNG",
+          "prompt": "Urban economist Edward Glaeser warns that excessive neighborhood self-sufficiency could limit workers' access to specialized regional jobs.",
+          "options": ["YES", "NO", "NOT GIVEN"],
+          "accepted_answers": ["YES"],
+          "explanation": "Paragraph D notes Glaeser cautioned localized self-sufficiency can fragment metropolitan labor markets where workers need region-wide rail."
+        },
+        {
+          "number": 31,
+          "type": "YNNG",
+          "prompt": "Melbourne's twenty-minute neighborhood pilot reduced property taxes for residents living near primary schools.",
+          "options": ["YES", "NO", "NOT GIVEN"],
+          "accepted_answers": ["NOT GIVEN"],
+          "explanation": "Paragraph C mentions Melbourne's pilot among cities showing neighborhood dividends, with no mention of property tax reductions."
+        },
+        {
+          "number": 32,
+          "type": "FILL_BLANK",
+          "prompt": "Urbanist Carlos ______ coined the 'fifteen-minute city' proximity planning concept in 2016. (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["Moreno"],
+          "explanation": "Paragraph A credits Franco-Colombian urbanist Carlos Moreno in 2016."
+        },
+        {
+          "number": 33,
+          "type": "FILL_BLANK",
+          "prompt": "Using the same civic building or courtyard for multiple community purposes across the day is termed ______-urbanism. (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["chrono"],
+          "explanation": "Paragraph B defines multi-time repurposing of civic space as 'chrono-urbanism'."
+        },
+        {
+          "number": 34,
+          "type": "FILL_BLANK",
+          "prompt": "Local streets outside over ______ hundred Parisian schools were pedestrianized to cut exhaust exposure. (WRITE A NUMBER OR WORD)",
+          "options": [],
+          "accepted_answers": ["2", "two"],
+          "explanation": "Paragraph B notes local streets outside more than two hundred schools were pedestrianized."
+        },
+        {
+          "number": 35,
+          "type": "FILL_BLANK",
+          "prompt": "Upgrading walkable streets without expanding affordable housing risks driving working-class renters out through green ______. (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["gentrification"],
+          "explanation": "Paragraph D warns of 'green gentrification' pushing working-class renters into car-dependent exurbs."
+        },
+        {
+          "number": 36,
+          "type": "FILL_BLANK",
+          "prompt": "Daytime traffic-filter proposals provoked polarized grassroots protests in the English city of ______. (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["Oxford"],
+          "explanation": "Paragraph E cites plans in Oxford sparking polarized grassroots protests."
+        },
+        {
+          "number": 37,
+          "type": "MCQ",
+          "prompt": "How did Paris increase public green space without buying scarce central land (Paragraph B)?",
+          "options": [
+            "A. By converting underground metro stations into vertical gardens",
+            "B. By opening shaded primary school courtyards to neighborhood families on weekends",
+            "C. By floating timber barges along the Seine River",
+            "D. By relocating municipal offices to outer suburbs"
+          ],
+          "accepted_answers": ["B", "B. By opening shaded primary school courtyards to neighborhood families on weekends"],
+          "explanation": "Paragraph B states primary school courtyards were converted into shaded public 'oasis' parks open on weekends."
+        },
+        {
+          "number": 38,
+          "type": "MCQ",
+          "prompt": "What happened to cycling levels in central Paris between 2019 and 2023 (Paragraph C)?",
+          "options": [
+            "A. Cycling declined due to narrower lanes.",
+            "B. Cycling trips more than doubled following protected bikeway expansion.",
+            "C. Cycling rose only on Sunday afternoons.",
+            "D. Cycling remained unchanged outside school zones."
+          ],
+          "accepted_answers": ["B", "B. Cycling trips more than doubled following protected bikeway expansion."],
+          "explanation": "Paragraph C reports protected bicycle infrastructure triggered a more than twofold surge in cycling trips."
+        },
+        {
+          "number": 39,
+          "type": "MCQ",
+          "prompt": "Why is retrofitting fifteen-minute amenities especially difficult in outer North American and Australian suburbs (Paragraph E)?",
+          "options": [
+            "A. Residents lack smartphones for transit maps.",
+            "B. Rigid single-family zoning laws and opposition to mid-rise housing block mixed-use neighborhood shops.",
+            "C. Outer suburbs already have too many pedestrian plazas.",
+            "D. Cycling is prohibited on suburban cul-de-sacs."
+          ],
+          "accepted_answers": ["B", "B. Rigid single-family zoning laws and opposition to mid-rise housing block mixed-use neighborhood shops."],
+          "explanation": "Paragraph E explains retrofitting mixed-use shops confronts rigid single-family zoning laws and resistance to mid-rise apartments."
+        },
+        {
+          "number": 40,
+          "type": "MCQ",
+          "prompt": "How does Paragraph F propose resolving tensions between local proximity and wider urban mobility?",
+          "options": [
+            "A. By prohibiting residents from commuting outside their home district",
+            "B. By embedding walkable neighborhoods inside a fast regional transit network paired with social housing protections",
+            "C. By replacing public buses exclusively with private autonomous taxis",
+            "D. By abandoning zoning reforms outside historic capitals"
+          ],
+          "accepted_answers": ["B", "B. By embedding walkable neighborhoods inside a fast regional transit network paired with social housing protections"],
+          "explanation": "Paragraph F calls for nesting walkable proximity inside a well-funded regional transit network with mid-rise zoning and social housing protections."
+        }
+      ]
+    }
+  ]
+}

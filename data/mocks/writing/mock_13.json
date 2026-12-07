@@ -1,0 +1,86 @@
+{
+  "mock_number": 13,
+  "slug": "writing-academic-mock-13",
+  "title": "Academic Writing Mock 13: Electric Vehicle Adoption & Autonomous Freight",
+  "exam_track": "Academic",
+  "duration_minutes": 60,
+  "task1": {
+    "slug": "t1-ev-sales-share",
+    "task_type": "TASK_1",
+    "exam_track": "Academic",
+    "category": "Line Graph",
+    "title": "Electric Vehicle Share of New Car Registrations (2019–2025)",
+    "prompt_text": "The line graph compares the percentage of newly registered passenger cars that were battery-electric across five major markets between 2019 and 2025. Summarize the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.",
+    "chart_data_json": {
+      "type": "line_graph",
+      "caption": "Battery-Electric Share of New Passenger Car Registrations (%), 2019–2025",
+      "unit": "%",
+      "x_labels": [
+        "2019",
+        "2021",
+        "2023",
+        "2025"
+      ],
+      "series": [
+        {
+          "name": "Norway",
+          "values": [
+            42,
+            65,
+            82,
+            91
+          ]
+        },
+        {
+          "name": "China",
+          "values": [
+            4,
+            13,
+            25,
+            38
+          ]
+        },
+        {
+          "name": "European Union",
+          "values": [
+            2,
+            9,
+            15,
+            22
+          ]
+        },
+        {
+          "name": "United States",
+          "values": [
+            1.5,
+            3.5,
+            7.6,
+            11.5
+          ]
+        },
+        {
+          "name": "India",
+          "values": [
+            0.2,
+            0.6,
+            2.1,
+            5.4
+          ]
+        }
+      ]
+    },
+    "min_words": 150,
+    "recommended_minutes": 20
+  },
+  "task2": {
+    "slug": "t2-autonomous-freight-transport",
+    "task_type": "TASK_2",
+    "exam_track": "Academic",
+    "category": "Advantages & Disadvantages",
+    "title": "Driverless Freight Trucks on National Highways",
+    "prompt_text": "Logistics companies in several countries are preparing to replace human-driven cargo trucks with fully autonomous freight vehicles on major highways. Do the advantages of this development outweigh the disadvantages?\n\nWrite at least 250 words.",
+    "chart_data_json": null,
+    "min_words": 250,
+    "recommended_minutes": 40
+  }
+}

@@ -1,0 +1,525 @@
+{
+  "mock_number": 5,
+  "exam_standard": "2026 CD-IELTS",
+  "slug": "listening-full-mock-05",
+  "title": "Listening Mock 05 — Evening Course Enrollment, Civic Library & Arctic Permafrost",
+  "duration_minutes": 30,
+  "sections_json": [
+    {
+      "part": 1,
+      "title": "Part 1: Westbrook Adult Evening Course Enrollment (Q1–10)",
+      "context": "You will hear a conversation between an applicant, Amira, and a college registrar, Paul, about enrolling in an evening pottery class.",
+      "script_turns": [
+        {
+          "speaker": "Paul",
+          "text": "Good afternoon, Westbrook Community College Adult Education Office, Paul speaking. How can I help?"
+        },
+        {
+          "speaker": "Amira",
+          "text": "Hello Paul, I'd like to enroll in your autumn evening wheel-thrown pottery course for beginners."
+        },
+        {
+          "speaker": "Paul",
+          "text": "Certainly—we still have three places left in the Tuesday evening studio. Let me take your name and course preference. How do you spell your surname?"
+        },
+        {
+          "speaker": "Amira",
+          "text": "It's Mansoor—M-A-N-S-O-O-R."
+        },
+        {
+          "speaker": "Paul",
+          "text": "Thanks, Amira. Let me double-check the course code: beginners' hand-building is ART-204, whereas wheel-thrown pottery is ART-218. You definitely want ART-218, correct?"
+        },
+        {
+          "speaker": "Amira",
+          "text": "Yes, ART-218! When does the eight-week term begin? Your poster said October 6th."
+        },
+        {
+          "speaker": "Paul",
+          "text": "We had to push the opening night back by one week while our new electric kilns are wired, so classes now start on Tuesday, October 13th, running from 6:30 to 9:00 p.m."
+        },
+        {
+          "speaker": "Amira",
+          "text": "October 13th is actually even better for me. What's the total tuition fee, and do I need to buy my own clay?"
+        },
+        {
+          "speaker": "Paul",
+          "text": "Tuition is 165 pounds for the full eight weeks—or 140 pounds if you hold a local library concession card. Earthenware clay, glazes, and kiln firing are covered by a separate 24-pound studio materials fee paid on the first evening."
+        },
+        {
+          "speaker": "Amira",
+          "text": "I don't have a concession card, so 165 pounds plus the materials fee. Should I bring anything special to the first session?"
+        },
+        {
+          "speaker": "Paul",
+          "text": "Just a heavy cotton apron and an old hand towel, because clay gets everywhere! Your tutor, Ms. Gallagher, meets the class in Studio 14 inside the Foundry Wing—use the side entrance off Station Road."
+        }
+      ],
+      "questions": [
+        {
+          "number": 1,
+          "type": "FILL_BLANK",
+          "prompt": "Evening pottery applicant's surname: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["Mansoor"],
+          "explanation": "Amira spells her surname M-A-N-S-O-O-R."
+        },
+        {
+          "number": 2,
+          "type": "FILL_BLANK",
+          "prompt": "Confirmed course code for wheel-thrown pottery: ______ (WRITE LETTERS AND NUMBERS)",
+          "options": [],
+          "accepted_answers": ["ART-218", "ART218", "ART 218"],
+          "explanation": "ART-204 is hand-building; wheel-thrown pottery is ART-218."
+        },
+        {
+          "number": 3,
+          "type": "FILL_BLANK",
+          "prompt": "Length of the autumn evening pottery term: ______ weeks (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": ["8", "eight"],
+          "explanation": "Amira and Paul confirm it is an eight-week term."
+        },
+        {
+          "number": 4,
+          "type": "FILL_BLANK",
+          "prompt": "Revised opening date after kiln installation: ______ October (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": ["13", "13th"],
+          "explanation": "Pushed back one week from October 6th to October 13th."
+        },
+        {
+          "number": 5,
+          "type": "FILL_BLANK",
+          "prompt": "Standard tuition fee Amira will pay (without a concession card): £______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": ["165"],
+          "explanation": "140 pounds requires a concession card; Amira pays the standard 165 pounds."
+        },
+        {
+          "number": 6,
+          "type": "FILL_BLANK",
+          "prompt": "Separate studio materials fee covering clay, glazes, and firing: £______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": ["24"],
+          "explanation": "Materials are covered by a separate 24-pound studio fee paid on the first evening."
+        },
+        {
+          "number": 7,
+          "type": "FILL_BLANK",
+          "prompt": "Protective clothing Paul advises bringing alongside an old hand towel: a cotton ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["apron"],
+          "explanation": "Paul advises bringing a heavy cotton apron and an old hand towel."
+        },
+        {
+          "number": 8,
+          "type": "FILL_BLANK",
+          "prompt": "Surname of the pottery course tutor: Ms. ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["Gallagher"],
+          "explanation": "Paul identifies the tutor as Ms. Gallagher."
+        },
+        {
+          "number": 9,
+          "type": "FILL_BLANK",
+          "prompt": "Room number inside the Foundry Wing where the class meets: Studio ______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": ["14"],
+          "explanation": "Ms. Gallagher meets the class in Studio 14."
+        },
+        {
+          "number": 10,
+          "type": "FILL_BLANK",
+          "prompt": "Road leading to the side entrance for the Foundry Wing: ______ Road (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["Station"],
+          "explanation": "Paul directs students to use the side entrance off Station Road."
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "title": "Part 2: Central Civic Library Refurbishment Tour & Wing Map (Q11–20)",
+      "context": "You will hear the Head Librarian introducing residents to the newly renovated Central Civic Library and explaining its updated floor map.",
+      "script_turns": [
+        {
+          "speaker": "Librarian",
+          "text": "Good afternoon and welcome back to our newly refurbished Central Civic Library! Following an 18-month modernization funded by the city council, we have expanded seating capacity to 420 study desks and installed solar roof panels supplying a third of our lighting."
+        },
+        {
+          "speaker": "Librarian",
+          "text": "A few borrowing rules have changed for the better: we permanently abolished overdue late fines on all children's and adult paperbacks, though specialist musical instruments and robotics kits still carry a 2-pound daily late fee so everyone gets a fair turn."
+        },
+        {
+          "speaker": "Librarian",
+          "text": "Every Thursday evening at 6:00 p.m., our staff host a free Digital Literacy Drop-In helping residents navigate online tax portals, e-book readers, and scam-detection tools—no library card is required to attend."
+        },
+        {
+          "speaker": "Librarian",
+          "text": "Now let's walk through the five color-coded wings on your ground-floor guide. You enter through the Glass Atrium on the south side, directly facing the self-service return kiosks."
+        },
+        {
+          "speaker": "Librarian",
+          "text": "Turning immediately left into Wing A brings you to the Soundproof Podcast & Audio Studio, bookable in two-hour slots by any member. Continuing north along the west wall into Wing B is our Local History & Newspaper Microfilm Archive."
+        },
+        {
+          "speaker": "Librarian",
+          "text": "Across the upper northern terrace sits Wing C, the Quiet Exam Study Hall equipped with individual reading lamps and power outlets at every seat. Moving south along the east facade enters Wing D, our Makerspace & 3D Printing Lab."
+        },
+        {
+          "speaker": "Librarian",
+          "text": "Finally, immediately to the right of the Glass Atrium in Wing E is the Children's Storytelling Amphitheater, built from curved acoustic birch timber. Extended weekday opening now runs until 8:30 p.m. Monday through Thursday."
+        }
+      ],
+      "questions": [
+        {
+          "number": 11,
+          "type": "FILL_BLANK",
+          "prompt": "Duration of the library refurbishment project: ______ months (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": ["18"],
+          "explanation": "The head librarian refers to an 18-month modernization."
+        },
+        {
+          "number": 12,
+          "type": "FILL_BLANK",
+          "prompt": "Total number of study desks now available across the library: ______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": ["420"],
+          "explanation": "Seating capacity expanded to 420 study desks."
+        },
+        {
+          "number": 13,
+          "type": "MCQ",
+          "prompt": "Which borrowed items still incur a £2 daily overdue fee?",
+          "options": [
+            "A. Adult hardcover fiction and exam textbooks",
+            "B. Specialist musical instruments and robotics kits",
+            "C. Children's picture books and magazines"
+          ],
+          "accepted_answers": ["B", "B. Specialist musical instruments and robotics kits"],
+          "explanation": "Book fines were abolished, while specialist musical instruments and robotics kits keep a £2 daily fee."
+        },
+        {
+          "number": 14,
+          "type": "FILL_BLANK",
+          "prompt": "Evening on which the free Digital Literacy Drop-In takes place at 6:00 p.m.: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["Thursday"],
+          "explanation": "Staff host the free Digital Literacy Drop-In every Thursday evening at 6:00 p.m."
+        },
+        {
+          "number": 15,
+          "type": "FILL_BLANK",
+          "prompt": "Extended closing time Monday through Thursday: ______ p.m. (WRITE A NUMBER / TIME)",
+          "options": [],
+          "accepted_answers": ["8:30", "8.30"],
+          "explanation": "Extended weekday opening runs until 8:30 p.m. Monday through Thursday."
+        },
+        {
+          "number": 16,
+          "type": "MAP_LABEL",
+          "prompt": "Library Floor Map — Where is the Soundproof Podcast & Audio Studio located?",
+          "options": ["A. Wing A", "B. Wing B", "C. Wing C", "D. Wing D", "E. Wing E"],
+          "accepted_answers": ["A", "A. Wing A"],
+          "explanation": "Turning immediately left into Wing A leads to the Soundproof Podcast & Audio Studio."
+        },
+        {
+          "number": 17,
+          "type": "MAP_LABEL",
+          "prompt": "Library Floor Map — Which wing houses the Local History & Newspaper Microfilm Archive?",
+          "options": ["A. Wing A", "B. Wing B", "C. Wing C", "D. Wing D", "E. Wing E"],
+          "accepted_answers": ["B", "B. Wing B"],
+          "explanation": "North along the west wall in Wing B is the Local History & Newspaper Microfilm Archive."
+        },
+        {
+          "number": 18,
+          "type": "MAP_LABEL",
+          "prompt": "Library Floor Map — Where is the Quiet Exam Study Hall situated?",
+          "options": ["A. Wing A", "B. Wing B", "C. Wing C", "D. Wing D", "E. Wing E"],
+          "accepted_answers": ["C", "C. Wing C"],
+          "explanation": "Across the upper northern terrace sits Wing C, the Quiet Exam Study Hall."
+        },
+        {
+          "number": 19,
+          "type": "MAP_LABEL",
+          "prompt": "Library Floor Map — Which wing contains the Makerspace & 3D Printing Lab?",
+          "options": ["A. Wing A", "B. Wing B", "C. Wing C", "D. Wing D", "E. Wing E"],
+          "accepted_answers": ["D", "D. Wing D"],
+          "explanation": "South along the east facade enters Wing D, the Makerspace & 3D Printing Lab."
+        },
+        {
+          "number": 20,
+          "type": "MAP_LABEL",
+          "prompt": "Library Floor Map — Where is the Children's Storytelling Amphitheater?",
+          "options": ["A. Wing A", "B. Wing B", "C. Wing C", "D. Wing D", "E. Wing E"],
+          "accepted_answers": ["E", "E. Wing E"],
+          "explanation": "Immediately to the right of the Glass Atrium in Wing E is the Children's Storytelling Amphitheater."
+        }
+      ]
+    },
+    {
+      "part": 3,
+      "title": "Part 3: Solar Desalination Prototype Testing Review (Q21–30)",
+      "context": "You will hear two mechanical engineering students, Tariq and Mei, reviewing rooftop test results for four passive solar desalination prototypes with their lecturer, Dr. Cho.",
+      "script_turns": [
+        {
+          "speaker": "Dr. Cho",
+          "text": "Let's go over your rooftop desalination logs, Tariq and Mei. How much drinkable water did your four passive solar stills produce per square meter?"
+        },
+        {
+          "speaker": "Tariq",
+          "text": "Our baseline unit—Model 1, the classic sloped single-basin glass still—was simple to build, yet it only averaged 3.2 liters per day because heat escaped straight through the uninsulated aluminum base."
+        },
+        {
+          "speaker": "Mei",
+          "text": "Model 2 added floating blackened carbon sponge wicks. Evaporation jumped dramatically in the morning, but by day four white salt crust clogged the sponge pores and cut output in half."
+        },
+        {
+          "speaker": "Dr. Cho",
+          "text": "Salt fouling is the classic bottleneck. Did your multi-stage vertical design solve it?"
+        },
+        {
+          "speaker": "Tariq",
+          "text": "Model 3 used ten stacked capillary layers that recycled latent condensation heat. It hit an impressive 5.8 liters per square meter—our highest yield—and only needs a five-minute evening flush to stay clear."
+        },
+        {
+          "speaker": "Mei",
+          "text": "And Model 4 replaced glass glazing with lightweight polycarbonate sheets plus parabolic side mirrors. It weighed less than half as much—great for disaster relief kits—though wind gusts knocked the mirrors out of alignment twice."
+        },
+        {
+          "speaker": "Dr. Cho",
+          "text": "Solid engineering trade-offs. Before submitting your IEEE student paper on Monday, verify that your distilled water conductivity stayed below 50 microsiemens so you can prove zero brine carryover."
+        },
+        {
+          "speaker": "Tariq",
+          "text": "We logged 18 microsiemens across all runs! We'll include the calibration certificate for our salinity probe in Appendix B."
+        }
+      ],
+      "questions": [
+        {
+          "number": 21,
+          "type": "FILL_BLANK",
+          "prompt": "Daily freshwater output of the baseline sloped single-basin still (Model 1): ______ liters per square meter (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": ["3.2"],
+          "explanation": "Tariq reports Model 1 averaged 3.2 liters per day."
+        },
+        {
+          "number": 22,
+          "type": "FILL_BLANK",
+          "prompt": "Day on which salt crust began clogging the carbon sponge pores in Model 2: day ______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": ["4", "four"],
+          "explanation": "Mei notes that by day four white salt crust clogged the sponge pores."
+        },
+        {
+          "number": 23,
+          "type": "FILL_BLANK",
+          "prompt": "Peak daily freshwater yield achieved by the multi-stage Model 3: ______ liters per square meter (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": ["5.8"],
+          "explanation": "Tariq states Model 3 hit 5.8 liters per square meter, their highest yield."
+        },
+        {
+          "number": 24,
+          "type": "MATCHING",
+          "prompt": "Prototype Matching — Which engineering outcome matches Model 1 (Single-Basin Glass Still)?",
+          "options": [
+            "A. Lost heat rapidly through an uninsulated aluminum base",
+            "B. Suffered rapid salt clogging inside sponge pores",
+            "C. Delivered highest yield by recycling condensation heat",
+            "D. Ultra-lightweight but mirrors shifted during wind gusts"
+          ],
+          "accepted_answers": ["A", "A. Lost heat rapidly through an uninsulated aluminum base"],
+          "explanation": "Model 1 lost heat straight through the uninsulated aluminum base."
+        },
+        {
+          "number": 25,
+          "type": "MATCHING",
+          "prompt": "Prototype Matching — Which engineering outcome matches Model 2 (Carbon Sponge Wick)?",
+          "options": [
+            "A. Lost heat rapidly through an uninsulated aluminum base",
+            "B. Suffered rapid salt clogging inside sponge pores",
+            "C. Delivered highest yield by recycling condensation heat",
+            "D. Ultra-lightweight but mirrors shifted during wind gusts"
+          ],
+          "accepted_answers": ["B", "B. Suffered rapid salt clogging inside sponge pores"],
+          "explanation": "Model 2 clogged with white salt crust by day four."
+        },
+        {
+          "number": 26,
+          "type": "MATCHING",
+          "prompt": "Prototype Matching — Which engineering outcome matches Model 3 (Ten-Stage Capillary Stack)?",
+          "options": [
+            "A. Lost heat rapidly through an uninsulated aluminum base",
+            "B. Suffered rapid salt clogging inside sponge pores",
+            "C. Delivered highest yield by recycling condensation heat",
+            "D. Ultra-lightweight but mirrors shifted during wind gusts"
+          ],
+          "accepted_answers": ["C", "C. Delivered highest yield by recycling condensation heat"],
+          "explanation": "Model 3 recycled latent condensation heat to achieve the highest yield of 5.8 liters."
+        },
+        {
+          "number": 27,
+          "type": "MATCHING",
+          "prompt": "Prototype Matching — Which engineering outcome matches Model 4 (Polycarbonate + Mirrors)?",
+          "options": [
+            "A. Lost heat rapidly through an uninsulated aluminum base",
+            "B. Suffered rapid salt clogging inside sponge pores",
+            "C. Delivered highest yield by recycling condensation heat",
+            "D. Ultra-lightweight but mirrors shifted during wind gusts"
+          ],
+          "accepted_answers": ["D", "D. Ultra-lightweight but mirrors shifted during wind gusts"],
+          "explanation": "Model 4 weighed less than half as much, though wind gusts knocked mirrors out of alignment."
+        },
+        {
+          "number": 28,
+          "type": "MCQ",
+          "prompt": "Why does Dr. Cho ask the team to verify conductivity below 50 microsiemens?",
+          "options": [
+            "A. To demonstrate that no salty brine carried over into the distilled water",
+            "B. To prove that polycarbonate sheets block ultraviolet rays",
+            "C. To calculate total solar irradiance on the rooftop"
+          ],
+          "accepted_answers": ["A", "A. To demonstrate that no salty brine carried over into the distilled water"],
+          "explanation": "Dr. Cho says conductivity below 50 microsiemens proves zero brine carryover."
+        },
+        {
+          "number": 29,
+          "type": "FILL_BLANK",
+          "prompt": "Actual conductivity value logged across Tariq and Mei's distilled runs: ______ microsiemens (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": ["18"],
+          "explanation": "Tariq confirms they logged 18 microsiemens across all runs."
+        },
+        {
+          "number": 30,
+          "type": "FILL_BLANK",
+          "prompt": "Document section where Tariq will attach the salinity probe calibration certificate: Appendix ______ (ONE LETTER ONLY)",
+          "options": [],
+          "accepted_answers": ["B"],
+          "explanation": "Tariq will include the calibration certificate in Appendix B."
+        }
+      ]
+    },
+    {
+      "part": 4,
+      "title": "Part 4: University Lecture on Permafrost Thaw & Arctic Infrastructure Engineering (Q31–40)",
+      "context": "You will hear part of a geotechnical engineering lecture discussing how thawing permafrost affects roads, railways, and buildings across the Arctic.",
+      "script_turns": [
+        {
+          "speaker": "Prof. Lindqvist",
+          "text": "Good morning. Roughly 15 percent of the Northern Hemisphere's land surface is underlain by permafrost—soil, gravel, and rock that has remained continuously frozen at or below zero degrees Celsius for at least two consecutive years. Across Alaska, northern Canada, and Siberia, engineers historically treated ice-rich permafrost as solid bedrock."
+        },
+        {
+          "speaker": "Prof. Lindqvist",
+          "text": "However, Arctic air temperatures are warming nearly four times faster than the global average. When underground ice wedges melt, frozen ground loses up to 40 percent of its volume and collapses unevenly into muddy depressions known as thermokarst."
+        },
+        {
+          "speaker": "Prof. Lindqvist",
+          "text": "The engineering toll is immediate and expensive. Over 70 percent of existing Arctic infrastructure—including highways, airport runways, and oil pipelines—sits in regions projected to suffer severe thaw settlement before 2050. Dark asphalt roads worsen the damage because they absorb summer solar radiation and conduct heat straight into the frozen subbase."
+        },
+        {
+          "speaker": "Prof. Lindqvist",
+          "text": "To keep buildings stable without active refrigeration, cold-regions engineers rely on passive devices called thermosyphons. These sealed steel tubes—partially filled with pressurized carbon dioxide—boil liquid upward during winter to dump underground warmth into freezing Arctic air, keeping foundation piles locked in solid ice through summer."
+        },
+        {
+          "speaker": "Prof. Lindqvist",
+          "text": "Highway builders are simultaneously testing porous crushed-rock embankments and light-colored reflective pavements that lower roadbed temperatures by up to 3 degrees Celsius. In Greenland and Yukon, newer community housing is mounted on adjustable steel screw jacks so crews can re-level tilted floor slabs in a single afternoon."
+        },
+        {
+          "speaker": "Prof. Lindqvist",
+          "text": "Beyond local construction budgets, permafrost holds an estimated 1,500 billion metric tons of ancient organic carbon—nearly double the carbon currently in Earth's atmosphere. Stabilizing Arctic ground is therefore both a regional civil engineering challenge and a global climate priority."
+        }
+      ],
+      "questions": [
+        {
+          "number": 31,
+          "type": "FILL_BLANK",
+          "prompt": "Approximate share of Northern Hemisphere land surface underlain by permafrost: ______ percent (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": ["15"],
+          "explanation": "Prof. Lindqvist states roughly 15 percent of the Northern Hemisphere's land surface is underlain by permafrost."
+        },
+        {
+          "number": 32,
+          "type": "FILL_BLANK",
+          "prompt": "Minimum number of consecutive years ground must stay frozen to qualify as permafrost: ______ years (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": ["2", "two"],
+          "explanation": "Permafrost remains continuously frozen for at least two consecutive years."
+        },
+        {
+          "number": 33,
+          "type": "FILL_BLANK",
+          "prompt": "Rate at which Arctic air temperatures are warming relative to the global average: nearly ______ times faster (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": ["4", "four"],
+          "explanation": "Arctic air temperatures are warming nearly four times faster than the global average."
+        },
+        {
+          "number": 34,
+          "type": "FILL_BLANK",
+          "prompt": "Geological term for uneven muddy depressions formed when underground ice wedges melt: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["thermokarst"],
+          "explanation": "Frozen ground collapses unevenly into muddy depressions known as thermokarst."
+        },
+        {
+          "number": 35,
+          "type": "FILL_BLANK",
+          "prompt": "Proportion of existing Arctic infrastructure located in high-risk thaw zones before 2050: over ______ percent (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": ["70"],
+          "explanation": "Over 70 percent of existing Arctic infrastructure sits in regions projected to suffer severe thaw settlement."
+        },
+        {
+          "number": 36,
+          "type": "MCQ",
+          "prompt": "Why do dark asphalt roads accelerate permafrost thaw beneath them?",
+          "options": [
+            "A. Asphalt traps winter snow melt on the road surface",
+            "B. Dark pavement absorbs summer sunlight and conducts heat downward into frozen soil",
+            "C. Heavy truck vibrations crack the underlying bedrock"
+          ],
+          "accepted_answers": ["B", "B. Dark pavement absorbs summer sunlight and conducts heat downward into frozen soil"],
+          "explanation": "Dark asphalt absorbs summer solar radiation and conducts heat straight into the frozen subbase."
+        },
+        {
+          "number": 37,
+          "type": "FILL_BLANK",
+          "prompt": "Passive sealed steel tubes used to pump underground warmth into cold winter air: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["thermosyphons"],
+          "explanation": "Cold-regions engineers rely on passive devices called thermosyphons."
+        },
+        {
+          "number": 38,
+          "type": "FILL_BLANK",
+          "prompt": "Maximum roadbed cooling achieved by porous rock embankments and reflective pavements: up to ______ degrees Celsius (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": ["3", "three"],
+          "explanation": "They lower roadbed temperatures by up to 3 degrees Celsius."
+        },
+        {
+          "number": 39,
+          "type": "FILL_BLANK",
+          "prompt": "Adjustable hardware supporting newer Arctic housing so crews can quickly re-level tilted slabs: steel ______ jacks (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["screw"],
+          "explanation": "Newer community housing is mounted on adjustable steel screw jacks."
+        },
+        {
+          "number": 40,
+          "type": "FILL_BLANK",
+          "prompt": "Estimated organic carbon locked inside global permafrost: ______ billion metric tons (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": ["1500", "1,500"],
+          "explanation": "Permafrost holds an estimated 1,500 billion metric tons of ancient organic carbon."
+        }
+      ]
+    }
+  ]
+}

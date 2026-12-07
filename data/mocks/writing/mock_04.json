@@ -1,0 +1,79 @@
+{
+  "mock_number": 4,
+  "slug": "writing-academic-mock-04",
+  "title": "Academic Writing Mock 04: Clean Electricity & Plastic Packaging",
+  "exam_track": "Academic",
+  "duration_minutes": 60,
+  "task1": {
+    "slug": "t1-renewable-energy-share",
+    "task_type": "TASK_1",
+    "exam_track": "Academic",
+    "category": "Multi-Column Table",
+    "title": "Clean Electricity Generation Share (2015 vs. 2025)",
+    "prompt_text": "The table below compares the percentage of total national electricity generated from Solar, Wind, and Hydroelectric sources across four countries in 2015 and 2025. Summarize the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.",
+    "chart_data_json": {
+      "type": "table",
+      "caption": "Share of National Electricity Generation (%) — 2015 vs. 2025",
+      "columns": [
+        "Country",
+        "Solar 2015",
+        "Solar 2025",
+        "Wind 2015",
+        "Wind 2025",
+        "Hydro 2015",
+        "Hydro 2025"
+      ],
+      "rows": [
+        [
+          "Denmark",
+          "2%",
+          "11%",
+          "42%",
+          "58%",
+          "1%",
+          "1%"
+        ],
+        [
+          "Germany",
+          "6%",
+          "18%",
+          "13%",
+          "31%",
+          "3%",
+          "4%"
+        ],
+        [
+          "Brazil",
+          "1%",
+          "14%",
+          "4%",
+          "16%",
+          "64%",
+          "56%"
+        ],
+        [
+          "Japan",
+          "3%",
+          "13%",
+          "1%",
+          "5%",
+          "9%",
+          "8%"
+        ]
+      ]
+    },
+    "min_words": 150,
+    "recommended_minutes": 20
+  },
+  "task2": {
+    "slug": "t2-plastic-waste-responsibility",
+    "task_type": "TASK_2",
+    "exam_track": "Academic",
+    "category": "Problem & Solution",
+    "title": "Single-Use Packaging in Global Supply Chains",
+    "prompt_text": "Despite growing environmental awareness, single-use plastic packaging continues to rise worldwide. What are the primary causes of this trend, and what practical measures can governments and corporations take to address it?\n\nWrite at least 250 words.",
+    "chart_data_json": null,
+    "min_words": 250,
+    "recommended_minutes": 40
+  }
+}

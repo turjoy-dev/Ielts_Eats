@@ -1,0 +1,537 @@
+{
+  "mock_number": 3,
+  "exam_standard": "2026 CD-IELTS",
+  "slug": "listening-full-mock-03",
+  "title": "Listening Mock 03 — Cotswold Cycle Tour, Volunteering Fair & Hydrothermal Vents",
+  "duration_minutes": 30,
+  "sections_json": [
+    {
+      "part": 1,
+      "title": "Part 1: Cotswold Cycle Tour Group Booking (Q1–10)",
+      "context": "You will hear a conversation between a customer, Ben, and a booking clerk, Claire, arranging a weekend cycling tour in the Cotswolds.",
+      "script_turns": [
+        {
+          "speaker": "Claire",
+          "text": "Good morning, Ridgeway Cycle Adventures, Claire speaking. How may I assist you?"
+        },
+        {
+          "speaker": "Ben",
+          "text": "Hi Claire, I'd like to book the guided one-day Cotswold Villages Loop for a small group of friends next Saturday."
+        },
+        {
+          "speaker": "Claire",
+          "text": "Lovely choice! That route covers 34 kilometers along quiet country lanes. First, can I take your full name and contact email?"
+        },
+        {
+          "speaker": "Ben",
+          "text": "Sure, it's Ben Caldwell—C-A-L-D-W-E-L-L. Originally there were six of us coming, though my sister just sprained her ankle, so we're now a group of five riders."
+        },
+        {
+          "speaker": "Claire",
+          "text": "Five riders noted. Do you all want standard touring bikes, or would anyone prefer an electric-assist bicycle?"
+        },
+        {
+          "speaker": "Ben",
+          "text": "Three standard hybrids and two electric bikes, please. What's the hire rate per person?"
+        },
+        {
+          "speaker": "Claire",
+          "text": "The guided package with a standard bike is 48 pounds per rider, while upgrading to an electric bike adds 18 pounds. Helmets, handlebar maps, and mid-morning coffee at Windrush Mill are all included."
+        },
+        {
+          "speaker": "Ben",
+          "text": "Great. Where do we meet, and what time do we set off? Your brochure mentioned 8:30 a.m."
+        },
+        {
+          "speaker": "Claire",
+          "text": "That's our July summer timetable. In October we start half an hour later, at 9:00 a.m., right beside the stone fountain outside Moreton Railway Station so train passengers from London can connect easily."
+        },
+        {
+          "speaker": "Ben",
+          "text": "Perfect—9:00 a.m. gives us plenty of margin. For the farmhouse lunch stop, one friend has a strict nut allergy and another is vegetarian. Is that manageable?"
+        },
+        {
+          "speaker": "Claire",
+          "text": "Absolutely, I'll flag both on the kitchen sheet for the Barnhouse Inn. Finally, we take a 25 percent deposit today to lock in the e-bikes, and you'll receive booking reference R-C-7-4-9 by email within ten minutes."
+        }
+      ],
+      "questions": [
+        {
+          "number": 1,
+          "type": "FILL_BLANK",
+          "prompt": "Customer's surname: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["Caldwell"],
+          "explanation": "Ben spells his surname C-A-L-D-W-E-L-L."
+        },
+        {
+          "number": 2,
+          "type": "FILL_BLANK",
+          "prompt": "Total distance of the Cotswold Villages Loop: ______ kilometers (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": ["34"],
+          "explanation": "Claire notes the route covers 34 kilometers along quiet country lanes."
+        },
+        {
+          "number": 3,
+          "type": "FILL_BLANK",
+          "prompt": "Confirmed number of riders in Ben's group: ______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": ["5", "five"],
+          "explanation": "Six was the initial count before Ben's sister sprained her ankle; confirmed group size is five."
+        },
+        {
+          "number": 4,
+          "type": "FILL_BLANK",
+          "prompt": "Number of electric-assist bicycles requested: ______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": ["2", "two"],
+          "explanation": "Ben requests three standard hybrids and two electric bikes."
+        },
+        {
+          "number": 5,
+          "type": "FILL_BLANK",
+          "prompt": "Guided package price with a standard bike: £______ per rider (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": ["48"],
+          "explanation": "Claire confirms 48 pounds per rider for a standard bike."
+        },
+        {
+          "number": 6,
+          "type": "FILL_BLANK",
+          "prompt": "Extra upgrade charge for an electric bike: £______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": ["18"],
+          "explanation": "Upgrading to an electric bike adds 18 pounds."
+        },
+        {
+          "number": 7,
+          "type": "FILL_BLANK",
+          "prompt": "Actual October departure time: ______ a.m. (WRITE A NUMBER / TIME)",
+          "options": [],
+          "accepted_answers": ["9:00", "9", "9.00"],
+          "explanation": "8:30 a.m. is the summer timetable; October starts half an hour later at 9:00 a.m."
+        },
+        {
+          "number": 8,
+          "type": "FILL_BLANK",
+          "prompt": "Meeting landmark outside Moreton Railway Station: the stone ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["fountain"],
+          "explanation": "Claire asks the group to meet beside the stone fountain outside Moreton Railway Station."
+        },
+        {
+          "number": 9,
+          "type": "FILL_BLANK",
+          "prompt": "Name of the venue hosting the farmhouse lunch stop: the ______ Inn (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["Barnhouse"],
+          "explanation": "Claire notes dietary requirements for the Barnhouse Inn."
+        },
+        {
+          "number": 10,
+          "type": "FILL_BLANK",
+          "prompt": "Booking reference code emailed to Ben: ______ (WRITE LETTERS AND NUMBERS)",
+          "options": [],
+          "accepted_answers": ["RC749", "R-C-7-4-9"],
+          "explanation": "Claire gives the booking reference as R-C-7-4-9."
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "title": "Part 2: Silverdale Community Volunteering Fair Briefing & Stall Map (Q11–20)",
+      "context": "You will hear the Silverdale Volunteer Director welcoming attendees to the annual Community Volunteering Fair inside the Town Pavilion.",
+      "script_turns": [
+        {
+          "speaker": "Director",
+          "text": "Good morning everyone, and thank you for coming to the Silverdale Community Volunteering Fair. Over 45 local charities are exhibiting today, and last year alone our volunteers logged more than 19,000 community hours."
+        },
+        {
+          "speaker": "Director",
+          "text": "Before you visit the stalls, remember that anyone signing up for youth tutoring or elderly home visits will need a free background check processed at the civic desk—it takes roughly ten working days, so bring two pieces of address proof."
+        },
+        {
+          "speaker": "Director",
+          "text": "We're also running two short Q&A panels upstairs in the Cedar Room. The 11:15 session covers evening opportunities for full-time workers, while the 2:00 p.m. panel focuses on outdoor conservation teams."
+        },
+        {
+          "speaker": "Director",
+          "text": "Now let's locate the five themed zones on your Pavilion floor map. As you step through the West Doors, the central refreshment kiosk sits directly in front of you."
+        },
+        {
+          "speaker": "Director",
+          "text": "Immediately to your left along the northern wall—marked Stall Area A—you'll find the Canal & Woodland Conservation groups recruiting weekend trail builders. Continuing east past the stage into Stall Area B are the Community Kitchen & Food Bank coordinators."
+        },
+        {
+          "speaker": "Director",
+          "text": "Directly opposite the stage on the southern side is Stall Area C, dedicated to Adult Literacy and Homework Clubs. Beside them in the southwest corner—Stall Area D—are the Hospital Radio and Patient Transport teams."
+        },
+        {
+          "speaker": "Director",
+          "text": "Finally, tucked inside the glass conservatory at the far east end—Stall Area E—is our Animal Rescue & Wildlife Helpline desk, where you can even meet two retired guide dogs. Free shuttle buses back to the station depart every 20 minutes from the south gate."
+        }
+      ],
+      "questions": [
+        {
+          "number": 11,
+          "type": "FILL_BLANK",
+          "prompt": "Approximate number of local charities exhibiting at the fair: over ______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": ["45"],
+          "explanation": "The director notes over 45 local charities are exhibiting today."
+        },
+        {
+          "number": 12,
+          "type": "FILL_BLANK",
+          "prompt": "Total community hours logged by Silverdale volunteers last year: over ______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": ["19000", "19,000"],
+          "explanation": "Volunteers logged more than 19,000 community hours last year."
+        },
+        {
+          "number": 13,
+          "type": "FILL_BLANK",
+          "prompt": "Processing time for the free civic background check: roughly ______ working days (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": ["10", "ten"],
+          "explanation": "The free background check takes roughly ten working days."
+        },
+        {
+          "number": 14,
+          "type": "MCQ",
+          "prompt": "Who is the 11:15 a.m. Q&A panel in the Cedar Room specifically designed for?",
+          "options": [
+            "A. Retired residents looking for weekday gardening shifts",
+            "B. Full-time workers seeking evening volunteering roles",
+            "C. University students studying conservation biology"
+          ],
+          "accepted_answers": ["B", "B. Full-time workers seeking evening volunteering roles"],
+          "explanation": "The 11:15 session covers evening opportunities for full-time workers."
+        },
+        {
+          "number": 15,
+          "type": "FILL_BLANK",
+          "prompt": "Interval between free shuttle buses returning to the railway station: every ______ minutes (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": ["20"],
+          "explanation": "Free shuttle buses depart every 20 minutes from the south gate."
+        },
+        {
+          "number": 16,
+          "type": "MAP_LABEL",
+          "prompt": "Pavilion Map — Where are the Canal & Woodland Conservation groups located?",
+          "options": ["A. Stall Area A", "B. Stall Area B", "C. Stall Area C", "D. Stall Area D", "E. Stall Area E"],
+          "accepted_answers": ["A", "A. Stall Area A"],
+          "explanation": "Canal & Woodland Conservation groups are in Stall Area A along the northern wall."
+        },
+        {
+          "number": 17,
+          "type": "MAP_LABEL",
+          "prompt": "Pavilion Map — Which stall area hosts the Community Kitchen & Food Bank coordinators?",
+          "options": ["A. Stall Area A", "B. Stall Area B", "C. Stall Area C", "D. Stall Area D", "E. Stall Area E"],
+          "accepted_answers": ["B", "B. Stall Area B"],
+          "explanation": "Stall Area B past the stage hosts the Community Kitchen & Food Bank coordinators."
+        },
+        {
+          "number": 18,
+          "type": "MAP_LABEL",
+          "prompt": "Pavilion Map — Where should visitors go for Adult Literacy and Homework Clubs?",
+          "options": ["A. Stall Area A", "B. Stall Area B", "C. Stall Area C", "D. Stall Area D", "E. Stall Area E"],
+          "accepted_answers": ["C", "C. Stall Area C"],
+          "explanation": "Stall Area C opposite the stage is dedicated to Adult Literacy and Homework Clubs."
+        },
+        {
+          "number": 19,
+          "type": "MAP_LABEL",
+          "prompt": "Pavilion Map — Which stall area houses Hospital Radio and Patient Transport?",
+          "options": ["A. Stall Area A", "B. Stall Area B", "C. Stall Area C", "D. Stall Area D", "E. Stall Area E"],
+          "accepted_answers": ["D", "D. Stall Area D"],
+          "explanation": "Stall Area D in the southwest corner hosts Hospital Radio and Patient Transport."
+        },
+        {
+          "number": 20,
+          "type": "MAP_LABEL",
+          "prompt": "Pavilion Map — Where is the Animal Rescue & Wildlife Helpline desk situated?",
+          "options": ["A. Stall Area A", "B. Stall Area B", "C. Stall Area C", "D. Stall Area D", "E. Stall Area E"],
+          "accepted_answers": ["E", "E. Stall Area E"],
+          "explanation": "Stall Area E inside the far-east glass conservatory hosts the Animal Rescue & Wildlife Helpline."
+        }
+      ]
+    },
+    {
+      "part": 3,
+      "title": "Part 3: Urban Birdsong Frequency Shift Field Study (Q21–30)",
+      "context": "You will hear two ecology undergraduates, Chloe and Ravi, discussing their acoustic field study on city songbirds with their tutor, Prof. Lin.",
+      "script_turns": [
+        {
+          "speaker": "Prof. Lin",
+          "text": "Welcome back, Chloe and Ravi. How did your acoustic recordings of great tits across our four city zones turn out?"
+        },
+        {
+          "speaker": "Chloe",
+          "text": "Fascinating, Prof. Lin! We deployed weatherproof microphones for six weeks at dawn—between 5:00 and 7:00 a.m.—to compare birdsong pitch against background traffic noise."
+        },
+        {
+          "speaker": "Ravi",
+          "text": "In the Ring Road Junction zone, heavy diesel rumble sits below 2 kilohertz, so local songbirds consistently raised their minimum song frequency by almost 350 hertz to stay audible to mates."
+        },
+        {
+          "speaker": "Prof. Lin",
+          "text": "Classic spectral masking adaptation. What did you observe in the Central Botanical Park?"
+        },
+        {
+          "speaker": "Chloe",
+          "text": "Oddly enough, even though the park is sheltered by dense beech trees, birds there didn't sing at lower rural pitches—instead, they shortened their individual song phrases because leaf-blowers and delivery vans created unpredictable noise bursts."
+        },
+        {
+          "speaker": "Ravi",
+          "text": "Meanwhile, at the Riverside Pedestrian District—where motorized cars were banned two years ago—we recorded the broadest vocal range and longest dawn chorus duration of all four sites."
+        },
+        {
+          "speaker": "Prof. Lin",
+          "text": "And your fourth site, the Airport Approach Meadow?"
+        },
+        {
+          "speaker": "Chloe",
+          "text": "That surprised us most: instead of changing pitch, birds completely paused singing for 40 seconds whenever a jet passed overhead, then resumed at normal frequencies immediately afterward."
+        },
+        {
+          "speaker": "Prof. Lin",
+          "text": "Excellent behavioral contrast. One caution for your statistical analysis: don't pool rainy mornings with clear mornings, because raindrops on foliage distort high-frequency spectrograms."
+        },
+        {
+          "speaker": "Ravi",
+          "text": "Understood—we'll filter out the seven wet-weather days using the campus meteorology log before generating our final ANOVA table."
+        }
+      ],
+      "questions": [
+        {
+          "number": 21,
+          "type": "FILL_BLANK",
+          "prompt": "Total duration of the dawn acoustic recording campaign: ______ weeks (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": ["6", "six"],
+          "explanation": "Chloe states they deployed weatherproof microphones for six weeks at dawn."
+        },
+        {
+          "number": 22,
+          "type": "FILL_BLANK",
+          "prompt": "Average upward shift in minimum birdsong pitch near the Ring Road Junction: almost ______ hertz (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": ["350"],
+          "explanation": "Ravi states local songbirds raised their minimum song frequency by almost 350 hertz."
+        },
+        {
+          "number": 23,
+          "type": "MATCHING",
+          "prompt": "Study Site Matching — What distinctive vocal pattern was observed at the Ring Road Junction?",
+          "options": [
+            "A. Raised minimum pitch above low-frequency diesel rumble",
+            "B. Shortened song phrases due to sudden maintenance noise",
+            "C. Broadest vocal range and longest dawn chorus",
+            "D. Temporary complete silence during overhead aircraft"
+          ],
+          "accepted_answers": ["A", "A. Raised minimum pitch above low-frequency diesel rumble"],
+          "explanation": "Near the Ring Road Junction, birds raised their minimum frequency above diesel rumble."
+        },
+        {
+          "number": 24,
+          "type": "MATCHING",
+          "prompt": "Study Site Matching — What distinctive vocal pattern was observed in the Central Botanical Park?",
+          "options": [
+            "A. Raised minimum pitch above low-frequency diesel rumble",
+            "B. Shortened song phrases due to sudden maintenance noise",
+            "C. Broadest vocal range and longest dawn chorus",
+            "D. Temporary complete silence during overhead aircraft"
+          ],
+          "accepted_answers": ["B", "B. Shortened song phrases due to sudden maintenance noise"],
+          "explanation": "Chloe notes birds shortened their individual song phrases due to leaf-blowers and delivery vans."
+        },
+        {
+          "number": 25,
+          "type": "MATCHING",
+          "prompt": "Study Site Matching — What distinctive vocal pattern was observed at the Riverside Pedestrian District?",
+          "options": [
+            "A. Raised minimum pitch above low-frequency diesel rumble",
+            "B. Shortened song phrases due to sudden maintenance noise",
+            "C. Broadest vocal range and longest dawn chorus",
+            "D. Temporary complete silence during overhead aircraft"
+          ],
+          "accepted_answers": ["C", "C. Broadest vocal range and longest dawn chorus"],
+          "explanation": "Ravi reports the car-free Riverside Pedestrian District had the broadest vocal range and longest chorus."
+        },
+        {
+          "number": 26,
+          "type": "MATCHING",
+          "prompt": "Study Site Matching — What distinctive vocal pattern was observed at the Airport Approach Meadow?",
+          "options": [
+            "A. Raised minimum pitch above low-frequency diesel rumble",
+            "B. Shortened song phrases due to sudden maintenance noise",
+            "C. Broadest vocal range and longest dawn chorus",
+            "D. Temporary complete silence during overhead aircraft"
+          ],
+          "accepted_answers": ["D", "D. Temporary complete silence during overhead aircraft"],
+          "explanation": "Chloe explains birds paused singing completely for 40 seconds whenever a jet passed overhead."
+        },
+        {
+          "number": 27,
+          "type": "FILL_BLANK",
+          "prompt": "Length of time songbirds paused singing during an overhead jet pass: ______ seconds (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": ["40"],
+          "explanation": "Birds completely paused singing for 40 seconds whenever a jet passed overhead."
+        },
+        {
+          "number": 28,
+          "type": "MCQ",
+          "prompt": "Why does Prof. Lin advise against combining rainy and clear mornings in the dataset?",
+          "options": [
+            "A. Great tits migrate away during rainstorms",
+            "B. Raindrops striking leaves distort high-frequency spectrogram readings",
+            "C. Microphones automatically power off in wet weather"
+          ],
+          "accepted_answers": ["B", "B. Raindrops striking leaves distort high-frequency spectrogram readings"],
+          "explanation": "Prof. Lin explains raindrops on foliage distort high-frequency spectrograms."
+        },
+        {
+          "number": 29,
+          "type": "FILL_BLANK",
+          "prompt": "Number of wet-weather mornings Ravi plans to filter out before analysis: ______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": ["7", "seven"],
+          "explanation": "Ravi will filter out the seven wet-weather days using the campus meteorology log."
+        },
+        {
+          "number": 30,
+          "type": "FILL_BLANK",
+          "prompt": "Statistical test table Ravi will generate after cleaning the data: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["ANOVA"],
+          "explanation": "Ravi states they will clean the data before generating their final ANOVA table."
+        }
+      ]
+    },
+    {
+      "part": 4,
+      "title": "Part 4: University Lecture on Deep-Sea Hydrothermal Vents & Chemosynthesis (Q31–40)",
+      "context": "You will hear part of a marine biology lecture on deep-ocean hydrothermal vent ecosystems and their significance for astrobiology.",
+      "script_turns": [
+        {
+          "speaker": "Dr. Moreau",
+          "text": "Before 1977, marine biologists assumed that all complex life on Earth depended ultimately on sunlight and photosynthesis. That assumption shattered when the research submersible Alvin descended 2,500 meters along the Galapagos Rift and illuminated towering chimneys gushing superheated mineral plumes into pitch-black abyssal water."
+        },
+        {
+          "speaker": "Dr. Moreau",
+          "text": "Known as 'black smokers,' these vents form where cold seawater percolates down through fissures in the ocean crust, heats to nearly 400 degrees Celsius near subterranean magma chambers, and shoots back upward loaded with dissolved iron, copper, and hydrogen sulfide. Because crushing deep-sea pressure exceeds 250 atmospheres, the water never boils."
+        },
+        {
+          "speaker": "Dr. Moreau",
+          "text": "Instead of barren rock, researchers discovered dense colonies of two-meter giant tube worms, pale blind shrimp, and clams thriving around the vents. The entire food web rests on chemosynthesis: specialized bacteria oxidize toxic hydrogen sulfide to convert dissolved carbon dioxide into organic sugars without a single photon of sunlight."
+        },
+        {
+          "speaker": "Dr. Moreau",
+          "text": "Giant tube worms—scientifically named Riftia—possess neither a mouth nor a digestive tract. Their bright red plumes absorb oxygen and sulfide directly from seawater and transport them via specialized hemoglobin to an internal organ called the trophosome, packed with billions of symbiotic bacteria that feed the host from within."
+        },
+        {
+          "speaker": "Dr. Moreau",
+          "text": "Vent fields are surprisingly ephemeral, however. Volcanic eruptions or tectonic shifts can extinguish a chimney within a single decade, forcing vent larvae to drift hundreds of kilometers along deep ocean currents until they locate a newly erupted thermal plume."
+        },
+        {
+          "speaker": "Dr. Moreau",
+          "text": "Today, hydrothermal vents sit at the center of two heated debates: first, astrobiologists treat them as earthly analogs for subsurface oceans beneath the icy crusts of Jupiter's moon Europa and Saturn's moon Enceladus; second, conservationists warn that proposed deep-sea mining of vent sulfide mounds could wipe out endemic species before scientists even catalog them."
+        }
+      ],
+      "questions": [
+        {
+          "number": 31,
+          "type": "FILL_BLANK",
+          "prompt": "Year the submersible Alvin first discovered hydrothermal vents along the Galapagos Rift: ______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": ["1977"],
+          "explanation": "Dr. Moreau dates the discovery to 1977."
+        },
+        {
+          "number": 32,
+          "type": "FILL_BLANK",
+          "prompt": "Depth reached by Alvin during the Galapagos Rift expedition: ______ meters (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": ["2500", "2,500"],
+          "explanation": "Alvin descended 2,500 meters along the Galapagos Rift."
+        },
+        {
+          "number": 33,
+          "type": "FILL_BLANK",
+          "prompt": "Maximum temperature of mineral-rich fluids erupting from black smokers: nearly ______ degrees Celsius (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": ["400"],
+          "explanation": "Seawater heats to nearly 400 degrees Celsius near subterranean magma chambers."
+        },
+        {
+          "number": 34,
+          "type": "MCQ",
+          "prompt": "Why does superheated vent water remain liquid instead of boiling into steam?",
+          "options": [
+            "A. Dissolved iron raises the freezing point",
+            "B. Crushing deep-ocean pressure exceeding 250 atmospheres suppresses boiling",
+            "C. Cold abyssal currents dilute it before it exits the crust"
+          ],
+          "accepted_answers": ["B", "B. Crushing deep-ocean pressure exceeding 250 atmospheres suppresses boiling"],
+          "explanation": "Crushing deep-sea pressure exceeds 250 atmospheres, so the water never boils."
+        },
+        {
+          "number": 35,
+          "type": "FILL_BLANK",
+          "prompt": "Biological process enabling vent bacteria to synthesize organic sugars without sunlight: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["chemosynthesis"],
+          "explanation": "The entire food web rests on chemosynthesis."
+        },
+        {
+          "number": 36,
+          "type": "FILL_BLANK",
+          "prompt": "Toxic chemical compound oxidized by vent bacteria as an energy source: hydrogen ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["sulfide", "sulphide"],
+          "explanation": "Specialized bacteria oxidize toxic hydrogen sulfide to produce organic sugars."
+        },
+        {
+          "number": 37,
+          "type": "FILL_BLANK",
+          "prompt": "Internal organ inside giant tube worms housing billions of symbiotic bacteria: the ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["trophosome"],
+          "explanation": "Hemoglobin delivers nutrients to an internal organ called the trophosome."
+        },
+        {
+          "number": 38,
+          "type": "FILL_BLANK",
+          "prompt": "Timeframe in which tectonic or volcanic shifts can extinguish an active vent chimney: within a single ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["decade"],
+          "explanation": "Volcanic eruptions or tectonic shifts can extinguish a chimney within a single decade."
+        },
+        {
+          "number": 39,
+          "type": "FILL_BLANK",
+          "prompt": "Icy moon of Saturn mentioned alongside Jupiter's Europa as a candidate for subsurface vent oceans: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["Enceladus"],
+          "explanation": "Astrobiologists cite Jupiter's moon Europa and Saturn's moon Enceladus."
+        },
+        {
+          "number": 40,
+          "type": "MCQ",
+          "prompt": "What primary conservation concern does Dr. Moreau raise at the end of the lecture?",
+          "options": [
+            "A. Commercial fishing nets tangling giant tube worms",
+            "B. Deep-sea mining of sulfide mounds destroying uncataloged endemic species",
+            "C. Research submersibles introducing surface bacteria to vents"
+          ],
+          "accepted_answers": ["B", "B. Deep-sea mining of sulfide mounds destroying uncataloged endemic species"],
+          "explanation": "Conservationists warn deep-sea mining of vent sulfide mounds could wipe out endemic species before cataloging."
+        }
+      ]
+    }
+  ]
+}

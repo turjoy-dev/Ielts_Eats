@@ -1,0 +1,706 @@
+{
+  "mock_number": 7,
+  "exam_standard": "2026 CD-IELTS",
+  "slug": "listening-full-mock-07",
+  "title": "Listening Mock 07 — Lost Luggage Claim, Aviation Museum & Pollinator Corridors",
+  "duration_minutes": 30,
+  "sections_json": [
+    {
+      "part": 1,
+      "title": "Part 1: Airline Lost Baggage Claim & Courier Delivery (Q1–10)",
+      "context": "You will hear a conversation between an airline baggage-tracing officer and a passenger whose suitcase did not arrive on his connecting flight.",
+      "script_turns": [
+        {
+          "speaker": "Officer",
+          "text": "Baggage Tracing Desk, good evening. Have you got your boarding pass and luggage receipt handy?"
+        },
+        {
+          "speaker": "Passenger",
+          "text": "Yes, right here. I just flew in from Zurich on flight AZ418 — oh wait, sorry, AZ418 was my first leg from Rome. The connecting flight into Manchester was AZ709."
+        },
+        {
+          "speaker": "Officer",
+          "text": "Thank you — AZ709 into Manchester. Let me pull up the manifest. Could you confirm your full name?"
+        },
+        {
+          "speaker": "Passenger",
+          "text": "Daniel Okafor — spelled O-K-A-F-O-R."
+        },
+        {
+          "speaker": "Officer",
+          "text": "And the six-digit baggage tag reference on the sticky stub?"
+        },
+        {
+          "speaker": "Passenger",
+          "text": "It reads 584920."
+        },
+        {
+          "speaker": "Officer",
+          "text": "Okay, 584920. Let's log a clear visual description so the Zurich hub can locate it quickly. Hard-shell or soft fabric?"
+        },
+        {
+          "speaker": "Passenger",
+          "text": "It's a hard-shell wheeled suitcase — dark green, not black. I also tied a bright orange ribbon around the top handle."
+        },
+        {
+          "speaker": "Officer",
+          "text": "Dark green hard-shell with an orange ribbon — that really helps. Any fragile items or medicines inside?"
+        },
+        {
+          "speaker": "Passenger",
+          "text": "No medicines, thank goodness, I kept those in my backpack. Just formal clothes and a presentation laser pointer for a seminar tomorrow."
+        },
+        {
+          "speaker": "Officer",
+          "text": "Right, since you're visiting for a seminar, you're entitled to an emergency essentials allowance of £75 for toiletries and a spare shirt — just keep your itemised receipts."
+        },
+        {
+          "speaker": "Passenger",
+          "text": "That's a relief. Where will the courier deliver the bag once it arrives?"
+        },
+        {
+          "speaker": "Officer",
+          "text": "Give me your hotel name and room or street address. Actually, if you're moving hotels mid-week, give me wherever you'll be tomorrow evening."
+        },
+        {
+          "speaker": "Passenger",
+          "text": "I'm staying at the Whitworth Arms Hotel on 42 Portland Street. I'll be out until 18:00, so delivery between 19:00 and 21:00 would be ideal, or reception can sign for it."
+        },
+        {
+          "speaker": "Officer",
+          "text": "Great, I'll mark reception authorised. Your claim file reference is MAN-836K. We'll text you as soon as it scans onto tomorrow morning's 09:40 Zurich flight."
+        }
+      ],
+      "questions": [
+        {
+          "number": 1,
+          "type": "FILL_BLANK",
+          "prompt": "Arrival flight number into Manchester: ______ (WRITE LETTERS AND NUMBERS)",
+          "options": [],
+          "accepted_answers": [
+            "AZ709"
+          ],
+          "explanation": "Daniel corrects AZ418 (his Rome leg) to AZ709 for the Manchester arrival."
+        },
+        {
+          "number": 2,
+          "type": "FILL_BLANK",
+          "prompt": "Baggage claimant's surname: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "Okafor"
+          ],
+          "explanation": "The passenger spells his surname O-K-A-F-O-R."
+        },
+        {
+          "number": 3,
+          "type": "FILL_BLANK",
+          "prompt": "Six-digit baggage tag number: ______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "584920"
+          ],
+          "explanation": "Daniel reads 584920 from his luggage receipt stub."
+        },
+        {
+          "number": 4,
+          "type": "FILL_BLANK",
+          "prompt": "Suitcase colour: dark ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "green"
+          ],
+          "explanation": "He clarifies it is dark green, not black."
+        },
+        {
+          "number": 5,
+          "type": "FILL_BLANK",
+          "prompt": "Distinguishing marker tied to the handle: orange ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "ribbon"
+          ],
+          "explanation": "He tied a bright orange ribbon around the top handle."
+        },
+        {
+          "number": 6,
+          "type": "FILL_BLANK",
+          "prompt": "Emergency essentials allowance offered by airline: £______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "75"
+          ],
+          "explanation": "The officer states passengers receive an emergency essentials allowance of £75."
+        },
+        {
+          "number": 7,
+          "type": "FILL_BLANK",
+          "prompt": "Hotel street address: 42 ______ Street (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "Portland"
+          ],
+          "explanation": "He is staying at the Whitworth Arms Hotel on 42 Portland Street."
+        },
+        {
+          "number": 8,
+          "type": "FILL_BLANK",
+          "prompt": "Preferred courier delivery window starts at: ______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "19:00",
+            "7:00"
+          ],
+          "explanation": "He is out until 18:00 and requests delivery between 19:00 and 21:00."
+        },
+        {
+          "number": 9,
+          "type": "FILL_BLANK",
+          "prompt": "Official baggage claim reference code: ______ (WRITE LETTERS AND NUMBERS)",
+          "options": [],
+          "accepted_answers": [
+            "MAN-836K",
+            "MAN836K"
+          ],
+          "explanation": "The officer issues claim file reference MAN-836K."
+        },
+        {
+          "number": 10,
+          "type": "FILL_BLANK",
+          "prompt": "Expected Zurich flight departure time carrying the bag: ______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "09:40",
+            "9:40"
+          ],
+          "explanation": "They expect to load it onto the 09:40 morning flight from Zurich."
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "title": "Part 2: Regional Aviation Heritage Hangar Tour & Map (Q11–20)",
+      "context": "You will hear a museum volunteer welcoming visitors and explaining the layout of Brookside Aviation Heritage Centre.",
+      "script_turns": [
+        {
+          "speaker": "Volunteer",
+          "text": "Hello everybody, and welcome to Brookside Aviation Heritage Centre. We're celebrating the 85th anniversary of this airfield this summer, and we've just finished restoring our main steel-framed hangar."
+        },
+        {
+          "speaker": "Volunteer",
+          "text": "Before we start walking, please note one timetable change: our daily piston-engine start-up demonstration was originally listed for 13:30 on the printed leaflets, but actually we've moved it to 14:15 so afternoon coach groups don't miss it."
+        },
+        {
+          "speaker": "Volunteer",
+          "text": "Photography for personal use is very welcome throughout the hangars, though we do ask you not to use tripods along the narrow cockpit walkways for safety reasons."
+        },
+        {
+          "speaker": "Volunteer",
+          "text": "If you're bringing children under twelve, don't miss the complimentary paper-glider workshop running every hour — it's sponsored by local aerospace apprentices."
+        },
+        {
+          "speaker": "Volunteer",
+          "text": "Now let's orient ourselves on the hangar map. Entering through the main glass sliding doors at the bottom, immediately on your left is Zone A: the Early Biplane Hall, showcasing canvas-winged mail planes from the 1920s."
+        },
+        {
+          "speaker": "Volunteer",
+          "text": "Walk straight down the central spine of the hangar and you'll arrive at Zone B, our Jet Propulsion Lab, where cut-away turbofan engines rotate slowly so you can inspect the compressor blades."
+        },
+        {
+          "speaker": "Volunteer",
+          "text": "Over on the far right wall opposite the biplanes is Zone C — the Flight Simulator Bay. Tickets for a fifteen-minute landing slot are £8 at the desk."
+        },
+        {
+          "speaker": "Volunteer",
+          "text": "Up at the far northern end looking directly onto the grass runway sits Zone D, the Restoration Workshop Gallery, where visitors watch engineers riveting aluminium wing panels behind soundproof glass."
+        },
+        {
+          "speaker": "Volunteer",
+          "text": "Finally, tucked in the north-west corner beside the restoration gallery is Zone E, our Archive Cinema, screening rare 1950s test-pilot interviews every thirty minutes."
+        }
+      ],
+      "questions": [
+        {
+          "number": 11,
+          "type": "FILL_BLANK",
+          "prompt": "Anniversary of the Brookside airfield celebrated this summer: ______th (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "85",
+            "85th"
+          ],
+          "explanation": "The volunteer mentions celebrating the 85th anniversary of the airfield."
+        },
+        {
+          "number": 12,
+          "type": "FILL_BLANK",
+          "prompt": "Revised time for the daily piston-engine start-up demonstration: ______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "14:15",
+            "2:15"
+          ],
+          "explanation": "It was listed as 13:30 on printed leaflets but moved to 14:15."
+        },
+        {
+          "number": 13,
+          "type": "FILL_BLANK",
+          "prompt": "Photography accessory prohibited on cockpit walkways: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "tripods",
+            "tripod"
+          ],
+          "explanation": "Visitors are asked not to use tripods along the narrow walkways."
+        },
+        {
+          "number": 14,
+          "type": "MCQ",
+          "prompt": "Who sponsors the hourly children's paper-glider workshop?",
+          "options": [
+            "A. Regional airline pilots",
+            "B. Local aerospace apprentices",
+            "C. National aviation museum grants"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Local aerospace apprentices"
+          ],
+          "explanation": "The volunteer states the complimentary workshop is sponsored by local aerospace apprentices."
+        },
+        {
+          "number": 15,
+          "type": "FILL_BLANK",
+          "prompt": "Cost of a fifteen-minute Flight Simulator slot: £______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "8"
+          ],
+          "explanation": "Simulator tickets cost £8 at the desk."
+        },
+        {
+          "number": 16,
+          "type": "MAP_LABEL",
+          "prompt": "Map Location — Early Biplane Hall (1920s mail planes):",
+          "options": [
+            "A. Zone A",
+            "B. Zone B",
+            "C. Zone C",
+            "D. Zone D",
+            "E. Zone E"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Zone A"
+          ],
+          "explanation": "Zone A is immediately on the left after entering the glass doors."
+        },
+        {
+          "number": 17,
+          "type": "MAP_LABEL",
+          "prompt": "Map Location — Jet Propulsion Lab (cut-away turbofans):",
+          "options": [
+            "A. Zone A",
+            "B. Zone B",
+            "C. Zone C",
+            "D. Zone D",
+            "E. Zone E"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Zone B"
+          ],
+          "explanation": "Zone B sits straight down the central spine of the hangar."
+        },
+        {
+          "number": 18,
+          "type": "MAP_LABEL",
+          "prompt": "Map Location — Flight Simulator Bay:",
+          "options": [
+            "A. Zone A",
+            "B. Zone B",
+            "C. Zone C",
+            "D. Zone D",
+            "E. Zone E"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Zone C"
+          ],
+          "explanation": "Zone C is along the far right wall opposite the biplanes."
+        },
+        {
+          "number": 19,
+          "type": "MAP_LABEL",
+          "prompt": "Map Location — Restoration Workshop Gallery:",
+          "options": [
+            "A. Zone A",
+            "B. Zone B",
+            "C. Zone C",
+            "D. Zone D",
+            "E. Zone E"
+          ],
+          "accepted_answers": [
+            "D",
+            "D. Zone D"
+          ],
+          "explanation": "Zone D is at the far northern end overlooking the grass runway."
+        },
+        {
+          "number": 20,
+          "type": "MAP_LABEL",
+          "prompt": "Map Location — Archive Cinema (1950s interviews):",
+          "options": [
+            "A. Zone A",
+            "B. Zone B",
+            "C. Zone C",
+            "D. Zone D",
+            "E. Zone E"
+          ],
+          "accepted_answers": [
+            "E",
+            "E. Zone E"
+          ],
+          "explanation": "Zone E is tucked in the north-west corner beside the restoration gallery."
+        }
+      ]
+    },
+    {
+      "part": 3,
+      "title": "Part 3: Smartphone Eye-Tracking Study on News Reading (Q21–30)",
+      "context": "You will hear two media psychology students, Mei and Owen, reviewing their smartphone eye-tracking experiment with Professor Grant.",
+      "script_turns": [
+        {
+          "speaker": "Prof. Grant",
+          "text": "Let's look over your eye-tracking dataset, Mei and Owen. You recruited 64 undergraduate readers, didn't you?"
+        },
+        {
+          "speaker": "Mei",
+          "text": "We initially signed up 64 volunteers, Professor, though six recordings failed eye-calibration because of reflective glasses, so our clean sample is 58 participants."
+        },
+        {
+          "speaker": "Owen",
+          "text": "And we tested four mobile news layouts on identical 6-inch screens: infinite social feed, minimalist text reader, card-based digest, and annotated fact-check view."
+        },
+        {
+          "speaker": "Prof. Grant",
+          "text": "Interesting design. How did gaze fixation and comprehension differ across those four layouts?"
+        },
+        {
+          "speaker": "Mei",
+          "text": "On the infinite social feed, readers scanned headlines fastest, yet their recall of qualifying caveats dropped sharply — they scrolled past source citations in under two seconds."
+        },
+        {
+          "speaker": "Owen",
+          "text": "By contrast, the minimalist text reader produced the deepest linear paragraph reading and highest factual comprehension scores, though younger participants rated it visually dull."
+        },
+        {
+          "speaker": "Prof. Grant",
+          "text": "What about the card-based digest? Publishers love swipeable cards."
+        },
+        {
+          "speaker": "Mei",
+          "text": "Surprisingly, cards kept engagement time high, yet readers remembered isolated statistics without connecting cause and effect across separate cards."
+        },
+        {
+          "speaker": "Owen",
+          "text": "Meanwhile, the annotated fact-check view prompted the longest fixation on source hyperlinks — readers actually paused to verify author credentials before sharing."
+        },
+        {
+          "speaker": "Prof. Grant",
+          "text": "That's publishable material. One methodological caution: did every participant see the layouts in the same sequence?"
+        },
+        {
+          "speaker": "Mei",
+          "text": "No, we counterbalanced the order randomly so screen fatigue wouldn't bias the final layout."
+        },
+        {
+          "speaker": "Prof. Grant",
+          "text": "Good thinking. Before submitting your poster next Friday, cut the technical specs of the infrared camera and add a clearer breakdown of participants' prior news habits instead."
+        }
+      ],
+      "questions": [
+        {
+          "number": 21,
+          "type": "FILL_BLANK",
+          "prompt": "Final valid sample size after removing failed eye-calibrations: ______ participants (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "58"
+          ],
+          "explanation": "Mei corrects 64 to 58 after excluding six recordings with reflective glasses."
+        },
+        {
+          "number": 22,
+          "type": "FILL_BLANK",
+          "prompt": "Reason six participants' eye-tracking data failed calibration: reflective ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "glasses"
+          ],
+          "explanation": "Six recordings failed calibration because of reflective glasses."
+        },
+        {
+          "number": 23,
+          "type": "MATCHING",
+          "prompt": "Match layout finding — Infinite social feed:",
+          "options": [
+            "A. Deepest linear comprehension but rated visually dull",
+            "B. Fastest headline scan with weak recall of caveats",
+            "C. High engagement but fragmented cause-and-effect memory",
+            "D. Longest fixation on source hyperlinks and credentials"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Fastest headline scan with weak recall of caveats"
+          ],
+          "explanation": "Mei reports social-feed readers scanned fastest yet missed qualifying caveats and citations."
+        },
+        {
+          "number": 24,
+          "type": "MATCHING",
+          "prompt": "Match layout finding — Minimalist text reader:",
+          "options": [
+            "A. Deepest linear comprehension but rated visually dull",
+            "B. Fastest headline scan with weak recall of caveats",
+            "C. High engagement but fragmented cause-and-effect memory",
+            "D. Longest fixation on source hyperlinks and credentials"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Deepest linear comprehension but rated visually dull"
+          ],
+          "explanation": "Owen states the minimalist reader yielded the highest factual comprehension despite being rated dull."
+        },
+        {
+          "number": 25,
+          "type": "MATCHING",
+          "prompt": "Match layout finding — Card-based digest:",
+          "options": [
+            "A. Deepest linear comprehension but rated visually dull",
+            "B. Fastest headline scan with weak recall of caveats",
+            "C. High engagement but fragmented cause-and-effect memory",
+            "D. Longest fixation on source hyperlinks and credentials"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. High engagement but fragmented cause-and-effect memory"
+          ],
+          "explanation": "Mei notes cards kept engagement high but readers failed to connect cause and effect across cards."
+        },
+        {
+          "number": 26,
+          "type": "MATCHING",
+          "prompt": "Match layout finding — Annotated fact-check view:",
+          "options": [
+            "A. Deepest linear comprehension but rated visually dull",
+            "B. Fastest headline scan with weak recall of caveats",
+            "C. High engagement but fragmented cause-and-effect memory",
+            "D. Longest fixation on source hyperlinks and credentials"
+          ],
+          "accepted_answers": [
+            "D",
+            "D. Longest fixation on source hyperlinks and credentials"
+          ],
+          "explanation": "Owen notes readers paused longest on hyperlinks and author credentials."
+        },
+        {
+          "number": 27,
+          "type": "FILL_BLANK",
+          "prompt": "Standardised smartphone display size used in the trial: ______ inches (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "6",
+            "six"
+          ],
+          "explanation": "Owen notes all four layouts were tested on identical 6-inch screens."
+        },
+        {
+          "number": 28,
+          "type": "MCQ",
+          "prompt": "Why did the students counterbalance the sequence of news layouts?",
+          "options": [
+            "A. To prevent screen fatigue from distorting later scores",
+            "B. To save battery power on the infrared tracker",
+            "C. To match university ethics anonymity rules"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. To prevent screen fatigue from distorting later scores"
+          ],
+          "explanation": "Mei explains random order prevented screen fatigue from biasing the final layout."
+        },
+        {
+          "number": 29,
+          "type": "FILL_BLANK",
+          "prompt": "Type of eye-tracking camera whose technical specs Prof. Grant advises cutting: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "infrared"
+          ],
+          "explanation": "Prof. Grant recommends cutting the technical specs of the infrared camera."
+        },
+        {
+          "number": 30,
+          "type": "MCQ",
+          "prompt": "What additional data should be added before Friday's poster deadline?",
+          "options": [
+            "A. A breakdown of participants' prior news habits",
+            "B. Eye-blink rates under bright outdoor sunlight",
+            "C. Interviews with newspaper editors"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. A breakdown of participants' prior news habits"
+          ],
+          "explanation": "Prof. Grant asks them to add a clearer breakdown of participants' prior news habits."
+        }
+      ]
+    },
+    {
+      "part": 4,
+      "title": "Part 4: Urban Wildflower Pollinator Corridors & Bee Diversity (Q31–40)",
+      "context": "You will hear an urban ecology lecture examining how wildflower corridors affect solitary bee diversity in European cities.",
+      "script_turns": [
+        {
+          "speaker": "Lecturer",
+          "text": "Welcome back to Urban Ecology. Today we're evaluating a conservation strategy rapidly gaining traction across European municipalities: wildflower pollinator corridors. Firstly, why focus on cities at all when rural farmland covers vastly more area? Surprisingly, multi-city surveys in Britain and Germany have found higher solitary bee species richness in suburban gardens and railway embankments than in intensively sprayed arable fields."
+        },
+        {
+          "speaker": "Lecturer",
+          "text": "However, isolated urban parks act like ecological islands. Small solitary bees typically forage within a tight radius of only 300 metres from their nests, meaning wide expanses of tarmac and manicured turf block genetic exchange between populations."
+        },
+        {
+          "speaker": "Lecturer",
+          "text": "Turning now to corridor design: ecologists convert road verges, utility easements, and flat tram tracks into continuous strips of native perennials. Crucially, planting nectar-rich blooms is only half the equation; roughly seventy percent of wild bee species nest underground, requiring patches of exposed sandy soil rather than thick bark mulch."
+        },
+        {
+          "speaker": "Lecturer",
+          "text": "Furthermore, mowing schedules determine whether a corridor flourishes or fails. Traditional council crews mow road verges every fortnight, slicing off flower heads before seeds ripen. Switching to just two late-season cuts per year reduces municipal fuel costs by nearly 40 percent while tripling floral abundance."
+        },
+        {
+          "speaker": "Lecturer",
+          "text": "Nevertheless, ecological restoration often collides with public aesthetics. When residents see tall unmown grass without explanation, complaints about untidiness spike. Consequently, successful cities such as Utrecht and Bristol mow neat one-metre borders along footpaths and install small signage — a technique landscape architects call cues to care."
+        },
+        {
+          "speaker": "Lecturer",
+          "text": "Finally, let's address a controversial debate: installing rooftop honeybee hives. While honeybees produce marketable honey, high urban hive densities can outcompete rarer wild bumblebees for scarce summer pollen. In conclusion, planting continuous native flower corridors supports the entire insect food web far more equitably than adding commercial hives."
+        }
+      ],
+      "questions": [
+        {
+          "number": 31,
+          "type": "FILL_BLANK",
+          "prompt": "Urban features hosting higher solitary bee richness than intensive farmland include gardens and railway ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "embankments"
+          ],
+          "explanation": "The lecturer cites suburban gardens and railway embankments."
+        },
+        {
+          "number": 32,
+          "type": "FILL_BLANK",
+          "prompt": "Typical foraging radius of small solitary bees from their nest: ______ metres (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "300"
+          ],
+          "explanation": "Small solitary bees usually forage within a tight radius of 300 metres."
+        },
+        {
+          "number": 33,
+          "type": "FILL_BLANK",
+          "prompt": "Approximate percentage of wild bee species that nest underground: ______ percent (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "70",
+            "seventy"
+          ],
+          "explanation": "Roughly seventy percent of wild bee species nest underground."
+        },
+        {
+          "number": 34,
+          "type": "FILL_BLANK",
+          "prompt": "Exposed surface needed by ground-nesting bees instead of thick bark mulch: ______ soil (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "sandy"
+          ],
+          "explanation": "Ground-nesting bees require patches of exposed sandy soil."
+        },
+        {
+          "number": 35,
+          "type": "FILL_BLANK",
+          "prompt": "Recommended number of late-season verge cuts per year: ______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "2",
+            "two"
+          ],
+          "explanation": "Switching to two late-season cuts per year triples floral abundance."
+        },
+        {
+          "number": 36,
+          "type": "FILL_BLANK",
+          "prompt": "Estimated municipal fuel savings from reduced mowing: nearly ______ percent (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "40"
+          ],
+          "explanation": "Reduced mowing cuts municipal fuel costs by nearly 40 percent."
+        },
+        {
+          "number": 37,
+          "type": "MCQ",
+          "prompt": "Why do cities like Utrecht and Bristol mow neat one-metre borders along wildflower strips?",
+          "options": [
+            "A. To signal intentional management and prevent public complaints",
+            "B. To stop wild bees from nesting under concrete pavements",
+            "C. To improve rainwater drainage into street gutters"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. To signal intentional management and prevent public complaints"
+          ],
+          "explanation": "Neat borders and signage act as 'cues to care' so residents do not mistake meadows for neglect."
+        },
+        {
+          "number": 38,
+          "type": "FILL_BLANK",
+          "prompt": "Dutch city cited alongside Bristol for using neat borders and signage: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "Utrecht"
+          ],
+          "explanation": "The lecturer cites Utrecht and Bristol as successful examples."
+        },
+        {
+          "number": 39,
+          "type": "FILL_BLANK",
+          "prompt": "Scarce summer resource that dense urban honeybee hives can deplete from wild bumblebees: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "pollen"
+          ],
+          "explanation": "High honeybee hive densities can outcompete wild bumblebees for scarce summer pollen."
+        },
+        {
+          "number": 40,
+          "type": "MCQ",
+          "prompt": "What is the lecturer's overall conclusion regarding urban bee conservation?",
+          "options": [
+            "A. Rooftop honeybee hives are the quickest fix for biodiversity loss",
+            "B. Continuous native flower corridors benefit the broader insect web more fairly",
+            "C. Pollinator corridors only succeed outside city boundaries"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Continuous native flower corridors benefit the broader insect web more fairly"
+          ],
+          "explanation": "In conclusion, planting continuous native flower corridors supports the entire insect food web more equitably than commercial hives."
+        }
+      ]
+    }
+  ]
+}

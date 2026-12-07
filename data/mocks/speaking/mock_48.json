@@ -1,0 +1,34 @@
+{
+  "mock_number": 48,
+  "slug": "science-literacy-public-policy",
+  "title": "Scientific Literacy & Evidence-Based Policy",
+  "category": "Science & Society",
+  "difficulty": "Band 7.5 - 9.0",
+  "part1_questions_json": [
+    "When you read a bold health or tech headline, do you usually look for the original study?",
+    "Do you enjoy reading popular science magazines or listening to interviews with researchers?",
+    "Which area of science—biology, physics, or environmental science—intrigues you most?",
+    "Did any school teacher spark your curiosity about asking evidence-based questions?"
+  ],
+  "part2_cue_card_json": {
+    "prompt": "Describe a scientific concept, experiment, or research finding that genuinely surprised you.",
+    "bullets": [
+      "What the finding or concept was",
+      "Where you encountered it and how it was explained",
+      "Why it contradicted what you previously assumed",
+      "Explain how learning about it changed the way you evaluate claims"
+    ],
+    "rounding_off_questions": [
+      "Have you shared that surprising fact with friends or family?",
+      "Do you think the media explained that research accurately?"
+    ],
+    "prep_seconds": 60,
+    "speak_seconds": 120
+  },
+  "part3_questions_json": [
+    "Why do political leaders sometimes ignore clear scientific consensus when drafting economic or environmental laws?",
+    "How does the open-access publishing movement accelerate global scientific collaboration?",
+    "What dangers arise when sensationalized headlines exaggerate early-stage laboratory findings?",
+    "Should statistical reasoning and data literacy be taught as core life skills to every secondary student?"
+  ]
+}

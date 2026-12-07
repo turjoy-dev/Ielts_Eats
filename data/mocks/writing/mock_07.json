@@ -1,0 +1,72 @@
+{
+  "mock_number": 7,
+  "slug": "writing-academic-mock-07",
+  "title": "Academic Writing Mock 07: Library Digital Loans & School Smartphones",
+  "exam_track": "Academic",
+  "duration_minutes": 60,
+  "task1": {
+    "slug": "t1-library-digital-borrowing",
+    "task_type": "TASK_1",
+    "exam_track": "Academic",
+    "category": "Line Graph",
+    "title": "Public Library Loans: Print Books vs. E-Books & Audiobooks (2016–2024)",
+    "prompt_text": "The line graph tracks annual borrowing volumes (in thousands of loans) across three reading formats at a municipal library network between 2016 and 2024. Summarize the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.",
+    "chart_data_json": {
+      "type": "line_graph",
+      "caption": "Municipal Library Annual Loans by Format (Thousands), 2016–2024",
+      "unit": "k loans",
+      "x_labels": [
+        "2016",
+        "2018",
+        "2020",
+        "2022",
+        "2024"
+      ],
+      "series": [
+        {
+          "name": "Print Books",
+          "values": [
+            820,
+            760,
+            510,
+            610,
+            590
+          ]
+        },
+        {
+          "name": "E-Books",
+          "values": [
+            140,
+            210,
+            460,
+            490,
+            540
+          ]
+        },
+        {
+          "name": "Audiobooks",
+          "values": [
+            65,
+            110,
+            230,
+            310,
+            415
+          ]
+        }
+      ]
+    },
+    "min_words": 150,
+    "recommended_minutes": 20
+  },
+  "task2": {
+    "slug": "t2-smartphones-schools",
+    "task_type": "TASK_2",
+    "exam_track": "Academic",
+    "category": "Discussion (Both Views)",
+    "title": "Banning Smartphones in Secondary Schools",
+    "prompt_text": "Some educators argue that smartphones should be strictly prohibited on school premises to improve focus and mental health, whereas others contend students must learn to manage digital devices responsibly. Discuss both views and give your own opinion.\n\nWrite at least 250 words.",
+    "chart_data_json": null,
+    "min_words": 250,
+    "recommended_minutes": 40
+  }
+}

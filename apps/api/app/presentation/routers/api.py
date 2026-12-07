@@ -8,13 +8,25 @@ import re
 from uuid import uuid4
 
 from fastapi import APIRouter, Depends, File, Form, HTTPException, Query, UploadFile
-from fastapi.responses import FileResponse, JSONResponse
+from fastapi.responses import FileResponse, JSONResponse, Response
 from sqlalchemy import desc
 from sqlalchemy.orm import Session, joinedload, load_only, selectinload
 
 from app.application.analytics_service import AnalyticsService
 from app.application.audio_service import NeuralAudioService, get_audio_service
+from app.application.backup_service import (
+    BackupService,
+    BackupValidationError,
+    MAX_BACKUP_UPLOAD_BYTES,
+    get_backup_service,
+)
 from app.application.content_factory import ContentFactoryService, ValidationFailedError
+from app.application.job_runner_service import (
+    DatasetScalerJobRunner,
+    JobAlreadyRunningError,
+    JobValidationError,
+    get_job_runner,
+)
 from app.application.mistake_bank_service import MistakeBankService
 from app.application.mock_service import MockTestService
 from app.application.planner_service import PlannerService
@@ -68,6 +80,7 @@ from app.presentation.schemas import (
     OpenSourceBuildRequest,
     PlannerProfileUpdateRequest,
     ProfileUpdateRequest,
+    ScalerStartRequest,
     SpeakingSessionStartRequest,
     SpeakingTurnEvaluateRequest,
     WritingEvaluateRequest,
@@ -132,6 +145,10 @@ def get_qb_store() -> QuestionBankStore:
 
 def get_audio_svc() -> NeuralAudioService:
     return get_audio_service()
+
+
+def get_backup_svc() -> BackupService:
+    return get_backup_service()
 
 
 def get_factory_service(
@@ -314,6 +331,8 @@ def _serialize_writing_prompt(p: WritingPrompt) -> dict:
         "slug": p.slug,
         "task_type": p.task_type,
         "exam_track": p.exam_track,
+        "pool_type": getattr(p, "pool_type", "full_mock") or "full_mock",
+        "difficulty_tier": getattr(p, "difficulty_tier", "standard") or "standard",
         "category": p.category,
         "title": p.title,
         "prompt_text": p.prompt_text,
@@ -358,15 +377,24 @@ def _serialize_writing_eval(res: dict) -> dict:
 
 
 @router.get("/writing/prompts")
-def list_writing_prompts(db: Session = Depends(get_db)):
-    rows = db.query(WritingPrompt).order_by(WritingPrompt.task_type.desc(), WritingPrompt.id.asc()).all()
+def list_writing_prompts(
+    pool: str | None = Query(default=None, pattern="^(full_mock|practice_bank|all)$"),
+    db: Session = Depends(get_db),
+):
+    q = db.query(WritingPrompt)
+    if pool in ("full_mock", "practice_bank"):
+        q = q.filter(WritingPrompt.pool_type == pool)
+    rows = q.order_by(WritingPrompt.task_type.desc(), WritingPrompt.id.asc()).all()
     return [_serialize_writing_prompt(p) for p in rows]
 
 
 @router.get("/writing/mocks")
-def list_writing_mocks(db: Session = Depends(get_db)):
-    """Return paired 2026 CD-IELTS Academic Writing mocks (Task 1 + Task 2) resolved against SQLite."""
-    mocks = load_writing_mocks()
+def list_writing_mocks(
+    pool: str = Query(default="full_mock", pattern="^(full_mock|practice_bank|all)$"),
+    db: Session = Depends(get_db),
+):
+    """Return paired 2026 CD-IELTS Academic Writing sets (Task 1 + Task 2) for the requested pool."""
+    mocks = load_writing_mocks(pool=pool)
     all_prompts = db.query(WritingPrompt).all()
     prompt_by_slug = {p.slug: p for p in all_prompts}
 
@@ -411,6 +439,8 @@ def list_writing_mocks(db: Session = Depends(get_db)):
                 "title": mock["title"],
                 "exam_track": "Academic",
                 "duration_minutes": 60,
+                "pool_type": str(mock.get("pool_type", "full_mock")),
+                "difficulty_tier": str(mock.get("difficulty_tier", "standard")),
                 "visual_type": visual_type,
                 "task2_category": t2_row.category,
                 "completed": completed,
@@ -522,8 +552,24 @@ def list_writing_submissions(db: Session = Depends(get_db)):
 
 
 @router.get("/speaking/topics")
-def list_speaking_topics(db: Session = Depends(get_db)):
-    rows = db.query(SpeakingTopic).order_by(SpeakingTopic.id.asc()).all()
+def list_speaking_topics(
+    pool: str | None = Query(default=None),
+    db: Session = Depends(get_db),
+):
+    normalized_pool = (pool or "").strip().lower()
+    if normalized_pool and normalized_pool not in ("all", "full_mock", "practice_bank"):
+        raise HTTPException(
+            status_code=400,
+            detail="Invalid pool parameter. Expected 'full_mock', 'practice_bank', or 'all'.",
+        )
+
+    q = db.query(SpeakingTopic)
+    if normalized_pool in ("full_mock", "practice_bank"):
+        q = q.filter(SpeakingTopic.pool_type == normalized_pool)
+    rows = q.order_by(SpeakingTopic.id.asc()).all()
+    if not normalized_pool or normalized_pool == "all":
+        rows.sort(key=lambda r: (0 if (getattr(r, "pool_type", "full_mock") or "full_mock") == "full_mock" else 1, r.id))
+
     best_by_topic: dict[int, float] = {}
     count_by_topic: dict[int, int] = {}
     for sess in db.query(SpeakingSession).all():
@@ -543,6 +589,8 @@ def list_speaking_topics(db: Session = Depends(get_db)):
             "title": t.title,
             "category": t.category,
             "difficulty": t.difficulty,
+            "pool_type": getattr(t, "pool_type", "full_mock") or "full_mock",
+            "difficulty_tier": getattr(t, "difficulty_tier", "standard") or "standard",
             "part1_questions": t.part1_questions_json,
             "part2_cue_card": t.part2_cue_card_json,
             "part3_questions": t.part3_questions_json,
@@ -757,8 +805,24 @@ def list_speaking_sessions(db: Session = Depends(get_db)):
 
 
 @router.get("/reading/tests")
-def list_reading_tests(db: Session = Depends(get_db)):
-    rows = db.query(ReadingTest).order_by(ReadingTest.id.asc()).all()
+def list_reading_tests(
+    pool: str | None = Query(default=None),
+    db: Session = Depends(get_db),
+):
+    normalized_pool = (pool or "").strip().lower()
+    if normalized_pool and normalized_pool not in ("all", "full_mock", "practice_bank"):
+        raise HTTPException(
+            status_code=400,
+            detail="Invalid pool parameter. Expected 'full_mock', 'practice_bank', or 'all'.",
+        )
+
+    q = db.query(ReadingTest)
+    if normalized_pool in ("full_mock", "practice_bank"):
+        q = q.filter(ReadingTest.pool_type == normalized_pool)
+    rows = q.order_by(ReadingTest.id.asc()).all()
+    if not normalized_pool or normalized_pool == "all":
+        rows.sort(key=lambda r: (0 if (r.pool_type or "full_mock") == "full_mock" else 1, r.id))
+
     attempts = db.query(ReadingAttempt.test_id, ReadingAttempt.band_score).all()
     best_by_test: dict[int, float] = {}
     count_by_test: dict[int, int] = {}
@@ -768,8 +832,11 @@ def list_reading_tests(db: Session = Depends(get_db)):
             best_by_test[tid] = float(band)
 
     out = []
-    for idx, t in enumerate(rows, start=1):
-        m_num = idx
+    pool_counters: dict[str, int] = {}
+    for t in rows:
+        p_type = (t.pool_type or "full_mock").strip()
+        pool_counters[p_type] = pool_counters.get(p_type, 0) + 1
+        m_num = pool_counters[p_type]
         slug_parts = (t.slug or "").rsplit("-", 1)
         if len(slug_parts) == 2 and slug_parts[1].isdigit():
             m_num = int(slug_parts[1])
@@ -786,6 +853,8 @@ def list_reading_tests(db: Session = Depends(get_db)):
                 "title": t.title,
                 "exam_track": t.exam_track,
                 "duration_minutes": t.duration_minutes,
+                "pool_type": p_type,
+                "difficulty_tier": (t.difficulty_tier or "standard").strip(),
                 "passage_count": len(t.passages_json),
                 "question_count": sum(len(p.get("questions", [])) for p in t.passages_json),
                 "word_count": word_count,
@@ -827,6 +896,8 @@ def get_reading_test(test_id: int, db: Session = Depends(get_db)):
         "title": t.title,
         "exam_track": t.exam_track,
         "duration_minutes": t.duration_minutes,
+        "pool_type": (t.pool_type or "full_mock").strip(),
+        "difficulty_tier": (t.difficulty_tier or "standard").strip(),
         "passages": sanitized_passages,
     }
 
@@ -863,8 +934,25 @@ def submit_reading_test(
 
 
 @router.get("/listening/tests")
-def list_listening_tests(db: Session = Depends(get_db)):
-    rows = db.query(ListeningTest).order_by(ListeningTest.id.asc()).all()
+def list_listening_tests(
+    pool: str | None = Query(default=None),
+    db: Session = Depends(get_db),
+):
+    normalized_pool = (pool or "").strip().lower()
+    if normalized_pool and normalized_pool not in ("all", "full_mock", "practice_bank"):
+        raise HTTPException(
+            status_code=400,
+            detail="Invalid pool parameter. Expected 'full_mock', 'practice_bank', or 'all'.",
+        )
+
+    q = db.query(ListeningTest)
+    if normalized_pool in ("full_mock", "practice_bank"):
+        q = q.filter(ListeningTest.pool_type == normalized_pool)
+    rows = q.order_by(ListeningTest.id.asc()).all()
+    if not normalized_pool or normalized_pool == "all":
+        # Keep Pool A (full_mock) first for deterministic default selection, then Pool B (practice_bank)
+        rows.sort(key=lambda r: (0 if (r.pool_type or "full_mock") == "full_mock" else 1, r.id))
+
     attempts = db.query(ListeningAttempt.test_id, ListeningAttempt.band_score).all()
     best_by_test: dict[int, float] = {}
     count_by_test: dict[int, int] = {}
@@ -874,8 +962,11 @@ def list_listening_tests(db: Session = Depends(get_db)):
             best_by_test[tid] = float(band)
 
     out = []
-    for idx, t in enumerate(rows, start=1):
-        m_num = idx
+    pool_counters: dict[str, int] = {}
+    for t in rows:
+        p_type = (t.pool_type or "full_mock").strip()
+        pool_counters[p_type] = pool_counters.get(p_type, 0) + 1
+        m_num = pool_counters[p_type]
         slug_parts = (t.slug or "").rsplit("-", 1)
         if len(slug_parts) == 2 and slug_parts[1].isdigit():
             m_num = int(slug_parts[1])
@@ -886,6 +977,8 @@ def list_listening_tests(db: Session = Depends(get_db)):
                 "slug": t.slug,
                 "title": t.title,
                 "duration_minutes": t.duration_minutes,
+                "pool_type": p_type,
+                "difficulty_tier": (t.difficulty_tier or "standard").strip(),
                 "section_count": len(t.sections_json),
                 "question_count": sum(len(s.get("questions", [])) for s in t.sections_json),
                 "best_band": best_by_test.get(t.id),
@@ -925,6 +1018,8 @@ def get_listening_test(test_id: int, db: Session = Depends(get_db)):
         "slug": t.slug,
         "title": t.title,
         "duration_minutes": t.duration_minutes,
+        "pool_type": (t.pool_type or "full_mock").strip(),
+        "difficulty_tier": (t.difficulty_tier or "standard").strip(),
         "sections": sanitized_sections,
     }
 
@@ -1091,6 +1186,40 @@ async def import_factory_local_file(
         raise HTTPException(status_code=422, detail={"message": str(exc), "validation": exc.report.to_dict()}) from exc
     except ValueError as exc:
         raise HTTPException(status_code=400, detail=str(exc)) from exc
+
+
+@router.get("/factory/scaler/status")
+def get_factory_scaler_status(
+    runner: DatasetScalerJobRunner = Depends(get_job_runner),
+):
+    """Return real-time dataset inventory counts, active AI info, job state, and latest logs."""
+    return runner.get_status()
+
+
+@router.post("/factory/scaler/start")
+def start_factory_scaler_job(
+    payload: ScalerStartRequest,
+    runner: DatasetScalerJobRunner = Depends(get_job_runner),
+):
+    """Launch a single strictly allowlisted background dataset generator job."""
+    try:
+        return runner.start_job(
+            job_type=payload.job_type,
+            count=payload.count,
+            provider_override=payload.provider_override,
+        )
+    except JobAlreadyRunningError as exc:
+        raise HTTPException(status_code=409, detail=str(exc)) from exc
+    except JobValidationError as exc:
+        raise HTTPException(status_code=400, detail=str(exc)) from exc
+
+
+@router.post("/factory/scaler/stop")
+def stop_factory_scaler_job(
+    runner: DatasetScalerJobRunner = Depends(get_job_runner),
+):
+    """Gracefully stop the active dataset generator job while preserving atomic checkpoints."""
+    return runner.stop_job()
 
 
 @router.post("/factory/generate")
@@ -1617,4 +1746,59 @@ def resolve_mistake(
         )
     except ValueError as exc:
         raise HTTPException(status_code=404, detail=str(exc)) from exc
+
+
+# ---------------- SQLITE ONLINE BACKUP & SAFE RESTORE ----------------
+
+
+@router.get("/backup/status")
+def get_backup_status(
+    backup_svc: BackupService = Depends(get_backup_svc),
+):
+    return backup_svc.get_backup_status()
+
+
+@router.get("/backup/download")
+def download_backup_zip(
+    backup_svc: BackupService = Depends(get_backup_svc),
+):
+    zip_bytes, filename, _manifest = backup_svc.create_backup_zip()
+    return Response(
+        content=zip_bytes,
+        media_type="application/zip",
+        headers={
+            "Content-Disposition": f'attachment; filename="{filename}"',
+            "Cache-Control": "no-store",
+        },
+    )
+
+
+@router.post("/backup/restore")
+async def restore_backup_zip(
+    file: UploadFile = File(...),
+    preview_only_query: bool | None = Query(default=None, alias="preview_only"),
+    preview_only_form: bool | None = Form(default=None, alias="preview_only"),
+    backup_svc: BackupService = Depends(get_backup_svc),
+):
+    safe_name = sanitize_upload_filename(file.filename, default="backup.zip")
+    if Path(safe_name).suffix.lower() != ".zip":
+        raise HTTPException(status_code=400, detail="Unsupported backup file extension. Upload a .zip archive.")
+
+    raw_bytes = await file.read(MAX_BACKUP_UPLOAD_BYTES + 1)
+    if len(raw_bytes) > MAX_BACKUP_UPLOAD_BYTES:
+        raise HTTPException(
+            status_code=413,
+            detail=f"Backup archive exceeds maximum allowed size of {MAX_BACKUP_UPLOAD_BYTES // (1024 * 1024)} MB.",
+        )
+
+    effective_preview = (
+        preview_only_query
+        if preview_only_query is not None
+        else (preview_only_form if preview_only_form is not None else True)
+    )
+    try:
+        return backup_svc.validate_and_restore_zip(raw_bytes, preview_only=effective_preview)
+    except BackupValidationError as exc:
+        raise HTTPException(status_code=400, detail=str(exc)) from exc
+
 

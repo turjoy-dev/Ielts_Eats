@@ -6,6 +6,7 @@ import {
   ArrowRight,
   CheckCircle2,
   Clock,
+  Flame,
   History,
   Info,
   Loader2,
@@ -147,7 +148,9 @@ function countWords(text: string): number {
 }
 
 export default function SpeakingStudioPage() {
-  const [topics, setTopics] = useState<SpeakingTopic[]>([]);
+  const [fullTopics, setFullTopics] = useState<SpeakingTopic[]>([]);
+  const [practiceTopics, setPracticeTopics] = useState<SpeakingTopic[]>([]);
+  const [pool, setPool] = useState<"full_mock" | "practice_bank">("full_mock");
   const [selectedTopic, setSelectedTopic] = useState<SpeakingTopic | null>(null);
   const [sessionId, setSessionId] = useState<number | null>(null);
   const [mode, setMode] = useState<"practice" | "full">("practice");
@@ -231,8 +234,12 @@ export default function SpeakingStudioPage() {
       setQIndex(0);
       if (rep.topic_id) {
         setLoadedReportTopicId(rep.topic_id);
-        const matchedTopic = topics.find((t) => t.id === rep.topic_id);
-        if (matchedTopic) setSelectedTopic(matchedTopic);
+        const allTopics = [...fullTopics, ...practiceTopics];
+        const matchedTopic = allTopics.find((t) => t.id === rep.topic_id);
+        if (matchedTopic) {
+          setPool(matchedTopic.pool_type === "practice_bank" ? "practice_bank" : "full_mock");
+          setSelectedTopic(matchedTopic);
+        }
       }
       const fakeTurn: SpeakingTurnResult = {
         id: rep.id,
@@ -283,6 +290,7 @@ export default function SpeakingStudioPage() {
     let requestedMockNumber: number | null = null;
     let requestedReportId: number | null = null;
     let initialFull = false;
+    let requestedPool: "full_mock" | "practice_bank" | null = null;
     if (typeof window !== "undefined") {
       const w = window as unknown as {
         SpeechRecognition?: new () => SpeechRecognitionInstance;
@@ -293,6 +301,9 @@ export default function SpeakingStudioPage() {
       if (params.get("mode") === "full") {
         initialFull = true;
         setMode("full");
+      } else if (params.get("mode") === "practice" || params.get("pool") === "practice_bank") {
+        requestedPool = "practice_bank";
+        setPool("practice_bank");
       }
       const tid = Number(params.get("topicId"));
       if (Number.isInteger(tid) && tid > 0) requestedTopicId = tid;
@@ -305,15 +316,31 @@ export default function SpeakingStudioPage() {
     if (requestedReportId) {
       loadPastReport(requestedReportId);
     }
-    api
-      .getSpeakingTopics()
-      .then((list) => {
-        setTopics(list);
-        if (list.length > 0) {
+    Promise.all([
+      api.getSpeakingTopics("full_mock"),
+      api.getSpeakingTopics("practice_bank"),
+    ])
+      .then(([fullList, pracList]) => {
+        setFullTopics(fullList);
+        setPracticeTopics(pracList);
+        const combined = [...fullList, ...pracList];
+        const byId = requestedTopicId ? combined.find((t) => t.id === requestedTopicId) : null;
+        if (byId) {
+          setPool(byId.pool_type === "practice_bank" ? "practice_bank" : "full_mock");
+          setSelectedTopic((prev) => prev || byId);
+          if (initialFull && !requestedReportId) {
+            api
+              .startSpeakingSession(byId.id)
+              .then((s) => setSessionId(s.id))
+              .catch(() => null);
+          }
+          return;
+        }
+        const activeList = requestedPool === "practice_bank" && pracList.length > 0 ? pracList : fullList;
+        if (activeList.length > 0) {
           const target =
-            (requestedTopicId && list.find((t) => t.id === requestedTopicId)) ||
-            (requestedMockNumber && list.find((t) => t.mock_number === requestedMockNumber)) ||
-            list[0];
+            (requestedMockNumber && activeList.find((t) => t.mock_number === requestedMockNumber)) ||
+            activeList[0];
           setSelectedTopic((prev) => prev || target);
           if (initialFull && !requestedReportId) {
             api
@@ -331,12 +358,19 @@ export default function SpeakingStudioPage() {
     };
   }, []);
 
+  const topics = pool === "practice_bank" ? practiceTopics : fullTopics;
+
   // Sync selected topic when a deep-linked past report's topic_id resolves before or after topics load
   useEffect(() => {
-    if (!loadedReportTopicId || topics.length === 0) return;
-    const matched = topics.find((t) => t.id === loadedReportTopicId);
-    if (matched) setSelectedTopic(matched);
-  }, [loadedReportTopicId, topics]);
+    if (!loadedReportTopicId) return;
+    const allTopics = [...fullTopics, ...practiceTopics];
+    if (allTopics.length === 0) return;
+    const matched = allTopics.find((t) => t.id === loadedReportTopicId);
+    if (matched) {
+      setPool(matched.pool_type === "practice_bank" ? "practice_bank" : "full_mock");
+      setSelectedTopic(matched);
+    }
+  }, [loadedReportTopicId, fullTopics, practiceTopics]);
 
   // Part 2 60-second prep timer -> single stable interval (zero per-tick teardown/drift)
   const prepActive = prepSeconds > 0;
@@ -634,7 +668,8 @@ export default function SpeakingStudioPage() {
       if (activePart === 2 && qIndex === 0) {
         setPart2TalkFinished(true);
       }
-      api.getSpeakingTopics().then(setTopics).catch(() => null);
+      api.getSpeakingTopics("full_mock").then(setFullTopics).catch(() => null);
+      api.getSpeakingTopics("practice_bank").then(setPracticeTopics).catch(() => null);
       api.getReportsHistory("speaking", 25).then(setPastReports).catch(() => null);
       setTranscript("");
       setInterimText("");
@@ -691,7 +726,7 @@ export default function SpeakingStudioPage() {
         <div>
           <h1 className="text-2xl font-bold text-slate-900">2026 AI Speaking Studio</h1>
           <p className="text-sm text-slate-600">
-            {topics.length} complete 3-part IELTS Speaking Mock Sets (Part 1 Interview, Part 2 Cue Card + Rounding-Off Qs, Part 3 Discussion) with equal-weight 4-criterion Band 0–9 grading.
+            {fullTopics.length} Full Mock Sets + {practiceTopics.length} Hard Practice Bank Sets (0 duplicate questions, Band 8.5–9.0 stress-test calibration) with equal-weight 4-criterion grading.
           </p>
         </div>
 
@@ -769,28 +804,78 @@ export default function SpeakingStudioPage() {
         </div>
       </div>
 
-      {/* Searchable 50-Mock Speaking Selector */}
+      {/* Searchable Dual-Pool Speaking Selector (Full Mock Pool 01-50 vs Hard Practice Bank 01-50) */}
       <section className="rounded-2xl bg-white border border-slate-200 p-4 space-y-3 shadow-xs">
+        <div className="flex flex-wrap items-center justify-between gap-2 border-b border-slate-100 pb-3">
+          <div className="inline-flex rounded-xl border border-slate-200 bg-slate-100 p-1 text-xs font-semibold gap-0.5">
+            <button
+              type="button"
+              onClick={() => {
+                setPool("full_mock");
+                setTopicRange("ALL");
+                if (fullTopics.length > 0 && (!selectedTopic || selectedTopic.pool_type === "practice_bank")) {
+                  void startSessionForTopic(fullTopics[0]);
+                }
+              }}
+              className={`px-3 py-1.5 rounded-lg cursor-pointer ${
+                pool === "full_mock" ? "bg-white text-indigo-700 shadow-xs" : "text-slate-600 hover:text-slate-900"
+              }`}
+            >
+              Full Mock Pool ({fullTopics.length}/50)
+            </button>
+            <button
+              type="button"
+              onClick={() => {
+                setPool("practice_bank");
+                setTopicRange("ALL");
+                if (practiceTopics.length > 0 && (!selectedTopic || selectedTopic.pool_type !== "practice_bank")) {
+                  void startSessionForTopic(practiceTopics[0]);
+                }
+              }}
+              className={`inline-flex items-center gap-1 px-3 py-1.5 rounded-lg cursor-pointer ${
+                pool === "practice_bank" ? "bg-white text-rose-700 shadow-xs" : "text-slate-600 hover:text-slate-900"
+              }`}
+            >
+              <Flame className="h-3.5 w-3.5 text-rose-600" />
+              Hard Practice Bank ({practiceTopics.length}/50)
+            </button>
+          </div>
+          {pool === "practice_bank" && (
+            <span className="inline-flex items-center gap-1 rounded-full border border-rose-200 bg-rose-50 px-2.5 py-0.5 text-[11px] font-bold text-rose-700">
+              <Flame className="h-3 w-3" /> Band 8.5–9.0 Stress-Test • 0 Shared Questions with Full Mocks
+            </span>
+          )}
+        </div>
+
         <div className="flex flex-col md:flex-row md:items-center justify-between gap-3">
           <div className="flex flex-wrap items-center gap-2">
             <span className="text-xs font-bold text-slate-800">
-              Speaking Mocks ({completedTopicsCount}/{topics.length} Practiced)
+              {pool === "practice_bank" ? "Hard Practice Sets" : "Speaking Mocks"} ({completedTopicsCount}/{topics.length} Practiced)
             </span>
             <div className="flex flex-wrap gap-1">
-              {SPEAKING_RANGES.map((b) => (
-                <button
-                  key={b.id}
-                  type="button"
-                  onClick={() => setTopicRange(b.id)}
-                  className={`px-2 py-1 rounded-md text-[11px] font-semibold cursor-pointer ${
-                    topicRange === b.id
-                      ? "bg-indigo-600 text-white"
-                      : "bg-slate-100 text-slate-600 hover:bg-slate-200"
-                  }`}
-                >
-                  {b.label}
-                </button>
-              ))}
+              {SPEAKING_RANGES.map((b) => {
+                const countInRange = topics.filter((t, idx) => {
+                  const num = t.mock_number ?? idx + 1;
+                  return num >= b.min && num <= b.max;
+                }).length;
+                if (b.id !== "ALL" && countInRange === 0) return null;
+                return (
+                  <button
+                    key={b.id}
+                    type="button"
+                    onClick={() => setTopicRange(b.id)}
+                    className={`px-2 py-1 rounded-md text-[11px] font-semibold cursor-pointer ${
+                      topicRange === b.id
+                        ? pool === "practice_bank"
+                          ? "bg-rose-600 text-white"
+                          : "bg-indigo-600 text-white"
+                        : "bg-slate-100 text-slate-600 hover:bg-slate-200"
+                    }`}
+                  >
+                    {b.id === "ALL" ? `All (${topics.length})` : b.label}
+                  </button>
+                );
+              })}
             </div>
           </div>
 
@@ -800,7 +885,7 @@ export default function SpeakingStudioPage() {
               type="text"
               value={topicSearch}
               onChange={(e) => setTopicSearch(e.target.value)}
-              placeholder="Search Mock 01–50 or theme..."
+              placeholder={pool === "practice_bank" ? "Search Hard Practice 01–50..." : "Search Mock 01–50 or theme..."}
               className="rounded-lg border border-slate-300 bg-white pl-8 pr-3 py-1.5 text-xs text-slate-800 w-56 focus:outline-none focus:ring-2 focus:ring-indigo-500"
             />
           </div>
@@ -809,6 +894,7 @@ export default function SpeakingStudioPage() {
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-2 max-h-48 overflow-y-auto pr-1">
           {filteredTopics.map(({ topic: t, displayNum: num }) => {
             const isSelected = selectedTopic?.id === t.id;
+            const isHard = t.difficulty_tier === "hard_band9";
             return (
               <button
                 key={t.id}
@@ -816,15 +902,22 @@ export default function SpeakingStudioPage() {
                 onClick={() => startSessionForTopic(t)}
                 className={`text-left rounded-xl border p-2.5 transition cursor-pointer space-y-1 ${
                   isSelected
-                    ? "border-indigo-500 bg-indigo-50/70 ring-1 ring-indigo-500"
+                    ? isHard
+                      ? "border-rose-500 bg-rose-50/70 ring-1 ring-rose-500"
+                      : "border-indigo-500 bg-indigo-50/70 ring-1 ring-indigo-500"
                     : "border-slate-200 bg-white hover:border-indigo-300 hover:bg-slate-50"
                 }`}
               >
                 <div className="flex items-center justify-between gap-1">
-                  <span className="text-[11px] font-bold text-indigo-700">
-                    Mock {String(num).padStart(2, "0")}
+                  <span className={`text-[11px] font-bold tabular-nums ${isHard ? "text-rose-700" : "text-indigo-700"}`}>
+                    {pool === "practice_bank" ? "Practice" : "Mock"} {String(num).padStart(2, "0")}
                   </span>
                   <div className="flex items-center gap-1">
+                    {isHard && (
+                      <span className="text-[9px] font-bold px-1.5 py-0.5 rounded-full bg-rose-100 text-rose-800 uppercase">
+                        Hard Band 9
+                      </span>
+                    )}
                     {t.completed && <CheckCircle2 className="h-3.5 w-3.5 text-emerald-600" />}
                     {t.best_band !== null && t.best_band !== undefined && (
                       <span className="text-[10px] font-bold px-1.5 py-0.5 rounded-full bg-emerald-100 text-emerald-800 tabular-nums">

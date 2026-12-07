@@ -1,0 +1,52 @@
+{
+  "mock_number": 2,
+  "slug": "writing-hard-practice-02",
+  "title": "Hard Practice Writing 02: Doctoral STEM Attrition & Open Peer Review",
+  "exam_track": "Academic",
+  "pool_type": "practice_bank",
+  "difficulty_tier": "hard_band9",
+  "duration_minutes": 60,
+  "task1": {
+    "slug": "t1-p02-doctoral-completion-rates-faculties",
+    "task_type": "TASK_1",
+    "exam_track": "Academic",
+    "pool_type": "practice_bank",
+    "difficulty_tier": "hard_band9",
+    "category": "Bar Chart",
+    "title": "Five-Year Doctoral Completion Rates Across Six Academic Faculties by Funding Track (2025)",
+    "prompt_text": "The grouped bar chart compares five-year doctoral thesis completion rates (percentage of enrolled candidates graduating within 60 months) across six university faculties in 2025, divided into three funding tracks: Full Institutional Fellowship, Industry-Sponsored Grant, and Self-Funded / Part-Time.\n\nSummarize the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.",
+    "chart_data_json": {
+      "type": "bar_chart",
+      "caption": "Five-Year Doctoral Completion Rates by Faculty and Funding Track (%, 2025)",
+      "unit": "%",
+      "categories": [
+        "Biomedical Sciences",
+        "Computer Science",
+        "Civil Engineering",
+        "Economics",
+        "Pure Mathematics",
+        "Humanities"
+      ],
+      "series": [
+        { "name": "Full Institutional Fellowship", "values": [78, 69, 74, 71, 66, 54] },
+        { "name": "Industry-Sponsored Grant", "values": [82, 58, 85, 64, 52, 49] },
+        { "name": "Self-Funded / Part-Time", "values": [41, 37, 46, 39, 31, 28] }
+      ]
+    },
+    "min_words": 150,
+    "recommended_minutes": 20
+  },
+  "task2": {
+    "slug": "t2-p02-open-signed-scientific-peer-review",
+    "task_type": "TASK_2",
+    "exam_track": "Academic",
+    "pool_type": "practice_bank",
+    "difficulty_tier": "hard_band9",
+    "category": "Discussion (Both Views)",
+    "title": "Anonymous Blind Peer Review vs Fully Open Signed Peer Review",
+    "prompt_text": "In academic publishing, some researchers contend that traditional anonymous peer review should be replaced by fully open, signed peer review in which referees' identities and critiques are published alongside every manuscript. Others warn that removing anonymity would deter junior scholars from candidly critiquing senior figures and distort scientific impartiality.\n\nDiscuss both these views and give your own opinion.\n\nWrite at least 250 words.",
+    "chart_data_json": null,
+    "min_words": 250,
+    "recommended_minutes": 40
+  }
+}

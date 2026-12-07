@@ -31,6 +31,7 @@ data/audio/*.ogg
 data/audio/*.m4a
 data/uploads/
 data/audio_cache/
+data/backups/
 **/.checkpoint_*.json
 data/vocab/.checkpoints/
 *.checkpoint.json

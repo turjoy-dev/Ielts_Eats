@@ -5,6 +5,7 @@ from __future__ import annotations
 from sqlalchemy import func, select, text
 from sqlalchemy.orm import Session
 
+from app.infrastructure.db import ensure_schema_migrations
 from app.infrastructure.models import (
     ListeningTest,
     ReadingTest,
@@ -34,6 +35,7 @@ def seed_database(db: Session, *, force: bool = False) -> None:
     Uses a lightweight `_seed_meta` fingerprint check so unchanged restarts finish in <3 ms
     while any added, edited, or deleted mock shard updates immediately.
     """
+    ensure_schema_migrations(db.get_bind())
     profile_created = False
     if not db.get(UserProfile, 1):
         db.add(UserProfile(id=1))
@@ -72,6 +74,8 @@ def seed_database(db: Session, *, force: bool = False) -> None:
             "slug": item["slug"],
             "task_type": item["task_type"],
             "exam_track": item["exam_track"],
+            "pool_type": item.get("pool_type", "full_mock"),
+            "difficulty_tier": item.get("difficulty_tier", "standard"),
             "category": item["category"],
             "title": item["title"],
             "prompt_text": item["prompt_text"],
@@ -85,12 +89,15 @@ def seed_database(db: Session, *, force: bool = False) -> None:
             _sync_fields(existing_w[clean_w["slug"]], clean_w)
 
     existing_s = {row.slug: row for row in db.query(SpeakingTopic).all()}
-    for item in banks["speaking"]:
+    all_speaking = [*banks["speaking"], *banks.get("speaking_practice", [])]
+    for item in all_speaking:
         clean_s = {
             "slug": item["slug"],
             "title": item["title"],
             "category": item["category"],
             "difficulty": item["difficulty"],
+            "pool_type": item.get("pool_type", "full_mock"),
+            "difficulty_tier": item.get("difficulty_tier", "standard"),
             "part1_questions_json": item["part1_questions_json"],
             "part2_cue_card_json": item["part2_cue_card_json"],
             "part3_questions_json": item["part3_questions_json"],
@@ -101,12 +108,15 @@ def seed_database(db: Session, *, force: bool = False) -> None:
             _sync_fields(existing_s[clean_s["slug"]], clean_s)
 
     existing_r = {row.slug: row for row in db.query(ReadingTest).all()}
-    for item in banks["reading"]:
+    all_reading = [*banks["reading"], *banks.get("reading_practice", [])]
+    for item in all_reading:
         clean_r = {
             "slug": item["slug"],
             "title": item["title"],
             "exam_track": item["exam_track"],
             "duration_minutes": item["duration_minutes"],
+            "pool_type": item.get("pool_type", "full_mock"),
+            "difficulty_tier": item.get("difficulty_tier", "standard"),
             "passages_json": item["passages_json"],
         }
         if clean_r["slug"] not in existing_r:
@@ -115,11 +125,14 @@ def seed_database(db: Session, *, force: bool = False) -> None:
             _sync_fields(existing_r[clean_r["slug"]], clean_r)
 
     existing_l = {row.slug: row for row in db.query(ListeningTest).all()}
-    for item in banks["listening"]:
+    all_listening = [*banks["listening"], *banks.get("listening_practice", [])]
+    for item in all_listening:
         clean_item = {
             "slug": item["slug"],
             "title": item["title"],
             "duration_minutes": item["duration_minutes"],
+            "pool_type": item.get("pool_type", "full_mock"),
+            "difficulty_tier": item.get("difficulty_tier", "standard"),
             "sections_json": item["sections_json"],
         }
         if clean_item["slug"] not in existing_l:

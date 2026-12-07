@@ -78,7 +78,7 @@ class OllamaGraderAdapter:
             }
 
     async def _generate_json(self, model: str, system_prompt: str, user_prompt: str) -> dict[str, Any]:
-        payload = {
+        payload: dict[str, Any] = {
             "model": model,
             "format": "json",
             "stream": False,
@@ -88,6 +88,9 @@ class OllamaGraderAdapter:
                 {"role": "user", "content": user_prompt},
             ],
         }
+        model_lc = (model or "").lower()
+        if any(tag in model_lc for tag in ("gemma4", "qwen3", "deepseek-r1", "qwq")):
+            payload["think"] = False
         try:
             async with self._client() as client:
                 resp = await client.post(f"{self.base_url}/api/chat", json=payload)

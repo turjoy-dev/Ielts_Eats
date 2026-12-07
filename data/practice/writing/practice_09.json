@@ -1,0 +1,60 @@
+{
+  "mock_number": 9,
+  "slug": "writing-hard-practice-09",
+  "title": "Hard Practice Writing 09: Hospital Emergency Triage Mix & Preventive Care",
+  "exam_track": "Academic",
+  "pool_type": "practice_bank",
+  "difficulty_tier": "hard_band9",
+  "duration_minutes": 60,
+  "task1": {
+    "slug": "t1-p09-emergency-triage-noncritical-admissions",
+    "task_type": "TASK_1",
+    "exam_track": "Academic",
+    "pool_type": "practice_bank",
+    "difficulty_tier": "hard_band9",
+    "category": "Pie Chart",
+    "title": "Primary Triggers of Non-Critical Urban Emergency Department Visits (2010 vs 2026)",
+    "prompt_text": "The two pie charts compare the percentage breakdown of primary reasons patients with non-life-threatening conditions presented at public metropolitan emergency departments across a national hospital network in 2010 (1.8 million visits) and in 2026 (2.9 million visits).\n\nSummarize the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.",
+    "chart_data_json": {
+      "type": "pie_chart",
+      "caption": "Reported Primary Triggers of Non-Critical Emergency Department Visits (%, 2010 vs 2026)",
+      "charts": [
+        {
+          "title": "2010 (1.8M Non-Critical Visits)",
+          "slices": [
+            { "label": "Minor Musculoskeletal Injury", "value": 34 },
+            { "label": "Delayed GP Appointment Access", "value": 21 },
+            { "label": "Acute Seasonal Respiratory Illness", "value": 19 },
+            { "label": "Unmanaged Chronic Flare-Ups", "value": 16 },
+            { "label": "Mental Health Crisis Triage", "value": 10 }
+          ]
+        },
+        {
+          "title": "2026 (2.9M Non-Critical Visits)",
+          "slices": [
+            { "label": "Minor Musculoskeletal Injury", "value": 18 },
+            { "label": "Delayed GP Appointment Access", "value": 33 },
+            { "label": "Acute Seasonal Respiratory Illness", "value": 12 },
+            { "label": "Unmanaged Chronic Flare-Ups", "value": 22 },
+            { "label": "Mental Health Crisis Triage", "value": 15 }
+          ]
+        }
+      ]
+    },
+    "min_words": 150,
+    "recommended_minutes": 20
+  },
+  "task2": {
+    "slug": "t2-p09-emergency-department-overcrowding-solutions",
+    "task_type": "TASK_2",
+    "exam_track": "Academic",
+    "pool_type": "practice_bank",
+    "difficulty_tier": "hard_band9",
+    "category": "Problem & Solution",
+    "title": "Emergency Department Overcrowding Driven by Primary-Care Bottlenecks",
+    "prompt_text": "Across many high-income nations, public hospital emergency departments experience chronic overcrowding and multi-hour ambulance handover delays, even as a large share of attending patients could have been treated earlier in community clinics.\n\nWhat structural problems explain why non-critical patients increasingly bypass primary care for hospital emergency rooms, and what sustainable healthcare reforms could relieve this pressure without deterring genuinely vulnerable patients?\n\nWrite at least 250 words.",
+    "chart_data_json": null,
+    "min_words": 250,
+    "recommended_minutes": 40
+  }
+}

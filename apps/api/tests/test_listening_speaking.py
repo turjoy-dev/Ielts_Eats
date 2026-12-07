@@ -111,8 +111,10 @@ def test_listening_40q_full_and_section_grading_with_ielts_variants():
 def test_speaking_50_mocks_rejects_short_and_uses_honest_offline_fallback():
     client = _build_client()
     try:
-        topics = client.get("/api/speaking/topics").json()
+        topics = client.get("/api/speaking/topics?pool=full_mock").json()
         assert len(topics) == 50
+        all_topics = client.get("/api/speaking/topics").json()
+        assert len(all_topics) >= 65
         seen_qs: set[str] = set()
         for t in topics:
             assert 4 <= len(t["part1_questions"]) <= 5
@@ -286,3 +288,174 @@ async def test_listening_50_mock_generator_cli_validator_retry_and_loader(tmp_pa
     assert len(loaded) == 1
     assert loaded[0]["slug"] == "listening-full-mock-06"
     assert sum(len(s["questions"]) for s in loaded[0]["sections_json"]) == 40
+
+
+def test_listening_dual_pool_strict_separation_hard_mode_and_cli_blueprints(tmp_path: Path):
+    """Verify strict Pool A (full_mock) vs Pool B (practice_bank) separation, Hard Mode metadata, and CLI dry-run."""
+    from app.infrastructure.question_bank_store import QuestionBankStore
+
+    client = _build_client()
+    try:
+        full_mocks = client.get("/api/listening/tests?pool=full_mock").json()
+        practice_tests = client.get("/api/listening/tests?pool=practice_bank").json()
+        bad_pool = client.get("/api/listening/tests?pool=bogus_pool")
+        assert bad_pool.status_code == 400
+
+        assert len(full_mocks) >= 8
+        assert len(practice_tests) >= 5
+        assert all(t["pool_type"] == "full_mock" for t in full_mocks)
+        assert all(t["pool_type"] == "practice_bank" for t in practice_tests)
+        assert all(t["difficulty_tier"] == "hard_band9" for t in practice_tests)
+        assert all(t["question_count"] == 40 and t["section_count"] == 4 for t in practice_tests)
+
+        # Zero slug overlap between Pool A and Pool B
+        mock_slugs = {t["slug"] for t in full_mocks}
+        practice_slugs = {t["slug"] for t in practice_tests}
+        assert mock_slugs.isdisjoint(practice_slugs)
+
+        # Zero prompt overlap between Pool A and Pool B + no leaked answer keys
+        mock_prompts: set[str] = set()
+        for m in full_mocks:
+            det = client.get(f"/api/listening/tests/{m['id']}").json()
+            assert det["pool_type"] == "full_mock"
+            for s in det["sections"]:
+                for q in s["questions"]:
+                    assert "accepted_answers" not in q
+                    mock_prompts.add(q["prompt"].strip().lower())
+
+        practice_prompts: set[str] = set()
+        for p in practice_tests:
+            det = client.get(f"/api/listening/tests/{p['id']}").json()
+            assert det["pool_type"] == "practice_bank"
+            assert det["difficulty_tier"] == "hard_band9"
+            for s in det["sections"]:
+                for q in s["questions"]:
+                    assert "accepted_answers" not in q
+                    norm_p = q["prompt"].strip().lower()
+                    assert norm_p not in mock_prompts, f"Cross-pool prompt overlap: {q['prompt']}"
+                    assert norm_p not in practice_prompts, f"Duplicate practice prompt: {q['prompt']}"
+                    practice_prompts.add(norm_p)
+        assert len(practice_prompts) >= 200
+
+        # Submit Part 1 of Hard Practice 01 (Kowalski violin insurance) and confirm band 9.0 + pool-scoped update
+        p1_id = practice_tests[0]["id"]
+        sub = client.post(
+            f"/api/listening/tests/{p1_id}/submit",
+            json={
+                "answers": {
+                    "1": "Kowalski",
+                    "2": "se108hy",
+                    "3": "62500",
+                    "4": "ironwood",
+                    "5": "16",
+                    "6": "B",
+                    "7": "285",
+                    "8": "350",
+                    "9": "hygrometer",
+                    "10": "Dalziel",
+                },
+                "time_spent_seconds": 410,
+                "part_index": 0,
+            },
+        )
+        assert sub.status_code == 200
+        assert sub.json()["correct_count"] == 10
+        assert sub.json()["band_score"] == 9.0
+
+        practice_after = client.get("/api/listening/tests?pool=practice_bank").json()
+        assert practice_after[0]["completed"] is True
+        assert practice_after[0]["best_band"] == 9.0
+        full_after = client.get("/api/listening/tests?pool=full_mock").json()
+        assert all(m["completed"] is False for m in full_after)
+    finally:
+        app.dependency_overrides.clear()
+
+    # Verify QuestionBankStore bundles ONLY link to Pool A (full_mock)
+    qb = QuestionBankStore(db_path=tmp_path / "qb_dual_pool.db")
+    l_items = {row["id"]: row for row in qb.list_items("listening")["listening"]}
+    for b in qb.list_bundles():
+        lid = b.get("listening_test_id")
+        if lid is not None:
+            assert l_items[lid]["pool_type"] == "full_mock"
+
+    # Verify CLI has 50 distinct non-overlapping PRACTICE_BLUEPRINTS_50 and --dry-run exits 0
+    script_path = Path(__file__).resolve().parents[3] / "scripts" / "generate_50_listening_mocks.py"
+    spec = importlib.util.spec_from_file_location("gen_50_listening_dual_pool", script_path)
+    assert spec and spec.loader
+    cli_mod = importlib.util.module_from_spec(spec)
+    sys.modules[spec.name] = cli_mod
+    spec.loader.exec_module(cli_mod)
+
+    assert len(cli_mod.PRACTICE_BLUEPRINTS_50) == 50
+    mock_titles = {bp.short_title for bp in cli_mod.BLUEPRINTS_50}
+    practice_titles = {bp.short_title for bp in cli_mod.PRACTICE_BLUEPRINTS_50}
+    assert len(practice_titles) == 50
+    assert mock_titles.isdisjoint(practice_titles)
+    assert cli_mod.main(["--pool", "practice_bank", "--difficulty", "hard_band9", "--dry-run"]) == 0
+
+
+def test_speaking_dual_pool_strict_separation_50_plus_practice_and_mock_hub_isolation(tmp_path: Path):
+    """Verify Speaking Pool A (50 full_mock) vs Pool B (practice_bank), 0 overlap, Mock Hub isolation & 50-set CLI."""
+    from app.infrastructure.question_bank_store import QuestionBankStore
+
+    client = _build_client()
+    try:
+        full_topics = client.get("/api/speaking/topics?pool=full_mock").json()
+        practice_topics = client.get("/api/speaking/topics?pool=practice_bank").json()
+        bad_pool = client.get("/api/speaking/topics?pool=invalid_pool")
+        assert bad_pool.status_code == 400
+
+        assert len(full_topics) == 50
+        assert len(practice_topics) >= 15
+        assert all(t["pool_type"] == "full_mock" for t in full_topics)
+        assert all(t["pool_type"] == "practice_bank" for t in practice_topics)
+        assert all(t["difficulty_tier"] == "hard_band9" for t in practice_topics)
+
+        def _extract_qs(items: list[dict]) -> set[str]:
+            out: set[str] = set()
+            for t in items:
+                p2 = t["part2_cue_card"]
+                for q in [
+                    *t["part1_questions"],
+                    p2["prompt"],
+                    *(p2.get("rounding_off_questions") or []),
+                    *t["part3_questions"],
+                ]:
+                    out.add(str(q).strip().lower())
+            return out
+
+        full_qs = _extract_qs(full_topics)
+        prac_qs = _extract_qs(practice_topics)
+        assert full_qs.isdisjoint(prac_qs)
+        assert len(prac_qs) >= 15 * 13  # 5 P1 + 1 P2 + 2 rounding + 5 P3 = 13 unique Qs per Hard Practice set
+
+        # Verify Mock Exam Hub catalog links ONLY Pool A full_mock sets and reports live practice_counts across all 4 modules
+        cat = client.get("/api/mock-bundles/catalog").json()
+        assert cat["total_slots"] == 50
+        assert cat["shard_counts"]["speaking"] == 50
+        assert cat["practice_counts"]["listening"] >= 5
+        assert cat["practice_counts"]["reading"] >= 5
+        assert cat["practice_counts"]["writing"] >= 10
+        assert cat["practice_counts"]["speaking"] >= 15
+    finally:
+        app.dependency_overrides.clear()
+
+    # Verify QuestionBankStore bundles strictly reference Pool A full_mock speaking sets
+    qb = QuestionBankStore(db_path=tmp_path / "qb_speaking_dual_pool.db")
+    s_items = {row["id"]: row for row in qb.list_items("speaking")["speaking"]}
+    for b in qb.list_bundles():
+        sid = b.get("speaking_set_id")
+        if sid is not None:
+            assert s_items[sid]["pool_type"] == "full_mock"
+
+    # Verify CLI has 50 distinct non-overlapping SPEAKING_PRACTICE_BLUEPRINTS_50 & --dry-run exits 0
+    script_path = Path(__file__).resolve().parents[3] / "scripts" / "generate_50_speaking_practice.py"
+    spec = importlib.util.spec_from_file_location("gen_50_speaking_practice", script_path)
+    assert spec and spec.loader
+    cli_mod = importlib.util.module_from_spec(spec)
+    sys.modules[spec.name] = cli_mod
+    spec.loader.exec_module(cli_mod)
+
+    cli_mod._verify_blueprints_invariants()
+    assert len(cli_mod.SPEAKING_PRACTICE_BLUEPRINTS_50) == 50
+    assert cli_mod.main(["--start", "1", "--end", "50", "--dry-run"]) == 0

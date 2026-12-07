@@ -1,0 +1,497 @@
+{
+  "mock_number": 2,
+  "exam_standard": "2026 CD-IELTS",
+  "pool_type": "practice_bank",
+  "difficulty_tier": "hard_band9",
+  "slug": "academic-hard-practice-02",
+  "title": "Hard Practice 02 — Roman Glass Cage Cups, Subglacial Lake Ecosystems & Epistemic Trespassing",
+  "exam_track": "Academic",
+  "duration_minutes": 60,
+  "passages_json": [
+    {
+      "id": "p1",
+      "title": "Passage 1: Dichroic Nanoparticle Optics in Fourth-Century Roman Diatreta Glassware (Q1–13)",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Housed inside the British Museum, the fourth-century Roman Lycurgus Cup appears at first glance to be a masterwork of late-imperial decorative carving: an olive-green goblet encircled by an intricate freestanding frieze depicting the mythical Thracian king entangled in grapevines. Yet the instant an illuminant is placed inside the vessel, its jade opacity vanishes, transforming the entire glass body into glowing ruby red. Known to classical scholars as a vas diatretum—or cage cup—the Lycurgus Cup represents one of fewer than fifty surviving Roman open-work vessels, and the only intact figurative example displaying pronounced dichroism. For more than a century after modern conservationists catalogued the piece in the 1850s, glass historians struggled to account for its dual colouration, debating whether Roman workshops possessed esoteric mineral pigments lost during the collapse of Western imperial trade. Even early spectroscopic probes conducted in the 1960s proved inconclusive, because conventional optical microscopes lacked the spatial resolution needed to resolve suspended metallic inclusions."
+        },
+        {
+          "label": "B",
+          "text": "Spectroscopic mysteries persisted until 1990, when analytical physicists David Barber and Ian Freestone subjected microscopic fragments from the cup's broken rim to transmission electron microscopy. Their imaging revealed neither dissolved cobalt dyes nor surface metallic glazes, but an astonishingly uniform colloidal suspension of gold-silver alloy particles measuring roughly fifty to seventy nanometres across—less than one-thousandth the width of a grain of table salt. At concentrations barely exceeding forty parts per million of gold and three hundred parts per million of silver, these sub-wavelength nanoparticles trigger localized surface plasmon resonance: scattering short green wavelengths back toward the viewer under reflected light while permitting longer red wavelengths to transmit through the glass wall. Crucially, the roughly seven-to-three silver-to-gold atomic ratio fine-tuned that optical absorption peak precisely across the middle of the visible spectrum, creating a dramatic chromatic shift far richer than pure gold ruby glass."
+        },
+        {
+          "label": "C",
+          "text": "Equally fierce debate surrounds how fourth-century artisans achieved such precision without electronic pyrometers or nanoscale chemistry. Experimental glassmakers recreating the melt at Corning Museum of Glass discovered that merely tossing powdered gold leaf into molten soda-lime silica yields dull, brownish streaks rather than dichroic ruby-jade. To nucleate nanoparticles within the exact fifty-nanometre optical window, ancient workshops had to introduce reducing agents—specifically trace antimony and manganese oxides—and then subject the annealed blank to tightly controlled secondary reheating, known as striking, around 600 degrees Celsius. Because a thirty-degree overshoot coarsens the alloy droplets into opaque liver-brown haze, researchers like Freestone initially wondered whether the Lycurgus glass might have resulted from a fortunate metallurgical accident rather than deliberate recipe mastery. Managing redox atmospheres inside wood-fired clay crucibles required keen judgement of flame colour and furnace draughts, leaving minimal margin for operator error across multi-day melting cycles."
+        },
+        {
+          "label": "D",
+          "text": "Subsequent elemental assays of non-dichroic Roman tesserae and fragmentary cage cups from Cologne and Trier have complicated the pure-accident thesis. Several late-imperial luxury workshops consistently added tiny, standardised amounts of silver-rich gold scrap alongside deliberate antimony ratios across distinct vessel batches, indicating an empirical craft tradition refined through visual kiln cues even without atomic theory. Nevertheless, material historians caution against romanticising Roman glassworkers as proto-nanotechnologists: the extreme scarcity of surviving dichroic vessels—barely a handful of fragments across the entire Mediterranean—strongly implies that successful melts remained notoriously unpredictable and prohibitively wasteful, reserved exclusively for imperial or senatorial patronage. Indeed, surviving Roman legal codices such as the Codex Theodosianus explicitly granted tax exemptions to diatretarii—elite glass-cutters—underscoring both the state prestige and the immense economic fragility of high-luxury glass workshops."
+        },
+        {
+          "label": "E",
+          "text": "No less perplexing than the cup's optical physics is its sculptural fabrication. Because the outer openwork frieze stands several millimetres proud of the inner drinking core, connected only by slender glass bridges, nineteenth-century scholars assumed the figures were cast separately inside lost-wax moulds and thermally fused onto the inner beaker. Microscopic inspection of rotary abrasion striations, however, vindicated an audacious alternative proposed by German master engraver Josef Welzel: artisans first blew a thick-walled laminated blank and then painstakingly ground away more than seventy-five percent of the outer glass mass on copper wheel-lathes coated with emery abrasive—a perilous subtractive process where a single thermal fracture after twelve months of labour ruined the entire vessel. Modern master cutters replicating even simplified geometric cage rings have reported breakage rates exceeding fifty percent, highlighting the extraordinary steady-handed patience demanded by Roman wheel-engraving."
+        },
+        {
+          "label": "F",
+          "text": "Unexpectedly, the Lycurgus Cup's ancient colloidal optics have inspired twenty-first-century biosensing engineering. In 2013, researchers at the University of Illinois replicated the cup's gold-silver nanoparticle matrix on flexible polymer arrays, demonstrating that subtle changes in the refractive index of liquids touching the nanostructures shifted transmitted colour dramatically across visible wavelengths—allowing handheld dip-strip diagnostics to detect glucose, saline concentration, and viral biomarkers without power-hungry lasers. While fourth-century glassmakers sought only to delight banquet guests as wine darkened the glowing ruby chalice, their empirical manipulation of light-matter interaction laid an unwitting conceptual bridge to modern plasmonic diagnostics. Subsequent nano-photonics laboratories have even extended these colour-shifting films to counterfeit-resistant security inks and point-of-care field sensors calibrated for low-resource clinics lacking benchtop spectrometers. In this unexpected historical arc, an imperial banqueting curiosity has quietly informed affordable optical engineering seventeen centuries later."
+        }
+      ],
+      "questions": [
+        {
+          "number": 1,
+          "type": "TFNG",
+          "prompt": "Roughly fifty intact Roman cage cups exhibiting ruby-to-green dichroic colour shifts are preserved in European museums today.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["FALSE"],
+          "explanation": "Paragraph A clarifies fewer than fifty openwork cage cups survive overall, and the Lycurgus Cup is the only intact figurative example displaying pronounced dichroism."
+        },
+        {
+          "number": 2,
+          "type": "TFNG",
+          "prompt": "Transmission electron microscopy demonstrated that the Lycurgus Cup's colour shifts stem from sub-microscopic gold-silver particles rather than surface glazes.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["TRUE"],
+          "explanation": "Paragraph B confirms Barber and Freestone found a colloidal suspension of 50–70 nm gold-silver alloy particles rather than dissolved dyes or surface glazes."
+        },
+        {
+          "number": 3,
+          "type": "TFNG",
+          "prompt": "Simply melting powdered gold leaf directly into soda-lime glass reliably reproduces the cup's translucent ruby-jade optics.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["FALSE"],
+          "explanation": "Paragraph C notes Corning experiments showed tossing powdered gold leaf into molten silica produces dull brownish streaks rather than dichroic ruby-jade."
+        },
+        {
+          "number": 4,
+          "type": "TFNG",
+          "prompt": "Roman guild archives discovered in Trier contain written step-by-step furnace temperature charts for dichroic glassmaking.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["NOT GIVEN"],
+          "explanation": "Paragraph D mentions fragmentary glass from Cologne and Trier and visual kiln cues, but never mentions written guild furnace charts."
+        },
+        {
+          "number": 5,
+          "type": "TFNG",
+          "prompt": "Microscopic wear marks proved that the protruding vine frieze was carved away from a thick blank instead of being heat-fused separately.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["TRUE"],
+          "explanation": "Paragraph E explains rotary abrasion striations vindicated Welzel's subtractive wheel-grinding theory over separate moulding and thermal fusion."
+        },
+        {
+          "number": 6,
+          "type": "FILL_BLANK",
+          "prompt": "Gold concentration measured inside the Lycurgus Cup's colloidal glass matrix: barely exceeding ______ parts per million (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": ["40", "forty"],
+          "explanation": "Paragraph B specifies concentrations barely exceeding forty parts per million of gold."
+        },
+        {
+          "number": 7,
+          "type": "FILL_BLANK",
+          "prompt": "Optical mechanism by which metallic nanoparticles scatter green light while transmitting red wavelengths: localized surface ______ resonance (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["plasmon"],
+          "explanation": "Paragraph B explains the nanoparticles trigger localized surface plasmon resonance."
+        },
+        {
+          "number": 8,
+          "type": "FILL_BLANK",
+          "prompt": "Glassmaking term for the tightly controlled secondary reheating phase near 600°C that nucleates colloidal colour: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["striking"],
+          "explanation": "Paragraph C identifies controlled secondary reheating around 600 degrees Celsius as striking."
+        },
+        {
+          "number": 9,
+          "type": "FILL_BLANK",
+          "prompt": "Abrasive mineral applied to copper wheel-lathes to carve away excess outer glass mass: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["emery"],
+          "explanation": "Paragraph E notes artisans ground away >75% of the glass on copper wheel-lathes coated with emery abrasive."
+        },
+        {
+          "number": 10,
+          "type": "FILL_BLANK",
+          "prompt": "Optical property of fluids whose shifts alter transmitted hues across modern polymer nanoparticle biosensors: ______ index (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["refractive"],
+          "explanation": "Paragraph F explains subtle changes in the refractive index of liquids touching the nanostructures shift transmitted colour."
+        },
+        {
+          "number": 11,
+          "type": "MCQ",
+          "prompt": "Why did Ian Freestone originally consider the cup's optical effect a possible metallurgical accident?",
+          "options": [
+            "A. Antimony and manganese oxides were unavailable in fourth-century Italy",
+            "B. Exceeding the target reheating temperature by just 30°C ruined the translucent optical effect",
+            "C. The silver-to-gold ratio varied wildly between adjacent fragments of the rim",
+            "D. No contemporary Roman authors ever mentioned colour-changing drinking vessels"
+          ],
+          "accepted_answers": ["B", "B. Exceeding the target reheating temperature by just 30°C ruined the translucent optical effect"],
+          "explanation": "Paragraph C states a thirty-degree overshoot coarsens droplets into opaque liver-brown haze, prompting Freestone to wonder if it was accidental."
+        },
+        {
+          "number": 12,
+          "type": "MCQ",
+          "prompt": "What balanced verdict do material historians reach in Paragraph D regarding Roman glassmakers' expertise?",
+          "options": [
+            "A. Workshops deliberately standardised ingredients via kiln cues, yet yields remained erratic and rare",
+            "B. Artisans possessed formal atomic models that enabled routine mass production across Europe",
+            "C. Dichroic glass resulted purely from accidental contamination by coinage mint waste",
+            "D. Only workshops in Trier mastered antimony chemistry while Italian glassmakers relied on dyes"
+          ],
+          "accepted_answers": ["A", "A. Workshops deliberately standardised ingredients via kiln cues, yet yields remained erratic and rare"],
+          "explanation": "Paragraph D notes standardised gold/antimony additions point to empirical craft tradition, yet extreme scarcity implies melts stayed unpredictable and wasteful."
+        },
+        {
+          "number": 13,
+          "type": "MCQ",
+          "prompt": "What practical benefit did University of Illinois engineers derive from mimicking the cup's nanoparticle design?",
+          "options": [
+            "A. Scratch-resistant structural glass windows for museum display cases",
+            "B. Laser-free portable colour-change strips capable of detecting biological markers",
+            "C. Lower furnace melting temperatures for recycled industrial soda-lime bottles",
+            "D. Automated ultrasonic lathes for carving intricate polymer sculptures"
+          ],
+          "accepted_answers": ["B", "B. Laser-free portable colour-change strips capable of detecting biological markers"],
+          "explanation": "Paragraph F reports flexible polymer arrays enabled handheld dip-strip diagnostics detecting glucose, saline, and viral biomarkers without lasers."
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "title": "Passage 2: Chemolithoautotrophic Life Sealed Beneath Antarctic Subglacial Lakes (Q14–26)",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Buried beneath kilometres of continental ice in complete perpetual darkness, Antarctica's subglacial hydrological network was long presumed to be a sterile geological freezer. Satellite radar altimetry and airborne ice-penetrating surveys compiled over the last forty years, however, have mapped more than six hundred liquid water bodies trapped between bedrock and the overlying ice sheet—sustained in liquid form by geothermal heat radiating upward from Earth's crust combined with intense overburden pressure lowering water's freezing point. Isolated from surface sunlight and atmospheric photosynthesis for tens of thousands—and in deep tectonic basins like Lake Vostok, potentially millions—of years, these concealed lakes posed a stark biological question: could complex microbial ecosystems thrive solely on crushed rock chemistry? Satellite surface-elevation trackers further revealed that many shallower West Antarctic basins fill and drain episodically across braided subglacial rivers, lubricating fast-flowing ice streams and linking hidden basal hydrology directly to global sea-level stability."
+        },
+        {
+          "label": "B",
+          "text": "Obtaining uncontaminated water from such abyssal reservoirs presented an engineering challenge rivaling planetary exploration. Early deep-ice drilling operations, such as the Russian borehole above Lake Vostok, relied on hydrocarbon-based kerosene and Freon drilling fluids to prevent four kilometres of glacial ice from squeezing the narrow shaft shut. When Vostok's borehole first breached the lake surface in 2012, western microbiologists raised formidable methodological scepticism: trace microbial DNA detected inside refrozen accretion ice could plausibly reflect surface drilling-fluid contamination rather than genuine indigenous life, illustrating why clean-access protocols became a prerequisite for credible subglacial ecology. Under international guidelines drafted by the Scientific Committee on Antarctic Research, subsequent missions accepted strict planetary-protection sterility standards, recognizing that introducing foreign microbes or petroleum solvents into sealed basins could permanently compromise both biological attribution and pristine geochemical archives."
+        },
+        {
+          "label": "C",
+          "text": "That evidentiary breakthrough arrived in January 2013 when the US-led WISSARD consortium penetrated Subglacial Lake Whillans, a shallower hydrologically active basin lying eight hundred metres beneath West Antarctica's ice stream. Rather than chemical antifreeze, engineers deployed a bespoke hot-water drill fed with filtered snowmelt passed through high-intensity ultraviolet irradiation lamps and sub-micron membrane sterilisation filters. Rigorous procedural blanks confirmed that microbial cell counts in the drilling return water remained nearly one hundred times lower than those inside the lake itself, silencing contamination doubts when researchers recovered roughly one hundred and thirty thousand active microbial cells per millilitre of dark subglacial water. Because the borehole refroze swiftly in minus-thirty-degree ice, sampling teams worked around the clock in continuous polar daylight to lower sterilised hydrographic rosettes, sediment corers, and geothermal probes before the narrow portal sealed shut."
+        },
+        {
+          "label": "D",
+          "text": "Metagenomic sequencing of Lake Whillans sediments revealed a startlingly diverse community dominated not by dormant spores washed down from ancient snow, but by metabolically active chemolithoautotrophic bacteria and archaea. Deprived of photons, these primary producers harvest chemical energy by oxidising reduced iron, sulfur, ammonium, and methane leached from freshly pulverised glacial flour—rock ground continuously into reactive mineral powder by the sliding ice sheet overhead. Even more intriguingly, isotopic tracing indicated that subglacial methanotrophs consumed upwards of ninety-nine percent of upward-migrating sediment methane before it could ever escape toward the ocean cavity, functioning as a hidden planetary biofilter. Radiotracer incubations further confirmed measurable dark carbon fixation rates inside freezing minus-zero-point-five-degree water, proving that self-sustaining primary production operates actively beneath continental ice sheets without any reliance on solar energy."
+        },
+        {
+          "label": "E",
+          "text": "Subsequent exploration of Subglacial Lake Mercer in 2018 complicated simplistic assumptions that every subglacial basin hosts an identical rock-powered biosphere. While Mercer's water column displayed similarly low organic carbon and abundant mineral-oxidising microbes, core catchers recovered well-preserved carcasses of tiny crustaceans and tardigrade-like invertebrates alongside microscopic diatom shells. Radiocarbon dating quickly dispelled speculation about living subglacial animals: those remains were legacy biological detritus deposited roughly six thousand years ago during a brief Holocene marine retreat, before the West Antarctic ice sheet re-advanced and entombed the basin anew—reminding ecologists that subglacial carbon budgets draw partly on ancient relict organic matter alongside ongoing rock oxidation. Geochemists now view West Antarctic subglacial lakes as hybrid biogeochemical reactors where ancient buried marine nutrients and fresh mineral weathering intersect across shifting glacial cycles."
+        },
+        {
+          "label": "F",
+          "text": "Inevitably, Antarctica's dark lakes have become Earth's premier testing ground for astrobiological missions targeting the subsurface oceans of Jupiter's moon Europa and Saturn's moon Enceladus. Both icy moons harbour salty liquid oceans warmed by tidal flexing beneath kilometres of frozen crust, entirely cut off from solar radiation. Yet planetary scientists caution against overdrawing the analogy: whereas West Antarctic lakes exchange meltwater episodically across connected subglacial rivers and inherit residual continental sediments, Europa's global ocean sits beneath an ice shell potentially twenty kilometres thick, demanding autonomous melt-probes capable of navigating extreme radiation fields and ultra-clean autonomous sampling without real-time human intervention. Even so, proving that terrestrial microbial networks flourish solely on mineral oxidation beneath Antarctic ice dramatically widens the habitable zone of our outer solar system."
+        }
+      ],
+      "questions": [
+        {
+          "number": 14,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the best heading for Paragraph B (Antarctic Subglacial Lakes):",
+          "options": [
+            "i. Chemical drilling fluids and doubts over sample purity",
+            "ii. Sterile hot-water access verifying abundant indigenous microbes",
+            "iii. Rock-grinding chemistry and a concealed methane biofilter",
+            "iv. Relict Holocene organisms challenging a purely mineral-fed model",
+            "v. Extraterrestrial ocean parallels and their engineering limits"
+          ],
+          "accepted_answers": ["i", "i. Chemical drilling fluids and doubts over sample purity"],
+          "explanation": "Paragraph B discusses kerosene/Freon fluids at Lake Vostok and microbiologists' contamination scepticism."
+        },
+        {
+          "number": 15,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the best heading for Paragraph C (Antarctic Subglacial Lakes):",
+          "options": [
+            "i. Chemical drilling fluids and doubts over sample purity",
+            "ii. Sterile hot-water access verifying abundant indigenous microbes",
+            "iii. Rock-grinding chemistry and a concealed methane biofilter",
+            "iv. Relict Holocene organisms challenging a purely mineral-fed model",
+            "v. Extraterrestrial ocean parallels and their engineering limits"
+          ],
+          "accepted_answers": ["ii", "ii. Sterile hot-water access verifying abundant indigenous microbes"],
+          "explanation": "Paragraph C details WISSARD's UV-sterilised hot-water drill at Lake Whillans and confirmation of 130,000 indigenous cells/ml."
+        },
+        {
+          "number": 16,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the best heading for Paragraph D (Antarctic Subglacial Lakes):",
+          "options": [
+            "i. Chemical drilling fluids and doubts over sample purity",
+            "ii. Sterile hot-water access verifying abundant indigenous microbes",
+            "iii. Rock-grinding chemistry and a concealed methane biofilter",
+            "iv. Relict Holocene organisms challenging a purely mineral-fed model",
+            "v. Extraterrestrial ocean parallels and their engineering limits"
+          ],
+          "accepted_answers": ["iii", "iii. Rock-grinding chemistry and a concealed methane biofilter"],
+          "explanation": "Paragraph D describes chemolithoautotrophs oxidising minerals from glacial flour and methanotrophs consuming >99% of rising methane."
+        },
+        {
+          "number": 17,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the best heading for Paragraph E (Antarctic Subglacial Lakes):",
+          "options": [
+            "i. Chemical drilling fluids and doubts over sample purity",
+            "ii. Sterile hot-water access verifying abundant indigenous microbes",
+            "iii. Rock-grinding chemistry and a concealed methane biofilter",
+            "iv. Relict Holocene organisms challenging a purely mineral-fed model",
+            "v. Extraterrestrial ocean parallels and their engineering limits"
+          ],
+          "accepted_answers": ["iv", "iv. Relict Holocene organisms challenging a purely mineral-fed model"],
+          "explanation": "Paragraph E explains 6,000-year-old Holocene crustacean and diatom remains in Lake Mercer show relict organic matter also feeds subglacial carbon budgets."
+        },
+        {
+          "number": 18,
+          "type": "TFNG",
+          "prompt": "Subglacial lakes remain unfrozen purely because volcanic vents directly boil their basal waters.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["FALSE"],
+          "explanation": "Paragraph A states liquid water is sustained by geothermal crustal heat combined with intense overburden pressure lowering the freezing point."
+        },
+        {
+          "number": 19,
+          "type": "TFNG",
+          "prompt": "Microbial counts detected in Lake Whillans water greatly exceeded background levels recorded in the sterilised drilling water.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["TRUE"],
+          "explanation": "Paragraph C notes cell counts in drilling return water stayed nearly one hundred times lower than inside the lake itself."
+        },
+        {
+          "number": 20,
+          "type": "TFNG",
+          "prompt": "The WISSARD consortium plans to deploy an autonomous melt-probe into Lake Vostok before 2030.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["NOT GIVEN"],
+          "explanation": "Paragraph F discusses autonomous melt-probes for Europa, but never mentions a WISSARD plan to probe Lake Vostok before 2030."
+        },
+        {
+          "number": 21,
+          "type": "FILL_BLANK",
+          "prompt": "Approximate number of liquid subglacial water bodies mapped beneath Antarctica via radar and satellite surveys: more than ______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": ["600", "six hundred"],
+          "explanation": "Paragraph A states surveys have mapped more than six hundred liquid water bodies trapped under the ice."
+        },
+        {
+          "number": 22,
+          "type": "FILL_BLANK",
+          "prompt": "Depth of the West Antarctic ice sheet overlying Subglacial Lake Whillans: ______ metres (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": ["800", "eight hundred"],
+          "explanation": "Paragraph C specifies Lake Whillans lies eight hundred metres beneath West Antarctica's ice stream."
+        },
+        {
+          "number": 23,
+          "type": "FILL_BLANK",
+          "prompt": "Finely pulverised rock powder created by sliding ice sheets that supplies reactive minerals to microbes: glacial ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["flour"],
+          "explanation": "Paragraph D describes microbes oxidising minerals leached from freshly pulverised glacial flour."
+        },
+        {
+          "number": 24,
+          "type": "FILL_BLANK",
+          "prompt": "Estimated age of the ancient marine invertebrate and diatom remains recovered from Lake Mercer: roughly ______ years (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": ["6,000", "6000", "six thousand"],
+          "explanation": "Paragraph E reports radiocarbon dating placed those legacy biological remains at roughly six thousand years ago."
+        },
+        {
+          "number": 25,
+          "type": "MCQ",
+          "prompt": "Why did the discovery of crustacean carcasses in Lake Mercer NOT prove that animals currently live under the ice?",
+          "options": [
+            "A. The specimens were traced back to contaminated snowmelt used in the drill",
+            "B. Radiocarbon analysis showed they were ancient deposits from an earlier ice-free marine phase",
+            "C. DNA assays revealed the remains belonged to airborne continental insects",
+            "D. Lake Mercer's water lacked sufficient oxygen for chemolithoautotrophic bacteria"
+          ],
+          "accepted_answers": ["B", "B. Radiocarbon analysis showed they were ancient deposits from an earlier ice-free marine phase"],
+          "explanation": "Paragraph E explains radiocarbon dating proved the remains were 6,000-year-old detritus from a Holocene marine retreat before ice re-advanced."
+        },
+        {
+          "number": 26,
+          "type": "MCQ",
+          "prompt": "What key limitation do planetary scientists highlight when comparing Antarctic lakes to Europa's ocean?",
+          "options": [
+            "A. Europa lacks tidal flexing capable of maintaining liquid water beneath its crust",
+            "B. Antarctic lakes are completely sealed whereas Europa's ocean exchanges water with surface rivers",
+            "C. Europa's far thicker ice shell and intense radiation require fully autonomous sampling probes",
+            "D. Europa's ocean contains no dissolved salts or mineral-oxidising chemistry"
+          ],
+          "accepted_answers": ["C", "C. Europa's far thicker ice shell and intense radiation require fully autonomous sampling probes"],
+          "explanation": "Paragraph F contrasts episodically flushed Antarctic lakes with Europa's ~20-km ice shell, extreme radiation, and need for autonomous melt-probes."
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "title": "Passage 3: Epistemic Trespassing and Cross-Disciplinary Overconfidence Among Experts (Q27–40)",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Modern democracies depend heavily on specialised intellectual division of labour: few citizens can independently verify mRNA vaccine pharmacokinetics, macroeconomic inflation forecasts, or climate-model radiative forcing, so public policy relies on deference to credentialed experts. Yet public trust is increasingly corroded not merely by populist anti-intellectualism, but by a subtler pathology within elite academia itself—what philosopher Nathan Ballantyne coined 'epistemic trespassing'. Epistemic trespassers are individuals who hold genuine, often formidable competence in one specialised domain yet pass confident public judgement on complex questions situated squarely inside an adjacent or distant field where they lack methodological training or evidentiary literacy. As contemporary crises—from pandemics to generative artificial intelligence—increasingly straddle overlapping technical domains, opportunities for high-status scholars to stray casually beyond their evidentiary perimeter have multiplied dramatically. Because modern media platforms amplify celebrity credentials faster than peer-reviewed rebuttals can circulate, even well-meaning commentary outside one's training can rapidly reshape legislative hearings and household risk perceptions."
+        },
+        {
+          "label": "B",
+          "text": "The canonical historical illustration remains Linus Pauling, a dual Nobel laureate whose structural chemistry transformed molecular biology, yet who spent his later decades campaigning passionately for megadose vitamin C as a universal cure for viral infections and terminal malignancies despite repeated double-blind clinical trials contradicting his claims. Crucially, Ballantyne observes that trespassers are rarely charlatans motivated by financial fraud; rather, their very mastery of one rigorous discipline breeds an invisible 'transfer illusion'. Because they are accustomed to spotting flaws swiftly inside their home paradigm, accomplished physicists, computer scientists, or economists frequently underestimate the tacit clinical norms, confounding variables, and statistical subtleties guarding an unfamiliar discipline. Mathematical fluency in abstract differential equations, for instance, seldom prepares an outsider for selection bias, diagnostic misclassification, or institutional friction inside messy hospital cohorts."
+        },
+        {
+          "label": "C",
+          "text": "Nevertheless, defending rigid disciplinary borders carries intellectual hazards of its own. Historians of science rightly note that transformative breakthroughs have repeatedly arrived via disciplined outsiders unfettered by guild orthodoxy: Alfred Wegener, a meteorologist by training, formulated continental drift long before entrenched geophysicists accepted plate tectonics, while physicist Luis Alvarez unlocked the Cretaceous asteroid-impact hypothesis alongside his geologist son. Critics of Ballantyne's framework—including philosopher Michael Gerken—therefore warn that branding every cross-disciplinary intervention as 'trespassing' risks handing conservative insiders an effortless rhetorical shield to dismiss legitimate methodological challenges from neighbouring fields. Indeed, modern reproducibility reforms in behavioural psychology gained vital momentum precisely when statisticians and quantitative methodologists from external departments audited fragile p-hacking norms that field insiders had long treated as routine."
+        },
+        {
+          "label": "D",
+          "text": "Distinguishing productive cross-pollination from reckless epistemic trespassing hinges less on formal diploma titles than on procedural humility and calibration. Productive boundary-crossers—like Alvarez collaborating intimately with stratigraphic geologists—actively submit their conjectures to the target field's evidentiary standards, co-author with domain specialists, and revise hypotheses when local data push back. Trespassers, by contrast, bypass peer-review friction altogether, broadcasting sweeping contrarian verdicts directly through podcasts, op-eds, or viral social-media threads where lay audiences conflate prestigious institutional affiliations with universal omniscience. Empirical media audits confirm that broadcast producers disproportionately invite charismatic generalists willing to deliver crisp certainties over cautious domain specialists who qualify every forecast with confidence intervals. Consequently, commercial attention markets actively reward rhetorical boldness precisely where epistemic prudence demands tentative nuance."
+        },
+        {
+          "label": "E",
+          "text": "Worse still, cognitive psychology demonstrates that reputational prestige amplifies public susceptibility through the 'halo effect'. In controlled vignette experiments led by psychologist David Dunning and colleagues, lay participants rated identical policy statements on urban housing or epidemiology as significantly more credible when attributed to a celebrated astrophysicist than to a mid-career public-health statistician—even when the experimental prompt explicitly reminded readers that astrophysics had no bearing on disease transmission. Once prestigious credentials trigger automatic deference, corrective rebuttals issued days later by genuine domain researchers rarely match the algorithmic reach of the initial viral pronouncement. Worse yet, when prominent outsiders later retreat quietly from erroneous forecasts, casual observers often remember only the authoritative impression that 'the experts disagreed', deepening cynicism toward scientific institutions as a whole."
+        },
+        {
+          "label": "F",
+          "text": "Curbing epistemic trespassing without suffocating interdisciplinary innovation requires institutional incentives rather than mere personal exhortations toward modesty. Universities and scientific academies should explicitly separate domain-specific advisory rosters from general media directories, while science journalists must adopt 'scope disclosure' as a routine norm—stating concisely whether an interviewee has actually published peer-reviewed work on the exact topic under discussion. Ultimately, genuine intellectual authority is strengthened, not diminished, when eminent scholars model the rare civic courage of saying: 'That question lies outside my technical competence; consult the specialists who study it directly.' Cultivating that norm across both newsrooms and university press offices would preserve vibrant cross-disciplinary collaboration while protecting public deliberation from credentialed overconfidence. In an information ecosystem saturated with performative certainty, institutionalising disciplined boundary awareness may prove just as vital to democratic resilience as funding primary research itself."
+        }
+      ],
+      "questions": [
+        {
+          "number": 27,
+          "type": "YNNG",
+          "prompt": "According to the writer, erosion of public faith in scientific expertise stems solely from anti-intellectual political movements.",
+          "options": ["YES", "NO", "NOT GIVEN"],
+          "accepted_answers": ["NO"],
+          "explanation": "Paragraph A states public trust is corroded not merely by populist anti-intellectualism, but also by epistemic trespassing within elite academia."
+        },
+        {
+          "number": 28,
+          "type": "YNNG",
+          "prompt": "Ballantyne argues that most eminent scholars who stray outside their specialism do so deliberately for commercial gain.",
+          "options": ["YES", "NO", "NOT GIVEN"],
+          "accepted_answers": ["NO"],
+          "explanation": "Paragraph B notes Ballantyne observes trespassers are rarely charlatans motivated by financial fraud, attributing the problem to a transfer illusion."
+        },
+        {
+          "number": 29,
+          "type": "YNNG",
+          "prompt": "Strict enforcement of disciplinary boundaries could sometimes obstruct valuable scientific insights offered by outsiders.",
+          "options": ["YES", "NO", "NOT GIVEN"],
+          "accepted_answers": ["YES"],
+          "explanation": "Paragraph C cites Wegener and Alvarez and notes Gerken's warning that rigid labelling risks letting insiders dismiss legitimate challenges."
+        },
+        {
+          "number": 30,
+          "type": "YNNG",
+          "prompt": "Luis Alvarez won his Nobel Prize specifically for discovering the Cretaceous asteroid-impact layer in Italy.",
+          "options": ["YES", "NO", "NOT GIVEN"],
+          "accepted_answers": ["NOT GIVEN"],
+          "explanation": "Paragraph C mentions physicist Luis Alvarez's asteroid-impact hypothesis with his geologist son, without stating what won him a Nobel Prize."
+        },
+        {
+          "number": 31,
+          "type": "YNNG",
+          "prompt": "The writer believes acknowledging the limits of one's own expertise reinforces rather than weakens scholarly credibility.",
+          "options": ["YES", "NO", "NOT GIVEN"],
+          "accepted_answers": ["YES"],
+          "explanation": "Paragraph F concludes genuine intellectual authority is strengthened, not diminished, when eminent scholars openly admit a topic lies outside their competence."
+        },
+        {
+          "number": 32,
+          "type": "FILL_BLANK",
+          "prompt": "Cognitive distortion described by Ballantyne in which mastery of one field blinds scholars to subtleties in unfamiliar domains: the ______ illusion (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["transfer"],
+          "explanation": "Paragraph B explains mastery of one rigorous discipline breeds an invisible 'transfer illusion'."
+        },
+        {
+          "number": 33,
+          "type": "FILL_BLANK",
+          "prompt": "Home scientific field of Alfred Wegener before he formulated the theory of continental drift: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["meteorology", "meteorologist"],
+          "explanation": "Paragraph C notes Alfred Wegener was a meteorologist by training."
+        },
+        {
+          "number": 34,
+          "type": "FILL_BLANK",
+          "prompt": "Statistical caveats regularly cited by cautious domain experts that make broadcast producers less eager to invite them: confidence ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["intervals"],
+          "explanation": "Paragraph D reports producers prefer charismatic generalists over domain specialists who qualify forecasts with confidence intervals."
+        },
+        {
+          "number": 35,
+          "type": "FILL_BLANK",
+          "prompt": "Psychological bias causing lay audiences to trust an astrophysicist on epidemiology solely due to unrelated fame: the ______ effect (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["halo"],
+          "explanation": "Paragraph E explains reputational prestige amplifies susceptibility through the 'halo effect'."
+        },
+        {
+          "number": 36,
+          "type": "FILL_BLANK",
+          "prompt": "Journalistic practice advocated in Paragraph F to clarify whether an interviewee actually publishes in the topic discussed: ______ disclosure (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["scope"],
+          "explanation": "Paragraph F urges science journalists to adopt 'scope disclosure' as a routine norm."
+        },
+        {
+          "number": 37,
+          "type": "MCQ",
+          "prompt": "Why does the writer cite Linus Pauling's vitamin C campaign in Paragraph B?",
+          "options": [
+            "A. To demonstrate that chemical credentials are inherently less rigorous than clinical medicine",
+            "B. To illustrate how supreme mastery in one discipline does not immunise a scholar against overreach elsewhere",
+            "C. To show that double-blind trials were not yet standard practice during the late twentieth century",
+            "D. To argue that Nobel laureates should be barred from participating in public health debates"
+          ],
+          "accepted_answers": ["B", "B. To illustrate how supreme mastery in one discipline does not immunise a scholar against overreach elsewhere"],
+          "explanation": "Paragraph B uses Pauling as the canonical example of how genuine eminence in chemistry still led to overconfident claims contradicting clinical trials."
+        },
+        {
+          "number": 38,
+          "type": "MCQ",
+          "prompt": "According to Paragraph D, what primarily separates productive interdisciplinary collaboration from epistemic trespassing?",
+          "options": [
+            "A. Holding formal dual doctoral degrees in both academic departments",
+            "B. Avoiding public broadcasting until a hypothesis achieves universal consensus",
+            "C. Engaging directly with the target field's peer-review standards and domain co-authors",
+            "D. Restricting cross-disciplinary critiques strictly to historical geology"
+          ],
+          "accepted_answers": ["C", "C. Engaging directly with the target field's peer-review standards and domain co-authors"],
+          "explanation": "Paragraph D argues the line hinges on procedural humility—submitting conjectures to the target field's standards and co-authoring with specialists."
+        },
+        {
+          "number": 39,
+          "type": "MCQ",
+          "prompt": "What striking detail emerged from David Dunning's experimental vignettes in Paragraph E?",
+          "options": [
+            "A. Lay readers ignored explicit reminders that the speaker's field was unrelated to the policy claim",
+            "B. Public-health statisticians outperformed astrophysicists whenever confidence intervals were omitted",
+            "C. Social-media rebuttals swiftly reversed halo-effect credibility gains within forty-eight hours",
+            "D. Participants trusted mid-career researchers more than Nobel laureates on urban housing"
+          ],
+          "accepted_answers": ["A", "A. Lay readers ignored explicit reminders that the speaker's field was unrelated to the policy claim"],
+          "explanation": "Paragraph E highlights that participants still rated the astrophysicist more credible even when explicitly reminded astrophysics had no bearing on disease."
+        },
+        {
+          "number": 40,
+          "type": "MCQ",
+          "prompt": "What is the writer's overall recommendation in Paragraph F for reducing epistemic trespassing?",
+          "options": [
+            "A. Relying primarily on scholars' personal pledges to speak more modestly in interviews",
+            "B. Creating structural advisory rosters and journalistic disclosure norms clarifying domain relevance",
+            "C. Prohibiting academics from commenting outside their exact PhD dissertation title",
+            "D. Replacing peer-reviewed directories with algorithmic media verification scores"
+          ],
+          "accepted_answers": ["B", "B. Creating structural advisory rosters and journalistic disclosure norms clarifying domain relevance"],
+          "explanation": "Paragraph F calls for institutional incentives—separate domain advisory rosters and routine journalistic scope disclosure—rather than mere personal exhortations."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,497 @@
+{
+  "mock_number": 4,
+  "exam_standard": "2026 CD-IELTS",
+  "pool_type": "practice_bank",
+  "difficulty_tier": "hard_band9",
+  "slug": "academic-hard-practice-04",
+  "title": "Hard Practice 04 — Ottoman Tiled Cisterns, Ferrofluid Thermal Engines & Memory Reconsolidation",
+  "exam_track": "Academic",
+  "duration_minutes": 60,
+  "passages_json": [
+    {
+      "id": "p1",
+      "title": "Passage 1: Seismic Vaulting and Waterproof Lime Plasters in Anatolian Cisterns (Q1–13)",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Standing atop the volatile North Anatolian Fault Zone, late medieval and Ottoman towns across western Turkey confronted an acute urban engineering dilemma: how to store tens of thousands of cubic metres of potable winter rainwater inside subterranean masonry chambers capable of enduring severe seismic shear without cracking dry. While imperial Istanbul inherited colossal Byzantine brick reservoirs, provincial Anatolian hubs such as Bursa, Amasya, and Kayseri perfected a distinctive vernacular tradition of domed stone cisterns and tiled water vaults between the fourteenth and seventeenth centuries. Long dismissed by colonial architectural surveys as mere copies of Roman prototypes, recent structural finite-element analyses reveal subtle masonry innovations engineered specifically to dissipate lateral earthquake accelerations. Archival municipal chronicles confirm that dozens of these vaulted reservoirs remained watertight immediately after devastating seventeenth-century tremors that toppled neighbouring tall stone minarets and rigid stone bridges."
+        },
+        {
+          "label": "B",
+          "text": "The structural resilience of these Anatolian water vaults rested first on composite wall geometry rather than brute stone mass. Instead of constructing monolithic rigid walls—which fracture explosively along diagonal shear planes during strong ground tremors—Ottoman master masons embedded horizontal timber tie-beams, typically seasoned juniper or cedar, inside continuous cavities running through the cut-limestone masonry every 1.5 metres of vertical height. Under cyclic earthquake shaking, these concealed wooden belts acted as ductile tension bands, absorbing tensile strain and preventing outer ashlar skins from delaminating away from the rubble-mortar core. Complementary cross-vaulted brick bays divided hydrostatic thrust evenly across stubby octagonal stone piers, ensuring that even if one corner arch settled slightly atop soft alluvial clay, adjacent bays redistributed load smoothly without triggering progressive roof collapse across the water chamber."
+        },
+        {
+          "label": "C",
+          "text": "Equally critical to long-term water retention was the chemistry of the interior waterproof lining, termed horasan plaster by Ottoman guilds—an evolved hydraulic mortar combining slaked aerial lime with finely ground low-fired brick dust and, in several Bursa archival accounts, small admixtures of linseed oil and goat-hair fibres. Laboratory petrography conducted at Middle East Technical University revealed that firing clay bricks below 850 degrees Celsius preserves reactive amorphous silica and alumina, which react slowly with calcium hydroxide in damp underground chambers to crystallise microscopic calcium-silicate-hydrate gels. Remarkably, whenever minor seismic tremors opened hairline fissures under half a millimetre wide, unhydrated lime nodules dissolved in stored cistern water and re-precipitated calcite across the crack, granting the lining an autonomous self-sealing capacity. Applying three progressively finer plaster coats burnished smooth with river pebbles further reduced surface capillary porosity, preventing slow seepage through deep hydrostatic wall joints."
+        },
+        {
+          "label": "D",
+          "text": "Hydrological cleanliness inside enclosed urban cisterns demanded continuous thermal and biological management as well. Unlike open desert tanks plagued by mosquito larvae and windblown grit, Ottoman architects capped vaulted reservoirs with narrow louvered stone ventilation shafts oriented perpendicular to prevailing summer breezes. This chimney geometry generated gentle passive evaporative convection across the water surface, holding summer water temperatures near twelve degrees Celsius while excluding sunlight needed for photosynthetic algae. Furthermore, archival vakıf endowment deeds specify salaried municipal inspectors—known as su yolcu, or water-way guardians—obligated to inspect ceramic intake settling traps every spring before snowmelt runoff entered the main storage vault. Stepped sedimentation chambers installed immediately upstream of the cistern wall forced heavier mineral grit and autumn leaf litter to drop out before reaching the sealed potable chamber, sparing crews frequent drain-downs during scarce dry summers."
+        },
+        {
+          "label": "E",
+          "text": "Nevertheless, modern conservation engineers attempting to rehabilitate historic Anatolian cisterns have repeatedly triggered catastrophic damage by substituting ordinary Portland cement for traditional lime-pozzolan mortar. Because modern Portland cement cures into an ultra-stiff, vapour-impermeable crust, it traps soluble groundwater salts behind the historic brick face; as salts crystallise during seasonal drying, internal expansion spalls away centuries-old stone carvings within a single decade. Worse still, rigid cement patches concentrate earthquake shear stress directly at the boundary between old lime mortar and modern repair concrete, turning a flexible seismic damping system into a brittle failure zone. Field surveys conducted across twelve restored Anatolian bathhouses and reservoirs in the 1990s documented severe plaster blistering almost exclusively where twentieth-century contractors had sprayed dense cement renders over breathable medieval lime substrates."
+        },
+        {
+          "label": "F",
+          "text": "Encouragingly, collaborative heritage guidelines drafted across Turkey and Greece over the past decade now mandate strictly reversible lime-pozzolan repairs calibrated to match original porosity and elastic modulus. Beyond cultural preservation, contemporary seismic researchers view Anatolian timber-laced vaults and self-sealing lime plasters with renewed practical respect: in an era demanding low-carbon urban water storage resilient to both drought and tectonic hazard, centuries-old vernacular masonry offers tested empirical blueprints that modern high-energy steel-and-cement tanks are only beginning to rediscover. By integrating passive chimney cooling, stepped sedimentation traps, and ductile timber banding into regional municipal planning, modern civil engineers can lower embodied carbon while building subterranean civic infrastructure engineered to endure across multiple geological centuries. Comparative life-cycle assessments confirm that replacing rigid concrete tank liners with blended pozzolanic mortars reduces repair frequency dramatically across active seismic corridors."
+        }
+      ],
+      "questions": [
+        {
+          "number": 1,
+          "type": "TFNG",
+          "prompt": "Recent structural modelling supports earlier colonial surveys claiming provincial Ottoman water vaults merely replicated standard Roman designs.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["FALSE"],
+          "explanation": "Paragraph A contrasts colonial surveys dismissing them as Roman copies with finite-element analyses revealing subtle masonry innovations against lateral seismic forces."
+        },
+        {
+          "number": 2,
+          "type": "TFNG",
+          "prompt": "Concealed timber belts spaced inside limestone walls helped hold masonry layers together under horizontal earthquake stress.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["TRUE"],
+          "explanation": "Paragraph B explains horizontal juniper or cedar tie-beams acted as ductile tension bands absorbing strain and stopping outer skins from delaminating."
+        },
+        {
+          "number": 3,
+          "type": "TFNG",
+          "prompt": "Firing clay bricks above 1,100 degrees Celsius maximised the chemical reactivity required for Ottoman hydraulic plaster.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["FALSE"],
+          "explanation": "Paragraph C notes firing clay bricks below 850 degrees Celsius preserved reactive amorphous silica and alumina."
+        },
+        {
+          "number": 4,
+          "type": "TFNG",
+          "prompt": "Municipal water-way guardians in Bursa received higher annual stipends than master bridge architects.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["NOT GIVEN"],
+          "explanation": "Paragraph D mentions salaried su yolcu inspectors in vakıf endowment deeds, but makes no salary comparison with bridge architects."
+        },
+        {
+          "number": 5,
+          "type": "TFNG",
+          "prompt": "Patching historic cistern masonry with ordinary Portland cement can hasten stone flaking by trapping migrating groundwater salts.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["TRUE"],
+          "explanation": "Paragraph E explains impermeable Portland cement traps soluble groundwater salts whose crystallisation spalls away historic stone within a decade."
+        },
+        {
+          "number": 6,
+          "type": "FILL_BLANK",
+          "prompt": "Vertical interval separating horizontal timber tie-beams embedded inside Anatolian cistern walls: every ______ metres (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": ["1.5", "one and a half", "one point five"],
+          "explanation": "Paragraph B specifies horizontal timber tie-beams ran inside wall cavities every 1.5 metres of vertical height."
+        },
+        {
+          "number": 7,
+          "type": "FILL_BLANK",
+          "prompt": "Natural fibrous additive recorded alongside linseed oil in Bursa archival plaster recipes: ______ fibres (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["goat-hair"],
+          "explanation": "Paragraph C mentions small admixtures of linseed oil and goat-hair fibres in Bursa archival accounts."
+        },
+        {
+          "number": 8,
+          "type": "FILL_BLANK",
+          "prompt": "Mineral re-precipitated by unhydrated lime nodules to seal microscopic seismic cracks autonomously: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["calcite"],
+          "explanation": "Paragraph C states unhydrated lime nodules dissolved in cistern water and re-precipitated calcite across hairline fissures."
+        },
+        {
+          "number": 9,
+          "type": "FILL_BLANK",
+          "prompt": "Approximate summer water temperature maintained inside enclosed vaults through louvered passive ventilation: near ______ degrees Celsius (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": ["12", "twelve"],
+          "explanation": "Paragraph D reports passive evaporative convection held summer water temperatures near twelve degrees Celsius."
+        },
+        {
+          "number": 10,
+          "type": "FILL_BLANK",
+          "prompt": "Charitable trust records specifying the spring maintenance duties of salaried water-way guardians: ______ endowment deeds (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["vakıf", "vakif"],
+          "explanation": "Paragraph D cites archival vakıf endowment deeds obligating su yolcu inspectors to check intake settling traps every spring."
+        },
+        {
+          "number": 11,
+          "type": "MCQ",
+          "prompt": "Why were the ventilation chimneys on Ottoman cisterns fitted with narrow stone louvers?",
+          "options": [
+            "A. To funnel rainwater directly from rooftop gutters into the main vault",
+            "B. To cool stored water passively while blocking sunlight that promotes algal growth",
+            "C. To vent excess humidity that would otherwise dissolve horasan plaster",
+            "D. To allow spring inspectors to lower buckets without opening stone doors"
+          ],
+          "accepted_answers": ["B", "B. To cool stored water passively while blocking sunlight that promotes algal growth"],
+          "explanation": "Paragraph D explains louvered shafts generated evaporative convection holding water near 12°C while excluding sunlight needed for photosynthetic algae."
+        },
+        {
+          "number": 12,
+          "type": "MCQ",
+          "prompt": "Besides salt damage, what second structural hazard arises when Portland cement is applied to Ottoman vaults?",
+          "options": [
+            "A. Cement alkalinity rapidly rots concealed juniper tie-beams",
+            "B. Stiff cement interfaces concentrate earthquake shear stress at repair boundaries",
+            "C. High thermal conductivity raises summer reservoir temperatures above twenty degrees",
+            "D. Excess lime runoff blocks municipal ceramic settling traps"
+          ],
+          "accepted_answers": ["B", "B. Stiff cement interfaces concentrate earthquake shear stress at repair boundaries"],
+          "explanation": "Paragraph E warns rigid cement patches concentrate earthquake shear stress at boundaries with old lime mortar, creating brittle failure zones."
+        },
+        {
+          "number": 13,
+          "type": "MCQ",
+          "prompt": "What contemporary relevance does Paragraph F attribute to Anatolian cistern construction?",
+          "options": [
+            "A. It shows steel-and-cement reservoirs should be outlawed across seismic belts",
+            "B. It demonstrates low-carbon passive masonry strategies useful for resilient urban water storage",
+            "C. It proves historical endowment taxes remain the cheapest way to finance modern utilities",
+            "D. It reveals why Greek and Turkish cities abandoned subterranean storage after 1700"
+          ],
+          "accepted_answers": ["B", "B. It demonstrates low-carbon passive masonry strategies useful for resilient urban water storage"],
+          "explanation": "Paragraph F notes centuries-old timber-laced vaults and self-sealing plasters offer tested blueprints for low-carbon, drought- and quake-resilient storage."
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "title": "Passage 2: Thermomagnetic Ferrofluid Convection Loops for Waste-Heat Recovery (Q14–26)",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Roughly sixty percent of primary energy consumed across global manufacturing, data centres, and thermal power stations dissipates unused into the atmosphere as low-grade waste heat below one hundred and fifty degrees Celsius. Recovering electrical or mechanical work from such lukewarm thermal streams remains stubbornly uneconomical with conventional steam turbines or organic Rankine cycles, whose rotary pumps, shaft seals, and bearings suffer friction losses and mechanical wear that quickly outweigh modest thermodynamic yields. Seeking silent, zero-moving-part alternatives, fluid physicists have revisited an exotic class of engineered colloidal liquids first synthesised for NASA spacecraft fuel control in 1963: magnetic ferrofluids. Originally formulated to position rocket propellants cleanly inside weightless tanks using magnetic fields, these responsive suspensions have recently re-emerged as promising thermal working fluids for autonomous waste-heat circulation."
+        },
+        {
+          "label": "B",
+          "text": "A ferrofluid consists of nanoscale ferromagnetic particles—typically magnetite or manganese-zinc ferrite crystals roughly ten nanometres in diameter—suspended stably inside a synthetic hydrocarbon or fluorinated carrier oil. Left uncoated, magnetic attraction would instantly clump those particles into useless sludge; consequently, chemists coat every nanoparticle with a molecular surfactant shell whose steric repulsion keeps the colloid fluid even inside intense magnetic gradients. Crucially, the magnetisation strength of these nanoparticles declines steeply as temperature rises toward a material-specific threshold called the Curie temperature—a temperature sensitivity that unlocks self-pumping thermomagnetic convection. Because particle diameters remain small enough for random Brownian thermal agitation to overcome gravitational settling, properly formulated colloids remain uniformly dispersed across years of idle storage without separating into solid sediment. Adjusting particle volume fraction between three and eight percent allows fluid engineers to strike a delicate balance between strong magnetic body forces and acceptable pumping viscosity across miniature heat-exchanger channels."
+        },
+        {
+          "label": "C",
+          "text": "In a closed thermomagnetic loop, a stationary permanent magnet is positioned immediately adjacent to the heat source—such as a hot server-rack cold plate or solar thermal absorber. Cool ferrofluid entering the magnetic field experiences a strong inward magnetic body force; as it absorbs waste heat from the wall, however, its temperature rises, weakening its magnetic susceptibility sharply. Because incoming cooler, more strongly magnetised fluid is pulled forcefully into the high-field zone, it continuously displaces the warmed, weakly magnetised fluid downstream toward a radiator fin—driving brisk silent circulation entirely without mechanical impellers, external power cables, or rotating shaft seals. Remarkably, the circulation velocity scales automatically with thermal load: whenever the heat source spikes hotter, the sharper magnetisation differential accelerates flow proportionally without requiring electronic thermostats or variable-speed pump controllers."
+        },
+        {
+          "label": "D",
+          "text": "Recent benchtop prototypes at ETH Zurich and the Indian Institute of Technology Madras have pushed thermomagnetic loops beyond passive cooling into direct micro-power generation. By wrapping copper induction coils around the pulsating loop segment or coupling the self-circulating stream to a miniature Faraday magnetohydrodynamic channel, teams converted lukewarm eighty-degree industrial exhaust into steady milliwatt-scale currents sufficient to power wireless industrial vibration sensors. Equally promising, because ferrofluid pumping responds solely to magnetic gradients rather than gravitational buoyancy, thermomagnetic cooling loops operate identically upside down or inside orbital microgravity where ordinary natural convection fails completely. In high-density power-electronics modules, compact millimetre-scale ferrofluid channels have also demonstrated superior hotspot uniformity compared with passive copper heat pipes prone to dry-out during sudden transient surges."
+        },
+        {
+          "label": "E",
+          "text": "Despite elegant physics, formidable material-science hurdles currently block gigawatt-scale factory deployment. Most commercial magnetite ferrofluids exhibit Curie temperatures above five hundred degrees Celsius—far too high to generate steep magnetisation slopes across lukewarm sixty-to-ninety-degree heat exchangers. While doping ferrite nanoparticles with zinc or gadolinium successfully lowers the Curie transition near room temperature, it simultaneously cuts saturation magnetisation, shrinking the driving pressure head. Moreover, prolonged thermal cycling above one hundred and twenty degrees gradually degrades organic surfactant coatings, causing progressive particle agglomeration and viscous thickening after several thousand operating hours. High viscosity in fluorinated carrier oils further imposes steep frictional drag inside narrow tubes, limiting loop lengths to tens of centimetres rather than sprawling factory-wide piping networks. Developing thermally robust silane-grafted nanoparticle shells therefore remains the central chemistry bottleneck separating benchtop demonstrations from industrial waste-heat retrofits."
+        },
+        {
+          "label": "F",
+          "text": "Consequently, thermal-systems engineers increasingly view ferrofluid loops not as replacements for utility-scale steam turbines, but as hyper-reliable niche workhorses where maintenance access is impossible and vibration is intolerable. Deep-space satellite radiators, hermetically sealed submarine electronics, and autonomous off-grid industrial telemetry nodes all prize decades of silent, seal-free operation over raw Carnot conversion efficiency. If next-generation ionic-liquid carrier fluids can eliminate surfactant breakdown above one hundred and fifty degrees, thermomagnetic convection could carve out a durable foothold at the quiet frontier of waste-heat engineering. By matching novel magnetic colloids to compact, maintenance-free edge hardware rather than chasing central power-plant scale, researchers are steering a half-century-old aerospace curiosity toward practical terrestrial deployment. Standardising long-duration accelerated ageing protocols across industrial laboratories will nevertheless remain essential before aerospace contractors certify magnetic colloids for twenty-year orbital thermal control."
+        }
+      ],
+      "questions": [
+        {
+          "number": 14,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the best heading for Paragraph B (Ferrofluid Thermal Engines):",
+          "options": [
+            "i. Colloidal chemistry and temperature-dependent magnetism",
+            "ii. Self-sustaining silent fluid circulation driven by a stationary magnet",
+            "iii. Emerging micro-power prototypes and microgravity cooling advantages",
+            "iv. Trade-offs in Curie-point tuning and long-term coating breakdown",
+            "v. Targeted seal-free roles where reliability outweighs peak efficiency"
+          ],
+          "accepted_answers": ["i", "i. Colloidal chemistry and temperature-dependent magnetism"],
+          "explanation": "Paragraph B describes nanoparticle composition, steric surfactant shells preventing clumping, and Curie-temperature magnetisation decline."
+        },
+        {
+          "number": 15,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the best heading for Paragraph C (Ferrofluid Thermal Engines):",
+          "options": [
+            "i. Colloidal chemistry and temperature-dependent magnetism",
+            "ii. Self-sustaining silent fluid circulation driven by a stationary magnet",
+            "iii. Emerging micro-power prototypes and microgravity cooling advantages",
+            "iv. Trade-offs in Curie-point tuning and long-term coating breakdown",
+            "v. Targeted seal-free roles where reliability outweighs peak efficiency"
+          ],
+          "accepted_answers": ["ii", "ii. Self-sustaining silent fluid circulation driven by a stationary magnet"],
+          "explanation": "Paragraph C details how cooler magnetised ferrofluid displaces heated weakly magnetised fluid around a closed loop without mechanical pumps."
+        },
+        {
+          "number": 16,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the best heading for Paragraph D (Ferrofluid Thermal Engines):",
+          "options": [
+            "i. Colloidal chemistry and temperature-dependent magnetism",
+            "ii. Self-sustaining silent fluid circulation driven by a stationary magnet",
+            "iii. Emerging micro-power prototypes and microgravity cooling advantages",
+            "iv. Trade-offs in Curie-point tuning and long-term coating breakdown",
+            "v. Targeted seal-free roles where reliability outweighs peak efficiency"
+          ],
+          "accepted_answers": ["iii", "iii. Emerging micro-power prototypes and microgravity cooling advantages"],
+          "explanation": "Paragraph D covers Zurich/Madras milliwatt induction prototypes and gravity-independent operation in orbital microgravity."
+        },
+        {
+          "number": 17,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the best heading for Paragraph E (Ferrofluid Thermal Engines):",
+          "options": [
+            "i. Colloidal chemistry and temperature-dependent magnetism",
+            "ii. Self-sustaining silent fluid circulation driven by a stationary magnet",
+            "iii. Emerging micro-power prototypes and microgravity cooling advantages",
+            "iv. Trade-offs in Curie-point tuning and long-term coating breakdown",
+            "v. Targeted seal-free roles where reliability outweighs peak efficiency"
+          ],
+          "accepted_answers": ["iv", "iv. Trade-offs in Curie-point tuning and long-term coating breakdown"],
+          "explanation": "Paragraph E explains why zinc/gadolinium doping lowers saturation magnetisation and how heat cycling degrades organic surfactant coatings."
+        },
+        {
+          "number": 18,
+          "type": "TFNG",
+          "prompt": "Magnetic ferrofluids were originally invented in the 1960s specifically to generate electricity inside commercial data centres.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["FALSE"],
+          "explanation": "Paragraph A states magnetic ferrofluids were first synthesised for NASA spacecraft fuel control in 1963."
+        },
+        {
+          "number": 19,
+          "type": "TFNG",
+          "prompt": "Thermomagnetic ferrofluid cooling loops rely on gravitational buoyancy and therefore fail to circulate in zero-gravity orbit.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["FALSE"],
+          "explanation": "Paragraph D explicitly states thermomagnetic loops respond solely to magnetic gradients and operate identically in orbital microgravity where natural convection fails."
+        },
+        {
+          "number": 20,
+          "type": "TFNG",
+          "prompt": "ETH Zurich has already licensed its ionic-liquid ferrofluid radiators for deployment on European telecommunications satellites.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["NOT GIVEN"],
+          "explanation": "Paragraph D and Paragraph F discuss ETH Zurich benchtop prototypes and future ionic-liquid carrier fluids, without mentioning commercial satellite licensing."
+        },
+        {
+          "number": 21,
+          "type": "FILL_BLANK",
+          "prompt": "Approximate share of global industrial primary energy lost as low-grade waste heat under 150°C: roughly ______ percent (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": ["60", "sixty"],
+          "explanation": "Paragraph A reports roughly sixty percent of primary energy dissipates unused below 150 degrees Celsius."
+        },
+        {
+          "number": 22,
+          "type": "FILL_BLANK",
+          "prompt": "Molecular coating wrapped around magnetic nanoparticles to prevent them clumping inside carrier oils: a ______ shell (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["surfactant"],
+          "explanation": "Paragraph B explains chemists coat every nanoparticle with a molecular surfactant shell whose steric repulsion prevents clumping."
+        },
+        {
+          "number": 23,
+          "type": "FILL_BLANK",
+          "prompt": "Temperature threshold toward which nanoparticle magnetisation drops sharply, enabling self-pumping loops: the ______ temperature (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["Curie"],
+          "explanation": "Paragraph B defines this material-specific threshold as the Curie temperature."
+        },
+        {
+          "number": 24,
+          "type": "FILL_BLANK",
+          "prompt": "Temperature ceiling above which extended cycling currently degrades organic nanoparticle coatings: ______ degrees Celsius (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": ["120", "one hundred and twenty", "one hundred twenty"],
+          "explanation": "Paragraph E notes prolonged thermal cycling above one hundred and twenty degrees gradually degrades organic surfactant coatings."
+        },
+        {
+          "number": 25,
+          "type": "MCQ",
+          "prompt": "What trade-off complicates doping ferrite nanoparticles with zinc or gadolinium?",
+          "options": [
+            "A. It raises the Curie temperature well above five hundred degrees Celsius",
+            "B. It lowers the Curie point usefully but weakens saturation magnetisation and pumping pressure",
+            "C. It turns fluorinated carrier oils electrically conductive inside copper coils",
+            "D. It prevents steric repulsion shells from bonding to ten-nanometre crystals"
+          ],
+          "accepted_answers": ["B", "B. It lowers the Curie point usefully but weakens saturation magnetisation and pumping pressure"],
+          "explanation": "Paragraph E states zinc/gadolinium doping lowers the Curie transition near room temperature while cutting saturation magnetisation and driving pressure head."
+        },
+        {
+          "number": 26,
+          "type": "MCQ",
+          "prompt": "In which settings do engineers consider ferrofluid loops most practically competitive?",
+          "options": [
+            "A. Replacing gigawatt coal and nuclear steam turbines at utility stations",
+            "B. Sealed, vibration-sensitive environments where zero-maintenance longevity beats peak efficiency",
+            "C. High-temperature metallurgical furnaces operating above five hundred degrees Celsius",
+            "D. Household heating boilers requiring rapid mechanical flow regulation"
+          ],
+          "accepted_answers": ["B", "B. Sealed, vibration-sensitive environments where zero-maintenance longevity beats peak efficiency"],
+          "explanation": "Paragraph F identifies satellites, sealed submarine electronics, and off-grid sensors where seal-free silence and longevity outweigh raw Carnot efficiency."
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "title": "Passage 3: Destabilisation Windows in Therapeutic Emotional Memory Reconsolidation (Q27–40)",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Throughout most of the twentieth century, neurobiology adhered to a comforting architectural metaphor known as consolidation theory: once a newly encoded memory completed a brief hours-long cascade of protein synthesis, its synaptic trace hardened permanently like drying concrete inside cortical networks. Under this classic model, exposure therapies for post-traumatic stress disorder or severe phobias never erased the underlying fear engram; they merely constructed a rival inhibitory 'safety memory' inside the prefrontal cortex that struggled to suppress the intact amygdala fear circuit—explaining why extinguished phobias so frustratingly relapsed under acute stress or unfamiliar contexts. Clinicians therefore accepted high post-treatment relapse rates as an unavoidable biological ceiling imposed by immutable emotional engrams stored deep within subcortical limbic structures. For generations of psychotherapists, symptom management centred on reinforcing fragile cortical inhibition through repetitive behavioural rehearsal rather than aspiring to modify the original traumatic memory directly."
+        },
+        {
+          "label": "B",
+          "text": "That static paradigm fractured dramatically in 2000 when neuroscientist Karim Nader and colleagues at New York University published a startling rodent experiment. After conditioning rats to freeze at an auditory tone paired with mild foot shock—and waiting days for full consolidation—Nader briefly replayed the tone alone to reactivate the dormant trace, immediately infusing anisomycin, a protein-synthesis blocker, directly into the lateral amygdala. Twenty-four hours later, the rats exhibited practically zero fear response to the tone, whereas control animals receiving the exact same drug without prior memory reactivation remained terrified. Retrieving a consolidated memory, Nader concluded, briefly returns its synaptic scaffolding to a labile, malleable state requiring fresh protein synthesis—'reconsolidation'—to restabilise. Follow-up molecular studies confirmed that blocking intracellular NMDA receptors prior to reactivation prevented destabilisation altogether, demonstrating that memory unlocking is an active biochemical gate rather than passive decay."
+        },
+        {
+          "label": "C",
+          "text": "Translating reconsolidation into human clinical psychiatry proved immediately electrifying, because anisomycin is far too toxic for human brains, yet common beta-adrenergic blockers such as propranolol selectively dampen emotional amygdala noradrenaline signalling without erasing factual autobiographical recall. In landmark trials at the University of Amsterdam led by Merel Kindt, spider-phobic volunteers briefly encountered a live tarantula to destabilise their fear network and ingested oral propranolol immediately afterward. Remarkably, most participants exhibited a sudden, durable collapse of physiological startle reflexes that persisted at one-year follow-up without erasing their conscious knowledge that spiders exist—raising tantalising hopes for single-session trauma cures. Even participants who had endured decades of severe avoidance reported being able to touch a live arachnid within days, showing neither spontaneous recovery nor context-dependent renewal."
+        },
+        {
+          "label": "D",
+          "text": "Over the past decade, however, large-scale clinical replications have injected sobering realism into reconsolidation enthusiasm, uncovering strict 'boundary conditions' that dictate whether retrieval actually unlocks a memory at all. Merely reminding a patient of a traumatic cue is insufficient; behavioural neuroscientists such as Marie Monfils and Daniela Schiller demonstrated that destabilisation requires a calibrated 'prediction error'—a surprising mismatch between what the brain expects to happen upon cue reactivation and what actually unfolds. If a reactivation session is too brief or totally predictable, the memory never becomes labile; conversely, if exposure drags on too long, the brain shifts into ordinary extinction learning rather than rewriting the original trace. Because therapists currently possess no real-time neuroimaging biomarker proving whether a given patient's trace has crossed that prediction-error threshold, clinical dosing often remains frustratingly hit-or-miss."
+        },
+        {
+          "label": "E",
+          "text": "Even trickier boundary conditions surround memory age and emotional severity. Remote, deeply entrenched childhood traumas—unlike tidy laboratory fear tones conditioned two days earlier—often undergo extensive cortical systems consolidation, rendering them stubbornly resistant to destabilisation inside standard outpatient protocols. Indeed, multi-centre randomised controlled trials testing propranolol reconsolidation for severe combat-related PTSD yielded far more modest symptom reductions than Kindt's tightly scripted spider-phobia experiments, prompting clinical researchers such as Roger Pitman to caution that human real-world trauma networks are entangled with identity, shame, and contextual triggers too complex for a single pharmacological reset. Tailoring retrieval scripts individually for each veteran while avoiding overwhelming emotional flooding demands seasoned clinical supervision far beyond simple pill administration. Moreover, chronic glucocorticoid exposure in long-standing trauma patients alters hippocampal plasticity itself, further narrowing the neurochemical window during which destabilisation can safely be induced."
+        },
+        {
+          "label": "F",
+          "text": "Simultaneously, ethicists have examined whether dampened emotional memory editing threatens authentic personal narrative or moral testimony in legal settings. Most bioethicists now dismiss dystopian fears of Hollywood-style 'mind wiping', noting that beta-blocker protocols attenuate visceral panic while leaving declarative episodic facts intact. Nevertheless, reconsolidation research has permanently transformed cognitive neuroscience's view of remembering itself: far from retrieving dusty archival recordings, every act of human recall represents a dynamic editorial revision—one whose therapeutic potential hinges on respecting the delicate precision of the brain's prediction-error gate. Integrating targeted behavioural reactivation with non-pharmacological updating techniques may ultimately expand reconsolidation's reach safely across anxiety disorders without sacrificing autobiographical continuity. Future clinical breakthroughs will depend less on discovering more potent amnestic compounds than on identifying objective physiological markers—such as pupil-dilation surges or electrodermal inflection points—that tell therapists precisely when a stubborn fear network has opened."
+        }
+      ],
+      "questions": [
+        {
+          "number": 27,
+          "type": "YNNG",
+          "prompt": "Under twentieth-century consolidation theory, successful exposure therapy permanently deleted fear circuits stored inside the amygdala.",
+          "options": ["YES", "NO", "NOT GIVEN"],
+          "accepted_answers": ["NO"],
+          "explanation": "Paragraph A explains classic theory held exposure therapy never erased the underlying fear engram, merely building a rival inhibitory safety memory."
+        },
+        {
+          "number": 28,
+          "type": "YNNG",
+          "prompt": "In Nader's 2000 experiment, rats given anisomycin without reactivating the tone memory still retained their fear response.",
+          "options": ["YES", "NO", "NOT GIVEN"],
+          "accepted_answers": ["YES"],
+          "explanation": "Paragraph B states control animals receiving the exact same drug without prior memory reactivation remained terrified."
+        },
+        {
+          "number": 29,
+          "type": "YNNG",
+          "prompt": "Merel Kindt's spider-phobia trials left volunteers unable to remember factual information about what tarantulas look like.",
+          "options": ["YES", "NO", "NOT GIVEN"],
+          "accepted_answers": ["NO"],
+          "explanation": "Paragraph C notes physiological startle reflexes collapsed without erasing participants' conscious declarative knowledge that spiders exist."
+        },
+        {
+          "number": 30,
+          "type": "YNNG",
+          "prompt": "Most European health insurance providers now reimburse single-session propranolol reconsolidation for severe childhood trauma.",
+          "options": ["YES", "NO", "NOT GIVEN"],
+          "accepted_answers": ["NOT GIVEN"],
+          "explanation": "Paragraph C and Paragraph E discuss Amsterdam trials and multi-centre PTSD studies, but make no mention of European health insurance reimbursement."
+        },
+        {
+          "number": 31,
+          "type": "YNNG",
+          "prompt": "The writer concludes that human memory retrieval functions more like active updating than passive playback of fixed files.",
+          "options": ["YES", "NO", "NOT GIVEN"],
+          "accepted_answers": ["YES"],
+          "explanation": "Paragraph F concludes that far from retrieving dusty archival recordings, every act of human recall represents a dynamic editorial revision."
+        },
+        {
+          "number": 32,
+          "type": "FILL_BLANK",
+          "prompt": "Brain structure whose intact fear circuit often caused extinguished phobias to relapse under traditional exposure therapy: the ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["amygdala"],
+          "explanation": "Paragraph A states the prefrontal safety memory struggled to suppress the intact amygdala fear circuit."
+        },
+        {
+          "number": 33,
+          "type": "FILL_BLANK",
+          "prompt": "Protein-synthesis inhibitor infused by Karim Nader into rodent brains immediately after tone reactivation: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["anisomycin"],
+          "explanation": "Paragraph B reports Nader immediately infused anisomycin, a protein-synthesis blocker, into the lateral amygdala."
+        },
+        {
+          "number": 34,
+          "type": "FILL_BLANK",
+          "prompt": "Oral beta-blocker administered to spider-phobic volunteers in Amsterdam to attenuate amygdala noradrenaline signalling: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["propranolol"],
+          "explanation": "Paragraph C explains Kindt's volunteers ingested oral propranolol immediately after destabilising their fear network."
+        },
+        {
+          "number": 35,
+          "type": "FILL_BLANK",
+          "prompt": "Cognitive mismatch required during cue reactivation to unlock a consolidated memory for updating: a calibrated ______ error (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["prediction"],
+          "explanation": "Paragraph D reports Monfils and Schiller demonstrated destabilisation requires a calibrated 'prediction error'."
+        },
+        {
+          "number": 36,
+          "type": "FILL_BLANK",
+          "prompt": "Alternative learning mode triggered if therapeutic cue exposure lasts too long, preventing erasure of the original trace: ______ learning (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["extinction"],
+          "explanation": "Paragraph D explains if exposure drags on too long, the brain shifts into ordinary extinction learning."
+        },
+        {
+          "number": 37,
+          "type": "MCQ",
+          "prompt": "Why was Nader's 2000 control group (drug without tone replay) essential to proving reconsolidation?",
+          "options": [
+            "A. It proved anisomycin only damages newly encoded memories under one hour old",
+            "B. It demonstrated that the memory had to be actively retrieved before becoming vulnerable to erasure",
+            "C. It confirmed rodents cannot tolerate oral propranolol inside laboratory cages",
+            "D. It showed auditory tones alone eliminate freezing behaviour within twenty-four hours"
+          ],
+          "accepted_answers": ["B", "B. It demonstrated that the memory had to be actively retrieved before becoming vulnerable to erasure"],
+          "explanation": "Paragraph B highlights that unreactivated controls remained terrified, proving retrieval itself returned the trace to a labile state."
+        },
+        {
+          "number": 38,
+          "type": "MCQ",
+          "prompt": "What makes timing a reconsolidation therapy session especially delicate according to Paragraph D?",
+          "options": [
+            "A. Propranolol loses potency unless taken exactly twenty-four hours before exposure",
+            "B. Too predictable a cue fails to destabilise the trace, while overly long exposure triggers standard extinction",
+            "C. Prediction errors only occur when patients encounter live spiders rather than photographs",
+            "D. Prefrontal safety memories block amygdala reactivation during morning sessions"
+          ],
+          "accepted_answers": ["B", "B. Too predictable a cue fails to destabilise the trace, while overly long exposure triggers standard extinction"],
+          "explanation": "Paragraph D details both sides of the narrow window: overly brief/predictable cues fail to unlock the trace, while overly long exposure shifts into extinction."
+        },
+        {
+          "number": 39,
+          "type": "MCQ",
+          "prompt": "Why did combat-PTSD propranolol trials produce weaker results than Amsterdam spider-phobia experiments?",
+          "options": [
+            "A. Older, complex real-world traumas undergo broad cortical consolidation entangled with identity",
+            "B. Combat veterans metabolised oral beta-blockers too rapidly to reach the amygdala",
+            "C. Multi-centre clinics mistakenly used toxic anisomycin instead of propranolol",
+            "D. Combat memories lack any physiological startle component amenable to modification"
+          ],
+          "accepted_answers": ["A", "A. Older, complex real-world traumas undergo broad cortical consolidation entangled with identity"],
+          "explanation": "Paragraph E explains remote traumas undergo cortical systems consolidation and are entangled with identity, shame, and complex contextual triggers."
+        },
+        {
+          "number": 40,
+          "type": "MCQ",
+          "prompt": "Why do most bioethicists reject dramatic cinema-style warnings about reconsolidation 'mind wiping'?",
+          "options": [
+            "A. Legal courts have already outlawed beta-blocker therapy for criminal witnesses",
+            "B. Current treatments quiet visceral fear reactions while preserving factual autobiographical recall",
+            "C. Reconsolidation effects always wear off completely before one-year follow-ups",
+            "D. Human memories cannot be altered once childhood cortical consolidation finishes"
+          ],
+          "accepted_answers": ["B", "B. Current treatments quiet visceral fear reactions while preserving factual autobiographical recall"],
+          "explanation": "Paragraph F notes bioethicists dismiss 'mind wiping' fears because beta-blocker protocols attenuate visceral panic while leaving declarative episodic facts intact."
+        }
+      ]
+    }
+  ]
+}

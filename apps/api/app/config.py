@@ -8,6 +8,7 @@ ROOT_DIR = Path(__file__).resolve().parents[3]
 DATA_DIR = ROOT_DIR / "data"
 AUDIO_DIR = DATA_DIR / "audio"
 AUDIO_CACHE_DIR = DATA_DIR / "audio_cache"
+BACKUP_DIR = DATA_DIR / "backups"
 AI_SETTINGS_PATH = DATA_DIR / "ai_settings.json"
 
 
@@ -42,3 +43,4 @@ settings = Settings()
 DATA_DIR.mkdir(parents=True, exist_ok=True)
 AUDIO_DIR.mkdir(parents=True, exist_ok=True)
 AUDIO_CACHE_DIR.mkdir(parents=True, exist_ok=True)
+BACKUP_DIR.mkdir(parents=True, exist_ok=True)

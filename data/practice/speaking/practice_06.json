@@ -1,0 +1,38 @@
+{
+  "mock_number": 6,
+  "slug": "speaking-hard-practice-06-bioethics-longevity",
+  "title": "Bioethics, Longevity & Genetic Intervention",
+  "category": "Science & Bioethics",
+  "difficulty": "Band 8.5-9.0",
+  "pool_type": "practice_bank",
+  "difficulty_tier": "hard_band9",
+  "part1_questions_json": [
+    "Do you follow medical or biotechnology breakthroughs in the news, or only when they affect your family?",
+    "If a simple genetic test could predict your risk of late-life illness, would you want to know the result?",
+    "How optimistic are you that people born today will remain physically healthy well past ninety?",
+    "Do you think preventive daily habits still matter more than advanced clinical treatments?",
+    "What medical innovation from the past century do you find most remarkable?"
+  ],
+  "part2_cue_card_json": {
+    "prompt": "Describe a scientific or medical advancement whose ethical boundaries you find genuinely ambiguous.",
+    "bullets": [
+      "what the technology or clinical technique does",
+      "how you first learned about its potential benefits",
+      "what unintended moral or social risks make you hesitate",
+      "and explain what safeguards you think should govern its use before widespread adoption"
+    ],
+    "prep_seconds": 60,
+    "speak_seconds": 120,
+    "rounding_off_questions": [
+      "Do most people you have discussed this topic with share your reservations?",
+      "Could strict international regulation realistically keep pace with this field?"
+    ]
+  },
+  "part3_questions_json": [
+    "Where should bioethicists draw the line between correcting inherited fatal disorders and enhancing non-medical human traits?",
+    "If expensive anti-aging therapies extended healthy human lifespans by thirty years, how would that reshape intergenerational wealth and career mobility?",
+    "Why do national ethics boards struggle to enforce uniform red lines when scientists can relocate research to more permissive jurisdictions?",
+    "Should public healthcare budgets prioritize extending the final years of life or improving early-childhood health equity?",
+    "How might routine prenatal or adult genetic screening subtly alter societal attitudes toward disability and human variation?"
+  ]
+}

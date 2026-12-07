@@ -1,0 +1,38 @@
+{
+  "mock_number": 7,
+  "slug": "speaking-hard-practice-07-maritime-logistics",
+  "title": "Maritime Trade, Ports & Invisible Logistics",
+  "category": "Global Economy",
+  "difficulty": "Band 8.5-9.0",
+  "pool_type": "practice_bank",
+  "difficulty_tier": "hard_band9",
+  "part1_questions_json": [
+    "Do you ever check country-of-origin labels on everyday household products before buying them?",
+    "Have you ever visited a major seaport, shipyard, or busy freight terminal?",
+    "How impatient do you feel when an international parcel is delayed by a few days?",
+    "Are coastal trade or river shipping routes historically important in the region where you live?",
+    "Do you think most consumers realize how far basic food ingredients travel before reaching local shelves?"
+  ],
+  "part2_cue_card_json": {
+    "prompt": "Describe a visit to a port, rail hub, or distribution center—or a documentary about one—that revealed how complex global supply chains are.",
+    "bullets": [
+      "what facility or logistics operation it featured",
+      "which specialized machinery, coordination, or human roles stood out",
+      "what surprised you most about the scale or vulnerability of the network",
+      "and explain how this changed the way you think about everyday consumer convenience"
+    ],
+    "prep_seconds": 60,
+    "speak_seconds": 120,
+    "rounding_off_questions": [
+      "Did that experience make you look differently at delivery charges when shopping online?",
+      "Would you find a career in global logistics and operations appealing?"
+    ]
+  },
+  "part3_questions_json": [
+    "Why does global maritime logistics remain largely invisible to citizens until a canal blockage or port strike triggers sudden shortages?",
+    "Are ultra-lean just-in-time supply chains fundamentally incompatible with national resilience during pandemics and climate shocks?",
+    "What ethical obligations do importing nations hold toward seafarers working under permissive flags of convenience far from home?",
+    "Should governments subsidize domestic manufacturing of strategic goods even if consumers must pay noticeably higher retail prices?",
+    "How might shifting Arctic shipping routes or extreme coastal droughts redraw geopolitical leverage over the next thirty years?"
+  ]
+}

@@ -1,0 +1,497 @@
+{
+  "mock_number": 5,
+  "exam_standard": "2026 CD-IELTS",
+  "pool_type": "practice_bank",
+  "difficulty_tier": "hard_band9",
+  "slug": "academic-hard-practice-05",
+  "title": "Hard Practice 05 — Inuit Snow Goggles, Piezoelectric Bone Remodelling & Municipal Bond Markets",
+  "exam_track": "Academic",
+  "duration_minutes": 60,
+  "passages_json": [
+    {
+      "id": "p1",
+      "title": "Passage 1: Slit-Aperture Optical Engineering in Pre-Contact Arctic Snow Goggles (Q1–13)",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Across the treeless expanse of the high Arctic during late spring, sunlight reflected off fresh wind-packed snow creates one of the harshest optical environments on Earth. Fresh dry snow reflects upwards of eighty-five percent of incident ultraviolet radiation—more than triple the albedo of open seawater—exposing unprotected eyes to painful corneal burns known clinically as photokeratitis, or snow blindness. Long before European glassmakers manufactured tinted sunglasses, Thule and Inuit artisans across Alaska, northern Canada, and Greenland engineered an extraordinarily effective ocular shield without a single pane of glass: carved eyewear known in Inuktitut as ilgaak or iggaak, fashioned from driftwood spruce, caribou antler, baleen, or walrus ivory. For mobile coastal hunters tracking marine mammals across dazzling spring floes for twelve hours at a stretch, losing visual acuity even temporarily could spell starvation or fatal disorientation amid shifting pressure leads."
+        },
+        {
+          "label": "B",
+          "text": "Rather than filtering sunlight through coloured transparent lenses, Arctic snow goggles exploited pure geometric optics through twin horizontal viewing slits measuring barely one to two millimetres in vertical height. Because ultraviolet intensity depends heavily on total angular light acceptance, restricting vertical aperture slashes incoming scattered snow-glare by more than ninety percent while retaining a surprisingly wide horizontal field of vision—vital for scanning sea-ice pressure ridges for seal breathing holes or approaching polar bears. Even more subtly, narrowing the aperture mimics a camera's pinhole diaphragm, increasing ocular depth of field and sharpening distant horizon focus for hunters with mild refractive astigmatism. Modern photometric bench tests on museum replicas confirm that adjusting slit height by even half a millimetre shifts retinal irradiance dramatically, allowing carvers to tailor light attenuation precisely to bright late-May glare versus dimmer March twilight."
+        },
+        {
+          "label": "C",
+          "text": "Close archaeological inspection of more than three hundred historic specimens held in Ottawa and Copenhagen museums reveals sophisticated surface treatments that casual observers routinely overlook. To prevent reflected ultraviolet rays from bouncing off pale carved ivory or wood straight into the wearer's pupils, makers deliberately blackened the concave interior chamber and bevelled slit walls using a matte paste blended from lamp soot, charred spruce resin, and seal-oil binder. Furthermore, carved eyebrow visors jutted slightly forward above the narrow slots to block direct overhead zenith rays, while a recessed nasal notch vented warm exhaled breath downward—solving the chronic fogging nightmare that still plagues modern polycarbonate ski goggles in sub-zero air. Braided caribou-sinew cords threaded through tiny drilled side-lugs anchored the contoured frame snugly across fur hood ruffs without conducting freezing metal chill against bare skin."
+        },
+        {
+          "label": "D",
+          "text": "Regional stylistic analysis by Arctic anthropologist Bryan Hood demonstrates that snow-goggle morphology evolved flexibly in response to local raw-material scarcity and hunting micro-habitats rather than conforming to a single rigid archetype. Along timber-poor central Canadian coasts, carvers favoured curved caribou antler soaked in hot broth to bend smoothly against individual cheekbones, whereas Bering Strait ivory craftsmen occasionally incised intricate geometric hunting talismans along outer rims. Intriguingly, several nineteenth-century Yup'ik wooden visors dispensed with enclosed chambers altogether, using a broad cantilevered brim darkened underneath—offering less wind protection during blizzards yet preserving unrestricted downward sightlines while paddling skin kayaks through broken pack ice. Excavated Thule strata from Ellesmere Island even yield miniature child-sized wooden goggles, confirming that ocular protection was taught systematically from early childhood alongside harpoon balance and ice-thickness reading."
+        },
+        {
+          "label": "E",
+          "text": "When Victorian polar expeditions led by British naval officers pushed into the Northwest Passage during the mid-nineteenth century, many European explorers initially mocked Indigenous slit goggles as primitive curiosities, preferring heavy wire-mesh side-shielded spectacles fitted with cobalt-blue or green tinted glass. Yet expedition diaries repeatedly record that glass lenses frosted opaque with condensed sweat within minutes of hauling sledges at minus thirty degrees Celsius, forcing frostbitten sailors either to walk blind or remove their spectacles and suffer crippling photokeratitis. Only pragmatic later explorers—notably Roald Amundsen and Vilhjalmur Stefansson—systematically adopted Indigenous wooden slit eyewear alongside fur parkas during overland winter crossings. Amundsen's own journals credited Netsilik Inuit winter engineering—including breathable slit eyewear and loose caribou clothing—as decisive margins separating disciplined polar survival from catastrophic Victorian attrition."
+        },
+        {
+          "label": "F",
+          "text": "In the twenty-first century, optometrists and industrial designers have rediscovered the elegance of slit-aperture optics for high-altitude rescue kits and emergency survival packs where scratched or fogged polymer lenses fail unpredictably. Because a carved wood or recycled-composite slit visor contains zero delicate anti-fog coatings and cannot shatter on rock impact, it remains indefinitely functional in extreme cold. Far from representing a quaint ethnographic artefact, pre-contact Arctic snow goggles exemplify how deep empirical mastery of physics can emerge entirely outside glass metallurgy—turning minimal material into precision survival optics. Contemporary mountain-medicine training manuals even teach stranded climbers to cut emergency cardboard slit visors in whiteout conditions, proving that millennia-old Inuit optical geometry still outperforms fragile consumer plastics when technology fails. Field trials across high-altitude glaciology camps confirm that simple slit apertures restore safe trail navigation even after standard ski goggles crack or ice over completely."
+        }
+      ],
+      "questions": [
+        {
+          "number": 1,
+          "type": "TFNG",
+          "prompt": "Fresh dry snow bounces back over three times as much ultraviolet radiation as open ocean water.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["TRUE"],
+          "explanation": "Paragraph A notes fresh dry snow reflects >85% of incident UV—more than triple the albedo of open seawater."
+        },
+        {
+          "number": 2,
+          "type": "TFNG",
+          "prompt": "Restricting vertical light entry through narrow horizontal slots severely blinded hunters to movement along the left and right horizon.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["FALSE"],
+          "explanation": "Paragraph B states the horizontal slits retained a surprisingly wide horizontal field of vision vital for scanning sea-ice ridges."
+        },
+        {
+          "number": 3,
+          "type": "TFNG",
+          "prompt": "Arctic makers deliberately darkened the inside surfaces of carved goggles to absorb stray internal glare.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["TRUE"],
+          "explanation": "Paragraph C explains makers blackened the concave interior chamber and slit walls with soot, resin, and seal oil to stop rays bouncing into pupils."
+        },
+        {
+          "number": 4,
+          "type": "TFNG",
+          "prompt": "Bering Strait carvers traded decorated ivory goggles extensively with Russian fur merchants for steel knives.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["NOT GIVEN"],
+          "explanation": "Paragraph D notes Bering Strait ivory craftsmen incised geometric talismans on outer rims, without mentioning trade with Russian merchants."
+        },
+        {
+          "number": 5,
+          "type": "TFNG",
+          "prompt": "Every nineteenth-century British naval expedition immediately switched to Inuit slit goggles upon reaching the Arctic.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["FALSE"],
+          "explanation": "Paragraph E notes many Victorian British explorers initially mocked slit goggles and preferred tinted glass spectacles; only pragmatic later explorers like Amundsen and Stefansson adopted them."
+        },
+        {
+          "number": 6,
+          "type": "FILL_BLANK",
+          "prompt": "Clinical medical term for ultraviolet corneal inflammation commonly known as snow blindness: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["photokeratitis"],
+          "explanation": "Paragraph A defines painful corneal burns from snow UV exposure clinically as photokeratitis."
+        },
+        {
+          "number": 7,
+          "type": "FILL_BLANK",
+          "prompt": "Optical camera component whose depth-of-field sharpening effect is naturally replicated by narrow goggle slits: a ______ diaphragm (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["pinhole"],
+          "explanation": "Paragraph B states narrowing the aperture mimics a camera's pinhole diaphragm, increasing depth of field."
+        },
+        {
+          "number": 8,
+          "type": "FILL_BLANK",
+          "prompt": "Design feature carved into the bottom bridge of Inuit goggles to vent warm breath and prevent fogging: a recessed nasal ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["notch"],
+          "explanation": "Paragraph C explains a recessed nasal notch vented warm exhaled breath downward to solve fogging."
+        },
+        {
+          "number": 9,
+          "type": "FILL_BLANK",
+          "prompt": "Animal material softened in hot broth by central Canadian carvers to conform snugly to cheekbones: caribou ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["antler"],
+          "explanation": "Paragraph D notes carvers along timber-poor coasts soaked curved caribou antler in hot broth to bend smoothly against cheekbones."
+        },
+        {
+          "number": 10,
+          "type": "FILL_BLANK",
+          "prompt": "Temperature at which European tinted glass spectacles quickly iced opaque with frozen perspiration during sledge hauling: minus ______ degrees Celsius (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": ["30", "thirty"],
+          "explanation": "Paragraph E records glass lenses frosted opaque within minutes of hauling sledges at minus thirty degrees Celsius."
+        },
+        {
+          "number": 11,
+          "type": "MCQ",
+          "prompt": "What unexpected visual advantage did narrow slit apertures offer hunters with mild astigmatism?",
+          "options": [
+            "A. Filtering out blue wavelengths to enhance colour contrast on white ice",
+            "B. Increasing depth of field so distant horizon features came into sharper focus",
+            "C. Magnifying distant breathing holes via curved ivory slit bevels",
+            "D. Eliminating glare exclusively during overcast winter twilight"
+          ],
+          "accepted_answers": ["B", "B. Increasing depth of field so distant horizon features came into sharper focus"],
+          "explanation": "Paragraph B notes pinhole-aperture physics increased ocular depth of field and sharpened distant horizon focus for mild astigmatism."
+        },
+        {
+          "number": 12,
+          "type": "MCQ",
+          "prompt": "Why did some nineteenth-century Yup'ik kayakers prefer open-bottom cantilevered wooden visors over enclosed goggles?",
+          "options": [
+            "A. Driftwood spruce was too brittle to carve narrow viewing slots",
+            "B. Open visors preserved clear downward visibility when paddling through broken sea ice",
+            "C. Lamp soot irritated eyes during warm spring coastal hunts",
+            "D. Cantilevered brims provided superior insulation against howling blizzards"
+          ],
+          "accepted_answers": ["B", "B. Open visors preserved clear downward visibility when paddling through broken sea ice"],
+          "explanation": "Paragraph D notes open visors traded blizzard wind protection for unrestricted downward sightlines while paddling kayaks through broken pack ice."
+        },
+        {
+          "number": 13,
+          "type": "MCQ",
+          "prompt": "Why do modern emergency rescue kit designers still value non-glass slit visors in Paragraph F?",
+          "options": [
+            "A. They block one hundred percent of ambient infrared heat loss",
+            "B. They remain shatterproof and immune to fogged or scratched anti-fog coatings",
+            "C. They cost significantly less to manufacture than polycarbonate ski goggles",
+            "D. They automatically adjust slit width according to ultraviolet radiation levels"
+          ],
+          "accepted_answers": ["B", "B. They remain shatterproof and immune to fogged or scratched anti-fog coatings"],
+          "explanation": "Paragraph F explains carved wood or composite slit visors have no delicate anti-fog coatings and cannot shatter on rock impact."
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "title": "Passage 2: Collagen Piezoelectric Signaling in Load-Bearing Skeletal Adaptation (Q14–26)",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Far from serving as an inert mineral scaffold, mammalian bone is a metabolically restless living tissue that continually demolishes old micro-damaged matrix via osteoclasts and lays down fresh mineralised layers via osteoblasts. As early as 1892, German anatomist Julius Wolff observed that the internal spongy trabeculae inside human thigh bones align with uncanny geometric fidelity along principal mechanical stress trajectories—thickening dramatically in the serving arm of professional tennis players while thinning precipitously in bedridden patients or orbital astronauts. Yet Wolff's Law described what bone did without explaining how embedded cells actually sensed mechanical strain inside rigid, calcified mineral walls. Bridging that century-old mechanotransduction puzzle required uncovering how macroscopic footsteps and muscular contractions translate into microscopic electrochemical cues legible to buried skeletal cells. Because roughly ten percent of an adult human skeleton turns over every year through tightly coupled remodelling units, even subtle errors in this mechanical sensing cascade can rapidly precipitate brittle osteoporosis or painful stress fractures."
+        },
+        {
+          "label": "B",
+          "text": "A striking biophysical clue surfaced in 1957 when Japanese physicist Eiichi Fukada and orthopaedic surgeon Iwao Yasuda clamped dried strips of human and bovine femur into torsion gauges and recorded unmistakable electrical voltage spikes whenever the bone flexed. Because dry bone generated electric charge purely under mechanical deformation—even after every living cell had been removed—they concluded that bone matrix itself is inherently piezoelectric. Subsequent X-ray diffraction pinpointed the source not in the crystalline hydroxyapatite mineral phase, which possesses centrosymmetric symmetry incapable of piezoelectricity, but in the non-centrosymmetric triple-helical alignment of type-I collagen fibrils. Under shear deformation, polar peptide bonds aligned asymmetrically along twisted collagen bundles shift dipole moments in unison, producing measurable surface voltages proportional to the applied bending rate and shear orientation."
+        },
+        {
+          "label": "C",
+          "text": "Under this classic electromechanical hypothesis, bending a long bone generates subtle negative electrical charge along compressed concave surfaces—stimulating bone-forming osteoblasts to deposit reinforcing mineral—while stretched convex faces acquire weak positive charge that recruits bone-resorbing osteoclasts. For nearly three decades, bioengineers embraced collagen piezoelectricity as the master transducer of skeletal remodelling, inspiring pulsed electromagnetic bone-growth stimulators still prescribed today for stubborn non-union fractures that refuse to knit spontaneously. Early animal trials inserting tiny battery-driven cathodes directly into fractured rabbit tibias seemed to corroborate this polarity rule, provoking exuberant callous formation around negatively charged electrodes even in immobilised limbs deprived of normal weight-bearing compression. Nevertheless, subtle discrepancies between static electrical polarity and complex multi-axial loading patterns during real running gait hinted that additional physical transducers remained hidden inside living cortical pores."
+        },
+        {
+          "label": "D",
+          "text": "By the 1980s, however, measurements on hydrated, living bone immersed in physiological saline forced a major mechanistic revision. Inside wet tissue flooded with conductive extracellular ions, pure collagen piezoelectric charges dissipate almost instantaneously—within microseconds—far too swiftly for sluggish cellular ion channels to integrate cleanly. Instead, skeletal physiologists led by Sheldon Weinbaum demonstrated that the dominant electromechanical signal in living bone is 'streaming potentials': mechanical compression squeezes ion-rich interstitial fluid rapidly through microscopic canaliculi channels surrounding star-shaped osteocyte cells, shearing negatively charged proteoglycan tethers and generating measurable voltage and fluid-drag stresses. Quantitative fluid-mechanics calculations revealed that these drag forces amplify tiny macroscopic bone strains—often below zero point one percent—by more than an order of magnitude right across the osteocyte membrane, bringing routine walking loads squarely above cellular activation thresholds."
+        },
+        {
+          "label": "E",
+          "text": "Rather than rendering Fukada and Yasuda's discovery obsolete, recent nanoscale piezoresponse force microscopy has reconciled both mechanisms into a multi-scale signalling hierarchy. Even in fully hydrated tissue, local collagen piezoelectricity operates intensely across nanometre-scale mineral-collagen interfaces where bound water excludes bulk salt ions—directly influencing hydroxyapatite crystal nucleation and local surface potential right beside osteocyte cell membranes. Simultaneously, macro-scale fluid shear inside canaliculi broadcasts mechanical loading across interconnected osteocyte networks, gating mechanically sensitive Piezo1 ion channels that trigger biochemical nitric-oxide and prostaglandin cascades. Together, these coupled nanoscale electrical fields and microscale hydrodynamic currents explain how bone achieves exquisite spatial fidelity, directing mineral deposition precisely onto stressed micro-struts while sparing unloaded cavities from excessive brittle mass."
+        },
+        {
+          "label": "F",
+          "text": "This refined electromechanical understanding is now reshaping orthopaedic implant biomaterials. Traditional titanium hip stems are dramatically stiffer than surrounding cortical femur bone, absorbing walking loads so completely that neighbouring bone starves of mechanical strain and gradually resorbs—a loosening complication termed stress shielding. By 3D-printing porous biodegradable scaffolds blended with piezoelectric barium-titanate or poly-L-lactic acid fibres, biomedical engineers aim to generate localised bioelectric micro-currents under routine patient footsteps, coaxing host osteoblasts to fuse seamlessly into large segmental bone defects without needing harvested donor grafts. Preclinical sheep trials have already reported accelerated vascularisation and stronger cortical bridging inside electrically active porous implants compared with inert polymer controls, signalling a shift from passive structural prostheses toward self-powered regenerative scaffolds. Translating these bioelectric composites into routine human joint replacements will nevertheless demand rigorous multi-year fatigue audits verifying that ceramic particles neither fracture under cyclical gait loads nor leach toxic ions into surrounding marrow."
+        }
+      ],
+      "questions": [
+        {
+          "number": 14,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the best heading for Paragraph B (Piezoelectric Bone Remodelling):",
+          "options": [
+            "i. Electrical voltages traced to non-symmetric collagen fibrils in dry bone",
+            "ii. Polarity-driven bone growth theory and clinical fracture stimulators",
+            "iii. Why conductive fluids elevated canalicular fluid-flow streaming potentials",
+            "iv. Reconciling nanoscale collagen charge with macro-scale fluid shear",
+            "v. Electroactive 3D-printed implants designed to counter stress shielding"
+          ],
+          "accepted_answers": ["i", "i. Electrical voltages traced to non-symmetric collagen fibrils in dry bone"],
+          "explanation": "Paragraph B details Fukada and Yasuda's 1957 discovery and X-ray diffraction tracing piezoelectricity to type-I collagen rather than hydroxyapatite."
+        },
+        {
+          "number": 15,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the best heading for Paragraph D (Piezoelectric Bone Remodelling):",
+          "options": [
+            "i. Electrical voltages traced to non-symmetric collagen fibrils in dry bone",
+            "ii. Polarity-driven bone growth theory and clinical fracture stimulators",
+            "iii. Why conductive fluids elevated canalicular fluid-flow streaming potentials",
+            "iv. Reconciling nanoscale collagen charge with macro-scale fluid shear",
+            "v. Electroactive 3D-printed implants designed to counter stress shielding"
+          ],
+          "accepted_answers": ["iii", "iii. Why conductive fluids elevated canalicular fluid-flow streaming potentials"],
+          "explanation": "Paragraph D explains rapid charge dissipation in saline-flooded wet bone and Weinbaum's streaming-potential fluid-shear mechanism."
+        },
+        {
+          "number": 16,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the best heading for Paragraph E (Piezoelectric Bone Remodelling):",
+          "options": [
+            "i. Electrical voltages traced to non-symmetric collagen fibrils in dry bone",
+            "ii. Polarity-driven bone growth theory and clinical fracture stimulators",
+            "iii. Why conductive fluids elevated canalicular fluid-flow streaming potentials",
+            "iv. Reconciling nanoscale collagen charge with macro-scale fluid shear",
+            "v. Electroactive 3D-printed implants designed to counter stress shielding"
+          ],
+          "accepted_answers": ["iv", "iv. Reconciling nanoscale collagen charge with macro-scale fluid shear"],
+          "explanation": "Paragraph E integrates local nanoscale collagen piezoelectricity (at mineral interfaces) with macro-scale canalicular shear gating Piezo1 channels."
+        },
+        {
+          "number": 17,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the best heading for Paragraph F (Piezoelectric Bone Remodelling):",
+          "options": [
+            "i. Electrical voltages traced to non-symmetric collagen fibrils in dry bone",
+            "ii. Polarity-driven bone growth theory and clinical fracture stimulators",
+            "iii. Why conductive fluids elevated canalicular fluid-flow streaming potentials",
+            "iv. Reconciling nanoscale collagen charge with macro-scale fluid shear",
+            "v. Electroactive 3D-printed implants designed to counter stress shielding"
+          ],
+          "accepted_answers": ["v", "v. Electroactive 3D-printed implants designed to counter stress shielding"],
+          "explanation": "Paragraph F explains titanium stress shielding and how piezoelectric 3D-printed scaffolds generate micro-currents under footsteps."
+        },
+        {
+          "number": 18,
+          "type": "TFNG",
+          "prompt": "X-ray diffraction proved that crystalline hydroxyapatite minerals generate the bulk of dry bone's piezoelectric voltage.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["FALSE"],
+          "explanation": "Paragraph B states hydroxyapatite has centrosymmetric symmetry incapable of piezoelectricity; the source is type-I collagen fibrils."
+        },
+        {
+          "number": 19,
+          "type": "TFNG",
+          "prompt": "In hydrated living bone, rapid charge screening by salty fluids originally cast doubt on whether collagen piezoelectricity alone drove cellular sensing.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["TRUE"],
+          "explanation": "Paragraph D notes conductive extracellular ions dissipate pure piezoelectric charges within microseconds, prompting revision toward streaming potentials."
+        },
+        {
+          "number": 20,
+          "type": "TFNG",
+          "prompt": "Piezoelectric barium-titanate hip implants have already replaced titanium stems in more than half of European joint surgeries.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["NOT GIVEN"],
+          "explanation": "Paragraph F says biomedical engineers aim to use piezoelectric scaffolds to fuse bone defects, without claiming they have replaced half of European titanium implants."
+        },
+        {
+          "number": 21,
+          "type": "FILL_BLANK",
+          "prompt": "Bone-resorbing cells responsible for removing old micro-damaged matrix prior to mineral renewal: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["osteoclasts"],
+          "explanation": "Paragraph A states bone continually demolishes old micro-damaged matrix via osteoclasts."
+        },
+        {
+          "number": 22,
+          "type": "FILL_BLANK",
+          "prompt": "Microscopic channels surrounding star-shaped osteocytes through which compression forces ion-rich interstitial fluid: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["canaliculi"],
+          "explanation": "Paragraph D explains compression squeezes interstitial fluid rapidly through microscopic canaliculi channels."
+        },
+        {
+          "number": 23,
+          "type": "FILL_BLANK",
+          "prompt": "Mechanically gated membrane protein activated by macro-scale fluid shear across osteocyte networks: ______ ion channels (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["Piezo1"],
+          "explanation": "Paragraph E notes macro-scale fluid shear gates mechanically sensitive Piezo1 ion channels."
+        },
+        {
+          "number": 24,
+          "type": "FILL_BLANK",
+          "prompt": "Clinical complication in which overly stiff titanium hip stems starve adjacent femur bone of load, causing loosening: stress ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["shielding"],
+          "explanation": "Paragraph F names this bone-resorption complication stress shielding."
+        },
+        {
+          "number": 25,
+          "type": "MCQ",
+          "prompt": "How does nanoscale microscopy in Paragraph E rescue a functional role for collagen piezoelectricity inside wet bone?",
+          "options": [
+            "A. It shows canaliculi contain no conductive salt ions during walking",
+            "B. Tightly bound water at nanometre mineral-collagen interfaces excludes salt screening locally",
+            "C. Osteoclasts insulate dry collagen bundles inside lipid capsules before bending",
+            "D. Hydroxyapatite crystals amplify microsecond voltages into lasting nitric-oxide pulses"
+          ],
+          "accepted_answers": ["B", "B. Tightly bound water at nanometre mineral-collagen interfaces excludes salt screening locally"],
+          "explanation": "Paragraph E explains bound water excludes bulk salt ions at nanometre mineral-collagen interfaces, allowing intense local piezoelectric effects."
+        },
+        {
+          "number": 26,
+          "type": "MCQ",
+          "prompt": "Why did Fukada and Yasuda test dried bone strips devoid of living cells in 1957?",
+          "options": [
+            "A. To demonstrate that electrical voltage arose from the matrix material itself rather than living metabolism",
+            "B. To prove that orbital weightlessness destroys osteoblast collagen alignment",
+            "C. To measure how fast streaming potentials flow through dried canaliculi",
+            "D. To test whether titanium hip stems interfere with torsion-gauge signals"
+          ],
+          "accepted_answers": ["A", "A. To demonstrate that electrical voltage arose from the matrix material itself rather than living metabolism"],
+          "explanation": "Paragraph B highlights that dry bone generated charge even after every living cell was removed, proving the bone matrix itself is piezoelectric."
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "title": "Passage 3: Climate-Risk Pricing Asymmetries in Long-Term Municipal Bond Yields (Q27–40)",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "The four-trillion-dollar United States municipal bond market funds the quiet backbone of civic life—public schools, drinking-water reservoirs, bridges, and coastal seawalls—financed predominantly by risk-averse retail households attracted to tax-exempt interest streams. Because municipal infrastructure debt routinely matures twenty to thirty years into the future, financial theory predicts that capital markets should act as an unforgiving early-warning radar for physical climate risk: coastal counties confronting chronic tidal flooding or Western towns facing escalating wildfire liability ought to pay steadily widening interest spreads long before physical assets go underwater. Yet empirical scrutiny reveals a puzzling pricing asymmetry across the municipal yield curve. Unlike short-horizon equity markets that react instantaneously to quarterly earnings surprises, local government debt markets have historically priced slow-moving hydrological deterioration with striking sluggishness and uneven geographic discipline."
+        },
+        {
+          "label": "B",
+          "text": "In an influential 2019 econometric study examining hundreds of thousands of municipal issuances between 2006 and 2017, finance professors Marcus Painter and, independently, Paul Goldsmith-Pinkham and colleagues discovered that bond markets did begin charging measurable sea-level-rise risk premiums—roughly seven to fifteen basis points annually—on long-maturity coastal bonds starting around 2013, following the media shock of Hurricane Sandy. Strikingly, however, short-term bonds maturing within five years displayed virtually zero sea-level penalty, and even long-term spreads remained dramatically smaller than actuarial flood-damage trajectories would warrant if municipalities bore catastrophic losses unassisted. Secondary-market trading records further indicated that initial underwriting discounts were concentrated primarily in lower-rated issuers, whereas AAA-rated coastal municipalities continued issuing thirty-year general-obligation bonds at spreads barely distinguishable from inland peers."
+        },
+        {
+          "label": "C",
+          "text": "Explaining this persistent under-pricing of chronic physical hazard requires examining two intertwined institutional distortions: implicit federal disaster bailouts and fragmented investor sophistication. Municipal investors routinely assume—with ample historical precedent—that whenever a hurricane devastates a coastal county's property-tax base, federal emergency grants will backstop municipal debt service to avert politically toxic local defaults. Simultaneously, unlike corporate credit markets dominated by quantitative hedge funds equipped with proprietary geospatial models, more than two-thirds of municipal bonds sit inside buy-and-hold retail portfolios and passive ladders where individual savers rely heavily on broad legacy credit ratings that historically struggled to integrate thirty-year hydrological projections. Thin secondary-market liquidity—where individual county bonds may trade only a handful of times per year—further blunts real-time price discovery whenever updated climate-risk maps are released."
+        },
+        {
+          "label": "D",
+          "text": "Credit-rating agencies themselves have scrambled over the past five years to close that analytical blind spot—purchasing climate-analytics boutiques and embedding county-level heat, drought, and storm-surge scores into issuer surveillance reports. Yet sovereign and municipal credit analysts face an awkward temporal mismatch: rating downgrades respond sharply to liquidity shortfalls within a three-to-five-year horizon, whereas gradual sea-level inundation unfolds nonlinearly over decades. Worse still, critics note an acute distributional paradox: the exact moment rating agencies aggressively penalise climate-exposed towns with higher borrowing yields, they raise the cost of financing the very floodgates, elevated pumping stations, and buried power lines those municipalities urgently need to adapt. Municipal treasurers thus complain that standardised hazard overlays routinely penalise geographic exposure without granting adequate credit for local engineering resilience already underway. Without harmonised disclosure rules clarifying how physical adaptation offsets baseline exposure, rating revisions risk amplifying market volatility across vulnerable coastal debt issuers."
+        },
+        {
+          "label": "E",
+          "text": "That 'adaptation financing trap' has already surfaced in preliminary market data across Gulf Coast and rural California issuers. Wealthy seaside enclaves with high median property values can absorb a twenty-basis-point climate yield surcharge—or self-fund beach nourishment through local property assessments—while preserving top-tier AA credit ratings. By contrast, lower-income industrial deltas and rural fire-prone districts watch rising insurance bills and climate-adjusted borrowing spreads squeeze operating budgets simultaneously, risking a vicious fiscal spiral in which declining creditworthiness triggers resident out-migration and further tax-base erosion. When private home insurers abruptly cancel wildfire or flood policies across an entire county, local school districts and water utilities quickly experience secondary revenue shocks even before any physical storm makes landfall. Underwriting desks increasingly scrutinise municipal dependence on single vulnerable employers or coastal tourism corridors, compounding refinancing friction precisely when ageing stormwater networks require urgent modernisation."
+        },
+        {
+          "label": "F",
+          "text": "Consequently, public-finance scholars warn against treating raw market repricing as a sufficient or socially benign climate-governance tool. While transparent physical-risk disclosure is indispensable to stop hidden misallocation of retirement savings, pricing climate exposure accurately inside municipal bonds must be paired with concessional state revolving resilience funds and credit-enhancement guarantees targeted strictly at verified adaptation engineering. Left unassisted, blunt bond-market discipline will not magically flood-proof vulnerable towns; it will merely sort cities into fortified affluent enclaves and fiscally stranded communities. Designing federal-state co-financing vehicles that explicitly reward measurable risk reduction offers a far surer path toward equitable civic solvency than relying passively on widening municipal yields to force adaptation after fiscal distress sets in. Linking subsidised municipal credit directly to audited floodplain zoning and green stormwater infrastructure could finally align Wall Street yield curves with long-term community survival."
+        }
+      ],
+      "questions": [
+        {
+          "number": 27,
+          "type": "YNNG",
+          "prompt": "Standard financial theory expects long-dated municipal bonds to demand higher yields from regions facing escalating physical climate hazards.",
+          "options": ["YES", "NO", "NOT GIVEN"],
+          "accepted_answers": ["YES"],
+          "explanation": "Paragraph A states financial theory predicts coastal or wildfire-prone towns ought to pay steadily widening interest spreads long before assets go underwater."
+        },
+        {
+          "number": 28,
+          "type": "YNNG",
+          "prompt": "Painter's 2019 research found that five-year coastal municipal bonds carried larger sea-level risk penalties than thirty-year bonds.",
+          "options": ["YES", "NO", "NOT GIVEN"],
+          "accepted_answers": ["NO"],
+          "explanation": "Paragraph B reports short-term bonds maturing within five years displayed virtually zero sea-level penalty, unlike long-maturity coastal bonds."
+        },
+        {
+          "number": 29,
+          "type": "YNNG",
+          "prompt": "Quantitative hedge funds own the vast majority of outstanding United States municipal infrastructure debt.",
+          "options": ["YES", "NO", "NOT GIVEN"],
+          "accepted_answers": ["NO"],
+          "explanation": "Paragraph C contrasts corporate credit hedge funds with municipal bonds, where more than two-thirds sit inside buy-and-hold retail portfolios."
+        },
+        {
+          "number": 30,
+          "type": "YNNG",
+          "prompt": "Most US state legislatures have recently banned credit-rating agencies from using storm-surge data in municipal bond grades.",
+          "options": ["YES", "NO", "NOT GIVEN"],
+          "accepted_answers": ["NOT GIVEN"],
+          "explanation": "Paragraph D discusses rating agencies acquiring climate-analytics firms and temporal mismatches, with no mention of state bans."
+        },
+        {
+          "number": 31,
+          "type": "YNNG",
+          "prompt": "The writer believes unassisted bond-market pricing alone could deepen inequality between wealthy and low-income climate-exposed municipalities.",
+          "options": ["YES", "NO", "NOT GIVEN"],
+          "accepted_answers": ["YES"],
+          "explanation": "Paragraph F warns blunt unassisted market discipline will merely sort cities into fortified affluent enclaves and fiscally stranded communities."
+        },
+        {
+          "number": 32,
+          "type": "FILL_BLANK",
+          "prompt": "Estimated total valuation of the United States municipal bond market financing civic infrastructure: ______ trillion dollars (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": ["4", "four"],
+          "explanation": "Paragraph A opens by referring to the four-trillion-dollar United States municipal bond market."
+        },
+        {
+          "number": 33,
+          "type": "FILL_BLANK",
+          "prompt": "Major storm event whose media impact marked the 2013 emergence of measurable coastal sea-level bond premiums: Hurricane ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["Sandy"],
+          "explanation": "Paragraph B notes sea-level premiums emerged starting around 2013 following the media shock of Hurricane Sandy."
+        },
+        {
+          "number": 34,
+          "type": "FILL_BLANK",
+          "prompt": "Upper annual spread charged on long-maturity coastal municipal issuances in Painter's 2019 findings: roughly ______ basis points (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": ["15", "fifteen"],
+          "explanation": "Paragraph B reports measurable sea-level-rise premiums of roughly seven to fifteen basis points annually."
+        },
+        {
+          "number": 35,
+          "type": "FILL_BLANK",
+          "prompt": "Primary municipal revenue foundation threatened when a hurricane strikes coastal jurisdictions: the ______ base (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["property-tax", "tax"],
+          "explanation": "Paragraph C refers to a hurricane devastating a coastal county's property-tax base."
+        },
+        {
+          "number": 36,
+          "type": "FILL_BLANK",
+          "prompt": "Demographic response triggered by worsening creditworthiness in stressed low-income districts that further shrinks local revenues: resident ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["out-migration"],
+          "explanation": "Paragraph E warns declining creditworthiness risks triggering resident out-migration and further tax-base erosion."
+        },
+        {
+          "number": 37,
+          "type": "MCQ",
+          "prompt": "Why have municipal bond investors historically priced chronic sea-level risk below actuarial flood projections?",
+          "options": [
+            "A. Tax-exempt yields are legally prohibited from exceeding corporate bond spreads",
+            "B. Expectations of federal disaster bailouts and heavy retail reliance on legacy ratings mute risk pricing",
+            "C. Coastal counties exclusively issue five-year short-term notes immune to flooding",
+            "D. Rating agencies have refused to purchase climate-analytics models"
+          ],
+          "accepted_answers": ["B", "B. Expectations of federal disaster bailouts and heavy retail reliance on legacy ratings mute risk pricing"],
+          "explanation": "Paragraph C attributes under-pricing to implicit federal emergency bailouts and buy-and-hold retail investors relying on legacy credit ratings."
+        },
+        {
+          "number": 38,
+          "type": "MCQ",
+          "prompt": "What distributional paradox do critics identify in Paragraph D when rating agencies downgrade climate-vulnerable towns?",
+          "options": [
+            "A. Downgrades eliminate retail investors' federal income-tax exemptions",
+            "B. Higher borrowing costs make it harder for exposed towns to fund protective adaptation projects",
+            "C. Rating cuts force wealthy seaside resorts to halt beach nourishment assessments",
+            "D. Three-to-five-year rating horizons systematically overstate thirty-year flood severity"
+          ],
+          "accepted_answers": ["B", "B. Higher borrowing costs make it harder for exposed towns to fund protective adaptation projects"],
+          "explanation": "Paragraph D notes penalising exposed towns with higher yields raises the cost of financing the exact floodgates and pumps needed to adapt."
+        },
+        {
+          "number": 39,
+          "type": "MCQ",
+          "prompt": "How do affluent seaside enclaves differ from lower-income delta districts when climate spreads widen?",
+          "options": [
+            "A. Affluent towns qualify automatically for federal emergency grants before storms hit",
+            "B. High property values allow wealthy enclaves to absorb modest surcharges and retain AA ratings",
+            "C. Rural districts face lower property insurance bills than coastal suburbs",
+            "D. Affluent counties avoid bond markets entirely by borrowing from hedge funds"
+          ],
+          "accepted_answers": ["B", "B. High property values allow wealthy enclaves to absorb modest surcharges and retain AA ratings"],
+          "explanation": "Paragraph E contrasts wealthy seaside enclaves absorbing 20-bp surcharges while preserving AA ratings against lower-income districts caught in a fiscal squeeze."
+        },
+        {
+          "number": 40,
+          "type": "MCQ",
+          "prompt": "What policy package does the writer recommend in Paragraph F?",
+          "options": [
+            "A. Concealing physical climate disclosures to protect vulnerable counties from downgrades",
+            "B. Pairing honest risk disclosure with concessional resilience funds and adaptation credit guarantees",
+            "C. Replacing retail municipal ownership completely with quantitative hedge-fund syndicates",
+            "D. Abolishing federal emergency disaster grants so spreads immediately reach actuarial levels"
+          ],
+          "accepted_answers": ["B", "B. Pairing honest risk disclosure with concessional resilience funds and adaptation credit guarantees"],
+          "explanation": "Paragraph F calls for pairing transparent physical-risk disclosure with concessional state revolving resilience funds and credit-enhancement guarantees for verified adaptation."
+        }
+      ]
+    }
+  ]
+}

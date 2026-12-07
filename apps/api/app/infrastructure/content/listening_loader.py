@@ -1,4 +1,9 @@
-"""Sharded 2026 CD-IELTS Listening Mock Loader & Strict Validator (data/mocks/listening/mock_01..50.json)."""
+"""Sharded 2026 CD-IELTS Listening Loader & Strict Validator.
+
+Supports two strictly separated, zero-overlap pools:
+- Pool A (`full_mock`): `data/mocks/listening/mock_01..50.json`
+- Pool B (`practice_bank`): `data/practice/listening/practice_01..50.json`
+"""
 
 from __future__ import annotations
 
@@ -13,7 +18,10 @@ from app.infrastructure.content.listening_bank import LISTENING_BANK
 
 
 LISTENING_MOCKS_DIR = DATA_DIR / "mocks" / "listening"
+LISTENING_PRACTICE_DIR = DATA_DIR / "practice" / "listening"
 
+VALID_POOL_TYPES = {"full_mock", "practice_bank"}
+VALID_DIFFICULTY_TIERS = {"standard", "hard_band9"}
 VALID_QUESTION_TYPES = {"FILL_BLANK", "MCQ", "MATCHING", "MAP_LABEL", "SHORT_ANSWER"}
 EXPECTED_MIN_SPEAKERS = {1: 2, 2: 1, 3: 2, 4: 1}
 FORBIDDEN_PATTERNS = (
@@ -159,6 +167,16 @@ def validate_listening_mock(mock_data: dict[str, Any]) -> list[str]:
     if bad_t:
         errors.append(f"{slug or 'mock'} title: {bad_t}")
 
+    pool_type = mock_data.get("pool_type")
+    if pool_type is not None and str(pool_type).strip() not in VALID_POOL_TYPES:
+        errors.append(f"{slug or 'mock'}: invalid pool_type '{pool_type}' (expected one of {sorted(VALID_POOL_TYPES)})")
+
+    diff_tier = mock_data.get("difficulty_tier")
+    if diff_tier is not None and str(diff_tier).strip() not in VALID_DIFFICULTY_TIERS:
+        errors.append(
+            f"{slug or 'mock'}: invalid difficulty_tier '{diff_tier}' (expected one of {sorted(VALID_DIFFICULTY_TIERS)})"
+        )
+
     sections = mock_data.get("sections_json")
     if not isinstance(sections, list) or len(sections) != 4:
         errors.append(f"{slug or 'mock'}: expected exactly 4 parts (Part 1-4), got {len(sections) if isinstance(sections, list) else 0}")
@@ -180,26 +198,29 @@ def validate_listening_mock(mock_data: dict[str, Any]) -> list[str]:
     return errors
 
 
-def _mock_sort_key(path: Path) -> tuple[int, str]:
-    m = re.search(r"mock_(\d+)\.json$", path.name)
+def _shard_sort_key(path: Path) -> tuple[int, str]:
+    m = re.search(r"(?:mock|practice)_(\d+)\.json$", path.name)
     return (int(m.group(1)) if m else 9999, path.name)
 
 
-def load_listening_mocks(
-    mocks_dir: Path | None = None,
+# Backward-compatible alias
+_mock_sort_key = _shard_sort_key
+
+
+def _load_listening_pool(
+    target_dir: Path,
     *,
+    glob_pattern: str,
+    default_pool_type: str,
+    default_difficulty_tier: str,
+    source_prefix: str,
     strict: bool = False,
 ) -> list[dict[str, Any]]:
-    """Load and validate all sharded Listening mocks (`data/mocks/listening/mock_01.json..mock_50.json`).
-
-    Falls back to static LISTENING_BANK only if no validated shard files exist yet.
-    """
-    target_dir = mocks_dir or LISTENING_MOCKS_DIR
     loaded: list[dict[str, Any]] = []
     seen_slugs: set[str] = set()
 
     if target_dir.exists():
-        for path in sorted(target_dir.glob("mock_*.json"), key=_mock_sort_key):
+        for path in sorted(target_dir.glob(glob_pattern), key=_shard_sort_key):
             try:
                 raw = json.loads(path.read_text(encoding="utf-8"))
             except Exception as exc:
@@ -220,15 +241,43 @@ def load_listening_mocks(
                 continue
             seen_slugs.add(slug)
 
+            raw_pool = str(raw.get("pool_type") or default_pool_type).strip()
+            pool_type = raw_pool if raw_pool in VALID_POOL_TYPES else default_pool_type
+            raw_diff = str(raw.get("difficulty_tier") or default_difficulty_tier).strip()
+            difficulty_tier = raw_diff if raw_diff in VALID_DIFFICULTY_TIERS else default_difficulty_tier
+
             item = {
                 "slug": slug,
                 "title": str(raw["title"]).strip(),
                 "duration_minutes": int(raw.get("duration_minutes", 30)),
+                "pool_type": pool_type,
+                "difficulty_tier": difficulty_tier,
                 "sections_json": raw["sections_json"],
-                "_source_file": f"local://data/mocks/listening/{path.name}",
+                "_source_file": f"{source_prefix}/{path.name}",
             }
             loaded.append(item)
 
+    return loaded
+
+
+def load_listening_mocks(
+    mocks_dir: Path | None = None,
+    *,
+    strict: bool = False,
+) -> list[dict[str, Any]]:
+    """Load and validate all Pool A (`full_mock`) Listening mocks (`data/mocks/listening/mock_01..50.json`).
+
+    Falls back to static LISTENING_BANK only if no validated shard files exist yet.
+    """
+    target_dir = mocks_dir or LISTENING_MOCKS_DIR
+    loaded = _load_listening_pool(
+        target_dir,
+        glob_pattern="mock_*.json",
+        default_pool_type="full_mock",
+        default_difficulty_tier="standard",
+        source_prefix="local://data/mocks/listening",
+        strict=strict,
+    )
     if loaded:
         return loaded
 
@@ -238,8 +287,40 @@ def load_listening_mocks(
             "slug": item["slug"],
             "title": item["title"],
             "duration_minutes": int(item.get("duration_minutes", 30)),
+            "pool_type": "full_mock",
+            "difficulty_tier": "standard",
             "sections_json": item["sections_json"],
             "_source_file": "local://listening_bank.py",
         }
         for item in LISTENING_BANK
+    ]
+
+
+def load_listening_practice(
+    practice_dir: Path | None = None,
+    *,
+    strict: bool = False,
+) -> list[dict[str, Any]]:
+    """Load and validate all Pool B (`practice_bank`) Hard-Mode Listening tests (`data/practice/listening/practice_01..50.json`)."""
+    target_dir = practice_dir or LISTENING_PRACTICE_DIR
+    return _load_listening_pool(
+        target_dir,
+        glob_pattern="practice_*.json",
+        default_pool_type="practice_bank",
+        default_difficulty_tier="hard_band9",
+        source_prefix="local://data/practice/listening",
+        strict=strict,
+    )
+
+
+def load_all_listening_tests(
+    *,
+    mocks_dir: Path | None = None,
+    practice_dir: Path | None = None,
+    strict: bool = False,
+) -> list[dict[str, Any]]:
+    """Return all validated Listening tests across Pool A (`full_mock`) and Pool B (`practice_bank`)."""
+    return [
+        *load_listening_mocks(mocks_dir=mocks_dir, strict=strict),
+        *load_listening_practice(practice_dir=practice_dir, strict=strict),
     ]

@@ -1,0 +1,741 @@
+{
+  "mock_number": 1,
+  "exam_standard": "2026 CD-IELTS",
+  "pool_type": "practice_bank",
+  "difficulty_tier": "hard_band9",
+  "slug": "listening-hard-practice-01",
+  "title": "Hard Practice 01 — Bespoke Violin Insurance, Tidal Observatory & Bio-Mineralised Concrete",
+  "duration_minutes": 30,
+  "sections_json": [
+    {
+      "part": 1,
+      "title": "Part 1: Bespoke Concert Violin Tour Insurance (Q1–10)",
+      "context": "You will hear a phone conversation between a specialist musical-instrument broker and a violinist arranging transit insurance for an international orchestral tour.",
+      "script_turns": [
+        {
+          "speaker": "Broker",
+          "text": "Good afternoon, Aurelia Fine Instrument Underwriters, Clara speaking. How may I assist you?"
+        },
+        {
+          "speaker": "Violinist",
+          "text": "Hello Clara, I'm calling to arrange temporary overseas transit cover for my 1884 concert violin ahead of a three-week autumn tour. My surname is Vermeer—wait, sorry, I still say my maiden name out of habit; the policy and passport are under Kowalski. That's K-O-W-A-L-S-K-I."
+        },
+        {
+          "speaker": "Broker",
+          "text": "Got it, Kowalski. Let me update your correspondence postcode as well. Our quote form shows W1U 6BQ from last winter, is that still right?"
+        },
+        {
+          "speaker": "Violinist",
+          "text": "No, I moved studios in April to NW3 5ET—actually, hang on, NW3 5ET is my rehearsal lock-up. For registered policy documents, please use SE10 8HY."
+        },
+        {
+          "speaker": "Broker",
+          "text": "Noted, SE10 8HY. Now, regarding the instrument's latest valuation certificate: you initially uploaded an older 2019 appraisal for £48,000, then mentioned £54,000 in your email."
+        },
+        {
+          "speaker": "Violinist",
+          "text": "That's right, £54,000 was the estimate before the luthier replaced the bass bar and verified the scroll provenance. The signed 2026 certificate issued on Tuesday puts the replacement value at £62,500."
+        },
+        {
+          "speaker": "Broker",
+          "text": "Understood—we'll underwrite the full £62,500. Does the cover need to include the bow separately? We usually see Pernambuco bows valued around £4,000."
+        },
+        {
+          "speaker": "Violinist",
+          "text": "I'm leaving my French Sartory bow at home in the bank vault. I'll only be travelling with my backup German bow, which is crafted from ironwood rather than pernambuco, valued at £1,850."
+        },
+        {
+          "speaker": "Broker",
+          "text": "Good catch—I'll list the ironwood bow at £1,850. Let's confirm your departure date so the worldwide rider activates 48 hours beforehand. You pencilled in 14 October, didn't you?"
+        },
+        {
+          "speaker": "Violinist",
+          "text": "Originally 14 October, yes, because Vienna was our opening venue, and then the promoter pushed it to 17 October. Yesterday they finalized the rehearsal call in Prague, so we're actually flying out on 16 October."
+        },
+        {
+          "speaker": "Broker",
+          "text": "Right, I'll set departure to 16 October, meaning cover starts on the 14th. Now about airline carriage: standard policies void cover if the instrument enters the cargo hold, even inside a carbon case."
+        },
+        {
+          "speaker": "Violinist",
+          "text": "I've already paid for an extra cabin seat on the outbound flights, though the budget feeder leg between Zurich and Munich forced me to check—no, sorry, the orchestra manager intervened and upgraded us to rail for that transfer, so it stays in the cabin throughout."
+        },
+        {
+          "speaker": "Broker",
+          "text": "Excellent, that saves you the £190 hold-risk surcharge. Your base annual rider would be £740, or £425 for a 90-day seasonal extension, but since you're an existing union member on a 21-day tour, the short-term premium drops to £285."
+        },
+        {
+          "speaker": "Violinist",
+          "text": "£285 sounds very fair. And what is the mandatory excess if there's humidity cracking in the varnish?"
+        },
+        {
+          "speaker": "Broker",
+          "text": "For accidental impact it's £250, whereas theft from an unattended hotel room carries £500. Atmospheric or climatic damage, however, requires a calibrated hygrometer inside the case and carries a £350 deductible."
+        },
+        {
+          "speaker": "Violinist",
+          "text": "I always keep a digital hygrometer clipped inside my case. Should I email the luthier's invoice to the general claims desk?"
+        },
+        {
+          "speaker": "Broker",
+          "text": "No, that inbox gets backed up over weekends. Send the PDF directly to our underwriting officer, Mr. Dalziel—spelled D-A-L-Z-I-E-L—before 4 p.m. Friday so we can release the customs carnet certificate."
+        }
+      ],
+      "questions": [
+        {
+          "number": 1,
+          "type": "FILL_BLANK",
+          "prompt": "Policyholder's legal surname for underwriting: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "Kowalski"
+          ],
+          "explanation": "The violinist initially says 'Vermeer' (maiden name) before correcting it to 'Kowalski' (spelled K-O-W-A-L-S-K-I)."
+        },
+        {
+          "number": 2,
+          "type": "FILL_BLANK",
+          "prompt": "Registered postal address postcode for documents: ______ (WRITE LETTERS AND NUMBERS)",
+          "options": [],
+          "accepted_answers": [
+            "SE10 8HY",
+            "SE108HY"
+          ],
+          "explanation": "W1U 6BQ is an old address and NW3 5ET is her rehearsal lock-up; she confirms SE10 8HY for policy documents."
+        },
+        {
+          "number": 3,
+          "type": "FILL_BLANK",
+          "prompt": "Certified 2026 replacement value of the violin: £______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "62,500",
+            "62500"
+          ],
+          "explanation": "£48,000 was from 2019 and £54,000 was pre-restoration; the signed Tuesday certificate values it at £62,500."
+        },
+        {
+          "number": 4,
+          "type": "FILL_BLANK",
+          "prompt": "Wood material of the bow being taken on tour: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "ironwood"
+          ],
+          "explanation": "Although pernambuco is mentioned by the broker, the violinist confirms her backup bow is crafted from ironwood."
+        },
+        {
+          "number": 5,
+          "type": "FILL_BLANK",
+          "prompt": "Confirmed outbound flight date: ______ October (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "16",
+            "16th",
+            "sixteen"
+          ],
+          "explanation": "Triple date distractor: originally 14 October, shifted to 17 October, then finalized for 16 October."
+        },
+        {
+          "number": 6,
+          "type": "MCQ",
+          "prompt": "How will the violin be transported between Zurich and Munich?",
+          "options": [
+            "A. Inside a reinforced carbon case in the aircraft cargo hold",
+            "B. By train after the orchestra manager changed the itinerary",
+            "C. On a separately purchased cabin seat on a budget feeder flight"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. By train after the orchestra manager changed the itinerary"
+          ],
+          "explanation": "She starts to mention checking it on a budget flight before correcting herself that the manager upgraded that leg to rail."
+        },
+        {
+          "number": 7,
+          "type": "FILL_BLANK",
+          "prompt": "Final short-term union-member insurance premium: £______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "285",
+            "two hundred eighty-five"
+          ],
+          "explanation": "£740 is annual and £425 is 90-day; the 21-day union-member short-term premium is £285."
+        },
+        {
+          "number": 8,
+          "type": "FILL_BLANK",
+          "prompt": "Mandatory excess payable for climatic or varnish damage: £______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "350",
+            "three hundred fifty"
+          ],
+          "explanation": "£250 is for accidental impact and £500 is for hotel theft; atmospheric/climatic damage carries a £350 deductible."
+        },
+        {
+          "number": 9,
+          "type": "FILL_BLANK",
+          "prompt": "Device required inside the case for humidity claims to remain valid: a calibrated ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "hygrometer"
+          ],
+          "explanation": "The broker states atmospheric damage requires a calibrated hygrometer inside the case."
+        },
+        {
+          "number": 10,
+          "type": "FILL_BLANK",
+          "prompt": "Surname of the underwriting officer receiving the invoice PDF: Mr. ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "Dalziel"
+          ],
+          "explanation": "The broker instructs her to email Mr. Dalziel (spelled D-A-L-Z-I-E-L) rather than the general claims desk."
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "title": "Part 2: Severn Estuarine Tidal Observatory Orientation (Q11–20)",
+      "context": "You will hear a senior marine hydrologist briefing visiting researchers on safety protocols and the renovated layout of the Severn Estuarine Tidal Observatory.",
+      "script_turns": [
+        {
+          "speaker": "Hydrologist",
+          "text": "Welcome everyone to the Severn Estuarine Tidal Observatory. Before we hand out hard hats, please ignore the printed timetable inside your welcome folder—that went to press before last week's spring tide damaged our lower gantry. The live wave-flume demonstration isn't at 10:30 or 11:15 as listed; we've moved it to 11:45 so the intake pumps can finish flushing silt."
+        },
+        {
+          "speaker": "Hydrologist",
+          "text": "Second, regarding protective gear: steel-capped boots are mandatory along the concrete jetty, though you don't need to hire buoyancy vests anymore unless you're boarding the survey launch. What we do insist every visitor carries on the outer walkway is a clip-on whistle, because gusts routinely drown out shouted warnings."
+        },
+        {
+          "speaker": "Hydrologist",
+          "text": "A quick note on our historic tide-gauge archive: many guests assume our continuous measurements began in 1924 when the masonry breakwater opened, or in 1931 when the university took over. In fact, harbour pilots logged reliable mechanical chart readings here from 1918 onward, making this one of the longest unbroken estuarine records in Britain."
+        },
+        {
+          "speaker": "Hydrologist",
+          "text": "We've also revised our coastal-photography policy following an incident in January. You're welcome to film the turbine test rig and public displays, provided you disable flash near the larval-fish tanks. However, drones are strictly prohibited across the entire peninsula—not because of commercial shipping lanes as people suppose, but to prevent disturbance to nesting oystercatchers on the shingle spit."
+        },
+        {
+          "speaker": "Hydrologist",
+          "text": "Lastly, if you intend to purchase lunch on site, the glasshouse bistro is closed for kitchen rewiring until Thursday. Instead, our volunteer cooperative is running a hot soup and sourdough counter inside the converted boathouse until 2:30 p.m., and please note they accept contactless cards only—no cash float is kept on the headland."
+        },
+        {
+          "speaker": "Hydrologist",
+          "text": "Now please unfold your site map showing the five lettered zones, A through E, radiating from the Main Reception Courtyard where we're standing. Directly north of us, overlooking the tidal race, sits Zone A—until last autumn that long timber hall housed our wet-chemistry lab, before we converted it into the Telemetry Control Suite so analysts could monitor seabed buoys live."
+        },
+        {
+          "speaker": "Hydrologist",
+          "text": "If you turn east from the courtyard past the weathered anchor monument, you'll see two low brick structures flanking the slipway. The nearer building on the left, marked Zone B, is now the Sediment Core Vault where mud cylinders are stored at four degrees Celsius. Across the slipway from it, Zone C—which used to store spare moorings—has been fitted out as the Acoustic Hydrophone Workshop."
+        },
+        {
+          "speaker": "Hydrologist",
+          "text": "Moving back past reception toward the sheltered western seawall, the circular glass pavilion at Zone D might look like a café, yet it actually functions as our Public Tide-Projection Theatre. Finally, follow the raised boardwalk southwest past the salt-marsh reedbeds to Zone E: that's the newly relocated Wet-Chemistry Sampling Lab, moved away from the northern spray zone to protect its spectrometers."
+        }
+      ],
+      "questions": [
+        {
+          "number": 11,
+          "type": "FILL_BLANK",
+          "prompt": "Revised start time for the wave-flume demonstration: ______ a.m. (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "11:45",
+            "11.45"
+          ],
+          "explanation": "10:30 and 11:15 are outdated brochure times; the demonstration was moved to 11:45 after pump flushing."
+        },
+        {
+          "number": 12,
+          "type": "FILL_BLANK",
+          "prompt": "Mandatory safety item every visitor must clip on along the outer walkway: a ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "whistle"
+          ],
+          "explanation": "Buoyancy vests are only for the launch; every walkway visitor must carry a clip-on whistle because of wind gusts."
+        },
+        {
+          "number": 13,
+          "type": "FILL_BLANK",
+          "prompt": "Earliest year with continuous mechanical tide-gauge charts at the station: ______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "1918"
+          ],
+          "explanation": "1924 (breakwater) and 1931 (university takeover) are distractors; harbour pilots began logging charts in 1918."
+        },
+        {
+          "number": 14,
+          "type": "MCQ",
+          "prompt": "Why are drones banned across the observatory peninsula?",
+          "options": [
+            "A. To comply with commercial shipping-lane radar rules",
+            "B. To protect breeding shorebirds on the shingle spit",
+            "C. To avoid interfering with the telemetry seabed buoys"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. To protect breeding shorebirds on the shingle spit"
+          ],
+          "explanation": "The hydrologist explicitly rejects shipping lanes as a misconception and cites nesting oystercatchers on the shingle spit."
+        },
+        {
+          "number": 15,
+          "type": "MCQ",
+          "prompt": "What arrangement applies to visitor lunches today?",
+          "options": [
+            "A. The glasshouse bistro serves cold sandwiches for cash only",
+            "B. A volunteer counter in the boathouse serves hot food by card only",
+            "C. Researchers must bring packed meals because all catering is suspended"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. A volunteer counter in the boathouse serves hot food by card only"
+          ],
+          "explanation": "The bistro is closed for rewiring; volunteers serve hot soup and sourdough in the boathouse accepting contactless cards only."
+        },
+        {
+          "number": 16,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Where is the Telemetry Control Suite located?",
+          "options": [
+            "A. Zone A (North Timber Hall overlooking tidal race)",
+            "B. Zone B (East Slipway Left Brick Building)",
+            "C. Zone C (East Slipway Opposite Building)",
+            "D. Zone D (Western Seawall Circular Glass Pavilion)",
+            "E. Zone E (Southwest Boardwalk beyond reedbeds)"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Zone A (North Timber Hall overlooking tidal race)"
+          ],
+          "explanation": "Zone A formerly held the wet-chemistry lab and was converted into the Telemetry Control Suite."
+        },
+        {
+          "number": 17,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Where is the Sediment Core Vault housed?",
+          "options": [
+            "A. Zone A (North Timber Hall overlooking tidal race)",
+            "B. Zone B (East Slipway Left Brick Building)",
+            "C. Zone C (East Slipway Opposite Building)",
+            "D. Zone D (Western Seawall Circular Glass Pavilion)",
+            "E. Zone E (Southwest Boardwalk beyond reedbeds)"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Zone B (East Slipway Left Brick Building)"
+          ],
+          "explanation": "East of the courtyard past the anchor, the nearer brick building on the left (Zone B) is the Sediment Core Vault."
+        },
+        {
+          "number": 18,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Which zone contains the Acoustic Hydrophone Workshop?",
+          "options": [
+            "A. Zone A (North Timber Hall overlooking tidal race)",
+            "B. Zone B (East Slipway Left Brick Building)",
+            "C. Zone C (East Slipway Opposite Building)",
+            "D. Zone D (Western Seawall Circular Glass Pavilion)",
+            "E. Zone E (Southwest Boardwalk beyond reedbeds)"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Zone C (East Slipway Opposite Building)"
+          ],
+          "explanation": "Across the slipway from Zone B, Zone C (former mooring store) is now the Acoustic Hydrophone Workshop."
+        },
+        {
+          "number": 19,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Where is the Public Tide-Projection Theatre situated?",
+          "options": [
+            "A. Zone A (North Timber Hall overlooking tidal race)",
+            "B. Zone B (East Slipway Left Brick Building)",
+            "C. Zone C (East Slipway Opposite Building)",
+            "D. Zone D (Western Seawall Circular Glass Pavilion)",
+            "E. Zone E (Southwest Boardwalk beyond reedbeds)"
+          ],
+          "accepted_answers": [
+            "D",
+            "D. Zone D (Western Seawall Circular Glass Pavilion)"
+          ],
+          "explanation": "Zone D is the circular glass pavilion near the western seawall functioning as the Public Tide-Projection Theatre."
+        },
+        {
+          "number": 20,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Where was the Wet-Chemistry Sampling Lab relocated?",
+          "options": [
+            "A. Zone A (North Timber Hall overlooking tidal race)",
+            "B. Zone B (East Slipway Left Brick Building)",
+            "C. Zone C (East Slipway Opposite Building)",
+            "D. Zone D (Western Seawall Circular Glass Pavilion)",
+            "E. Zone E (Southwest Boardwalk beyond reedbeds)"
+          ],
+          "accepted_answers": [
+            "E",
+            "E. Zone E (Southwest Boardwalk beyond reedbeds)"
+          ],
+          "explanation": "Trap: Zone A was the former lab location, but it was relocated southwest past the reedbeds to Zone E."
+        }
+      ]
+    },
+    {
+      "part": 3,
+      "title": "Part 3: Postgraduate Seminar on Dynamic Transit Pricing (Q21–30)",
+      "context": "You will hear two transport-economics postgraduates, Nadia and Owen, discussing their dissertation dataset on adaptive public-transit fares with their supervisor, Dr. Patel.",
+      "script_turns": [
+        {
+          "speaker": "Dr. Patel",
+          "text": "Let's review your draft chapters on adaptive peak-hour transit pricing. Nadia, you seemed bullish last month about Singapore's pre-peak free-rail experiment, whereas Owen had reservations. Have you reconciled your interpretations?"
+        },
+        {
+          "speaker": "Nadia",
+          "text": "Partially, though I've actually walked back my earlier enthusiasm. Yes, early-morning ridership before 7:45 a.m. rose by nearly seven percent, which looks impressive on paper. Yet once we stripped out commuters who simply shifted by ten minutes rather than abandoning cars, the net congestion drop on arterial roads was negligible."
+        },
+        {
+          "speaker": "Owen",
+          "text": "Exactly—and what struck me even more was the equity skew. Salaried office staff with flexible start times captured almost all the fare discounts, whereas shift workers in logistics and healthcare couldn't alter their clock-in windows, effectively paying a regressive surcharge."
+        },
+        {
+          "speaker": "Dr. Patel",
+          "text": "That's a sharp critique, Owen, provided you don't overstate it. Remember that Helsinki's pilot bundled off-peak discounts with capped weekly passes, which cushioned low-income riders. Let's inspect the four empirical datasets you coded. First, the Stockholm smart-card panel—Owen, why did you flag it in red?"
+        },
+        {
+          "speaker": "Owen",
+          "text": "Because the municipal operator changed its tap-out penalty rules halfway through the observation window, creating an artificial dip in recorded afternoon transfers that looks like price elasticity when it's really a billing artefact."
+        },
+        {
+          "speaker": "Nadia",
+          "text": "Right, whereas the Melbourne tram dataset has the opposite problem: the billing records are spotless, but the survey subsample only polled smartphone app subscribers, systematically excluding elderly concession riders who use physical cards."
+        },
+        {
+          "speaker": "Dr. Patel",
+          "text": "Good distinction. What about the Lyon metro dynamic-surge simulation? Nadia, you praised its calibration originally."
+        },
+        {
+          "speaker": "Nadia",
+          "text": "I did, until I checked the sensitivity appendix. Their model treats bus and metro trips as frictionless substitutes, completely ignoring the psychological transfer penalty commuters experience when forced to switch platforms in winter rain."
+        },
+        {
+          "speaker": "Owen",
+          "text": "And finally, the Fukuoka bus-fare trial: honestly, that's the only paper whose difference-in-differences baseline holds up under placebo checks, though its twelve-week duration is far too brief to capture long-term car-ownership decisions."
+        },
+        {
+          "speaker": "Dr. Patel",
+          "text": "Spot on. Now, for your own field regression in Chapter Four, you proposed using mobile-tower triangulation data to infer mode switching. I wouldn't rely on cell towers—urban canyon reflections distort corridor speeds by up to thirty percent. Instead, combine anonymised payment turnstile logs with municipal bicycle-counter telemetry."
+        },
+        {
+          "speaker": "Nadia",
+          "text": "That makes sense. We'll also need to control for weather anomalies, since an unusually wet November skews cycling displacement. Should we stratify commuters by household income bracket or by postcode deprivation index?"
+        },
+        {
+          "speaker": "Owen",
+          "text": "We don't have individual tax returns, so postcode deprivation is our only realistic proxy, provided we run a robustness check excluding student-dense wards where low reported earnings mask parental support."
+        },
+        {
+          "speaker": "Dr. Patel",
+          "text": "Agreed. One last housekeeping point: the ethics committee no longer requires a fresh consent waiver for aggregated turnstile counts, but you must deposit your cleaned Stata replication script in the faculty archive by 28 November—not 5 December, which is only for thesis formatting."
+        }
+      ],
+      "questions": [
+        {
+          "number": 21,
+          "type": "MCQ",
+          "prompt": "Why has Nadia revised her initially positive view of Singapore's pre-peak rail trial?",
+          "options": [
+            "A. Early-morning passenger volume fell short of the seven percent target",
+            "B. Most riders only shifted departure times slightly without reducing road traffic",
+            "C. Operating subsidies exceeded the revenue gained from peak fares"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Most riders only shifted departure times slightly without reducing road traffic"
+          ],
+          "explanation": "Nadia explains she walked back her enthusiasm because commuters merely shifted by ten minutes, leaving arterial road congestion virtually unchanged."
+        },
+        {
+          "number": 22,
+          "type": "MCQ",
+          "prompt": "How does Dr. Patel respond to Owen's claim that dynamic fares are inherently regressive?",
+          "options": [
+            "A. She dismisses the concern as unsupported by shift-worker statistics",
+            "B. She agrees unconditionally and advises removing Helsinki from the review",
+            "C. She accepts the point while cautioning that weekly fare caps can offset inequity"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. She accepts the point while cautioning that weekly fare caps can offset inequity"
+          ],
+          "explanation": "Dr. Patel calls it a sharp critique 'provided you don't overstate it', citing Helsinki's capped weekly passes cushioning low-income riders."
+        },
+        {
+          "number": 23,
+          "type": "MATCHING",
+          "prompt": "Match the Stockholm smart-card panel to its primary methodological flaw:",
+          "options": [
+            "A. Sampling bias against non-app physical cardholders",
+            "B. Mid-study billing-rule change distorting elasticity estimates",
+            "C. Unrealistic assumption of zero psychological transfer friction",
+            "D. Observation window too short to measure vehicle ownership shifts"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Mid-study billing-rule change distorting elasticity estimates"
+          ],
+          "explanation": "Owen notes Stockholm altered tap-out penalty rules mid-window, creating an artificial billing artefact."
+        },
+        {
+          "number": 24,
+          "type": "MATCHING",
+          "prompt": "Match the Melbourne tram dataset to its primary methodological flaw:",
+          "options": [
+            "A. Sampling bias against non-app physical cardholders",
+            "B. Mid-study billing-rule change distorting elasticity estimates",
+            "C. Unrealistic assumption of zero psychological transfer friction",
+            "D. Observation window too short to measure vehicle ownership shifts"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Sampling bias against non-app physical cardholders"
+          ],
+          "explanation": "Nadia states Melbourne only polled smartphone app users, systematically excluding elderly physical-card riders."
+        },
+        {
+          "number": 25,
+          "type": "MATCHING",
+          "prompt": "Match the Lyon metro surge simulation to its primary methodological flaw:",
+          "options": [
+            "A. Sampling bias against non-app physical cardholders",
+            "B. Mid-study billing-rule change distorting elasticity estimates",
+            "C. Unrealistic assumption of zero psychological transfer friction",
+            "D. Observation window too short to measure vehicle ownership shifts"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Unrealistic assumption of zero psychological transfer friction"
+          ],
+          "explanation": "Nadia critiques Lyon's model for treating bus and metro as frictionless substitutes, ignoring transfer penalties."
+        },
+        {
+          "number": 26,
+          "type": "MATCHING",
+          "prompt": "Match the Fukuoka bus-fare trial to its primary limitation:",
+          "options": [
+            "A. Sampling bias against non-app physical cardholders",
+            "B. Mid-study billing-rule change distorting elasticity estimates",
+            "C. Unrealistic assumption of zero psychological transfer friction",
+            "D. Observation window too short to measure vehicle ownership shifts"
+          ],
+          "accepted_answers": [
+            "D",
+            "D. Observation window too short to measure vehicle ownership shifts"
+          ],
+          "explanation": "Owen praises Fukuoka's baseline but notes its twelve-week span cannot capture long-term car-ownership decisions."
+        },
+        {
+          "number": 27,
+          "type": "MCQ",
+          "prompt": "Why does Dr. Patel advise against using mobile-tower triangulation for Chapter Four?",
+          "options": [
+            "A. Ethics approval would delay submission past November",
+            "B. Signal reflections between buildings severely distort speed readings",
+            "C. Telecom operators refuse to anonymise commuter trajectories"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Signal reflections between buildings severely distort speed readings"
+          ],
+          "explanation": "Dr. Patel warns that urban canyon reflections distort corridor speeds by up to 30%."
+        },
+        {
+          "number": 28,
+          "type": "FILL_BLANK",
+          "prompt": "Secondary municipal dataset Dr. Patel recommends pairing with turnstile logs: ______ telemetry (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "bicycle-counter",
+            "bicycle"
+          ],
+          "explanation": "Dr. Patel advises combining anonymised payment turnstile logs with municipal bicycle-counter telemetry."
+        },
+        {
+          "number": 29,
+          "type": "FILL_BLANK",
+          "prompt": "Residential districts Owen proposes omitting in a robustness check due to misleading low earnings: ______ wards (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "student-dense",
+            "student"
+          ],
+          "explanation": "Owen specifies excluding student-dense wards where low reported earnings mask parental support."
+        },
+        {
+          "number": 30,
+          "type": "FILL_BLANK",
+          "prompt": "Mandatory deadline for depositing the cleaned replication script: ______ November (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "28",
+            "28th",
+            "twenty-eight"
+          ],
+          "explanation": "5 December is only for thesis formatting; the Stata replication script is due 28 November."
+        }
+      ]
+    },
+    {
+      "part": 4,
+      "title": "Part 4: Bio-Mineralised Self-Healing Concrete Engineering (Q31–40)",
+      "context": "You will hear a university civil-engineering lecture examining how alkaliphilic bacteria enable self-healing bio-mineralised concrete in marine and subterranean infrastructure.",
+      "script_turns": [
+        {
+          "speaker": "Prof. Henrik Lindholm",
+          "text": "Good morning. Today we examine a paradox at the heart of modern civil engineering: reinforced concrete is our most ubiquitous structural material, yet it is inherently brittle under tensile stress. Micro-fissures narrower than half a millimetre rarely threaten immediate collapse; however, they act as capillary highways for chloride ions and dissolved sulfates, accelerating steel rebar corrosion long before surface spalling becomes visible."
+        },
+        {
+          "speaker": "Prof. Henrik Lindholm",
+          "text": "Firstly, consider the carbon and fiscal burden of conventional remediation. Repairing corroded highway viaducts and coastal seawalls consumes roughly forty percent of European civil maintenance budgets, while Portland cement production alone accounts for nearly eight percent of global anthropogenic carbon emissions. Consequently, materials scientists began investigating autonomous crack remediation inspired by marine biomineralisation."
+        },
+        {
+          "speaker": "Prof. Henrik Lindholm",
+          "text": "The pivotal breakthrough came from embedding dormant spores of alkaliphilic soil bacteria—principally Bacillus pseudofirmus—directly into the wet cement matrix. Ordinary microbes perish almost instantaneously inside fresh concrete because its pore fluid reaches a caustic pH exceeding twelve. Nevertheless, these extremophile spores form thick proteinaceous coats capable of surviving in metabolic stasis for decades without oxygen or water."
+        },
+        {
+          "speaker": "Prof. Henrik Lindholm",
+          "text": "Turning now to the activation cascade: when mechanical loading or freeze-thaw cycling propagates a hairline fracture, rainwater and atmospheric oxygen infiltrate the fissure. This moisture dissolves co-encapsulated calcium lactate pellets, waking the dormant spores into active vegetative cells. As the bacteria metabolise the lactate nutrient, they secrete carbonate ions that react with free calcium to precipitate crystalline limestone directly across the breach."
+        },
+        {
+          "speaker": "Prof. Henrik Lindholm",
+          "text": "However, early laboratory formulations suffered a severe mechanical drawback. Mixing loose nutrient powder directly into the concrete batch retarded early-age hydration, slashing compressive strength by nearly a fifth. To circumvent this chemical interference, Dutch researchers pioneered porous expanded clay aggregates that shield both the bacterial spores and the lactate feedstock until an advancing crack physically ruptures the lightweight capsules."
+        },
+        {
+          "speaker": "Prof. Henrik Lindholm",
+          "text": "Furthermore, field durability trials conducted on an irrigation aqueduct in highland Ecuador revealed an unexpected thermodynamic constraint. Although fissures up to zero point eight millimetres sealed completely within three weeks during temperate summer rains, healing kinetics stalled dramatically whenever night-time ambient temperatures dipped below six degrees Celsius, underscoring that microbial metabolism remains sensitive to cold alpine climates."
+        },
+        {
+          "speaker": "Prof. Henrik Lindholm",
+          "text": "In conclusion, bio-concrete will not displace conventional ready-mix for low-stress residential driveways any time soon, largely because encapsulated bio-agents still double raw material costs per cubic metre. Yet when evaluated through whole-life-cycle accounting—especially inside inaccessible deep-bore tunnels or offshore wind foundations where manual grouting is prohibitively expensive—autonomous bacterial sealing delivers compelling economic and carbon dividends."
+        }
+      ],
+      "questions": [
+        {
+          "number": 31,
+          "type": "FILL_BLANK",
+          "prompt": "Aggressive chemical agents besides sulfates that penetrate microscopic concrete fissures to corrode rebar: ______ ions (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "chloride"
+          ],
+          "explanation": "Prof. Lindholm states micro-fissures act as capillary highways for chloride ions and dissolved sulfates."
+        },
+        {
+          "number": 32,
+          "type": "FILL_BLANK",
+          "prompt": "Approximate share of European infrastructure upkeep spending devoted to fixing corroded structures: ______ percent (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "40",
+            "forty"
+          ],
+          "explanation": "The lecture notes repairing corroded viaducts and seawalls consumes roughly forty percent of European civil maintenance budgets."
+        },
+        {
+          "number": 33,
+          "type": "FILL_BLANK",
+          "prompt": "Threshold alkalinity level inside freshly poured concrete that destroys ordinary microbes: pH above ______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "12",
+            "twelve"
+          ],
+          "explanation": "Ordinary microbes perish because fresh concrete pore fluid reaches a caustic pH exceeding twelve."
+        },
+        {
+          "number": 34,
+          "type": "FILL_BLANK",
+          "prompt": "Outer structural layer enabling extremophile spores to endure decades of dormancy: ______ coats (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "proteinaceous"
+          ],
+          "explanation": "The lecturer explains these spores form thick proteinaceous coats to survive in metabolic stasis."
+        },
+        {
+          "number": 35,
+          "type": "FILL_BLANK",
+          "prompt": "Mineral compound precipitated inside fractures to seal the concrete autonomously: crystalline ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "limestone"
+          ],
+          "explanation": "Secreted carbonate ions react with free calcium to precipitate crystalline limestone across the breach."
+        },
+        {
+          "number": 36,
+          "type": "MCQ",
+          "prompt": "Why did early unencapsulated bio-concrete prototypes lose compressive strength?",
+          "options": [
+            "A. Bacterial spores expanded too rapidly during curing",
+            "B. Loose nutrient powder slowed down the initial cement hydration process",
+            "C. Clay pellets absorbed excessive mixing water from the mortar"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Loose nutrient powder slowed down the initial cement hydration process"
+          ],
+          "explanation": "The lecturer states mixing loose nutrient powder directly retarded early-age hydration, cutting compressive strength by nearly a fifth."
+        },
+        {
+          "number": 37,
+          "type": "FILL_BLANK",
+          "prompt": "Carrier material engineered by Dutch teams to isolate spores and nutrients until cracking occurs: expanded ______ aggregates (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "clay"
+          ],
+          "explanation": "Dutch researchers pioneered porous expanded clay aggregates to shield spores and lactate until ruptured by cracks."
+        },
+        {
+          "number": 38,
+          "type": "FILL_BLANK",
+          "prompt": "Maximum fracture width observed sealing completely within 21 days in Ecuador: ______ millimetres (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "0.8",
+            "zero point eight"
+          ],
+          "explanation": "Fissures up to zero point eight millimetres sealed completely within three weeks during temperate rains."
+        },
+        {
+          "number": 39,
+          "type": "FILL_BLANK",
+          "prompt": "Night-time temperature threshold below which bacterial repair slowed sharply: ______ degrees Celsius (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "6",
+            "six"
+          ],
+          "explanation": "Healing kinetics stalled dramatically whenever night-time ambient temperatures dipped below six degrees Celsius."
+        },
+        {
+          "number": 40,
+          "type": "MCQ",
+          "prompt": "What is the lecturer's overall conclusion regarding commercial adoption of bio-concrete?",
+          "options": [
+            "A. It will rapidly replace standard concrete across residential construction",
+            "B. Its higher upfront cost is justified mainly in hard-to-access critical structures",
+            "C. Cold-weather limitations make it unsuitable for offshore marine foundations"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Its higher upfront cost is justified mainly in hard-to-access critical structures"
+          ],
+          "explanation": "Despite doubling upfront cost, whole-life-cycle accounting favours it in inaccessible deep-bore tunnels and offshore wind foundations."
+        }
+      ]
+    }
+  ]
+}

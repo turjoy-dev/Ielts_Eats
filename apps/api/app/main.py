@@ -9,6 +9,7 @@ from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import JSONResponse
 
 from app.application.content_factory import ContentFactoryService
+from app.application.job_runner_service import get_job_runner
 from app.config import settings
 from app.infrastructure.db import Base, SessionLocal, engine, ensure_indexes
 from app.infrastructure.seed_data import seed_database
@@ -29,7 +30,10 @@ async def lifespan(_app: FastAPI):
         ContentFactoryService().sync_app_db_ids(db)
     finally:
         db.close()
-    yield
+    try:
+        yield
+    finally:
+        get_job_runner().shutdown()
 
 
 app = FastAPI(title=settings.app_name, version="0.1.0", lifespan=lifespan)

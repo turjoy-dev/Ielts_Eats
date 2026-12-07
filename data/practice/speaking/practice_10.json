@@ -1,0 +1,38 @@
+{
+  "mock_number": 10,
+  "slug": "speaking-hard-practice-10-disaster-preparedness",
+  "title": "Disaster Preparedness & Civic Solidarity",
+  "category": "Public Policy",
+  "difficulty": "Band 8.5-9.0",
+  "pool_type": "practice_bank",
+  "difficulty_tier": "hard_band9",
+  "part1_questions_json": [
+    "Do households in your area keep emergency supplies like flashlights, bottled water, or power banks ready?",
+    "How seriously do people around you take early weather warnings broadcast on phones or television?",
+    "Have you ever participated in an earthquake, fire, or evacuation drill at school or work?",
+    "When severe storms or power outages strike, do neighbors in your community usually check on one another?",
+    "Do you stay calm and methodical during unexpected logistical disruptions, or do you feel anxious at first?"
+  ],
+  "part2_cue_card_json": {
+    "prompt": "Describe an unexpected disruption or severe weather event that revealed how a community responds under stress.",
+    "bullets": [
+      "what happened and where you were when the disruption began",
+      "how official services and ordinary residents responded in the first few hours",
+      "one unexpected act of coordination or kindness you witnessed",
+      "and explain what lessons that crisis exposed about local preparedness"
+    ],
+    "prep_seconds": 60,
+    "speak_seconds": 120,
+    "rounding_off_questions": [
+      "Did local authorities upgrade any warning systems or drainage infrastructure afterwards?",
+      "Did the experience change how you personally prepare for extreme weather?"
+    ]
+  },
+  "part3_questions_json": [
+    "Why do democratic governments consistently underinvest in disaster prevention despite overwhelming evidence that prevention is far cheaper than reconstruction?",
+    "In what ways can grassroots neighborhood networks outperform centralized state agencies during the first forty-eight hours of a catastrophe?",
+    "How do warning fatigue and psychological denial undermine public compliance with life-saving evacuation orders?",
+    "When climate-linked disasters recur in high-risk zones, how should societies balance compassionate rebuilding aid with discouraging unsafe settlement?",
+    "Does temporary civic solidarity after a major disaster usually produce durable social trust, or does it fade once daily routines resume?"
+  ]
+}

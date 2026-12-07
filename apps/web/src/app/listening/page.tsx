@@ -7,8 +7,11 @@ import {
   CheckCircle2,
   ChevronDown,
   Clock,
+  Filter,
   Flag,
+  Flame,
   Headphones,
+  Layers,
   Loader2,
   Lock,
   Pause,
@@ -25,6 +28,7 @@ import {
 import {
   api,
   type ListeningAudioManifest,
+  type ListeningPoolType,
   type ListeningTestDetail,
   type ListeningTestSummary,
   type ObjectiveSubmitResult,
@@ -89,15 +93,18 @@ function questionTypeLabel(qType: string): string {
   }
 }
 
-function groupRangeLabel(mockNum: number): string {
+function groupRangeLabel(mockNum: number, pool: ListeningPoolType): string {
   const bucket = Math.floor((Math.max(1, mockNum) - 1) / 10);
   const start = bucket * 10 + 1;
   const end = start + 9;
-  return `Mocks ${String(start).padStart(2, "0")}–${String(end).padStart(2, "0")}`;
+  const prefix = pool === "practice_bank" ? "Practice" : "Mocks";
+  return `${prefix} ${String(start).padStart(2, "0")}–${String(end).padStart(2, "0")}`;
 }
 
 export default function ListeningCbtPage() {
-  const [tests, setTests] = useState<ListeningTestSummary[]>([]);
+  const [activePool, setActivePool] = useState<ListeningPoolType>("full_mock");
+  const [fullMockTests, setFullMockTests] = useState<ListeningTestSummary[]>([]);
+  const [practiceTests, setPracticeTests] = useState<ListeningTestSummary[]>([]);
   const [test, setTest] = useState<ListeningTestDetail | null>(null);
   const [mode, setMode] = useState<"full" | "part">("full");
   const [activePart, setActivePart] = useState(0);
@@ -187,7 +194,7 @@ export default function ListeningCbtPage() {
     }
   };
 
-  const loadTest = (id: number, targetMode: "full" | "part" = mode) => {
+  const loadTest = (id: number, targetMode: "full" | "part" = mode, targetPartIdx = 0) => {
     const seq = ++loadSeqRef.current;
     stopAudio();
     setSelectorOpen(false);
@@ -196,8 +203,9 @@ export default function ListeningCbtPage() {
       .getListeningTest(id)
       .then((detail) => {
         if (seq !== loadSeqRef.current) return;
+        const clampedPart = Math.max(0, Math.min(targetPartIdx, Math.max(0, detail.sections.length - 1)));
         setTest(detail);
-        setActivePart(0);
+        setActivePart(clampedPart);
         setAnswers({});
         setFlagged({});
         setResult(null);
@@ -212,6 +220,45 @@ export default function ListeningCbtPage() {
         if (seq !== loadSeqRef.current) return;
         setError(err instanceof Error ? err.message : "Could not load Listening test");
       });
+  };
+
+  const refreshPools = () =>
+    Promise.all([
+      api.getListeningTests("full_mock"),
+      api.getListeningTests("practice_bank"),
+    ]).then(([mocks, practice]) => {
+      setFullMockTests(mocks);
+      setPracticeTests(practice);
+      return { mocks, practice };
+    });
+
+  const handleSwitchPool = (nextPool: ListeningPoolType) => {
+    if (nextPool === activePool) return;
+    stopAudio();
+    setActivePool(nextPool);
+    setSearchQuery("");
+    setSelectorOpen(false);
+    const poolList = nextPool === "practice_bank" ? practiceTests : fullMockTests;
+    if (poolList.length > 0) {
+      loadTest(poolList[0].id, mode, mode === "part" ? activePart : 0);
+    }
+  };
+
+  const handlePartDrillFilter = (partIdx: number | null) => {
+    stopAudio();
+    setResult(null);
+    setCurrentTurnIdx(0);
+    setInFinalReview(false);
+    setReviewSecondsLeft(REVIEW_WINDOW_SECONDS);
+    if (partIdx === null) {
+      setMode("full");
+      setShowTranscript(false);
+      if (test) setSecondsLeft(test.duration_minutes * 60);
+    } else {
+      setMode("part");
+      setActivePart(partIdx);
+      setSecondsLeft(600);
+    }
   };
 
   useEffect(() => {
@@ -239,7 +286,12 @@ export default function ListeningCbtPage() {
         window.speechSynthesis.addEventListener?.("voiceschanged", onVoicesChanged);
       }
       const params = new URLSearchParams(window.location.search);
-      const initialMode = params.get("mode") === "part" ? "part" : "full";
+      const requestedPoolParam = params.get("pool") === "practice_bank" ? "practice_bank" : "full_mock";
+      const partParam = Number(params.get("part"));
+      const requestedPartIdx =
+        Number.isInteger(partParam) && partParam >= 1 && partParam <= 4 ? partParam - 1 : null;
+      const initialMode =
+        params.get("mode") === "part" || requestedPartIdx !== null ? "part" : "full";
       const tid = Number(params.get("testId"));
       const requestedId = Number.isInteger(tid) && tid > 0 ? tid : null;
       const mnum = Number(params.get("mockNumber"));
@@ -255,16 +307,25 @@ export default function ListeningCbtPage() {
           setNeuralAvailable(false);
           setActiveAudioEngine("web_speech_fallback");
         });
-      api
-        .getListeningTests()
-        .then((list) => {
-          setTests(list);
-          if (list.length > 0) {
-            const target =
-              (requestedId && list.find((t) => t.id === requestedId)) ||
-              (requestedMockNumber && list.find((t) => t.mock_number === requestedMockNumber)) ||
-              list[0];
-            loadTest(target.id, initialMode);
+      refreshPools()
+        .then(({ mocks, practice }) => {
+          const allList = [...mocks, ...practice];
+          const byId = requestedId ? allList.find((t) => t.id === requestedId) : undefined;
+          let resolvedPool: ListeningPoolType = requestedPoolParam;
+          if (byId?.pool_type) {
+            resolvedPool = byId.pool_type;
+          } else if (resolvedPool === "practice_bank" && practice.length === 0 && mocks.length > 0) {
+            resolvedPool = "full_mock";
+          }
+          setActivePool(resolvedPool);
+          const activeList = resolvedPool === "practice_bank" ? practice : mocks;
+          const target =
+            byId ||
+            (requestedMockNumber && activeList.find((t) => t.mock_number === requestedMockNumber)) ||
+            activeList[0] ||
+            allList[0];
+          if (target) {
+            loadTest(target.id, initialMode, requestedPartIdx ?? 0);
           }
         })
         .catch((err) => setError(err instanceof Error ? err.message : "Could not load Listening tests"));
@@ -295,6 +356,11 @@ export default function ListeningCbtPage() {
     return () => clearInterval(t);
   }, [test, result, inFinalReview, hasReviewTimeLeft]);
 
+  const tests = useMemo(
+    () => (activePool === "practice_bank" ? practiceTests : fullMockTests),
+    [activePool, practiceTests, fullMockTests]
+  );
+
   const currentSummary = useMemo(
     () => tests.find((t) => t.id === test?.id) || null,
     [tests, test?.id]
@@ -307,20 +373,22 @@ export default function ListeningCbtPage() {
           (t) =>
             t.title.toLowerCase().includes(q) ||
             t.slug.toLowerCase().includes(q) ||
-            `mock ${String(t.mock_number ?? t.id).padStart(2, "0")}`.includes(q)
+            `${activePool === "practice_bank" ? "practice" : "mock"} ${String(t.mock_number ?? t.id).padStart(2, "0")}`.includes(q)
         )
       : tests;
     const map = new Map<string, ListeningTestSummary[]>();
     for (const item of filtered) {
-      const lbl = groupRangeLabel(item.mock_number ?? item.id);
+      const lbl = groupRangeLabel(item.mock_number ?? item.id, activePool);
       const bucket = map.get(lbl) || [];
       bucket.push(item);
       map.set(lbl, bucket);
     }
     return Array.from(map.entries());
-  }, [tests, searchQuery]);
+  }, [tests, searchQuery, activePool]);
 
   const completedCount = useMemo(() => tests.filter((t) => t.completed).length, [tests]);
+  const fullMockCompletedCount = useMemo(() => fullMockTests.filter((t) => t.completed).length, [fullMockTests]);
+  const practiceCompletedCount = useMemo(() => practiceTests.filter((t) => t.completed).length, [practiceTests]);
 
   const section = test?.sections[activePart] || test?.sections[0] || null;
   const resultMap = useMemo(() => new Map((result?.results || []).map((r) => [r.number, r])), [result]);
@@ -336,11 +404,11 @@ export default function ListeningCbtPage() {
               type="button"
               onClick={() => {
                 setError(null);
-                api
-                  .getListeningTests()
-                  .then((list) => {
-                    setTests(list);
-                    if (list.length > 0) loadTest(list[0].id, mode);
+                refreshPools()
+                  .then(({ mocks, practice }) => {
+                    const activeList = activePool === "practice_bank" ? practice : mocks;
+                    const first = activeList[0] || mocks[0] || practice[0];
+                    if (first) loadTest(first.id, mode);
                   })
                   .catch((err) => setError(err instanceof Error ? err.message : "Could not load Listening tests"));
               }}
@@ -648,8 +716,8 @@ export default function ListeningCbtPage() {
       setResult(res);
       setInFinalReview(false);
       setShowTranscript(true);
-      // Refresh test selector summaries to update Best Band badge & completion checkmark
-      api.getListeningTests().then(setTests).catch(() => {});
+      // Refresh both dual-pool test selector summaries to update Best Band badge & completion checkmark
+      refreshPools().catch(() => {});
     } catch (err) {
       setError(err instanceof Error ? err.message : "Failed to submit Listening exam");
     } finally {
@@ -663,19 +731,117 @@ export default function ListeningCbtPage() {
       ? Math.round(((currentTurnIdx + (isPlaying ? 1 : 0)) / section.script_turns.length) * 100)
       : 0;
 
+  const isHardMode =
+    test.difficulty_tier === "hard_band9" ||
+    currentSummary?.difficulty_tier === "hard_band9" ||
+    activePool === "practice_bank";
+
   return (
     <div className="space-y-5">
+      {/* Top-Level Dual-Pool Switcher (Zero-Overlap Pool A vs Pool B) + Part 1-4 Drill Filters */}
+      <div className="rounded-2xl bg-white border border-slate-200 px-5 py-3.5 shadow-xs flex flex-wrap items-center justify-between gap-3">
+        <div
+          role="tablist"
+          aria-label="Listening Test Pool Switcher"
+          className="inline-flex flex-wrap items-center gap-1.5 rounded-xl bg-slate-100 p-1"
+        >
+          <button
+            type="button"
+            role="tab"
+            aria-selected={activePool === "full_mock"}
+            onClick={() => handleSwitchPool("full_mock")}
+            className={`inline-flex items-center gap-2 rounded-lg px-3.5 py-2 text-xs font-semibold transition-all cursor-pointer ${
+              activePool === "full_mock"
+                ? "bg-white text-indigo-700 shadow-xs ring-1 ring-slate-200/80"
+                : "text-slate-600 hover:text-slate-900"
+            }`}
+          >
+            <Layers className="h-3.5 w-3.5" />
+            <span>Full Mock Pool (01–50)</span>
+            <span className="rounded-full bg-indigo-50 px-2 py-0.5 text-[10px] font-bold text-indigo-700 tabular-nums">
+              {fullMockTests.length} Verified
+            </span>
+            {fullMockCompletedCount > 0 && (
+              <span className="inline-flex items-center gap-0.5 text-[10px] font-bold text-emerald-700 tabular-nums">
+                <CheckCircle2 className="h-3 w-3" /> {fullMockCompletedCount}
+              </span>
+            )}
+          </button>
+
+          <button
+            type="button"
+            role="tab"
+            aria-selected={activePool === "practice_bank"}
+            onClick={() => handleSwitchPool("practice_bank")}
+            className={`inline-flex items-center gap-2 rounded-lg px-3.5 py-2 text-xs font-semibold transition-all cursor-pointer ${
+              activePool === "practice_bank"
+                ? "bg-white text-rose-700 shadow-xs ring-1 ring-rose-200"
+                : "text-slate-600 hover:text-slate-900"
+            }`}
+          >
+            <Flame className="h-3.5 w-3.5 text-rose-600" />
+            <span>Hard Practice Bank (01–50)</span>
+            <span className="rounded-full bg-rose-100 px-2 py-0.5 text-[10px] font-bold text-rose-800">
+              Hard Mode
+            </span>
+            <span className="rounded-full bg-slate-100 px-2 py-0.5 text-[10px] font-bold text-slate-700 tabular-nums">
+              {practiceTests.length} Verified
+            </span>
+            {practiceCompletedCount > 0 && (
+              <span className="inline-flex items-center gap-0.5 text-[10px] font-bold text-emerald-700 tabular-nums">
+                <CheckCircle2 className="h-3 w-3" /> {practiceCompletedCount}
+              </span>
+            )}
+          </button>
+        </div>
+
+        {/* Part 1–4 Drill Filter Pills */}
+        <div className="flex flex-wrap items-center gap-1.5" aria-label="Part 1 to 4 Drill Filter">
+          <span className="inline-flex items-center gap-1 text-[11px] font-semibold text-slate-500 mr-1">
+            <Filter className="h-3 w-3" /> Drill:
+          </span>
+          <button
+            type="button"
+            onClick={() => handlePartDrillFilter(null)}
+            className={`rounded-lg px-2.5 py-1.5 text-xs font-semibold transition-colors cursor-pointer ${
+              mode === "full"
+                ? "bg-slate-900 text-white"
+                : "bg-slate-100 text-slate-700 hover:bg-slate-200"
+            }`}
+          >
+            All Parts
+          </button>
+          {[0, 1, 2, 3].map((pIdx) => {
+            const active = mode === "part" && activePart === pIdx;
+            return (
+              <button
+                key={pIdx}
+                type="button"
+                onClick={() => handlePartDrillFilter(pIdx)}
+                className={`rounded-lg px-2.5 py-1.5 text-xs font-semibold transition-colors cursor-pointer ${
+                  active
+                    ? "bg-indigo-600 text-white shadow-xs"
+                    : "bg-slate-100 text-slate-700 hover:bg-slate-200"
+                }`}
+              >
+                Part {pIdx + 1}
+              </button>
+            );
+          })}
+        </div>
+      </div>
+
       {/* Sticky Exam Top Controls */}
       <div className="rounded-2xl bg-white border border-slate-200 px-5 py-4 space-y-3 shadow-xs">
         <div className="flex flex-wrap items-center justify-between gap-3">
           <div className="flex flex-wrap items-center gap-2.5">
-            {/* Searchable & Grouped 50-Mock Test Selector */}
+            {/* Searchable & Grouped Dual-Pool Test Selector */}
             <div ref={selectorRef} className="relative">
               <button
                 type="button"
-                aria-label="Select Listening Mock Test"
+                aria-label="Select Listening Test"
                 onClick={() => setSelectorOpen((o) => !o)}
-                className="inline-flex items-center justify-between gap-3 min-w-[280px] max-w-[440px] rounded-xl border border-slate-300 bg-white px-3.5 py-2 text-left text-sm font-semibold text-slate-900 hover:bg-slate-50 cursor-pointer"
+                className="inline-flex items-center justify-between gap-3 min-w-[280px] max-w-[480px] rounded-xl border border-slate-300 bg-white px-3.5 py-2 text-left text-sm font-semibold text-slate-900 hover:bg-slate-50 cursor-pointer"
               >
                 <span className="flex items-center gap-2 truncate">
                   {currentSummary?.completed && (
@@ -684,6 +850,11 @@ export default function ListeningCbtPage() {
                   <span className="truncate">{test.title}</span>
                 </span>
                 <span className="flex items-center gap-1.5 shrink-0">
+                  {isHardMode && (
+                    <span className="inline-flex items-center gap-0.5 rounded-full bg-rose-100 px-2 py-0.5 text-[10px] font-bold text-rose-800">
+                      <Flame className="h-3 w-3" /> Hard Mode
+                    </span>
+                  )}
                   {currentSummary?.best_band != null && (
                     <span className="rounded-full bg-emerald-100 px-2 py-0.5 text-[11px] font-bold text-emerald-800 tabular-nums">
                       Best {currentSummary.best_band.toFixed(1)}
@@ -694,10 +865,14 @@ export default function ListeningCbtPage() {
               </button>
 
               {selectorOpen && (
-                <div className="absolute left-0 z-30 mt-2 w-[380px] sm:w-[440px] rounded-2xl border border-slate-200 bg-white shadow-xl overflow-hidden">
+                <div className="absolute left-0 z-30 mt-2 w-[380px] sm:w-[460px] rounded-2xl border border-slate-200 bg-white shadow-xl overflow-hidden">
                   <div className="p-3 border-b border-slate-100 space-y-2 bg-slate-50/70">
                     <div className="flex items-center justify-between text-[11px] font-semibold text-slate-600">
-                      <span>2026 CD-IELTS Listening Library ({tests.length} Validated Mocks)</span>
+                      <span>
+                        {activePool === "practice_bank"
+                          ? `Hard Practice Bank (${tests.length} Verified Band 8.5–9.0 Tests)`
+                          : `Full Mock Pool (${tests.length} Verified 2026 CD-IELTS Mocks)`}
+                      </span>
                       <span className="text-emerald-700">{completedCount} Completed</span>
                     </div>
                     <div className="relative">
@@ -706,7 +881,11 @@ export default function ListeningCbtPage() {
                         type="text"
                         value={searchQuery}
                         onChange={(e) => setSearchQuery(e.target.value)}
-                        placeholder="Search by mock number or topic..."
+                        placeholder={
+                          activePool === "practice_bank"
+                            ? "Search hard practice number or topic..."
+                            : "Search by mock number or topic..."
+                        }
                         className="w-full rounded-lg border border-slate-300 bg-white pl-8 pr-3 py-1.5 text-xs text-slate-900 focus:outline-none focus:ring-2 focus:ring-indigo-500"
                       />
                     </div>
@@ -715,7 +894,7 @@ export default function ListeningCbtPage() {
                   <div className="max-h-80 overflow-y-auto p-2 space-y-3">
                     {groupedTests.length === 0 ? (
                       <div className="py-6 text-center text-xs text-slate-500">
-                        No matching validated mocks found.
+                        No matching verified tests found in this pool.
                       </div>
                     ) : (
                       groupedTests.map(([groupLabel, groupItems]) => (
@@ -725,11 +904,12 @@ export default function ListeningCbtPage() {
                           </div>
                           {groupItems.map((item) => {
                             const active = item.id === test.id;
+                            const itemHard = item.difficulty_tier === "hard_band9";
                             return (
                               <button
                                 key={item.id}
                                 type="button"
-                                onClick={() => loadTest(item.id, mode)}
+                                onClick={() => loadTest(item.id, mode, mode === "part" ? activePart : 0)}
                                 className={`w-full flex items-center justify-between gap-2 rounded-xl px-3 py-2 text-left text-xs transition-colors cursor-pointer ${
                                   active
                                     ? "bg-indigo-50 border border-indigo-200 text-indigo-950 font-semibold"
@@ -750,6 +930,11 @@ export default function ListeningCbtPage() {
                                   </div>
                                 </div>
                                 <div className="shrink-0 flex items-center gap-1">
+                                  {itemHard && (
+                                    <span className="rounded-full bg-rose-100 px-1.5 py-0.5 text-[10px] font-bold text-rose-800">
+                                      Hard
+                                    </span>
+                                  )}
                                   {item.best_band != null ? (
                                     <span className="inline-flex items-center gap-1 rounded-full bg-emerald-100 px-2 py-0.5 text-[11px] font-bold text-emerald-800 tabular-nums">
                                       <Award className="h-3 w-3" /> {item.best_band.toFixed(1)}

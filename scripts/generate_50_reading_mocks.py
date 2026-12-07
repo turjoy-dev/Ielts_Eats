@@ -40,12 +40,13 @@ from _mock_gen_common import (  # noqa: E402
 from app.application.content_factory import ContentFactoryService  # noqa: E402
 from app.infrastructure.content.reading_loader import (  # noqa: E402
     READING_MOCKS_DIR,
+    READING_PRACTICE_DIR,
     mock_word_count,
     validate_reading_mock,
     validate_reading_passage,
 )
 from app.infrastructure.db import Base, SessionLocal, engine  # noqa: E402
-from app.infrastructure.llm_factory import get_llm_factory  # noqa: E402
+from app.infrastructure.llm_factory import get_dynamic_grader, get_llm_factory  # noqa: E402
 from app.infrastructure.open_sources import (  # noqa: E402
     OpenSourceFetchError,
     fetch_arxiv_abstracts,
@@ -268,6 +269,210 @@ SYLLABUS_50: tuple[ReadingSyllabusMock, ...] = (
                         "Demographic Aging, Lifelong Learning, and Pension Sustainability"),
 )
 
+# 50 completely separate Hard-Mode Practice Tests (150 unique C2 academic topics, 0 overlap with SYLLABUS_50)
+PRACTICE_SYLLABUS_50: tuple[ReadingSyllabusMock, ...] = (
+    ReadingSyllabusMock(1, "Cistercian Ironworks, Tardigrade Anhydrobiosis & Algorithmic Collusion",
+                        "Hydraulic Trip-Hammers and Blast Furnaces in Medieval Cistercian Monasteries",
+                        "Intrinsically Disordered Proteins and Desiccation Tolerance in Tardigrades",
+                        "Tacit Algorithmic Collusion in Automated Pricing Markets"),
+    ReadingSyllabusMock(2, "Roman Glass Cage Cups, Subglacial Lake Ecosystems & Epistemic Trespassing",
+                        "Dichroic Nanoparticle Optics in Fourth-Century Roman Diatreta Glassware",
+                        "Chemolithoautotrophic Life Sealed Beneath Antarctic Subglacial Lakes",
+                        "Epistemic Trespassing and Cross-Disciplinary Overconfidence Among Experts"),
+    ReadingSyllabusMock(3, "Ptolemaic Canal Dredging, Acoustic Plant-Pollinator Tuning & Moral Hazard",
+                        "Silt Management and Lock Gates Along Ancient Nile-to-Red-Sea Canals",
+                        "Floral Nectar Sugar Responses to Airborne Pollinator Wingbeat Frequencies",
+                        "Ex-Ante Moral Hazard in Sovereign Disaster Reinsurance Pools"),
+    ReadingSyllabusMock(4, "Ottoman Tiled Cisterns, Ferrofluid Thermal Engines & Memory Reconsolidation",
+                        "Seismic Vaulting and Waterproof Lime Plasters in Anatolian Cisterns",
+                        "Thermomagnetic Ferrofluid Convection Loops for Waste-Heat Recovery",
+                        "Destabilisation Windows in Therapeutic Emotional Memory Reconsolidation"),
+    ReadingSyllabusMock(5, "Inuit Snow Goggles, Piezoelectric Bone Remodelling & Municipal Bond Markets",
+                        "Slit-Aperture Optical Engineering in Pre-Contact Arctic Snow Goggles",
+                        "Collagen Piezoelectric Signaling in Load-Bearing Skeletal Adaptation",
+                        "Climate-Risk Pricing Asymmetries in Long-Term Municipal Bond Yields"),
+    ReadingSyllabusMock(6, "Byzantine Silk Monopolies, Deep-Biosphere Archaea & Nudging Backfire",
+                        "Imperial Guild Quality Controls in Sixth-Century Constantinopolitan Silk",
+                        "Ultra-Slow Metabolic Survival in Sub-Seafloor Crustal Microbial Communities",
+                        "Psychological Reactance and Backfire Effects in Public-Health Nudges"),
+    ReadingSyllabusMock(7, "Andean Salt Terraces, Metamaterial Thermal Cloaks & Judicial Alibis",
+                        "Brine-Channel Crystallisation Ponds at Pre-Inca Maras Salt Terraces",
+                        "Anisotropic Layered Composites for Directional Heat-Flux Shielding",
+                        "Confirmation Bias and Corroboration Inflation in Criminal Alibi Review"),
+    ReadingSyllabusMock(8, "Medieval Astrolabe Plates, Magnetotactic Bacteria & Supply-Chain Bullwhips",
+                        "Stereographic Latitude Plates in Thirteenth-Century Islamic Astrolabes",
+                        "Intracellular Magnetite Chains Guiding Microaerophilic Aquatic Bacteria",
+                        "Information Latency and Inventory Bullwhip Amplification in Global Freight"),
+    ReadingSyllabusMock(9, "Nubian Sandstone Quarries, Superhydrophobic Cicada Wings & Price Stickiness",
+                        "Wedge-and-Lever Extraction Methods in Kushite Royal Monument Quarries",
+                        "Nanopillar Bactericidal Mechanics on Natural Cicada Wing Membranes",
+                        "Menu Costs and Behavioral Fairness Constraints in Nominal Price Rigidity"),
+    ReadingSyllabusMock(10, "Early Modern Seed Catalogues, Abyssal Brine Pools & Aesthetic Fluency",
+                        "Botanical Acclimatisation Networks in Eighteenth-Century Nursery Catalogues",
+                        "Hypersaline Halocline Ecosystems Surrounding Deep-Sea Methane Seeps",
+                        "Processing Fluency vs Productive Friction in Contemporary Visual Art"),
+    ReadingSyllabusMock(11, "Roman Lead Plumbing, Atmospheric Sprite Lightning & Patent Troll Litigation",
+                        "Calcified Mineral Scale Suppressing Lead Leaching in Imperial Water Pipes",
+                        "Mesospheric Transient Luminous Events Above Severe Mesoscale Storms",
+                        "Non-Practising Patent Assertion Entities and Startup R&D Investment"),
+    ReadingSyllabusMock(12, "Khmer Hydraulic Barays, Magnetocaloric Alloys & Spatial Metaphors of Time",
+                        "Monsoon Flood-Pulse Regulation in Angkor's Monumental Earthen Reservoirs",
+                        "Rare-Earth-Free Heusler Alloys for Solid-State Magnetic Refrigeration",
+                        "Cross-Linguistic Spatial Frames Shaping Mental Timelines and Recall"),
+    ReadingSyllabusMock(13, "Victorian Pneumatic Mail, Bioluminescent Fungi & Regulatory Capture",
+                        "Subterranean Cast-Iron Vacuum Dispatch Tubes in Nineteenth-Century Paris",
+                        "Oxyluciferin Emission and Nocturnal Insect Dispersal in Forest Mushrooms",
+                        "Revolving-Door Expertise and Subtle Cognitive Capture in Financial Oversight"),
+    ReadingSyllabusMock(14, "Tudor Timber Seasoning, Cryogenic Enzyme Kinetics & Hindsight Distortion",
+                        "Multi-Year Brackish Pond Curing of Oak Hull Timbers in Tudor Shipyards",
+                        "Cold-Adapted Psychrophilic Enzymes Sustaining Arctic Soil Decomposition",
+                        "Outcome-Knowledge Hindsight Bias in Retrospective Medical Negligence Audits"),
+    ReadingSyllabusMock(15, "Mesopotamian Cuneiform Envelopes, Electroactive Biofilms & Trade Diversion",
+                        "Tamper-Evident Hollow Clay Bullae Securing Old Assyrian Caravan Loans",
+                        "Extracellular Nanowire Electron Transfer in Geobacter Sediment Biofilms",
+                        "Rules-of-Origin Compliance Costs and Regional Trade-Bloc Diversion"),
+    ReadingSyllabusMock(16, "Edo-Period Fireproof Warehouses, Polar Stratospheric Clouds & Trust Repair",
+                        "Thick Earthen-Plaster Dozo Storehouses Against Urban Conflagrations",
+                        "Nitric-Acid Trihydrate Ice Particles Driving Polar Ozone Depletion",
+                        "Apology Timing vs Structural Accountability in Institutional Trust Repair"),
+    ReadingSyllabusMock(17, "Prehistoric Fish Weirs, Piezochromic Polymers & Intertemporal Discounting",
+                        "Intertidal Woven Hazel Fish Traps Preserved in Estuarine Peat Beds",
+                        "Mechanophore Color-Shifting Coatings Detecting Micro-Fractures in Bridges",
+                        "Hyperbolic Present Bias vs Exponential Discounting in Retirement Saving"),
+    ReadingSyllabusMock(18, "Florentine Wool Guilds, Martian Dust Devils & False Consensus Effects",
+                        "Vertical Subcontracting and Quality Seals in Renaissance Arte della Lana",
+                        "Electrostatic Charge Separation Inside Convective Martian Dust Vortices",
+                        "Egocentric Projection and False Consensus in Polarised Online Forums"),
+    ReadingSyllabusMock(19, "Ancient Chinese Seismoscopes, Coral Acoustic Recruitment & Land Value Tax",
+                        "Inverted-Pendulum Inertia Triggers in Zhang Heng's Han-Dynasty Seismoscope",
+                        "Reef Soundscape Playback Guiding Pelagic Larval Settlement on Degraded Atolls",
+                        "Split-Rate Land Value Taxation and Urban Infill Construction Elasticity"),
+    ReadingSyllabusMock(20, "Celtic Enamel Metallurgy, Supercritical Fluid Extraction & Sleep Spindles",
+                        "Cuprite Red Glass Enamelling Techniques on Iron Age Bronze Horse Gear",
+                        "Tunable Supercritical Carbon Dioxide Solvents in Decaffeination and Pharma",
+                        "Thalamocortical Sleep Spindles Protecting Motor Skill Consolidation"),
+    ReadingSyllabusMock(21, "Hellenistic Torsion Catapults, Alpine Cushion Plants & Credence Goods",
+                        "Sinew-Spring Scaling Formulas in Third-Century Alexandrian Artillery",
+                        "Boundary-Layer Microclimates Created by High-Elevation Cushion Flora",
+                        "Information Asymmetry and Overtreatment Incentives in Credence Markets"),
+    ReadingSyllabusMock(22, "Medieval Stained-Glass Grips, Subsea Permafrost Hydrates & Moral Dumbfounding",
+                        "Forest-Glass Potash Chemistry and Lead-Came Weatherproofing in Cathedrals",
+                        "Dissociation Thresholds of Continental-Shelf Methane Clathrate Deposits",
+                        "Intuitive Moral Judgements Resisting Post-Hoc Rational Justification"),
+    ReadingSyllabusMock(23, "Early Arctic Whaling Logs, Self-Assembling DNA Origami & Wage Compression",
+                        "Logbook Sea-Ice Edge Entries Reconstructing Pre-Satellite Arctic Melt",
+                        "Scaffolded DNA Nanostructures for Targeted Intracellular Drug Delivery",
+                        "Minimum-Wage Spillovers and Occupational Wage Compression in Retail"),
+    ReadingSyllabusMock(24, "Roman Fulling Workshops, Magnetosphere Reconnection & Metacognitive Illusions",
+                        "Alkaline Fuller's Earth Scouring and Urban Zoning of Pompeii Laundries",
+                        "Solar-Wind Magnetic Reconnection Triggering Geomagnetic Grid Currents",
+                        "Fluency Illusions and Highlighting Overconfidence in University Revision"),
+    ReadingSyllabusMock(25, "Polynesian Barkcloth Felting, Halophyte Salt Glands & Public Procurement",
+                        "Paper-Mulberry Bast Fibre Lamination in Pacific Tapa Textile Traditions",
+                        "Epidermal Salt-Excreting Bladders Enabling Coastal Halophyte Agriculture",
+                        "Lowest-Bid Auctions vs Quality-Weighted Scoring in Infrastructure Tenders"),
+    ReadingSyllabusMock(26, "Dutch Wind-Powered Sawmills, Volcanic Lightning Plumes & Attention Residue",
+                        "Crankshaft Reciprocating Blades Mechanising Seventeenth-Century Timber Yards",
+                        "Ash-Fracture Tribocharging Generating Electrical Discharges in Eruptions",
+                        "Task-Switching Attention Residue Degrading Analytical Problem Solving"),
+    ReadingSyllabusMock(27, "Inca Stone-Fitting Joints, Bacterial Quorum Quenching & Carbon Leakage",
+                        "Hammer-Dressed Polygonal Andesite Ashlar Surviving Andean Earthquakes",
+                        "Enzymatic Signal Disruption Preventing Pathogenic Biofilm Virulence",
+                        "Cross-Border Emissions Leakage Under Unilateral Industrial Carbon Caps"),
+    ReadingSyllabusMock(28, "Venetian Quarantine Lazarettos, Thermophotovoltaic Cells & Choice Overload",
+                        "Island Maritime Isolation Protocols and Fumigation Registers in 1423 Venice",
+                        "Multi-Junction Infrared Cells Converting White-Hot Thermal Storage to Power",
+                        "Assortment Pruning and Post-Purchase Regret in Healthcare Plan Selection"),
+    ReadingSyllabusMock(29, "Ancient Indian Wootz Steel, Cave Troglobite Metabolism & Herd Behaviour",
+                        "Crucible Carbon-Nanotube Banding in Historical South Indian Damascene Blades",
+                        "Extreme Starvation Adaptation and Circadian Loss in Subterranean Cavefish",
+                        "Informational Cascades and Fragile Herding in Venture Capital Syndicates"),
+    ReadingSyllabusMock(30, "Medieval Paper Watermarks, Marine Snow Aggregation & Status Quo Bias",
+                        "Copper-Wire Mould Impressions Dating Undated Fifteenth-Century Incunabula",
+                        "Transparent Exopolymer Particles Accelerating Deep-Ocean Organic Export",
+                        "Default-Option Inertia and Opt-Out Ethics in Organ-Donor Registries"),
+    ReadingSyllabusMock(31, "Georgian Turnpike Trusts, Magneto-Acoustic Imaging & Collective Intelligence",
+                        "Macadam Crushed-Stone Road Camber and Toll Financing in Georgian Britain",
+                        "Hybrid Ultrasound-Magnetic Sensing for Non-Invasive Cardiac Arrhythmia Maps",
+                        "Cognitive Diversity Outperforming Homogenous Expertise in Group Forecasts"),
+    ReadingSyllabusMock(32, "Etruscan Granulation Goldwork, Polar Sea-Ice Albedo & Bounded Rationality",
+                        "Copper-Salt Eutectic Bonding of Microscopic Gold Spheres Without Solder",
+                        "Melt-Pond Spectral Reflectance Amplifying Arctic Seasonal Ice Retreat",
+                        "Satisficing Heuristics Under Uncertainty in Emergency Triage Protocols"),
+    ReadingSyllabusMock(33, "Song Dynasty Movable Ceramic Type, Electric Fish Electroreception & Rent Control",
+                        "Baked-Clay Matrix Composition and Pine-Resin Plates in Bi Sheng's Press",
+                        "Active Electrolocation Phase-Shift Discrimination in Turbid Amazonian Rivers",
+                        "Second-Generation Rent Stabilisation and Maintenance Disinvestment Evidence"),
+    ReadingSyllabusMock(34, "Roman Timber Pile Foundations, Desert Beetle Fog Harvesting & Framing Effects",
+                        "Anoxic Silt Preservation of Submerged Oak Bridge Pilings Across Millennia",
+                        "Hydrophilic-Hydrophobic Elytra Micro-Bumps Condensing Namib Coastal Fog",
+                        "Loss-vs-Gain Probability Framing in Preventive Cancer Screening Uptake"),
+    ReadingSyllabusMock(35, "Aboriginal Cultural Firesticks, Photothermal Desalination & Social Proof",
+                        "Cool-Season Patch-Mosaic Burning Suppressing Megafires in Australian Savannas",
+                        "Floating Carbon-Sponge Interfacial Evaporators Eliminating Brine Fouling",
+                        "Descriptive vs Injunctive Social Norms in Municipal Water Conservation"),
+    ReadingSyllabusMock(36, "Early Optical Telegraphs, Ice-Nucleating Bacteria & Asymmetric Information",
+                        "Chappe Hilltop Semaphore Towers Transmitting Coded Dispatches in 1794 France",
+                        "Pseudomonas Surface Proteins Catalysing Frost Formation in Crop Canopies",
+                        "Adverse Selection Death Spirals in Unregulated Voluntary Health Insurance"),
+    ReadingSyllabusMock(37, "Historic Bone-China Kilns, Acoustic Levitation Chemistry & Sunk-Time Traps",
+                        "Calcined Ox-Bone Phosphate Fluxes Raising Translucency in Staffordshire Ware",
+                        "Containerless Ultrasonic Droplet Reactors Eliminating Wall Nucleation Bias",
+                        "Concorde Fallacy Persistence in Delayed Public Software Modernisation"),
+    ReadingSyllabusMock(38, "Ancient Greek Trireme Oars, Myco-Remediation Enzymes & Bilingual Framing",
+                        "Outrigger Thranite Oar Ergonomics and Hull Hogging Prevention in Athens",
+                        "White-Rot Fungal Peroxidases Mineralising Polycyclic Hydrocarbon Soils",
+                        "Foreign-Language Emotional Distance Reducing Risk Aversion in Gambling"),
+    ReadingSyllabusMock(39, "Swiss Watch Escapements, Subsurface Aquifer Recharge & Confirmation Loops",
+                        "Temperature-Compensated Bimetallic Balance Wheels in Nineteenth-Century Horology",
+                        "Managed Floodwater Spreading Basins Reversing Agricultural Aquifer Depletion",
+                        "Algorithmic Recommendation Loops Narrowing Exploratory News Consumption"),
+    ReadingSyllabusMock(40, "Colonial Indigo Plantations, Piezo-Catalytic Water Splitting & Wage Transparency",
+                        "Aerobic Vat Oxidation and Fermentation Chemistry in Historical Indigo Cakes",
+                        "Mechanical Wave-Driven Piezoelectric Catalysts Generating Green Hydrogen",
+                        "Pay-Band Disclosure Laws Compressing Gender Gaps and Salary Negotiation"),
+    ReadingSyllabusMock(41, "Medieval Bell Founding, Deep-Sea Hydrothermal Plumes & Illusion of Control",
+                        "Loam-Mould Wax Sweeping and Bronze Tin Ratios Controlling Cathedral Overtones",
+                        "Trace Iron Stabilisation by Organic Ligands Across Abyssal Ocean Basins",
+                        "Active-Choice Overconfidence in Random Financial Portfolio Selection"),
+    ReadingSyllabusMock(42, "Pre-Modern Ice-Core Trade, Biomimetic Shark Riblets & Public-Goods Free-Riding",
+                        "Alpine Glacier Sawing and Straw-Lined Rail Wagons Supplying Victorian Cities",
+                        "Micro-Grooved Dermal Denticle Films Reducing Turbulent Drag on Aircraft",
+                        "Conditional Cooperation and Altruistic Punishment in Commons Dilemmas"),
+    ReadingSyllabusMock(43, "Renaissance Camera Lucida, Bio-Electrochemical Desalination & Anchored Budgets",
+                        "Four-Sided Optical Prism Projection Assisting Botanical Illustration Accuracy",
+                        "Microbial Desalination Cells Removing Brackish Salts While Generating Current",
+                        "Incremental Historical Baseline Anchoring in Municipal Budget Allocation"),
+    ReadingSyllabusMock(44, "Ancient Roman Glassblowing, Urban Lichen Biomonitoring & Diagnostic Anchoring",
+                        "Iron Blowpipe Mass-Production Democratising Transparent Vessels in Syria",
+                        "Epiphytic Lichen Species Richness Mapping Nitrogen Dioxide Dispersion",
+                        "Premature Diagnostic Closure in Busy Hospital Emergency Departments"),
+    ReadingSyllabusMock(45, "Historic Herring Curing, Acoustic Insect Monitoring & Peer-Effect Spillovers",
+                        "Gibbing and Brine-Barrel Preservation Transforming North Sea Dutch Fisheries",
+                        "Automated Spectral Classification Tracking Nocturnal Orthoptera Biodiversity",
+                        "Classroom Peer Composition Effects on STEM Persistence Among Undergraduates"),
+    ReadingSyllabusMock(46, "Victorian Cast-Iron Bridges, Phase-Change Thermal Batteries & Base-Rate Neglect",
+                        "Wrought-Iron Tension Tie-Rods Overcoming Cast-Iron Brittle Fracture Modes",
+                        "Graphite-Matrix Silicon Thermal Storage Discharging Dispatchable Grid Heat",
+                        "Denominator Blindness and Base-Rate Neglect in Rare-Disease Screening"),
+    ReadingSyllabusMock(47, "Ancient Andean Freeze-Drying, Metamaterial Radar Lenses & Attention Scarcity",
+                        "High-Altitude Nocturnal Frost and Solar Trampling Producing Storable Chuno",
+                        "Gradient-Index Dielectric Lenses Focussing Millimetre-Wave Automotive Radar",
+                        "Cognitive Bandwidth Depletion Under Acute Household Financial Scarcity"),
+    ReadingSyllabusMock(48, "Medieval Guild Apprenticeships, Marine Kelp Bioplastics & Winner's Curse",
+                        "Multi-Year Indenture Contracts Enforcing Tacit Craft Transfer in Bruges",
+                        "Alginate-Cellulose Film Cross-Linking for Home-Compostable Seaweed Packaging",
+                        "Overbidding Valuation Errors and Winner's Curse in Spectrum Licence Auctions"),
+    ReadingSyllabusMock(49, "Historic Tide-Predicting Machines, Permafrost Carbon Pulses & Affect Heuristics",
+                        "Kelvin's Brass Pulley-and-Wire Harmonic Synthesizers Computing Harbour Tides",
+                        "Abrupt Thermokarst Slump Erosion Accelerating Arctic Soil Carbon Release",
+                        "Immediate Affective Impressions Skewing Public Risk-Benefit Judgements"),
+    ReadingSyllabusMock(50, "Early Steam Locomotives, Quantum Dot Photovoltaics & Institutional Memory",
+                        "Multi-Tube Fire-Tube Boilers Multiplying Evaporative Efficiency at Rainhill",
+                        "Multiple-Exciton Generation in Colloidal Quantum-Dot Solar Absorbers",
+                        "Staff Turnover Eroding Tacit Institutional Memory in Regulatory Agencies"),
+)
+
 
 def _build_passage_prompts(
     bp: ReadingSyllabusMock,
@@ -275,24 +480,53 @@ def _build_passage_prompts(
     q_start: int,
     q_count: int,
     grounding_extract: str | None = None,
+    *,
+    difficulty_tier: str = "standard",
+    pool_type: str = "full_mock",
 ) -> tuple[str, str]:
     topics = (bp.passage1_topic, bp.passage2_topic, bp.passage3_topic)
     topic = topics[passage_idx - 1]
     q_end = q_start + q_count - 1
+    is_hard = str(difficulty_tier).strip().lower() == "hard_band9"
 
-    difficulty_spec = {
-        1: ("Band 7.0–7.5 Descriptive/Historical", "Mix 5 TFNG, 5 FILL_BLANK (explicit word/number limits), and 3 MCQ."),
-        2: ("Band 7.5–8.5 Empirical/Scientific", "Mix 4 MATCHING_HEADINGS (referencing passage topic in prompt), 5 FILL_BLANK, 3 TFNG, and 1 MCQ."),
-        3: ("Band 8.0–9.0 Analytical/Argumentative", "Mix 5 YNNG, 5 FILL_BLANK (explicit word/number limits), and 4 MCQ."),
-    }[passage_idx]
+    if is_hard:
+        difficulty_spec = {
+            1: (
+                "HARD-MODE Band 8.5–9.0 Dense Historical/Technical Prose",
+                "Mix 5 high-trap TFNG (scope qualifiers like 'solely'/'predominantly' + unstated NOT GIVEN), 5 FILL_BLANK (explicit word/number limits), and 3 inference MCQ.",
+            ),
+            2: (
+                "HARD-MODE Band 8.5–9.0 Dense Empirical Science Prose",
+                "Mix 4 challenging MATCHING_HEADINGS (referencing passage topic in prompt), 4 FILL_BLANK (explicit word/number limits), 3 high-trap TFNG, and 2 inference MCQ.",
+            ),
+            3: (
+                "HARD-MODE Band 8.5–9.0 Dense Analytical/Policy Argument Prose",
+                "Mix 5 subtle writer-claim YNNG (nuanced hedges & counter-claims), 5 FILL_BLANK (explicit word/number limits), and 4 writer's-purpose/inference MCQ.",
+            ),
+        }[passage_idx]
+        word_rule = (
+            "- Write 6 dense, publication-grade C2 academic paragraphs labeled A, B, C, D, E, F totaling 820–930 words (~135–155 words per paragraph; 2,400–2,850 words across all 3 passages) "
+            "packed with complex hedged arguments, subtle researcher disagreements, and zero obvious keyword-matching giveaways."
+        )
+    else:
+        difficulty_spec = {
+            1: ("Band 7.0–7.5 Descriptive/Historical", "Mix 5 TFNG, 5 FILL_BLANK (explicit word/number limits), and 3 MCQ."),
+            2: ("Band 7.5–8.5 Empirical/Scientific", "Mix 4 MATCHING_HEADINGS (referencing passage topic in prompt), 5 FILL_BLANK, 3 TFNG, and 1 MCQ."),
+            3: ("Band 8.0–9.0 Analytical/Argumentative", "Mix 5 YNNG, 5 FILL_BLANK (explicit word/number limits), and 4 MCQ."),
+        }[passage_idx]
+        word_rule = (
+            "- Write 6 dense, Band 8-9 publication-grade academic paragraphs labeled A, B, C, D, E, F totaling 730–860 words (~125–145 words per paragraph) "
+            "with complex syntax, academic hedging, and nuanced counter-arguments."
+        )
 
+    pool_label = "Hard Practice Bank" if pool_type == "practice_bank" else "Full Mock Pool"
     sys_prompt = (
-        f"You are a senior Cambridge 2026 Computer-Delivered IELTS Academic Reading author ({difficulty_spec[0]}).\n"
-        f"Write Passage {passage_idx} (id='p{passage_idx}', Questions {q_start}–{q_end}, exact {q_count} questions).\n"
+        f"You are a Chief Cambridge 2026 Computer-Delivered IELTS Academic Reading Examiner ({difficulty_spec[0]}).\n"
+        f"Write Passage {passage_idx} (id='p{passage_idx}', Questions {q_start}–{q_end}, exact {q_count} questions) for {pool_label}.\n"
         "NON-NEGOTIABLE CAMBRIDGE AUTHENTICITY RULES:\n"
-        "- Write 6 dense, Band 8-9 publication-grade academic paragraphs labeled A, B, C, D, E, F totaling 730–860 words (~125–145 words per paragraph) with complex syntax, academic hedging, and nuanced counter-arguments.\n"
+        f"{word_rule}\n"
         f"- Question distribution: {difficulty_spec[1]}\n"
-        "- TFNG and YNNG prompts MUST test genuine paraphrasing and inference—NEVER copy exact 8+ word phrases verbatim from the passage; every NOT GIVEN item must be genuinely unstated rather than contradicted.\n"
+        "- TFNG and YNNG prompts MUST test deep paraphrasing, scope qualifiers, and inference—NEVER copy exact 8+ word phrases verbatim from the passage; every NOT GIVEN item must be genuinely unstated rather than contradicted.\n"
         f"- Exact contiguous integer question numbers {q_start} through {q_end}.\n"
         "- EVERY FILL_BLANK prompt MUST end with an explicit IELTS word/number limit like '(ONE WORD ONLY)' or '(WRITE A NUMBER OR WORD)'.\n"
         "- EVERY FILL_BLANK accepted_answers[0] MUST appear VERBATIM inside the passage paragraphs.\n"
@@ -305,7 +539,7 @@ def _build_passage_prompts(
         f'"questions":[{{"number":{q_start},"type":"TFNG","prompt":"...","options":["TRUE","FALSE","NOT GIVEN"],'
         '"accepted_answers":["TRUE"],"explanation":"Paragraph A states..."}}]}}'
     )
-    user_prompt = f"Mock #{bp.number:02d} — Passage {passage_idx} Topic: {topic}\n"
+    user_prompt = f"{pool_label} #{bp.number:02d} ({difficulty_tier}) — Passage {passage_idx} Topic: {topic}\n"
     if grounding_extract:
         user_prompt += f"\nOPEN-LICENSE FACTUAL GROUNDING:\n{grounding_extract[:3500]}\n"
     user_prompt += "\nWrite completely original academic prose with rigorous evidence and unambiguous IELTS keys."
@@ -336,16 +570,43 @@ async def generate_passage(
     max_retries: int = 3,
     existing_prompts: set[str] | None = None,
     enforce_authenticity: bool = False,
+    pool_type: str = "full_mock",
+    difficulty_tier: str = "standard",
 ) -> dict[str, Any]:
-    """Generate and strictly validate one 730-860 word Academic Reading passage with 429 backoff & dedup."""
-    sys_p, base_user_p = _build_passage_prompts(bp, passage_idx, q_start, q_count, grounding_extract)
-    slug = f"academic-full-mock-{bp.number:02d}"
+    """Generate and strictly validate one Academic Reading passage with 429 backoff & cross-pool dedup."""
+    is_hard = str(difficulty_tier).strip().lower() == "hard_band9" or pool_type == "practice_bank"
+    sys_p, base_user_p = _build_passage_prompts(
+        bp,
+        passage_idx,
+        q_start,
+        q_count,
+        grounding_extract,
+        difficulty_tier=difficulty_tier,
+        pool_type=pool_type,
+    )
+    slug = (
+        f"academic-hard-practice-{bp.number:02d}"
+        if pool_type == "practice_bank"
+        else f"academic-full-mock-{bp.number:02d}"
+    )
     prompt_to_send = base_user_p
     last_errors: list[str] = []
+    p_min = 760 if is_hard else 680
+    p_max = 1020 if is_hard else 960
+
+    async def _call_llm() -> Any:
+        if hasattr(grader, "generate_json_with_meta"):
+            data, _meta = await grader.generate_json_with_meta(
+                model=model,
+                system_prompt=sys_p,
+                user_prompt=prompt_to_send,
+            )
+            return data
+        return await grader.generate_json(model=model, system_prompt=sys_p, user_prompt=prompt_to_send)
 
     for attempt in range(1, max_retries + 1):
         raw = await call_with_rate_limit_backoff(
-            lambda: grader.generate_json(model=model, system_prompt=sys_p, user_prompt=prompt_to_send),
+            _call_llm,
             label=f"{slug} p{passage_idx}",
         )
         if not isinstance(raw, dict):
@@ -356,8 +617,8 @@ async def generate_passage(
                 raw,
                 expected_start=q_start,
                 expected_count=q_count,
-                min_words=680,
-                max_words=960,
+                min_words=p_min,
+                max_words=p_max,
                 slug=slug,
             )
             if enforce_authenticity and not errs:
@@ -366,7 +627,7 @@ async def generate_passage(
                 for q in raw.get("questions", []):
                     norm_p = str(q.get("prompt", "")).strip().lower()
                     if norm_p in existing_prompts:
-                        errs.append(f"Q{q.get('number')}: prompt duplicates an existing Reading mock ('{q.get('prompt')}')")
+                        errs.append(f"Q{q.get('number')}: prompt duplicates an existing Reading test ('{q.get('prompt')}')")
             if not errs:
                 return raw
             last_errors = errs
@@ -383,15 +644,38 @@ async def generate_single_reading_mock(
     grader: Any,
     model: str,
     bp: ReadingSyllabusMock,
-    output_dir: Path = READING_MOCKS_DIR,
+    output_dir: Path | None = None,
     ground_open_source: bool = False,
     http_transport: httpx.AsyncBaseTransport | None = None,
     max_retries: int = 3,
     enforce_authenticity: bool = False,
+    pool_type: str = "full_mock",
+    difficulty_tier: str = "standard",
+    cross_pool_dirs: tuple[Path, ...] | None = None,
 ) -> dict[str, Any]:
-    """Generate a full 40-Q (2,150-2,750 word) Academic Reading Mock with per-passage checkpointing & dedup."""
-    existing_prompts = collect_existing_reading_prompts(output_dir, exclude_mock=bp.number)
-    cp_state = load_checkpoint(output_dir, bp.number)
+    """Generate a full 40-Q Academic Reading test with per-passage checkpointing & cross-pool dedup."""
+    is_practice = pool_type == "practice_bank"
+    is_hard = str(difficulty_tier).strip().lower() == "hard_band9" or is_practice
+    resolved_out_dir = output_dir or (READING_PRACTICE_DIR if is_practice else READING_MOCKS_DIR)
+    file_prefix = "practice" if is_practice else "mock"
+    slug = f"academic-hard-practice-{bp.number:02d}" if is_practice else f"academic-full-mock-{bp.number:02d}"
+    title = (
+        f"Hard Practice {bp.number:02d} — {bp.short_title}"
+        if is_practice
+        else f"Reading Mock {bp.number:02d} — {bp.short_title}"
+    )
+    target_path = resolved_out_dir / f"{file_prefix}_{bp.number:02d}.json"
+    other_dirs = (
+        cross_pool_dirs
+        if cross_pool_dirs is not None
+        else ((READING_MOCKS_DIR,) if is_practice else (READING_PRACTICE_DIR,))
+    )
+    existing_prompts = collect_existing_reading_prompts(
+        resolved_out_dir,
+        extra_dirs=other_dirs,
+        exclude_file=target_path,
+    )
+    cp_state = load_checkpoint(resolved_out_dir, bp.number)
     saved_passages: dict[str, dict[str, Any]] = (
         cp_state.get("passages", {}) if isinstance(cp_state.get("passages"), dict) else {}
     )
@@ -400,12 +684,13 @@ async def generate_single_reading_mock(
     passages: list[dict[str, Any]] = []
     topics = (bp.passage1_topic, bp.passage2_topic, bp.passage3_topic)
     splits = ((1, 1, 13), (2, 14, 13), (3, 27, 14))
-    slug = f"academic-full-mock-{bp.number:02d}"
+    p_min = 760 if is_hard else 680
+    p_max = 1020 if is_hard else 960
 
     for p_idx, q_start, q_count in splits:
         p_key = str(p_idx)
         if p_key in saved_passages and not validate_reading_passage(
-            saved_passages[p_key], expected_start=q_start, expected_count=q_count, min_words=680, max_words=960, slug=slug
+            saved_passages[p_key], expected_start=q_start, expected_count=q_count, min_words=p_min, max_words=p_max, slug=slug
         ):
             p_obj = saved_passages[p_key]
         else:
@@ -425,12 +710,20 @@ async def generate_single_reading_mock(
                 max_retries=max_retries,
                 existing_prompts=existing_prompts,
                 enforce_authenticity=enforce_authenticity,
+                pool_type=pool_type,
+                difficulty_tier=difficulty_tier,
             )
             saved_passages[p_key] = p_obj
             save_checkpoint(
-                output_dir,
+                resolved_out_dir,
                 bp.number,
-                {"mock_number": bp.number, "passages": saved_passages, "attributions": attributions},
+                {
+                    "mock_number": bp.number,
+                    "pool_type": pool_type,
+                    "difficulty_tier": difficulty_tier,
+                    "passages": saved_passages,
+                    "attributions": attributions,
+                },
             )
         for q in p_obj.get("questions", []):
             existing_prompts.add(str(q.get("prompt", "")).strip().lower())
@@ -439,8 +732,10 @@ async def generate_single_reading_mock(
     mock_obj = {
         "mock_number": bp.number,
         "exam_standard": "2026 CD-IELTS",
+        "pool_type": pool_type,
+        "difficulty_tier": difficulty_tier,
         "slug": slug,
-        "title": f"Reading Mock {bp.number:02d} — {bp.short_title}",
+        "title": title,
         "exam_track": "Academic",
         "duration_minutes": 60,
         "passages_json": passages,
@@ -448,25 +743,24 @@ async def generate_single_reading_mock(
     }
     full_errors = validate_reading_mock(mock_obj, enforce_2026_word_range=True)
     if full_errors:
-        raise ValueError(f"Reading Mock {bp.number:02d} failed validation: {'; '.join(full_errors[:6])}")
+        raise ValueError(f"{slug} failed validation: {'; '.join(full_errors[:6])}")
 
-    output_dir.mkdir(parents=True, exist_ok=True)
-    target_path = output_dir / f"mock_{bp.number:02d}.json"
+    resolved_out_dir.mkdir(parents=True, exist_ok=True)
     tmp_path = target_path.with_suffix(".json.tmp")
     tmp_path.write_text(json.dumps(mock_obj, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     tmp_path.replace(target_path)
-    clear_checkpoint(output_dir, bp.number)
+    clear_checkpoint(resolved_out_dir, bp.number)
     return mock_obj
 
 
 def sync_reading_mocks_to_databases(qb_path: Path | None = None) -> int:
-    """Sync all validated `data/mocks/reading/mock_XX.json` into both ielts_prep.db & question_bank.db."""
+    """Sync all validated Reading full mocks & hard practice tests into both ielts_prep.db & question_bank.db."""
     Base.metadata.create_all(bind=engine)
     db = SessionLocal()
     try:
-        seed_database(db)
+        seed_database(db, force=True)
         qb = QuestionBankStore(db_path=qb_path) if qb_path else QuestionBankStore()
-        qb.sync_builtin_banks()
+        qb.sync_builtin_banks(force=True)
         ContentFactoryService(qb_store=qb).sync_app_db_ids(db)
         return len(qb.list_items("reading").get("reading", []))
     finally:
@@ -474,17 +768,27 @@ def sync_reading_mocks_to_databases(qb_path: Path | None = None) -> int:
 
 
 async def _run_cli(args: argparse.Namespace) -> int:
-    if len(SYLLABUS_50) != 50:
-        print(f"[FAIL] Expected 50 syllabus mocks (150 topics), found {len(SYLLABUS_50)}")
+    pool_type = args.pool
+    is_practice = pool_type == "practice_bank"
+    difficulty_tier = args.difficulty or ("hard_band9" if is_practice else "standard")
+    syllabus = PRACTICE_SYLLABUS_50 if is_practice else SYLLABUS_50
+    target_dir = READING_PRACTICE_DIR if is_practice else READING_MOCKS_DIR
+    file_prefix = "practice" if is_practice else "mock"
+    item_label = "Hard Practice" if is_practice else "Mock"
+
+    if len(syllabus) != 50:
+        print(f"[FAIL] Expected 50 syllabus tests (150 topics) for {pool_type}, found {len(syllabus)}")
         return 1
 
-    bp_map = {bp.number: bp for bp in SYLLABUS_50}
-    selected = [bp_map[n] for n in range(args.start, args.end + 1) if n in bp_map]
+    bp_map = {bp.number: bp for bp in syllabus}
+    start_num = args.start if args.start is not None else (1 if is_practice else 6)
+    selected = [bp_map[n] for n in range(start_num, args.end + 1) if n in bp_map]
 
     if args.dry_run:
         existing = 0
+        print(f"\nPool: {pool_type} | Difficulty: {difficulty_tier} | Dir: {target_dir}")
         for bp in selected:
-            fp = READING_MOCKS_DIR / f"mock_{bp.number:02d}.json"
+            fp = target_dir / f"{file_prefix}_{bp.number:02d}.json"
             status = "MISSING"
             wc_note = ""
             if fp.exists():
@@ -497,66 +801,91 @@ async def _run_cli(args: argparse.Namespace) -> int:
                         existing += 1
                 except Exception:
                     status = "CORRUPT"
-            print(f"  Mock {bp.number:02d} [{status:<7}]{wc_note:<9} {bp.short_title}")
-        print(f"\nDry-run summary: {existing}/{len(selected)} valid mocks present in {READING_MOCKS_DIR}")
+            print(f"  {item_label} {bp.number:02d} [{status:<7}]{wc_note:<9} {bp.short_title}")
+        print(f"\nDry-run summary: {existing}/{len(selected)} valid {pool_type} tests present in {target_dir}")
         return 0
 
-    factory = get_llm_factory()
-    resolved = factory.resolve(provider_override=args.provider or None, model_override=args.model or None)
-    print(f"Using AI provider: {resolved.provider_label} ({resolved.model}) | open_source_grounding={args.ground_open_source}")
+    if args.provider:
+        factory = get_llm_factory()
+        resolved = factory.resolve(provider_override=args.provider, model_override=args.model or None)
+        grader = resolved.adapter
+        model = resolved.model
+        print(f"Using explicit AI provider: {resolved.provider_label} ({model}) | open_source_grounding={args.ground_open_source}")
+    else:
+        grader = get_dynamic_grader()
+        target = grader.current_target(model_override=args.model or None)
+        model = target.model
+        print(f"Using active AI provider with Zero-Cost Auto-Failover: {target.provider_label} ({model}) | open_source_grounding={args.ground_open_source}")
 
     generated = 0
     skipped = 0
     failed = 0
 
     for bp in selected:
-        fp = READING_MOCKS_DIR / f"mock_{bp.number:02d}.json"
+        fp = target_dir / f"{file_prefix}_{bp.number:02d}.json"
         if fp.exists() and not args.overwrite:
             try:
                 errs = validate_reading_mock(json.loads(fp.read_text(encoding="utf-8")))
                 if not errs:
-                    print(f"[SKIP] Reading Mock {bp.number:02d} already valid at {fp.name}")
+                    print(f"[SKIP] {item_label} {bp.number:02d} already valid at {fp.name}")
                     skipped += 1
                     continue
             except Exception:
                 pass
 
-        print(f"[GEN ] Generating Reading Mock {bp.number:02d}: {bp.short_title} ...")
+        print(f"[GEN ] Generating {item_label} {bp.number:02d} ({difficulty_tier}): {bp.short_title} ...", flush=True)
         try:
             mock_obj = await generate_single_reading_mock(
-                grader=resolved.adapter,
-                model=resolved.model,
+                grader=grader,
+                model=model,
                 bp=bp,
-                output_dir=READING_MOCKS_DIR,
+                output_dir=target_dir,
                 ground_open_source=args.ground_open_source,
                 max_retries=args.max_retries,
                 enforce_authenticity=True,
+                pool_type=pool_type,
+                difficulty_tier=difficulty_tier,
             )
             generated += 1
             total_synced = sync_reading_mocks_to_databases()
-            print(f"[OK  ] Saved mock_{bp.number:02d}.json ({mock_word_count(mock_obj)}w) & synced ({total_synced} reading tests in SQLite)")
+            print(
+                f"[OK  ] Saved {fp.name} ({mock_word_count(mock_obj)}w) & synced ({total_synced} total reading tests in SQLite)",
+                flush=True,
+            )
         except Exception as exc:
             failed += 1
-            print(f"[FAIL] Reading Mock {bp.number:02d}: {exc}")
+            print(f"[FAIL] {item_label} {bp.number:02d}: {exc}", flush=True)
             if not args.continue_on_error:
                 break
 
-    print(f"\nFinished: generated={generated}, skipped={skipped}, failed={failed}")
+    print(f"\nFinished ({pool_type}): generated={generated}, skipped={skipped}, failed={failed}")
     return 0 if failed == 0 else 1
 
 
-def main() -> int:
-    parser = argparse.ArgumentParser(description="Resumable 50-Mock 2026 CD-IELTS Academic Reading Generator")
-    parser.add_argument("--start", type=int, default=6, help="First mock number (1-50, default: 6)")
-    parser.add_argument("--end", type=int, default=50, help="Last mock number (1-50, default: 50)")
+def main(argv: list[str] | None = None) -> int:
+    parser = argparse.ArgumentParser(description="Resumable Dual-Pool 2026 CD-IELTS Academic Reading Generator (50 Mocks + 50 Hard Practice)")
+    parser.add_argument(
+        "--pool",
+        choices=("full_mock", "practice_bank"),
+        default="full_mock",
+        help="Target pool: 'full_mock' (data/mocks/reading) or 'practice_bank' (data/practice/reading)",
+    )
+    parser.add_argument(
+        "--difficulty",
+        choices=("standard", "hard_band9"),
+        default="",
+        help="Difficulty calibration (default: 'hard_band9' for practice_bank, 'standard' for full_mock)",
+    )
+    parser.add_argument("--start", type=int, default=None, help="First test number (1-50)")
+    parser.add_argument("--end", type=int, default=50, help="Last test number (1-50, default: 50)")
     parser.add_argument("--provider", type=str, default="", help="Override AI provider (gemini|groq|openrouter|ollama)")
     parser.add_argument("--model", type=str, default="", help="Override AI model name")
     parser.add_argument("--ground-open-source", action="store_true", help="Pull Wikipedia/arXiv open-license factual grounding")
     parser.add_argument("--max-retries", type=int, default=3, help="Auto-retry count per passage on validation failure")
-    parser.add_argument("--overwrite", action="store_true", help="Regenerate even if mock_XX.json is already valid")
-    parser.add_argument("--continue-on-error", action="store_true", help="Continue on individual mock errors")
+    parser.add_argument("--overwrite", action="store_true", help="Regenerate even if target shard is already valid")
+    parser.add_argument("--continue-on-error", action="store_true", help="Continue on individual errors")
     parser.add_argument("--dry-run", action="store_true", help="Inspect 150-topic syllabus & existing validated shards")
-    args = parser.parse_args()
+    args = parser.parse_args(argv)
     return asyncio.run(_run_cli(args))
 
 

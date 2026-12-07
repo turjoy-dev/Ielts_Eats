@@ -98,7 +98,7 @@ async def call_with_rate_limit_backoff(
             retry_after = parse_retry_after_seconds(exc)
             raw_wait = retry_after if retry_after is not None else base_delay * (2**attempt)
             wait_s = min(safe_cap, raw_wait) + random.uniform(0.15, 0.75)
-            print(f"  [BACKOFF] {label} hit HTTP {status}; sleeping {wait_s:.1f}s (retry {attempt + 1}/{max_rate_retries})...")
+            print(f"  [BACKOFF] {label} hit HTTP {status}; sleeping {wait_s:.1f}s (retry {attempt + 1}/{max_rate_retries})...", flush=True)
             await asyncio.sleep(wait_s)
     raise RuntimeError(f"{label} exhausted rate-limit retries.")
 
@@ -149,43 +149,71 @@ def clear_checkpoint(output_dir: Path, mock_number: int) -> None:
 # ---------------- CROSS-MOCK DEDUPLICATION ----------------
 
 
-def collect_existing_listening_prompts(mocks_dir: Path, *, exclude_mock: int | None = None) -> set[str]:
+def collect_existing_listening_prompts(
+    mocks_dir: Path,
+    *,
+    exclude_mock: int | None = None,
+    extra_dirs: tuple[Path, ...] = (),
+    exclude_file: Path | None = None,
+) -> set[str]:
+    """Collect every existing Listening question prompt across both Full Mock & Practice pools."""
     prompts: set[str] = set()
-    if not mocks_dir.exists():
-        return prompts
-    for path in mocks_dir.glob("mock_*.json"):
-        m = re.search(r"mock_(\d+)\.json$", path.name)
-        if exclude_mock is not None and m and int(m.group(1)) == exclude_mock:
+    scan_dirs: list[Path] = [mocks_dir, *extra_dirs]
+    resolved_excl = exclude_file.resolve() if exclude_file else None
+    for folder in scan_dirs:
+        if not folder or not folder.exists():
             continue
-        try:
-            raw = json.loads(path.read_text(encoding="utf-8"))
-            for sec in raw.get("sections_json", []):
-                for q in sec.get("questions", []):
-                    p = str(q.get("prompt", "")).strip().lower()
-                    if p:
-                        prompts.add(p)
-        except Exception:
-            continue
+        for pattern in ("mock_*.json", "practice_*.json"):
+            for path in folder.glob(pattern):
+                if resolved_excl is not None and path.resolve() == resolved_excl:
+                    continue
+                if exclude_mock is not None and folder == mocks_dir and resolved_excl is None:
+                    m = re.search(r"(?:mock|practice)_(\d+)\.json$", path.name)
+                    if m and int(m.group(1)) == exclude_mock:
+                        continue
+                try:
+                    raw = json.loads(path.read_text(encoding="utf-8"))
+                    for sec in raw.get("sections_json", []):
+                        for q in sec.get("questions", []):
+                            p = str(q.get("prompt", "")).strip().lower()
+                            if p:
+                                prompts.add(p)
+                except Exception:
+                    continue
     return prompts
 
 
-def collect_existing_reading_prompts(mocks_dir: Path, *, exclude_mock: int | None = None) -> set[str]:
+def collect_existing_reading_prompts(
+    mocks_dir: Path,
+    *,
+    exclude_mock: int | None = None,
+    extra_dirs: tuple[Path, ...] = (),
+    exclude_file: Path | None = None,
+) -> set[str]:
+    """Collect every existing Reading question prompt across both Full Mock & Practice pools."""
     prompts: set[str] = set()
-    if not mocks_dir.exists():
-        return prompts
-    for path in mocks_dir.glob("mock_*.json"):
-        m = re.search(r"mock_(\d+)\.json$", path.name)
-        if exclude_mock is not None and m and int(m.group(1)) == exclude_mock:
+    scan_dirs: list[Path] = [mocks_dir, *extra_dirs]
+    resolved_excl = exclude_file.resolve() if exclude_file else None
+    for folder in scan_dirs:
+        if not folder or not folder.exists():
             continue
-        try:
-            raw = json.loads(path.read_text(encoding="utf-8"))
-            for passage in raw.get("passages_json", []):
-                for q in passage.get("questions", []):
-                    p = str(q.get("prompt", "")).strip().lower()
-                    if p:
-                        prompts.add(p)
-        except Exception:
-            continue
+        for pattern in ("mock_*.json", "practice_*.json"):
+            for path in folder.glob(pattern):
+                if resolved_excl is not None and path.resolve() == resolved_excl:
+                    continue
+                if exclude_mock is not None and folder == mocks_dir and resolved_excl is None:
+                    m = re.search(r"(?:mock|practice)_(\d+)\.json$", path.name)
+                    if m and int(m.group(1)) == exclude_mock:
+                        continue
+                try:
+                    raw = json.loads(path.read_text(encoding="utf-8"))
+                    for passage in raw.get("passages_json", []):
+                        for q in passage.get("questions", []):
+                            p = str(q.get("prompt", "")).strip().lower()
+                            if p:
+                                prompts.add(p)
+                except Exception:
+                    continue
     return prompts
 
 
@@ -193,27 +221,37 @@ def collect_existing_writing_fingerprints(
     mocks_dir: Path,
     *,
     exclude_mock: int | None = None,
+    extra_dirs: tuple[Path, ...] = (),
+    exclude_file: Path | None = None,
 ) -> tuple[set[str], set[str]]:
+    """Collect existing Writing Task 1 & Task 2 titles and prompts across both Full Mock & Practice pools."""
     titles: set[str] = set()
     prompts: set[str] = set()
-    if not mocks_dir.exists():
-        return titles, prompts
-    for path in mocks_dir.glob("mock_*.json"):
-        m = re.search(r"mock_(\d+)\.json$", path.name)
-        if exclude_mock is not None and m and int(m.group(1)) == exclude_mock:
+    scan_dirs: list[Path] = [mocks_dir, *extra_dirs]
+    resolved_excl = exclude_file.resolve() if exclude_file else None
+    for folder in scan_dirs:
+        if not folder or not folder.exists():
             continue
-        try:
-            raw = json.loads(path.read_text(encoding="utf-8"))
-            for key in ("task1", "task2"):
-                item = raw.get(key) or {}
-                t = str(item.get("title", "")).strip().lower()
-                p = str(item.get("prompt_text", "")).strip().lower()
-                if t:
-                    titles.add(t)
-                if p:
-                    prompts.add(p)
-        except Exception:
-            continue
+        for pattern in ("mock_*.json", "practice_*.json"):
+            for path in folder.glob(pattern):
+                if resolved_excl is not None and path.resolve() == resolved_excl:
+                    continue
+                if exclude_mock is not None and folder == mocks_dir and resolved_excl is None:
+                    m = re.search(r"(?:mock|practice)_(\d+)\.json$", path.name)
+                    if m and int(m.group(1)) == exclude_mock:
+                        continue
+                try:
+                    raw = json.loads(path.read_text(encoding="utf-8"))
+                    for key in ("task1", "task2"):
+                        item = raw.get(key) or {}
+                        t = str(item.get("title", "")).strip().lower()
+                        p = str(item.get("prompt_text", "")).strip().lower()
+                        if t:
+                            titles.add(t)
+                        if p:
+                            prompts.add(p)
+                except Exception:
+                    continue
     return titles, prompts
 
 
@@ -245,19 +283,31 @@ def check_reading_paraphrase_authenticity(passage: dict[str, Any], *, ctx: str =
     return errors
 
 
-def check_listening_authenticity(part_obj: dict[str, Any], *, part_num: int, ctx: str = "part") -> list[str]:
+def check_listening_authenticity(
+    part_obj: dict[str, Any],
+    *,
+    part_num: int,
+    ctx: str = "part",
+    difficulty_tier: str = "standard",
+) -> list[str]:
     """Verify distractor/self-correction cues & signposting in Listening scripts."""
     errors: list[str] = []
     transcript = " ".join(str(t.get("text", "")) for t in part_obj.get("script_turns", []))
+    is_hard = str(difficulty_tier).strip().lower() == "hard_band9"
     if part_num in (1, 2, 3):
-        if not _DISTRACTOR_CUE_RE.search(transcript):
+        cues = _DISTRACTOR_CUE_RE.findall(transcript)
+        min_cues = 2 if is_hard else 1
+        if len(cues) < min_cues:
             errors.append(
-                f"{ctx}: Part {part_num} script lacks authentic IELTS distractor/self-correction cues (e.g., 'actually', 'originally', 'revised', 'instead')"
+                f"{ctx}: Part {part_num} script has {len(cues)} distractor/self-correction cues (need >= {min_cues} for {difficulty_tier})"
             )
-    if part_num == 4 and not _SIGNPOST_RE.search(transcript):
-        errors.append(
-            f"{ctx}: Part 4 academic lecture lacks discourse signposting (e.g., 'firstly', 'however', 'consequently', 'turning now')"
-        )
+    if part_num == 4:
+        signposts = _SIGNPOST_RE.findall(transcript)
+        min_signposts = 3 if is_hard else 1
+        if len(signposts) < min_signposts:
+            errors.append(
+                f"{ctx}: Part 4 academic lecture has {len(signposts)} discourse signposts (need >= {min_signposts} for {difficulty_tier})"
+            )
     return errors
 
 

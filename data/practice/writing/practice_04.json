@@ -1,0 +1,53 @@
+{
+  "mock_number": 4,
+  "slug": "writing-hard-practice-04",
+  "title": "Hard Practice Writing 04: Semiconductor Fab Yields & Industrial Subsidies",
+  "exam_track": "Academic",
+  "pool_type": "practice_bank",
+  "difficulty_tier": "hard_band9",
+  "duration_minutes": 60,
+  "task1": {
+    "slug": "t1-p04-semiconductor-fab-performance-table",
+    "task_type": "TASK_1",
+    "exam_track": "Academic",
+    "pool_type": "practice_bank",
+    "difficulty_tier": "hard_band9",
+    "category": "Table",
+    "title": "Operational Metrics of Five Regional Advanced Semiconductor Fabrication Hubs (2025)",
+    "prompt_text": "The table compares five major regional semiconductor fabrication hubs in 2025 across five operational indicators: 3-nanometre wafer yield rate, ultrapure water reclaimed per wafer, cleanroom power draw, average order-to-delivery lead time, and estimated unit wafer manufacturing cost.\n\nSummarize the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.",
+    "chart_data_json": {
+      "type": "table",
+      "caption": "Advanced 3nm Semiconductor Fabrication Performance Indicators by Regional Hub (2025)",
+      "columns": [
+        "Fabrication Hub",
+        "Wafer Yield (%)",
+        "Water Reclaimed (%)",
+        "Power Draw (MWh / 1k wafers)",
+        "Lead Time (Weeks)",
+        "Unit Cost (USD / wafer)"
+      ],
+      "rows": [
+        ["Hsinchu Cluster", "84.5%", "87%", "1,420", "11", "$16,400"],
+        ["Gyeonggi Corridor", "79.2%", "81%", "1,560", "13", "$17,100"],
+        ["Arizona Desert Fab", "71.8%", "93%", "1,790", "18", "$21,800"],
+        ["Kyushu Foundry Park", "76.4%", "85%", "1,510", "14", "$18,300"],
+        ["Saxony Silicon Hub", "68.5%", "89%", "1,640", "19", "$22,600"]
+      ]
+    },
+    "min_words": 150,
+    "recommended_minutes": 20
+  },
+  "task2": {
+    "slug": "t2-p04-semiconductor-supply-chain-fragility",
+    "task_type": "TASK_2",
+    "exam_track": "Academic",
+    "pool_type": "practice_bank",
+    "difficulty_tier": "hard_band9",
+    "category": "Problem & Solution",
+    "title": "Geopolitical Fragility of Concentrated Advanced Semiconductor Manufacturing",
+    "prompt_text": "Because the world's most advanced microchips are manufactured in only a small number of highly specialized geographic clusters, even minor natural disasters, water shortages, or trade embargoes can halt global medical, automotive, and communications industries.\n\nWhat are the primary economic and technical problems caused by this geographic concentration, and what realistic measures should governments and firms adopt to build supply-chain resilience?\n\nWrite at least 250 words.",
+    "chart_data_json": null,
+    "min_words": 250,
+    "recommended_minutes": 40
+  }
+}

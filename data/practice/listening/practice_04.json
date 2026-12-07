@@ -1,0 +1,737 @@
+{
+  "mock_number": 4,
+  "exam_standard": "2026 CD-IELTS",
+  "pool_type": "practice_bank",
+  "difficulty_tier": "hard_band9",
+  "slug": "listening-hard-practice-04",
+  "title": "Hard Practice 04 — Clinical Sleep Lab Intake, Subterranean Aqueduct & Ferroelectric Memory",
+  "duration_minutes": 30,
+  "sections_json": [
+    {
+      "part": 1,
+      "title": "Part 1: Diagnostic Polysomnography Stay Registration (Q1–10)",
+      "context": "You will hear a phone call between a clinical sleep-laboratory admissions nurse and a patient scheduling an overnight diagnostic polysomnography assessment.",
+      "script_turns": [
+        {
+          "speaker": "Nurse",
+          "text": "Good afternoon, St. Jude's Clinical Sleep Institute, Nurse Brennan speaking. How can I help?"
+        },
+        {
+          "speaker": "Patient",
+          "text": "Hello Nurse Brennan, my neurologist referred me for an overnight sleep-architecture study to investigate circadian phase delay. My GP letter accidentally misspelled my surname as MacIntyre—actually it's McAllister, with a double L. That's M-C-A-L-L-I-S-T-E-R."
+        },
+        {
+          "speaker": "Nurse",
+          "text": "Corrected to McAllister. Let's check your hospital referral code—our triage screen shows SL-409, which looks like an outpatient consultation code rather than an inpatient bed code."
+        },
+        {
+          "speaker": "Patient",
+          "text": "Yes, SL-409 was my initial video assessment in January, and then they issued SL-712 before changing me to the three-night dim-light melatonin protocol. The updated reference stamped on today's letter is SL-835."
+        },
+        {
+          "speaker": "Nurse",
+          "text": "Got it, SL-835 pulls up the full three-night dim-light protocol. Before we confirm dates, I must review your current supplements and caffeine habits. You're not taking prescription sedatives, are you?"
+        },
+        {
+          "speaker": "Patient",
+          "text": "No sedatives at all. I stopped taking over-the-counter melatonin two weeks ago as instructed, though I still take 400 milligrams of magnesium every evening—wait, should I halt that too?"
+        },
+        {
+          "speaker": "Nurse",
+          "text": "Magnesium is completely fine and won't distort EEG delta waves. What you must avoid starting forty-eight hours before check-in is any hair conditioner or styling oil, because silicone residue ruins scalp electrode impedance."
+        },
+        {
+          "speaker": "Patient",
+          "text": "Good thing you told me—I always use argan oil. Now about dates: I requested 4 June originally, then realised my daughter's graduation is on the 5th. Could we start on Tuesday 9 June or Wednesday 10 June?"
+        },
+        {
+          "speaker": "Nurse",
+          "text": "Suite 3 is under acoustic calibration on Tuesday night, so check-in will be Wednesday 10 June at 6:30 p.m.—not 8:00 p.m., which is only for single-night apnoea screenings."
+        },
+        {
+          "speaker": "Patient",
+          "text": "Wednesday 10 June at 6:30 p.m. And does my private insurer cover the whole stay, or is there an out-of-pocket co-payment?"
+        },
+        {
+          "speaker": "Nurse",
+          "text": "Your insurer authorised the full £1,650 diagnostic tariff, whereas self-pay patients owe £1,980. However, the wrist actigraphy watch you wear for seven days beforehand carries a refundable hardware deposit of £95, payable at reception."
+        },
+        {
+          "speaker": "Patient",
+          "text": "That's totally reasonable. Can I bring my tablet to read before lights-out?"
+        },
+        {
+          "speaker": "Nurse",
+          "text": "Because we measure hourly salivary melatonin under strict dim light below ten lux, illuminated screens are strictly locked away from 7:00 p.m. Bring a printed paperback or an audio player without a backlit screen—we provide warm amber reading lamps."
+        },
+        {
+          "speaker": "Patient",
+          "text": "Paperback it is! Should I park in the main Accident & Emergency multistorey?"
+        },
+        {
+          "speaker": "Nurse",
+          "text": "No, that's £18 per day with no overnight concession. Use the Research Annex surface car park on Cedar Crescent—C-E-D-A-R—and validate your ticket at the sleep ward desk for free overnight exit."
+        }
+      ],
+      "questions": [
+        {
+          "number": 1,
+          "type": "FILL_BLANK",
+          "prompt": "Corrected legal surname of the referred patient: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "McAllister"
+          ],
+          "explanation": "The GP letter misspelled it as MacIntyre; the patient spells his surname M-C-A-L-L-I-S-T-E-R."
+        },
+        {
+          "number": 2,
+          "type": "FILL_BLANK",
+          "prompt": "Updated inpatient referral reference code for the three-night study: ______ (WRITE LETTERS AND NUMBERS)",
+          "options": [],
+          "accepted_answers": [
+            "SL-835",
+            "SL835"
+          ],
+          "explanation": "SL-409 was a video consultation and SL-712 was prior to the protocol change; the current stamped code is SL-835."
+        },
+        {
+          "number": 3,
+          "type": "FILL_BLANK",
+          "prompt": "Evening supplement the patient is permitted to keep taking during the study: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "magnesium"
+          ],
+          "explanation": "Nurse Brennan confirms magnesium is completely fine and will not distort EEG delta waves."
+        },
+        {
+          "number": 4,
+          "type": "MCQ",
+          "prompt": "Why must patients avoid hair conditioner or styling oil for 48 hours before arrival?",
+          "options": [
+            "A. Fragrance volatiles interfere with salivary melatonin assays",
+            "B. Silicone coatings impair scalp electrode electrical contact",
+            "C. Natural oils stain the institute's dim-light pillow sensors"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Silicone coatings impair scalp electrode electrical contact"
+          ],
+          "explanation": "The nurse explains that silicone residue ruins scalp electrode impedance."
+        },
+        {
+          "number": 5,
+          "type": "FILL_BLANK",
+          "prompt": "Confirmed check-in date for the three-night stay: ______ June (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "10",
+            "10th",
+            "ten"
+          ],
+          "explanation": "4 June clashes with graduation and Tuesday 9 June has acoustic calibration; check-in is Wednesday 10 June."
+        },
+        {
+          "number": 6,
+          "type": "FILL_BLANK",
+          "prompt": "Required arrival time for the dim-light protocol: ______ p.m. (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "6:30",
+            "6.30"
+          ],
+          "explanation": "8:00 p.m. is only for single-night apnoea screenings; three-night protocol check-in is 6:30 p.m."
+        },
+        {
+          "number": 7,
+          "type": "FILL_BLANK",
+          "prompt": "Refundable deposit payable at reception for the pre-study wrist actigraphy watch: £______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "95",
+            "ninety-five"
+          ],
+          "explanation": "Insurance covers the £1,650 tariff; reception collects a £95 refundable deposit for the actigraphy watch."
+        },
+        {
+          "number": 8,
+          "type": "FILL_BLANK",
+          "prompt": "Maximum ambient light intensity permitted during hourly salivary melatonin collection: below ______ lux (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "10",
+            "ten"
+          ],
+          "explanation": "Salivary melatonin is collected under strict dim light below ten lux."
+        },
+        {
+          "number": 9,
+          "type": "MCQ",
+          "prompt": "Which evening entertainment item is allowed inside the sleep suite after 7:00 p.m.?",
+          "options": [
+            "A. A tablet dimmed to night-shift amber mode",
+            "B. A printed paperback read under the ward's amber lamp",
+            "C. A backlit e-reader set to lowest brightness"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. A printed paperback read under the ward's amber lamp"
+          ],
+          "explanation": "Illuminated and backlit screens are locked away from 7:00 p.m.; printed paperbacks are allowed under warm amber lamps."
+        },
+        {
+          "number": 10,
+          "type": "FILL_BLANK",
+          "prompt": "Street name of the complimentary validated overnight Research Annex car park: ______ Crescent (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "Cedar"
+          ],
+          "explanation": "The nurse directs him away from the £18 A&E multistorey to Cedar Crescent (spelled C-E-D-A-R)."
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "title": "Part 2: Byzantine Subterranean Aqueduct & Cistern Museum Tour (Q11–20)",
+      "context": "You will hear a heritage archaeologist introducing visitors to the engineering history and underground floor plan of the Basilica Subterranean Aqueduct Museum.",
+      "script_turns": [
+        {
+          "speaker": "Archaeologist",
+          "text": "Good morning everyone, and welcome below street level to the Basilica Subterranean Aqueduct Museum. Before we descend the spiral steps, please disregard the audio-guide placard upstairs stating this vault holds 336 marble columns—that figure actually belongs to the larger imperial cistern across town. Here we have exactly 224 monolithic granite piers, though 18 of them were encased in modern concrete sleeves in 1962."
+        },
+        {
+          "speaker": "Archaeologist",
+          "text": "Why did sixth-century Byzantine engineers bury this reservoir nine metres beneath the civic forum? Popular guidebooks claim it was built solely to withstand enemy sieges. While defence played a secondary role, hydraulic archives reveal the primary motive was suppressing summer evaporation and keeping water cool enough to inhibit algal blooms during Mediterranean droughts."
+        },
+        {
+          "speaker": "Archaeologist",
+          "text": "Look closely at the reddish mortar coating the lower brick vaults. Rather than ordinary lime putty, Byzantine masons blended crushed terracotta tiles into quicklime—a waterproof hydraulic plaster called horasan—which sets even harder when continuously submerged. Every 15 years maintenance crews also flushed accumulated silt through bronze sluice gates."
+        },
+        {
+          "speaker": "Archaeologist",
+          "text": "A quick safety advisory before we follow the walkway: our relative humidity underground stays around eighty-four percent year-round, so the stainless-steel grates can feel slick. You're welcome to photograph the arches without tripods—originally we banned photography altogether until last autumn, when we upgraded to low-glare fibre-optic uplighting that never triggers bat roosting disturbance."
+        },
+        {
+          "speaker": "Archaeologist",
+          "text": "Please inspect the illuminated underground map showing five lettered alcoves, Zones A through E, branching off the Central Catwalk Spine. Right beside the foot of our entry staircase on the north wall lies Zone A—the Byzantine Hydraulic Surveying Display, where replicas of ancient water-levels sit in what used to be our ticket kiosk before ticketing moved upstairs to the plaza."
+        },
+        {
+          "speaker": "Archaeologist",
+          "text": "Walking straight east along the catwalk past the illuminated siphon arch leads to two vaulted side-chambers. To your left along the northern colonnade, Zone B is the Mortar & Masonry Conservation Bay, where conservators desalinate brick samples live behind glass. Directly across the water channel to your right sits Zone C, the Inverted Medusa Plinth Gallery."
+        },
+        {
+          "speaker": "Archaeologist",
+          "text": "Continuing to the far eastern apse of the reservoir brings you to Zone D—the Acoustic Echo Chamber, where the dome geometry creates a six-second natural reverberation. Finally, loop back along the southern return boardwalk toward the exit lift at Zone E: that vaulted alcove holds the Roman Lead-Pipe & Sluice Archive, relocated from the eastern apse after groundwater levels rose by thirty centimetres."
+        }
+      ],
+      "questions": [
+        {
+          "number": 11,
+          "type": "FILL_BLANK",
+          "prompt": "Actual total number of monolithic granite piers inside this cistern museum: ______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "224",
+            "two hundred twenty-four"
+          ],
+          "explanation": "336 belongs to another cistern across town and 18 were encased in concrete; this vault has 224 granite piers."
+        },
+        {
+          "number": 12,
+          "type": "MCQ",
+          "prompt": "According to hydraulic archives, what was the main reason Byzantine engineers built the reservoir underground?",
+          "options": [
+            "A. To conceal drinking-water reserves during military sieges",
+            "B. To curb evaporation and keep stored water cool against algae",
+            "C. To avoid demolishing imperial temples on the civic forum above"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. To curb evaporation and keep stored water cool against algae"
+          ],
+          "explanation": "Siege defence was secondary; the primary motive was suppressing summer evaporation and inhibiting algal blooms."
+        },
+        {
+          "number": 13,
+          "type": "FILL_BLANK",
+          "prompt": "Traditional name of the waterproof crushed-terracotta hydraulic plaster lining the vaults: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "horasan"
+          ],
+          "explanation": "Masons blended crushed terracotta tiles into quicklime to make a waterproof plaster called horasan."
+        },
+        {
+          "number": 14,
+          "type": "FILL_BLANK",
+          "prompt": "Year-round underground relative humidity inside the cistern walkway: ______ percent (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "84",
+            "eighty-four"
+          ],
+          "explanation": "The archaeologist notes relative humidity stays around eighty-four percent year-round."
+        },
+        {
+          "number": 15,
+          "type": "MCQ",
+          "prompt": "What change enabled the museum to lift its former ban on visitor photography?",
+          "options": [
+            "A. Installing non-slip walkways that eliminated tripod accidents",
+            "B. Relocating roosting bats to an adjacent unopened tunnel",
+            "C. Switching to low-glare fibre-optic uplighting that avoids disturbing bats"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Switching to low-glare fibre-optic uplighting that avoids disturbing bats"
+          ],
+          "explanation": "Upgrading to low-glare fibre-optic uplighting prevented bat disturbance, allowing handheld photography without tripods."
+        },
+        {
+          "number": 16,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Where is the Byzantine Hydraulic Surveying Display situated?",
+          "options": [
+            "A. Zone A (North wall beside entry staircase)",
+            "B. Zone B (Northern colonnade left of siphon arch)",
+            "C. Zone C (Southern side opposite Zone B)",
+            "D. Zone D (Far eastern apse dome)",
+            "E. Zone E (Southern return boardwalk near exit lift)"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Zone A (North wall beside entry staircase)"
+          ],
+          "explanation": "Zone A (former ticket kiosk beside the entry staircase) houses the Byzantine Hydraulic Surveying Display."
+        },
+        {
+          "number": 17,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Which zone contains the Mortar & Masonry Conservation Bay?",
+          "options": [
+            "A. Zone A (North wall beside entry staircase)",
+            "B. Zone B (Northern colonnade left of siphon arch)",
+            "C. Zone C (Southern side opposite Zone B)",
+            "D. Zone D (Far eastern apse dome)",
+            "E. Zone E (Southern return boardwalk near exit lift)"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Zone B (Northern colonnade left of siphon arch)"
+          ],
+          "explanation": "Past the siphon arch to the left along the northern colonnade is Zone B, the Conservation Bay."
+        },
+        {
+          "number": 18,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Where is the Inverted Medusa Plinth Gallery located?",
+          "options": [
+            "A. Zone A (North wall beside entry staircase)",
+            "B. Zone B (Northern colonnade left of siphon arch)",
+            "C. Zone C (Southern side opposite Zone B)",
+            "D. Zone D (Far eastern apse dome)",
+            "E. Zone E (Southern return boardwalk near exit lift)"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Zone C (Southern side opposite Zone B)"
+          ],
+          "explanation": "Directly across the water channel to the right of Zone B sits Zone C, the Inverted Medusa Plinth Gallery."
+        },
+        {
+          "number": 19,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Where is the Acoustic Echo Chamber found?",
+          "options": [
+            "A. Zone A (North wall beside entry staircase)",
+            "B. Zone B (Northern colonnade left of siphon arch)",
+            "C. Zone C (Southern side opposite Zone B)",
+            "D. Zone D (Far eastern apse dome)",
+            "E. Zone E (Southern return boardwalk near exit lift)"
+          ],
+          "accepted_answers": [
+            "D",
+            "D. Zone D (Far eastern apse dome)"
+          ],
+          "explanation": "The far eastern apse of the reservoir is Zone D, the Acoustic Echo Chamber."
+        },
+        {
+          "number": 20,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Where was the Roman Lead-Pipe & Sluice Archive relocated?",
+          "options": [
+            "A. Zone A (North wall beside entry staircase)",
+            "B. Zone B (Northern colonnade left of siphon arch)",
+            "C. Zone C (Southern side opposite Zone B)",
+            "D. Zone D (Far eastern apse dome)",
+            "E. Zone E (Southern return boardwalk near exit lift)"
+          ],
+          "accepted_answers": [
+            "E",
+            "E. Zone E (Southern return boardwalk near exit lift)"
+          ],
+          "explanation": "Relocated away from rising water in the eastern apse, it now sits at Zone E near the exit lift."
+        }
+      ]
+    },
+    {
+      "part": 3,
+      "title": "Part 3: Sociolinguistics Seminar on Courtroom Interpreter Cognitive Load (Q21–30)",
+      "context": "You will hear two applied-linguistics graduate students, Sofia and Ben, evaluating empirical studies on courtroom simultaneous interpreting fatigue with Dr. Kovács.",
+      "script_turns": [
+        {
+          "speaker": "Dr. Kovács",
+          "text": "Let's examine your critical appraisal of courtroom interpreting fatigue. Ben, in our earlier seminar you argued that switching interpreters every thirty minutes virtually eliminates accuracy decay. Has the new tribunal data changed your mind?"
+        },
+        {
+          "speaker": "Ben",
+          "text": "Significantly, yes. In routine procedural hearings thirty-minute rotations held omissions under two percent. Yet during cross-examinations filled with rapid overlapping objections and idiomatic hedging, error rates actually spiked by minute seventeen—meaning a rigid thirty-minute handover kicks in far too late during adversarial questioning."
+        },
+        {
+          "speaker": "Sofia",
+          "text": "What alarmed me even more wasn't outright mistranslation of nouns—it was pragmatic flattening. Tired interpreters routinely dropped subtle modal hedges like 'presumably' or 'to the best of my recollection', making hesitant witnesses sound unfairly overconfident to jurors."
+        },
+        {
+          "speaker": "Dr. Kovács",
+          "text": "Crucial observation—just make sure your paper distinguishes deliberate politeness conventions from cognitive overload. Let's inspect the four empirical methodologies you reviewed. First, the Hague International Tribunal transcript corpus—Sofia?"
+        },
+        {
+          "speaker": "Sofia",
+          "text": "Its huge sample size is enviable, yet because researchers analysed edited written court transcripts rather than raw booth audio, hesitation pauses and self-repairs had already been tidied away by stenographers."
+        },
+        {
+          "speaker": "Ben",
+          "text": "In contrast, the Toronto Pupil-Dilation Lab Experiment captured millisecond physiological strain via eye-trackers, though asking interpreters to translate pre-recorded monologues in an empty booth stripped away the genuine social pressure of live judges interrupting."
+        },
+        {
+          "speaker": "Dr. Kovács",
+          "text": "Classic ecological validity trade-off. What about the Sydney Remote-Video Hearing Audit?"
+        },
+        {
+          "speaker": "Ben",
+          "text": "Originally I thought it proved video links double interpreter exhaustion, until I read the technical footnotes: forty percent of the remote sessions suffered microphone clipping and packet drop, confounding genuine cognitive fatigue with poor audio engineering."
+        },
+        {
+          "speaker": "Sofia",
+          "text": "Whereas the Geneva Bilingual Lexical-Decision Study controlled audio fidelity meticulously, its participant pool consisted almost exclusively of final-year interpreting trainees rather than accredited courtroom veterans with ten years' stamina."
+        },
+        {
+          "speaker": "Dr. Kovács",
+          "text": "Razor-sharp critique. Now, for your own pilot next semester, you proposed strapping wearable heart-rate monitors onto working magistrates-court interpreters. Drop the biometric chest straps—court security won't clear Bluetooth transmitters inside active courtrooms. Instead, pair dual-track booth audio recordings with brief post-session NASA task-load questionnaires."
+        },
+        {
+          "speaker": "Sofia",
+          "text": "Dual-track audio plus subjective load ratings is far cleaner. Should we transcribe every forty-minute hearing verbatim?"
+        },
+        {
+          "speaker": "Ben",
+          "text": "That'll take months! Wait—if we only sample the opening five minutes, we'll miss fatigue onset. What if we code three targeted five-minute windows: minutes one to five, fifteen to twenty, and thirty to thirty-five?"
+        },
+        {
+          "speaker": "Dr. Kovács",
+          "text": "That three-window sampling design is publication-ready. Make sure your anonymised consent protocol reaches the judicial liaison office by 14 October—not 21 October, which is the external grant budget cutoff."
+        }
+      ],
+      "questions": [
+        {
+          "number": 21,
+          "type": "MCQ",
+          "prompt": "Why does Ben now believe standard 30-minute interpreter rotations are insufficient?",
+          "options": [
+            "A. Handovers themselves interrupt judicial cross-examination flow",
+            "B. During rapid adversarial questioning, accuracy declines sharply around minute seventeen",
+            "C. Most courts lack enough accredited interpreters to sustain 30-minute shifts"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. During rapid adversarial questioning, accuracy declines sharply around minute seventeen"
+          ],
+          "explanation": "Ben notes error rates spiked by minute seventeen during rapid cross-examinations, making 30-minute rotations too late."
+        },
+        {
+          "number": 22,
+          "type": "MCQ",
+          "prompt": "What subtle consequence of interpreter fatigue does Sofia highlight as especially damaging to witnesses?",
+          "options": [
+            "A. Mispronouncing legal terminology during closing summaries",
+            "B. Omitting hedging phrases so tentative testimony sounds overly certain",
+            "C. Translating rapid objections out of chronological order"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Omitting hedging phrases so tentative testimony sounds overly certain"
+          ],
+          "explanation": "Sofia describes pragmatic flattening where tired interpreters drop modal hedges, making hesitant witnesses sound overconfident."
+        },
+        {
+          "number": 23,
+          "type": "MATCHING",
+          "prompt": "Match the Hague International Tribunal corpus to its core methodological flaw:",
+          "options": [
+            "A. Edited written transcripts removed vocal pauses and self-corrections",
+            "B. Sterile pre-recorded lab monologues lacked live courtroom interruption pressure",
+            "C. Audio hardware glitches confounded fatigue measurements",
+            "D. Sample relied on inexperienced students rather than veteran professionals"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Edited written transcripts removed vocal pauses and self-corrections"
+          ],
+          "explanation": "Sofia notes stenographers tidied away hesitation pauses and self-repairs from written transcripts."
+        },
+        {
+          "number": 24,
+          "type": "MATCHING",
+          "prompt": "Match the Toronto Pupil-Dilation Lab Experiment to its core methodological flaw:",
+          "options": [
+            "A. Edited written transcripts removed vocal pauses and self-corrections",
+            "B. Sterile pre-recorded lab monologues lacked live courtroom interruption pressure",
+            "C. Audio hardware glitches confounded fatigue measurements",
+            "D. Sample relied on inexperienced students rather than veteran professionals"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Sterile pre-recorded lab monologues lacked live courtroom interruption pressure"
+          ],
+          "explanation": "Ben observes pre-recorded monologues in an empty booth stripped away live judicial interruption stress."
+        },
+        {
+          "number": 25,
+          "type": "MATCHING",
+          "prompt": "Match the Sydney Remote-Video Hearing Audit to its core methodological flaw:",
+          "options": [
+            "A. Edited written transcripts removed vocal pauses and self-corrections",
+            "B. Sterile pre-recorded lab monologues lacked live courtroom interruption pressure",
+            "C. Audio hardware glitches confounded fatigue measurements",
+            "D. Sample relied on inexperienced students rather than veteran professionals"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Audio hardware glitches confounded fatigue measurements"
+          ],
+          "explanation": "40% of Sydney remote sessions had microphone clipping and packet drop, confounding fatigue with bad audio."
+        },
+        {
+          "number": 26,
+          "type": "MATCHING",
+          "prompt": "Match the Geneva Bilingual Lexical-Decision Study to its core methodological flaw:",
+          "options": [
+            "A. Edited written transcripts removed vocal pauses and self-corrections",
+            "B. Sterile pre-recorded lab monologues lacked live courtroom interruption pressure",
+            "C. Audio hardware glitches confounded fatigue measurements",
+            "D. Sample relied on inexperienced students rather than veteran professionals"
+          ],
+          "accepted_answers": [
+            "D",
+            "D. Sample relied on inexperienced students rather than veteran professionals"
+          ],
+          "explanation": "Sofia points out Geneva recruited final-year trainees instead of accredited courtroom veterans."
+        },
+        {
+          "number": 27,
+          "type": "MCQ",
+          "prompt": "Why does Dr. Kovács rule out using wearable heart-rate monitors in magistrates' courts?",
+          "options": [
+            "A. Chest straps interfere with booth headset cables",
+            "B. Court security forbids Bluetooth transmitters inside active courtrooms",
+            "C. Heart-rate variability fails to correlate with linguistic accuracy"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Court security forbids Bluetooth transmitters inside active courtrooms"
+          ],
+          "explanation": "Dr. Kovács warns court security will not clear Bluetooth transmitters inside active courtrooms."
+        },
+        {
+          "number": 28,
+          "type": "FILL_BLANK",
+          "prompt": "Subjective post-session instrument Dr. Kovács recommends pairing with booth audio: NASA ______ questionnaires (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "task-load"
+          ],
+          "explanation": "Dr. Kovács recommends pairing dual-track booth audio with NASA task-load questionnaires."
+        },
+        {
+          "number": 29,
+          "type": "FILL_BLANK",
+          "prompt": "Duration of each of the three targeted coding windows Ben proposes per hearing: ______ minutes (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "5",
+            "five"
+          ],
+          "explanation": "Ben proposes coding three targeted five-minute windows (1–5, 15–20, 30–35)."
+        },
+        {
+          "number": 30,
+          "type": "FILL_BLANK",
+          "prompt": "Deadline for sending the anonymised consent protocol to the judicial liaison office: ______ October (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "14",
+            "14th",
+            "fourteen"
+          ],
+          "explanation": "21 October is the grant budget cutoff; the consent protocol is due 14 October."
+        }
+      ]
+    },
+    {
+      "part": 4,
+      "title": "Part 4: Ferroelectric Tunnel Junctions for Ultra-Low-Power Edge Computing (Q31–40)",
+      "context": "You will hear an electrical-engineering lecture exploring how nanoscale hafnium-oxide ferroelectric memory overcomes the energy bottleneck in edge artificial intelligence.",
+      "script_turns": [
+        {
+          "speaker": "Prof. Elena Vasquez",
+          "text": "Good afternoon. As machine-learning inference migrates from liquid-cooled cloud clusters into battery-powered medical implants and autonomous environmental sensors, conventional silicon architecture hits a wall known as the von Neumann bottleneck. Shuttling neural weights repeatedly back and forth between separate logic processors and volatile DRAM chips consumes up to ninety percent of total edge-device energy."
+        },
+        {
+          "speaker": "Prof. Elena Vasquez",
+          "text": "Firstly, why not simply store neural weights inside ordinary flash memory? Flash excels at archival density; however, writing or updating a flash cell requires pushing electrons across a thick insulating barrier at high voltages, wearing out the oxide after roughly ten thousand write cycles. Consequently, semiconductor physicists turned toward ferroelectric materials—crystals whose internal electric dipoles flip cleanly between two stable states under brief low-voltage pulses and retain that orientation indefinitely without power."
+        },
+        {
+          "speaker": "Prof. Elena Vasquez",
+          "text": "For decades, ferroelectric memory languished as a niche curiosity because traditional perovskite ceramics—such as lead zirconate titanate—lost their polarisation whenever films were thinned below fifty nanometres, and worse, their heavy-metal contaminants poisoned standard CMOS foundry tools. That logjam shattered unexpectedly in 2011 when Dresden engineers discovered robust ferroelectricity inside silicon-doped hafnium oxide, a benign high-permittivity dielectric already ubiquitous in modern transistor gates."
+        },
+        {
+          "speaker": "Prof. Elena Vasquez",
+          "text": "Turning now to device physics: by sandwiching an ultra-thin three-nanometre hafnium-oxide barrier between two asymmetric metallic electrodes, we form a ferroelectric tunnel junction. Rather than physically moving ions across the chip, flipping the crystal's electric dipole alters the quantum-mechanical tunnelling probability of electrons traversing the barrier, switching electrical resistance by more than two orders of magnitude while dissipating mere femtojoules per operation."
+        },
+        {
+          "speaker": "Prof. Elena Vasquez",
+          "text": "Furthermore, because partial voltage pulses can smoothly polarise selected micro-domains within the film, a single tunnel junction acts not merely as a binary zero-or-one switch, but as an analogue synaptic weight holding thirty-two distinct conductance states. Arranging these junctions in dense crossbar arrays enables direct in-memory matrix multiplication via Ohm's and Kirchhoff's laws, eliminating data shuttling altogether."
+        },
+        {
+          "speaker": "Prof. Elena Vasquez",
+          "text": "Nevertheless, two reliability obstacles still separate laboratory prototypes from mass-market wearables. Newly fabricated hafnium-oxide films initially exhibit an erratic 'wake-up' phase during their first thousand switching pulses as oxygen vacancies redistribute across grain boundaries. Equally challenging, repeated high-frequency cycling eventually triggers 'fatigue', pinning dipole domains and collapsing the on-off resistance margin unless annealing temperatures are controlled within five degrees."
+        },
+        {
+          "speaker": "Prof. Elena Vasquez",
+          "text": "In conclusion, ferroelectric tunnel junctions will not supplant high-bandwidth DRAM inside supercomputers overnight. Yet for always-on acoustic wake-word chips, smart hearing aids, and solar-powered wildlife beacons—where milliwatt budgets forbid constant cloud transmission—CMOS-compatible hafnium-oxide memory represents the most realistic path toward truly persistent, brain-like edge silicon."
+        }
+      ],
+      "questions": [
+        {
+          "number": 31,
+          "type": "FILL_BLANK",
+          "prompt": "Maximum share of edge-device energy wasted transferring weights between processors and volatile memory: up to ______ percent (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "90",
+            "ninety"
+          ],
+          "explanation": "Prof. Vasquez states shuttling weights between logic and DRAM consumes up to ninety percent of total edge-device energy."
+        },
+        {
+          "number": 32,
+          "type": "FILL_BLANK",
+          "prompt": "Approximate endurance ceiling before high-voltage electron injection degrades conventional flash oxide: ______ cycles (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "10,000",
+            "10000",
+            "ten thousand"
+          ],
+          "explanation": "Writing flash cells wears out the oxide after roughly ten thousand write cycles."
+        },
+        {
+          "number": 33,
+          "type": "MCQ",
+          "prompt": "Why were older perovskite ferroelectric ceramics unsuitable for modern nanoscale silicon foundries?",
+          "options": [
+            "A. They required cryogenic cooling to retain electric dipole states",
+            "B. They lost polarisation below 50 nm and contaminated standard CMOS fabrication lines",
+            "C. Their switching speed lagged behind mechanical hard drives"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. They lost polarisation below 50 nm and contaminated standard CMOS fabrication lines"
+          ],
+          "explanation": "Perovskite ceramics lost polarisation below 50 nm and their heavy metals poisoned standard CMOS foundry tools."
+        },
+        {
+          "number": 34,
+          "type": "FILL_BLANK",
+          "prompt": "CMOS-friendly dielectric material discovered in Dresden in 2011 to exhibit nanoscale ferroelectricity: silicon-doped ______ oxide (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "hafnium"
+          ],
+          "explanation": "Dresden engineers discovered robust ferroelectricity inside silicon-doped hafnium oxide."
+        },
+        {
+          "number": 35,
+          "type": "FILL_BLANK",
+          "prompt": "Ultra-thin barrier thickness sandwiched between asymmetric electrodes to create a tunnel junction: ______ nanometres (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "3",
+            "three"
+          ],
+          "explanation": "A ferroelectric tunnel junction sandwiches an ultra-thin three-nanometre hafnium-oxide barrier."
+        },
+        {
+          "number": 36,
+          "type": "FILL_BLANK",
+          "prompt": "Quantum phenomenon modulated by dipole reversal to change junction resistance dramatically: electron ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "tunnelling",
+            "tunneling"
+          ],
+          "explanation": "Flipping the dipole alters the quantum-mechanical tunnelling probability of electrons traversing the barrier."
+        },
+        {
+          "number": 37,
+          "type": "FILL_BLANK",
+          "prompt": "Number of distinct analogue conductance states achievable within a single tunnel-junction synapse: ______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "32",
+            "thirty-two"
+          ],
+          "explanation": "Partial pulses allow a single tunnel junction to hold thirty-two distinct conductance states."
+        },
+        {
+          "number": 38,
+          "type": "FILL_BLANK",
+          "prompt": "Atomic crystal defects whose migration causes an erratic initial 'wake-up' phase: ______ vacancies (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "oxygen"
+          ],
+          "explanation": "The wake-up phase occurs during the first thousand pulses as oxygen vacancies redistribute across grain boundaries."
+        },
+        {
+          "number": 39,
+          "type": "FILL_BLANK",
+          "prompt": "Annealing temperature tolerance required to prevent dipole-pinning fatigue: within ______ degrees (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "5",
+            "five"
+          ],
+          "explanation": "Fatigue collapses the resistance margin unless annealing temperatures are controlled within five degrees."
+        },
+        {
+          "number": 40,
+          "type": "MCQ",
+          "prompt": "Which application domain does the lecturer identify as the strongest near-term fit for hafnium-oxide memory?",
+          "options": [
+            "A. Replacing high-bandwidth DRAM racks inside liquid-cooled supercomputers",
+            "B. Ultra-low-power always-on sensors and smart hearing aids",
+            "C. Long-term archival storage replacing magnetic tape libraries"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Ultra-low-power always-on sensors and smart hearing aids"
+          ],
+          "explanation": "It will not replace supercomputer DRAM overnight, but fits always-on wake-word chips, smart hearing aids, and wildlife beacons."
+        }
+      ]
+    }
+  ]
+}

@@ -290,7 +290,7 @@
         {
           "number": 24,
           "type": "TFNG",
-          "prompt": "Nevada's Project Red generated three and a half megawatts of carbon-free power onto the regional grid.",
+          "prompt": "Nevada's Project Red successfully fed 3.5 MW of zero-emission electricity into the local power network.",
           "options": ["TRUE", "FALSE", "NOT GIVEN"],
           "accepted_answers": ["TRUE"],
           "explanation": "Paragraph E states Project Red delivered three and a half megawatts of carbon-free electricity onto the regional grid."

@@ -1,0 +1,52 @@
+{
+  "mock_number": 8,
+  "slug": "writing-hard-practice-08",
+  "title": "Hard Practice Writing 08: Grid Curtailment Outliers & Cross-Border Interconnectors",
+  "exam_track": "Academic",
+  "pool_type": "practice_bank",
+  "difficulty_tier": "hard_band9",
+  "duration_minutes": 60,
+  "task1": {
+    "slug": "t1-p08-seasonal-renewable-curtailment-grids",
+    "task_type": "TASK_1",
+    "exam_track": "Academic",
+    "pool_type": "practice_bank",
+    "difficulty_tier": "hard_band9",
+    "category": "Bar Chart",
+    "title": "Seasonal Renewable Electricity Curtailment Rates Across Five Regional Grids (2025)",
+    "prompt_text": "The grouped bar chart compares the proportion of available wind and solar electricity that had to be deliberately curtailed (wasted due to transmission congestion or excess supply) across five regional power grids during Winter, Spring, Summer, and Autumn in 2025.\n\nSummarize the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.",
+    "chart_data_json": {
+      "type": "bar_chart",
+      "caption": "Proportion of Available Wind & Solar Generation Curtailed by Season (%, 2025)",
+      "unit": "% curtailed",
+      "categories": [
+        "South Australia",
+        "California ISO",
+        "Northern Germany",
+        "Chile North Grid",
+        "Ireland & NI"
+      ],
+      "series": [
+        { "name": "Winter", "values": [4.2, 2.8, 11.6, 6.4, 14.8] },
+        { "name": "Spring", "values": [16.9, 13.4, 7.2, 12.1, 10.5] },
+        { "name": "Summer", "values": [14.5, 4.9, 4.8, 18.7, 6.1] },
+        { "name": "Autumn", "values": [9.8, 6.2, 8.9, 11.3, 12.4] }
+      ]
+    },
+    "min_words": 150,
+    "recommended_minutes": 20
+  },
+  "task2": {
+    "slug": "t2-p08-continental-electricity-supergrids",
+    "task_type": "TASK_2",
+    "exam_track": "Academic",
+    "pool_type": "practice_bank",
+    "difficulty_tier": "hard_band9",
+    "category": "Advantages & Disadvantages",
+    "title": "Linking National Power Grids into Continental High-Voltage Supergrids",
+    "prompt_text": "To reduce wasted wind and solar electricity across different time zones and weather systems, energy planners increasingly advocate linking neighboring countries' electrical networks into deeply integrated continental high-voltage supergrids.\n\nDo the advantages of cross-border continental supergrids outweigh the economic, technical, and strategic disadvantages?\n\nWrite at least 250 words.",
+    "chart_data_json": null,
+    "min_words": 250,
+    "recommended_minutes": 40
+  }
+}

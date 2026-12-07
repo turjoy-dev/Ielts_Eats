@@ -8,6 +8,7 @@ import {
   CheckCircle2,
   Clock,
   FileText,
+  Flame,
   History,
   Loader2,
   RotateCcw,
@@ -31,7 +32,15 @@ import {
 
 const DRAFT_PREFIX = "ielts_eats_writing_draft_v1_";
 
-type StudioMode = "full_mock" | "single" | "general";
+type StudioMode = "full_mock" | "practice_bank" | "single" | "general";
+
+const TASK2_CATEGORIES = [
+  "Opinion (Agree/Disagree)",
+  "Discussion (Both Views)",
+  "Advantages & Disadvantages",
+  "Problem & Solution",
+  "Two-Part Question",
+] as const;
 
 const VISUAL_TYPE_LABEL: Record<string, string> = {
   line_graph: "Line Graph",
@@ -202,11 +211,12 @@ function EvaluationReportCard({
 }
 
 export default function WritingLabPage() {
-  const [mocks, setMocks] = useState<WritingMockSummary[]>([]);
+  const [fullMocks, setFullMocks] = useState<WritingMockSummary[]>([]);
+  const [practiceMocks, setPracticeMocks] = useState<WritingMockSummary[]>([]);
   const [prompts, setPrompts] = useState<WritingPrompt[]>([]);
   const [mode, setMode] = useState<StudioMode>("full_mock");
 
-  // Full Academic Mock (60m) paired state
+  // Paired Academic Writing (Full Mock Pool A + Hard Practice Pool B) state
   const [selectedMock, setSelectedMock] = useState<WritingMockSummary | null>(null);
   const [activePart, setActivePart] = useState<"TASK_1" | "TASK_2">("TASK_1");
   const [task1Essay, setTask1Essay] = useState("");
@@ -216,6 +226,7 @@ export default function WritingLabPage() {
   const [mockSearch, setMockSearch] = useState("");
   const [mockRange, setMockRange] = useState<string>("ALL");
   const [visualFilter, setVisualFilter] = useState<string>("ALL");
+  const [categoryFilter, setCategoryFilter] = useState<string>("ALL");
 
   // Single Task / General Letters state
   const [selectedSingle, setSelectedSingle] = useState<WritingPrompt | null>(null);
@@ -306,14 +317,21 @@ export default function WritingLabPage() {
       loadPastReport(requestedReportId);
     }
 
-    Promise.all([api.getWritingMocks(), api.getWritingPrompts()])
-      .then(([mockList, promptList]) => {
-        setMocks(mockList);
+    Promise.all([
+      api.getWritingMocks("full_mock"),
+      api.getWritingMocks("practice_bank"),
+      api.getWritingPrompts(),
+    ])
+      .then(([fullList, practiceList, promptList]) => {
+        setFullMocks(fullList);
+        setPracticeMocks(practiceList);
         setPrompts(promptList);
 
-        if (mockList.length > 0) {
+        const initialPoolList = requestedMode === "practice" && practiceList.length > 0 ? practiceList : fullList;
+        if (initialPoolList.length > 0) {
           const targetMock =
-            (requestedMockNumber && mockList.find((m) => m.mock_number === requestedMockNumber)) || mockList[0];
+            (requestedMockNumber && initialPoolList.find((m) => m.mock_number === requestedMockNumber)) ||
+            initialPoolList[0];
           setSelectedMock(targetMock);
           setTask1Essay(loadDraftForPrompt(targetMock.task1.id));
           setTask2Essay(loadDraftForPrompt(targetMock.task2.id));
@@ -333,7 +351,7 @@ export default function WritingLabPage() {
         if (requestedPromptId) {
           // If launched from Full Mock Hub (?mode=full&promptId=...) and prompt belongs to a paired mock, open Full Mock Mode
           if (requestedMode === "full") {
-            const pairedMock = mockList.find(
+            const pairedMock = fullList.find(
               (m) => m.task1.id === requestedPromptId || m.task2.id === requestedPromptId
             );
             if (pairedMock) {
@@ -364,7 +382,15 @@ export default function WritingLabPage() {
           }
         }
 
-        if (requestedMode === "general" && generalPrompts.length > 0) {
+        if (requestedMode === "practice" && practiceList.length > 0) {
+          setMode("practice_bank");
+          setDeepLinkFullExam(false);
+          setSecondsLeft(60 * 60);
+          if (academicPrompts.length > 0) {
+            setSelectedSingle(academicPrompts[0]);
+            setSingleEssay(loadDraftForPrompt(academicPrompts[0].id));
+          }
+        } else if (requestedMode === "general" && generalPrompts.length > 0) {
           setMode("general");
           setDeepLinkFullExam(false);
           setSelectedSingle(generalPrompts[0]);
@@ -389,18 +415,21 @@ export default function WritingLabPage() {
       .catch((err) => setError(err instanceof Error ? err.message : "Could not load Writing bank"));
   }, []);
 
-  // Auto-save drafts in Full Academic Mock mode
+  const isPairedMode = mode === "full_mock" || mode === "practice_bank";
+  const activePoolMocks = mode === "practice_bank" ? practiceMocks : fullMocks;
+
+  // Auto-save drafts in Paired Modes (Full Mock + Hard Practice Bank)
   useEffect(() => {
-    if (mode !== "full_mock" || !selectedMock) return;
+    if (!isPairedMode || !selectedMock) return;
     const saved = saveDraftForPrompt(selectedMock.task1.id, task1Essay);
     if (saved) setDraftSavedAt(new Date().toLocaleTimeString([], { hour: "2-digit", minute: "2-digit" }));
-  }, [task1Essay, selectedMock, mode]);
+  }, [task1Essay, selectedMock, isPairedMode]);
 
   useEffect(() => {
-    if (mode !== "full_mock" || !selectedMock) return;
+    if (!isPairedMode || !selectedMock) return;
     const saved = saveDraftForPrompt(selectedMock.task2.id, task2Essay);
     if (saved) setDraftSavedAt(new Date().toLocaleTimeString([], { hour: "2-digit", minute: "2-digit" }));
-  }, [task2Essay, selectedMock, mode]);
+  }, [task2Essay, selectedMock, isPairedMode]);
 
   // Sync prompt selection when a historical report's prompt_id arrives before or after prompts load
   useEffect(() => {
@@ -414,14 +443,14 @@ export default function WritingLabPage() {
 
   // Auto-save draft in Single / General mode (never overwrite local drafts while viewing an unmodified historical report)
   useEffect(() => {
-    if (mode === "full_mock" || !selectedSingle || viewingHistoricalReportRef.current) return;
+    if (isPairedMode || !selectedSingle || viewingHistoricalReportRef.current) return;
     const saved = saveDraftForPrompt(selectedSingle.id, singleEssay);
     if (saved) {
       setDraftSavedAt(new Date().toLocaleTimeString([], { hour: "2-digit", minute: "2-digit" }));
     } else {
       setDraftSavedAt(null);
     }
-  }, [singleEssay, selectedSingle, mode]);
+  }, [singleEssay, selectedSingle, isPairedMode]);
 
   const hasTimeLeft = secondsLeft > 0;
   useEffect(() => {
@@ -441,9 +470,10 @@ export default function WritingLabPage() {
   const filteredMocks = useMemo(() => {
     const q = mockSearch.trim().toLowerCase();
     const bucket = RANGE_BUCKETS.find((b) => b.id === mockRange) || RANGE_BUCKETS[0];
-    return mocks.filter((m) => {
+    return activePoolMocks.filter((m) => {
       if (m.mock_number < bucket.min || m.mock_number > bucket.max) return false;
       if (visualFilter !== "ALL" && m.visual_type !== visualFilter) return false;
+      if (categoryFilter !== "ALL" && m.task2_category !== categoryFilter) return false;
       if (!q) return true;
       return (
         m.title.toLowerCase().includes(q) ||
@@ -453,7 +483,7 @@ export default function WritingLabPage() {
         String(m.mock_number).includes(q)
       );
     });
-  }, [mocks, mockSearch, mockRange, visualFilter]);
+  }, [activePoolMocks, mockSearch, mockRange, visualFilter, categoryFilter]);
 
   const academicPrompts = useMemo(() => prompts.filter((p) => p.exam_track !== "General"), [prompts]);
   const generalPrompts = useMemo(() => prompts.filter((p) => p.exam_track === "General"), [prompts]);
@@ -465,7 +495,7 @@ export default function WritingLabPage() {
   }, [mode, generalPrompts, academicPrompts, singleFilter]);
 
   const activePrompt: WritingPrompt | null =
-    mode === "full_mock"
+    isPairedMode
       ? selectedMock
         ? activePart === "TASK_1"
           ? selectedMock.task1
@@ -474,10 +504,10 @@ export default function WritingLabPage() {
       : selectedSingle;
 
   const activeEssay =
-    mode === "full_mock" ? (activePart === "TASK_1" ? task1Essay : task2Essay) : singleEssay;
+    isPairedMode ? (activePart === "TASK_1" ? task1Essay : task2Essay) : singleEssay;
 
   const setActiveEssay = (val: string) => {
-    if (mode === "full_mock") {
+    if (isPairedMode) {
       if (activePart === "TASK_1") setTask1Essay(val);
       else setTask2Essay(val);
     } else {
@@ -517,7 +547,22 @@ export default function WritingLabPage() {
     setLoadedReportTaskType(null);
     setTimerRunning(false);
     setError(null);
-    if (nextMode === "full_mock") {
+    if (nextMode === "full_mock" || nextMode === "practice_bank") {
+      const targetPool = nextMode === "practice_bank" ? practiceMocks : fullMocks;
+      setMockRange("ALL");
+      setPairResult(null);
+      if (targetPool.length > 0) {
+        const chosen =
+          selectedMock && targetPool.some((m) => m.slug === selectedMock.slug)
+            ? selectedMock
+            : targetPool[0];
+        setSelectedMock(chosen);
+        setActivePart("TASK_1");
+        setTask1Essay(loadDraftForPrompt(chosen.task1.id));
+        setTask2Essay(loadDraftForPrompt(chosen.task2.id));
+      } else {
+        setSelectedMock(null);
+      }
       setSecondsLeft(60 * 60);
     } else {
       const pool = nextMode === "general" ? generalPrompts : academicPrompts;
@@ -545,7 +590,7 @@ export default function WritingLabPage() {
   };
 
   const handleResetDraft = () => {
-    if (mode === "full_mock" && selectedMock) {
+    if (isPairedMode && selectedMock) {
       if (activePart === "TASK_1") {
         setTask1Essay("");
         saveDraftForPrompt(selectedMock.task1.id, "");
@@ -565,11 +610,16 @@ export default function WritingLabPage() {
     setError(null);
   };
 
+  const refreshBothWritingPools = () => {
+    api.getWritingMocks("full_mock").then(setFullMocks).catch(() => null);
+    api.getWritingMocks("practice_bank").then(setPracticeMocks).catch(() => null);
+  };
+
   const handleSubmitPair = async () => {
     if (!selectedMock || submittingRef.current) return;
     if (t1Words < 30 || t2Words < 30) {
       setError(
-        `Complete both tasks before submitting the full mock (Task 1: ${t1Words}/30 min words, Task 2: ${t2Words}/30 min words).`
+        `Complete both tasks before submitting the paired set (Task 1: ${t1Words}/30 min words, Task 2: ${t2Words}/30 min words).`
       );
       return;
     }
@@ -588,7 +638,7 @@ export default function WritingLabPage() {
       });
       setPairResult(res);
       setPairFeedbackTab("TASK_2");
-      api.getWritingMocks().then(setMocks).catch(() => null);
+      refreshBothWritingPools();
       api.getReportsHistory("writing", 25).then(setPastReports).catch(() => null);
     } catch (err) {
       setError(err instanceof Error ? err.message : "Paired evaluation failed");
@@ -617,7 +667,7 @@ export default function WritingLabPage() {
       });
       setLoadedReportTaskType(selectedSingle.task_type);
       setSingleResult(res);
-      api.getWritingMocks().then(setMocks).catch(() => null);
+      refreshBothWritingPools();
       api.getReportsHistory("writing", 25).then(setPastReports).catch(() => null);
     } catch (err) {
       setError(err instanceof Error ? err.message : "Evaluation failed");
@@ -627,22 +677,22 @@ export default function WritingLabPage() {
     }
   };
 
-  const completedMockCount = useMemo(() => mocks.filter((m) => m.completed).length, [mocks]);
+  const completedMockCount = useMemo(() => activePoolMocks.filter((m) => m.completed).length, [activePoolMocks]);
   const isStrictExamCbt = mode === "full_mock" || deepLinkFullExam;
 
   return (
     <div className="space-y-6">
-      {/* Header & Mode Switcher */}
+      {/* Header & Dual-Pool Mode Switcher */}
       <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-4">
         <div>
           <h1 className="text-2xl font-bold text-slate-900">2026 CD-IELTS Writing CBT Studio</h1>
           <p className="text-sm text-slate-600">
-            {mocks.length} verified Academic Full Mock Sets (6 visual types + 5 essay genres), official 1/3 + 2/3 weighted Band scoring, and General Training Letters.
+            {fullMocks.length} Full Mock Sets + {practiceMocks.length} Hard Practice Bank Sets (0 overlap, Band 8.5–9.0 calibration), official 1/3 + 2/3 weighted scoring, and General Letters.
           </p>
         </div>
 
         <div className="flex flex-wrap items-center gap-2">
-          <div className="inline-flex rounded-xl border border-slate-200 bg-slate-100 p-1 text-xs font-semibold">
+          <div className="inline-flex flex-wrap rounded-xl border border-slate-200 bg-slate-100 p-1 text-xs font-semibold gap-0.5">
             <button
               type="button"
               onClick={() => handleSwitchMode("full_mock")}
@@ -650,7 +700,17 @@ export default function WritingLabPage() {
                 mode === "full_mock" ? "bg-white text-indigo-700 shadow-xs" : "text-slate-600 hover:text-slate-900"
               }`}
             >
-              Full Academic Mock (60m)
+              Full Mock Sets ({fullMocks.length}/50)
+            </button>
+            <button
+              type="button"
+              onClick={() => handleSwitchMode("practice_bank")}
+              className={`inline-flex items-center gap-1 px-3 py-1.5 rounded-lg cursor-pointer ${
+                mode === "practice_bank" ? "bg-white text-rose-700 shadow-xs" : "text-slate-600 hover:text-slate-900"
+              }`}
+            >
+              <Flame className="h-3.5 w-3.5 text-rose-600" />
+              Hard Practice Bank ({practiceMocks.length}/50)
             </button>
             <button
               type="button"
@@ -719,17 +779,24 @@ export default function WritingLabPage() {
         </section>
       )}
 
-      {/* Mode 1: Paired 50-Mock Selector Bar */}
-      {mode === "full_mock" && (
+      {/* Mode 1 & 2: Paired Dual-Pool Selector Bar (Full Mock Pool A vs Hard Practice Pool B) */}
+      {isPairedMode && (
         <section className="rounded-2xl bg-white border border-slate-200 p-4 space-y-3 shadow-xs">
           <div className="flex flex-col md:flex-row md:items-center justify-between gap-3">
             <div className="flex flex-wrap items-center gap-2">
               <span className="text-xs font-bold text-slate-800">
-                Academic Writing Mocks ({completedMockCount}/{mocks.length} Completed)
+                {mode === "practice_bank"
+                  ? `Hard Practice Bank (${completedMockCount}/${activePoolMocks.length} Completed • 0 Overlap with Full Mocks)`
+                  : `Academic Full Mocks (${completedMockCount}/${activePoolMocks.length} Completed)`}
               </span>
+              {mode === "practice_bank" && (
+                <span className="inline-flex items-center gap-1 rounded-full border border-rose-200 bg-rose-50 px-2 py-0.5 text-[10px] font-bold uppercase text-rose-700">
+                  <Flame className="h-3 w-3" /> Hard Band 9
+                </span>
+              )}
               <div className="flex flex-wrap gap-1">
                 {RANGE_BUCKETS.map((b) => {
-                  const countInBucket = mocks.filter((m) => m.mock_number >= b.min && m.mock_number <= b.max).length;
+                  const countInBucket = activePoolMocks.filter((m) => m.mock_number >= b.min && m.mock_number <= b.max).length;
                   if (b.id !== "ALL" && countInBucket === 0) return null;
                   return (
                     <button
@@ -738,7 +805,9 @@ export default function WritingLabPage() {
                       onClick={() => setMockRange(b.id)}
                       className={`px-2 py-1 rounded-md text-[11px] font-semibold cursor-pointer ${
                         mockRange === b.id
-                          ? "bg-indigo-600 text-white"
+                          ? mode === "practice_bank"
+                            ? "bg-rose-600 text-white"
+                            : "bg-indigo-600 text-white"
                           : "bg-slate-100 text-slate-600 hover:bg-slate-200"
                       }`}
                     >
@@ -763,22 +832,36 @@ export default function WritingLabPage() {
                   </option>
                 ))}
               </select>
+              <select
+                aria-label="Filter by Task 2 essay category"
+                value={categoryFilter}
+                onChange={(e) => setCategoryFilter(e.target.value)}
+                className="rounded-lg border border-slate-300 bg-white px-2.5 py-1.5 text-xs font-medium text-slate-700 cursor-pointer"
+              >
+                <option value="ALL">All 5 Essay Categories</option>
+                {TASK2_CATEGORIES.map((cat) => (
+                  <option key={cat} value={cat}>
+                    {cat}
+                  </option>
+                ))}
+              </select>
               <div className="relative">
                 <Search className="h-3.5 w-3.5 text-slate-400 absolute left-2.5 top-1/2 -translate-y-1/2" />
                 <input
                   type="text"
                   value={mockSearch}
                   onChange={(e) => setMockSearch(e.target.value)}
-                  placeholder="Search mocks..."
+                  placeholder={mode === "practice_bank" ? "Search practice sets..." : "Search mocks..."}
                   className="rounded-lg border border-slate-300 bg-white pl-8 pr-3 py-1.5 text-xs text-slate-800 w-44 focus:outline-none focus:ring-2 focus:ring-indigo-500"
                 />
               </div>
             </div>
           </div>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-2 max-h-48 overflow-y-auto pr-1">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-2 max-h-52 overflow-y-auto pr-1">
             {filteredMocks.map((m) => {
               const isSelected = selectedMock?.slug === m.slug;
+              const isHard = m.difficulty_tier === "hard_band9";
               return (
                 <button
                   key={m.slug}
@@ -786,25 +869,32 @@ export default function WritingLabPage() {
                   onClick={() => handleSelectMock(m)}
                   className={`text-left rounded-xl border p-2.5 transition cursor-pointer space-y-1 ${
                     isSelected
-                      ? "border-indigo-500 bg-indigo-50/70 ring-1 ring-indigo-500"
+                      ? isHard
+                        ? "border-rose-500 bg-rose-50/70 ring-1 ring-rose-500"
+                        : "border-indigo-500 bg-indigo-50/70 ring-1 ring-indigo-500"
                       : "border-slate-200 bg-white hover:border-indigo-300 hover:bg-slate-50"
                   }`}
                 >
                   <div className="flex items-center justify-between gap-1">
-                    <span className="text-[11px] font-bold text-indigo-700">
-                      Mock {String(m.mock_number).padStart(2, "0")}
+                    <span className={`text-[11px] font-bold tabular-nums ${isHard ? "text-rose-700" : "text-indigo-700"}`}>
+                      {mode === "practice_bank" ? "Practice" : "Mock"} {String(m.mock_number).padStart(2, "0")}
                     </span>
                     <div className="flex items-center gap-1">
+                      {isHard && (
+                        <span className="text-[9px] font-bold px-1.5 py-0.5 rounded-full bg-rose-100 text-rose-800 uppercase">
+                          Hard Band 9
+                        </span>
+                      )}
                       {m.completed && <CheckCircle2 className="h-3.5 w-3.5 text-emerald-600" />}
                       {m.best_band !== null && (
                         <span className="text-[10px] font-bold px-1.5 py-0.5 rounded-full bg-emerald-100 text-emerald-800 tabular-nums">
-                          {m.best_band.toFixed(1)}
+                          Best {m.best_band.toFixed(1)}
                         </span>
                       )}
                     </div>
                   </div>
                   <div className="text-xs font-semibold text-slate-900 line-clamp-1">
-                    {m.title.replace(/^Academic Writing Mock \d+:\s*/i, "")}
+                    {m.title.replace(/^(?:Academic Writing Mock|Hard Practice Writing) \d+:\s*/i, "")}
                   </div>
                   <div className="flex flex-wrap gap-1 text-[10px]">
                     <span className="px-1.5 py-0.5 rounded bg-slate-100 text-slate-700 font-medium">
@@ -821,8 +911,8 @@ export default function WritingLabPage() {
         </section>
       )}
 
-      {/* Mode 2 / 3: Single Task or General Training Selector */}
-      {mode !== "full_mock" && (
+      {/* Mode 3 / 4: Single Task or General Training Selector */}
+      {!isPairedMode && (
         <section className="rounded-2xl bg-white border border-slate-200 p-4 flex flex-wrap items-center justify-between gap-3 shadow-xs">
           <div className="flex flex-wrap items-center gap-2">
             {mode === "single" &&
@@ -870,14 +960,23 @@ export default function WritingLabPage() {
         </section>
       )}
 
-      {/* Full Academic Mock Part 1 <-> Part 2 Bar */}
-      {mode === "full_mock" && selectedMock && (
-        <div className="rounded-xl bg-indigo-50 border border-indigo-200 px-4 py-3 flex flex-wrap items-center justify-between gap-3 text-xs">
-          <div className="flex flex-wrap items-center gap-2 font-semibold text-indigo-950">
-            <ShieldCheck className="h-4 w-4 text-indigo-600 shrink-0" />
+      {/* Paired Academic Writing Part 1 <-> Part 2 Bar */}
+      {isPairedMode && selectedMock && (
+        <div className={`rounded-xl border px-4 py-3 flex flex-wrap items-center justify-between gap-3 text-xs ${
+          selectedMock.difficulty_tier === "hard_band9"
+            ? "bg-rose-50/70 border-rose-200"
+            : "bg-indigo-50 border-indigo-200"
+        }`}>
+          <div className="flex flex-wrap items-center gap-2 font-semibold text-slate-900">
+            <ShieldCheck className={`h-4 w-4 shrink-0 ${selectedMock.difficulty_tier === "hard_band9" ? "text-rose-600" : "text-indigo-600"}`} />
             <span>
               {selectedMock.title} • Shared 60m CBT Clock • Weighted Formula: (Task 1 + 2 × Task 2) ÷ 3
             </span>
+            {selectedMock.difficulty_tier === "hard_band9" && (
+              <span className="inline-flex items-center gap-1 rounded-full bg-rose-600 px-2 py-0.5 text-[10px] font-bold text-white uppercase">
+                Hard Band 9
+              </span>
+            )}
           </div>
           <div className="flex items-center gap-2">
             <button
@@ -947,7 +1046,7 @@ export default function WritingLabPage() {
                 </span>
                 <span className="text-xs font-semibold text-slate-600">
                   Min {activePrompt.min_words} words • ~{activePrompt.recommended_minutes}m
-                  {mode === "full_mock" ? (activePart === "TASK_1" ? " • 1/3 Weight" : " • 2/3 Weight") : ""}
+                  {isPairedMode ? (activePart === "TASK_1" ? " • 1/3 Weight" : " • 2/3 Weight") : ""}
                 </span>
               </div>
 
@@ -990,7 +1089,7 @@ export default function WritingLabPage() {
                   onClick={() => {
                     if (secondsLeft === 0) {
                       const resetSec =
-                        mode === "full_mock" ? 60 * 60 : (selectedSingle?.recommended_minutes || 20) * 60;
+                        isPairedMode ? 60 * 60 : (selectedSingle?.recommended_minutes || 20) * 60;
                       setSecondsLeft(resetSec);
                       setTimerRunning(true);
                     } else {
@@ -1057,10 +1156,10 @@ export default function WritingLabPage() {
                 if (!timerRunning && secondsLeft > 0 && e.target.value.length > 0) setTimerRunning(true);
               }}
               placeholder={
-                mode === "full_mock"
+                isPairedMode
                   ? activePart === "TASK_1"
-                    ? "Write your Academic Task 1 overview & key comparisons here (150+ words, spellcheck disabled as in official 2026 CD-IELTS)..."
-                    : "Write your Academic Task 2 essay here (250+ words, 2/3 score weight, spellcheck disabled as in official 2026 CD-IELTS)..."
+                    ? "Write your Academic Task 1 overview & key comparisons here (150+ words)..."
+                    : "Write your Academic Task 2 essay here (250+ words, 2/3 score weight)..."
                   : "Write your IELTS response here (clear paragraphs separated by blank lines; drafts auto-save locally)..."
               }
               className="w-full rounded-xl border border-slate-300 bg-slate-50/50 p-4 text-[15px] leading-7 text-slate-900 focus:bg-white focus:outline-none focus:ring-2 focus:ring-indigo-600"
@@ -1068,12 +1167,12 @@ export default function WritingLabPage() {
 
             <div className="flex flex-wrap items-center justify-between gap-3">
               <span className="text-xs text-slate-500">
-                {mode === "full_mock"
+                {isPairedMode
                   ? "Copy/Cut/Paste enabled • Drafts auto-save separately for Part 1 & Part 2."
                   : "Minimum 30 words to evaluate • Graded by your active AI provider."}
               </span>
 
-              {mode === "full_mock" ? (
+              {isPairedMode ? (
                 <div className="flex flex-wrap items-center gap-2">
                   <button
                     type="button"
@@ -1108,8 +1207,8 @@ export default function WritingLabPage() {
         </div>
       </div>
 
-      {/* Paired Full Academic Mock Evaluation Report (Official 1/3 + 2/3 Weighting) */}
-      {mode === "full_mock" && pairResult && (
+      {/* Paired Academic Writing Evaluation Report (Official 1/3 + 2/3 Weighting) */}
+      {isPairedMode && pairResult && (
         <section className="rounded-2xl bg-white border border-slate-200 p-6 space-y-6 shadow-xs">
           <div className="rounded-2xl bg-gradient-to-r from-indigo-600 to-violet-600 text-white p-5 flex flex-col md:flex-row md:items-center justify-between gap-4">
             <div className="space-y-1">
@@ -1182,7 +1281,7 @@ export default function WritingLabPage() {
       )}
 
       {/* Single Task / General Letter Evaluation Report */}
-      {mode !== "full_mock" && singleResult && (
+      {!isPairedMode && singleResult && (
         <section className="rounded-2xl bg-white border border-slate-200 p-6 shadow-xs">
           <EvaluationReportCard
             key={`single-${singleResult.id}`}

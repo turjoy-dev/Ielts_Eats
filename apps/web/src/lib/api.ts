@@ -261,6 +261,8 @@ export interface WritingPrompt {
   slug: string;
   task_type: "TASK_1" | "TASK_2";
   exam_track: string;
+  pool_type?: "full_mock" | "practice_bank";
+  difficulty_tier?: "standard" | "hard_band9";
   category: string;
   title: string;
   prompt_text: string;
@@ -275,6 +277,8 @@ export interface WritingMockSummary {
   title: string;
   exam_track: string;
   duration_minutes: number;
+  pool_type?: "full_mock" | "practice_bank";
+  difficulty_tier?: "standard" | "hard_band9";
   visual_type: "line_graph" | "bar_chart" | "pie_chart" | "table" | "process" | "map_comparison";
   task2_category: string;
   completed: boolean;
@@ -345,6 +349,8 @@ export interface SpeakingTopic {
   title: string;
   category: string;
   difficulty: string;
+  pool_type?: "full_mock" | "practice_bank";
+  difficulty_tier?: "standard" | "hard_band9";
   part1_questions: string[];
   part2_cue_card: {
     prompt: string;
@@ -397,6 +403,9 @@ export interface SpeakingTurnResult {
   session_overall_band: number;
 }
 
+export type ReadingPoolType = "full_mock" | "practice_bank";
+export type ReadingDifficultyTier = "standard" | "hard_band9";
+
 export interface ReadingTestSummary {
   id: number;
   mock_number?: number;
@@ -404,6 +413,8 @@ export interface ReadingTestSummary {
   title: string;
   exam_track: string;
   duration_minutes: number;
+  pool_type?: ReadingPoolType;
+  difficulty_tier?: ReadingDifficultyTier;
   passage_count: number;
   question_count: number;
   word_count?: number;
@@ -418,6 +429,8 @@ export interface ReadingTestDetail {
   title: string;
   exam_track: string;
   duration_minutes: number;
+  pool_type?: ReadingPoolType;
+  difficulty_tier?: ReadingDifficultyTier;
   passages: Array<{
     id: string;
     title: string;
@@ -448,12 +461,17 @@ export interface ObjectiveSubmitResult {
   }>;
 }
 
+export type ListeningPoolType = "full_mock" | "practice_bank";
+export type ListeningDifficultyTier = "standard" | "hard_band9";
+
 export interface ListeningTestSummary {
   id: number;
   mock_number?: number;
   slug: string;
   title: string;
   duration_minutes: number;
+  pool_type?: ListeningPoolType;
+  difficulty_tier?: ListeningDifficultyTier;
   section_count: number;
   question_count: number;
   best_band?: number | null;
@@ -466,6 +484,8 @@ export interface ListeningTestDetail {
   slug: string;
   title: string;
   duration_minutes: number;
+  pool_type?: ListeningPoolType;
+  difficulty_tier?: ListeningDifficultyTier;
   sections: Array<{
     part: number;
     title: string;
@@ -551,6 +571,8 @@ export interface QuestionBankItem {
   module: "reading" | "listening" | "writing" | "speaking";
   title: string;
   exam_track?: string;
+  pool_type?: "full_mock" | "practice_bank";
+  difficulty_tier?: "standard" | "hard_band9";
   task_type?: string;
   category?: string;
   question_count?: number;
@@ -627,6 +649,12 @@ export interface MockExamCatalogResponse {
   ready_count: number;
   completed_count: number;
   shard_counts: {
+    listening: number;
+    reading: number;
+    writing: number;
+    speaking: number;
+  };
+  practice_counts?: {
     listening: number;
     reading: number;
     writing: number;
@@ -900,6 +928,82 @@ export interface VocabCourseReviewQueue {
     total_words: number;
     priority_missed_count: number;
     words: VocabCourseWordCard[];
+  };
+}
+
+export type ScalerJobType =
+  | "vocab_shards"
+  | "listening_mocks"
+  | "reading_mocks"
+  | "writing_mocks";
+
+export type ScalerProviderOverride = "auto" | "gemini" | "groq" | "openrouter" | "ollama";
+
+export type ScalerJobState = "idle" | "running" | "completed" | "cancelled" | "failed";
+
+export interface ScalerStatusResponse {
+  state: ScalerJobState;
+  job_type: ScalerJobType | null;
+  count: number | null;
+  provider_override: ScalerProviderOverride;
+  effective_provider: string | null;
+  command: string[];
+  started_at: string | null;
+  finished_at: string | null;
+  elapsed_sec: number;
+  exit_code: number | null;
+  last_error: string | null;
+  logs: string[];
+  inventory: {
+    vocab: {
+      current: number;
+      target: number;
+      phrases_current: number;
+      phrases_target: number;
+      completed_topics: number;
+      total_topics: number;
+      pending_topics: string[];
+      checkpoint_words: number;
+      complete: boolean;
+    };
+    listening: {
+      current: number;
+      target: number;
+      remaining: number;
+      practice_bank_current: number;
+      practice_bank_target: number;
+      complete: boolean;
+    };
+    reading: {
+      current: number;
+      target: number;
+      remaining: number;
+      practice_bank_current: number;
+      practice_bank_target: number;
+      complete: boolean;
+    };
+    writing: {
+      current: number;
+      target: number;
+      remaining: number;
+      practice_bank_current?: number;
+      practice_bank_target?: number;
+      complete: boolean;
+    };
+    speaking: {
+      current: number;
+      target: number;
+      remaining: number;
+      complete: boolean;
+    };
+  };
+  ai: {
+    active_provider: string;
+    active_provider_label: string;
+    active_model: string;
+    auto_failover_enabled: boolean;
+    failover_order: string[];
+    configured_cloud_providers: string[];
   };
 }
 
@@ -1262,6 +1366,56 @@ export interface MistakeResolveResponse {
   retry_attempts: number;
 }
 
+export interface BackupDatabaseInfo {
+  exists: boolean;
+  size_bytes: number;
+  integrity_ok: boolean;
+  missing_tables?: string[];
+  row_counts: Record<string, number>;
+}
+
+export interface LocalBackupFileEntry {
+  filename: string;
+  size_bytes: number;
+  modified_at_utc: string;
+}
+
+export interface BackupStatusResponse {
+  app: string;
+  format_version: number;
+  privacy_note: string;
+  total_size_bytes: number;
+  databases: Record<string, BackupDatabaseInfo>;
+  local_backups_count: number;
+  latest_local_backup: LocalBackupFileEntry | null;
+  recent_local_backups: LocalBackupFileEntry[];
+}
+
+export interface BackupRestoreComparisonEntry {
+  current_size_bytes: number;
+  incoming_size_bytes: number;
+  current_row_counts: Record<string, number>;
+  incoming_row_counts: Record<string, number>;
+  sha256: string;
+  integrity_ok: boolean;
+}
+
+export interface BackupRestoreResponse {
+  restored: boolean;
+  preview_only: boolean;
+  checksums_verified: boolean;
+  integrity_verified: boolean;
+  safety_backup_file?: string;
+  manifest: {
+    app: string;
+    format_version: number;
+    created_at_utc: string | null;
+    excludes_secrets: boolean;
+  };
+  comparison: Record<string, BackupRestoreComparisonEntry>;
+  summary?: BackupStatusResponse;
+}
+
 export const api = {
   getHealth: () => request<HealthResponse>("/api/health"),
   getAISettings: () => request<AISettingsResponse>("/api/settings/ai"),
@@ -1337,8 +1491,12 @@ export const api = {
   updateProfile: (data: Partial<UserProfile>) =>
     request<UserProfile>("/api/profile", { method: "PUT", body: JSON.stringify(data) }),
   getDashboard: () => request<DashboardResponse>("/api/dashboard"),
-  getWritingPrompts: () => request<WritingPrompt[]>("/api/writing/prompts"),
-  getWritingMocks: () => request<WritingMockSummary[]>("/api/writing/mocks"),
+  getWritingPrompts: (pool?: "full_mock" | "practice_bank" | "all") =>
+    request<WritingPrompt[]>(
+      pool ? `/api/writing/prompts?pool=${encodeURIComponent(pool)}` : "/api/writing/prompts"
+    ),
+  getWritingMocks: (pool: "full_mock" | "practice_bank" | "all" = "full_mock") =>
+    request<WritingMockSummary[]>(`/api/writing/mocks?pool=${encodeURIComponent(pool)}`),
   evaluateWriting: (payload: { prompt_id: number; essay_text: string; time_spent_seconds: number }) =>
     request<WritingEvaluation>("/api/writing/evaluate", { method: "POST", body: JSON.stringify(payload) }),
   evaluateWritingPair: (payload: {
@@ -1353,7 +1511,10 @@ export const api = {
       body: JSON.stringify(payload),
     }),
   getWritingSubmissions: () => request<Array<{ id: number; prompt_title: string; task_type: string; word_count: number; overall_band: number; created_at: string }>>("/api/writing/submissions"),
-  getSpeakingTopics: () => request<SpeakingTopic[]>("/api/speaking/topics"),
+  getSpeakingTopics: (pool?: "full_mock" | "practice_bank" | "all") =>
+    request<SpeakingTopic[]>(
+      pool ? `/api/speaking/topics?pool=${encodeURIComponent(pool)}` : "/api/speaking/topics"
+    ),
   startSpeakingSession: (topic_id: number) =>
     request<{ id: number; topic_id: number; status: string }>("/api/speaking/sessions", {
       method: "POST",
@@ -1373,7 +1534,10 @@ export const api = {
       method: "POST",
       body: JSON.stringify(payload),
     }),
-  getReadingTests: () => request<ReadingTestSummary[]>("/api/reading/tests"),
+  getReadingTests: (pool?: ReadingPoolType | "all") =>
+    request<ReadingTestSummary[]>(
+      pool ? `/api/reading/tests?pool=${encodeURIComponent(pool)}` : "/api/reading/tests"
+    ),
   getReadingTest: (id: number) => request<ReadingTestDetail>(`/api/reading/tests/${id}`),
   submitReadingTest: (
     id: number,
@@ -1385,7 +1549,10 @@ export const api = {
       method: "POST",
       body: JSON.stringify({ answers, time_spent_seconds, part_index: part_index ?? null }),
     }),
-  getListeningTests: () => request<ListeningTestSummary[]>("/api/listening/tests"),
+  getListeningTests: (pool?: ListeningPoolType | "all") =>
+    request<ListeningTestSummary[]>(
+      pool ? `/api/listening/tests?pool=${encodeURIComponent(pool)}` : "/api/listening/tests"
+    ),
   getListeningTest: (id: number) => request<ListeningTestDetail>(`/api/listening/tests/${id}`),
   getAudioStatus: () => request<AudioStatusResponse>("/api/audio/status"),
   getListeningPartAudioManifest: (testId: number, partNumber: number) =>
@@ -1626,6 +1793,46 @@ export const api = {
       method: "POST",
       body: JSON.stringify(resolved === undefined ? {} : { resolved }),
     }),
+  getBackupStatus: () => request<BackupStatusResponse>("/api/backup/status"),
+  downloadBackupZip: async (): Promise<{ blob: Blob; filename: string }> => {
+    let res: Response;
+    try {
+      res = await fetch(`${API_BASE}/api/backup/download`, {
+        method: "GET",
+        cache: "no-store",
+      });
+    } catch {
+      throw new Error(`Cannot reach IELTS Eats API (${API_BASE}). Ensure the local backend server is running.`);
+    }
+    if (!res.ok) {
+      const rawText = await res.text();
+      let parsed: unknown = null;
+      if (rawText) {
+        try {
+          parsed = JSON.parse(rawText);
+        } catch {
+          parsed = null;
+        }
+      }
+      throw new Error(extractErrorDetail(parsed, rawText, res.status));
+    }
+    const cd = res.headers.get("content-disposition") || "";
+    const match = cd.match(/filename="([^"]+)"/i);
+    const filename = match ? match[1] : `ielts_eats_backup_${new Date().toISOString().slice(0, 10)}.zip`;
+    const blob = await res.blob();
+    return { blob, filename };
+  },
+  restoreBackupZip: (file: File, previewOnly = true) => {
+    const fd = new FormData();
+    fd.append("file", file);
+    return request<BackupRestoreResponse>(
+      `/api/backup/restore?preview_only=${previewOnly ? "true" : "false"}`,
+      {
+        method: "POST",
+        body: fd,
+      }
+    );
+  },
   setupVocabCourse: (payload: {
     target_ielts_band: number;
     duration_days: number;
@@ -1672,5 +1879,20 @@ export const api = {
     request<VocabCourseParagraphEvaluation>("/api/vocab-course/paragraph/evaluate", {
       method: "POST",
       body: JSON.stringify(payload),
+    }),
+  getScalerStatus: (signal?: AbortSignal) =>
+    request<ScalerStatusResponse>("/api/factory/scaler/status", signal ? { signal } : undefined),
+  startScalerJob: (payload: {
+    job_type: ScalerJobType;
+    count: number;
+    provider_override?: ScalerProviderOverride;
+  }) =>
+    request<ScalerStatusResponse>("/api/factory/scaler/start", {
+      method: "POST",
+      body: JSON.stringify(payload),
+    }),
+  stopScalerJob: () =>
+    request<ScalerStatusResponse>("/api/factory/scaler/stop", {
+      method: "POST",
     }),
 };

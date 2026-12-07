@@ -16,8 +16,10 @@ from __future__ import annotations
 import argparse
 import asyncio
 import json
+import math
 import re
 import sys
+import time
 from dataclasses import dataclass
 from pathlib import Path
 from typing import Any
@@ -48,6 +50,7 @@ from app.infrastructure.llm_factory import (  # noqa: E402
 
 DEFAULT_TARGET_PER_TOPIC = 250
 DEFAULT_BATCH_SIZE = 50
+LOCAL_OLLAMA_DEFAULT_BATCH_SIZE = 10
 DEFAULT_CHECKPOINTS_DIR = VOCAB_SHARDS_DIR / ".checkpoints"
 
 # Basic A1-B2 words excluded to guarantee genuine C1/C2 Band 8-9 lexical sophistication
@@ -418,10 +421,52 @@ def validate_generated_word_item(
     ):
         if isinstance(normalized.get(str_key), str):
             normalized[str_key] = normalized[str_key].strip()
+    if isinstance(normalized.get("pos"), str):
+        normalized["pos"] = normalized["pos"].lower()
+    if isinstance(normalized.get("module_focus"), str):
+        normalized["module_focus"] = normalized["module_focus"].lower()
+    if isinstance(normalized.get("band_level"), str):
+        bl = normalized["band_level"].strip().lower()
+        band_map = {
+            "8": "Band 8",
+            "8.0": "Band 8",
+            "band 8": "Band 8",
+            "band 8.0": "Band 8",
+            "8.5": "Band 8.5",
+            "band 8.5": "Band 8.5",
+            "9": "Band 9",
+            "9.0": "Band 9",
+            "band 9": "Band 9",
+            "band 9.0": "Band 9",
+        }
+        if bl in band_map:
+            normalized["band_level"] = band_map[bl]
+    if isinstance(normalized.get("cloze_sentence"), str):
+        normalized["cloze_sentence"] = re.sub(r"_{3,}", "____", normalized["cloze_sentence"])
+
+    if isinstance(normalized.get("collocations"), str):
+        normalized["collocations"] = [p.strip() for p in normalized["collocations"].split(",") if p.strip()]
     if isinstance(normalized.get("collocations"), list):
-        normalized["collocations"] = [str(c).strip() for c in normalized["collocations"] if str(c).strip()]
+        dedup_colls: list[str] = []
+        seen_c: set[str] = set()
+        for c in normalized["collocations"]:
+            s = str(c).strip()
+            if s and s.lower() not in seen_c:
+                seen_c.add(s.lower())
+                dedup_colls.append(s)
+        normalized["collocations"] = dedup_colls[:4]
+    if isinstance(normalized.get("distractors"), str):
+        normalized["distractors"] = [p.strip() for p in normalized["distractors"].split(",") if p.strip()]
     if isinstance(normalized.get("distractors"), list):
-        normalized["distractors"] = [str(d).strip() for d in normalized["distractors"] if str(d).strip()]
+        term_lc = str(normalized.get("term", "")).strip().lower()
+        dedup_dists: list[str] = []
+        seen_d: set[str] = set()
+        for d in normalized["distractors"]:
+            s = str(d).strip()
+            if s and s.lower() != term_lc and s.lower() not in seen_d:
+                seen_d.add(s.lower())
+                dedup_dists.append(s)
+        normalized["distractors"] = dedup_dists[:3]
 
     errs = validate_entry(normalized, f"{topic}.json", index)
     if errs:
@@ -452,6 +497,7 @@ def build_batch_prompts(
     needed_count: int,
     subcluster: str,
     avoid_sample: list[str],
+    letter_hint: str = "",
 ) -> tuple[str, str]:
     system_prompt = (
         "You are a Chief IELTS Lexicographer and native Bengali-English academic editor. "
@@ -460,21 +506,22 @@ def build_batch_prompts(
         '{"items": [{"entry_type": "word", "term": "...", "ipa": "/.../", "pos": "noun|verb|adjective|adverb", '
         '"band_level": "Band 8|Band 8.5|Band 9", "module_focus": "writing|speaking|both", '
         f'"topic": "{bp.topic_id}", '
-        '"en_meaning": "Clear concise academic English definition.", '
-        '"bn_meaning": "Natural, accurate Bengali meaning in Unicode Bangla (no Banglish).", '
+        '"en_meaning": "Concise 8-15 word academic English definition.", '
+        '"bn_meaning": "Concise 2-7 word natural Bengali meaning in Unicode Bangla (no Banglish).", '
         '"band6_equivalent": "simpler Band 6 word or phrase", '
         '"collocations": ["natural collocation 1", "natural collocation 2", "natural collocation 3"], '
-        '"writing_example": "Authentic Band 8-9 IELTS Academic Task 2 sentence using the term.", '
+        '"writing_example": "Concise Band 8-9 IELTS Academic Task 2 sentence using the term.", '
         '"speaking_example": "Natural Band 8-9 IELTS Speaking Part 2/3 sentence using the term.", '
         '"cloze_sentence": "Grammatical sentence with ____ replacing the term (NEVER include the term itself).", '
-        '"distractors": ["same-pos distractor 1", "same-pos distractor 2", "same-pos distractor 3"]}]}\n\n'
+        '"distractors": ["same-pos distractor 1", "same-pos distractor 2", "same-pos distractor 3", "same-pos distractor 4"]}]}\n\n'
         "STRICT RULES:\n"
-        "1. NEVER use basic A1-B2 words (good, bad, important, modern, problem, solution, etc.) or placeholders (TODO, TBD, word_1, ...).\n"
-        "2. Every `bn_meaning` MUST contain genuine natural Bengali Unicode (\\u0980-\\u09FF), NEVER transliterated Banglish.\n"
-        "3. Every `cloze_sentence` MUST contain `____` and MUST NOT leak the target `term`.\n"
-        "4. Every `distractors` list MUST have EXACTLY 3 unique same-POS real words, none matching `term`.\n"
+        "1. NEVER use basic A1-B2 words (good, bad, important, modern, problem, solution, etc.) or placeholders (TODO, TBD, word_1).\n"
+        "2. Every `bn_meaning` MUST contain concise, natural Bengali Unicode (\\u0980-\\u09FF), NEVER transliterated Banglish.\n"
+        "3. Every `cloze_sentence` MUST contain `____` and MUST NOT contain or leak the target `term`.\n"
+        "4. Every `distractors` array MUST have 3 or 4 distinct same-POS real words (NEVER fewer than 3, NEVER include `term`).\n"
         "5. Every `collocations` list MUST have 2 to 4 natural strings.\n"
-        "6. Output strictly valid JSON with NO markdown prose outside the JSON object."
+        "6. NEVER use ellipsis ('...') anywhere in any sentence, example, or meaning.\n"
+        "7. Output strictly valid JSON with NO markdown prose outside the JSON object."
     )
 
     avoid_block = ""
@@ -485,9 +532,11 @@ def build_batch_prompts(
             + "\n"
         )
 
+    letter_block = f"Starting Letter Constraint: {letter_hint}\n" if letter_hint else ""
     user_prompt = (
         f"Topic ID: {bp.topic_id} ({bp.title})\n"
         f"Current Semantic Sub-Cluster Focus: {subcluster}\n"
+        f"{letter_block}"
         f"Exact Number of Unique C1/C2 Words to Generate: {needed_count}\n"
         f"{avoid_block}"
         f"Return a JSON object `{{\"items\": [...]}}` containing {needed_count} distinct Band 8-9 words."
@@ -532,17 +581,66 @@ async def generate_topic_shard(
     if collected:
         print(f"[RESUME] {topic}: loaded {len(collected)}/{target_count} verified words from checkpoint.")
 
+    effective_max_batches = max(max_batches, math.ceil(target_count / max(1, batch_size)) * 4)
+    global_word_terms = sorted(t for t in global_seen if len(t.split()) <= 2)
+    recent_rejected_dups: set[str] = set()
+    # Alphabetical buckets guarantee balanced A-Z coverage and shrink avoid lists to ~15-30 words per batch
+    letter_buckets: tuple[tuple[str, tuple[str, ...]], ...] = (
+        ("ALL generated words MUST start with the letter A", ("a",)),
+        ("ALL generated words MUST start with the letter B", ("b",)),
+        ("ALL generated words MUST start with the letter C", ("c",)),
+        ("ALL generated words MUST start with the letter D", ("d",)),
+        ("ALL generated words MUST start with the letter E", ("e",)),
+        ("ALL generated words MUST start with the letter F or G", ("f", "g")),
+        ("ALL generated words MUST start with the letter H or I", ("h", "i")),
+        ("ALL generated words MUST start with the letter J, K, or L", ("j", "k", "l")),
+        ("ALL generated words MUST start with the letter M", ("m",)),
+        ("ALL generated words MUST start with the letter N or O", ("n", "o")),
+        ("ALL generated words MUST start with the letter P", ("p",)),
+        ("ALL generated words MUST start with the letter Q or R", ("q", "r")),
+        ("ALL generated words MUST start with the letter S", ("s",)),
+        ("ALL generated words MUST start with the letter T", ("t",)),
+        ("ALL generated words MUST start with the letter U, V, W, X, Y, or Z", ("u", "v", "w", "x", "y", "z")),
+    )
+    diversity_angles = (
+        "precise academic verbs and action processes",
+        "specialized domain nouns and institutional concepts",
+        "nuanced evaluative adjectives and technical descriptors",
+        "formal adverbs and analytical modifiers",
+        "rare C2 policy, ethical, and structural terminology",
+        "emerging systems, mechanisms, and causal terminology",
+    )
+    # Start rotation at the least-populated letter bucket when resuming a checkpoint
+    def _bucket_fill(prefixes: tuple[str, ...]) -> int:
+        return sum(1 for t in topic_seen if t[:1] in prefixes)
+
+    bucket_attempts: list[int] = [0] * len(letter_buckets)
     batch_num = 0
-    while len(collected) < target_count and batch_num < max_batches:
+    while len(collected) < target_count and batch_num < effective_max_batches:
         remaining = target_count - len(collected)
         req_count = min(batch_size, remaining)
-        subcluster = bp.subclusters[batch_num % len(bp.subclusters)]
-        avoid_list = sorted(topic_seen) + sorted(list(global_seen))[:120]
+        # Round-robin across least-attempted, least-populated buckets so zero-yield buckets never stall the loop
+        scored_buckets = sorted(
+            enumerate(letter_buckets),
+            key=lambda pair: (bucket_attempts[pair[0]], _bucket_fill(pair[1][1]), pair[0]),
+        )
+        chosen_idx, (letter_hint, prefixes) = scored_buckets[0]
+        bucket_attempts[chosen_idx] += 1
+        subcluster = (
+            f"{bp.subclusters[batch_num % len(bp.subclusters)]} "
+            f"(lexical angle: {diversity_angles[batch_num % len(diversity_angles)]}; batch #{batch_num + 1})"
+        )
+        # Only pass already-used terms starting with the active bucket's letters (+ any recent collisions)
+        all_used_in_bucket = sorted(
+            t for t in (set(global_word_terms) | topic_seen) if t[:1] in prefixes
+        )
+        avoid_list = list(dict.fromkeys(all_used_in_bucket + sorted(recent_rejected_dups)))
         sys_prompt, usr_prompt = build_batch_prompts(
             bp=bp,
             needed_count=req_count,
             subcluster=subcluster,
             avoid_sample=avoid_list,
+            letter_hint=letter_hint,
         )
 
         async def _call_llm() -> dict[str, Any]:
@@ -554,7 +652,7 @@ async def generate_topic_shard(
                 )
                 hops = meta.get("failover_events") or []
                 if hops:
-                    print(f"  [FAILOVER] {topic} batch {batch_num + 1}: {', '.join(hops)}")
+                    print(f"  [FAILOVER] {topic} batch {batch_num + 1}: {', '.join(hops)}", flush=True)
                 return data
             return await grader.generate_json(
                 model=model,
@@ -562,16 +660,19 @@ async def generate_topic_shard(
                 user_prompt=usr_prompt,
             )
 
+        t0 = time.perf_counter()
         raw_resp = await call_with_rate_limit_backoff(
             _call_llm,
             label=f"Vocab {topic} batch {batch_num + 1}",
         )
+        elapsed_s = time.perf_counter() - t0
         raw_items = raw_resp.get("items") if isinstance(raw_resp, dict) else (raw_resp if isinstance(raw_resp, list) else [])
         if not isinstance(raw_items, list):
             raw_items = []
 
         accepted_now = 0
         rejected_now = 0
+        sample_rejections: list[str] = []
         for idx, candidate in enumerate(raw_items):
             if len(collected) >= target_count:
                 break
@@ -587,17 +688,26 @@ async def generate_topic_shard(
                 accepted_now += 1
             else:
                 rejected_now += 1
+                if isinstance(candidate, dict) and candidate.get("term"):
+                    cand_norm = str(candidate["term"]).strip().lower()
+                    if cand_norm in global_seen or cand_norm in topic_seen:
+                        recent_rejected_dups.add(cand_norm)
+                if len(sample_rejections) < 2 and errs:
+                    sample_rejections.append(errs[0])
 
         batch_num += 1
         save_topic_checkpoint(checkpoints_dir, topic, collected)
         print(
             f"  [BATCH {batch_num:02d}] {topic}: +{accepted_now} valid, {rejected_now} rejected -> "
-            f"{len(collected)}/{target_count} saved to checkpoint."
+            f"{len(collected)}/{target_count} saved to checkpoint ({elapsed_s:.1f}s).",
+            flush=True,
         )
+        for reason in sample_rejections:
+            print(f"    [REJECT] {reason}", flush=True)
 
     if len(collected) < target_count:
         raise RuntimeError(
-            f"Topic '{topic}' reached {len(collected)}/{target_count} valid unique words after {max_batches} batches. "
+            f"Topic '{topic}' reached {len(collected)}/{target_count} valid unique words after {effective_max_batches} batches. "
             f"Progress is safely checkpointed—re-run to resume."
         )
 
@@ -728,12 +838,21 @@ async def _run_cli(args: argparse.Namespace) -> int:
         resolved = get_llm_factory().resolve(provider_override=prov, model_override=args.model or None)
         grader = resolved.adapter
         model = resolved.model
-        print(f"[AI   ] Using explicit provider override: {resolved.provider_label} ({model})")
+        resolved_provider = resolved.provider
+        print(f"[AI   ] Using explicit provider override: {resolved.provider_label} ({model})", flush=True)
     else:
         grader = get_dynamic_grader()
         target = grader.current_target(model_override=args.model or None)
         model = target.model
-        print(f"[AI   ] Using active provider with Zero-Cost Auto-Failover: {target.provider_label} ({model})")
+        resolved_provider = target.provider
+        print(f"[AI   ] Using active provider with Zero-Cost Auto-Failover: {target.provider_label} ({model})", flush=True)
+
+    effective_batch_size = (
+        args.batch_size
+        if args.batch_size is not None
+        else (LOCAL_OLLAMA_DEFAULT_BATCH_SIZE if resolved_provider == "ollama" else DEFAULT_BATCH_SIZE)
+    )
+    print(f"[CONF ] target_per_topic={args.target_per_topic}, batch_size={effective_batch_size}", flush=True)
 
     completed = 0
     skipped = 0
@@ -743,18 +862,18 @@ async def _run_cli(args: argparse.Namespace) -> int:
     for topic in selected:
         st = status_by_topic[topic]
         if st["remaining"] == 0 and not args.overwrite:
-            print(f"[SKIP ] {topic} already has {st['verified']}/{args.target_per_topic} verified words.")
+            print(f"[SKIP ] {topic} already has {st['verified']}/{args.target_per_topic} verified words.", flush=True)
             skipped += 1
             continue
 
-        print(f"\n[START] Generating {topic} ({TOPIC_BLUEPRINTS[topic].title}) -> target {args.target_per_topic} words")
+        print(f"\n[START] Generating {topic} ({TOPIC_BLUEPRINTS[topic].title}) -> target {args.target_per_topic} words", flush=True)
         try:
             await generate_topic_shard(
                 topic=topic,
                 grader=grader,
                 model=model,
                 target_count=args.target_per_topic,
-                batch_size=args.batch_size,
+                batch_size=effective_batch_size,
                 compile_db=True,
             )
             completed += 1
@@ -801,8 +920,8 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument(
         "--batch-size",
         type=int,
-        default=DEFAULT_BATCH_SIZE,
-        help="Words requested per LLM batch (default: 50).",
+        default=None,
+        help="Words requested per LLM batch (default: 10 for local Ollama, 50 for cloud providers).",
     )
     parser.add_argument(
         "--target-per-topic",

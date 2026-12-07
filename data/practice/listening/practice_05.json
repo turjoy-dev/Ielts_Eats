@@ -1,0 +1,723 @@
+{
+  "mock_number": 5,
+  "exam_standard": "2026 CD-IELTS",
+  "pool_type": "practice_bank",
+  "difficulty_tier": "hard_band9",
+  "slug": "listening-hard-practice-05",
+  "title": "Hard Practice 05 — Commercial Apiary Inspection, Historic Observatory Dome & Ocean Alkalinity",
+  "duration_minutes": 30,
+  "sections_json": [
+    {
+      "part": 1,
+      "title": "Part 1: Urban Rooftop Apiary Statutory Registration & Brood Inspection (Q1–10)",
+      "context": "You will hear a phone call between a regional bee-health inspector and a hotel facilities manager registering rooftop beehives for a mandatory spring brood inspection.",
+      "script_turns": [
+        {
+          "speaker": "Inspector",
+          "text": "Good morning, Regional Apiary Health Authority, Gareth speaking. How can I assist you?"
+        },
+        {
+          "speaker": "Manager",
+          "text": "Hello Gareth, we've installed beehives on our hotel's seventh-floor sedum roof and need to log them on the national database and book a seasonal brood check. The hotel is the Meridian—wait, sorry, we changed franchise last autumn; it's now the Halcyon Terrace Hotel, and my surname is O'Sullivan—actually, list our head gardener as the licensed apiarist: Mrs. Varga, spelled V-A-R-G-A."
+        },
+        {
+          "speaker": "Inspector",
+          "text": "Varga, registered. How many active colonies are currently sitting on that rooftop? Our urban-density guidance recommends capping city roofs at six hives so forage isn't stripped from solitary wild bees."
+        },
+        {
+          "speaker": "Manager",
+          "text": "We bought six cedar boxes originally, though two swarms absconded in March and one remained empty as a bait hive. So right now we have exactly four active colonies—wait, Mrs. Varga split a strong brood box yesterday morning, which brings us to five live colonies."
+        },
+        {
+          "speaker": "Inspector",
+          "text": "Five active colonies—well within the guideline. Let me confirm your urban grid postcode. Is the hotel still under EC2N 4AY?"
+        },
+        {
+          "speaker": "Manager",
+          "text": "EC2N 4AY is our corporate accounts office down the road. The hotel's rooftop service entrance uses EC1R 5DF—no, pardon me, 5DF is the laundry annex next door; the hotel itself is EC1R 5DJ."
+        },
+        {
+          "speaker": "Inspector",
+          "text": "EC1R 5DJ, noted. Now regarding statutory fees: registering on BeeBase is completely free, and routine notifiable-disease inspections are funded by the agriculture ministry. However, if you want a laboratory PCR test for European foulbrood or nosema spores alongside the visit, there's an optional sampling charge of £48 per apiary—not £85, which is for commercial pollination hauliers."
+        },
+        {
+          "speaker": "Manager",
+          "text": "Let's definitely add the £48 lab sampling test so our kitchen can display verified health certificates beside our breakfast honey. When can an inspector visit?"
+        },
+        {
+          "speaker": "Inspector",
+          "text": "We never open brood nests when ambient air sits below fourteen degrees Celsius because chilled larvae die rapidly. Looking at next week's forecast, Monday is rainy and Tuesday is windy—Thursday morning looks warm and calm. Shall we pencil in Thursday 14 May at 10:30 a.m.?"
+        },
+        {
+          "speaker": "Manager",
+          "text": "Thursday 14 May at 10:30 works—wait, our window-cleaning cradle operates along the seventh floor until 11:00 a.m. on Thursdays. Could we shift slightly to 11:30 a.m.?"
+        },
+        {
+          "speaker": "Inspector",
+          "text": "11:30 a.m. is actually ideal because forager bees are out collecting pollen, making the hives much calmer to inspect. One mandatory rooftop rule: do you have a permanent fresh-water trough beside the stands?"
+        },
+        {
+          "speaker": "Manager",
+          "text": "Yes, a shallow ceramic dish filled with corks and river pebbles so bees don't drown—otherwise they'd head straight for the neighbouring penthouse hot tub! We also erected a two-metre lattice screen to force their flight path upward above pedestrians."
+        },
+        {
+          "speaker": "Inspector",
+          "text": "Textbook setup. Tell your security concierge that I'll sign in under inspector badge number BH-619 and bring my own sterilised hive tool so we don't cross-contaminate wax."
+        }
+      ],
+      "questions": [
+        {
+          "number": 1,
+          "type": "FILL_BLANK",
+          "prompt": "Surname of the licensed head gardener registered as the site apiarist: Mrs. ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "Varga"
+          ],
+          "explanation": "O'Sullivan is the facilities manager; she specifies listing head gardener Mrs. Varga (V-A-R-G-A)."
+        },
+        {
+          "number": 2,
+          "type": "FILL_BLANK",
+          "prompt": "Current number of live honeybee colonies on the hotel roof: ______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "5",
+            "five"
+          ],
+          "explanation": "Six boxes were bought and four remained after absconding, then a split yesterday brought it to five live colonies."
+        },
+        {
+          "number": 3,
+          "type": "FILL_BLANK",
+          "prompt": "Exact postcode for the hotel rooftop site: ______ (WRITE LETTERS AND NUMBERS)",
+          "options": [],
+          "accepted_answers": [
+            "EC1R 5DJ",
+            "EC1R5DJ"
+          ],
+          "explanation": "EC2N 4AY is the accounts office and EC1R 5DF is the laundry annex; the hotel is EC1R 5DJ."
+        },
+        {
+          "number": 4,
+          "type": "FILL_BLANK",
+          "prompt": "Optional laboratory PCR health-screening charge selected by the hotel: £______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "48",
+            "forty-eight"
+          ],
+          "explanation": "Routine inspection is free and £85 is for commercial hauliers; the optional PCR sampling fee is £48."
+        },
+        {
+          "number": 5,
+          "type": "FILL_BLANK",
+          "prompt": "Minimum ambient temperature required before inspectors open brood nests: ______ degrees Celsius (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "14",
+            "fourteen"
+          ],
+          "explanation": "Inspectors never open brood nests below fourteen degrees Celsius to prevent chilling larvae."
+        },
+        {
+          "number": 6,
+          "type": "FILL_BLANK",
+          "prompt": "Confirmed start time for the Thursday 14 May inspection: ______ a.m. (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "11:30",
+            "11.30"
+          ],
+          "explanation": "10:30 clashed with the window-cleaning cradle running until 11:00; they confirm 11:30 a.m."
+        },
+        {
+          "number": 7,
+          "type": "MCQ",
+          "prompt": "Why does Gareth consider 11:30 a.m. an advantageous time for inspecting the hives?",
+          "options": [
+            "A. Rooftop wind gusts drop significantly around midday",
+            "B. Most foragers are away collecting pollen, leaving colonies calmer",
+            "C. Laboratory couriers collect PCR swabs from the city centre at noon"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Most foragers are away collecting pollen, leaving colonies calmer"
+          ],
+          "explanation": "Gareth notes 11:30 a.m. is ideal because forager bees are out collecting pollen, making hives calmer."
+        },
+        {
+          "number": 8,
+          "type": "FILL_BLANK",
+          "prompt": "Floating objects placed alongside pebbles in the rooftop water trough to prevent drowning: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "corks"
+          ],
+          "explanation": "The manager describes a shallow ceramic dish filled with corks and river pebbles."
+        },
+        {
+          "number": 9,
+          "type": "FILL_BLANK",
+          "prompt": "Height of the lattice screen directing bee flight paths above street level: ______ metres (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "2",
+            "two"
+          ],
+          "explanation": "They erected a two-metre lattice screen to force flight paths upward above pedestrians."
+        },
+        {
+          "number": 10,
+          "type": "FILL_BLANK",
+          "prompt": "Inspector badge identifier for concierge security sign-in: ______ (WRITE LETTERS AND NUMBERS)",
+          "options": [],
+          "accepted_answers": [
+            "BH-619",
+            "BH619"
+          ],
+          "explanation": "Gareth states he will sign in under inspector badge number BH-619."
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "title": "Part 2: Victorian Hillside Meteorological Observatory Compound Orientation (Q11–20)",
+      "context": "You will hear a museum director welcoming meteorology enthusiasts to the restored Victorian Hillside Observatory and explaining its outdoor instrument compound map.",
+      "script_turns": [
+        {
+          "speaker": "Director",
+          "text": "Good morning everyone, and welcome up to Blackthorn Ridge Meteorological Observatory. Before we tour the hilltop compound, let me clear up a common myth printed on several hiking websites: this stone dome wasn't erected to track comets or deep-sky nebulae. When the Royal Maritime Board founded the site in 1869—not 1874, which was when the telegraph line arrived—its primary mission was firing daily noon time-balls and telegraphing barometric storm warnings to coastal colliers."
+        },
+        {
+          "speaker": "Director",
+          "text": "Notice how the grass around the white slatted Stevenson instrument screens is cropped to an exact five centimetres rather than allowed to grow into wildflower meadow. We love wildflowers elsewhere on the hillside, of course, yet tall grass traps stagnant nocturnal air pockets and artificially depresses minimum thermometer readings by nearly a full degree."
+        },
+        {
+          "speaker": "Director",
+          "text": "In 2024 we retired the last liquid-mercury barometers from routine logging to comply with environmental safety statutes, replacing them with digital silicon pressure transducers. Interestingly, we ran both instruments side-by-side for thirty-six months beforehand—not twelve months as originally planned—to build an airtight calibration bridge preserving our 155-year climate series."
+        },
+        {
+          "speaker": "Director",
+          "text": "A quick visitor reminder: the steep cast-iron staircase up to the rooftop anemometer deck is closed today while riggers lubricate the wind-vane bearings. Instead, live gust telemetry is streamed inside the ground-floor rotunda, and our afternoon archival glass-slide talk has moved forward from 3:15 p.m. to 2:45 p.m. so coach passengers can catch the valley shuttle."
+        },
+        {
+          "speaker": "Director",
+          "text": "Now unfold your compound layout map displaying five lettered stations, Zones A through E, encircling the Central Sundial Lawn. Directly north of the lawn, perched on the highest stone plinth, stands Zone A—the Restored Brass Sunshine-Recorder Pavilion, where glass spheres still scorch daily paper cards, occupying the exact spot where the Victorian semaphore mast once stood."
+        },
+        {
+          "speaker": "Director",
+          "text": "Follow the gravel path east past the cedar shelterbelt to find two adjacent enclosures. On the northern side of the path, Zone B is the Automated Rain-Gauge & Hailpad Enclosure, enclosed in low wire mesh to deter grazing sheep. Directly opposite Zone B across the gravel path lies Zone C, the Subsurface Soil-Thermometer Plot."
+        },
+        {
+          "speaker": "Director",
+          "text": "Heading south past the granite water cistern brings you to Zone D—the Historic Telegraph & Storm-Cone Shed, displaying the canvas warning baskets once hoisted during gales. Finally, step west along the sheltered limestone wall to Zone E: that timber-clad building is our Atmospheric Aerosol & Ozone Lab—relocated from the north plinth because vibration from the old generator interfered with its laser nephelometers."
+        }
+      ],
+      "questions": [
+        {
+          "number": 11,
+          "type": "FILL_BLANK",
+          "prompt": "Exact founding year of the hilltop observatory by the Royal Maritime Board: ______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "1869"
+          ],
+          "explanation": "1874 was when the telegraph arrived; the Royal Maritime Board founded the observatory in 1869."
+        },
+        {
+          "number": 12,
+          "type": "MCQ",
+          "prompt": "Why is grass inside the Stevenson screen enclosure strictly mown to five centimetres?",
+          "options": [
+            "A. To stop wildflower pollen clogging the wind-vane bearings",
+            "B. Because longer grass traps cold stagnant air and skews night-time temperature lows",
+            "C. To prevent grazing sheep from entering the instrument compound"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Because longer grass traps cold stagnant air and skews night-time temperature lows"
+          ],
+          "explanation": "Tall grass traps stagnant nocturnal air pockets and artificially depresses minimum thermometer readings by nearly a degree."
+        },
+        {
+          "number": 13,
+          "type": "FILL_BLANK",
+          "prompt": "Actual duration of side-by-side calibration between mercury barometers and digital transducers: ______ months (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "36",
+            "thirty-six"
+          ],
+          "explanation": "Twelve months was originally planned, but they ran both side-by-side for thirty-six months."
+        },
+        {
+          "number": 14,
+          "type": "FILL_BLANK",
+          "prompt": "Revised start time for the afternoon archival glass-slide talk: ______ p.m. (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "2:45",
+            "2.45"
+          ],
+          "explanation": "The talk moved forward from 3:15 p.m. to 2:45 p.m. so coach passengers catch the shuttle."
+        },
+        {
+          "number": 15,
+          "type": "MCQ",
+          "prompt": "Why is the rooftop anemometer deck closed to visitors today?",
+          "options": [
+            "A. High gale-force winds exceed structural deck safety limits",
+            "B. Technicians are servicing and lubricating the wind-vane bearings",
+            "C. The cast-iron staircase is undergoing structural rust remediation"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Technicians are servicing and lubricating the wind-vane bearings"
+          ],
+          "explanation": "The deck is closed while riggers lubricate the wind-vane bearings."
+        },
+        {
+          "number": 16,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Where is the Restored Brass Sunshine-Recorder Pavilion positioned?",
+          "options": [
+            "A. Zone A (North stone plinth above Sundial Lawn)",
+            "B. Zone B (Eastern path northern mesh enclosure)",
+            "C. Zone C (Eastern path opposite Zone B)",
+            "D. Zone D (South past granite water cistern)",
+            "E. Zone E (West along sheltered limestone wall)"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Zone A (North stone plinth above Sundial Lawn)"
+          ],
+          "explanation": "Zone A on the northern stone plinth (former semaphore mast site) holds the Brass Sunshine-Recorder Pavilion."
+        },
+        {
+          "number": 17,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Which zone contains the Automated Rain-Gauge & Hailpad Enclosure?",
+          "options": [
+            "A. Zone A (North stone plinth above Sundial Lawn)",
+            "B. Zone B (Eastern path northern mesh enclosure)",
+            "C. Zone C (Eastern path opposite Zone B)",
+            "D. Zone D (South past granite water cistern)",
+            "E. Zone E (West along sheltered limestone wall)"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Zone B (Eastern path northern mesh enclosure)"
+          ],
+          "explanation": "East past the cedar shelterbelt on the northern side of the path sits Zone B, the Rain-Gauge Enclosure."
+        },
+        {
+          "number": 18,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Where is the Subsurface Soil-Thermometer Plot situated?",
+          "options": [
+            "A. Zone A (North stone plinth above Sundial Lawn)",
+            "B. Zone B (Eastern path northern mesh enclosure)",
+            "C. Zone C (Eastern path opposite Zone B)",
+            "D. Zone D (South past granite water cistern)",
+            "E. Zone E (West along sheltered limestone wall)"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Zone C (Eastern path opposite Zone B)"
+          ],
+          "explanation": "Directly opposite Zone B across the gravel path lies Zone C, the Subsurface Soil-Thermometer Plot."
+        },
+        {
+          "number": 19,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Where is the Historic Telegraph & Storm-Cone Shed located?",
+          "options": [
+            "A. Zone A (North stone plinth above Sundial Lawn)",
+            "B. Zone B (Eastern path northern mesh enclosure)",
+            "C. Zone C (Eastern path opposite Zone B)",
+            "D. Zone D (South past granite water cistern)",
+            "E. Zone E (West along sheltered limestone wall)"
+          ],
+          "accepted_answers": [
+            "D",
+            "D. Zone D (South past granite water cistern)"
+          ],
+          "explanation": "South past the granite water cistern stands Zone D, the Historic Telegraph & Storm-Cone Shed."
+        },
+        {
+          "number": 20,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Where was the Atmospheric Aerosol & Ozone Lab relocated?",
+          "options": [
+            "A. Zone A (North stone plinth above Sundial Lawn)",
+            "B. Zone B (Eastern path northern mesh enclosure)",
+            "C. Zone C (Eastern path opposite Zone B)",
+            "D. Zone D (South past granite water cistern)",
+            "E. Zone E (West along sheltered limestone wall)"
+          ],
+          "accepted_answers": [
+            "E",
+            "E. Zone E (West along sheltered limestone wall)"
+          ],
+          "explanation": "Moved away from generator vibration on the north plinth, the Aerosol & Ozone Lab sits at Zone E along the western wall."
+        }
+      ]
+    },
+    {
+      "part": 3,
+      "title": "Part 3: Building-Physics Tutorial on Phase-Change Drywall Thermal Lag (Q21–30)",
+      "context": "You will hear two architectural-engineering students, Amir and Clara, debating the real-world cooling performance of phase-change material (PCM) wallboards with their supervisor, Dr. Novak.",
+      "script_turns": [
+        {
+          "speaker": "Dr. Novak",
+          "text": "Let's review your simulation results on bio-based phase-change drywall panels. Amir, two weeks ago you predicted PCM wallboards would shave four degrees off summer afternoon peaks in lightweight timber apartments. Did the July heatwave test bear that out?"
+        },
+        {
+          "speaker": "Amir",
+          "text": "Only for the first forty-eight hours—after that, performance collapsed unexpectedly. Because tropical night-time lows never dropped below twenty-two degrees during the heatwave, the encapsulated paraffin wax never re-solidified overnight. By day three, the panels were completely liquid and behaved worse than ordinary gypsum board."
+        },
+        {
+          "speaker": "Clara",
+          "text": "That's why coupling PCM with automated night-purge cross-ventilation is non-negotiable. Even then, I'm sceptical about retrofitting them into existing brick terraces, which already possess massive masonry thermal inertia—spending £90 per square metre there yields negligible marginal benefit."
+        },
+        {
+          "speaker": "Dr. Novak",
+          "text": "Precisely—PCM only shines inside low-mass timber or steel-frame shells where thermal mass is scarce. Now let's compare the four manufacturer field studies in your appendix. First, the Madrid Office Retrofit Trial—Clara?"
+        },
+        {
+          "speaker": "Clara",
+          "text": "They claimed a nineteen percent HVAC reduction, yet forgot to subtract the fact that office occupancy plunged thirty percent during August holidays—so lower internal computer heat, not the wallboard, drove most of the saving."
+        },
+        {
+          "speaker": "Amir",
+          "text": "Next, the Munich Timber Kindergarten Study: their temperature logging was immaculate, except builders accidentally painted over the panels with thick elastomeric acrylic coating, choking surface convective heat transfer by nearly a third."
+        },
+        {
+          "speaker": "Dr. Novak",
+          "text": "A cautionary tale about contractor briefings. What about the Phoenix Desert Chamber Experiment?"
+        },
+        {
+          "speaker": "Amir",
+          "text": "Originally I admired its five-year durability figures, until I spotted that they tested inorganic salt-hydrate pouches inside a sealed lab cabinet—never exposing them to wall-nail punctures or drywall screws that cause corrosive leakage on real sites."
+        },
+        {
+          "speaker": "Clara",
+          "text": "Whereas the Auckland Modular Classroom Trial used realistic screw-mounted bio-wax boards, its melt threshold was calibrated at twenty-six degrees Celsius—far too high for mild maritime summers, so the wax barely triggered on eighty percent of school days."
+        },
+        {
+          "speaker": "Dr. Novak",
+          "text": "Excellent diagnosis across all four. For your own physical test-cell experiment next month, you originally planned to embed sixteen thermocouples inside the plaster core. Reduce that to six surface heat-flux sensors—drilling sixteen cavities compromises the vapour barrier and skews humidity readings."
+        },
+        {
+          "speaker": "Amir",
+          "text": "Six surface flux sensors will keep the barrier intact. Should we select a twenty-one-degree or twenty-three-degree melting point bio-wax for London's urban heat island?"
+        },
+        {
+          "speaker": "Clara",
+          "text": "Twenty-one degrees melts too early by 10 a.m. in June. Let's pick twenty-three degrees so latent absorption peaks right when western sun hits the glazing between 2 p.m. and 6 p.m."
+        },
+        {
+          "speaker": "Dr. Novak",
+          "text": "Agreed—twenty-three degrees is optimal for west-facing rooms. Remember to book the environmental climate chamber through technician Paul by 7 April—not 14 April, which is when Easter maintenance shuts the chiller loop."
+        }
+      ],
+      "questions": [
+        {
+          "number": 21,
+          "type": "MCQ",
+          "prompt": "Why did the phase-change drywall stop reducing indoor peak heat after two days of the July heatwave?",
+          "options": [
+            "A. Warm night-time temperatures prevented the melted wax from re-solidifying",
+            "B. Sunlight degraded the micro-encapsulated polymer shells",
+            "C. High humidity prevented gypsum plaster from absorbing latent heat"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Warm night-time temperatures prevented the melted wax from re-solidifying"
+          ],
+          "explanation": "Night lows stayed above 22°C, so the paraffin wax stayed liquid and failed to reset overnight."
+        },
+        {
+          "number": 22,
+          "type": "MCQ",
+          "prompt": "On what point do Clara and Dr. Novak fully agree regarding PCM wallboard deployment?",
+          "options": [
+            "A. It is economically wasted on heavy brick buildings that already have high thermal mass",
+            "B. It performs reliably without automated night-purge ventilation",
+            "C. Salt-hydrate panels outperform bio-based waxes in residential retrofits"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. It is economically wasted on heavy brick buildings that already have high thermal mass"
+          ],
+          "explanation": "Clara doubts retrofitting brick terraces with existing thermal inertia, and Dr. Novak agrees PCM only shines in low-mass timber or steel shells."
+        },
+        {
+          "number": 23,
+          "type": "MATCHING",
+          "prompt": "Match the Madrid Office Retrofit Trial to its primary evaluation flaw:",
+          "options": [
+            "A. Thick acrylic paint reduced convective heat exchange at the wall surface",
+            "B. Lower summer holiday occupancy confounded the reported cooling savings",
+            "C. Lab-sealed pouches ignored practical damage from wall nails and screws",
+            "D. Melting temperature was set too high to activate on most days"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Lower summer holiday occupancy confounded the reported cooling savings"
+          ],
+          "explanation": "Clara points out August holiday occupancy fell 30%, driving down internal heat independently of the panels."
+        },
+        {
+          "number": 24,
+          "type": "MATCHING",
+          "prompt": "Match the Munich Timber Kindergarten Study to its primary execution flaw:",
+          "options": [
+            "A. Thick acrylic paint reduced convective heat exchange at the wall surface",
+            "B. Lower summer holiday occupancy confounded the reported cooling savings",
+            "C. Lab-sealed pouches ignored practical damage from wall nails and screws",
+            "D. Melting temperature was set too high to activate on most days"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Thick acrylic paint reduced convective heat exchange at the wall surface"
+          ],
+          "explanation": "Builders coated the panels with thick elastomeric acrylic paint, cutting convective heat transfer by a third."
+        },
+        {
+          "number": 25,
+          "type": "MATCHING",
+          "prompt": "Match the Phoenix Desert Chamber Experiment to its primary realism flaw:",
+          "options": [
+            "A. Thick acrylic paint reduced convective heat exchange at the wall surface",
+            "B. Lower summer holiday occupancy confounded the reported cooling savings",
+            "C. Lab-sealed pouches ignored practical damage from wall nails and screws",
+            "D. Melting temperature was set too high to activate on most days"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Lab-sealed pouches ignored practical damage from wall nails and screws"
+          ],
+          "explanation": "Amir notes sealed cabinet testing ignored drywall screws and wall nails that cause salt-hydrate leakage."
+        },
+        {
+          "number": 26,
+          "type": "MATCHING",
+          "prompt": "Match the Auckland Modular Classroom Trial to its primary calibration flaw:",
+          "options": [
+            "A. Thick acrylic paint reduced convective heat exchange at the wall surface",
+            "B. Lower summer holiday occupancy confounded the reported cooling savings",
+            "C. Lab-sealed pouches ignored practical damage from wall nails and screws",
+            "D. Melting temperature was set too high to activate on most days"
+          ],
+          "accepted_answers": [
+            "D",
+            "D. Melting temperature was set too high to activate on most days"
+          ],
+          "explanation": "A 26°C melt point was too high for mild maritime summers, leaving the wax inactive on 80% of school days."
+        },
+        {
+          "number": 27,
+          "type": "MCQ",
+          "prompt": "Why does Dr. Novak reject embedding sixteen thermocouples inside the plaster core?",
+          "options": [
+            "A. Thermocouple wires overheat when exposed to bio-wax melting",
+            "B. Drilling numerous holes damages the vapour barrier and distorts humidity data",
+            "C. Sixteen channels exceed the climate chamber's data-logger capacity"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Drilling numerous holes damages the vapour barrier and distorts humidity data"
+          ],
+          "explanation": "Dr. Novak advises six surface flux sensors because sixteen drilled cavities compromise the vapour barrier."
+        },
+        {
+          "number": 28,
+          "type": "FILL_BLANK",
+          "prompt": "Number of surface heat-flux sensors Dr. Novak instructs the team to install: ______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "6",
+            "six"
+          ],
+          "explanation": "Dr. Novak instructs them to reduce from sixteen thermocouples to six surface heat-flux sensors."
+        },
+        {
+          "number": 29,
+          "type": "FILL_BLANK",
+          "prompt": "Selected bio-wax melting threshold for west-facing London test rooms: ______ degrees Celsius (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "23",
+            "twenty-three"
+          ],
+          "explanation": "Clara rejects 21°C as melting too early and Dr. Novak agrees 23°C is optimal for afternoon western sun."
+        },
+        {
+          "number": 30,
+          "type": "FILL_BLANK",
+          "prompt": "Deadline to reserve the environmental climate chamber before Easter chiller maintenance: ______ April (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "7",
+            "7th",
+            "seven"
+          ],
+          "explanation": "14 April is when maintenance shuts the chiller loop; the booking deadline is 7 April."
+        }
+      ]
+    },
+    {
+      "part": 4,
+      "title": "Part 4: Enhanced Marine Weathering & Ocean Alkalinity Carbon Drawdown (Q31–40)",
+      "context": "You will hear an ocean-biogeochemistry lecture evaluating coastal ocean alkalinity enhancement as a permanent carbon-dioxide removal strategy and its ecological verification hurdles.",
+      "script_turns": [
+        {
+          "speaker": "Prof. Miriam Halvorsen",
+          "text": "Good morning. Over geological timescales spanning hundreds of millennia, Earth regulates atmospheric carbon dioxide primarily through silicate rock weathering: rain dissolves volcanic minerals on land, washing alkaline bicarbonate ions into the sea where carbon stays locked away for tens of thousands of years. Ocean alkalinity enhancement—or OAE—seeks to accelerate that sluggish planetary thermostat from geological centuries into human decades."
+        },
+        {
+          "speaker": "Prof. Miriam Halvorsen",
+          "text": "Firstly, consider the dual biogeochemical dividend of raising surface seawater alkalinity. By dispersing finely ground alkaline minerals—such as volcanic olivine or electrochemically produced magnesium hydroxide—into energetic coastal surf zones, we shift seawater carbonate chemistry toward stable bicarbonate ions. This simultaneously lowers dissolved carbon dioxide pressure, prompting the ocean surface to draw fresh CO2 from the atmosphere, while locally buffering shellfish reefs against harmful ocean acidification."
+        },
+        {
+          "speaker": "Prof. Miriam Halvorsen",
+          "text": "However, grinding raw silicate rock down to ten-micrometre flour requires substantial quarry electricity, and worse, natural olivine deposits often harbour trace concentrations of nickel and chromium. If dispersed recklessly across sheltered bays with sluggish tidal flushing, dissolved trace metals could bioaccumulate inside filter-feeding bivalves and disrupt coastal food webs."
+        },
+        {
+          "speaker": "Prof. Miriam Halvorsen",
+          "text": "Turning now to an unexpected geochemical constraint called runaway precipitation: if operators dump concentrated alkaline slurry too quickly into warm tropical waters, local pH spikes past nine, triggering spontaneous precipitation of solid calcium carbonate crystals. Paradoxically, precipitating solid calcite actually releases dissolved carbon dioxide back into the water column, erasing the intended climate benefit."
+        },
+        {
+          "speaker": "Prof. Miriam Halvorsen",
+          "text": "Furthermore, verifying exactly how many tonnes of atmospheric CO2 have been permanently removed poses an immense measurement challenge—what climate economists call MRV, or Monitoring, Reporting, and Verification. Unlike a terrestrial forest where satellite LiDAR directly measures tree trunks, an alkalised seawater plume dilutes rapidly across shifting eddies, and full air-sea gas equilibration can lag behind mineral dispersal by anywhere from three months to over a year."
+        },
+        {
+          "speaker": "Prof. Miriam Halvorsen",
+          "text": "Consequently, pilot trials off Nova Scotia and Cornwall now pair inert fluorescent dye tracers with autonomous underwater gliders and coupled ocean-circulation models. Rather than broadcasting raw mineral powder onto beaches, newer facilities co-locate electrochemical acid-base splitters beside existing desalination outfalls, leveraging already-permitted brine diffusers to dilute alkalinity cleanly without heavy-metal impurities."
+        },
+        {
+          "speaker": "Prof. Miriam Halvorsen",
+          "text": "In conclusion, ocean alkalinity enhancement is neither a silver bullet nor an excuse to delay fossil-fuel phase-out. Yet compared with energy-hungry direct air capture plants, leveraging existing coastal desalination infrastructure could eventually sequester carbon at under one hundred and twenty dollars per tonne—provided rigorous international marine governance ensures ecological safety stays strictly ahead of commercial carbon-credit sales."
+        }
+      ],
+      "questions": [
+        {
+          "number": 31,
+          "type": "FILL_BLANK",
+          "prompt": "Stable dissolved carbon form that locks atmospheric CO2 into seawater for millennia: ______ ions (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "bicarbonate"
+          ],
+          "explanation": "Prof. Halvorsen explains weathering washes alkaline bicarbonate ions into the sea, locking carbon for tens of thousands of years."
+        },
+        {
+          "number": 32,
+          "type": "FILL_BLANK",
+          "prompt": "Ecological co-benefit OAE provides to coastal shellfish reefs alongside carbon drawdown: buffering against ocean ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "acidification"
+          ],
+          "explanation": "Raising alkalinity locally buffers shellfish reefs against harmful ocean acidification."
+        },
+        {
+          "number": 33,
+          "type": "FILL_BLANK",
+          "prompt": "Trace heavy metal mentioned alongside chromium as a bioaccumulation hazard inside raw olivine rock: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "nickel"
+          ],
+          "explanation": "Natural olivine deposits often harbour trace concentrations of nickel and chromium that can bioaccumulate in bivalves."
+        },
+        {
+          "number": 34,
+          "type": "MCQ",
+          "prompt": "Why does 'runaway precipitation' undermine ocean alkalinity enhancement?",
+          "options": [
+            "A. Solid calcite crystals smother benthic seagrass meadows",
+            "B. Forming solid calcium carbonate paradoxically releases CO2 back into the water",
+            "C. High seawater pH destroys fluorescent verification dyes"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Forming solid calcium carbonate paradoxically releases CO2 back into the water"
+          ],
+          "explanation": "When local pH spikes past nine, spontaneous calcite precipitation paradoxically releases dissolved CO2 back into the water column."
+        },
+        {
+          "number": 35,
+          "type": "FILL_BLANK",
+          "prompt": "Local seawater pH threshold above which rapid slurry dumping triggers solid calcite formation: above ______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "9",
+            "nine"
+          ],
+          "explanation": "Dumping slurry too quickly spikes local pH past nine, triggering runaway precipitation."
+        },
+        {
+          "number": 36,
+          "type": "FILL_BLANK",
+          "prompt": "Minimum lag period before air-sea CO2 equilibration finishes following coastal mineral dispersal: ______ months (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "3",
+            "three"
+          ],
+          "explanation": "Full air-sea gas equilibration can lag behind dispersal by three months to over a year."
+        },
+        {
+          "number": 37,
+          "type": "FILL_BLANK",
+          "prompt": "Unmanned oceanographic vehicles paired with fluorescent dyes in Nova Scotia and Cornwall trials: autonomous underwater ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "gliders"
+          ],
+          "explanation": "Pilot trials pair inert fluorescent dye tracers with autonomous underwater gliders and circulation models."
+        },
+        {
+          "number": 38,
+          "type": "FILL_BLANK",
+          "prompt": "Existing coastal industrial facilities being co-located with electrochemical splitters for clean dilution: ______ outfalls (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "desalination"
+          ],
+          "explanation": "Newer facilities co-locate electrochemical splitters beside existing desalination outfalls."
+        },
+        {
+          "number": 39,
+          "type": "FILL_BLANK",
+          "prompt": "Projected long-term cost ceiling per tonne of CO2 sequestered via desalination-linked OAE: under ______ dollars (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "120",
+            "one hundred and twenty",
+            "one hundred twenty"
+          ],
+          "explanation": "Leveraging desalination infrastructure could eventually sequester carbon at under one hundred and twenty dollars per tonne."
+        },
+        {
+          "number": 40,
+          "type": "MCQ",
+          "prompt": "What overarching precondition does the lecturer attach to scaling commercial ocean alkalinity credits?",
+          "options": [
+            "A. Replacing all quarry olivine mining with deep-ocean basalt drilling",
+            "B. Enforcing international marine governance so ecological safety outpaces credit sales",
+            "C. Restricting alkalinity enhancement strictly to cold sub-polar latitudes"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Enforcing international marine governance so ecological safety outpaces credit sales"
+          ],
+          "explanation": "Prof. Halvorsen concludes scaling is viable provided rigorous international marine governance keeps ecological safety ahead of credit sales."
+        }
+      ]
+    }
+  ]
+}

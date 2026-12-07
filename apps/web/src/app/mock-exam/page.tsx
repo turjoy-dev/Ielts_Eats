@@ -86,10 +86,14 @@ export default function FullMockExamPage() {
       setDash(d);
       setCatalog(cat);
       setBankItems(qb);
-      if (!newL && qb.listening?.[0]) setNewL(String(qb.listening[0].id));
-      if (!newR && qb.reading?.[0]) setNewR(String(qb.reading[0].id));
-      if (!newW && qb.writing?.[0]) setNewW(String(qb.writing[0].id));
-      if (!newS && qb.speaking?.[0]) setNewS(String(qb.speaking[0].id));
+      const fullOnlyL = (qb.listening || []).filter((i) => i.pool_type !== "practice_bank");
+      const fullOnlyR = (qb.reading || []).filter((i) => i.pool_type !== "practice_bank");
+      const fullOnlyW = (qb.writing || []).filter((i) => i.pool_type !== "practice_bank");
+      const fullOnlyS = (qb.speaking || []).filter((i) => i.pool_type !== "practice_bank");
+      if (!newL && fullOnlyL[0]) setNewL(String(fullOnlyL[0].id));
+      if (!newR && fullOnlyR[0]) setNewR(String(fullOnlyR[0].id));
+      if (!newW && fullOnlyW[0]) setNewW(String(fullOnlyW[0].id));
+      if (!newS && fullOnlyS[0]) setNewS(String(fullOnlyS[0].id));
     } catch (err) {
       setError(err instanceof Error ? err.message : "Failed to load 50-bundle Mock Exam Hub");
     }
@@ -397,6 +401,39 @@ export default function FullMockExamPage() {
             style={{ width: `${Math.max(completionPct, readyCount > 0 ? 4 : 0)}%` }}
           />
         </div>
+        {catalog?.practice_counts && (
+          <div className="pt-2 border-t border-slate-100 flex flex-col sm:flex-row sm:items-center justify-between gap-2 text-xs">
+            <span className="font-semibold text-slate-700">
+              Separate Hard Practice Bank (Pool B • 0 Overlap with Full Mocks):
+            </span>
+            <div className="flex flex-wrap gap-2 font-semibold tabular-nums">
+              <Link
+                href="/listening"
+                className="px-2.5 py-1 rounded-full bg-rose-50 text-rose-700 border border-rose-200 hover:bg-rose-100"
+              >
+                L Hard Practice {catalog.practice_counts.listening}/50
+              </Link>
+              <Link
+                href="/reading"
+                className="px-2.5 py-1 rounded-full bg-rose-50 text-rose-700 border border-rose-200 hover:bg-rose-100"
+              >
+                R Hard Practice {catalog.practice_counts.reading}/50
+              </Link>
+              <Link
+                href="/writing?mode=practice"
+                className="px-2.5 py-1 rounded-full bg-rose-50 text-rose-700 border border-rose-200 hover:bg-rose-100"
+              >
+                W Hard Practice {catalog.practice_counts.writing}/50
+              </Link>
+              <Link
+                href="/speaking?mode=practice"
+                className="px-2.5 py-1 rounded-full bg-rose-50 text-rose-700 border border-rose-200 hover:bg-rose-100"
+              >
+                S Hard Practice {catalog.practice_counts.speaking}/50
+              </Link>
+            </div>
+          </div>
+        )}
       </section>
 
       {error && (
@@ -430,7 +467,7 @@ export default function FullMockExamPage() {
               onChange={(e) => setNewL(e.target.value)}
               className="rounded-lg border border-indigo-200 bg-white px-2.5 py-2 text-xs text-slate-800"
             >
-              {(bankItems.listening || []).map((i) => (
+              {(bankItems.listening || []).filter((i) => i.pool_type !== "practice_bank").map((i) => (
                 <option key={i.id} value={i.id}>
                   Listening: {i.title}
                 </option>
@@ -441,7 +478,7 @@ export default function FullMockExamPage() {
               onChange={(e) => setNewR(e.target.value)}
               className="rounded-lg border border-indigo-200 bg-white px-2.5 py-2 text-xs text-slate-800"
             >
-              {(bankItems.reading || []).map((i) => (
+              {(bankItems.reading || []).filter((i) => i.pool_type !== "practice_bank").map((i) => (
                 <option key={i.id} value={i.id}>
                   Reading: {i.title}
                 </option>
@@ -452,7 +489,7 @@ export default function FullMockExamPage() {
               onChange={(e) => setNewW(e.target.value)}
               className="rounded-lg border border-indigo-200 bg-white px-2.5 py-2 text-xs text-slate-800"
             >
-              {(bankItems.writing || []).map((i) => (
+              {(bankItems.writing || []).filter((i) => i.pool_type !== "practice_bank").map((i) => (
                 <option key={i.id} value={i.id}>
                   Writing: {i.title}
                 </option>
@@ -463,7 +500,7 @@ export default function FullMockExamPage() {
               onChange={(e) => setNewS(e.target.value)}
               className="rounded-lg border border-indigo-200 bg-white px-2.5 py-2 text-xs text-slate-800"
             >
-              {(bankItems.speaking || []).map((i) => (
+              {(bankItems.speaking || []).filter((i) => i.pool_type !== "practice_bank").map((i) => (
                 <option key={i.id} value={i.id}>
                   Speaking: {i.title}
                 </option>

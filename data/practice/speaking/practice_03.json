@@ -1,0 +1,38 @@
+{
+  "mock_number": 3,
+  "slug": "speaking-hard-practice-03-algorithmic-fairness",
+  "title": "Algorithmic Fairness & Automated Justice",
+  "category": "Law & Ethics",
+  "difficulty": "Band 8.5-9.0",
+  "pool_type": "practice_bank",
+  "difficulty_tier": "hard_band9",
+  "part1_questions_json": [
+    "How do you usually react when an automated customer service system cannot understand your request?",
+    "Do you prefer strict, uniform rules at school or work, or flexible guidelines that allow exceptions?",
+    "Have you ever received an automated recommendation from an app that felt completely off the mark?",
+    "In everyday life, do you think people respect written regulations more when a human enforces them?",
+    "Would you feel comfortable letting software screen routine paperwork for a bank loan or visa?"
+  ],
+  "part2_cue_card_json": {
+    "prompt": "Describe a situation in which a rigid rule or automated decision failed to account for human nuance.",
+    "bullets": [
+      "what the rule or automated process was designed to do",
+      "what unusual circumstances made the standard outcome unfair",
+      "how you or the people involved attempted to appeal or resolve it",
+      "and explain what this episode taught you about discretion versus standardization"
+    ],
+    "prep_seconds": 60,
+    "speak_seconds": 120,
+    "rounding_off_questions": [
+      "Did the organization eventually revise its procedure after that incident?",
+      "Do you think a human reviewer would have reached a fairer conclusion immediately?"
+    ]
+  },
+  "part3_questions_json": [
+    "When predictive algorithms inherit historical biases from past datasets, who should bear legal liability for discriminatory outcomes?",
+    "Why do governments and corporations often prefer automated scoring systems even when their internal logic cannot be audited clearly?",
+    "Is a flawed human judge who can articulate moral reasoning preferable to a statistically consistent algorithm that lacks empathy?",
+    "How can citizens meaningfully exercise a right to appeal when automated assessments affect hiring, credit, or parole?",
+    "Where should societies draw an absolute boundary prohibiting automated decision-making regardless of efficiency gains?"
+  ]
+}

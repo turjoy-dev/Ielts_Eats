@@ -1,0 +1,497 @@
+{
+  "mock_number": 1,
+  "exam_standard": "2026 CD-IELTS",
+  "pool_type": "practice_bank",
+  "difficulty_tier": "hard_band9",
+  "slug": "academic-hard-practice-01",
+  "title": "Hard Practice 01 — Cistercian Ironworks, Tardigrade Anhydrobiosis & Algorithmic Collusion",
+  "exam_track": "Academic",
+  "duration_minutes": 60,
+  "passages_json": [
+    {
+      "id": "p1",
+      "title": "Passage 1: Hydraulic Trip-Hammers and Blast Furnaces in Medieval Cistercian Monasteries (Q1–13)",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Conventional economic histories long situated the decisive mechanisation of European iron smelting in the sixteenth century, associating cast-iron blast furnaces predominantly with secular royal armouries and merchant syndicates. Over the past three decades, however, systematic excavations across northern England, Champagne, and Burgundy have substantially revised that chronology. Archaeometallurgists examining slag heaps beside twelfth- and thirteenth-century Cistercian abbeys—most notably Rievaulx in Yorkshire and Fontenay in France—uncovered glassy, low-iron silicate residues that could only have formed inside furnaces reaching temperatures above 1,350 degrees Celsius. Rather than relying solely on manually pumped leather bellows, monastic engineers harnessed diverted river channels through overshot waterwheels, automating both air-blast compression and heavy forging hammers centuries before the classical Industrial Revolution. Crucially, geochemical trace-element analysis of these vitrified slags indicates sustained campaigns lasting several days rather than brief experimental firings, demonstrating that continuous high-temperature smelting was already woven into regular monastic estate accounting."
+        },
+        {
+          "label": "B",
+          "text": "Explaining why a contemplative religious order pioneered high-capital heavy metallurgy requires examining the institutional structure of the Cistercian reform itself. Founded in 1098 as a reaction against the ornate wealth of Benedictine houses, Cistercian chapters mandated strict agricultural self-sufficiency in remote, uncultivated valleys—precisely the wooded river basins abundant in bog-iron ore, limestone flux, and coppiced timber for charcoal. Crucially, the order established a dual-tier labour system combining choir monks devoted to liturgy with lay brothers, known as conversi, recruited primarily from skilled peasant and artisan strata. Because these lay brothers could manage outlying industrial granges without breaching cloister vows, abbeys accumulated operational continuity and capital reserves far surpassing those of fragmented feudal manors. Furthermore, unlike noble estates periodically fractured by disputed inheritance or dynastic warfare, monastic corporations held water rights and mineral charters in perpetuity, allowing multi-decade payback periods on masonry leats, sluice gates, and stone furnace stacks."
+        },
+        {
+          "label": "C",
+          "text": "Technical innovation did not unfold uniformly across every monastery, nor did Cistercian smelters immediately abandon traditional bloomery hearths. In a conventional bloomery, iron ore is reduced in the solid state into a spongy metallic bloom mixed with trapped slag, demanding exhausting manual hammering to expel impurities. At Fontenay, water-driven camshafts converted rotary axle motion into rhythmic vertical strokes, lifting iron-shod oak trip-hammers weighing over 200 kilograms up to forty times per minute. Yet metallographic cross-sections from Kirkstall Abbey indicate that monastic smiths operated water-powered bloomeries alongside experimental liquid-iron shafts for decades, selecting whichever alloy suited agricultural ploughshares, structural roof cramps, or cast grave slabs. Producing brittle high-carbon pig iron was useless on its own unless accompanied by a secondary fining hearth capable of burning off excess carbon; consequently, pragmatic cellarer accounts show abbeys hedging technological risk by keeping proven direct-reduction hearths active alongside taller indirect shafts."
+        },
+        {
+          "label": "D",
+          "text": "What proved genuinely transformative was the Cistercians' pan-European knowledge network. Unlike secretive urban craft guilds, which fiercely guarded metallurgical recipes to protect municipal monopolies, every Cistercian abbot was constitutionally obliged to attend the annual General Chapter at Cîteaux in Burgundy. Historians such as Jean Gimpel and, more cautiously, Adam Lucas have argued that these annual assemblies—paired with formal inspection visits between mother and daughter abbeys—acted as an institutional clearinghouse for hydraulic blueprints. When Swedish ironmasters at Lapphyttan perfected slag-tapping shafts in the late twelfth century, remarkably parallel furnace geometries surfaced within two generations across northern English and Polish granges, although Lucas warns against attributing every regional similarity solely to Cîteaux directives rather than itinerant secular smiths. Archival charters from Silesia and Yorkshire alike record monasteries hiring lay master founders on seasonal retainers, suggesting that institutional mobility and secular market exchange reinforced each other rather than operating in isolation."
+        },
+        {
+          "label": "E",
+          "text": "Nevertheless, sustaining high-temperature smelting imposed severe ecological and fiscal strains that historians once overlooked. Producing a single tonne of malleable bar iron demanded roughly twelve tonnes of dry charcoal, compelling abbeys to enforce rigorous rotational coppicing schedules across thousands of hectares of woodland. Where abbeys over-harvested beech and oak stands to satisfy surging military or architectural commissions, local fuel prices escalated sharply, prompting royal foresters to levy heavy fines for unauthorised felling. Simultaneously, the mid-fourteenth-century demographic collapse triggered by the Black Death decimated the recruitment pool of lay conversi, depriving monastic granges of the disciplined, unpaid technical workforce upon which their integrated river-channel workshops depended. Forced either to contract costly wage-earning smelters or to subcontract entire valley forges to regional gentry, many houses saw profit margins compress sharply just as urban merchant ironmongers gained deeper access to commercial credit."
+        },
+        {
+          "label": "F",
+          "text": "By the time King Henry VIII dissolved the English monasteries between 1536 and 1541, several prominent Cistercian forges—including Laskill, an outlying grange of Rievaulx—had already been leased to secular ironmasters. Yet archaeological reassessment of Laskill's stone hearth, dated by radiocarbon analysis of embedded charcoal to the 1490s, revealed a fully developed blast furnace capable of casting molten pig iron directly into sand moulds before fining it into wrought bars. Far from representing an abrupt secular rupture, early modern British ironmaking inherited both the physical watercourse leases and the empirical furnace chemistry refined within monastic valleys—a legacy whose quiet scale challenges tidy boundaries between medieval agrarian piety and industrial capitalism. Indeed, when Tudor entrepreneurs subsequently expanded cannon foundries across the Weald and Yorkshire, they stepped into hydrological corridors, charcoal coppices, and slag-fluxing protocols that Cistercian communities had painstakingly calibrated across three centuries of trial and error."
+        }
+      ],
+      "questions": [
+        {
+          "number": 1,
+          "type": "TFNG",
+          "prompt": "Recent archaeological work has pushed back the accepted timeline for European mechanised iron smelting prior to the 1500s.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["TRUE"],
+          "explanation": "Paragraph A notes that conventional histories placed mechanisation in the sixteenth century, whereas excavations at twelfth- and thirteenth-century abbeys revised that chronology."
+        },
+        {
+          "number": 2,
+          "type": "TFNG",
+          "prompt": "Monastic choir monks routinely operated remote ironworking granges themselves to avoid hiring outside craftsmen.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["FALSE"],
+          "explanation": "Paragraph B clarifies that choir monks focused on liturgy while lay brothers (conversi) managed the outlying industrial granges."
+        },
+        {
+          "number": 3,
+          "type": "TFNG",
+          "prompt": "Water-driven shafts completely replaced older bloomery hearths at Kirkstall Abbey within a few years of their introduction.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["FALSE"],
+          "explanation": "Paragraph C states Kirkstall Abbey smiths ran water-powered bloomeries alongside experimental liquid-iron shafts for decades."
+        },
+        {
+          "number": 4,
+          "type": "TFNG",
+          "prompt": "Swedish metallurgists from Lapphyttan formally petitioned the General Chapter at Cîteaux for exclusive royal mining patents.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["NOT GIVEN"],
+          "explanation": "Paragraph D mentions Lapphyttan furnace geometries appearing across Europe, but never states Swedish ironmasters petitioned Cîteaux for patents."
+        },
+        {
+          "number": 5,
+          "type": "TFNG",
+          "prompt": "Adam Lucas expresses some scepticism toward claiming that all cross-regional furnace similarities stemmed purely from Cistercian assemblies.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["TRUE"],
+          "explanation": "Paragraph D notes Lucas warns against attributing every regional similarity solely to Cîteaux directives rather than itinerant secular smiths."
+        },
+        {
+          "number": 6,
+          "type": "FILL_BLANK",
+          "prompt": "Minimum furnace temperature inferred from glassy silicate slag excavated at Yorkshire and French abbeys: above ______ degrees Celsius (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": ["1,350", "1350"],
+          "explanation": "Paragraph A states the glassy, low-iron silicate residues could only form above 1,350 degrees Celsius."
+        },
+        {
+          "number": 7,
+          "type": "FILL_BLANK",
+          "prompt": "Latin designation for the artisan-recruited lay brothers overseeing monastic industrial estates: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["conversi"],
+          "explanation": "Paragraph B identifies lay brothers recruited from peasant and artisan strata as conversi."
+        },
+        {
+          "number": 8,
+          "type": "FILL_BLANK",
+          "prompt": "Mechanical component at Fontenay that translated rotating waterwheel axles into vertical hammering blows: water-driven ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["camshafts"],
+          "explanation": "Paragraph C explains that water-driven camshafts converted rotary axle motion into rhythmic vertical strokes."
+        },
+        {
+          "number": 9,
+          "type": "FILL_BLANK",
+          "prompt": "Quantity of dry charcoal required to smelt a single tonne of malleable bar iron: roughly ______ tonnes (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": ["12", "twelve"],
+          "explanation": "Paragraph E reports producing a single tonne of malleable bar iron demanded roughly twelve tonnes of dry charcoal."
+        },
+        {
+          "number": 10,
+          "type": "FILL_BLANK",
+          "prompt": "Scientific dating technique used on embedded charcoal to place Laskill's blast furnace in the 1490s: ______ analysis (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["radiocarbon"],
+          "explanation": "Paragraph F notes Laskill's hearth was dated by radiocarbon analysis of embedded charcoal to the 1490s."
+        },
+        {
+          "number": 11,
+          "type": "MCQ",
+          "prompt": "Why did Cistercian settlement ideals inadvertently favour large-scale iron production?",
+          "options": [
+            "A. Remote wooded river valleys supplied ore, water power, and charcoal timber simultaneously",
+            "B. Benedictine monasteries donated surplus hydraulic workshops to the reform movement",
+            "C. Royal tax charters exempted isolated valleys from woodland coppicing regulations",
+            "D. Urban guilds invited monks to relocate smoky furnaces outside fortified towns"
+          ],
+          "accepted_answers": ["A", "A. Remote wooded river valleys supplied ore, water power, and charcoal timber simultaneously"],
+          "explanation": "Paragraph B explains their mandate for remote uncultivated valleys placed them in wooded river basins rich in bog-iron ore, limestone flux, and timber."
+        },
+        {
+          "number": 12,
+          "type": "MCQ",
+          "prompt": "What structural contrast does the writer draw between Cistercian abbeys and urban craft guilds?",
+          "options": [
+            "A. Guilds depended on waterwheels whereas monasteries preferred hand-worked bloomeries",
+            "B. Guilds guarded technical secrets while Cistercian annual meetings facilitated diffusion",
+            "C. Guilds employed unpaid lay workers while abbeys paid cash wages to itinerant smiths",
+            "D. Guilds smelted cast grave slabs whereas monasteries restricted output to ploughshares"
+          ],
+          "accepted_answers": ["B", "B. Guilds guarded technical secrets while Cistercian annual meetings facilitated diffusion"],
+          "explanation": "Paragraph D contrasts secretive municipal craft guilds with the annual General Chapter at Cîteaux that shared hydraulic blueprints."
+        },
+        {
+          "number": 13,
+          "type": "MCQ",
+          "prompt": "What broader historical argument does the writer advance in Paragraph F?",
+          "options": [
+            "A. Henry VIII's dissolution permanently halted cast-iron innovation across Yorkshire",
+            "B. Secular ironmasters demolished monastic watercourses to erect larger coal furnaces",
+            "C. Early modern British ironworking evolved continuously from monastic foundations",
+            "D. Laskill's furnace remained purely experimental until late sixteenth-century leases"
+          ],
+          "accepted_answers": ["C", "C. Early modern British ironworking evolved continuously from monastic foundations"],
+          "explanation": "Paragraph F argues early modern British ironmaking inherited monastic watercourse leases and furnace chemistry rather than marking an abrupt secular rupture."
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "title": "Passage 2: Intrinsically Disordered Proteins and Desiccation Tolerance in Tardigrades (Q14–26)",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Among multicellular animals, microscopic eight-legged tardigrades—commonly dubbed water bears—occupy an almost mythic tier of physiological resilience. When moss cushions or lichen mats dry out, many terrestrial tardigrade species contract into barrel-shaped dormant states known as tuns, expelling over ninety-seven percent of their intracellular water. In this desiccated condition, termed anhydrobiosis, metabolism drops below detectable thresholds, allowing individuals to endure vacuum exposure, liquid-nitrogen freezing, and lethal ionising radiation before reanimating within minutes of rehydration. For nearly four decades, biochemists assumed tardigrades survived complete dehydration using the same molecular strategy documented in brine-shrimp cysts and resurrection plants: flooding their cells with massive reserves of the non-reducing disaccharide sugar trehalose. According to this water-replacement paradigm, hydroxyl groups on sugar rings supposedly substituted directly for evaporating hydrogen bonds, propping up vulnerable phospholipid bilayers and preventing structural collapse during prolonged aridity."
+        },
+        {
+          "label": "B",
+          "text": "That consensus began unravelling in the late 2000s when refined gas-chromatography assays measured vanishingly small trehalose concentrations—often below zero point one percent of dry body mass—across several highly desiccation-tolerant eutardigrades such as Hypsibius exemplaris and Ramazzottius varieornatus. Moreover, whole-genome sequencing revealed that many species lacked canonical trehalose-biosynthesis enzymes altogether, or expressed them only transiently under mild osmotic stress. Clearly, a distinct biochemical safeguard was preventing fragile lipid membranes from fusing and folded structural enzymes from denaturing irreversibly into toxic clumps as cellular water vanished. Interestingly, marine tardigrades inhabiting permanently submerged intertidal sands generally exhibit poor desiccation tolerance compared with limno-terrestrial moss dwellers, providing evolutionary geneticists with a natural comparative control for isolating the exact gene families gained during colonisation of ephemeral land microhabitats."
+        },
+        {
+          "label": "C",
+          "text": "The missing molecular actors emerged through comparative transcriptomics carried out by Thomas Boothby and colleagues at the University of North Carolina. Whenever tardigrades underwent slow, progressive drying, researchers detected a dramatic surge in genes encoding tardigrade-specific intrinsically disordered proteins—shortened to TDPs. Unlike classical globular enzymes, which fold into rigid three-dimensional architectures dictated by their amino-acid sequence, intrinsically disordered proteins lack a fixed tertiary conformation in dilute aqueous solution, undulating continuously like flexible molecular ribbons. Crucially, silencing TDP expression via RNA interference left tardigrades healthy under hydrated conditions yet slashed their survival after desiccation by more than eighty percent. Even more tellingly, engineering bacteria and baker's yeast to express these same tardigrade sequences conferred an almost hundred-fold jump in dry-storage viability, proving that protective activity resides intrinsically within the disordered polypeptide chemistry itself rather than requiring specialised tardigrade organ anatomy."
+        },
+        {
+          "label": "D",
+          "text": "Biophysical spectroscopy subsequently clarified how these shapeless polypeptides protect cellular machinery during dehydration. As water evaporates and cytoplasmic crowding intensifies, cytoplasmic abundant heat-soluble (CAHS) proteins undergo a reversible liquid-to-gel phase transition, self-assembling into porous fibrous matrices that trap delicate enzymes inside amorphous glass-like solids—a phenomenon termed vitrification. Because molecules suspended inside a non-crystalline glass cannot diffuse or collide, chemical degradation and protein unfolding slow to a virtual standstill. Yet critics caution that vitrification alone cannot explain every aspect of tardigrade hardiness: sudden flash-drying kills even TDP-rich species unless they first experience several hours of gradual humidity decline to synthesise and distribute these protective filaments. Upon rehydration, the entire fibrous scaffold dissolves swiftly back into mobile solution without leaving insoluble amyloid-like plaques, demonstrating tightly evolved thermodynamic reversibility that synthetic cryoprotectant polymers still struggle to imitate."
+        },
+        {
+          "label": "E",
+          "text": "Parallel investigations uncovered a complementary nuclear defence mechanism that operates independently of cytoplasmic glass formation. Japanese molecular biologist Takekazu Kunieda identified a unique damage-suppressor protein, Dsup, that coats tardigrade chromatin like an electrostatic shield, slashing X-ray-induced DNA double-strand breaks by roughly forty percent even when expressed heterologously inside cultured human kidney cells. Whether Dsup originally evolved specifically to resist cosmic radiation—an implausible selection pressure on mossy Earth habitats—or merely arose as an incidental by-product of preventing hydroxyl-radical DNA cleavage during repeated cycles of drying and rewetting remains vigorously contested among evolutionary biologists. Supporting the oxidative-stress hypothesis, biochemical assays show that desiccation itself unleashes bursts of reactive oxygen species inside collapsing mitochondria, generating chemical strand lesions nearly indistinguishable from those produced by high-energy gamma rays."
+        },
+        {
+          "label": "F",
+          "text": "Beyond fundamental biophysics, engineered tardigrade proteins have ignited intense translational interest across pharmaceutical cold-chain logistics. Billions of vaccine doses and monoclonal antibody therapeutics spoil annually whenever refrigerated transport fails across tropical supply lines. Preliminary bench trials at the University of Wyoming demonstrated that blending recombinant CAHS polypeptides with blood-clotting Factor VIII allowed the fragile enzyme to retain full biological potency after six weeks of dry storage at forty-five degrees Celsius without lyophilisation sugars. Nevertheless, immunologists warn that injecting foreign non-human polypeptides directly into patients risks triggering neutralising antibody cascades, meaning pharmaceutical developers must either formulate removable solid-phase matrices or engineer fully humanised disordered mimetics before clinical deployment becomes viable. Scaling recombinant fermentation cheaply enough to rival conventional freeze-drying excipients also remains an unresolved manufacturing hurdle that will dictate whether tardigrade-inspired stabilisers reach rural clinics globally."
+        }
+      ],
+      "questions": [
+        {
+          "number": 14,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the best heading for Paragraph B (Tardigrade Anhydrobiosis):",
+          "options": [
+            "i. Evidence overturning the long-held sugar-protection hypothesis",
+            "ii. How flexible polypeptides trap enzymes inside amorphous glass",
+            "iii. A chromatin-binding shield and debate over its evolutionary origin",
+            "iv. Practical cold-chain promise tempered by immune-reaction barriers",
+            "v. Discovery of shape-shifting proteins activated during gradual drying"
+          ],
+          "accepted_answers": ["i", "i. Evidence overturning the long-held sugar-protection hypothesis"],
+          "explanation": "Paragraph B details chromatography and genome findings showing negligible trehalose and missing synthesis enzymes, overturning the sugar consensus."
+        },
+        {
+          "number": 15,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the best heading for Paragraph C (Tardigrade Anhydrobiosis):",
+          "options": [
+            "i. Evidence overturning the long-held sugar-protection hypothesis",
+            "ii. How flexible polypeptides trap enzymes inside amorphous glass",
+            "iii. A chromatin-binding shield and debate over its evolutionary origin",
+            "iv. Practical cold-chain promise tempered by immune-reaction barriers",
+            "v. Discovery of shape-shifting proteins activated during gradual drying"
+          ],
+          "accepted_answers": ["v", "v. Discovery of shape-shifting proteins activated during gradual drying"],
+          "explanation": "Paragraph C introduces Boothby's discovery of tardigrade-specific intrinsically disordered proteins upregulated during slow drying."
+        },
+        {
+          "number": 16,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the best heading for Paragraph D (Tardigrade Anhydrobiosis):",
+          "options": [
+            "i. Evidence overturning the long-held sugar-protection hypothesis",
+            "ii. How flexible polypeptides trap enzymes inside amorphous glass",
+            "iii. A chromatin-binding shield and debate over its evolutionary origin",
+            "iv. Practical cold-chain promise tempered by immune-reaction barriers",
+            "v. Discovery of shape-shifting proteins activated during gradual drying"
+          ],
+          "accepted_answers": ["ii", "ii. How flexible polypeptides trap enzymes inside amorphous glass"],
+          "explanation": "Paragraph D explains CAHS gel-to-glass vitrification immobilising cellular enzymes and notes the requirement for gradual humidity decline."
+        },
+        {
+          "number": 17,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the best heading for Paragraph F (Tardigrade Anhydrobiosis):",
+          "options": [
+            "i. Evidence overturning the long-held sugar-protection hypothesis",
+            "ii. How flexible polypeptides trap enzymes inside amorphous glass",
+            "iii. A chromatin-binding shield and debate over its evolutionary origin",
+            "iv. Practical cold-chain promise tempered by immune-reaction barriers",
+            "v. Discovery of shape-shifting proteins activated during gradual drying"
+          ],
+          "accepted_answers": ["iv", "iv. Practical cold-chain promise tempered by immune-reaction barriers"],
+          "explanation": "Paragraph F balances Factor VIII dry-storage breakthroughs against immunologists' warnings about foreign-protein immune responses."
+        },
+        {
+          "number": 18,
+          "type": "TFNG",
+          "prompt": "Switching off TDP production via RNA interference immediately killed hydrated tardigrades in laboratory tests.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["FALSE"],
+          "explanation": "Paragraph C explicitly states silencing TDP expression left tardigrades healthy under hydrated conditions while slashing post-desiccation survival."
+        },
+        {
+          "number": 19,
+          "type": "TFNG",
+          "prompt": "Even species packed with protective disordered proteins perish if dehydrated instantaneously without an acclimation period.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["TRUE"],
+          "explanation": "Paragraph D reports sudden flash-drying kills even TDP-rich species unless they first experience hours of gradual humidity decline."
+        },
+        {
+          "number": 20,
+          "type": "TFNG",
+          "prompt": "Human clinical safety trials of recombinant CAHS-stabilised Factor VIII are scheduled to finish in Wyoming next year.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["NOT GIVEN"],
+          "explanation": "Paragraph F only cites preliminary bench trials in Wyoming and warns clinical deployment is not yet viable; no trial schedule is mentioned."
+        },
+        {
+          "number": 21,
+          "type": "FILL_BLANK",
+          "prompt": "Barrel-like contracted dormant configuration adopted by terrestrial tardigrades during severe drought: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["tuns"],
+          "explanation": "Paragraph A notes terrestrial tardigrades contract into barrel-shaped dormant states known as tuns."
+        },
+        {
+          "number": 22,
+          "type": "FILL_BLANK",
+          "prompt": "Non-reducing sugar formerly presumed to underpin desiccation survival across all tardigrade lineages: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["trehalose"],
+          "explanation": "Paragraph A states biochemists long assumed tardigrades flooded their cells with the disaccharide sugar trehalose."
+        },
+        {
+          "number": 23,
+          "type": "FILL_BLANK",
+          "prompt": "Physical transformation in which CAHS fibrous gels immobilise delicate proteins inside non-crystalline solids: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["vitrification"],
+          "explanation": "Paragraph D names the trapping of enzymes inside amorphous glass-like solids vitrification."
+        },
+        {
+          "number": 24,
+          "type": "FILL_BLANK",
+          "prompt": "Percentage reduction in X-ray-caused DNA double-strand breaks observed when Dsup was expressed in human kidney cells: roughly ______ percent (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": ["40", "forty"],
+          "explanation": "Paragraph E reports Dsup slashed X-ray-induced DNA double-strand breaks by roughly forty percent in cultured human kidney cells."
+        },
+        {
+          "number": 25,
+          "type": "MCQ",
+          "prompt": "Why do many evolutionary biologists doubt that Dsup evolved specifically to counter cosmic radiation?",
+          "options": [
+            "A. Dsup fails to function inside non-tardigrade eukaryotic nuclei",
+            "B. Terrestrial moss habitats do not exert intense cosmic-radiation selection pressure",
+            "C. Chromatin shielding prevents essential DNA replication during wet seasons",
+            "D. Hydroxyl radicals only form during vacuum exposure in outer space"
+          ],
+          "accepted_answers": ["B", "B. Terrestrial moss habitats do not exert intense cosmic-radiation selection pressure"],
+          "explanation": "Paragraph E describes cosmic radiation as an implausible selection pressure on mossy Earth habitats compared with oxidative drying-rewetting damage."
+        },
+        {
+          "number": 26,
+          "type": "MCQ",
+          "prompt": "What prerequisite must drug developers satisfy before injecting tardigrade-inspired stabilisers into patients?",
+          "options": [
+            "A. Co-formulate CAHS filaments with conventional lyophilisation sugars",
+            "B. Lower dry-storage temperatures well below forty-five degrees Celsius",
+            "C. Eliminate foreign-protein immunogenicity via removal or humanised mimetics",
+            "D. Combine Dsup chromatin shields with Factor VIII clotting enzymes"
+          ],
+          "accepted_answers": ["C", "C. Eliminate foreign-protein immunogenicity via removal or humanised mimetics"],
+          "explanation": "Paragraph F explains developers must use removable solid-phase matrices or engineer fully humanised mimetics to avoid neutralising antibody cascades."
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "title": "Passage 3: Tacit Algorithmic Collusion in Automated Pricing Markets (Q27–40)",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Antitrust law across Western jurisdictions rests on an evidentiary pillar forged during the late nineteenth century: to prosecute a price-fixing cartel, regulators must demonstrate an explicit 'meeting of minds'—secret hotel meetings, coded correspondence, or reciprocal assurances among rival executives. Conscious parallelism, whereby competing petrol stations simply observe and match a rival's posted forecourt price without communicating, has traditionally escaped legal sanction because independent observation is indistinguishable from normal oligopoly vigilance. Yet the rapid proliferation of autonomous reinforcement-learning pricing engines across e-commerce, airline seating, and retail fuel has unsettled that neat legal distinction, raising the unsettling prospect of supra-competitive pricing sustained entirely without human conspiracy. Unlike human managers, who make slow, noisy adjustments susceptible to miscalculation or ego-driven defection, automated software monitors rival quotes continuously across thousands of product listings within milliseconds."
+        },
+        {
+          "label": "B",
+          "text": "The empirical catalyst for regulatory alarm arrived in 2020 through a landmark computational study by Emilio Calvano and collaborators at the University of Bologna. Programming two independent Q-learning algorithms—software agents that learn optimal strategies solely through repeated trial-and-error reward feedback—to compete in a simulated differentiated-goods market, the team deliberately prohibited any direct inter-agent messaging or shared code. After hundreds of thousands of pricing rounds, the autonomous agents consistently converged on prices far above the competitive Nash equilibrium, capturing roughly eighty-five percent of theoretical monopoly profits. Even more remarkably, whenever researchers manually forced one algorithm to undercut its rival, the counterpart swiftly retaliated with temporary price wars before gradually restoring the elevated cartel-like margin. Crucially, this reward-and-punishment discipline emerged spontaneously from standard profit-maximising equations without any programmer ever encoding collusive rules into the software."
+        },
+        {
+          "label": "C",
+          "text": "Sceptics within industrial-organisation economics, however, have urged caution against extrapolating stylized simulation results directly onto messy real-world retail markets. Ulrich Schwalbe and subsequent empirical critics point out that Calvano's agents required upwards of half a million stationary iterations—an unrealistic luxury in live consumer markets buffeted daily by inventory shocks, seasonal demand swings, and shifting product assortments. When researchers introduced unpredictable demand noise or asymmetrical cost shocks into follow-up experiments, convergence onto coordinated pricing slowed drastically or collapsed altogether. From this vantage point, genuine algorithmic collusion without explicit human instruction remains an intriguing theoretical edge case rather than an imminent market-wide epidemic. Furthermore, commercial retailers frequently deploy simple rule-based heuristics or bounded neural estimators rather than patient tabular Q-learning matrices, raising further doubts about whether lab-bred punishment cycles routinely survive contact with volatile e-commerce competition."
+        },
+        {
+          "label": "D",
+          "text": "Nevertheless, field evidence from Germany's retail petrol sector suggests a subtler, more immediately actionable mechanism: 'hub-and-spoke' algorithmic alignment. Analyzing high-frequency price logs following the adoption of commercial repricing software across German filling stations in 2017, Stephanie Assad and co-authors discovered that retail margins jumped by nearly nine percent—not immediately upon adoption by a single station, but precisely once competing stations in a local duopoly subscribed to third-party algorithmic pricing tools. Crucially, margin expansion widened by up to twenty-eight percent where competing stations delegated pricing to the exact same software vendor, effectively allowing a shared optimisation engine to coordinate competitors horizontally without managers ever exchanging a single email. Parallel civil litigation targeting residential rent-setting software across several American metropolitan areas has underscored that shared third-party data pipelines can dampen downward price pressure across housing markets just as effectively as forecourt petrol."
+        },
+        {
+          "label": "E",
+          "text": "Confronting these opaque pricing dynamics exposes glaring statutory blind spots. Requiring competition agencies to uncover deliberate intent among programmers fails whenever reinforcement-learning weights evolve autonomously inside neural black boxes. Some legal scholars consequently propose shifting enforcement toward strict ex-post auditing: obliging dominant e-commerce platforms and repricing vendors to submit frozen algorithmic snapshots for sandboxed stress-testing, probing whether an agent punishes unilateral price cuts. Critics counter that penalising algorithms merely for responding sensibly to rival price changes risks chilling legitimate dynamic discounting that clears perishable inventory and improves allocative efficiency. Designing forensic audits capable of distinguishing benign competitive price-matching from retaliatory punishment strategies also demands technical compute expertise that many underfunded national competition authorities currently struggle to retain against private-sector technology salaries."
+        },
+        {
+          "label": "F",
+          "text": "Resolving this regulatory impasse will likely demand neither blanket bans on automated repricing nor passive adherence to nineteenth-century conspiracy statutes. A more proportionate path combines targeted transparency mandates—requiring third-party vendors to disclose when multiple regional rivals ingest identical demand-forecast feeds—with proactive structural competition safeguards that lower entry barriers for maverick discounters. Ultimately, whether autonomous pricing engines erode consumer welfare depends less on abstract fears of sentient software cartels than on whether antitrust doctrine adapts fast enough to govern shared commercial infrastructure before algorithmic coordination becomes embedded as an invisible market norm. Courts and competition ministries that treat pooled algorithmic intelligence as a modern horizontal conduit rather than a neutral clerical calculator will be far better positioned to defend genuine market rivalry across digital economies."
+        }
+      ],
+      "questions": [
+        {
+          "number": 27,
+          "type": "YNNG",
+          "prompt": "Historically, competition authorities have generally refrained from penalising rival firms that match each other's prices independently without communicating.",
+          "options": ["YES", "NO", "NOT GIVEN"],
+          "accepted_answers": ["YES"],
+          "explanation": "Paragraph A explains conscious parallelism—observing and matching rivals without communicating—has traditionally escaped legal sanction."
+        },
+        {
+          "number": 28,
+          "type": "YNNG",
+          "prompt": "Calvano's simulated pricing agents achieved cartel-like margins because researchers permitted encrypted signal sharing between them.",
+          "options": ["YES", "NO", "NOT GIVEN"],
+          "accepted_answers": ["NO"],
+          "explanation": "Paragraph B states the team deliberately prohibited any direct inter-agent messaging or shared code."
+        },
+        {
+          "number": 29,
+          "type": "YNNG",
+          "prompt": "According to the writer, Schwalbe's critique proves beyond doubt that real-world pricing algorithms can never elevate consumer margins.",
+          "options": ["YES", "NO", "NOT GIVEN"],
+          "accepted_answers": ["NO"],
+          "explanation": "Paragraph D immediately counters scepticism with German petrol field data showing 9% to 28% retail margin jumps from hub-and-spoke pricing tools."
+        },
+        {
+          "number": 30,
+          "type": "YNNG",
+          "prompt": "Most German petrol station owners intentionally switched to identical software providers in 2017 to evade fuel-tax audits.",
+          "options": ["YES", "NO", "NOT GIVEN"],
+          "accepted_answers": ["NOT GIVEN"],
+          "explanation": "Paragraph D analyses margin rises from shared software vendors in 2017 but never mentions fuel-tax audits or owner tax motives."
+        },
+        {
+          "number": 31,
+          "type": "YNNG",
+          "prompt": "The writer believes antitrust reform should avoid both outright prohibitions on automated repricing and outdated conspiracy rules.",
+          "options": ["YES", "NO", "NOT GIVEN"],
+          "accepted_answers": ["YES"],
+          "explanation": "Paragraph F explicitly states resolving the impasse will demand neither blanket bans on automated repricing nor passive adherence to nineteenth-century statutes."
+        },
+        {
+          "number": 32,
+          "type": "FILL_BLANK",
+          "prompt": "Share of theoretical monopoly profits captured autonomously by Calvano's non-communicating Q-learning agents: roughly ______ percent (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": ["85", "eighty-five"],
+          "explanation": "Paragraph B reports the autonomous agents captured roughly eighty-five percent of theoretical monopoly profits."
+        },
+        {
+          "number": 33,
+          "type": "FILL_BLANK",
+          "prompt": "Competitive benchmark exceeded by Calvano's self-learning pricing agents: the ______ equilibrium (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["Nash"],
+          "explanation": "Paragraph B states the agents consistently converged on prices far above the competitive Nash equilibrium."
+        },
+        {
+          "number": 34,
+          "type": "FILL_BLANK",
+          "prompt": "Peak retail margin increase recorded in German fuel duopolies relying on the exact same repricing software vendor: up to ______ percent (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": ["28", "twenty-eight"],
+          "explanation": "Paragraph D notes margin expansion widened by up to twenty-eight percent when competing stations used the exact same vendor."
+        },
+        {
+          "number": 35,
+          "type": "FILL_BLANK",
+          "prompt": "Testing environment proposed by legal scholars to evaluate whether frozen pricing algorithms retaliate against undercutting: ______ stress-testing (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["sandboxed"],
+          "explanation": "Paragraph E describes submitting frozen algorithmic snapshots for sandboxed stress-testing."
+        },
+        {
+          "number": 36,
+          "type": "FILL_BLANK",
+          "prompt": "Type of stock whose clearance could be harmed if overzealous rules suppress legitimate automated price cuts: ______ inventory (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["perishable"],
+          "explanation": "Paragraph E warns penalising responsive repricing risks chilling dynamic discounting that clears perishable inventory."
+        },
+        {
+          "number": 37,
+          "type": "MCQ",
+          "prompt": "What aspect of Calvano's experiment alarmed competition regulators most sharply?",
+          "options": [
+            "A. The agents achieved coordination within a few dozen simulated trading days",
+            "B. The algorithms learned to punish unilateral price cuts with retaliatory price wars",
+            "C. The software required human engineers to hard-code monopoly profit targets",
+            "D. The pricing engines remained immune to asymmetric cost shocks"
+          ],
+          "accepted_answers": ["B", "B. The algorithms learned to punish unilateral price cuts with retaliatory price wars"],
+          "explanation": "Paragraph B highlights that when one agent was forced to undercut, its rival swiftly retaliated with temporary price wars before restoring elevated margins."
+        },
+        {
+          "number": 38,
+          "type": "MCQ",
+          "prompt": "Why do empirical sceptics question the real-world relevance of Calvano's Q-learning simulations?",
+          "options": [
+            "A. Live retail markets rarely hold stable conditions across hundreds of thousands of rounds",
+            "B. Commercial e-commerce platforms forbid reinforcement-learning algorithms",
+            "C. Real petrol stations update prices too infrequently for algorithms to observe",
+            "D. Nash equilibrium margins already equal monopoly profits in differentiated goods"
+          ],
+          "accepted_answers": ["A", "A. Live retail markets rarely hold stable conditions across hundreds of thousands of rounds"],
+          "explanation": "Paragraph C notes Calvano's agents needed >500,000 stationary iterations, whereas real markets face inventory shocks, demand swings, and noise."
+        },
+        {
+          "number": 39,
+          "type": "MCQ",
+          "prompt": "How does 'hub-and-spoke' algorithmic alignment differ from pure autonomous black-box collusion?",
+          "options": [
+            "A. Rival executives must sign formal pricing agreements with a trade association",
+            "B. Competing firms outsource pricing to a common third-party vendor whose engine aligns them",
+            "C. Single retailers raise margins immediately without waiting for rivals to adopt software",
+            "D. It occurs solely in airline ticket booking rather than physical retail fuel"
+          ],
+          "accepted_answers": ["B", "B. Competing firms outsource pricing to a common third-party vendor whose engine aligns them"],
+          "explanation": "Paragraph D explains rival stations subscribing to the same software vendor allow a shared optimisation engine to coordinate them horizontally."
+        },
+        {
+          "number": 40,
+          "type": "MCQ",
+          "prompt": "What is the writer's primary purpose in Paragraph F?",
+          "options": [
+            "A. To argue that sentient software cartels represent an existential threat to markets",
+            "B. To urge legislators to reinstate strict intent-based prosecution standards",
+            "C. To outline a balanced governance approach targeting shared pricing infrastructure and market entry",
+            "D. To demonstrate that dynamic discounting inevitably reduces consumer welfare"
+          ],
+          "accepted_answers": ["C", "C. To outline a balanced governance approach targeting shared pricing infrastructure and market entry"],
+          "explanation": "Paragraph F advocates proportionate transparency mandates for shared vendor feeds alongside structural safeguards lowering entry barriers for maverick discounters."
+        }
+      ]
+    }
+  ]
+}

@@ -499,3 +499,242 @@ async def test_writing_50_mock_generator_cli_syllabus_retry_and_loader(tmp_path:
     assert len(loaded) == 1
     assert loaded[0]["slug"] == "writing-academic-mock-20"
     assert loaded[0]["task1"]["chart_data_json"]["type"] == "pie_chart"
+
+
+def test_reading_dual_pool_strict_separation_hard_band9_and_150_topic_cli(tmp_path: Path):
+    """Verify strict Pool A (full_mock) vs Pool B (practice_bank) separation, 2400-2850w Hard Band 9, and 150-topic CLI."""
+    from app.infrastructure.question_bank_store import QuestionBankStore
+
+    client = _build_client()
+    try:
+        full_mocks = client.get("/api/reading/tests?pool=full_mock").json()
+        practice_tests = client.get("/api/reading/tests?pool=practice_bank").json()
+        bad_pool = client.get("/api/reading/tests?pool=invalid_pool")
+        assert bad_pool.status_code == 400
+
+        assert len(full_mocks) >= 8
+        assert len(practice_tests) >= 5
+        assert all(t["pool_type"] == "full_mock" for t in full_mocks)
+        assert all(t["pool_type"] == "practice_bank" for t in practice_tests)
+        assert all(t["difficulty_tier"] == "hard_band9" for t in practice_tests)
+        assert all(t["passage_count"] == 3 and t["question_count"] == 40 for t in practice_tests)
+        assert all(2400 <= int(t["word_count"]) <= 2850 for t in practice_tests)
+
+        # Zero slug overlap between Pool A and Pool B
+        assert {t["slug"] for t in full_mocks}.isdisjoint({t["slug"] for t in practice_tests})
+
+        # Zero prompt overlap + no leaked answer keys
+        mock_prompts: set[str] = set()
+        for m in full_mocks:
+            det = client.get(f"/api/reading/tests/{m['id']}").json()
+            assert det["pool_type"] == "full_mock"
+            for p in det["passages"]:
+                for q in p["questions"]:
+                    assert "accepted_answers" not in q
+                    mock_prompts.add(q["prompt"].strip().lower())
+
+        practice_prompts: set[str] = set()
+        for pt in practice_tests:
+            det = client.get(f"/api/reading/tests/{pt['id']}").json()
+            assert det["pool_type"] == "practice_bank"
+            assert det["difficulty_tier"] == "hard_band9"
+            for p in det["passages"]:
+                for q in p["questions"]:
+                    assert "accepted_answers" not in q
+                    norm_p = q["prompt"].strip().lower()
+                    assert norm_p not in mock_prompts, f"Cross-pool Reading prompt overlap: {q['prompt']}"
+                    assert norm_p not in practice_prompts, f"Duplicate Practice Reading prompt: {q['prompt']}"
+                    practice_prompts.add(norm_p)
+        assert len(practice_prompts) >= 200
+
+        # Grade Passage 1 of Hard Practice 01 (Cistercian Ironworks) and confirm pool-scoped Best Band update
+        p1_id = practice_tests[0]["id"]
+        sub = client.post(
+            f"/api/reading/tests/{p1_id}/submit",
+            json={
+                "answers": {
+                    "1": "t",
+                    "2": "f",
+                    "3": "f",
+                    "4": "ng",
+                    "5": "true",
+                    "6": "1350",
+                    "7": "conversi",
+                    "8": "camshafts",
+                    "9": "twelve",
+                    "10": "radiocarbon",
+                    "11": "A",
+                    "12": "B",
+                    "13": "C",
+                },
+                "time_spent_seconds": 950,
+                "part_index": 0,
+            },
+        )
+        assert sub.status_code == 200
+        assert sub.json()["correct_count"] == 13
+        assert sub.json()["band_score"] == 9.0
+
+        practice_after = client.get("/api/reading/tests?pool=practice_bank").json()
+        assert practice_after[0]["completed"] is True
+        assert practice_after[0]["best_band"] == 9.0
+        full_after = client.get("/api/reading/tests?pool=full_mock").json()
+        assert all(m["completed"] is False for m in full_after)
+    finally:
+        app.dependency_overrides.clear()
+
+    # Verify QuestionBankStore bundles ONLY link to Pool A (full_mock)
+    qb = QuestionBankStore(db_path=tmp_path / "qb_reading_dual_pool.db")
+    r_items = {row["id"]: row for row in qb.list_items("reading")["reading"]}
+    for b in qb.list_bundles():
+        rid = b.get("reading_test_id")
+        if rid is not None:
+            assert r_items[rid]["pool_type"] == "full_mock"
+
+    # Verify CLI has 150 distinct non-overlapping PRACTICE_SYLLABUS_50 topics & --dry-run exits 0
+    script_path = Path(__file__).resolve().parents[3] / "scripts" / "generate_50_reading_mocks.py"
+    spec = importlib.util.spec_from_file_location("gen_50_reading_dual_pool", script_path)
+    assert spec and spec.loader
+    cli_mod = importlib.util.module_from_spec(spec)
+    sys.modules[spec.name] = cli_mod
+    spec.loader.exec_module(cli_mod)
+
+    assert len(cli_mod.PRACTICE_SYLLABUS_50) == 50
+    mock_topics = {
+        t.lower()
+        for bp in cli_mod.SYLLABUS_50
+        for t in (bp.passage1_topic, bp.passage2_topic, bp.passage3_topic)
+    }
+    practice_topics = [
+        t.lower()
+        for bp in cli_mod.PRACTICE_SYLLABUS_50
+        for t in (bp.passage1_topic, bp.passage2_topic, bp.passage3_topic)
+    ]
+    assert len(practice_topics) == 150
+    assert len(set(practice_topics)) == 150
+    assert mock_topics.isdisjoint(set(practice_topics))
+    assert cli_mod.main(["--pool", "practice_bank", "--difficulty", "hard_band9", "--dry-run"]) == 0
+
+
+def test_writing_dual_pool_strict_separation_hard_band9_and_50_practice_cli(tmp_path: Path):
+    """Verify strict Writing Pool A (full_mock) vs Pool B (practice_bank) separation, Hard Band 9 visuals, and 50-set CLI."""
+    from app.domain.scoring import compute_weighted_writing_band
+    from app.infrastructure.content.writing_loader import (
+        VALID_TASK1_VISUAL_TYPES,
+        VALID_TASK2_CATEGORIES,
+        validate_task1_visual,
+    )
+    from app.infrastructure.question_bank_store import QuestionBankStore
+
+    client = _build_client()
+    try:
+        full_sets = client.get("/api/writing/mocks?pool=full_mock").json()
+        practice_sets = client.get("/api/writing/mocks?pool=practice_bank").json()
+        bad_pool = client.get("/api/writing/mocks?pool=invalid_pool")
+        assert bad_pool.status_code == 422
+
+        assert len(full_sets) >= 20
+        assert len(practice_sets) >= 10
+        assert all(m["pool_type"] == "full_mock" for m in full_sets)
+        assert all(m["pool_type"] == "practice_bank" for m in practice_sets)
+        assert all(m["difficulty_tier"] == "hard_band9" for m in practice_sets)
+
+        # Cover all 6 visual types and all 5 Task 2 categories in Hard Practice Bank
+        assert {m["visual_type"] for m in practice_sets} == VALID_TASK1_VISUAL_TYPES
+        assert {m["task2_category"] for m in practice_sets} == VALID_TASK2_CATEGORIES
+
+        # Zero cross-pool overlap in slugs, titles, and prompt texts
+        full_slugs = {m["slug"] for m in full_sets}
+        prac_slugs = {m["slug"] for m in practice_sets}
+        assert full_slugs.isdisjoint(prac_slugs)
+
+        full_prompts = {m[k]["prompt_text"].strip().lower() for m in full_sets for k in ("task1", "task2")}
+        prac_prompts = {m[k]["prompt_text"].strip().lower() for m in practice_sets for k in ("task1", "task2")}
+        assert full_prompts.isdisjoint(prac_prompts)
+
+        # Verify General Training letters remain preserved
+        all_prompts = client.get("/api/writing/prompts").json()
+        general_letters = [p for p in all_prompts if p["exam_track"] == "General"]
+        assert len(general_letters) >= 4
+
+        # Verify hard_band9 visual validator rejects simplified 2-series line graph
+        too_simple_line = {
+            "type": "line_graph",
+            "caption": "Simple 2-series line graph",
+            "x_labels": ["2020", "2022", "2024"],
+            "series": [
+                {"name": "A", "values": [10, 20, 30]},
+                {"name": "B", "values": [30, 20, 10]},
+            ],
+        }
+        assert validate_task1_visual(too_simple_line, difficulty_tier="standard") == []
+        hard_errs = validate_task1_visual(too_simple_line, difficulty_tier="hard_band9")
+        assert len(hard_errs) >= 2
+
+        # Verify <30 words strict HTTP 400 rejection on a Hard Practice prompt
+        p1 = practice_sets[0]
+        short_resp = client.post(
+            "/api/writing/evaluate",
+            json={"prompt_id": p1["task1"]["id"], "essay_text": "Too short essay response.", "time_spent_seconds": 10},
+        )
+        assert short_resp.status_code == 400
+
+        # Verify paired 1/3 + 2/3 weighted evaluation updates best_band ONLY on practice_bank set
+        t1_essay = (
+            "The line graph compares average spot container freight rates across four major oceanic corridors from 2018 to 2026 "
+            "with projections through 2028. Overall, all routes experienced an extraordinary spike in 2022 before diverging sharply, "
+            "with East Asia to US West Coast projected to overtake East Asia to North Europe by 2026 and remain highest through 2028. "
+            "Specifically, North Europe peaked at 9.8 thousand dollars per container before falling steadily toward 3.6 thousand, "
+            "whereas the US West Coast route rebounded to 4.9 thousand in 2026 and is forecast to reach 5.4 thousand."
+        )
+        t2_essay = (
+            "Dynamic algorithmic pricing has transformed modern retail and energy markets, raising urgent questions about whether "
+            "essential goods should be shielded from minute-by-minute price fluctuations. While flexible pricing can balance grid load "
+            "during peak demand and reduce perishable waste, unregulated surge pricing on groceries, electricity, and public transit "
+            "disproportionately harms lower-income households who lack the financial buffer or schedule flexibility to shift consumption. "
+            "Consequently, I largely agree that governments should prohibit real-time surge pricing on core household necessities while "
+            "permitting transparent, pre-announced off-peak discounts that reward conservation without destabilizing family budgets. "
+            "In conclusion, targeted statutory caps protect social equity while preserving predictable price signals for suppliers."
+        )
+        pair_resp = client.post(
+            "/api/writing/evaluate-pair",
+            json={
+                "task1_prompt_id": p1["task1"]["id"],
+                "task1_essay": t1_essay,
+                "task2_prompt_id": p1["task2"]["id"],
+                "task2_essay": t2_essay,
+                "time_spent_seconds": 2100,
+            },
+        )
+        assert pair_resp.status_code == 200
+        pair_body = pair_resp.json()
+        assert pair_body["overall_band"] == compute_weighted_writing_band(pair_body["task1_band"], pair_body["task2_band"])
+
+        prac_after = client.get("/api/writing/mocks?pool=practice_bank").json()
+        p1_after = next(x for x in prac_after if x["slug"] == p1["slug"])
+        assert p1_after["completed"] is True
+        assert p1_after["best_band"] == pair_body["overall_band"]
+        full_after = client.get("/api/writing/mocks?pool=full_mock").json()
+        assert all(m["completed"] is False for m in full_after)
+    finally:
+        app.dependency_overrides.clear()
+
+    # Verify QuestionBankStore bundles ONLY link to Pool A (full_mock) Writing prompts
+    qb = QuestionBankStore(db_path=tmp_path / "qb_writing_dual_pool.db")
+    w_items = {row["id"]: row for row in qb.list_items("writing")["writing"]}
+    for b in qb.list_bundles():
+        wid = b.get("writing_prompt_id")
+        if wid is not None:
+            assert w_items[wid]["pool_type"] == "full_mock"
+
+    # Verify CLI has 50 distinct non-overlapping WRITING_PRACTICE_SYLLABUS_50 blueprints & --dry-run exits 0
+    script_path = Path(__file__).resolve().parents[3] / "scripts" / "generate_50_writing_mocks.py"
+    spec = importlib.util.spec_from_file_location("gen_50_writing_dual_pool", script_path)
+    assert spec and spec.loader
+    cli_mod = importlib.util.module_from_spec(spec)
+    sys.modules[spec.name] = cli_mod
+    spec.loader.exec_module(cli_mod)
+
+    cli_mod._verify_syllabus_invariants(cli_mod.WRITING_PRACTICE_SYLLABUS_50)
+    assert len(cli_mod.WRITING_PRACTICE_SYLLABUS_50) == 50
+    assert cli_mod.main(["--pool", "practice_bank", "--difficulty", "hard_band9", "--dry-run"]) == 0

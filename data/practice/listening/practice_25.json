@@ -1,0 +1,773 @@
+{
+  "mock_number": 25,
+  "exam_standard": "2026 CD-IELTS",
+  "pool_type": "practice_bank",
+  "difficulty_tier": "hard_band9",
+  "slug": "listening-hard-practice-25",
+  "title": "Hard Practice 25 — Theatre Costume Hire, Granite Lighthouse Pier & Magnetocaloric Cooling",
+  "duration_minutes": 30,
+  "sections_json": [
+    {
+      "part": 1,
+      "title": "Part 1: Hiring 18th-Century Military Uniforms for an Amateur Opera (Q1–10)",
+      "context": "You will hear a phone conversation between a theatrical wardrobe manager and an amateur opera producer arranging the hire of 18th-century period military uniforms.",
+      "script_turns": [
+        {
+          "speaker": "Manager",
+          "text": "Good morning, Clerkenwell Historical Wardrobe Hire, Rosalind speaking. How can I help?"
+        },
+        {
+          "speaker": "Producer",
+          "text": "Hello Rosalind, I'm calling from the Isis Amateur Opera Society about hiring 1770s regimental uniforms for our July staging of a comic opera. My name is Simon Troughton."
+        },
+        {
+          "speaker": "Manager",
+          "text": "Lovely—let me start an enquiry sheet. Is that Thornton, T-H-O-R-N-T-O-N?"
+        },
+        {
+          "speaker": "Producer",
+          "text": "No, sorry, it's Troughton—spelled T-R-O-U-G-H-T-O-N. Everyone drops the G-H on the first try."
+        },
+        {
+          "speaker": "Manager",
+          "text": "Troughton, got it. Now, how many complete officer and infantry coats will your chorus need? Our Georgian stock is quite busy in July."
+        },
+        {
+          "speaker": "Producer",
+          "text": "Originally we budgeted for eighteen full coats, then two chorus baritones dropped out last week, bringing us down to sixteen soldiers. Wait—actually, two of those sixteen are playing young drummers who only wear linen shirts and buff waistcoats, so we need exactly fourteen full regimental coats."
+        },
+        {
+          "speaker": "Manager",
+          "text": "Fourteen full coats—we can comfortably cover that from our 1775 scarlet infantry rack. Just to be clear, these aren't shiny polyester gabardine pantomime outfits; they're tailored from heavyweight wool broadcloth with hand-sewn pewter buttons so they hang authentically under stage lamps."
+        },
+        {
+          "speaker": "Producer",
+          "text": "Heavy wool broadcloth is exactly what our director wants. Quick technical question: our sound engineer usually clips wireless radio-mic packs onto the inner collar or braided lapels—is that fine?"
+        },
+        {
+          "speaker": "Manager",
+          "text": "Please tell your sound engineer absolutely not. Those metal battery transmitters are surprisingly heavy; pinning them onto lapels pulls the fragile gold-bullion braid out of shape and tears the woven wool. Instead, we sew hidden calico waist-pouches inside the breeches so transmitters sit safely on the hip."
+        },
+        {
+          "speaker": "Producer",
+          "text": "That's a relief—I'll pass that straight to our sound desk. What's the weekly hire tariff per uniform?"
+        },
+        {
+          "speaker": "Manager",
+          "text": "For commercial film shoots we charge £65 a week, and our standard repertory theatre rate is £45. Because you're a registered amateur society, however, you qualify for our concession rate of £38 per complete uniform per week."
+        },
+        {
+          "speaker": "Producer",
+          "text": "£38 each is well within our wardrobe budget. And what about the refundable damage deposit?"
+        },
+        {
+          "speaker": "Manager",
+          "text": "Normally a fourteen-piece military consignment carries a £350 deposit when leather cavalry boots are included. Since your cast are providing their own buckled shoes rather than hiring our riding boots, I can reduce the deposit to £250."
+        },
+        {
+          "speaker": "Producer",
+          "text": "Brilliant. We'd like your van to drop the rails off at the theatre stage door. Let me check the postcode—our rehearsal hall is OX4 1PE, and the main theatre box office is OX1 3BG. Wait, no, 3BG is the pedestrianised front square where vans get fined; the rear stage-door loading bay is OX1 3BH."
+        },
+        {
+          "speaker": "Manager",
+          "text": "OX1 3BH for the loading bay, noted. Now, a strict garment-care rule because July theatres get sweltering: never let your dressers sponge wool collars with soapy water, and never zip damp coats straight into sealed plastic garment bags overnight—both ruin the fabric. Immediately after every curtain call, mist the underarm linings lightly with a diluted vodka spray and leave the coats hanging uncovered on wide wooden rails to air."
+        },
+        {
+          "speaker": "Producer",
+          "text": "Diluted vodka spray and open airing—our head dresser knows that trick well. When can your driver collect the rails after our Sunday closing matinee? Monday 27 July at 8:30 a.m.?"
+        },
+        {
+          "speaker": "Manager",
+          "text": "Our van doesn't reach Oxford until 9:00 a.m., and if we leave it till 10:00 a.m. the street-market stalls block the rear lane from 9:30 onward. Shall we lock in 9:15 a.m. on Monday 27 July?"
+        },
+        {
+          "speaker": "Producer",
+          "text": "9:15 a.m. works cleanly—I'll make sure the stage-door keeper has the shutters raised by nine."
+        },
+        {
+          "speaker": "Manager",
+          "text": "Splendid. Please quote hire contract reference CH-793—sorry, I've misread the top line of the docket; your reference is CH-739—when you send over the cast chest measurements by Friday."
+        }
+      ],
+      "questions": [
+        {
+          "number": 1,
+          "type": "FILL_BLANK",
+          "prompt": "Surname of the amateur opera producer booking the uniforms: Mr. Simon ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "Troughton"
+          ],
+          "explanation": "Rosalind asks if his surname is Thornton, and he corrects her to Troughton (T-R-O-U-G-H-T-O-N)."
+        },
+        {
+          "number": 2,
+          "type": "FILL_BLANK",
+          "prompt": "Final number of full regimental coats required for the cast: ______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "14",
+            "fourteen"
+          ],
+          "explanation": "Originally 18 were budgeted, 2 dropped out leaving 16, and 2 drummers only need waistcoats, leaving 14 full coats."
+        },
+        {
+          "number": 3,
+          "type": "FILL_BLANK",
+          "prompt": "Heavyweight wool fabric used to tailor the authentic 1775 scarlet coats: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "broadcloth"
+          ],
+          "explanation": "Rosalind contrasts cheap polyester gabardine with heavyweight wool broadcloth."
+        },
+        {
+          "number": 4,
+          "type": "MCQ",
+          "prompt": "Why does Rosalind prohibit clipping wireless microphone transmitters onto the uniform lapels?",
+          "options": [
+            "A. Metal battery packs create acoustic interference with brass instruments in the pit",
+            "B. Heavy transmitters distort the fragile bullion braid and tear the woven wool",
+            "C. Stage perspiration corrodes metal microphone clips left on overnight"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Heavy transmitters distort the fragile bullion braid and tear the woven wool"
+          ],
+          "explanation": "Rosalind explains heavy battery transmitters pull fragile gold-bullion braid out of shape and tear the woven wool, so hidden waist-pouches are used instead."
+        },
+        {
+          "number": 5,
+          "type": "FILL_BLANK",
+          "prompt": "Weekly hire rate per complete uniform under the amateur-society concession: £______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "38"
+          ],
+          "explanation": "£65 is the commercial film rate and £45 is standard repertory theatre; the amateur-society concession rate is £38."
+        },
+        {
+          "number": 6,
+          "type": "FILL_BLANK",
+          "prompt": "Reduced refundable damage deposit required without leather riding boots: £______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "250"
+          ],
+          "explanation": "The normal £350 deposit is reduced to £250 because the cast are not hiring leather cavalry boots."
+        },
+        {
+          "number": 7,
+          "type": "FILL_BLANK",
+          "prompt": "Exact postcode for the theatre's rear stage-door loading bay: ______ (WRITE LETTERS AND NUMBERS)",
+          "options": [],
+          "accepted_answers": [
+            "OX1 3BH",
+            "OX13BH"
+          ],
+          "explanation": "OX4 1PE is the rehearsal hall and OX1 3BG is the pedestrianised front box office; the stage-door loading bay is OX1 3BH."
+        },
+        {
+          "number": 8,
+          "type": "MCQ",
+          "prompt": "What immediate post-show care procedure must dressers follow after every performance?",
+          "options": [
+            "A. Sponge the wool collars with warm soapy water to remove stage makeup",
+            "B. Seal the coats inside zipped plastic garment bags to preserve the pleats",
+            "C. Lightly spray the underarm linings with diluted vodka and air them uncovered"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Lightly spray the underarm linings with diluted vodka and air them uncovered"
+          ],
+          "explanation": "Rosalind forbids soapy water and sealed plastic bags, instructing dressers to mist underarm linings with diluted vodka and hang the coats uncovered on wooden rails."
+        },
+        {
+          "number": 9,
+          "type": "FILL_BLANK",
+          "prompt": "Agreed van collection time on Monday 27 July before market stalls block the lane: ______ a.m. (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "9:15",
+            "9.15"
+          ],
+          "explanation": "8:30 is before the van reaches Oxford and 10:00 is after market stalls block the lane at 9:30, so they confirm 9:15 a.m."
+        },
+        {
+          "number": 10,
+          "type": "FILL_BLANK",
+          "prompt": "Hire contract reference code to quote when submitting cast measurements: ______ (WRITE LETTERS AND NUMBERS)",
+          "options": [],
+          "accepted_answers": [
+            "CH-739",
+            "CH739"
+          ],
+          "explanation": "Rosalind initially reads CH-793, then corrects herself to CH-739."
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "title": "Part 2: Exposed Granite Breakwater & Lighthouse Keeper's Quay Orientation (Q11–20)",
+      "context": "You will hear a coastal heritage officer briefing visitors at St. Cairn Headland on the engineering of its exposed granite breakwater and the layout of the Lighthouse Keeper's Quay.",
+      "script_turns": [
+        {
+          "speaker": "Officer",
+          "text": "Good morning, everyone, and welcome out to St. Cairn Headland. Pull your jackets tight—even on a bright morning, the Atlantic fetch out here rarely gives us a dead calm. Before you wander onto the granite breakwater and the Keeper's Quay, let me share a few engineering details and safety rules. The foundation stone for this outer harbour pier was laid in 1871, though relentless winter gales delayed masonry work for years; the breakwater and lighthouse tower were finally completed in 1878—not 1884, which is the date cast on the bronze fog-bell plaque by the door."
+        },
+        {
+          "speaker": "Officer",
+          "text": "If you look closely at the seaward granite courses when we step outside, you'll notice there isn't a thick seam of lime mortar holding the outer blocks together. Victorian builders quickly discovered that breaking Atlantic swells scoured wet mortar straight out of vertical joints before it had half a chance to set. Instead, quarrymen hand-chiselled every four-tonne granite block with horizontal and vertical dovetail keys so the wall locks together like a three-dimensional jigsaw puzzle."
+        },
+        {
+          "speaker": "Officer",
+          "text": "Because the outer parapet has no railings on the seaward side, we enforce strict wind-gate closures. Under the old harbour bylaws, the steel access gate stayed open until gusts reached fifty knots; however, after a freak wave overtopped the wall last November, our safety board lowered the automatic closure threshold to forty-five knots. Today we're only at eighteen knots, so the full pier is open."
+        },
+        {
+          "speaker": "Officer",
+          "text": "One wildlife request while the spring low tide is out: please do not lean over the low stone sea-wall above the cobbled slipway. People sometimes think we're worried about loose coping stones or trawler booms—actually, a colony of grey seals hauls out on the kelp shelf directly underneath that wall, and sudden shadows or voices overhead panic them into stampeding down the boulders into the surf. Also, a quick timing tweak for today's tour: our live demonstration of the rotating Fresnel glass lens inside the lantern room has moved from 2:40 p.m. to 3:20 p.m.—sorry, I know the printed brochure still says 2:40—so passengers arriving on the afternoon island ferry don't miss it."
+        },
+        {
+          "speaker": "Officer",
+          "text": "Now, take out your laminated map of the Keeper's Quay Courtyard, which shows six lettered zones, A through F. Starting at the north-west corner, immediately landward of the heavy stone wave-wall, is Zone A. That low concrete bunker is our Wave-Overtopping Gauging Station, where pressure sensors measure winter storm impacts in real time."
+        },
+        {
+          "speaker": "Officer",
+          "text": "Walk east along the north pierhead until you're adjacent to the octagonal lighthouse plinth at Zone B. The thick-walled stone building tucked right against the tower base is the Compressed-Air Diaphone Foghorn House—you can still inspect the twin cast-iron resonators inside. Continuing south along the eastern quay edge, opposite the twin iron mooring bollards, you'll spot Zone C. Originally we planned to display the tide clock there, but the RNLI lifeboat crew needed clear winch access, so Zone C is strictly a working rescue-craft berth."
+        },
+        {
+          "speaker": "Officer",
+          "text": "Instead, follow the south-east parapet clockwise beyond the cobbled slipway to Zone D, where our Automated Tide-Clock and Barograph Kiosk now stands with live harbour depth readouts. From there, cross to the south-west terrace, directly west of the whitewashed oil store, to find Zone E: that vaulted stone chamber is the Victorian Keeper's Coal and Paraffin Vault, stocked with replica copper fuel drums. Finally, if you stroll down onto the inner harbour mole, south of the timber footbridge, Zone F houses our Sheltered Seabird Observation Hide—a lovely wind-free spot to watch fulmars and kittiwakes nesting on the outer cliffs."
+        }
+      ],
+      "questions": [
+        {
+          "number": 11,
+          "type": "FILL_BLANK",
+          "prompt": "Year in which the granite breakwater and lighthouse tower were finally completed: ______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "1878"
+          ],
+          "explanation": "1871 was the foundation stone and 1884 was the bronze fog-bell plaque; the breakwater and lighthouse were completed in 1878."
+        },
+        {
+          "number": 12,
+          "type": "MCQ",
+          "prompt": "Why did Victorian engineers cut dovetail interlocking joints into the seaward granite blocks instead of relying on lime mortar?",
+          "options": [
+            "A. Heavy Atlantic swells washed wet mortar out of the seams before it could harden",
+            "B. Local coastal limestone was unsuitable for burning into marine-grade mortar",
+            "C. Interlocking masonry allowed keepers to dismantle damaged sections after storms"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Heavy Atlantic swells washed wet mortar out of the seams before it could harden"
+          ],
+          "explanation": "Breaking Atlantic swells scoured wet mortar out of vertical joints before it had a chance to set, so quarrymen chiselled dovetail keys."
+        },
+        {
+          "number": 13,
+          "type": "FILL_BLANK",
+          "prompt": "Revised wind-gust threshold at which the outer breakwater gate automatically closes: ______ knots (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "45",
+            "forty-five"
+          ],
+          "explanation": "Old bylaws set the limit at 50 knots, but after wave overtopping last November the threshold was lowered to 45 knots."
+        },
+        {
+          "number": 14,
+          "type": "MCQ",
+          "prompt": "Why are visitors asked not to lean over the low sea-wall above the cobbled slipway at low tide?",
+          "options": [
+            "A. Weathered coping stones can dislodge under leaning weight",
+            "B. Trawler crews swing heavy unloading booms across the steps",
+            "C. Sudden overhead movement panics resting grey seals on the rocks below"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Sudden overhead movement panics resting grey seals on the rocks below"
+          ],
+          "explanation": "The officer dismisses loose stones and trawler booms, explaining that overhead shadows and voices panic grey seals hauled out on the kelp shelf below."
+        },
+        {
+          "number": 15,
+          "type": "FILL_BLANK",
+          "prompt": "Updated afternoon time for the rotating Fresnel-lens demonstration in the lantern room: ______ p.m. (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "3:20",
+            "3.20"
+          ],
+          "explanation": "Although the printed brochure says 2:40 p.m., the demonstration moved to 3:20 p.m. to align with the afternoon ferry."
+        },
+        {
+          "number": 16,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Where is the Compressed-Air Diaphone Foghorn House positioned?",
+          "options": [
+            "A. Zone A (North-west corner, immediately landward of the stone wave-wall)",
+            "B. Zone B (North pierhead, adjacent to the octagonal lighthouse plinth)",
+            "C. Zone C (Eastern quay edge, opposite the twin iron mooring bollards)",
+            "D. Zone D (South-east parapet, clockwise beyond the cobbled slipway)",
+            "E. Zone E (South-west terrace, directly west of the whitewashed oil store)",
+            "F. Zone F (Inner harbour mole, south of the timber footbridge)"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Zone B (North pierhead, adjacent to the octagonal lighthouse plinth)"
+          ],
+          "explanation": "Tucked against the octagonal lighthouse plinth at the north pierhead sits Zone B, the Compressed-Air Diaphone Foghorn House."
+        },
+        {
+          "number": 17,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Which zone contains the Victorian Keeper's Coal and Paraffin Vault?",
+          "options": [
+            "A. Zone A (North-west corner, immediately landward of the stone wave-wall)",
+            "B. Zone B (North pierhead, adjacent to the octagonal lighthouse plinth)",
+            "C. Zone C (Eastern quay edge, opposite the twin iron mooring bollards)",
+            "D. Zone D (South-east parapet, clockwise beyond the cobbled slipway)",
+            "E. Zone E (South-west terrace, directly west of the whitewashed oil store)",
+            "F. Zone F (Inner harbour mole, south of the timber footbridge)"
+          ],
+          "accepted_answers": [
+            "E",
+            "E. Zone E (South-west terrace, directly west of the whitewashed oil store)"
+          ],
+          "explanation": "On the south-west terrace, directly west of the whitewashed oil store, lies Zone E, the Coal and Paraffin Vault."
+        },
+        {
+          "number": 18,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Where is the Wave-Overtopping Gauging Station situated?",
+          "options": [
+            "A. Zone A (North-west corner, immediately landward of the stone wave-wall)",
+            "B. Zone B (North pierhead, adjacent to the octagonal lighthouse plinth)",
+            "C. Zone C (Eastern quay edge, opposite the twin iron mooring bollards)",
+            "D. Zone D (South-east parapet, clockwise beyond the cobbled slipway)",
+            "E. Zone E (South-west terrace, directly west of the whitewashed oil store)",
+            "F. Zone F (Inner harbour mole, south of the timber footbridge)"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Zone A (North-west corner, immediately landward of the stone wave-wall)"
+          ],
+          "explanation": "At the north-west corner, immediately landward of the stone wave-wall, stands Zone A, the Wave-Overtopping Gauging Station."
+        },
+        {
+          "number": 19,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Where was the Automated Tide-Clock and Barograph Kiosk installed?",
+          "options": [
+            "A. Zone A (North-west corner, immediately landward of the stone wave-wall)",
+            "B. Zone B (North pierhead, adjacent to the octagonal lighthouse plinth)",
+            "C. Zone C (Eastern quay edge, opposite the twin iron mooring bollards)",
+            "D. Zone D (South-east parapet, clockwise beyond the cobbled slipway)",
+            "E. Zone E (South-west terrace, directly west of the whitewashed oil store)",
+            "F. Zone F (Inner harbour mole, south of the timber footbridge)"
+          ],
+          "accepted_answers": [
+            "D",
+            "D. Zone D (South-east parapet, clockwise beyond the cobbled slipway)"
+          ],
+          "explanation": "Originally planned for Zone C (which became a lifeboat berth), the Tide-Clock and Barograph Kiosk stands at Zone D clockwise beyond the slipway."
+        },
+        {
+          "number": 20,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Which zone houses the Sheltered Seabird Observation Hide?",
+          "options": [
+            "A. Zone A (North-west corner, immediately landward of the stone wave-wall)",
+            "B. Zone B (North pierhead, adjacent to the octagonal lighthouse plinth)",
+            "C. Zone C (Eastern quay edge, opposite the twin iron mooring bollards)",
+            "D. Zone D (South-east parapet, clockwise beyond the cobbled slipway)",
+            "E. Zone E (South-west terrace, directly west of the whitewashed oil store)",
+            "F. Zone F (Inner harbour mole, south of the timber footbridge)"
+          ],
+          "accepted_answers": [
+            "F",
+            "F. Zone F (Inner harbour mole, south of the timber footbridge)"
+          ],
+          "explanation": "On the inner harbour mole, south of the timber footbridge, sits Zone F, the Sheltered Seabird Observation Hide."
+        }
+      ]
+    },
+    {
+      "part": 3,
+      "title": "Part 3: Mechanical Engineering Tutorial on Refrigerant GWP Phase-Down Bottlenecks (Q21–30)",
+      "context": "You will hear a mechanical engineering professor, Prof. David Mercer, and two final-year students, Nadia and Ben, debating technical and workforce bottlenecks in phasing down high-global-warming-potential refrigerants.",
+      "script_turns": [
+        {
+          "speaker": "Prof. Mercer",
+          "text": "Let's look over your capstone report on supermarket refrigeration under the F-gas phase-down quota. Nadia, in your executive summary you pushed back hard against retail chains treating synthetic hydrofluoroolefins—HFOs—as a simple drop-in replacement for legacy HFCs. Walk me through your objection."
+        },
+        {
+          "speaker": "Nadia",
+          "text": "Sure, David. On paper, HFO blends look tempting because their direct global-warming potential is tiny and their operating pressures match existing hardware. In practice, though, most low-GWP HFOs carry a mildly flammable A2L classification—requiring leak detectors and spark-proof relays—and worse, when leaked HFO molecules break down in the upper atmosphere, they form trifluoroacetic acid, a persistent forever-chemical that rains into groundwater. So retailers risk spending millions retrofitting into a fluid that European regulators may restrict next."
+        },
+        {
+          "speaker": "Ben",
+          "text": "Which is why everyone keeps pointing to natural refrigerants, especially transcritical carbon dioxide racks. Yet when I interviewed three regional supermarket contractors last week, they all flagged the exact same bottleneck: it isn't pipework metallurgy or summer ambient limits anymore—it's the chronic shortage of certified field technicians qualified to commission and troubleshoot high-pressure CO2 loops safely."
+        },
+        {
+          "speaker": "Prof. Mercer",
+          "text": "I'm completely with you there, Ben. Equipment manufacturers can ship racks faster than colleges can certify service engineers—if a store's transcritical loop trips at two in the morning and only two technicians in the county can service it, supermarkets lose entire aisles of chilled stock. Before we lock in your simulation architecture, let's summarise the four candidate fluids in your trade-off matrix. First, R-717, anhydrous ammonia—Nadia?"
+        },
+        {
+          "speaker": "Nadia",
+          "text": "Thermodynamically, ammonia is unbeatable—zero ozone depletion, zero GWP, and dirt cheap. Its binding constraint is acute toxicity: you simply cannot pipe direct-expansion ammonia through an occupied shopping aisle, so it's restricted to sealed rooftop plant rooms."
+        },
+        {
+          "speaker": "Ben",
+          "text": "Next is R-744, transcritical carbon dioxide. Non-toxic and non-flammable, yet operating pressures routinely exceed one hundred bar—demanding thick-walled copper-iron piping—and during warm southern summers its thermodynamic efficiency dips sharply unless you bolt on complex heat-recovery hardware."
+        },
+        {
+          "speaker": "Prof. Mercer",
+          "text": "Right. What about R-290, commercial propane?"
+        },
+        {
+          "speaker": "Ben",
+          "text": "Propane has gorgeous heat-transfer efficiency at modest pressures, but because it's highly flammable—class A3—safety codes impose tight charge-size ceilings per sealed circuit, confining direct propane loops largely to small self-contained plug-in display cabinets rather than central supermarket racks."
+        },
+        {
+          "speaker": "Nadia",
+          "text": "And fourth, the R-1234yf and related HFO blends I mentioned earlier: low direct GWP, yet rapid atmospheric degradation into persistent fluorinated acid in rainfall makes them vulnerable to looming PFAS chemical bans."
+        },
+        {
+          "speaker": "Prof. Mercer",
+          "text": "Clean summary across all four. Nadia, earlier you suggested solving ammonia's toxicity by fitting indirect ammonia-plus-secondary-fluid loops into every mid-sized urban grocery store. Ben, you looked unconvinced—why?"
+        },
+        {
+          "speaker": "Ben",
+          "text": "It makes total sense for massive cold-storage warehouses, sure. In a mid-sized urban grocery, though, adding an intermediate fluid loop means running secondary circulation pumps twenty-four hours a day and paying an extra temperature-lift penalty across the intermediate heat exchanger—which quietly erodes your annual energy efficiency."
+        },
+        {
+          "speaker": "Nadia",
+          "text": "Fair point—Wait, actually, for the warehouse case study in chapter four, we should still specify the exact secondary fluid used to keep ammonia isolated on the roof. Originally I wrote brine, though modern chilled-aisle loops overwhelmingly circulate food-grade propylene glycol—let's just call it glycol in the schematic so it's crystal clear."
+        },
+        {
+          "speaker": "Prof. Mercer",
+          "text": "Glycol is much better—far less corrosive than salt brine. Also, Ben, check your propane charge-limit table before submission. You cited the old 150-gram cap per sealed circuit; under the revised IEC safety standard for open-front commercial display cabinets, that ceiling was raised to 500 grams."
+        },
+        {
+          "speaker": "Ben",
+          "text": "Oh, good catch—I'll update 150 to 500 grams right away. And for our transcritical CO2 summer model, should we stick with a standard electronic expansion valve?"
+        },
+        {
+          "speaker": "Prof. Mercer",
+          "text": "No, an ordinary valve wastes too much throttling work above thirty degrees ambient. Swap the baseline valve in your model for a multi-ejector—specifically, model a two-phase ejector to recover expansion energy and boost compressor suction pressure."
+        }
+      ],
+      "questions": [
+        {
+          "number": 21,
+          "type": "MCQ",
+          "prompt": "Why does Nadia argue against treating synthetic HFO blends as a straightforward drop-in solution for supermarkets?",
+          "options": [
+            "A. HFO refrigerants operate at pressures three times higher than carbon dioxide",
+            "B. Mild flammability rules and atmospheric breakdown into persistent acid pose safety and regulatory risks",
+            "C. HFO fluids rapidly corrode standard stainless-steel evaporator coils"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Mild flammability rules and atmospheric breakdown into persistent acid pose safety and regulatory risks"
+          ],
+          "explanation": "Nadia notes HFOs carry an A2L mild-flammability rating and degrade in the atmosphere into persistent trifluoroacetic acid, risking future regulatory bans."
+        },
+        {
+          "number": 22,
+          "type": "MCQ",
+          "prompt": "What do Ben and Prof. Mercer agree is the chief practical bottleneck slowing wider adoption of transcritical CO2 supermarket racks?",
+          "options": [
+            "A. A severe shortage of certified engineers trained to service high-pressure CO2 loops",
+            "B. The inability of CO2 racks to operate in ambient temperatures above twenty degrees",
+            "C. Inadequate supply of heavy-walled copper-iron alloy pipework"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. A severe shortage of certified engineers trained to service high-pressure CO2 loops"
+          ],
+          "explanation": "Ben identifies the chronic shortage of certified field technicians as the main bottleneck, and Prof. Mercer strongly agrees."
+        },
+        {
+          "number": 23,
+          "type": "MATCHING",
+          "prompt": "Match R-717 (Anhydrous Ammonia) to its primary engineering constraint in the trade-off matrix:",
+          "options": [
+            "A. Acute toxicity prevents direct-expansion piping inside occupied shopping aisles",
+            "B. Very high pressures require heavy piping and extra heat recovery in warm weather",
+            "C. Strict flammable charge caps limit direct use to small self-contained display units",
+            "D. Atmospheric degradation yields persistent fluorinated acid facing chemical bans",
+            "E. Poor lubricant miscibility demands redesigned compressors below freezing"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Acute toxicity prevents direct-expansion piping inside occupied shopping aisles"
+          ],
+          "explanation": "Nadia explains ammonia's binding constraint is acute toxicity, confining it to sealed rooftop plant rooms."
+        },
+        {
+          "number": 24,
+          "type": "MATCHING",
+          "prompt": "Match R-744 (Transcritical Carbon Dioxide) to its primary engineering constraint in the trade-off matrix:",
+          "options": [
+            "A. Acute toxicity prevents direct-expansion piping inside occupied shopping aisles",
+            "B. Very high pressures require heavy piping and extra heat recovery in warm weather",
+            "C. Strict flammable charge caps limit direct use to small self-contained display units",
+            "D. Atmospheric degradation yields persistent fluorinated acid facing chemical bans",
+            "E. Poor lubricant miscibility demands redesigned compressors below freezing"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Very high pressures require heavy piping and extra heat recovery in warm weather"
+          ],
+          "explanation": "Ben notes R-744 pressures exceed 100 bar (requiring thick-walled piping) and summer efficiency dips without extra heat-recovery hardware."
+        },
+        {
+          "number": 25,
+          "type": "MATCHING",
+          "prompt": "Match R-290 (Commercial Propane) to its primary engineering constraint in the trade-off matrix:",
+          "options": [
+            "A. Acute toxicity prevents direct-expansion piping inside occupied shopping aisles",
+            "B. Very high pressures require heavy piping and extra heat recovery in warm weather",
+            "C. Strict flammable charge caps limit direct use to small self-contained display units",
+            "D. Atmospheric degradation yields persistent fluorinated acid facing chemical bans",
+            "E. Poor lubricant miscibility demands redesigned compressors below freezing"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Strict flammable charge caps limit direct use to small self-contained display units"
+          ],
+          "explanation": "Because propane is highly flammable (class A3), tight charge caps restrict it to small self-contained plug-in display cabinets."
+        },
+        {
+          "number": 26,
+          "type": "MATCHING",
+          "prompt": "Match R-1234yf and HFO blends to their primary engineering constraint in the trade-off matrix:",
+          "options": [
+            "A. Acute toxicity prevents direct-expansion piping inside occupied shopping aisles",
+            "B. Very high pressures require heavy piping and extra heat recovery in warm weather",
+            "C. Strict flammable charge caps limit direct use to small self-contained display units",
+            "D. Atmospheric degradation yields persistent fluorinated acid facing chemical bans",
+            "E. Poor lubricant miscibility demands redesigned compressors below freezing"
+          ],
+          "accepted_answers": [
+            "D",
+            "D. Atmospheric degradation yields persistent fluorinated acid facing chemical bans"
+          ],
+          "explanation": "Nadia highlights rapid atmospheric degradation into persistent fluorinated acid in rainfall, exposing HFOs to PFAS bans."
+        },
+        {
+          "number": 27,
+          "type": "MCQ",
+          "prompt": "How does Ben react to Nadia's suggestion of using indirect ammonia secondary loops in mid-sized urban grocery stores?",
+          "options": [
+            "A. He endorses it as the quickest low-cost retrofit for small urban branches",
+            "B. He warns that secondary fluids freeze solid inside chilled display aisles",
+            "C. He cautions that continuous pumping power and extra heat-exchange losses hurt energy efficiency"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. He cautions that continuous pumping power and extra heat-exchange losses hurt energy efficiency"
+          ],
+          "explanation": "Ben acknowledges it fits massive warehouses, but warns that 24-hour circulation pumps and extra temperature-lift penalties erode efficiency in mid-sized stores."
+        },
+        {
+          "number": 28,
+          "type": "FILL_BLANK",
+          "prompt": "Less corrosive secondary fluid Nadia selects instead of salt brine for the warehouse schematic: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "glycol"
+          ],
+          "explanation": "Nadia replaces brine with food-grade propylene glycol, calling it glycol in the schematic, which Prof. Mercer approves as far less corrosive."
+        },
+        {
+          "number": 29,
+          "type": "FILL_BLANK",
+          "prompt": "Updated maximum propane charge per sealed circuit allowed in open-front display cabinets: ______ grams (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "500",
+            "five hundred"
+          ],
+          "explanation": "Prof. Mercer corrects Ben's outdated 150-gram figure to the revised IEC ceiling of 500 grams."
+        },
+        {
+          "number": 30,
+          "type": "FILL_BLANK",
+          "prompt": "Expansion-recovery component Prof. Mercer instructs the pair to substitute for a baseline valve in their CO2 model: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "ejector"
+          ],
+          "explanation": "Prof. Mercer advises replacing the ordinary expansion valve with a two-phase ejector to recover throttling energy."
+        }
+      ]
+    },
+    {
+      "part": 4,
+      "title": "Part 4: Gadolinium-Free Magnetocaloric Heat Pumps for Commercial Cold Storage (Q31–40)",
+      "context": "You will hear a thermal-physics lecture examining how solid-state, gadolinium-free magnetocaloric heat pumps work and what materials barriers must be overcome for commercial cold storage.",
+      "script_turns": [
+        {
+          "speaker": "Dr. Henrik Lindqvist",
+          "text": "Good afternoon. Almost every commercial cold-storage warehouse on Earth still relies on the same basic vapour-compression cycle invented in the nineteenth century: compressing and evaporating volatile chemical fluids to pump heat out of chilled rooms. Yet vapour compression consumes nearly a fifth of global electricity and remains dogged by refrigerant leakage. Today I want to examine a genuinely solid-state alternative—magnetocaloric heat pumps—and specifically the push to build them without scarce rare-earth metals."
+        },
+        {
+          "speaker": "Dr. Henrik Lindqvist",
+          "text": "Firstly, how can a block of metal cool a warehouse without a single gram of gas refrigerant? The physics rests on reversible magnetic ordering. Inside a magnetocaloric alloy, atomic magnetic moments normally point in random directions. When an external magnetic field is applied, those dipoles snap into alignment, sharply lowering the material's magnetic entropy. Because total entropy in an isolated solid must be conserved, the crystal lattice compensates by vibrating faster—heating the alloy up. A circulating water-based fluid flushes that excess heat out to the ambient room. Once the magnetic field is removed, the dipoles randomise again, pulling thermal energy back out of the lattice and chilling the solid below its starting temperature."
+        },
+        {
+          "speaker": "Dr. Henrik Lindqvist",
+          "text": "Moving on from physics to practical engineering: a single magnetisation cycle shifts an alloy's temperature by only two to four kelvins—far too narrow to chill a commercial cold store on its own. To bridge a useful twenty-five-kelvin gap between a warm plant room and a chilled warehouse, engineers pack porous alloy beds into an Active Magnetic Regenerator. By oscillating a water-based heat-transfer fluid—often mixed with a mild corrosion inhibitor—back and forth in sync with the changing magnetic field, each cycle builds on the previous thermal gradient, steadily establishing a wide temperature span between the warm reject end and the cold storage cabinet. Even better, modern designs cascade eight to twelve distinct alloy layers with staggered transition points along the bed, ensuring every slice operates right at its peak magnetic sensitivity."
+        },
+        {
+          "speaker": "Dr. Henrik Lindqvist",
+          "text": "For three decades, almost every laboratory prototype relied on pure gadolinium, a rare-earth element whose magnetic transition—its Curie temperature—sits conveniently right near room temperature at roughly twenty degrees Celsius. However, gadolinium is prohibitively expensive for commercial refrigeration, concentrated in fragile supply chains, and carries a heavy mining footprint. Scaling magnetocaloric cooling to supermarkets demands gadolinium-free alloys forged from abundant elements."
+        },
+        {
+          "speaker": "Dr. Henrik Lindqvist",
+          "text": "In contrast to pure rare earths, two promising earth-abundant families—lanthanum-iron-silicon hydrides and manganese-iron-phosphorus-silicon alloys—undergo a sharp first-order magnetic phase transition. Rather than ordering gradually over a broad temperature band, their spins flip abruptly, unleashing a giant magnetocaloric effect that delivers substantially greater cooling power per unit of magnetic field."
+        },
+        {
+          "speaker": "Dr. Henrik Lindqvist",
+          "text": "Yet first-order alloys introduce two stubborn materials headaches. Firstly, there is thermal hysteresis—a lag between the transition temperature on heating and on cooling—which burns irreversible energy on every single cycle and drags down system efficiency. Secondly, because the magnetic transition couples tightly to an abrupt expansion and contraction of the crystal lattice, millions of rapid cycles induce severe mechanical cracking, eventually pulverising brittle porous plates into fine dust that clogs the fluid channels."
+        },
+        {
+          "speaker": "Dr. Henrik Lindqvist",
+          "text": "Furthermore, commercial cold-storage units cannot afford power-hungry superconducting electromagnets. Instead, engineers generate dense magnetic fields using rotating permanent-magnet assemblies arranged in a Halbach array—a clever geometric ring of magnets that intensifies flux inside the central regenerator bore while cancelling stray magnetic fields outside the casing so nearby electronics aren't disrupted."
+        },
+        {
+          "speaker": "Dr. Henrik Lindqvist",
+          "text": "Notably, materials scientists have recently overcome the disintegration hurdle by embedding fine manganese-alloy powders inside flexible epoxy-bonded composites rather than sintering rigid ceramic plates. The compliant polymer binder cushions the microscopic lattice jumps, letting layered regenerator beds survive tens of millions of cycles without fracturing. Even so, hydraulic bottlenecks remain: because viscous water drag and finite thermal conduction across packed spheres limit how fast heat can be extracted, rotary prototypes currently plateau near a cycling frequency of four hertz—limiting power density compared with compact compressors."
+        },
+        {
+          "speaker": "Dr. Henrik Lindqvist",
+          "text": "In conclusion, gadolinium-free magnetocaloric heat pumps will not displace massive industrial ammonia blast freezers anytime soon. Nevertheless, by eliminating volatile greenhouse refrigerants and noisy mechanical compressors, they offer a compelling, ultra-quiet, zero-GWP pathway for modular commercial cold-storage units—such as supermarket produce rooms and pharmaceutical chillers—where reliability and zero-leakage compliance matter most."
+        }
+      ],
+      "questions": [
+        {
+          "number": 31,
+          "type": "FILL_BLANK",
+          "prompt": "Magnetic property that drops sharply when an external field aligns atomic dipoles, causing the alloy to warm up: magnetic ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "entropy"
+          ],
+          "explanation": "Dr. Lindqvist explains that aligning dipoles sharply lowers magnetic entropy, forcing the crystal lattice to vibrate faster and heat up."
+        },
+        {
+          "number": 32,
+          "type": "FILL_BLANK",
+          "prompt": "Broad thermal difference built up across an active magnetic regenerator by oscillating fluid through porous beds: temperature ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "span"
+          ],
+          "explanation": "Oscillating fluid in sync with the magnetic field steadily establishes a wide temperature span between the warm and cold ends."
+        },
+        {
+          "number": 33,
+          "type": "FILL_BLANK",
+          "prompt": "Rare-earth benchmark element whose room-temperature Curie point made it standard in early laboratory prototypes: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "gadolinium"
+          ],
+          "explanation": "Early laboratory prototypes relied on pure gadolinium, which is too expensive and supply-constrained for commercial scaling."
+        },
+        {
+          "number": 34,
+          "type": "MCQ",
+          "prompt": "What key thermodynamic advantage do manganese-iron-phosphorus-silicon alloys offer over pure rare-earth benchmarks?",
+          "options": [
+            "A. A sharp first-order phase transition produces stronger cooling per unit of magnetic field",
+            "B. Their crystal lattice stays completely rigid during repeated magnetisation cycles",
+            "C. They transfer heat directly to chilled air without needing any liquid circulation"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. A sharp first-order phase transition produces stronger cooling per unit of magnetic field"
+          ],
+          "explanation": "First-order alloys flip spins abruptly, unleashing a giant magnetocaloric effect with substantially greater cooling power per unit of magnetic field."
+        },
+        {
+          "number": 35,
+          "type": "FILL_BLANK",
+          "prompt": "Irreversible cyclic energy loss caused by a temperature lag between heating and cooling transitions: thermal ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "hysteresis"
+          ],
+          "explanation": "Thermal hysteresis—a lag between heating and cooling transition temperatures—burns irreversible energy every cycle."
+        },
+        {
+          "number": 36,
+          "type": "FILL_BLANK",
+          "prompt": "Physical failure triggered by repeated crystal-lattice volume changes that can pulverise brittle alloy plates: mechanical ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "cracking"
+          ],
+          "explanation": "Abrupt crystal-lattice expansion and contraction over millions of cycles induces severe mechanical cracking."
+        },
+        {
+          "number": 37,
+          "type": "FILL_BLANK",
+          "prompt": "Permanent-magnet ring configuration that concentrates flux inside the regenerator bore while cancelling stray external fields: ______ array (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "Halbach"
+          ],
+          "explanation": "Engineers use rotating permanent magnets arranged in a Halbach array to intensify internal flux and cancel external stray fields."
+        },
+        {
+          "number": 38,
+          "type": "MCQ",
+          "prompt": "How have materials scientists prevented first-order alloy beds from breaking apart over millions of cycles?",
+          "options": [
+            "A. By sintering thicker rigid ceramic plates coated in protective nickel",
+            "B. By embedding fine alloy powders inside flexible epoxy-bonded composites",
+            "C. By submerging the magnet ring in pressurised liquid helium"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. By embedding fine alloy powders inside flexible epoxy-bonded composites"
+          ],
+          "explanation": "Instead of rigid sintered plates, embedding fine manganese-alloy powders in flexible epoxy-bonded composites cushions microscopic lattice jumps."
+        },
+        {
+          "number": 39,
+          "type": "FILL_BLANK",
+          "prompt": "Approximate cycling-frequency ceiling where rotary packed-sphere prototypes currently plateau due to fluid drag: ______ hertz (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "4",
+            "four"
+          ],
+          "explanation": "Viscous water drag and thermal conduction lag cause rotary prototypes to plateau near a cycling frequency of four hertz."
+        },
+        {
+          "number": 40,
+          "type": "MCQ",
+          "prompt": "What commercial niche does Dr. Lindqvist see as the most realistic near-term application for gadolinium-free magnetocaloric heat pumps?",
+          "options": [
+            "A. Replacing giant industrial ammonia blast freezers across global ports",
+            "B. Operating as cryogenic space-telescope coolers below ten kelvins",
+            "C. Delivering quiet, zero-GWP cooling for modular commercial cold-storage rooms"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Delivering quiet, zero-GWP cooling for modular commercial cold-storage rooms"
+          ],
+          "explanation": "Dr. Lindqvist concludes they won't displace huge ammonia blast freezers soon, but offer a quiet, zero-GWP pathway for modular commercial cold-storage units like produce rooms and pharmaceutical chillers."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,813 @@
+{
+  "mock_number": 19,
+  "exam_standard": "2026 CD-IELTS",
+  "pool_type": "practice_bank",
+  "difficulty_tier": "hard_band9",
+  "slug": "listening-hard-practice-19",
+  "title": "Hard Practice 19 — Equine Physiotherapy Visit, Volcanic Crater Rim & CRISPR Gene Drives",
+  "duration_minutes": 30,
+  "sections_json": [
+    {
+      "part": 1,
+      "title": "Part 1: Post-Operative Equine Hydrotherapy Booking & Rehab Protocol (Q1–10)",
+      "context": "You will hear a phone call between a rehabilitation coordinator at a Gloucestershire equine hydrotherapy centre and the owner of a retired eventing horse booking post-operative underwater treadmill sessions.",
+      "script_turns": [
+        {
+          "speaker": "Coordinator",
+          "text": "Good afternoon, Cotswold Equine Rehabilitation and Hydrotherapy Centre, Imogen speaking. How can I help?"
+        },
+        {
+          "speaker": "Owner",
+          "text": "Hello Imogen, my name's Gareth Pritchard. I've got a fourteen-year-old retired Irish Sport Horse gelding who's eight weeks post-surgery after a fetlock annular-ligament release. Our clinic recommended starting controlled underwater treadmill work to rebuild hindlimb symmetry."
+        },
+        {
+          "speaker": "Coordinator",
+          "text": "We see plenty of annular-ligament recoveries, Gareth. Because it's a post-operative referral, I need the surname of the orthopaedic surgeon who signed the discharge protocol—not your routine yard vet."
+        },
+        {
+          "speaker": "Owner",
+          "text": "Right—Dr Henderson is our local yard vet, so ignore him. The referral surgeon at the hospital is Dr Aldridge. That's A-L-D-R-I-D-G-E—sorry, make sure it's just one L, not double L: A-L-D-R-I-D-G-E."
+        },
+        {
+          "speaker": "Coordinator",
+          "text": "Aldridge with a single L, got it. Next, for our veterinary insurance log, could you read me your horse's passport registration reference?"
+        },
+        {
+          "speaker": "Owner",
+          "text": "Let me zoom in on this photo on my phone... it looks like IE-4082B. Wait—no, hang on, I've got the laminated passport right here on the kitchen counter. That middle digit isn't an eight, it's a nine: IE-4092B."
+        },
+        {
+          "speaker": "Coordinator",
+          "text": "IE-4092B, logged. Let me check Dr Aldridge's standard water-depth instructions for week-one ligament cases. Full swimming runs at one hundred and forty centimetres, and our generic rehab chart originally listed ninety-five centimetres, though he's recently revised early annular-ligament protocols down to eighty-five centimetres—deep enough for buoyancy without forcing excessive hock flexion, unlike shallow sixty-five-centimetre splashing."
+        },
+        {
+          "speaker": "Owner",
+          "text": "Eighty-five centimetres sounds sensible. Quick question: my friend took her dressage mare to a spa with heated water. Do you warm your treadmill tank?"
+        },
+        {
+          "speaker": "Coordinator",
+          "text": "No, we deliberately keep our water chilled at ten degrees Celsius. It's nothing to do with our ultraviolet filters or making horses drowsy; rather, cold water acts as a natural anti-inflammatory, limiting tendon swelling and post-exercise heat right while the horse is working."
+        },
+        {
+          "speaker": "Owner",
+          "text": "That makes complete sense. Could you confirm the session pricing? Your website mentioned seventy-five pounds for a one-off assessment, and sixty-two pounds per visit if you prepay ten conditioning sessions."
+        },
+        {
+          "speaker": "Coordinator",
+          "text": "Yes, though ten sessions is designed for fit competition horses rather than early rehab. Most post-operative owners choose our six-session rehabilitation package, which brings the rate down from seventy-five pounds to sixty-eight pounds per session, inclusive of gait video review."
+        },
+        {
+          "speaker": "Owner",
+          "text": "Let's book the six-session bundle at sixty-eight pounds each. When can we come in next week? Tuesday 25 March suits me best."
+        },
+        {
+          "speaker": "Coordinator",
+          "text": "Let's see—Tuesday 25 March at 9:00 a.m. is already taken by a National Hunt yard, and we've got a slot at 11:30 a.m. Would 11:30 work?"
+        },
+        {
+          "speaker": "Owner",
+          "text": "Actually, my neighbour who drives the horsebox doesn't finish his morning farrier run until half past twelve. Have you got anything early afternoon—say around 1:45 p.m.?"
+        },
+        {
+          "speaker": "Coordinator",
+          "text": "1:45 p.m. on Tuesday 25 March is wide open, so I've locked that in for you. Before you load him, there are two practical prep points. First, don't bother asking your farrier to pull his shoes or painting on waterproof hoof sealant; we just need you to pick out all four soles thoroughly and wash off any arena sand or mud so grit doesn't jam the submerged belt rollers."
+        },
+        {
+          "speaker": "Owner",
+          "text": "Easy enough—clean hooves, shoes stay on. What should I pack in the lorry for after he steps out?"
+        },
+        {
+          "speaker": "Coordinator",
+          "text": "Leave his travel boots off once we get near the ramp, and don't put a heavy turnout rug over a damp coat because it traps moisture. Instead, bring a breathable fleece cooler so we can walk him off gently under the solarium lamps."
+        },
+        {
+          "speaker": "Owner",
+          "text": "A fleece cooler—noted. How long will he actually walk on the belt on Tuesday? I read fit eventers do twenty-five minutes."
+        },
+        {
+          "speaker": "Coordinator",
+          "text": "They do, and by week two your gelding should build up to eighteen minutes. However, for Tuesday's introductory walk, we cap belt time strictly at twelve minutes so his tendons adapt gradually to water drag."
+        },
+        {
+          "speaker": "Owner",
+          "text": "Twelve minutes is plenty to start. Can I stand beside the tank rail to reassure him?"
+        },
+        {
+          "speaker": "Coordinator",
+          "text": "We actually ask owners to watch from behind the glass viewing partition during the first walk. It's not an insurance ban or a hoist-clearance issue—it's simply that horses constantly swing their heads toward familiar voices, which twists their spine and skews our baseline gait-symmetry recording."
+        }
+      ],
+      "questions": [
+        {
+          "number": 1,
+          "type": "FILL_BLANK",
+          "prompt": "Surname of the hospital orthopaedic surgeon who issued the hydrotherapy referral: Dr ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "Aldridge"
+          ],
+          "explanation": "Pritchard is the owner and Dr Henderson is the routine yard vet; the referring surgeon is Dr Aldridge (A-L-D-R-I-D-G-E)."
+        },
+        {
+          "number": 2,
+          "type": "FILL_BLANK",
+          "prompt": "Horse's verified passport registration reference for the clinic insurance log: ______ (WRITE LETTERS AND NUMBERS)",
+          "options": [],
+          "accepted_answers": [
+            "IE-4092B",
+            "IE4092B"
+          ],
+          "explanation": "Gareth initially misreads IE-4082B from a phone photo before checking the laminated passport and correcting it to IE-4092B."
+        },
+        {
+          "number": 3,
+          "type": "FILL_BLANK",
+          "prompt": "Prescribed week-one underwater treadmill depth for early annular-ligament recovery: ______ centimetres (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "85",
+            "eighty-five"
+          ],
+          "explanation": "140 cm is full swimming, 65 cm is shallow splashing, and 95 cm was the old generic chart; Dr Aldridge revised it down to 85 cm."
+        },
+        {
+          "number": 4,
+          "type": "MCQ",
+          "prompt": "Why does the centre keep its underwater treadmill water chilled to ten degrees Celsius?",
+          "options": [
+            "A. Cold water helps suppress tendon inflammation and post-exercise swelling",
+            "B. Heated water makes retired horses too relaxed to walk in a straight line",
+            "C. Higher water temperatures disrupt the ultraviolet filtration system"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Cold water helps suppress tendon inflammation and post-exercise swelling"
+          ],
+          "explanation": "Imogen explicitly rules out filter interference and drowsiness, explaining that chilled water acts as a natural anti-inflammatory."
+        },
+        {
+          "number": 5,
+          "type": "FILL_BLANK",
+          "prompt": "Per-session rate under the six-session post-operative rehabilitation bundle: £______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "68",
+            "sixty-eight"
+          ],
+          "explanation": "£75 is a single session and £62 is for a ten-session competition block; the six-session rehab bundle costs £68 per visit."
+        },
+        {
+          "number": 6,
+          "type": "FILL_BLANK",
+          "prompt": "Confirmed start time for the Tuesday 25 March introductory appointment: ______ p.m. (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "1:45",
+            "1.45"
+          ],
+          "explanation": "9:00 a.m. was booked and 11:30 a.m. clashed with the horsebox driver's schedule; they confirm 1:45 p.m."
+        },
+        {
+          "number": 7,
+          "type": "MCQ",
+          "prompt": "What hoof preparation must Gareth complete before travelling to the centre?",
+          "options": [
+            "A. Have his farrier remove all four shoes prior to the session",
+            "B. Coat the hoof walls with waterproof sealant to prevent softening",
+            "C. Pick out the soles and rinse away any arena sand or mud"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Pick out the soles and rinse away any arena sand or mud"
+          ],
+          "explanation": "Imogen tells Gareth not to pull shoes or apply sealant, asking only that hooves be picked out and washed free of sand and mud to protect the rollers."
+        },
+        {
+          "number": 8,
+          "type": "FILL_BLANK",
+          "prompt": "Lightweight rug Gareth should pack to dry the horse beneath the solarium lamps: fleece ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "cooler"
+          ],
+          "explanation": "Heavy turnout rugs trap damp heat; Imogen asks Gareth to bring a breathable fleece cooler instead."
+        },
+        {
+          "number": 9,
+          "type": "FILL_BLANK",
+          "prompt": "Maximum belt-walking time permitted during the first introductory session: ______ minutes (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "12",
+            "twelve"
+          ],
+          "explanation": "Fit eventers walk for 25 minutes and week-two rehab reaches 18 minutes, but session one is capped at 12 minutes."
+        },
+        {
+          "number": 10,
+          "type": "MCQ",
+          "prompt": "Why are owners asked to remain behind the glass partition during the initial treadmill walk?",
+          "options": [
+            "A. Liability rules bar visitors from standing on wet rubber walkways",
+            "B. Horses turn toward familiar owners, distorting baseline gait-symmetry footage",
+            "C. Handlers need clear floor space around the tank to operate the hoist"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Horses turn toward familiar owners, distorting baseline gait-symmetry footage"
+          ],
+          "explanation": "Imogen rules out insurance bans and hoist clearance, explaining that horses swing their heads toward familiar voices and twist their spine."
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "title": "Part 2: Torr Caldera National Geopark Visitor Centre & Rim Trail Orientation (Q11–20)",
+      "context": "You will hear a senior geopark ranger briefing hikers at the summit visitor centre of a dormant volcanic caldera and explaining the six lettered stations on the rim trail map.",
+      "script_turns": [
+        {
+          "speaker": "Ranger",
+          "text": "Welcome up to the summit of Torr Caldera National Geopark, everyone. I'm Ewan, senior duty ranger here on the rim. Before you set off around our volcanic loop, let me give you a quick geological briefing, a couple of weather updates, and a walkthrough of the rim map."
+        },
+        {
+          "speaker": "Ranger",
+          "text": "First, a common mix-up from older guidebooks: the outer basalt cone of Mount Torr began building roughly forty thousand years ago, yet the vast sunken basin you're staring into today is much younger. That catastrophic caldera-forming collapse eruption happened about fourteen thousand years ago—long before the last minor lava dome squeezed up on the eastern shore around six thousand five hundred years ago."
+        },
+        {
+          "speaker": "Ranger",
+          "text": "Looking down at the crater floor, you'll spot a striking pale yellow mineral terrace bordering the lake. Please don't climb over the rope fences to walk down there. It's not because obsidian shards will shred your boots—those lie up on the eastern ridge—nor are wading birds nesting on that barren shelf. Actually, that brittle yellow crust is paper-thin in places and conceals scalding acidic thermal pools sitting at ninety degrees just centimetres underneath."
+        },
+        {
+          "speaker": "Ranger",
+          "text": "Weather changes fast at this elevation. Normal afternoon gusts along the ridge run around fifty-five kilometres per hour, and our valley shuttle coaches keep running right up to ninety kilometres per hour. However, our automated safety gate closes the exposed eastern rim trail whenever sustained winds exceed seventy kilometres per hour—today we're sitting comfortably at forty, so the entire loop is open."
+        },
+        {
+          "speaker": "Ranger",
+          "text": "Speaking of the rim-to-valley shuttle, please note a timetable change introduced this month. We still run every thirty minutes and we still stop at the lower geothermal hot springs, so ignore rumours to the contrary. What has changed is the last coach down: instead of leaving at 6:00 p.m., the final departure from the summit has been brought forward to 5:15 p.m. so drivers clear the hairpin bends before dusk fog rolls into the gorge."
+        },
+        {
+          "speaker": "Ranger",
+          "text": "Before we open the maps, everybody always asks why the crater lake glows such an electric turquoise. Visitors usually guess dissolved copper ore or microscopic green algae, yet the lake is far too acidic for algae to survive and contains almost no copper. The colour actually comes from sunlight scattering off fine suspended silica particles washed continuously out of the volcanic ash walls."
+        },
+        {
+          "speaker": "Ranger",
+          "text": "Now unfold your Rim Trail Map. Everything is oriented around the Central Rim Overlook Plaza where we're standing, with the sunken crater lake directly north of us. Six lettered stations—Stations A through F—ring the plaza."
+        },
+        {
+          "speaker": "Ranger",
+          "text": "Start directly east of the plaza, adjacent to the little timber seismograph hut: that's Station C, our Live Seismic Telemetry Pavilion. Originally the scrolling drum seismographs sat inside the main visitor lobby, though visitors' heavy hiking boots vibrated the floor and corrupted the traces, so we moved the whole pavilion out onto solid bedrock at Station C."
+        },
+        {
+          "speaker": "Ranger",
+          "text": "From the plaza, head north-west onto the dark basalt promontory jutting out over the crater lake to reach Station A. That's the Geothermal Fumarole Viewing Deck—stand by the cedar rail and you'll see faint wisps of steam curling out of sulphur vents along the inner cliff."
+        },
+        {
+          "speaker": "Ranger",
+          "text": "Now trace the sheltered pine boardwalk running west from the plaza to Station F. Tucked among the pines is the Pumice and Tephra Core-Sample Shelter, sited there specifically so the trees shield our fragile volcanic ash cores from prevailing easterly gales."
+        },
+        {
+          "speaker": "Ranger",
+          "text": "Cross back past the plaza toward the north-east rim terrace, just beyond the gleaming black obsidian scree slope, to find Station B. That marks the start of the Caldera Flora and Lichen Boardwalk, where magnifying lenses let you inspect pioneer crustose lichens colonising bare lava."
+        },
+        {
+          "speaker": "Ranger",
+          "text": "Finally, look south of the plaza. Directly south behind the round rainwater cistern sits Station E—that's our locked Rangers' Equipment Depot, off-limits to the public. Instead, if a sudden squall catches you, head slightly east to Station D in the south-east clearing directly opposite the shuttle bus turning circle: that stone-walled cabin is the Emergency Weather Refuge and First-Aid Bothy, stocked with foil blankets and a landline radio."
+        }
+      ],
+      "questions": [
+        {
+          "number": 11,
+          "type": "FILL_BLANK",
+          "prompt": "Approximate time ago when the main caldera-forming collapse eruption occurred: ______ years ago (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "14000",
+            "14,000",
+            "fourteen thousand"
+          ],
+          "explanation": "40,000 years ago was when the outer cone began building and 6,500 years ago was the minor lava dome; the caldera collapse happened 14,000 years ago."
+        },
+        {
+          "number": 12,
+          "type": "MCQ",
+          "prompt": "Why are hikers prohibited from stepping onto the pale yellow terrace beside the crater lake?",
+          "options": [
+            "A. Fragile mineral crusts hide scalding acidic pools directly below",
+            "B. Sharp volcanic obsidian fragments quickly slice through hiking boots",
+            "C. Rare wading birds are nesting across the sheltered shoreline"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Fragile mineral crusts hide scalding acidic pools directly below"
+          ],
+          "explanation": "Ewan notes obsidian is on the eastern ridge and no birds nest on the barren shelf; the thin crust conceals 90-degree acidic pools."
+        },
+        {
+          "number": 13,
+          "type": "FILL_BLANK",
+          "prompt": "Sustained wind-speed threshold that triggers automatic closure of the eastern rim trail: above ______ kilometres per hour (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "70",
+            "seventy"
+          ],
+          "explanation": "55 km/h is a normal afternoon gust and 90 km/h stops the shuttle coaches; the exposed eastern rim trail closes above 70 km/h."
+        },
+        {
+          "number": 14,
+          "type": "MCQ",
+          "prompt": "What change has recently been made to the rim-to-valley shuttle service?",
+          "options": [
+            "A. Coach frequency has been reduced from half-hourly to hourly",
+            "B. Drivers have dropped the intermediate stop at the geothermal springs",
+            "C. The final descent leaves earlier to avoid evening fog on the bends"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. The final descent leaves earlier to avoid evening fog on the bends"
+          ],
+          "explanation": "Frequency (30 mins) and the hot-springs stop are unchanged, but the last summit departure moved forward from 6:00 p.m. to 5:15 p.m. to beat dusk fog."
+        },
+        {
+          "number": 15,
+          "type": "FILL_BLANK",
+          "prompt": "Suspended mineral responsible for scattering light into the lake's bright turquoise colour: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "silica"
+          ],
+          "explanation": "Ewan dismisses copper ore and algae, explaining that fine suspended silica particles washed from ash walls scatter sunlight."
+        },
+        {
+          "number": 16,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Where is the Live Seismic Telemetry Pavilion now situated?",
+          "options": [
+            "A. Station A (North-west basalt promontory overlooking the crater lake)",
+            "B. Station B (North-east rim terrace beyond the obsidian scree slope)",
+            "C. Station C (East of the plaza adjacent to the timber seismograph hut)",
+            "D. Station D (South-east clearing opposite the shuttle turning circle)",
+            "E. Station E (Directly south of the plaza behind the rainwater cistern)",
+            "F. Station F (West along the sheltered pine boardwalk)"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Station C (East of the plaza adjacent to the timber seismograph hut)"
+          ],
+          "explanation": "Relocated out of the main lobby to avoid boot vibration, the Live Seismic Telemetry Pavilion sits on bedrock at Station C east of the plaza."
+        },
+        {
+          "number": 17,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Which station marks the Geothermal Fumarole Viewing Deck?",
+          "options": [
+            "A. Station A (North-west basalt promontory overlooking the crater lake)",
+            "B. Station B (North-east rim terrace beyond the obsidian scree slope)",
+            "C. Station C (East of the plaza adjacent to the timber seismograph hut)",
+            "D. Station D (South-east clearing opposite the shuttle turning circle)",
+            "E. Station E (Directly south of the plaza behind the rainwater cistern)",
+            "F. Station F (West along the sheltered pine boardwalk)"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Station A (North-west basalt promontory overlooking the crater lake)"
+          ],
+          "explanation": "Station A sits on the north-west basalt promontory jutting over the crater lake, overlooking steaming sulphur vents."
+        },
+        {
+          "number": 18,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Where is the Pumice and Tephra Core-Sample Shelter located?",
+          "options": [
+            "A. Station A (North-west basalt promontory overlooking the crater lake)",
+            "B. Station B (North-east rim terrace beyond the obsidian scree slope)",
+            "C. Station C (East of the plaza adjacent to the timber seismograph hut)",
+            "D. Station D (South-east clearing opposite the shuttle turning circle)",
+            "E. Station E (Directly south of the plaza behind the rainwater cistern)",
+            "F. Station F (West along the sheltered pine boardwalk)"
+          ],
+          "accepted_answers": [
+            "F",
+            "F. Station F (West along the sheltered pine boardwalk)"
+          ],
+          "explanation": "Tucked among the pines west of the plaza to shield ash cores from easterly gales, the shelter is at Station F."
+        },
+        {
+          "number": 19,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Which station marks the start of the Caldera Flora and Lichen Boardwalk?",
+          "options": [
+            "A. Station A (North-west basalt promontory overlooking the crater lake)",
+            "B. Station B (North-east rim terrace beyond the obsidian scree slope)",
+            "C. Station C (East of the plaza adjacent to the timber seismograph hut)",
+            "D. Station D (South-east clearing opposite the shuttle turning circle)",
+            "E. Station E (Directly south of the plaza behind the rainwater cistern)",
+            "F. Station F (West along the sheltered pine boardwalk)"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Station B (North-east rim terrace beyond the obsidian scree slope)"
+          ],
+          "explanation": "On the north-east rim terrace just beyond the obsidian scree slope lies Station B, the Flora and Lichen Boardwalk."
+        },
+        {
+          "number": 20,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Where can hikers shelter at the Emergency Weather Refuge and First-Aid Bothy?",
+          "options": [
+            "A. Station A (North-west basalt promontory overlooking the crater lake)",
+            "B. Station B (North-east rim terrace beyond the obsidian scree slope)",
+            "C. Station C (East of the plaza adjacent to the timber seismograph hut)",
+            "D. Station D (South-east clearing opposite the shuttle turning circle)",
+            "E. Station E (Directly south of the plaza behind the rainwater cistern)",
+            "F. Station F (West along the sheltered pine boardwalk)"
+          ],
+          "accepted_answers": [
+            "D",
+            "D. Station D (South-east clearing opposite the shuttle turning circle)"
+          ],
+          "explanation": "Station E is the locked equipment depot; the Emergency Weather Refuge and First-Aid Bothy is at Station D opposite the shuttle turning circle."
+        }
+      ]
+    },
+    {
+      "part": 3,
+      "title": "Part 3: Conservation Biology Tutorial on Island Rodent-Eradication Gene Drives (Q21–30)",
+      "context": "You will hear two postgraduate biology students, Freya and Owen, debating the ecological risks and governance of using engineered gene drives to eradicate invasive rodents on oceanic seabird islands with their supervisor, Dr. Patel.",
+      "script_turns": [
+        {
+          "speaker": "Dr. Patel",
+          "text": "Let's dive into your tutorial brief on synthetic gene drives for island rodent eradication. Owen, you opened by questioning whether conservation agencies can keep relying on helicopter drops of anticoagulant rodenticide across remote seabird islands. What's your core objection?"
+        },
+        {
+          "speaker": "Owen",
+          "text": "Don't get me wrong—aerial baiting has cleared hundreds of small islets. Yet on larger inhabited islands, broadcasting second-generation poison causes severe secondary mortality in scavenging raptors and native owls. Worse still, if a single pregnant stowaway rat slips ashore from a supply boat two years later, you're stuck funding another multi-million-pound toxic drop all over again."
+        },
+        {
+          "speaker": "Freya",
+          "text": "That's the exact appeal of a species-specific suppression gene drive: zero chemical residue and no threat to non-target birds. Even so, I remain deeply uneasy about releasing any self-propagating global drive on an island, no matter how isolated it looks on a map."
+        },
+        {
+          "speaker": "Dr. Patel",
+          "text": "I'm completely with you there, Freya. Oceanic islands aren't hermetically sealed laboratories—fishing trawlers and cargo barges move constantly. If even a handful of mice carrying an uncontained suppression drive escaped onto a mainland continent, they could theoretically crash native rodent populations that predators depend on, causing irreversible ecosystem collapse."
+        },
+        {
+          "speaker": "Freya",
+          "text": "Exactly—that's why any serious proposal has to guarantee spatial confinement. Let's run through the four technical and governance proposals we reviewed in our seminar packet."
+        },
+        {
+          "speaker": "Dr. Patel",
+          "text": "Good idea. Incidentally, before anyone mentions winter bottlenecks, our literature check showed none of these four proposals misjudged post-winter rodent recovery—their weaknesses lie elsewhere. Owen, start with the Locally Fixed Allele Targeting Proposal."
+        },
+        {
+          "speaker": "Owen",
+          "text": "Clever concept on paper: because island mice have been genetically isolated for centuries, you design the drive to cut only private DNA variants fixed on that island, so an escapee couldn't spread on the mainland. However, genomic surveys of continental mouse populations are still patchy—if that supposedly 'private' allele actually lingers at even two percent frequency onshore, containment fails."
+        },
+        {
+          "speaker": "Freya",
+          "text": "Next, the Daisy-Chain Self-Limiting Drive Model tries to solve escape risk by linking drive elements in a finite genetic chain that runs out of fuel after a set number of generations. The catch is operational: because the drive steadily burns out, wildlife managers have to rear and release huge waves of engineered males continuously, which wipes out the cost advantage over conventional trapping."
+        },
+        {
+          "speaker": "Dr. Patel",
+          "text": "Right—containment at the expense of affordability. What did you make of the Transboundary Maritime Biosecurity Protocol?"
+        },
+        {
+          "speaker": "Owen",
+          "text": "Honestly, it's toothless. It outlines neat shipping-inspection checklists, yet it's structured purely as voluntary guidance. If engineered rodents accidentally cross maritime borders into a neighbouring country's waters, there are no binding international liability rules or compensation mechanisms to resolve who pays for remediation."
+        },
+        {
+          "speaker": "Freya",
+          "text": "And fourth, the Assortative-Mating Field Simulation looked rosy only because its equations assumed random mate choice. In reality, behavioural trials show wild island females frequently reject laboratory-reared engineered males in favour of wild rivals, which dramatically slows suppression in the field."
+        },
+        {
+          "speaker": "Dr. Patel",
+          "text": "Sharp critiques across all four. Freya, you also analysed the public consultation report from the hypothetical Hebridean pilot island. What was your main takeaway?"
+        },
+        {
+          "speaker": "Freya",
+          "text": "Initially I thought better science-communication pamphlets would win islanders over. Reading the transcripts changed my mind: local crofters and lobster fishers resented being treated as an audience at one-way information briefings. They insisted that any legitimate trial must grant the island community formal veto power before regulators issue a release licence."
+        },
+        {
+          "speaker": "Dr. Patel",
+          "text": "Co-governance with genuine veto rights—that's non-negotiable now. Turning to laboratory safety hurdles before anyone even contemplates a contained island pen: early regulatory drafts suggested ten generations of indoor cage trials to check for drive stability. After recent resistance surprises, agencies now expect a minimum of twenty generations in bio-secure enclosures."
+        },
+        {
+          "speaker": "Owen",
+          "text": "Twenty generations in mice is several years of lab work, though it's justified given what's at stake. In our case-study introduction, should we keep the focus on puffins and gannets as the main victims of invasive mice?"
+        },
+        {
+          "speaker": "Freya",
+          "text": "Actually, adult gannets and puffins are bulky enough to fend off mice most of the time. The species being driven to local extinction on those South Atlantic and North Atlantic islets are tiny burrow-nesting petrels, whose unattended chicks are eaten alive underground. Let's centre the ecological rationale on petrels."
+        },
+        {
+          "speaker": "Dr. Patel",
+          "text": "Much stronger biological precision. Lastly, for your joint policy memo due next Thursday: originally the handbook specified four thousand words, didn't it? Since I'm asking you to cut the generic literature-review chapter and focus purely on risk governance, let's bring the revised limit down to two thousand five hundred words."
+        }
+      ],
+      "questions": [
+        {
+          "number": 21,
+          "type": "MCQ",
+          "prompt": "Why does Owen criticise continued reliance on aerial anticoagulant bait drops for larger seabird islands?",
+          "options": [
+            "A. Helicopters disturb seabird colonies during peak courtship display",
+            "B. Island rodents have evolved complete metabolic immunity to anticoagulants",
+            "C. Poisoned bait harms scavenging raptors and requires costly repeats after reinvasions"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Poisoned bait harms scavenging raptors and requires costly repeats after reinvasions"
+          ],
+          "explanation": "Owen points to secondary mortality in raptors and owls, plus the need to fund multi-million-pound re-applications whenever a stowaway rat returns."
+        },
+        {
+          "number": 22,
+          "type": "MCQ",
+          "prompt": "What risk do Freya and Dr. Patel both agree makes uncontained global suppression drives unacceptable on islands?",
+          "options": [
+            "A. Escaped engineered rodents could spread onto continents and destabilise native food webs",
+            "B. Engineered mice might hybridise with native shrews and voles on the island",
+            "C. Removing rodents too rapidly would trigger explosive insect outbreaks"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Escaped engineered rodents could spread onto continents and destabilise native food webs"
+          ],
+          "explanation": "Freya expresses unease about global drives on islands, and Dr. Patel agrees stowaways reaching a mainland could crash native rodent populations and ecosystems."
+        },
+        {
+          "number": 23,
+          "type": "MATCHING",
+          "prompt": "Match the Locally Fixed Allele Targeting Proposal to the critical limitation identified:",
+          "options": [
+            "A. Relies on island-specific alleles that may still exist at low frequency on the mainland",
+            "B. Demands continuous mass releases of engineered males, eroding cost advantages over trapping",
+            "C. Lacks binding international liability rules if engineered animals cross maritime borders",
+            "D. Fails to account for behavioural avoidance of engineered males by wild females",
+            "E. Overestimates how quickly wild rodent populations recover after a winter bottleneck"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Relies on island-specific alleles that may still exist at low frequency on the mainland"
+          ],
+          "explanation": "Owen warns that incomplete continental genomic surveys could miss supposedly private alleles lingering at low frequency onshore."
+        },
+        {
+          "number": 24,
+          "type": "MATCHING",
+          "prompt": "Match the Daisy-Chain Self-Limiting Drive Model to the critical limitation identified:",
+          "options": [
+            "A. Relies on island-specific alleles that may still exist at low frequency on the mainland",
+            "B. Demands continuous mass releases of engineered males, eroding cost advantages over trapping",
+            "C. Lacks binding international liability rules if engineered animals cross maritime borders",
+            "D. Fails to account for behavioural avoidance of engineered males by wild females",
+            "E. Overestimates how quickly wild rodent populations recover after a winter bottleneck"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Demands continuous mass releases of engineered males, eroding cost advantages over trapping"
+          ],
+          "explanation": "Freya explains that because daisy-chain drives burn out, managers must continuously rear and release large waves of engineered males, erasing cost savings."
+        },
+        {
+          "number": 25,
+          "type": "MATCHING",
+          "prompt": "Match the Transboundary Maritime Biosecurity Protocol to the critical limitation identified:",
+          "options": [
+            "A. Relies on island-specific alleles that may still exist at low frequency on the mainland",
+            "B. Demands continuous mass releases of engineered males, eroding cost advantages over trapping",
+            "C. Lacks binding international liability rules if engineered animals cross maritime borders",
+            "D. Fails to account for behavioural avoidance of engineered males by wild females",
+            "E. Overestimates how quickly wild rodent populations recover after a winter bottleneck"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Lacks binding international liability rules if engineered animals cross maritime borders"
+          ],
+          "explanation": "Owen calls the protocol toothless because it is voluntary and lacks enforceable international liability or remediation compensation."
+        },
+        {
+          "number": 26,
+          "type": "MATCHING",
+          "prompt": "Match the Assortative-Mating Field Simulation to the critical limitation identified:",
+          "options": [
+            "A. Relies on island-specific alleles that may still exist at low frequency on the mainland",
+            "B. Demands continuous mass releases of engineered males, eroding cost advantages over trapping",
+            "C. Lacks binding international liability rules if engineered animals cross maritime borders",
+            "D. Fails to account for behavioural avoidance of engineered males by wild females",
+            "E. Overestimates how quickly wild rodent populations recover after a winter bottleneck"
+          ],
+          "accepted_answers": [
+            "D",
+            "D. Fails to account for behavioural avoidance of engineered males by wild females"
+          ],
+          "explanation": "Freya notes the simulation assumed random mating, overlooking trials showing wild island females often reject lab-reared engineered males."
+        },
+        {
+          "number": 27,
+          "type": "MCQ",
+          "prompt": "What conclusion did Freya reach after reading the Hebridean pilot-island consultation transcripts?",
+          "options": [
+            "A. Clearer printed brochures are sufficient to resolve local scepticism",
+            "B. Residents require formal veto authority before any field release is approved",
+            "C. Financial compensation for lobster fishers should precede scientific review"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Residents require formal veto authority before any field release is approved"
+          ],
+          "explanation": "Freya moved away from thinking pamphlets would suffice, concluding that islanders resented one-way briefings and demanded formal veto power."
+        },
+        {
+          "number": 28,
+          "type": "FILL_BLANK",
+          "prompt": "Minimum number of indoor bio-secure generations regulators now expect before considering island pens: ______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "20",
+            "twenty"
+          ],
+          "explanation": "Early drafts proposed 10 generations, but Dr. Patel states regulators now expect at least 20 generations of indoor cage trials."
+        },
+        {
+          "number": 29,
+          "type": "FILL_BLANK",
+          "prompt": "Small burrow-nesting seabirds Freya chooses as the primary ecological focus of the case study: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "petrels"
+          ],
+          "explanation": "Gannets and puffins can usually fend off mice, whereas tiny burrow-nesting petrels face local extinction from mouse predation."
+        },
+        {
+          "number": 30,
+          "type": "FILL_BLANK",
+          "prompt": "Revised maximum length for the students' joint risk-governance policy memo: ______ words (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "2500",
+            "2,500",
+            "two thousand five hundred"
+          ],
+          "explanation": "Originally set at 4,000 words, Dr. Patel cuts the generic literature review and lowers the limit to 2,500 words."
+        }
+      ]
+    },
+    {
+      "part": 4,
+      "title": "Part 4: Homing-Endonuclease Split Gene Drives & Resistance-Allele Dynamics (Q31–40)",
+      "context": "You will hear an evolutionary-genetics lecture explaining how split CRISPR homing gene drives achieve biosafety containment and why DNA-repair resistance alleles remain the central barrier to durable population suppression.",
+      "script_turns": [
+        {
+          "speaker": "Prof. Eleanor Vance",
+          "text": "Good morning, everyone. Under standard Mendelian inheritance, any given allele on a paired chromosome stands an equal fifty-percent chance of passing into a gamete. Over the past decade, molecular geneticists have built synthetic homing-endonuclease gene drives—typically powered by CRISPR-Cas9—that shatter that fifty-percent ceiling, pushing transmission rates past ninety-five percent within a handful of generations."
+        },
+        {
+          "speaker": "Prof. Eleanor Vance",
+          "text": "Firstly, let's review the molecular engine behind super-Mendelian homing. In a heterozygous organism carrying one engineered drive chromosome and one wild-type counterpart, the drive expresses a Cas9 enzyme guided to a precise sequence on the uncut wild-type chromosome, creating a double-strand DNA break. Crucially, the cell's own repair machinery then attempts to mend that break using the intact drive chromosome as a template—a pathway called homology-directed repair. By hijacking homology-directed repair inside germline cells, the construct copies itself directly across, converting a heterozygote into a homozygote so nearly every sperm or egg inherits the drive."
+        },
+        {
+          "speaker": "Prof. Eleanor Vance",
+          "text": "However, an intact autonomous drive carries an obvious ecological hazard: once released, even minimal migration can carry it far beyond a target region. Turning now to biosafety engineering, researchers developed split gene drives to impose intrinsic spatial and temporal confinement. Rather than packing every component into a single linked cassette, a split drive separates the guide RNA from the Cas9 nuclease, placing the Cas9 nuclease on a completely unlinked chromosome. The guide-RNA element can only home and copy itself when both elements happen to co-occur in the same individual. Because the unlinked Cas9 nuclease cannot copy itself and follows ordinary Mendelian inheritance—often carrying a slight fitness penalty—its frequency steadily declines over generations, causing the drive to self-extinguish unless topped up locally."
+        },
+        {
+          "speaker": "Prof. Eleanor Vance",
+          "text": "Nevertheless, whether a drive is autonomous or split, its single toughest adversary is Darwinian evolution in the form of resistance alleles. When Cas9 cleaves the wild-type target site, the cell does not inevitably choose clean homology-directed repair. Frequently, it stitches the severed DNA ends straight back together through an error-prone pathway known as non-homologous end joining. This quick-and-dirty patch leaves behind tiny insertions or deletions—collectively termed indels—at the cut site. Because those altered bases no longer match the guide RNA, the mutated chromosome becomes completely immune to further Cas9 cleavage."
+        },
+        {
+          "speaker": "Prof. Eleanor Vance",
+          "text": "Notably, evolutionary modellers divide these cleavage-resistant mutations into two sharply different categories. Loss-of-function alleles, labelled r2, disrupt the target gene's protein product; for a population-suppression drive targeting female fertility, r2 alleles are largely benign because they still impair reproduction. In contrast, functional resistance alleles—known as r1—alter the DNA sequence just enough to block Cas9 cutting while leaving the underlying protein fully active. Even if r1 mutations arise at a rate of one in ten thousand cuts, natural selection overwhelmingly favours fertile r1 carriers over drive-bearing rivals, sweeping resistance to fixation and rescuing the target pest population from collapse."
+        },
+        {
+          "speaker": "Prof. Eleanor Vance",
+          "text": "Furthermore, cage trials in fruit flies and mosquitoes revealed an unexpected timing flaw that accelerates resistance formation. When a drive-carrying mother produces eggs, leftover Cas9 protein and messenger RNA are often deposited directly into the unfertilised egg cytoplasm. Moments after fertilisation, this maternal spillover cleaves the incoming paternal chromosome inside the early embryo—a stage when homologous chromosomes aren't aligned for germline copying. Consequently, embryonic cutting funnels almost exclusively into error-prone end joining, flooding the next generation with freshly minted resistance alleles. To curb this maternal effect, geneticists screen tightly regulated germline promoters that switch Cas9 on only inside developing sperm or egg precursor cells, keeping the egg cytoplasm clean."
+        },
+        {
+          "speaker": "Prof. Eleanor Vance",
+          "text": "Alongside tighter promoter timing, two complementary molecular defences have reshaped drive design. The first is multiplexing—encoding several distinct guide RNAs in tandem within the same drive cassette so Cas9 cuts multiple neighbouring sites simultaneously. In landmark mosquito cage trials, a single guide RNA succumbed to resistance within five generations, and two guides merely delayed failure, whereas multiplexing four tandem guide RNAs drove functional resistance formation below detectable limits because simultaneous viable mutations across all four sites become vanishingly improbable."
+        },
+        {
+          "speaker": "Prof. Eleanor Vance",
+          "text": "The second defence targets ultra-conserved structural bottlenecks where evolution has virtually no wiggle room. In the malaria vector Anopheles gambiae, for example, engineers aimed a homing drive at a conserved female-specific splice junction inside the doublesex gene. Because almost any nucleotide change at that doublesex boundary destroys female fertility rather than producing a viable r1 allele, laboratory populations crashed completely without evolving functional resistance."
+        },
+        {
+          "speaker": "Prof. Eleanor Vance",
+          "text": "In conclusion, split gene drives illustrate a subtle engineering tension that field ecologists cannot ignore. Tightening genetic containment by unlinking Cas9 and keeping release numbers modest protects non-target ecosystems, yet it simultaneously narrows the demographic window available to suppress a pest before resistance alleles gain a foothold. Future field-ready systems will therefore have to co-engineer spatial confinement and evolutionary durability together—treating molecular design and population dynamics as a single coupled problem."
+        }
+      ],
+      "questions": [
+        {
+          "number": 31,
+          "type": "FILL_BLANK",
+          "prompt": "Template-based cellular DNA repair pathway co-opted by homing drives to convert heterozygotes into homozygotes: ______-directed repair (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "homology"
+          ],
+          "explanation": "Prof. Vance explains that homing drives hijack homology-directed repair in germline cells so the intact drive chromosome serves as a copying template."
+        },
+        {
+          "number": 32,
+          "type": "FILL_BLANK",
+          "prompt": "Cleaving enzyme placed on an unlinked chromosome apart from the guide RNA in a split-drive system: Cas9 ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "nuclease"
+          ],
+          "explanation": "A split drive separates the guide RNA from the Cas9 nuclease onto an unlinked chromosome so Cas9 follows normal Mendelian inheritance and dilutes out."
+        },
+        {
+          "number": 33,
+          "type": "FILL_BLANK",
+          "prompt": "Small sequence insertions or deletions introduced by error-prone end joining that prevent repeat Cas9 cutting: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "indels"
+          ],
+          "explanation": "Non-homologous end joining leaves tiny insertions or deletions—termed indels—that stop the guide RNA recognising the site."
+        },
+        {
+          "number": 34,
+          "type": "MCQ",
+          "prompt": "Why are r1 resistance alleles far more destructive to a suppression gene drive than r2 alleles?",
+          "options": [
+            "A. r1 alleles cause immediate lethality in heterozygous embryos",
+            "B. r1 alleles maintain normal gene activity while resisting cleavage, so selection spreads them rapidly",
+            "C. r1 alleles permanently silence the unlinked Cas9 chromosome"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. r1 alleles maintain normal gene activity while resisting cleavage, so selection spreads them rapidly"
+          ],
+          "explanation": "Unlike loss-of-function r2 alleles that still impair fertility, functional r1 alleles preserve protein activity while blocking Cas9, letting natural selection sweep them to fixation."
+        },
+        {
+          "number": 35,
+          "type": "FILL_BLANK",
+          "prompt": "Developmental stage during which maternally deposited Cas9 cuts the paternal chromosome and generates end-joining mutations: early ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "embryo"
+          ],
+          "explanation": "Maternal Cas9 spillover cleaves the incoming paternal chromosome in the early embryo before homologous alignment for HDR is possible."
+        },
+        {
+          "number": 36,
+          "type": "FILL_BLANK",
+          "prompt": "Tightly regulated genetic switches used to confine Cas9 expression exclusively to reproductive precursor cells: germline ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "promoters"
+          ],
+          "explanation": "To prevent maternal deposition in the egg cytoplasm, geneticists screen germline promoters active only in sperm or egg precursor cells."
+        },
+        {
+          "number": 37,
+          "type": "FILL_BLANK",
+          "prompt": "Molecular strategy of combining several distinct guide RNAs in one cassette to cleave neighbouring target sites at once: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "multiplexing"
+          ],
+          "explanation": "Multiplexing encodes multiple guide RNAs in tandem so simultaneous viable mutations across all cut sites become vanishingly unlikely."
+        },
+        {
+          "number": 38,
+          "type": "FILL_BLANK",
+          "prompt": "Number of tandem guide RNAs in the mosquito cage trials that suppressed functional resistance below detectable levels: ______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "4",
+            "four"
+          ],
+          "explanation": "A single guide failed in 5 generations and two guides only delayed resistance, whereas four tandem guide RNAs kept functional resistance undetectable."
+        },
+        {
+          "number": 39,
+          "type": "FILL_BLANK",
+          "prompt": "Conserved mosquito female-fertility gene targeted at a splice junction to prevent viable resistance evolution: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "doublesex"
+          ],
+          "explanation": "Targeting a conserved female-specific splice junction in the doublesex gene ensured nearly any cut-site mutation caused sterility rather than viable r1 resistance."
+        },
+        {
+          "number": 40,
+          "type": "MCQ",
+          "prompt": "What central engineering trade-off does Prof. Vance highlight in her closing remarks on split gene drives?",
+          "options": [
+            "A. Split drives can never function in mammalian species due to slow reproduction",
+            "B. Multiplexing guide RNAs eliminates the need for spatial containment on islands",
+            "C. Stronger genetic containment also shrinks the time window to achieve suppression before resistance emerges"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Stronger genetic containment also shrinks the time window to achieve suppression before resistance emerges"
+          ],
+          "explanation": "Prof. Vance concludes that tighter confinement protects non-target ecosystems but narrows the demographic window to suppress a pest before resistance alleles take hold."
+        }
+      ]
+    }
+  ]
+}

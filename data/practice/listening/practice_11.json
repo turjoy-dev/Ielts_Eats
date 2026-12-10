@@ -1,0 +1,781 @@
+{
+  "mock_number": 11,
+  "exam_standard": "2026 CD-IELTS",
+  "pool_type": "practice_bank",
+  "difficulty_tier": "hard_band9",
+  "slug": "listening-hard-practice-11",
+  "title": "Hard Practice 11 — Custom Wheelchair Fitting, Tidal Mill Complex & Perovskite Tandem Cells",
+  "duration_minutes": 30,
+  "sections_json": [
+    {
+      "part": 1,
+      "title": "Part 1: Biomechanical Seating Assessment for a Lightweight Sports Wheelchair (Q1–10)",
+      "context": "You will hear a phone call between an adaptive-sports clinic coordinator and a wheelchair basketball player scheduling a biomechanical seating assessment for a custom lightweight sports wheelchair.",
+      "script_turns": [
+        {
+          "speaker": "Coordinator",
+          "text": "Good morning, Northern Regional Adaptive Seating Laboratory, Nadia speaking. How can I help?"
+        },
+        {
+          "speaker": "Athlete",
+          "text": "Hi Nadia, my name's Toby Bramwell. I play wheelchair basketball for the national development squad, and I'm calling to book a full biomechanical seating assessment for a new custom sports chair. My sports-grant referral form was signed by our head coach—let me read his surname off the email: it's Okafor, spelled O-K-A-F-E-R—wait, sorry, let me squint at the letterhead properly—no, it's an O near the end, not an E: O-K-A-F-O-R."
+        },
+        {
+          "speaker": "Coordinator",
+          "text": "Coach Okafor, yes, I can see his referral sitting right here in our queue. First, let me make sure you've got our new clinic address, because half our athletes still turn up at the old university sports hall under M14 5PL. We've moved onto the hospital campus—don't punch in M13 9NT either, as that sends you to main hospital reception. Our gait and seating lab entrance has its own postcode: M13 9WL."
+        },
+        {
+          "speaker": "Athlete",
+          "text": "M13 9WL, brilliant—I'd definitely have gone to the old hall otherwise. On the technical side, I'm hoping we can dial in a tighter turning radius for fast breaks. My current court chair sits at fifteen degrees of rear-wheel camber; my coach originally suggested jumping straight to twenty degrees, though I'm worried that'll clip the narrow doorway into our gym. Could we test eighteen degrees instead?"
+        },
+        {
+          "speaker": "Coordinator",
+          "text": "Eighteen degrees is the sweet spot for court agility without sacrificing doorway clearance—I'll log that for our lead orthotist. By the way, please bring your everyday wheelchair along with your court frame on the day. We don't need serial numbers for the grant, nor are we swapping your titanium castors over; our clinicians simply want to compare your habitual pelvic tilt across both seating postures before locking in the bucket angle."
+        },
+        {
+          "speaker": "Athlete",
+          "text": "That makes total sense. What's the assessment fee I need to settle at reception? I saw £260 listed on the website for private referrals, and £185 for county-league players."
+        },
+        {
+          "speaker": "Coordinator",
+          "text": "Because Coach Okafor's referral carries your national-squad endorsement code, you qualify for the subsidised tariff of £110—that covers the entire two-hour lab session and the written fabrication spec."
+        },
+        {
+          "speaker": "Athlete",
+          "text": "£110 is a massive relief. When's your next slot? Ideally Wednesday 22 July if you've got a morning opening."
+        },
+        {
+          "speaker": "Coordinator",
+          "text": "Let me check Wednesday 22 July... yes, our biomechanics bay is free at 9:15 a.m."
+        },
+        {
+          "speaker": "Athlete",
+          "text": "9:15 a.m.—actually, wait, I've got shoulder physiotherapy across town until 10:00 a.m. on Wednesdays, so I'd never beat the ring-road traffic. Have you got anything slightly later that morning?"
+        },
+        {
+          "speaker": "Coordinator",
+          "text": "No problem at all—we can shift you to 10:45 a.m., which finishes neatly at quarter to one. Have you already decided on the frame material you want priced into the build?"
+        },
+        {
+          "speaker": "Athlete",
+          "text": "Definitely titanium. Aluminium felt sluggish on my last chair, and I looked at carbon fibre, yet our squad mechanic warned it can crack after heavy chair-to-chair collisions under the basket. Titanium gives me low weight plus impact resilience."
+        },
+        {
+          "speaker": "Coordinator",
+          "text": "Very sensible for a contact sport. During the session, we'll also run you across our instrumented pressure-mapping mat. Just so you know what to expect, it doesn't measure tyre rolling friction or shoulder shooting torque—it records peak load distribution beneath your pelvis while you perform rapid sprint pushes, ensuring your cushion won't trigger skin breakdown."
+        },
+        {
+          "speaker": "Athlete",
+          "text": "Great, what should I wear for the optical motion-capture cameras? I normally train in a cotton vest and compression gloves."
+        },
+        {
+          "speaker": "Coordinator",
+          "text": "Both of those are fine—just please avoid wearing a loose sweatshirt, as baggy fabric hides the reflective tracking dots we tape to your shoulder blades. A snug sleeveless jersey is ideal."
+        },
+        {
+          "speaker": "Athlete",
+          "text": "Got it—no loose sweatshirt. One last question: once we sign off the CAD measurements on 22 July, how long before the custom-welded frame arrives for my trial fitting? Two weeks?"
+        },
+        {
+          "speaker": "Coordinator",
+          "text": "I wish—two weeks is only for off-the-shelf adjustments, and four weeks covers bare-metal welding alone. Once you factor in anodising and final wheel alignment, it takes six weeks from assessment to trial fitting."
+        }
+      ],
+      "questions": [
+        {
+          "number": 1,
+          "type": "FILL_BLANK",
+          "prompt": "Surname of the national-squad coach who signed Toby's referral form: Coach ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "Okafor"
+          ],
+          "explanation": "Bramwell is Toby's own surname, and Toby corrects his spelling of the coach's name from Okafer to Okafor."
+        },
+        {
+          "number": 2,
+          "type": "FILL_BLANK",
+          "prompt": "Postcode for the entrance to the relocated gait and seating laboratory: ______ (WRITE LETTERS AND NUMBERS)",
+          "options": [],
+          "accepted_answers": [
+            "M13 9WL",
+            "M139WL"
+          ],
+          "explanation": "M14 5PL is the old university sports hall and M13 9NT is main hospital reception; the lab entrance is M13 9WL."
+        },
+        {
+          "number": 3,
+          "type": "FILL_BLANK",
+          "prompt": "Target rear-wheel camber angle Toby requests to test during the assessment: ______ degrees (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "18",
+            "eighteen"
+          ],
+          "explanation": "He currently uses 15 degrees and rejects his coach's 20-degree suggestion for doorway clearance, settling on 18 degrees."
+        },
+        {
+          "number": 4,
+          "type": "MCQ",
+          "prompt": "Why does Nadia ask Toby to bring his everyday wheelchair in addition to his court frame?",
+          "options": [
+            "A. Technicians will move his titanium castors onto the laboratory test rig",
+            "B. Clinicians need to compare his habitual pelvic posture across both chairs",
+            "C. The grant authority requires frame serial numbers from every chair he owns"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Clinicians need to compare his habitual pelvic posture across both chairs"
+          ],
+          "explanation": "Nadia explicitly rules out serial numbers and swapping castors, explaining clinicians compare habitual pelvic tilt across both postures."
+        },
+        {
+          "number": 5,
+          "type": "FILL_BLANK",
+          "prompt": "Subsidised assessment fee payable under the national-squad endorsement: £______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "110",
+            "one hundred and ten"
+          ],
+          "explanation": "£260 is the private rate and £185 is the county-league tariff; national-squad athletes pay £110."
+        },
+        {
+          "number": 6,
+          "type": "FILL_BLANK",
+          "prompt": "Confirmed start time for Toby's Wednesday 22 July assessment: ______ a.m. (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "10:45",
+            "10.45"
+          ],
+          "explanation": "9:15 a.m. clashed with Toby's physiotherapy session ending at 10:00 a.m., so Nadia moves the booking to 10:45 a.m."
+        },
+        {
+          "number": 7,
+          "type": "FILL_BLANK",
+          "prompt": "Frame material Toby has selected for his new rigid basketball wheelchair: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "titanium"
+          ],
+          "explanation": "He rejects aluminium as sluggish and carbon fibre as prone to cracking in collisions, choosing titanium."
+        },
+        {
+          "number": 8,
+          "type": "MCQ",
+          "prompt": "What does the clinic's instrumented pressure-mapping mat record during the appointment?",
+          "options": [
+            "A. Peak pelvic load distribution while the athlete performs sprint pushes",
+            "B. Rolling resistance between high-pressure tyres and court flooring",
+            "C. Rotational torque across the shoulder joint during shooting drills"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Peak pelvic load distribution while the athlete performs sprint pushes"
+          ],
+          "explanation": "Nadia rules out rolling friction and shooting torque, stating the mat records peak load distribution beneath the pelvis during sprint pushes."
+        },
+        {
+          "number": 9,
+          "type": "FILL_BLANK",
+          "prompt": "Garment Toby is asked not to wear because it conceals optical tracking markers: a loose ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "sweatshirt"
+          ],
+          "explanation": "Cotton vests and compression gloves are fine, but Nadia asks him to avoid a loose sweatshirt that hides shoulder markers."
+        },
+        {
+          "number": 10,
+          "type": "MCQ",
+          "prompt": "How long after the July assessment will the custom wheelchair frame be ready for trial fitting?",
+          "options": [
+            "A. Two weeks via the clinic's rapid-prototyping workshop",
+            "B. Four weeks once bare-metal welding has been inspected",
+            "C. Six weeks after anodising and final wheel alignment are completed"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Six weeks after anodising and final wheel alignment are completed"
+          ],
+          "explanation": "Two weeks is for off-the-shelf adjustments and four weeks covers welding only; full completion including anodising and alignment takes six weeks."
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "title": "Part 2: Alderwick Restored 18th-Century Estuarine Tidal Grain Mill Orientation (Q11–20)",
+      "context": "You will hear a head miller welcoming heritage visitors to a restored eighteenth-century estuarine tidal grain mill and explaining its millrace and site map.",
+      "script_turns": [
+        {
+          "speaker": "Head Miller",
+          "text": "Good afternoon everyone, and welcome down to Alderwick Tidal Mill, one of only four working tide-powered grain mills still grinding flour in Britain. Before we step across the sluice bridge, let me untangle three dates carved onto our oak lintel. Although the earliest manor charter mentions a creek mill here in 1712, and the red-brick granary wing wasn't bolted on until 1793, the white weatherboarded timber mill house standing in front of you was actually rebuilt in 1764 after a catastrophic North Sea winter storm surge swept its predecessor away."
+        },
+        {
+          "speaker": "Head Miller",
+          "text": "Unlike an upland river mill that can turn round the clock, our giant breastshot waterwheel can only grind grain for roughly five hours on each tidal cycle. Visitors often guess that salty estuarine spray forces us to halt and rinse the oak paddles, or that creek navigation bylaws forbid us opening the sluices when barges pass. Actually, it's pure hydraulics: we trap seven acres of high-tide water inside the millpond, and we can only release it through the wheel pit once the open estuary tide ebbs far enough below the axle to give us a working drop."
+        },
+        {
+          "speaker": "Head Miller",
+          "text": "Up on the second-floor stone deck, you'll see three pairs of millstones driven by a 1,400-kilogram oak crown wheel. Our smaller domestic oat stone weighs 650 kilograms, wait—sorry, visitors often confuse that with our primary bread-flour runners. Each main French burr millstone—assembled from quarried freshwater-quartz blocks bound in iron hoops—weighs a hefty 900 kilograms, and still has to be lifted and dressed with chisels every three weeks."
+        },
+        {
+          "speaker": "Head Miller",
+          "text": "When our restoration trust overhauled the sea-wall sluices in 2021, we resisted modernising them with galvanised steel shutters or solar-powered winches—both would have ruined the historic character and corroded in salt air. Instead, our millwrights fitted traditional one-way hinged timber flaps that swing open on the incoming flood tide to refill the pond, then snap shut automatically the instant the estuary turns."
+        },
+        {
+          "speaker": "Head Miller",
+          "text": "We still sell stone-ground flour in the shop. Back in the 1840s this mill ground mostly animal-feed barley, and we still run a batch of dark rye every autumn. Every Saturday morning, however, our wheel exclusively grinds heritage spelt grown on sandy coastal farms three miles inland, supplying artisan bakeries right across the county."
+        },
+        {
+          "speaker": "Head Miller",
+          "text": "Now let's open your fold-out millrace map showing five visitor zones, A through E, radiating from the Central Millpond Sluice Bridge. Begin by glancing just south-west of the bridge, tucked into the cobbled courtyard adjacent to the brick granary. That's Zone D, our Restored Blacksmith's Iron-Tire Forge, where the iron hoops that bind our millstones are still heated and shrunk onto timber shafts."
+        },
+        {
+          "speaker": "Head Miller",
+          "text": "Next, look directly across the millrace to the east wharf, standing opposite the cantilevered timber flour-sack hoist. That broad oak jetty is Zone B, the Historic Thames Sailing-Barge Loading Quay—originally coastal barges tied up right beneath the hoist to ship sacked flour down to London."
+        },
+        {
+          "speaker": "Head Miller",
+          "text": "Follow the footpath clockwise from the bridge along the west causeway, passing the wicker eel traps moored in the shallows. Halfway along sits Zone E, our Estuarine Silt-Dredging and Sluice Exhibit, explaining how nineteenth-century mud-rakers kept the tidal pond from silting up."
+        },
+        {
+          "speaker": "Head Miller",
+          "text": "Now look north along the brackish reedbed embankment. Originally our trustees planned to build the Reed-Thatching and Millwright's Carpentry Barn out on the south-east headland, no—pardon me, planning officers rejected that site because of wading-bird nesting disturbance. So we built the barn along the north embankment instead: that's Zone A."
+        },
+        {
+          "speaker": "Head Miller",
+          "text": "Finally, out on that quiet south-east headland overlooking the estuary mudflats stands Zone C, our Saltmarsh Bird-Hide and Tide-Gauge Tower, where you can watch avocets feeding and check the live brass tide clock before our 3:00 p.m. grinding demonstration."
+        }
+      ],
+      "questions": [
+        {
+          "number": 11,
+          "type": "FILL_BLANK",
+          "prompt": "Year the present weatherboarded timber mill house was rebuilt after a winter storm surge: ______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "1764"
+          ],
+          "explanation": "1712 was the earliest creek charter and 1793 was the brick granary wing; the weatherboarded timber mill was rebuilt in 1764."
+        },
+        {
+          "number": 12,
+          "type": "MCQ",
+          "prompt": "Why is the tidal waterwheel restricted to grinding for roughly five hours per tidal cycle?",
+          "options": [
+            "A. Saltwater spray requires millers to flush the wooden paddles twice daily",
+            "B. Impounded pond water can only turn the wheel once the estuary tide falls below it",
+            "C. Creek navigation rules prohibit opening sluice gates while barges pass"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Impounded pond water can only turn the wheel once the estuary tide falls below it"
+          ],
+          "explanation": "The miller dismisses saltwater rinsing and barge bylaws, explaining that stored pond water can only discharge once the estuary ebbs below the wheel axle."
+        },
+        {
+          "number": 13,
+          "type": "FILL_BLANK",
+          "prompt": "Weight of each main French burr millstone on the second-floor stone deck: ______ kilograms (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "900",
+            "nine hundred"
+          ],
+          "explanation": "1,400 kg is the oak crown wheel and 650 kg is the domestic oat stone; each main French burr stone weighs 900 kilograms."
+        },
+        {
+          "number": 14,
+          "type": "MCQ",
+          "prompt": "How did the restoration trust upgrade the millpond sea-wall sluice gates in 2021?",
+          "options": [
+            "A. Installed galvanised steel shutters to withstand estuarine salt corrosion",
+            "B. Added solar-powered electric winches to automate flood-tide lifting",
+            "C. Fitted one-way hinged timber flaps that shut automatically as the tide turns"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Fitted one-way hinged timber flaps that shut automatically as the tide turns"
+          ],
+          "explanation": "The trust rejected steel shutters and solar winches, fitting traditional one-way hinged timber flaps that close automatically on the turning tide."
+        },
+        {
+          "number": 15,
+          "type": "FILL_BLANK",
+          "prompt": "Heritage grain exclusively stone-ground every Saturday morning for regional artisan bakeries: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "spelt"
+          ],
+          "explanation": "Barley was ground in the 1840s and rye is milled only in autumn; Saturday morning runs exclusively grind heritage spelt."
+        },
+        {
+          "number": 16,
+          "type": "MAP_LABEL",
+          "prompt": "Millrace Map Labelling: Where is the Restored Blacksmith's Iron-Tire Forge located?",
+          "options": [
+            "A. Zone A (North embankment beside the brackish reedbed)",
+            "B. Zone B (East wharf directly opposite the timber flour-sack hoist)",
+            "C. Zone C (South-east headland overlooking the estuary mudflats)",
+            "D. Zone D (South-west courtyard adjacent to the brick granary)",
+            "E. Zone E (West causeway reached clockwise past the eel traps)"
+          ],
+          "accepted_answers": [
+            "D",
+            "D. Zone D (South-west courtyard adjacent to the brick granary)"
+          ],
+          "explanation": "South-west of the sluice bridge in the cobbled courtyard adjacent to the brick granary sits Zone D, the Blacksmith's Iron-Tire Forge."
+        },
+        {
+          "number": 17,
+          "type": "MAP_LABEL",
+          "prompt": "Millrace Map Labelling: Which zone corresponds to the Historic Thames Sailing-Barge Loading Quay?",
+          "options": [
+            "A. Zone A (North embankment beside the brackish reedbed)",
+            "B. Zone B (East wharf directly opposite the timber flour-sack hoist)",
+            "C. Zone C (South-east headland overlooking the estuary mudflats)",
+            "D. Zone D (South-west courtyard adjacent to the brick granary)",
+            "E. Zone E (West causeway reached clockwise past the eel traps)"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Zone B (East wharf directly opposite the timber flour-sack hoist)"
+          ],
+          "explanation": "Directly across the millrace on the east wharf opposite the timber flour-sack hoist lies Zone B, the Loading Quay."
+        },
+        {
+          "number": 18,
+          "type": "MAP_LABEL",
+          "prompt": "Millrace Map Labelling: Where is the Estuarine Silt-Dredging and Sluice Exhibit positioned?",
+          "options": [
+            "A. Zone A (North embankment beside the brackish reedbed)",
+            "B. Zone B (East wharf directly opposite the timber flour-sack hoist)",
+            "C. Zone C (South-east headland overlooking the estuary mudflats)",
+            "D. Zone D (South-west courtyard adjacent to the brick granary)",
+            "E. Zone E (West causeway reached clockwise past the eel traps)"
+          ],
+          "accepted_answers": [
+            "E",
+            "E. Zone E (West causeway reached clockwise past the eel traps)"
+          ],
+          "explanation": "Following the path clockwise along the west causeway past the eel traps brings visitors to Zone E, the Silt-Dredging and Sluice Exhibit."
+        },
+        {
+          "number": 19,
+          "type": "MAP_LABEL",
+          "prompt": "Millrace Map Labelling: Where was the Reed-Thatching and Millwright's Carpentry Barn actually built?",
+          "options": [
+            "A. Zone A (North embankment beside the brackish reedbed)",
+            "B. Zone B (East wharf directly opposite the timber flour-sack hoist)",
+            "C. Zone C (South-east headland overlooking the estuary mudflats)",
+            "D. Zone D (South-west courtyard adjacent to the brick granary)",
+            "E. Zone E (West causeway reached clockwise past the eel traps)"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Zone A (North embankment beside the brackish reedbed)"
+          ],
+          "explanation": "The south-east headland was rejected to protect nesting birds; the barn was built at Zone A along the north embankment."
+        },
+        {
+          "number": 20,
+          "type": "MAP_LABEL",
+          "prompt": "Millrace Map Labelling: Which zone houses the Saltmarsh Bird-Hide and Tide-Gauge Tower?",
+          "options": [
+            "A. Zone A (North embankment beside the brackish reedbed)",
+            "B. Zone B (East wharf directly opposite the timber flour-sack hoist)",
+            "C. Zone C (South-east headland overlooking the estuary mudflats)",
+            "D. Zone D (South-west courtyard adjacent to the brick granary)",
+            "E. Zone E (West causeway reached clockwise past the eel traps)"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Zone C (South-east headland overlooking the estuary mudflats)"
+          ],
+          "explanation": "Out on the quiet south-east headland overlooking the mudflats stands Zone C, the Bird-Hide and Tide-Gauge Tower."
+        }
+      ]
+    },
+    {
+      "part": 3,
+      "title": "Part 3: Development Studies Seminar on Pastoralist Livestock Micro-Insurance Uptake (Q21–30)",
+      "context": "You will hear two development-studies postgraduate students, Priya and Liam, critiquing index-based livestock micro-insurance schemes among semi-arid pastoralists with their tutor, Dr. Mensah.",
+      "script_turns": [
+        {
+          "speaker": "Dr. Mensah",
+          "text": "Right, let's dive into your literature critique on index-based livestock micro-insurance across East African drylands. On paper, paying pastoralists automatically when satellite imagery detects severe pasture scarcity avoids expensive on-the-ground loss adjusters. Yet uptake still stalls below fifteen per cent once donor subsidies taper off. Priya, what did you and Liam pinpoint as the single biggest drag on repeat enrolment?"
+        },
+        {
+          "speaker": "Priya",
+          "text": "Without hesitation, basis risk. Initially we suspected cloud cover during the rains or steep mobile-money withdrawal commissions were driving dropouts, yet both proved minor in household surveys. The real killer is spatial mismatch: a herder's cattle starve during a brutal localised drought in one valley, while the satellite pixel averages that valley with greener highland grazing ten kilometres away—so the regional index never crosses the payout trigger and the insured family gets nothing."
+        },
+        {
+          "speaker": "Liam",
+          "text": "Exactly—once a community watches a paying neighbour lose half a herd without a shilling in compensation, trust evaporates for years. Interestingly, though, one finding from the Northern Kenya pilot completely overturned my assumptions about premium collection."
+        },
+        {
+          "speaker": "Dr. Mensah",
+          "text": "Which result caught you off guard—gender renewal gaps or weekly micro-instalments?"
+        },
+        {
+          "speaker": "Liam",
+          "text": "Neither—female household heads actually renewed at higher rates, and weekly instalments flopped because herding routes shift constantly. What astonished me was timing: when insurers switched premium collection to the fortnight immediately after dry-season livestock auctions, uptake jumped sharply—even though the seasonal premium price was slightly higher—simply because households actually held liquid cash in hand."
+        },
+        {
+          "speaker": "Dr. Mensah",
+          "text": "Liquidity timing trumps headline price every time in pastoral economies. Now let's evaluate the four field-programme redesigns you summarised in Table Two. Start with the Turkana Cooperative Bundle Trial."
+        },
+        {
+          "speaker": "Priya",
+          "text": "That was the clear standout: instead of pitching abstract drought policies on their own, field agents bundled index cover with mandatory seasonal veterinary vaccination. Because herders saw immediate, tangible protection for their goats on day one, policy renewal rates more than doubled."
+        },
+        {
+          "speaker": "Liam",
+          "text": "By contrast, the Borana Automated Mobile-Money Payout Pilot looked impressive in press releases—it slashed claim settlement times from six weeks down to four days. In practice, however, remote southern grazing corridors had such patchy rural mobile signal that pastoralists couldn't verify balances or redeem vouchers before fodder prices spiked."
+        },
+        {
+          "speaker": "Dr. Mensah",
+          "text": "Classic last-mile infrastructure gap. What happened with the Sahelian Satellite-App Self-Registration Scheme?"
+        },
+        {
+          "speaker": "Priya",
+          "text": "It succeeded in trimming field-agent administrative costs by nearly forty per cent, yet it inadvertently locked out older and poorer herders who only owned basic keypad phones rather than smartphone handsets capable of running the registration app."
+        },
+        {
+          "speaker": "Liam",
+          "text": "And fourth, the Karamoja Community-Subsidised Pool. Earlier I'd assumed that subsidising insurance would tempt herders into overstocking fragile rangelands—actually, wait, no, the longitudinal herd-count data showed zero overstocking effect. The genuine failure was elite capture: village committee leaders monopolised the subsidised vouchers for their own kin, shutting out the poorest households entirely."
+        },
+        {
+          "speaker": "Dr. Mensah",
+          "text": "Sharp correction—always let the longitudinal numbers override textbook theory. Now let's look at your own August fieldwork proposal. Priya, your sample of four hundred households gives plenty of statistical power, and your bilingual enumerators handle actuarial translation cleanly. My sole methodological objection is your sampling frame: conducting all interviews at regional livestock market towns will severely under-represent mobile nomadic herders who stay deep in seasonal dry-season pastures."
+        },
+        {
+          "speaker": "Priya",
+          "text": "Point taken—we'll add mobile water-point transects so we capture nomadic camps too. To afford the extra travel days, Liam and I originally planned to compare six drought-prone sub-counties, though spreading ourselves across six now feels far too thin."
+        },
+        {
+          "speaker": "Liam",
+          "text": "Agreed—let's trim the study to four sub-counties instead so we can run proper follow-up household interviews in each."
+        },
+        {
+          "speaker": "Dr. Mensah",
+          "text": "Four sub-counties is much more defensible. Also, in your methodology chapter, make sure you define the satellite forage metric consistently as the normalised vegetation index rather than lapsing into informal phrases like 'greenness score'."
+        },
+        {
+          "speaker": "Priya",
+          "text": "Normalised vegetation index—noted. Lastly, we've pencilled in 24 June to lodge our revised ethics-review amendment with the faculty office."
+        },
+        {
+          "speaker": "Dr. Mensah",
+          "text": "Hold on—sorry, the faculty ethics panel brought its summer sitting forward by a week. You must lodge that amendment by 17 June, otherwise August fieldwork clearance won't come through in time."
+        }
+      ],
+      "questions": [
+        {
+          "number": 21,
+          "type": "MCQ",
+          "prompt": "Why do Priya and Liam identify 'basis risk' as the primary obstacle to repeat micro-insurance enrolment?",
+          "options": [
+            "A. Herders suffering localised drought receive no payout when regional satellite averages stay above trigger",
+            "B. Seasonal cloud cover blocks optical satellites from scanning pastures during critical months",
+            "C. Rural mobile-money agents deduct heavy commissions when emergency payouts arrive"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Herders suffering localised drought receive no payout when regional satellite averages stay above trigger"
+          ],
+          "explanation": "Priya dismisses cloud cover and mobile-money commissions; spatial mismatch leaves drought-hit herders uncompensated when wider pixel averages stay green."
+        },
+        {
+          "number": 22,
+          "type": "MCQ",
+          "prompt": "Which result from the Northern Kenya pilot overturned Liam's initial expectations?",
+          "options": [
+            "A. Pastoralists strongly favoured weekly micro-instalments over seasonal lump sums",
+            "B. Female household heads renewed drought policies less frequently than male elders",
+            "C. Collecting premiums right after livestock sales raised uptake despite slightly higher prices"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Collecting premiums right after livestock sales raised uptake despite slightly higher prices"
+          ],
+          "explanation": "Liam notes weekly instalments flopped and women renewed at higher rates; collecting premiums right after dry-season auctions boosted uptake because households held liquid cash."
+        },
+        {
+          "number": 23,
+          "type": "MATCHING",
+          "prompt": "Match the Turkana Cooperative Bundle Trial to its documented field outcome:",
+          "options": [
+            "A. Cut administrative overheads yet excluded herders lacking smartphone handsets",
+            "B. Raised payout trust while encouraging unsustainable overstocking on rangelands",
+            "C. More than doubled renewals by pairing cover with seasonal veterinary vaccination",
+            "D. Bypassed the poorest households because local committee leaders monopolised subsidies",
+            "E. Accelerated payout speed but faltered where rural mobile signal was unreliable"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. More than doubled renewals by pairing cover with seasonal veterinary vaccination"
+          ],
+          "explanation": "Priya explains bundling drought cover with mandatory seasonal veterinary vaccination delivered tangible day-one value and more than doubled renewals."
+        },
+        {
+          "number": 24,
+          "type": "MATCHING",
+          "prompt": "Match the Borana Automated Mobile-Money Payout Pilot to its documented field outcome:",
+          "options": [
+            "A. Cut administrative overheads yet excluded herders lacking smartphone handsets",
+            "B. Raised payout trust while encouraging unsustainable overstocking on rangelands",
+            "C. More than doubled renewals by pairing cover with seasonal veterinary vaccination",
+            "D. Bypassed the poorest households because local committee leaders monopolised subsidies",
+            "E. Accelerated payout speed but faltered where rural mobile signal was unreliable"
+          ],
+          "accepted_answers": [
+            "E",
+            "E. Accelerated payout speed but faltered where rural mobile signal was unreliable"
+          ],
+          "explanation": "Liam notes settlement dropped from six weeks to four days, yet patchy rural mobile signal prevented herders from verifying balances or redeeming vouchers."
+        },
+        {
+          "number": 25,
+          "type": "MATCHING",
+          "prompt": "Match the Sahelian Satellite-App Self-Registration Scheme to its documented field outcome:",
+          "options": [
+            "A. Cut administrative overheads yet excluded herders lacking smartphone handsets",
+            "B. Raised payout trust while encouraging unsustainable overstocking on rangelands",
+            "C. More than doubled renewals by pairing cover with seasonal veterinary vaccination",
+            "D. Bypassed the poorest households because local committee leaders monopolised subsidies",
+            "E. Accelerated payout speed but faltered where rural mobile signal was unreliable"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Cut administrative overheads yet excluded herders lacking smartphone handsets"
+          ],
+          "explanation": "Priya points out that self-registration trimmed administrative costs by 40% but locked out older and poorer herders using basic keypad phones."
+        },
+        {
+          "number": 26,
+          "type": "MATCHING",
+          "prompt": "Match the Karamoja Community-Subsidised Pool to its documented field outcome:",
+          "options": [
+            "A. Cut administrative overheads yet excluded herders lacking smartphone handsets",
+            "B. Raised payout trust while encouraging unsustainable overstocking on rangelands",
+            "C. More than doubled renewals by pairing cover with seasonal veterinary vaccination",
+            "D. Bypassed the poorest households because local committee leaders monopolised subsidies",
+            "E. Accelerated payout speed but faltered where rural mobile signal was unreliable"
+          ],
+          "accepted_answers": [
+            "D",
+            "D. Bypassed the poorest households because local committee leaders monopolised subsidies"
+          ],
+          "explanation": "Liam corrects his earlier overstocking assumption (decoy B) and identifies elite capture by village committee leaders monopolising vouchers for kin."
+        },
+        {
+          "number": 27,
+          "type": "MCQ",
+          "prompt": "What methodological concern does Dr. Mensah raise regarding Priya's planned August fieldwork?",
+          "options": [
+            "A. Four hundred households provide insufficient statistical power for regression analysis",
+            "B. Surveying only market-town visitors will miss mobile nomadic pastoralists",
+            "C. Translating actuarial concepts into local languages distorts survey answers"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Surveying only market-town visitors will miss mobile nomadic pastoralists"
+          ],
+          "explanation": "Dr. Mensah approves the sample size and bilingual translation, objecting solely that market-town interviews will under-represent nomadic herders in remote pastures."
+        },
+        {
+          "number": 28,
+          "type": "FILL_BLANK",
+          "prompt": "Revised number of drought-prone sub-counties the students will include in their comparative study: ______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "4",
+            "four"
+          ],
+          "explanation": "They originally planned six sub-counties, then trimmed the study to four to allow deeper follow-up household interviews."
+        },
+        {
+          "number": 29,
+          "type": "FILL_BLANK",
+          "prompt": "Formal remote-sensing metric Dr. Mensah instructs the students to use consistently: normalised vegetation ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "index"
+          ],
+          "explanation": "Dr. Mensah tells them to define the satellite forage metric consistently as the normalised vegetation index."
+        },
+        {
+          "number": 30,
+          "type": "FILL_BLANK",
+          "prompt": "Updated deadline to lodge the ethics-review amendment with the faculty office: ______ June (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "17",
+            "17th",
+            "seventeen"
+          ],
+          "explanation": "24 June was their pencilled date, but the faculty ethics panel brought its sitting forward by a week to 17 June."
+        }
+      ]
+    },
+    {
+      "part": 4,
+      "title": "Part 4: Moisture-Encapsulation Barriers in Perovskite-Silicon Tandem Photovoltaics (Q31–40)",
+      "context": "You will hear a materials-engineering lecture on moisture-encapsulation barriers, degradation chemistry, and damp-heat qualification testing in commercial perovskite-silicon tandem solar cells.",
+      "script_turns": [
+        {
+          "speaker": "Prof. Elena Rossi",
+          "text": "Good morning everyone. For nearly half a century, utility-scale solar manufacturing has been anchored by crystalline silicon—a remarkably durable workhorse that nevertheless bumps up against a fundamental thermodynamic ceiling of around twenty-nine per cent power-conversion efficiency for a single junction. By stacking a wide-bandgap metal-halide perovskite top cell directly onto a conventional silicon bottom cell, researchers harvest high-energy blue photons at the surface while letting red and near-infrared light pass cleanly underneath. Monolithic perovskite-silicon tandem cells have already pushed certified laboratory efficiency past thirty-three per cent—yet lab records mean little if a rooftop module perishes during its first wet autumn."
+        },
+        {
+          "speaker": "Prof. Elena Rossi",
+          "text": "Firstly, we must understand why halide perovskites are so acutely vulnerable compared with rugged silicon wafers. Metal-halide perovskite crystals possess an ionic lattice that is intensely hygroscopic. Even microscopic traces of atmospheric water vapour infiltrating along polycrystalline grain boundaries rapidly hydrate the structure, stripping away volatile organic cations and decomposing the jet-black photoactive absorber back into inert, yellow lead iodide. Once that irreversible phase breakdown begins, electrical output plummets within days."
+        },
+        {
+          "speaker": "Prof. Elena Rossi",
+          "text": "However, external rain isn't the sole culprit—legacy packaging materials themselves can sabotage a tandem stack from the inside. Conventional silicon panels have long relied on inexpensive ethylene-vinyl acetate, or EVA, polymer sheets to laminate cells behind glass. Under combined ultraviolet sunlight and trace humidity, EVA slowly hydrolyses and releases corrosive acetic acid directly onto the cell surface. While thick silicon wafers shrug off mild acidity for decades, acetic acid rapidly etches the ultra-thin transparent conductive oxide contacts of a perovskite top cell and accelerates halide breakdown."
+        },
+        {
+          "speaker": "Prof. Elena Rossi",
+          "text": "Moving on to modern encapsulation architecture: commercial tandem lines are now abandoning EVA in favour of cross-linked polyolefin elastomers, known as POE. Polyolefin sheets don't boost infrared transmission or undercut EVA on raw purchase price—in fact they cost slightly more per square metre—yet because their hydrocarbon backbone contains no vinyl-acetate groups, they completely avoid generating corrosive acid byproducts under prolonged heat and moisture. Pair those POE sheets with rigid front-and-rear tempered glass lamination rather than permeable polymer backsheets, and vapour permeation straight through the module face drops close to zero while mechanical flexure under heavy wind loads is also sharply reduced."
+        },
+        {
+          "speaker": "Prof. Elena Rossi",
+          "text": "In contrast to face-on diffusion, moisture sneaks relentlessly through the perimeter edge of a laminated panel over twenty-five years of outdoor service, especially where thermal expansion cycles strain the adhesive seam. Consequently, engineers now seal module borders with polyisobutylene butyl-rubber tapes heavily loaded with microscopic molecular-sieve desiccant particles. These embedded particles act as a chemical sponge, binding stray water molecules long before they can migrate across the polymer margin and reach the active solar cells."
+        },
+        {
+          "speaker": "Prof. Elena Rossi",
+          "text": "Furthermore, packaging engineers are adding an internal line of defence directly onto the cell stack itself via atomic layer deposition—laying down conformal, pinhole-free nanometre films of alumina or tin oxide. Crucially, whereas standard semiconductor fabrication plants deposit dielectric oxides at two hundred and fifty degrees Celsius or higher, halide perovskites begin to thermally volatilise above one hundred degrees. Deposition chambers must therefore keep substrate temperatures strictly below one hundred degrees Celsius, relying on low-temperature plasma-assisted chemistry to achieve hermetic sealing without scorching the underlying absorber."
+        },
+        {
+          "speaker": "Prof. Elena Rossi",
+          "text": "Notably, passing an internal lab test isn't enough to unlock project finance for gigawatt solar farms. Modules must survive the International Electrotechnical Commission's brutal damp-heat qualification protocol: one thousand hours—specifically 1,000 hours—of uninterrupted exposure inside an environmental chamber held at eighty-five degrees Celsius and eighty-five per cent relative humidity. To clear this gate, a tandem module must finish the trial with under five per cent relative efficiency loss."
+        },
+        {
+          "speaker": "Prof. Elena Rossi",
+          "text": "In conclusion, moisture barriers are now expected to serve a dual environmental mandate as well. Because hailstones and severe thermal cycling can occasionally fracture tempered glass during a module's lifetime, next-generation encapsulants incorporate phosphonate-functionalised resins designed to chemically sequester soluble lead compounds if a panel cracks, ensuring rainwater cannot leach heavy metals into agricultural soil. Only when hermetic barrier engineering, fail-safe lead containment, and damp-heat durability converge will perovskite-silicon tandems achieve true commercial bankability across global utility grids."
+        }
+      ],
+      "questions": [
+        {
+          "number": 31,
+          "type": "FILL_BLANK",
+          "prompt": "Certified laboratory efficiency milestone already surpassed by monolithic perovskite-silicon tandem cells: over ______ per cent (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "33",
+            "thirty-three"
+          ],
+          "explanation": "29% is the single-junction silicon ceiling; monolithic perovskite-silicon tandems have pushed laboratory efficiency past thirty-three per cent."
+        },
+        {
+          "number": 32,
+          "type": "FILL_BLANK",
+          "prompt": "Inert yellow solid formed when infiltrating moisture decomposes the black photoactive perovskite absorber: lead ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "iodide"
+          ],
+          "explanation": "Water vapour strips organic cations and decomposes the photoactive absorber back into inert, yellow lead iodide."
+        },
+        {
+          "number": 33,
+          "type": "FILL_BLANK",
+          "prompt": "Corrosive substance released by legacy EVA laminating sheets under ultraviolet light and humidity: ______ acid (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "acetic"
+          ],
+          "explanation": "Under UV light and trace humidity, EVA hydrolyses and releases corrosive acetic acid that etches transparent conductive contacts."
+        },
+        {
+          "number": 34,
+          "type": "MCQ",
+          "prompt": "Why are tandem solar manufacturers replacing conventional EVA sheets with polyolefin elastomers?",
+          "options": [
+            "A. Polyolefin sheets allow more near-infrared sunlight to reach the silicon layer",
+            "B. Polyolefin films are substantially cheaper per square metre than legacy EVA",
+            "C. Polyolefin backbones avoid generating corrosive acid byproducts under heat and moisture"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Polyolefin backbones avoid generating corrosive acid byproducts under heat and moisture"
+          ],
+          "explanation": "Prof. Rossi explicitly states POE neither boosts infrared transmission nor costs less than EVA; its hydrocarbon backbone prevents corrosive acid generation."
+        },
+        {
+          "number": 35,
+          "type": "FILL_BLANK",
+          "prompt": "Moisture-binding additive embedded inside butyl-rubber edge tapes to block perimeter vapour ingress: ______ particles (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "desiccant"
+          ],
+          "explanation": "Module edges are sealed with polyisobutylene butyl-rubber tapes loaded with molecular-sieve desiccant particles."
+        },
+        {
+          "number": 36,
+          "type": "FILL_BLANK",
+          "prompt": "Maximum substrate temperature allowed during atomic layer deposition of oxide barriers on perovskite cells: below ______ degrees Celsius (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "100",
+            "one hundred"
+          ],
+          "explanation": "250°C is used in standard semiconductor fabs; perovskite chambers must stay below one hundred degrees Celsius to avoid thermal volatilisation."
+        },
+        {
+          "number": 37,
+          "type": "FILL_BLANK",
+          "prompt": "Duration of the standard IEC damp-heat chamber test at 85 °C and 85% relative humidity: ______ hours (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "1000",
+            "1,000",
+            "one thousand"
+          ],
+          "explanation": "The IEC damp-heat qualification protocol requires 1,000 hours of uninterrupted exposure at 85°C and 85% relative humidity."
+        },
+        {
+          "number": 38,
+          "type": "FILL_BLANK",
+          "prompt": "Maximum relative efficiency loss permitted after damp-heat testing to pass qualification: under ______ per cent (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "5",
+            "five"
+          ],
+          "explanation": "A tandem module must complete the damp-heat test with under five per cent relative efficiency loss."
+        },
+        {
+          "number": 39,
+          "type": "MCQ",
+          "prompt": "What secondary environmental safety function must next-generation encapsulants perform if hail cracks a tandem panel?",
+          "options": [
+            "A. Chemically trap soluble lead compounds so rainwater cannot leach them into soil",
+            "B. Isolate fractured sub-cells automatically to prevent electrical rooftop fires",
+            "C. Release ultraviolet-curing resin microcapsules to reseal shattered glass"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Chemically trap soluble lead compounds so rainwater cannot leach them into soil"
+          ],
+          "explanation": "Phosphonate-functionalised encapsulants chemically sequester soluble lead compounds if hail fractures the glass, preventing soil leaching."
+        },
+        {
+          "number": 40,
+          "type": "FILL_BLANK",
+          "prompt": "Ultimate financial milestone unlocked only when barrier sealing, lead containment, and durability converge: commercial ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "bankability"
+          ],
+          "explanation": "Prof. Rossi concludes that only when all three engineering goals converge will tandem modules achieve true commercial bankability."
+        }
+      ]
+    }
+  ]
+}

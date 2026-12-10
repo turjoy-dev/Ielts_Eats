@@ -1,0 +1,769 @@
+{
+  "mock_number": 14,
+  "exam_standard": "2026 CD-IELTS",
+  "pool_type": "practice_bank",
+  "difficulty_tier": "hard_band9",
+  "slug": "listening-hard-practice-14",
+  "title": "Hard Practice 14 — Documentary Film Permit, Historic Mint Building & Photonic Interconnects",
+  "duration_minutes": 30,
+  "sections_json": [
+    {
+      "part": 1,
+      "title": "Part 1: Municipal Street-Closure & Commercial Drone Filming Permit (Q1–10)",
+      "context": "You will hear a telephone conversation between a city film-office permits officer and a documentary producer arranging a temporary street closure and commercial drone filming permit.",
+      "script_turns": [
+        {
+          "speaker": "Permits Officer",
+          "text": "Good morning, Westminster Film & Highway Permits Office, Tessa speaking. How can I help you today?"
+        },
+        {
+          "speaker": "Producer",
+          "text": "Morning Tessa. I'm calling from Northlight Documentary Films—actually, sorry, we incorporated a separate production vehicle for this series last month, so please log it under Lantern Arch Productions. We're shooting an architectural heritage documentary and need both a rolling street closure and a commercial drone permit."
+        },
+        {
+          "speaker": "Permits Officer",
+          "text": "Lantern Arch Productions, got it. And who should I put down as the named on-site permit holder? That's the person our traffic marshals will contact if an emergency vehicle needs immediate access."
+        },
+        {
+          "speaker": "Producer",
+          "text": "Normally that's me, Callum Reid, except I'll be in the edit suite that morning. Please list our line producer instead: Priya Bramwell—that's spelled B-R-A-M-W-E-L-L. Not Bramhall, with an H; people constantly misspell it."
+        },
+        {
+          "speaker": "Permits Officer",
+          "text": "B-R-A-M-W-E-L-L, noted. Now let's pin down the exact street segment. Your initial web enquiry mentioned Portland Place, postcode W1B 1JA, didn't it?"
+        },
+        {
+          "speaker": "Producer",
+          "text": "We originally scouted Portland Place, yes, though scaffolding went up on the facade we wanted. We've shifted the crane shot to Brewer's Court—postcode W1F 8HT. Wait, no, pardon me—8HT is our kit-hire warehouse around the corner. Brewer's Court itself is W1F 8HR."
+        },
+        {
+          "speaker": "Permits Officer",
+          "text": "W1F 8HR—much quieter than Portland Place, which helps your approval odds. How many technical vehicles require kerbside bay suspensions? Anything over six triggers a full borough transport review."
+        },
+        {
+          "speaker": "Producer",
+          "text": "Our gaffer initially asked for eight bays, then we trimmed that to six by cutting the catering truck. Yesterday we consolidated the camera and grip gear into a single Luton van, so we only need 5 suspended bays—five in total."
+        },
+        {
+          "speaker": "Permits Officer",
+          "text": "Five bays keeps you well inside the fast-track band. Let me run through the municipal charges. A full arterial closure is £640, whereas a minor side-street rolling closure like Brewer's Court is £285. On top of that, our aviation liaison officer charges a drone airspace review fee of £95 for daytime flights—not £140, which only applies to night-time operations after dusk."
+        },
+        {
+          "speaker": "Producer",
+          "text": "That's a relief—we're strictly shooting in crisp morning light, so £285 plus the £95 daytime airspace review fits our budget. Speaking of dates, we were hoping for Thursday 18 September."
+        },
+        {
+          "speaker": "Permits Officer",
+          "text": "Thursday 18 September is completely blocked because of the autumn antiques market along the adjacent square, and Tuesday 22 September clashes with highway resurfacing. The earliest clean weekday is Thursday 25 September."
+        },
+        {
+          "speaker": "Producer",
+          "text": "Thursday 25 September works fine for our presenter. We'd like the road closed from 06:30 a.m. until 09:30 a.m. to catch the low sun angle."
+        },
+        {
+          "speaker": "Permits Officer",
+          "text": "I can grant 06:30 a.m. start, but Transport for London refuses to divert the morning delivery corridor past nine o'clock, and our marshals need fifteen minutes to clear bollards. That means your crew must strike equipment and reopen the carriageway by 08:45 a.m."
+        },
+        {
+          "speaker": "Producer",
+          "text": "Right, 08:45 a.m. sharp—we'll schedule our rehearsal the afternoon before so we don't overrun. Regarding the drone, our pilot holds a Civil Aviation Authority operational authorisation, and I assume the standard 120-metre rural ceiling applies?"
+        },
+        {
+          "speaker": "Permits Officer",
+          "text": "Not inside the central conservation zone, I'm afraid. Because of hospital helipad approach corridors nearby, the borough enforces a hard altitude cap of 60 metres—sixty metres maximum, even if your pilot's licence permits higher elsewhere. We also require proof of public liability insurance covering at least £10 million, rather than the £5 million minimum used for handheld street shoots."
+        },
+        {
+          "speaker": "Producer",
+          "text": "Our broker already bumped our policy to £10 million for aerial work. One last thing: do we have to notify local shopkeepers ourselves, or does the council handle that?"
+        },
+        {
+          "speaker": "Permits Officer",
+          "text": "You must hand-deliver our approved resident-notification leaflet to every doorway within fifty metres at least seven working days beforehand, and upload a timestamped photo log to the portal. Otherwise our marshals will cancel the closure on the morning itself. Here's your provisional permit code to quote on that upload: FLM-482."
+        }
+      ],
+      "questions": [
+        {
+          "number": 1,
+          "type": "FILL_BLANK",
+          "prompt": "Surname of the line producer listed as the on-site permit holder: Priya ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "Bramwell"
+          ],
+          "explanation": "Callum Reid will be in the edit suite, and 'Bramhall' is rejected as a common misspelling; the line producer is Priya Bramwell (B-R-A-M-W-E-L-L)."
+        },
+        {
+          "number": 2,
+          "type": "FILL_BLANK",
+          "prompt": "Confirmed postcode for the Brewer's Court filming location: ______ (WRITE LETTERS AND NUMBERS)",
+          "options": [],
+          "accepted_answers": [
+            "W1F 8HR"
+          ],
+          "explanation": "W1B 1JA was the rejected Portland Place site and W1F 8HT is the kit-hire warehouse; Brewer's Court is W1F 8HR."
+        },
+        {
+          "number": 3,
+          "type": "FILL_BLANK",
+          "prompt": "Final number of kerbside parking bays requiring suspension for technical vehicles: ______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "5",
+            "five"
+          ],
+          "explanation": "Eight bays were initially requested and cut to six, then consolidating gear into one van brought the total down to five."
+        },
+        {
+          "number": 4,
+          "type": "FILL_BLANK",
+          "prompt": "Municipal fee charged for the daytime commercial drone airspace review: £______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "95"
+          ],
+          "explanation": "£640 is for arterial closures, £285 is the side-street closure, and £140 is for night-time flights; the daytime airspace review fee is £95."
+        },
+        {
+          "number": 5,
+          "type": "MCQ",
+          "prompt": "Why is Thursday 18 September unavailable for the street closure?",
+          "options": [
+            "A. Highway resurfacing crews are scheduled to repave Brewer's Court",
+            "B. Transport for London is running a temporary bus diversion along the corridor",
+            "C. An autumn antiques market is taking place in the neighbouring square"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. An autumn antiques market is taking place in the neighbouring square"
+          ],
+          "explanation": "Highway resurfacing is on 22 September (decoy A); 18 September is blocked by the autumn antiques market in the adjacent square."
+        },
+        {
+          "number": 6,
+          "type": "FILL_BLANK",
+          "prompt": "Confirmed weekday date allocated for the documentary shoot: Thursday ______ September (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "25"
+          ],
+          "explanation": "18 September and 22 September are both unavailable; the earliest clean weekday allocated is Thursday 25 September."
+        },
+        {
+          "number": 7,
+          "type": "FILL_BLANK",
+          "prompt": "Deadline by which the crew must clear equipment and reopen the street: ______ a.m. (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "08:45"
+          ],
+          "explanation": "The producer asked for 09:30 and deliveries resume at 09:00, leaving fifteen minutes for marshals to clear bollards, so the crew must reopen by 08:45 a.m."
+        },
+        {
+          "number": 8,
+          "type": "MCQ",
+          "prompt": "Why does the borough cap commercial drone flights at 60 metres in this area?",
+          "options": [
+            "A. Nearby hospital helipad flight paths restrict local airspace height",
+            "B. Listed conservation buildings prohibit overhead filming above rooftop level",
+            "C. The pilot's Civil Aviation Authority licence excludes higher urban flights"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Nearby hospital helipad flight paths restrict local airspace height"
+          ],
+          "explanation": "Tessa explains that nearby hospital helipad approach corridors enforce a hard 60-metre cap, regardless of the pilot's licence."
+        },
+        {
+          "number": 9,
+          "type": "FILL_BLANK",
+          "prompt": "Provisional permit reference code to quote when uploading portal documentation: ______ (WRITE LETTERS AND NUMBERS)",
+          "options": [],
+          "accepted_answers": [
+            "FLM-482"
+          ],
+          "explanation": "Tessa provides the provisional permit code FLM-482 for the resident-notification upload."
+        },
+        {
+          "number": 10,
+          "type": "MCQ",
+          "prompt": "What happens if the production team fails to upload proof of resident notification?",
+          "options": [
+            "A. The council charges an administrative penalty equal to the street-closure fee",
+            "B. The drone permit is downgraded to a tethered ground-level camera shot",
+            "C. Traffic marshals will cancel the street closure on the morning of filming"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Traffic marshals will cancel the street closure on the morning of filming"
+          ],
+          "explanation": "Tessa warns that without the timestamped photo log uploaded seven working days beforehand, marshals will cancel the closure on the morning itself."
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "title": "Part 2: Former Royal Coinage Mint Heritage Gallery & Vault Map (Q11–20)",
+      "context": "You will hear a senior curator welcoming visitors to the restored Former Royal Coinage Mint heritage gallery and explaining the layout of its ground-floor exhibition wings and bullion vaults.",
+      "script_turns": [
+        {
+          "speaker": "Curator",
+          "text": "Good afternoon everyone, and welcome inside the Old Royal Coinage Mint. Before you pick up an audio handset and wander into the vaults, let me share a few essential facts and practical updates so you get the most from your visit."
+        },
+        {
+          "speaker": "Curator",
+          "text": "Visitors often assume this neoclassical granite complex dates back to the medieval Tower of London mint. In fact, Parliament voted to relocate coining outside the fortress walls in 1806, yet construction delays meant this building didn't actually strike its first silver coins until 1811—not 1815, which was when our Boulton & Watt steam presses were expanded for the post-war recoinage."
+        },
+        {
+          "speaker": "Curator",
+          "text": "For over a century and a half, gold sovereigns and copper pennies rolled off these floors. When decimalisation was announced, officials originally planned to close the London site in 1965 and shift all production to Wales. However, unexpected delays commissioning the Llantrisant plant meant circulating coins kept being struck right here until 1967, when the final proof sets left the courtyard."
+        },
+        {
+          "speaker": "Curator",
+          "text": "A couple of housekeeping notes before we look at the floor plan. First, photography without flash is warmly encouraged in the main press hall, yet flash photography is strictly forbidden—not for security reasons, as people sometimes guess, but because intense bursts accelerate fading on the eighteenth-century parchment ledger books displayed in the glass cases. Second, the Assay Furnace Room on the upper mezzanine is cordoned off today while conservation specialists repoint cracked firebricks inside the chimney flue. Finally, our guided bullion-vault talk has been pushed back slightly from 2:00 p.m. to 2:30 p.m. so the school coach group can clear the narrow stairwell first."
+        },
+        {
+          "speaker": "Curator",
+          "text": "Now please turn over your brochure to the ground-floor map. You'll see six lettered galleries—Zones A through F—arranged around the Central Weighing Courtyard where we're standing right now. Let's trace them carefully so you don't miss the highlights."
+        },
+        {
+          "speaker": "Curator",
+          "text": "Starting directly north of the courtyard, through the tall bronze archway, is Zone A. That used to house the director's stables, wait—no, sorry, the stables were demolished in the 1920s; Zone A is now the Steam-Press Machinery Hall, where our thirty-tonne flywheel press runs a silent demonstration every hour on the hour."
+        },
+        {
+          "speaker": "Curator",
+          "text": "If you walk clockwise around the courtyard to the north-eastern wing, you'll reach Zone B, directly adjacent to the old coal chute. That vaulted chamber is the Die-Engraving & Plaster Cast Studio, displaying hand-cut steel matrices alongside magnifying lenses so you can inspect the monarch's portrait in reverse relief."
+        },
+        {
+          "speaker": "Curator",
+          "text": "Continuing south along the eastern colonnade brings you to Zone C, which is currently empty while contractors install new climate-controlled cases for next spring's medieval hoard exhibition. Directly opposite Zone C, across the southern end of the courtyard, stands Zone D—the Subterranean Gold Bullion Vault, easily recognised by its two-tonne Chubb combination doors."
+        },
+        {
+          "speaker": "Curator",
+          "text": "Beyond the bullion vault, tucked into the south-western corner beside the original guardhouse, lies Zone E. That compact gallery holds the Counterfeit Detection & Clipping Archive, showcasing forged Victorian shillings and the spring-loaded balances bank tellers used to catch underweight coins."
+        },
+        {
+          "speaker": "Curator",
+          "text": "Lastly, heading north again along the western wing—directly opposite the Die-Engraving Studio—you'll find Zone F, the Decimalisation & Modern Alloys Gallery. It originally occupied the eastern colonnade before being moved here last winter to give school groups wider wheelchair-accessible aisles. Enjoy your tour!"
+        }
+      ],
+      "questions": [
+        {
+          "number": 11,
+          "type": "FILL_BLANK",
+          "prompt": "Year in which the granite complex struck its first silver coins: ______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "1811"
+          ],
+          "explanation": "1806 was the parliamentary vote and 1815 was when steam presses expanded; the first silver coins were struck in 1811."
+        },
+        {
+          "number": 12,
+          "type": "FILL_BLANK",
+          "prompt": "Final year in which circulating coins were manufactured at the London mint site: ______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "1967"
+          ],
+          "explanation": "Closure was originally planned for 1965, but delays at Llantrisant meant coins were struck in London until 1967."
+        },
+        {
+          "number": 13,
+          "type": "MCQ",
+          "prompt": "Why is flash photography prohibited inside the heritage galleries?",
+          "options": [
+            "A. Bright bursts hasten the deterioration of historic parchment ledgers",
+            "B. Reflections trigger the infrared alarm sensors around the bullion doors",
+            "C. Flash glare disrupts visitors watching the steam-press demonstration"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Bright bursts hasten the deterioration of historic parchment ledgers"
+          ],
+          "explanation": "The curator explicitly rules out security reasons and explains that flash accelerates fading on eighteenth-century parchment ledger books."
+        },
+        {
+          "number": 14,
+          "type": "MCQ",
+          "prompt": "Why is the Assay Furnace Room closed to visitors today?",
+          "options": [
+            "A. Contractors are installing new climate-controlled display cabinets",
+            "B. A school coach group has reserved the mezzanine stairwell",
+            "C. Specialists are repairing cracked brickwork inside the chimney flue"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Specialists are repairing cracked brickwork inside the chimney flue"
+          ],
+          "explanation": "New display cases are being installed in Zone C (decoy A); the Assay Furnace Room is closed while specialists repoint cracked firebricks in the chimney flue."
+        },
+        {
+          "number": 15,
+          "type": "FILL_BLANK",
+          "prompt": "Revised start time for the afternoon guided bullion-vault talk: ______ p.m. (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "2:30"
+          ],
+          "explanation": "The talk was pushed back from 2:00 p.m. to 2:30 p.m. so the school group can clear the stairwell first."
+        },
+        {
+          "number": 16,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Which zone houses the Subterranean Gold Bullion Vault?",
+          "options": [
+            "A. Zone A (Directly north of the courtyard through the bronze archway)",
+            "B. Zone B (North-eastern wing adjacent to the old coal chute)",
+            "C. Zone C (Southern section of the eastern colonnade)",
+            "D. Zone D (Southern end of the courtyard opposite Zone C)",
+            "E. Zone E (South-western corner beside the original guardhouse)",
+            "F. Zone F (Western wing opposite the north-eastern studio)"
+          ],
+          "accepted_answers": [
+            "D",
+            "D. Zone D (Southern end of the courtyard opposite Zone C)"
+          ],
+          "explanation": "Directly opposite Zone C across the southern end of the courtyard stands Zone D, the Subterranean Gold Bullion Vault."
+        },
+        {
+          "number": 17,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Where is the Steam-Press Machinery Hall located?",
+          "options": [
+            "A. Zone A (Directly north of the courtyard through the bronze archway)",
+            "B. Zone B (North-eastern wing adjacent to the old coal chute)",
+            "C. Zone C (Southern section of the eastern colonnade)",
+            "D. Zone D (Southern end of the courtyard opposite Zone C)",
+            "E. Zone E (South-western corner beside the original guardhouse)",
+            "F. Zone F (Western wing opposite the north-eastern studio)"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Zone A (Directly north of the courtyard through the bronze archway)"
+          ],
+          "explanation": "Directly north of the courtyard through the bronze archway is Zone A, housing the Steam-Press Machinery Hall."
+        },
+        {
+          "number": 18,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Where was the Decimalisation & Modern Alloys Gallery relocated?",
+          "options": [
+            "A. Zone A (Directly north of the courtyard through the bronze archway)",
+            "B. Zone B (North-eastern wing adjacent to the old coal chute)",
+            "C. Zone C (Southern section of the eastern colonnade)",
+            "D. Zone D (Southern end of the courtyard opposite Zone C)",
+            "E. Zone E (South-western corner beside the original guardhouse)",
+            "F. Zone F (Western wing opposite the north-eastern studio)"
+          ],
+          "accepted_answers": [
+            "F",
+            "F. Zone F (Western wing opposite the north-eastern studio)"
+          ],
+          "explanation": "Moved from the eastern colonnade (decoy C) last winter for wider aisles, it now occupies Zone F along the western wing."
+        },
+        {
+          "number": 19,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Which zone contains the Die-Engraving & Plaster Cast Studio?",
+          "options": [
+            "A. Zone A (Directly north of the courtyard through the bronze archway)",
+            "B. Zone B (North-eastern wing adjacent to the old coal chute)",
+            "C. Zone C (Southern section of the eastern colonnade)",
+            "D. Zone D (Southern end of the courtyard opposite Zone C)",
+            "E. Zone E (South-western corner beside the original guardhouse)",
+            "F. Zone F (Western wing opposite the north-eastern studio)"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Zone B (North-eastern wing adjacent to the old coal chute)"
+          ],
+          "explanation": "Moving clockwise to the north-eastern wing adjacent to the old coal chute brings visitors to Zone B, the Die-Engraving & Plaster Cast Studio."
+        },
+        {
+          "number": 20,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Where is the Counterfeit Detection & Clipping Archive situated?",
+          "options": [
+            "A. Zone A (Directly north of the courtyard through the bronze archway)",
+            "B. Zone B (North-eastern wing adjacent to the old coal chute)",
+            "C. Zone C (Southern section of the eastern colonnade)",
+            "D. Zone D (Southern end of the courtyard opposite Zone C)",
+            "E. Zone E (South-western corner beside the original guardhouse)",
+            "F. Zone F (Western wing opposite the north-eastern studio)"
+          ],
+          "accepted_answers": [
+            "E",
+            "E. Zone E (South-western corner beside the original guardhouse)"
+          ],
+          "explanation": "Beyond the bullion vault in the south-western corner beside the original guardhouse lies Zone E, the Counterfeit Detection & Clipping Archive."
+        }
+      ]
+    },
+    {
+      "part": 3,
+      "title": "Part 3: Operations Research Tutorial on Dynamic Ambulance Staging (Q21–30)",
+      "context": "You will hear two operations-research postgraduate students, Hannah and Leo, debating dynamic emergency-ambulance standby staging models with their supervisor, Dr. Patel.",
+      "script_turns": [
+        {
+          "speaker": "Dr. Patel",
+          "text": "Right, let's unpack your discrete-event simulation of metropolitan ambulance dispatch. Hannah, last fortnight you suspected that static hospital-based depots were the single biggest driver of eight-minute target misses for out-of-hospital cardiac arrests. Did the twelve-month municipal call log confirm that hypothesis, or did the spatial data point somewhere else?"
+        },
+        {
+          "speaker": "Hannah",
+          "text": "Actually, once we controlled for weekday rush-hour congestion and seasonal influenza waves, static depots weren't the primary culprit after all. The sharpest spike in response-time failures occurred every morning between seven and eight o'clock, when overlapping crew shift handovers pulled nearly a third of the fleet back to central garages simultaneously for restocking, narcotics sign-offs, and vehicle checks."
+        },
+        {
+          "speaker": "Leo",
+          "text": "Which is why I'm keen on dynamic standby staging—continuously repositioning idle ambulances to street-corner posts as call demand migrates from outer residential suburbs into the central business district. My initial integer programme re-optimised unit locations every fifteen minutes, treating every vacant kerbside bay as a candidate posting point."
+        },
+        {
+          "speaker": "Hannah",
+          "text": "Hold on, Leo. That looks tidy on a heat map, yet if you shuffle crews every fifteen minutes, paramedics spend half their shift burning diesel in deadhead transit with nowhere to stretch, use a washroom, or grab a hot drink. In our pilot interviews with frontline staff, union reps warned that aggressive ping-pong redeployment accelerates burnout, erodes clinical focus, and drives up short-notice sick leave."
+        },
+        {
+          "speaker": "Dr. Patel",
+          "text": "Hannah's spot on. Pure mathematical coverage models routinely ignore human fatigue and crew morale, and once attrition climbs, you end up with fewer staffed vehicles on the road anyway—erasing any theoretical gain on paper. What redeployment interval looks workable once you factor in crew welfare?"
+        },
+        {
+          "speaker": "Leo",
+          "text": "Fair point—I underestimated how much operational friction constant moves create. When I constrained the solver to penalise consecutive relocations and stretched the redeployment horizon to 30 minutes—thirty minutes rather than fifteen—we still retained ninety-four percent of the survival gain while cutting empty mileage in half and letting crews stay parked at designated rest hubs."
+        },
+        {
+          "speaker": "Dr. Patel",
+          "text": "Now that's a defensible operational trade-off. Before we refine your objective function for next week's progress review, let's critique the four published municipal staging studies in your literature table. First up, the Toronto System Status Management Review—Leo, what jumped out at you?"
+        },
+        {
+          "speaker": "Leo",
+          "text": "On first reading, they boasted impressive median response reductions across the metropolitan area, yet when I checked their sampling appendix, they quietly excluded outer suburban postcodes from their headline benchmark—so the urban core looked gleaming while peripheral residents actually waited four minutes longer."
+        },
+        {
+          "speaker": "Hannah",
+          "text": "Next is the Rotterdam Predictive Heatmap Trial. Their machine-learning demand forecast was remarkably accurate on ordinary midweek Tuesdays, except it broke down completely during major football fixtures, civic parades, and summer heatwaves because the historical training set deliberately omitted anomalous surge events as statistical outliers."
+        },
+        {
+          "speaker": "Dr. Patel",
+          "text": "Classic out-of-distribution blindness—precisely when emergency services can least afford a blind spot. What did you make of the Melbourne Hospital-Offload Model?"
+        },
+        {
+          "speaker": "Hannah",
+          "text": "Originally I thought their queueing equations were flawless, until I noticed a buried parameter assuming ambulances return to active service ten minutes after reaching Accident and Emergency. In reality, corridor ramping delays kept crews queued with stretchers outside overcrowded wards for over an hour, completely invalidating their fleet availability assumptions."
+        },
+        {
+          "speaker": "Leo",
+          "text": "By contrast, the Copenhagen Dual-Tier Fleet Study modelled hospital turnaround times quite realistically, yet they treated straight-line Euclidean distance as a proxy for travel time—ignoring river bridges, railway crossings, and one-way ring roads that routinely add three minutes to actual emergency driving routes."
+        },
+        {
+          "speaker": "Dr. Patel",
+          "text": "Sharp, disciplined critiques across all four papers. One last algorithmic trap to watch out for in your own dispatch rule: why shouldn't you automatically send the geographically nearest ambulance to every low-acuity call, such as a minor ankle sprain?"
+        },
+        {
+          "speaker": "Leo",
+          "text": "Because stripping the sole standby vehicle out of a high-risk neighbourhood leaves a dangerous coverage vacuum if a life-threatening cardiac arrest strikes two minutes later. Dispatching a slightly farther unit from a well-covered cluster preserves spatial resilience across the grid."
+        },
+        {
+          "speaker": "Dr. Patel",
+          "text": "Exactly—greedy nearest-unit dispatch is myopic whenever call severity varies. In your final sensitivity run, cap each crew's continuous driving without a station break at 2 hours—two hours maximum—and incorporate real-time emergency-department queue lengths from the hospital feed. Also, a quick calendar change: submit your cleaned call-log dataset to the ethics repository by 9 November, not 12 November as printed in the module handbook, because the university data server undergoes mandatory security patching on the tenth."
+        }
+      ],
+      "questions": [
+        {
+          "number": 21,
+          "type": "MCQ",
+          "prompt": "What did Hannah discover was the main cause of missed eight-minute cardiac-arrest targets in the call log?",
+          "options": [
+            "A. Locating ambulance stations exclusively beside large urban hospitals",
+            "B. Severe morning traffic congestion across the central business district",
+            "C. Synchronised shift changes withdrawing large numbers of crews at once"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Synchronised shift changes withdrawing large numbers of crews at once"
+          ],
+          "explanation": "Hannah originally blamed static hospital depots (decoy A) and controlled for rush-hour traffic (decoy B), finding instead that overlapping morning shift handovers caused the sharpest spike in failures."
+        },
+        {
+          "number": 22,
+          "type": "MCQ",
+          "prompt": "What concern do Hannah and Dr. Patel both share about frequent dynamic redeployment?",
+          "options": [
+            "A. Neglecting paramedic fatigue and morale ultimately shrinks the available workforce",
+            "B. Street-corner standby posts lack sufficient charging points for electric fleets",
+            "C. Integer programming solvers run too slowly for real-time dispatch centres"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Neglecting paramedic fatigue and morale ultimately shrinks the available workforce"
+          ],
+          "explanation": "Hannah cites union warnings of burnout and sick leave, and Dr. Patel agrees that ignoring fatigue drives attrition and leaves fewer staffed vehicles on the road."
+        },
+        {
+          "number": 23,
+          "type": "MATCHING",
+          "prompt": "Match the Toronto System Status Management Review to its primary methodological weakness:",
+          "options": [
+            "A. Assumed unrealistically fast patient handovers at crowded hospital wards",
+            "B. Failed to forecast rare demand spikes during heatwaves and major events",
+            "C. Relied on unverified self-reported response logs from private contractors",
+            "D. Estimated driving speeds using straight-line distances rather than road networks",
+            "E. Left outer suburban districts out of its headline performance metric"
+          ],
+          "accepted_answers": [
+            "E",
+            "E. Left outer suburban districts out of its headline performance metric"
+          ],
+          "explanation": "Leo explains that the Toronto review excluded outer suburban postcodes, making the urban core look good while peripheral waits rose."
+        },
+        {
+          "number": 24,
+          "type": "MATCHING",
+          "prompt": "Match the Rotterdam Predictive Heatmap Trial to its primary methodological weakness:",
+          "options": [
+            "A. Assumed unrealistically fast patient handovers at crowded hospital wards",
+            "B. Failed to forecast rare demand spikes during heatwaves and major events",
+            "C. Relied on unverified self-reported response logs from private contractors",
+            "D. Estimated driving speeds using straight-line distances rather than road networks",
+            "E. Left outer suburban districts out of its headline performance metric"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Failed to forecast rare demand spikes during heatwaves and major events"
+          ],
+          "explanation": "Hannah notes Rotterdam's heatmap worked on ordinary days but broke down during football fixtures and summer heatwaves due to omitted surge events."
+        },
+        {
+          "number": 25,
+          "type": "MATCHING",
+          "prompt": "Match the Melbourne Hospital-Offload Model to its primary methodological weakness:",
+          "options": [
+            "A. Assumed unrealistically fast patient handovers at crowded hospital wards",
+            "B. Failed to forecast rare demand spikes during heatwaves and major events",
+            "C. Relied on unverified self-reported response logs from private contractors",
+            "D. Estimated driving speeds using straight-line distances rather than road networks",
+            "E. Left outer suburban districts out of its headline performance metric"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Assumed unrealistically fast patient handovers at crowded hospital wards"
+          ],
+          "explanation": "Melbourne assumed a ten-minute return to service, ignoring hour-long corridor ramping delays outside overcrowded emergency wards."
+        },
+        {
+          "number": 26,
+          "type": "MATCHING",
+          "prompt": "Match the Copenhagen Dual-Tier Fleet Study to its primary methodological weakness:",
+          "options": [
+            "A. Assumed unrealistically fast patient handovers at crowded hospital wards",
+            "B. Failed to forecast rare demand spikes during heatwaves and major events",
+            "C. Relied on unverified self-reported response logs from private contractors",
+            "D. Estimated driving speeds using straight-line distances rather than road networks",
+            "E. Left outer suburban districts out of its headline performance metric"
+          ],
+          "accepted_answers": [
+            "D",
+            "D. Estimated driving speeds using straight-line distances rather than road networks"
+          ],
+          "explanation": "Leo points out Copenhagen used straight-line Euclidean distance, ignoring bridges and one-way ring roads."
+        },
+        {
+          "number": 27,
+          "type": "MCQ",
+          "prompt": "Why do Leo and Dr. Patel criticise always dispatching the closest ambulance to minor incidents?",
+          "options": [
+            "A. Closer crews are more likely to be nearing the end of their scheduled shift",
+            "B. It can leave a high-risk zone unprotected if a critical emergency occurs immediately after",
+            "C. Nearest-unit algorithms consume excessive fuel on congested inner-city arteries"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. It can leave a high-risk zone unprotected if a critical emergency occurs immediately after"
+          ],
+          "explanation": "Leo explains that pulling the sole standby vehicle out of a high-risk neighbourhood creates a coverage vacuum for sudden cardiac arrests, which Dr. Patel calls myopic."
+        },
+        {
+          "number": 28,
+          "type": "FILL_BLANK",
+          "prompt": "Revised redeployment cycle chosen by Leo to halve empty mileage: ______ minutes (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "30",
+            "thirty"
+          ],
+          "explanation": "Leo originally used fifteen minutes, then stretched the redeployment horizon to thirty minutes to cut empty mileage in half."
+        },
+        {
+          "number": 29,
+          "type": "FILL_BLANK",
+          "prompt": "Maximum continuous driving duration allowed without a station break in the final sensitivity run: ______ hours (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "2",
+            "two"
+          ],
+          "explanation": "Dr. Patel instructs them to cap continuous driving without a station break at two hours maximum."
+        },
+        {
+          "number": 30,
+          "type": "FILL_BLANK",
+          "prompt": "Updated deadline to upload the cleaned call-log dataset to the ethics repository: ______ November (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "9"
+          ],
+          "explanation": "The handbook printed 12 November and server patching is on the 10th; the updated submission deadline is 9 November."
+        }
+      ]
+    },
+    {
+      "part": 4,
+      "title": "Part 4: Silicon-Photonic Optical Waveguides for Data-Centre Interconnects (Q31–40)",
+      "context": "You will hear an optoelectronics engineering lecture examining how silicon-photonic optical waveguides overcome copper interconnect bottlenecks inside hyperscale data centres.",
+      "script_turns": [
+        {
+          "speaker": "Prof. Alistair Finch",
+          "text": "Good afternoon. Whenever you query a large language model, run a molecular dynamics simulation, or stream high-definition telemetry, billions of bits race between graphics processors, memory pools, and switching chips inside vast hyperscale data centres. For decades, electrical engineers shuttled those bits reliably across copper printed-circuit traces and twinaxial cables. Today, however, copper is hitting an unforgiving wall of classical electromagnetism that no clever circuit layout can simply wish away."
+        },
+        {
+          "speaker": "Prof. Alistair Finch",
+          "text": "Firstly, consider why electrical copper links falter so dramatically as per-lane data rates climb past one hundred gigabits per second. At ultra-high signalling frequencies, alternating current refuses to flow uniformly through a wire's entire cross-section; instead, it crowds into a razor-thin outer layer—a phenomenon known as the skin effect. That crowding shrinks the effective conducting area and drives up resistance sharply. Combined with dielectric absorption inside the circuit board laminate, resistive attenuation becomes so severe that passive copper cables struggle to carry clean signals beyond a couple of metres without power-hungry digital retimer chips and equalisers boosting the waveform at every hop."
+        },
+        {
+          "speaker": "Prof. Alistair Finch",
+          "text": "In contrast, transmitting data as pulses of near-infrared light inside hair-thin optical waveguides eliminates resistive heating and electromagnetic crosstalk almost entirely. In silicon photonics, engineers etch microscopic optical channels directly onto silicon-on-insulator wafers using the exact same deep-ultraviolet lithography foundries that manufacture conventional microprocessors at massive scale. Because crystalline silicon possesses a very high refractive index—roughly three point five—compared with its surrounding silicon dioxide cladding at one point four four, infrared light stays tightly trapped inside the core by total internal reflection, allowing lossless routing even around tight bends just a few micrometres wide."
+        },
+        {
+          "speaker": "Prof. Alistair Finch",
+          "text": "However, pure silicon suffers from a fundamental quantum-mechanical drawback that frustrated optoelectronics pioneers for thirty years: it has an indirect bandgap, meaning excited electrons cannot recombine efficiently to emit photons—they mostly waste energy as lattice vibrations, or heat. Consequently, silicon waveguides cannot generate their own laser light. Rather than abandoning silicon's manufacturing economies altogether, manufacturers solve this through hybrid integration—bonding tiny dies of compound III-V semiconductors, most notably indium phosphide, directly onto the silicon wafer to supply stable continuous-wave laser power."
+        },
+        {
+          "speaker": "Prof. Alistair Finch",
+          "text": "Moving on to how we encode binary ones and zeros onto that continuous optical beam: engineers rely on two principal modulator architectures, each carrying distinct engineering trade-offs. Mach-Zehnder interferometers split light into twin parallel arms and alter the optical phase in one arm using tiny voltage swings, offering broad thermal stability across wide wavelength bands at the cost of millimetre-scale length. Compact microring resonators, by comparison, shrink the modulator footprint to a fraction of a hair's width and consume far less electrical drive power, yet their razor-narrow optical resonance makes them acutely vulnerable to thermal drift. Even a one-degree temperature fluctuation across a busy switch chip shifts the ring off wavelength, forcing designers to embed dedicated micro-heaters and closed-loop feedback monitors to lock the resonance continuously."
+        },
+        {
+          "speaker": "Prof. Alistair Finch",
+          "text": "Furthermore, simply plugging optical transceivers into the front faceplate of a server rack is no longer enough for next-generation artificial-intelligence clusters, because electrical signals still have to traverse twenty centimetres of lossy copper board traces before even reaching the laser. This bottleneck has spurred the industry shift toward co-packaged optics, where photonic engines sit directly on the same organic substrate beside the main switching silicon. Shrinking that electrical trace down to a few millimetres can push total interconnect energy below five picojoules per bit—roughly a third of traditional pluggable modules—while dramatically reducing rack cooling loads."
+        },
+        {
+          "speaker": "Prof. Alistair Finch",
+          "text": "Notably, the toughest remaining hurdle in commercial deployment isn't wafer lithography or modulator physics—it's optical packaging. Coupling light from a standard glass fibre into a sub-micrometre silicon waveguide demands sub-micron mechanical precision; a single stray dust particle or a two-micrometre lateral offset causes catastrophic insertion loss. To avoid slow, prohibitively expensive active robotic alignment of every individual fibre, foundries are adopting chemically etched silicon V-grooves that passively snap ribbon fibres into exact alignment during automated assembly."
+        },
+        {
+          "speaker": "Prof. Alistair Finch",
+          "text": "In conclusion, silicon photonics doesn't replace electronic computation—transistors still excel at fast Boolean logic and local caching—but by replacing sluggish copper highways with CMOS-compatible optical waveguides, hyperscale data centres can keep scaling bandwidth density without melting their power budgets."
+        }
+      ],
+      "questions": [
+        {
+          "number": 31,
+          "type": "FILL_BLANK",
+          "prompt": "High-frequency electrical phenomenon forcing current into a wire's outer surface and worsening signal loss: the ______ effect (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "skin"
+          ],
+          "explanation": "Prof. Finch identifies the skin effect as the mechanism that crowds ultra-high-frequency current into a razor-thin outer layer."
+        },
+        {
+          "number": 32,
+          "type": "FILL_BLANK",
+          "prompt": "Power-intensive electronic components needed to clean up copper signals beyond a couple of metres: digital ______ chips (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "retimer"
+          ],
+          "explanation": "Passive copper cables cannot carry clean signals beyond a couple of metres without power-hungry digital retimer chips."
+        },
+        {
+          "number": 33,
+          "type": "FILL_BLANK",
+          "prompt": "Surrounding insulating material whose low refractive index traps infrared light inside the silicon core: silicon dioxide ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "cladding"
+          ],
+          "explanation": "The contrast between silicon's refractive index (~3.5) and the surrounding silicon dioxide cladding (1.44) confines light via total internal reflection."
+        },
+        {
+          "number": 34,
+          "type": "MCQ",
+          "prompt": "Why must silicon-photonic chips rely on hybrid integration with indium phosphide?",
+          "options": [
+            "A. Silicon's indirect bandgap prevents it from generating laser light efficiently on its own",
+            "B. Pure silicon waveguides melt under continuous near-infrared illumination",
+            "C. Indium phosphide is required to etch sharp bends onto silicon-on-insulator wafers"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Silicon's indirect bandgap prevents it from generating laser light efficiently on its own"
+          ],
+          "explanation": "Because silicon has an indirect bandgap, electrons cannot recombine efficiently to emit photons, so indium phosphide dies are bonded on to supply laser light."
+        },
+        {
+          "number": 35,
+          "type": "FILL_BLANK",
+          "prompt": "Compound semiconductor bonded onto silicon wafers to provide continuous-wave laser power: ______ phosphide (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "indium"
+          ],
+          "explanation": "Manufacturers bond tiny dies of indium phosphide onto silicon wafers for hybrid laser integration."
+        },
+        {
+          "number": 36,
+          "type": "FILL_BLANK",
+          "prompt": "Operational vulnerability of compact microring resonators when chip temperatures fluctuate by even one degree: thermal ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "drift"
+          ],
+          "explanation": "Microring resonators are acutely vulnerable to thermal drift, shifting off wavelength with a one-degree fluctuation."
+        },
+        {
+          "number": 37,
+          "type": "FILL_BLANK",
+          "prompt": "On-chip components added to stabilise the optical wavelength of microring modulators: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "micro-heaters"
+          ],
+          "explanation": "Designers embed dedicated micro-heaters to lock the microring resonance continuously."
+        },
+        {
+          "number": 38,
+          "type": "FILL_BLANK",
+          "prompt": "Target interconnect energy ceiling achieved by placing photonic engines directly beside switching silicon: below ______ picojoules per bit (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "5",
+            "five"
+          ],
+          "explanation": "Co-packaged optics shrinks electrical traces to millimetres, pushing energy below five picojoules per bit."
+        },
+        {
+          "number": 39,
+          "type": "FILL_BLANK",
+          "prompt": "Etched passive alignment structures used by foundries to seat ribbon optical fibres accurately: silicon ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "V-grooves"
+          ],
+          "explanation": "Foundries adopt etched silicon V-grooves to passively snap ribbon fibres into alignment without slow robotic positioning."
+        },
+        {
+          "number": 40,
+          "type": "MCQ",
+          "prompt": "What is Prof. Finch's overall conclusion regarding the role of silicon photonics in data centres?",
+          "options": [
+            "A. Optical waveguides will soon replace electronic transistors for Boolean computation",
+            "B. Front-faceplate pluggable transceivers remain more energy-efficient than co-packaged optics",
+            "C. Photonics complements electronic logic by overcoming copper's bandwidth and power limits"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Photonics complements electronic logic by overcoming copper's bandwidth and power limits"
+          ],
+          "explanation": "Prof. Finch concludes that transistors still excel at Boolean logic (ruling out A), while optical waveguides replace copper highways so bandwidth can scale without overheating power budgets."
+        }
+      ]
+    }
+  ]
+}

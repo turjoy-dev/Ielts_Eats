@@ -1,0 +1,748 @@
+{
+  "mock_number": 20,
+  "exam_standard": "2026 CD-IELTS",
+  "pool_type": "practice_bank",
+  "difficulty_tier": "hard_band9",
+  "slug": "listening-hard-practice-20",
+  "title": "Hard Practice 20 — Bookbinding Commission, Historic Dry-Stone Village & Supercritical CO2 Turbines",
+  "duration_minutes": 30,
+  "sections_json": [
+    {
+      "part": 1,
+      "title": "Part 1: Archival Linen-Board Thesis Binding & Foil Lettering Commission (Q1–10)",
+      "context": "You will hear a telephone conversation between a bindery manager and a university researcher commissioning archival linen-board bindings and foil spine lettering for a five-volume doctoral series.",
+      "script_turns": [
+        {
+          "speaker": "Bindery Manager",
+          "text": "Good afternoon, Aldgate Fine Bindery, Tamsin speaking. How can I help you today?"
+        },
+        {
+          "speaker": "Researcher",
+          "text": "Hello Tamsin. I'm calling from the History of Science faculty to commission hand-sewn archival bindings for our doctoral monograph series. The grant was originally opened under our head of department, Professor Wainwright, but actually, please log the job sheet and spine colophon under my own surname instead: Trelawney—that's spelled T-R-E-L-A-W-N-E-Y."
+        },
+        {
+          "speaker": "Bindery Manager",
+          "text": "Trelawney, got it. And how many volumes are we binding in this batch? I seem to recall an email inquiry last month mentioning four volumes, or possibly seven if you included seminar desk copies."
+        },
+        {
+          "speaker": "Researcher",
+          "text": "Yes, we'd originally drafted four volumes and briefly toyed with printing seven, but the archive committee only signed off on five volumes in total—four main text volumes plus a slim fold-out plates index."
+        },
+        {
+          "speaker": "Bindery Manager",
+          "text": "Five volumes, understood. Now, for the covering material, most doctoral commissions go for heavy library buckram, though you mentioned wanting something more tactile for the reading room."
+        },
+        {
+          "speaker": "Researcher",
+          "text": "Exactly. Buckram looks rather institutional, so we've decided on unbleached Belgian linen over millboard. For the spine lettering, I'd initially requested twenty-three-carat gold leaf—wait, no, our curator warned that gold looks overly ostentatious alongside the raw cloth, and blind debossing is too hard to read on dim shelves. Let's use palladium foil instead, since it won't tarnish like silver."
+        },
+        {
+          "speaker": "Bindery Manager",
+          "text": "Palladium foil on unbleached linen looks extraordinarily crisp. Let me quote you accurately: standard buckram is sixty-four pounds a volume, and full calfskin runs to eighty-eight pounds. Hand-sewn linen-board with custom palladium blocking comes to seventy-four pounds per volume—no, sorry, that's without the brass type-setting setup, though because all five spines share the same series font we waive the die surcharge, so seventy-four pounds per volume stands."
+        },
+        {
+          "speaker": "Researcher",
+          "text": "Seventy-four pounds each is well within our grant ceiling. One technical query: should we supply our own endpapers, or do you stock archival sheets?"
+        },
+        {
+          "speaker": "Bindery Manager",
+          "text": "We keep acid-free cotton rag sheets in stock at one hundred and twenty grams per square metre, plus hand-combed marbled sheets. Because your plates index has heavy gatefold maps, plain cotton endpapers flex much better without cracking along the hinge—marbled paper is coated with starch paste and tends to split under heavy folding."
+        },
+        {
+          "speaker": "Researcher",
+          "text": "That's a very useful catch—let's stick with the plain cotton endpapers then. Could you courier the finished set to our faculty office at OX1 3BG? Wait, sorry, OX1 3BG is the central porter's lodge and parcels often sit there for days; actually, send them straight to the Rare Books Annex at OX1 2JD."
+        },
+        {
+          "speaker": "Bindery Manager",
+          "text": "OX1 2JD, noted. When would you like to collect or receive them? We could finish by Friday 19 June at 2:00 p.m.—oh, wait, we shut the blocking presses at 1:30 every Friday for quarterly roller calibration. How about Thursday 18 June at 4:15 p.m. instead?"
+        },
+        {
+          "speaker": "Researcher",
+          "text": "Thursday 18 June at 4:15 p.m. works brilliantly—our conservator is on site until five o'clock. Do I need a job reference number when I email the PDF spine proofs?"
+        },
+        {
+          "speaker": "Bindery Manager",
+          "text": "Yes, please put LB-482 in the subject line—not LB-428, which was your preliminary estimate from April—and leave at least twelve millimetres of blank margin along the inner gutter so our sewing needles don't pierce any footnote text."
+        },
+        {
+          "speaker": "Researcher",
+          "text": "Twelve millimetres on the inner gutter and reference LB-482. Thank you very much, Tamsin."
+        }
+      ],
+      "questions": [
+        {
+          "number": 1,
+          "type": "FILL_BLANK",
+          "prompt": "Surname to be recorded on the bindery job sheet and spine colophon: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "Trelawney"
+          ],
+          "explanation": "Professor Wainwright opened the grant, but the researcher corrects this and asks for the job to be logged under his own surname, Trelawney."
+        },
+        {
+          "number": 2,
+          "type": "FILL_BLANK",
+          "prompt": "Final number of archival volumes approved by the archive committee: ______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "5",
+            "five"
+          ],
+          "explanation": "Four volumes were originally drafted and seven were briefly considered, but the committee only signed off on five volumes."
+        },
+        {
+          "number": 3,
+          "type": "FILL_BLANK",
+          "prompt": "Metallic foil selected for spine lettering to avoid tarnishing: ______ foil (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "palladium"
+          ],
+          "explanation": "23-carat gold leaf was rejected as too ostentatious and blind debossing as illegible; palladium foil is chosen because it does not tarnish like silver."
+        },
+        {
+          "number": 4,
+          "type": "FILL_BLANK",
+          "prompt": "Agreed unit price per linen-board volume (with die surcharge waived): £______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "74",
+            "seventy-four"
+          ],
+          "explanation": "£64 is for standard buckram and £88 is for full calfskin; hand-sewn linen-board with palladium blocking is £74 per volume."
+        },
+        {
+          "number": 5,
+          "type": "MCQ",
+          "prompt": "Why does Tamsin advise against marbled endpapers for this commission?",
+          "options": [
+            "A. Marbled sheets exceed the archival weight limit of 120 grams per square metre",
+            "B. The faculty grant does not cover hand-combed decorative stock",
+            "C. Starch-coated marbled paper can split at the hinge when supporting heavy fold-out maps"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Starch-coated marbled paper can split at the hinge when supporting heavy fold-out maps"
+          ],
+          "explanation": "Tamsin warns that marbled paper is coated with starch paste and tends to split along the hinge under heavy gatefold maps, unlike plain cotton rag."
+        },
+        {
+          "number": 6,
+          "type": "FILL_BLANK",
+          "prompt": "Exact delivery postcode for the Rare Books Annex: ______ (WRITE LETTERS AND NUMBERS)",
+          "options": [],
+          "accepted_answers": [
+            "OX1 2JD",
+            "OX12JD"
+          ],
+          "explanation": "OX1 3BG is rejected because it is the central porter's lodge where parcels sit; delivery is directed to OX1 2JD."
+        },
+        {
+          "number": 7,
+          "type": "FILL_BLANK",
+          "prompt": "Confirmed delivery time on Thursday 18 June: ______ p.m. (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "4:15",
+            "4.15"
+          ],
+          "explanation": "Friday at 2:00 p.m. clashes with 1:30 p.m. press calibration; they confirm Thursday 18 June at 4:15 p.m."
+        },
+        {
+          "number": 8,
+          "type": "MCQ",
+          "prompt": "Why is Friday afternoon unavailable for completing the commission?",
+          "options": [
+            "A. The bindery shuts its blocking presses early for quarterly roller calibration",
+            "B. The faculty conservator leaves the Rare Books Annex before midday",
+            "C. Local couriers do not collect archival boxes after 1:30 p.m."
+          ],
+          "accepted_answers": [
+            "A",
+            "A. The bindery shuts its blocking presses early for quarterly roller calibration"
+          ],
+          "explanation": "Tamsin explains the blocking presses close at 1:30 every Friday for quarterly roller calibration."
+        },
+        {
+          "number": 9,
+          "type": "FILL_BLANK",
+          "prompt": "Active job reference code to include when emailing the spine proofs: ______ (WRITE LETTERS AND NUMBERS)",
+          "options": [],
+          "accepted_answers": [
+            "LB-482",
+            "LB482"
+          ],
+          "explanation": "LB-428 was the preliminary estimate from April; the active job reference is LB-482."
+        },
+        {
+          "number": 10,
+          "type": "FILL_BLANK",
+          "prompt": "Minimum blank inner-gutter width needed to protect footnote text during sewing: ______ millimetres (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "12",
+            "twelve"
+          ],
+          "explanation": "Tamsin requests at least twelve millimetres along the inner gutter so sewing needles do not pierce footnotes."
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "title": "Part 2: Upland Limestone Pastoral Heritage Hamlet Walking Route & Courtyard Map (Q11–20)",
+      "context": "You will hear a heritage warden briefing visitors at Cragside Fold, an upland limestone pastoral hamlet, before they follow the walking trail and explore the restored courtyard.",
+      "script_turns": [
+        {
+          "speaker": "Heritage Warden",
+          "text": "Welcome everyone to Cragside Fold, perched four hundred metres up on the limestone plateau. Before you set off along the bridleway, let me correct a date that still appears on some older county guidebooks: the dry-stone ring wall encircling these seven pastoral cottages wasn't built in 1768—that's when the turnpike tollhouse opened down in the valley. Parish enclosure ledgers prove the ring wall was completed in 1742 to shelter Swaledale ewes from winter blizzards."
+        },
+        {
+          "speaker": "Heritage Warden",
+          "text": "As you walk the perimeter path, you'll notice small square gaps built at ankle height right through the base of the mortarless limestone walls. Many visitors assume those openings are drainage culverts, yet they're actually 'smoot holes'—deliberately sized passages allowing upland hares and sheepdogs to pass between pastures without anyone having to unlatch heavy wooden gates, while keeping larger cattle safely penned inside."
+        },
+        {
+          "speaker": "Heritage Warden",
+          "text": "Our conservation masons rebuild roughly forty-five metres of collapsed walling every summer without a drop of Portland cement. Why no mortar? Because up here, freeze-thaw cycles crack rigid cemented joints within three winters, whereas dry-laid limestone shifts slightly with frost heave and settles back intact. That's why we ask everyone never to climb onto the copestones for photographs—dislodging a single heavy top slab loosens the pinning stones underneath."
+        },
+        {
+          "speaker": "Heritage Warden",
+          "text": "Just two housekeeping updates before we inspect the courtyard map. First, the eastern ridge footpath across Tarn Moor is temporarily diverted onto the lower lime-kiln track while ecologists survey ground-nesting curlews. Second, our live sheep-dipping and wool-clipping demonstration has shifted back from 11:15 a.m. to 11:45 a.m.—actually, pardon me, the shearer's van was held up behind a timber lorry, so it will now begin at 12:15 p.m. beside the beck."
+        },
+        {
+          "speaker": "Heritage Warden",
+          "text": "Now please turn to the courtyard layout map on page four of your leaflet. You'll see six lettered zones, A through F, arranged around the Central Cobble Fold where we're standing right now. Let's trace them clockwise starting from the archway where you entered on the south side."
+        },
+        {
+          "speaker": "Heritage Warden",
+          "text": "If you look directly north of the Central Cobble Fold, up three sandstone steps, you'll see Zone D—that long slate-roofed building is the Restored Peat-Drying Barn, where cut moorland turf was once stacked on wooden hurdles to dry for winter hearths. Immediately adjacent to Zone D on its eastern flank, tucked behind the ash tree, stands Zone A, our Dry-Stone Walling Workshop, where you can try sorting through-stones and hearting rubble."
+        },
+        {
+          "speaker": "Heritage Warden",
+          "text": "Continuing clockwise past the iron water pump along the eastern boundary brings you to Zone F—the Limestone Lime-Kiln Display, built right into the bank so carts could tip crushed stone in from the upper lane. Directly opposite Zone F across the cobbled yard, along the western gable, lies Zone B, the Shepherd's Herb & Dye Apothecary—originally housed in the north barn until dampness forced us to move the dried lichen specimens into the sunnier west-facing room."
+        },
+        {
+          "speaker": "Heritage Warden",
+          "text": "Finally, walk south-west from the apothecary, just beyond the mounting block near the entrance gate, to reach Zone E: that low stone outhouse is the Heritage Cheese-Press Dairy, where vintage sandstone weights are still on display. Zone C on the south-eastern corner is currently closed off as our mason's tool store, so please keep clear of the barrows there."
+        }
+      ],
+      "questions": [
+        {
+          "number": 11,
+          "type": "FILL_BLANK",
+          "prompt": "Verified year in which the dry-stone ring wall around Cragside Fold was completed: ______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "1742"
+          ],
+          "explanation": "1768 was when the valley turnpike tollhouse opened; parish ledgers prove the ring wall was finished in 1742."
+        },
+        {
+          "number": 12,
+          "type": "MCQ",
+          "prompt": "What is the true function of the ankle-height 'smoot holes' built into the limestone walls?",
+          "options": [
+            "A. To channel rainwater runoff away from the cottage foundations",
+            "B. To ventilate stacked peat turf stored along the boundary",
+            "C. To let hares and sheepdogs cross between pastures while containing cattle"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. To let hares and sheepdogs cross between pastures while containing cattle"
+          ],
+          "explanation": "Visitors mistake them for drainage culverts, but smoot holes let hares and sheepdogs pass without opening gates while keeping cattle penned."
+        },
+        {
+          "number": 13,
+          "type": "FILL_BLANK",
+          "prompt": "Approximate length of collapsed dry-stone walling rebuilt by conservation masons each summer: ______ metres (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "45",
+            "forty-five"
+          ],
+          "explanation": "The warden states conservation masons rebuild roughly forty-five metres of collapsed walling every summer."
+        },
+        {
+          "number": 14,
+          "type": "FILL_BLANK",
+          "prompt": "Revised start time for the sheep-dipping and wool-clipping demonstration: ______ p.m. (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "12:15",
+            "12.15"
+          ],
+          "explanation": "Originally 11:15 a.m. and initially moved to 11:45 a.m., the warden corrects it again to 12:15 p.m. due to the delayed shearer's van."
+        },
+        {
+          "number": 15,
+          "type": "MCQ",
+          "prompt": "Why has the eastern ridge footpath across Tarn Moor been diverted today?",
+          "options": [
+            "A. Ecologists are conducting a survey of ground-nesting curlews",
+            "B. Freeze-thaw frost heave has destabilised the upper copestones",
+            "C. A timber lorry is blocking access to the upper lane"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Ecologists are conducting a survey of ground-nesting curlews"
+          ],
+          "explanation": "The eastern ridge path is diverted onto the lower lime-kiln track while ecologists survey ground-nesting curlews."
+        },
+        {
+          "number": 16,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Where is the Restored Peat-Drying Barn located?",
+          "options": [
+            "A. Zone A (North-eastern flank behind the ash tree)",
+            "B. Zone B (Western gable opposite the eastern bank)",
+            "C. Zone C (South-eastern corner near entrance)",
+            "D. Zone D (Directly north of Central Cobble Fold up sandstone steps)",
+            "E. Zone E (South-west corner beyond the mounting block)",
+            "F. Zone F (Eastern boundary built into the bank past the water pump)"
+          ],
+          "accepted_answers": [
+            "D",
+            "D. Zone D (Directly north of Central Cobble Fold up sandstone steps)"
+          ],
+          "explanation": "Directly north of the Central Cobble Fold up three sandstone steps stands Zone D, the Restored Peat-Drying Barn."
+        },
+        {
+          "number": 17,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Which zone houses the Dry-Stone Walling Workshop?",
+          "options": [
+            "A. Zone A (North-eastern flank behind the ash tree)",
+            "B. Zone B (Western gable opposite the eastern bank)",
+            "C. Zone C (South-eastern corner near entrance)",
+            "D. Zone D (Directly north of Central Cobble Fold up sandstone steps)",
+            "E. Zone E (South-west corner beyond the mounting block)",
+            "F. Zone F (Eastern boundary built into the bank past the water pump)"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Zone A (North-eastern flank behind the ash tree)"
+          ],
+          "explanation": "Immediately adjacent to Zone D on its eastern flank behind the ash tree is Zone A, the Dry-Stone Walling Workshop."
+        },
+        {
+          "number": 18,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Where is the Limestone Lime-Kiln Display situated?",
+          "options": [
+            "A. Zone A (North-eastern flank behind the ash tree)",
+            "B. Zone B (Western gable opposite the eastern bank)",
+            "C. Zone C (South-eastern corner near entrance)",
+            "D. Zone D (Directly north of Central Cobble Fold up sandstone steps)",
+            "E. Zone E (South-west corner beyond the mounting block)",
+            "F. Zone F (Eastern boundary built into the bank past the water pump)"
+          ],
+          "accepted_answers": [
+            "F",
+            "F. Zone F (Eastern boundary built into the bank past the water pump)"
+          ],
+          "explanation": "Clockwise past the iron water pump along the eastern boundary sits Zone F, the Limestone Lime-Kiln Display."
+        },
+        {
+          "number": 19,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Where has the Shepherd's Herb & Dye Apothecary been relocated?",
+          "options": [
+            "A. Zone A (North-eastern flank behind the ash tree)",
+            "B. Zone B (Western gable opposite the eastern bank)",
+            "C. Zone C (South-eastern corner near entrance)",
+            "D. Zone D (Directly north of Central Cobble Fold up sandstone steps)",
+            "E. Zone E (South-west corner beyond the mounting block)",
+            "F. Zone F (Eastern boundary built into the bank past the water pump)"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Zone B (Western gable opposite the eastern bank)"
+          ],
+          "explanation": "Moved out of the damp north barn, the Shepherd's Herb & Dye Apothecary now occupies Zone B along the western gable opposite Zone F."
+        },
+        {
+          "number": 20,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Which zone contains the Heritage Cheese-Press Dairy?",
+          "options": [
+            "A. Zone A (North-eastern flank behind the ash tree)",
+            "B. Zone B (Western gable opposite the eastern bank)",
+            "C. Zone C (South-eastern corner near entrance)",
+            "D. Zone D (Directly north of Central Cobble Fold up sandstone steps)",
+            "E. Zone E (South-west corner beyond the mounting block)",
+            "F. Zone F (Eastern boundary built into the bank past the water pump)"
+          ],
+          "accepted_answers": [
+            "E",
+            "E. Zone E (South-west corner beyond the mounting block)"
+          ],
+          "explanation": "South-west from the apothecary, beyond the mounting block near the entrance gate, is Zone E, the Heritage Cheese-Press Dairy (Zone C is closed as a tool store)."
+        }
+      ]
+    },
+    {
+      "part": 3,
+      "title": "Part 3: Energy Policy Seminar on Capacity-Market Auctions for Long-Duration Storage (Q21–30)",
+      "context": "You will hear an energy policy tutor, Dr. Okafor, and two postgraduate students, Priya and Callum, debating why conventional capacity-market auctions struggle to finance long-duration energy storage.",
+      "script_turns": [
+        {
+          "speaker": "Dr. Okafor",
+          "text": "Let's unpack your draft policy brief on Britain's capacity-market auctions. Callum, in your opening section you argued that raising the auction clearing price alone would pull multi-day energy storage into the grid. After reviewing the 2024 T-4 auction results, do you still stand by that?"
+        },
+        {
+          "speaker": "Callum",
+          "text": "Honestly, I've had to rethink it completely. Even when clearing prices jumped to record highs, two-hour lithium-ion batteries and open-cycle gas turbines swept the board. Because standard capacity contracts don't distinguish between a battery that empties in two hours and a cavern that discharges for a week, project financiers simply won't back capital-intensive long-duration assets that only earn revenue during rare winter wind droughts."
+        },
+        {
+          "speaker": "Priya",
+          "text": "That's the nub of the 'missing money' paradox. Short-duration batteries make steady daily arbitrage on solar-to-evening spreads and pick up lucrative frequency-response fees every afternoon, whereas a hundred-hour storage plant might sit idle for months waiting for a week-long anticyclone in January. Without a separate cap-and-floor revenue mechanism—where consumers guarantee a minimum revenue floor in exchange for clawing back excess profits during extreme price spikes—private debt costs stay prohibitively steep, and commercial banks simply walk away from the term sheet."
+        },
+        {
+          "speaker": "Dr. Okafor",
+          "text": "Spot on, Priya—and notice you both now converge on the same conclusion: a single technology-neutral capacity auction structurally favours fast-build, short-duration assets over multi-day security. Now, let's test the four candidate storage technologies you benchmarked for the new cap-and-floor window. First, Highland Pumped-Hydro Expansion—Priya?"
+        },
+        {
+          "speaker": "Priya",
+          "text": "Technologically it's proven and has an eighty-year lifespan, which lenders adore. Yet our sensitivity model showed that seven-to-ten-year planning consents and rock-tunnelling cost overruns routinely blow past the four-year delivery window demanded by T-4 auctions."
+        },
+        {
+          "speaker": "Callum",
+          "text": "Next, Compressed-Air Cavern Storage: storing high-pressure air inside solution-mined salt caverns looks cheap per megawatt-hour on paper, except suitable deep halite formations are tightly restricted to a few coastal basins, creating fierce grid-connection bottlenecks far from urban demand centres."
+        },
+        {
+          "speaker": "Dr. Okafor",
+          "text": "A classic siting constraint. What about Iron-Air Redox Batteries, Callum?"
+        },
+        {
+          "speaker": "Callum",
+          "text": "Initially I assumed their low round-trip efficiency—barely forty-five percent compared with eighty-five for lithium—would disqualify them immediately. Actually, once we priced cheap abundant iron pellets over a hundred-hour discharge cycle, the real snag wasn't efficiency at all; it was the lack of multi-year commercial operating track records, making commercial insurers refuse performance warranties."
+        },
+        {
+          "speaker": "Priya",
+          "text": "In contrast, Liquid-Air Cryogenic Storage uses off-the-shelf industrial air-liquefaction turbines and can sit right beside existing urban substations. Its headache is parasitic thermal loss: unless it's co-located beside an industrial facility providing free waste heat or cold, boiling off liquid air drives operating expenditure up sharply."
+        },
+        {
+          "speaker": "Dr. Okafor",
+          "text": "Sharply reasoned across all four. Now, let's refine the eligibility threshold in your final recommendation table. In your first draft you proposed setting the minimum continuous discharge duration at eight hours to qualify for the long-duration tier. Why did you revise that?"
+        },
+        {
+          "speaker": "Priya",
+          "text": "Because eight hours still lets oversized lithium-ion farms game the subsidy without genuinely solving multi-day winter lulls. We debated jumping straight to twenty-four hours, but that would exclude several near-ready pumped-hydro upgrades. So we settled on twelve hours as the minimum qualifying threshold."
+        },
+        {
+          "speaker": "Callum",
+          "text": "And for the cap-and-floor contract length, fifteen years wasn't long enough to amortise heavy civil tunnelling debt without inflating annual tariff charges, so we recommended extending the contract horizon to twenty-five years—matching offshore transmission asset schedules and giving pension funds the predictable inflation-linked yield they require."
+        },
+        {
+          "speaker": "Dr. Okafor",
+          "text": "Twenty-five years is realistic for civil infrastructure, and bringing pension funds into the debt stack is a genuinely persuasive point for the Treasury. Make sure you include a brief sensitivity footnote showing how a one-percent drop in the weighted average cost of capital lowers consumer floor payments. One last administrative note before we wrap up: your final policy dossier was originally due on 9 November, but the parliamentary select committee moved its evidence call forward—so I need your cleaned-up appendix uploaded by 6 November, not the 9th."
+        }
+      ],
+      "questions": [
+        {
+          "number": 21,
+          "type": "MCQ",
+          "prompt": "Why does Callum now reject his earlier claim that higher capacity-market clearing prices alone would attract long-duration storage?",
+          "options": [
+            "A. Grid regulators have capped lithium-ion participation in T-4 auctions",
+            "B. Anticyclonic winter wind droughts occur too frequently for batteries to recharge",
+            "C. Standard contracts fail to reward multi-day duration, so financiers favour faster-earning short-duration assets"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Standard contracts fail to reward multi-day duration, so financiers favour faster-earning short-duration assets"
+          ],
+          "explanation": "Callum explains that standard contracts do not distinguish between 2-hour batteries and week-long storage, leaving financiers unwilling to back assets that only earn during rare wind droughts."
+        },
+        {
+          "number": 22,
+          "type": "MCQ",
+          "prompt": "What underlying policy diagnosis do Priya, Callum, and Dr. Okafor all agree upon?",
+          "options": [
+            "A. A single technology-neutral auction structurally biases investment toward short-duration, rapid-build plants",
+            "B. Consumer-backed revenue floors inevitably inflate household electricity bills",
+            "C. Open-cycle gas turbines should be banned from participating in future capacity auctions"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. A single technology-neutral auction structurally biases investment toward short-duration, rapid-build plants"
+          ],
+          "explanation": "Dr. Okafor confirms both students converge on the conclusion that a single technology-neutral auction favours fast-build, short-duration assets over multi-day security."
+        },
+        {
+          "number": 23,
+          "type": "MATCHING",
+          "prompt": "Match Highland Pumped-Hydro Expansion to its primary policy or commercial barrier:",
+          "options": [
+            "A. Absence of multi-year commercial operating history deters performance insurers",
+            "B. Geological scarcity restricts deployment to specific basins with grid bottlenecks",
+            "C. Hazardous chemical electrolytes face strict municipal zoning prohibitions",
+            "D. High operating costs unless paired with nearby industrial thermal sources",
+            "E. Lengthy permitting and tunnelling schedules overrun standard auction delivery windows"
+          ],
+          "accepted_answers": [
+            "E",
+            "E. Lengthy permitting and tunnelling schedules overrun standard auction delivery windows"
+          ],
+          "explanation": "Priya notes 7-to-10-year planning consents and tunnelling overruns routinely miss the 4-year T-4 auction delivery window."
+        },
+        {
+          "number": 24,
+          "type": "MATCHING",
+          "prompt": "Match Compressed-Air Cavern Storage to its primary policy or commercial barrier:",
+          "options": [
+            "A. Absence of multi-year commercial operating history deters performance insurers",
+            "B. Geological scarcity restricts deployment to specific basins with grid bottlenecks",
+            "C. Hazardous chemical electrolytes face strict municipal zoning prohibitions",
+            "D. High operating costs unless paired with nearby industrial thermal sources",
+            "E. Lengthy permitting and tunnelling schedules overrun standard auction delivery windows"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Geological scarcity restricts deployment to specific basins with grid bottlenecks"
+          ],
+          "explanation": "Callum notes suitable deep halite salt formations are restricted to a few coastal basins, causing grid-connection bottlenecks."
+        },
+        {
+          "number": 25,
+          "type": "MATCHING",
+          "prompt": "Match Iron-Air Redox Batteries to their primary policy or commercial barrier:",
+          "options": [
+            "A. Absence of multi-year commercial operating history deters performance insurers",
+            "B. Geological scarcity restricts deployment to specific basins with grid bottlenecks",
+            "C. Hazardous chemical electrolytes face strict municipal zoning prohibitions",
+            "D. High operating costs unless paired with nearby industrial thermal sources",
+            "E. Lengthy permitting and tunnelling schedules overrun standard auction delivery windows"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Absence of multi-year commercial operating history deters performance insurers"
+          ],
+          "explanation": "Callum corrects his initial assumption about efficiency, stating the real snag is the lack of multi-year commercial track records making insurers refuse warranties."
+        },
+        {
+          "number": 26,
+          "type": "MATCHING",
+          "prompt": "Match Liquid-Air Cryogenic Storage to its primary policy or commercial barrier:",
+          "options": [
+            "A. Absence of multi-year commercial operating history deters performance insurers",
+            "B. Geological scarcity restricts deployment to specific basins with grid bottlenecks",
+            "C. Hazardous chemical electrolytes face strict municipal zoning prohibitions",
+            "D. High operating costs unless paired with nearby industrial thermal sources",
+            "E. Lengthy permitting and tunnelling schedules overrun standard auction delivery windows"
+          ],
+          "accepted_answers": [
+            "D",
+            "D. High operating costs unless paired with nearby industrial thermal sources"
+          ],
+          "explanation": "Priya explains parasitic thermal losses drive up operating expenditure unless co-located beside an industrial facility providing free waste heat or cold."
+        },
+        {
+          "number": 27,
+          "type": "MCQ",
+          "prompt": "Why did Priya and Callum decide against raising the minimum discharge eligibility threshold all the way to twenty-four hours?",
+          "options": [
+            "A. Grid operators cannot forecast wind lulls beyond twelve hours",
+            "B. A twenty-four-hour floor would disqualify several near-ready pumped-hydro upgrades",
+            "C. Lithium-ion manufacturers successfully lobbied for a twelve-hour cap"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. A twenty-four-hour floor would disqualify several near-ready pumped-hydro upgrades"
+          ],
+          "explanation": "Priya explains jumping straight to 24 hours would exclude several near-ready pumped-hydro upgrades, so they settled on 12 hours."
+        },
+        {
+          "number": 28,
+          "type": "FILL_BLANK",
+          "prompt": "Revised minimum continuous discharge duration required to enter the long-duration tier: ______ hours (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "12",
+            "twelve"
+          ],
+          "explanation": "They rejected 8 hours as too easily gamed and 24 hours as too restrictive, settling on 12 hours."
+        },
+        {
+          "number": 29,
+          "type": "FILL_BLANK",
+          "prompt": "Recommended cap-and-floor contract duration to amortise heavy civil debt: ______ years (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "25",
+            "twenty-five"
+          ],
+          "explanation": "Callum rejected 15 years as insufficient for tunnelling debt and recommended extending the contract horizon to 25 years."
+        },
+        {
+          "number": 30,
+          "type": "FILL_BLANK",
+          "prompt": "Brought-forward submission date for the cleaned-up policy appendix: ______ November (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "6",
+            "6th",
+            "six"
+          ],
+          "explanation": "Originally due 9 November, the deadline was moved forward to 6 November for the select committee evidence call."
+        }
+      ]
+    },
+    {
+      "part": 4,
+      "title": "Part 4: Closed-Loop Supercritical Carbon-Dioxide Brayton Cycles in Compact Turbines (Q31–40)",
+      "context": "You will hear an engineering thermodynamics lecture examining closed-loop supercritical carbon-dioxide Brayton power cycles, their dramatic turbomachinery miniaturisation, and their remaining materials and cooling bottlenecks.",
+      "script_turns": [
+        {
+          "speaker": "Prof. Alistair Finch",
+          "text": "Good afternoon, everyone. For over a century, utility-scale thermal power stations—whether coal, nuclear, or concentrated solar—have relied almost exclusively on the steam Rankine cycle. Steam turbines work reliably, yet they are colossal machines: because low-pressure steam expands enormously as it cools, exhaust casings must span several storeys just to accommodate massive final-stage blades. Today we examine a radical successor: the closed-loop supercritical carbon-dioxide—or sCO2—Brayton cycle."
+        },
+        {
+          "speaker": "Prof. Alistair Finch",
+          "text": "Firstly, let's clarify what makes carbon dioxide behave so unusually above its critical point of roughly thirty-one degrees Celsius and seventy-four bar. Beyond that threshold, the boundary between liquid and gas vanishes. The fluid enters a supercritical state combining the high density of a liquid—nearly seven hundred kilograms per cubic metre—with the low viscosity and effortless flow of a gas. Crucially, compressing a dense, near-incompressible fluid near its critical point consumes only a fraction of the mechanical work required to compress a conventional ideal gas like helium or air."
+        },
+        {
+          "speaker": "Prof. Alistair Finch",
+          "text": "Moving on to hardware geometry, that high fluid density transforms power-plant architecture from the ground up. Because supercritical carbon dioxide remains pressurised throughout the entire closed loop—never dropping to a sub-atmospheric vacuum like condensing steam—turbomachinery shrinks by roughly a factor of ten. A ten-megawatt sCO2 turbine rotor is barely the size of a household office desk, slashing reinforced-concrete foundation costs, eliminating sprawling low-pressure exhaust hoods, and allowing modular factory assembly rather than multi-year on-site civil construction."
+        },
+        {
+          "speaker": "Prof. Alistair Finch",
+          "text": "Furthermore, because the fluid exits the turbine still intensely hot, high cycle efficiency hinges on compact printed-circuit heat exchangers known as recuperators, which recycle exhaust thermal energy back into the incoming high-pressure stream. However, engineers immediately confront an awkward thermodynamic obstacle called the pinch-point bottleneck: near the critical point, the specific heat capacity of the high-pressure cold stream is far higher than that of the low-pressure hot exhaust. In a simple recuperated loop, heat transfer stalls prematurely."
+        },
+        {
+          "speaker": "Prof. Alistair Finch",
+          "text": "Consequently, modern pilot plants—such as the ten-megawatt STEP demonstration facility in Texas—adopt a split-flow layout termed the recompression cycle. By diverting roughly a third of the cooled exhaust through a secondary bypass compressor before it reaches the main cooler, operators rebalance the heat-capacity rates across the low-temperature recuperator, lifting net thermal efficiency past fifty percent at turbine inlet temperatures around seven hundred degrees Celsius while avoiding the complex multi-stage steam reheaters and feedwater de-aerators required in conventional utility stations."
+        },
+        {
+          "speaker": "Prof. Alistair Finch",
+          "text": "In contrast to these thermodynamic triumphs, mechanical durability presents stubborn engineering hurdles that have delayed commercial rollout for over a decade. At twenty-five megapascals and twenty-seven thousand revolutions per minute, keeping dense carbon dioxide from leaking along the spinning drive shaft demands precision dry-gas seals etched with microscopic spiral grooves. Moreover, above six hundred and fifty degrees Celsius, supercritical CO2 doesn't merely oxidise turbine alloys; carbon atoms diffuse straight into the metal grain boundaries—a degradation process called carburisation that embrittles conventional stainless steels and forces designers toward expensive nickel superalloys."
+        },
+        {
+          "speaker": "Prof. Alistair Finch",
+          "text": "Notably, there is also a climatic vulnerability that is frequently glossed over in commercial brochures promoting solar-thermal sCO2 plants in arid deserts. The cycle's compressor-work advantage depends critically on cooling the working fluid down close to thirty-two degrees Celsius before compression so it enters the main compressor near its dense pseudocritical dome. Where cooling water is scarce and plants must rely on dry air cooling, summer desert temperatures exceeding forty degrees push the compressor inlet far into the compressible, gas-like region, causing parasitic compression power to surge and net electrical output to sag by up to fifteen percent."
+        },
+        {
+          "speaker": "Prof. Alistair Finch",
+          "text": "In conclusion, closed-loop supercritical CO2 Brayton turbines are unlikely to displace established steam units in existing wet-cooled coal or light-water nuclear reactors overnight, especially where low-grade condenser water is plentiful and capital assets are already amortised. Yet for next-generation modular nuclear reactors, high-temperature industrial waste-heat recovery, and compact shipboard propulsion—where physical footprint, rapid thermal load-following, and elimination of water-treatment chemistry outweigh specialised alloy costs—sCO2 represents the most consequential leap in closed-cycle heat-engine design since the advent of the modern gas turbine."
+        }
+      ],
+      "questions": [
+        {
+          "number": 31,
+          "type": "FILL_BLANK",
+          "prompt": "Approximate critical temperature above which carbon dioxide enters its supercritical regime: ______ degrees Celsius (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "31",
+            "thirty-one"
+          ],
+          "explanation": "Prof. Finch states CO2 crosses its critical point at roughly thirty-one degrees Celsius and seventy-four bar."
+        },
+        {
+          "number": 32,
+          "type": "FILL_BLANK",
+          "prompt": "Fluid property resembling a gas that complements liquid-like density in supercritical CO2: low ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "viscosity"
+          ],
+          "explanation": "Supercritical CO2 combines the high density of a liquid with the low viscosity and effortless flow of a gas."
+        },
+        {
+          "number": 33,
+          "type": "FILL_BLANK",
+          "prompt": "Compact printed-circuit heat exchangers used to recycle hot turbine exhaust into the incoming stream: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "recuperators"
+          ],
+          "explanation": "High cycle efficiency hinges on compact printed-circuit heat exchangers known as recuperators."
+        },
+        {
+          "number": 34,
+          "type": "MCQ",
+          "prompt": "How does the 'recompression cycle' overcome the pinch-point heat-transfer bottleneck?",
+          "options": [
+            "A. By splitting part of the cooled exhaust through a secondary compressor to rebalance heat-capacity rates",
+            "B. By expanding the working fluid down to a sub-atmospheric vacuum before condensation",
+            "C. By injecting helium gas into the high-pressure cold stream"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. By splitting part of the cooled exhaust through a secondary compressor to rebalance heat-capacity rates"
+          ],
+          "explanation": "Diverting roughly a third of cooled exhaust through a secondary bypass compressor rebalances heat-capacity rates across the low-temperature recuperator."
+        },
+        {
+          "number": 35,
+          "type": "FILL_BLANK",
+          "prompt": "Net thermal efficiency exceeded by the split-flow recompression layout at around 700°C: past ______ percent (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "50",
+            "fifty"
+          ],
+          "explanation": "The recompression cycle lifts net thermal efficiency past fifty percent at turbine inlet temperatures around 700°C."
+        },
+        {
+          "number": 36,
+          "type": "FILL_BLANK",
+          "prompt": "Shaft-containment components etched with microscopic spiral grooves to prevent high-pressure CO2 leaks: ______ seals (NO MORE THAN TWO WORDS)",
+          "options": [],
+          "accepted_answers": [
+            "dry-gas",
+            "dry gas"
+          ],
+          "explanation": "Preventing leakage along the spinning shaft demands precision dry-gas seals etched with microscopic spiral grooves."
+        },
+        {
+          "number": 37,
+          "type": "FILL_BLANK",
+          "prompt": "High-temperature metallurgical degradation in which carbon diffuses into alloy grain boundaries: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "carburisation"
+          ],
+          "explanation": "Above 650°C, carbon atoms diffuse into metal grain boundaries—a degradation process called carburisation."
+        },
+        {
+          "number": 38,
+          "type": "FILL_BLANK",
+          "prompt": "Costly high-temperature alloy family required to resist embrittlement above 650°C: ______ superalloys (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "nickel"
+          ],
+          "explanation": "Carburisation embrittles conventional stainless steels and forces designers toward expensive nickel superalloys."
+        },
+        {
+          "number": 39,
+          "type": "FILL_BLANK",
+          "prompt": "Maximum percentage drop in net output when dry-cooled desert ambient temperatures exceed 40°C: up to ______ percent (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "15",
+            "fifteen"
+          ],
+          "explanation": "When desert air exceeds 40°C, parasitic compression power surges and net output sags by up to fifteen percent."
+        },
+        {
+          "number": 40,
+          "type": "MCQ",
+          "prompt": "Which application profile does Prof. Finch identify as the strongest near-term fit for sCO2 Brayton turbines?",
+          "options": [
+            "A. Retrofitting existing wet-cooled coal stations to extend boiler lifespans",
+            "B. Arid desert solar farms operating strictly on passive dry air cooling",
+            "C. Compact modular nuclear, waste-heat recovery, and shipboard systems where small footprint and agility justify alloy costs"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Compact modular nuclear, waste-heat recovery, and shipboard systems where small footprint and agility justify alloy costs"
+          ],
+          "explanation": "Prof. Finch concludes sCO2 is best suited to modular nuclear reactors, industrial waste-heat recovery, and shipboard propulsion where footprint and rapid load-following outweigh alloy costs."
+        }
+      ]
+    }
+  ]
+}

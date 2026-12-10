@@ -1,0 +1,780 @@
+{
+  "mock_number": 13,
+  "exam_standard": "2026 CD-IELTS",
+  "pool_type": "practice_bank",
+  "difficulty_tier": "hard_band9",
+  "slug": "listening-hard-practice-13",
+  "title": "Hard Practice 13 — Pipe Organ Restoration, Limestone Quarry Park & Deep-Ocean Nodules",
+  "duration_minutes": 30,
+  "sections_json": [
+    {
+      "part": 1,
+      "title": "Part 1: Coordinating Bellows & Reed-Pipe Tuning for a Civic Hall Pipe Organ (Q1–10)",
+      "context": "You will hear a telephone conversation between the music manager of a municipal civic hall and a master organ builder scheduling bellows re-leathering and reed-pipe tuning.",
+      "script_turns": [
+        {
+          "speaker": "Organist",
+          "text": "Good morning, Bristol Civic Hall Music Office, Eleanor speaking. Is that Malcolm at Harrogate Pipe Organ Works?"
+        },
+        {
+          "speaker": "Voicer",
+          "text": "Morning Eleanor, yes, Malcolm here. I'm calling to lock in the site logistics for your Edwardian four-manual concert organ overhaul. First up, your building pass form needs the name of my bellows specialist who's travelling down with me. I originally put down our senior apprentice, Baxter, but he's retiring next week, so I'm bringing my veteran leather-worker instead—that's Gareth Trelawney. Careful with the spelling, people often drop the E at the end like Trelawny, whereas he spells it T-R-E-L-A-W-N-E-Y."
+        },
+        {
+          "speaker": "Organist",
+          "text": "T-R-E-L-A-W-N-E-Y—I'll issue Gareth's security lanyard today. Where should your driver unload the hydraulic windchest gantry on Monday morning? Don't follow sat-nav to our main box-office postcode, BS1 4NE, because that's pedestrianised now."
+        },
+        {
+          "speaker": "Voicer",
+          "text": "Good thing you mentioned that—our dispatch sheet still had your old timber storage yard at BS2 0KL from ten years ago! What's the exact postcode for the rear stage service bay?"
+        },
+        {
+          "speaker": "Organist",
+          "text": "The stage loading bay is BS1 4TR—that gives you direct level access straight behind the organ loft. Now, let's check the scope of the reed-pipe work so the council finance committee sees matching numbers. The instrument has sixty-four speaking stops in total, doesn't it?"
+        },
+        {
+          "speaker": "Voicer",
+          "text": "Sixty-four stops altogether, yes, of which eighteen are reed ranks. However, we already cleaned and re-tongued the four heavy Pedal reeds last autumn, so this visit covers the remaining 14 reed stops across the Swell, Great, and Solo divisions."
+        },
+        {
+          "speaker": "Organist",
+          "text": "Fourteen reed stops, noted. One thing the caretaker queried: your schedule asks for overnight access from 10 p.m. to 4 a.m. for final reed tuning. Is that because daytime bus traffic shakes the bellows weights, or because our insurers won't allow tower scaffolding while the foyer café is open?"
+        },
+        {
+          "speaker": "Voicer",
+          "text": "Neither, actually—your granite foundations isolate traffic vibrations fine, and our scaffolding sits strictly inside the locked loft. The problem is daytime orchestra rehearsals bleeding through the auditorium, combined with the hall's daytime heating cycles warming the upper loft unevenly; reed pitch drifts terribly unless the room is silent and thermally settled overnight."
+        },
+        {
+          "speaker": "Organist",
+          "text": "That makes complete sense. Speaking of the double-rise main bellows, the heritage officer asked what material you're using to replace the split gusset hinges—he was worried someone might specify synthetic neoprene."
+        },
+        {
+          "speaker": "Voicer",
+          "text": "Never neoprene—it stiffens within a decade and ruins wind elasticity. Heavy calfskin is too thick for tight corner folds too, so we exclusively use traditional white alum-tawed sheepskin, which stays supple for sixty years."
+        },
+        {
+          "speaker": "Organist",
+          "text": "Alum-tawed sheepskin will delight the conservation officer. What room temperature should our caretaker lock the hall's thermostat to during tuning week? Normally we keep it at sixteen degrees on winter frost-guard and bump it to twenty-two degrees on concert evenings."
+        },
+        {
+          "speaker": "Voicer",
+          "text": "Sixteen is far too chilly and twenty-two bakes the wooden flutes. Hold the auditorium at a steady 19 degrees Celsius for forty-eight hours before we voice the reeds, and the tuning will sit rock-solid for winter recitals."
+        },
+        {
+          "speaker": "Organist",
+          "text": "Nineteen degrees—I'll put that in writing to the facilities team. While we're on technical notes, did your borescope camera last month find any woodworm in the oak pedalboard, or did the electricians snag the swell shutters with their new stage cabling?"
+        },
+        {
+          "speaker": "Voicer",
+          "text": "Thankfully the oak pedalboard is completely sound and the lighting cables cleared the shutters with inches to spare. What we did uncover, though, was slow roof condensation dripping onto two main zinc wind trunks, which has corroded their tin-lead solder joints—that's where half your wind pressure was leaking."
+        },
+        {
+          "speaker": "Organist",
+          "text": "No wonder the full organ sounded breathless! Let's double-check the updated invoice figure for our treasury sign-off. Your initial gross quote was £17,200, and £16,100 without the secondary bellows."
+        },
+        {
+          "speaker": "Voicer",
+          "text": "Right, £17,200 was before we applied the council's listed-building heritage VAT relief. With that relief deducted, the confirmed net total for the complete job comes to £14,850."
+        },
+        {
+          "speaker": "Organist",
+          "text": "Excellent, £14,850 is inside our approved grant ceiling. And for the civic handover recital, we originally aimed for 12 November, then floated 15 November before realising the Lord Mayor's banquet has booked the hall that evening—so we've locked the inaugural recital in for Wednesday 19 November."
+        },
+        {
+          "speaker": "Voicer",
+          "text": "19 November gives us a comfortable four-day buffer. One last favour before Monday: we don't need a road-closure permit or extra pipe trolleys, because our van brings its own cushioned racks—just make sure your security office isolates the stage smoke-beam alarms while we're re-soldering those wind trunks, or we'll summon half the city's fire engines!"
+        }
+      ],
+      "questions": [
+        {
+          "number": 1,
+          "type": "FILL_BLANK",
+          "prompt": "Surname of the veteran bellows leather-worker joining Malcolm's restoration crew: Gareth ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "Trelawney"
+          ],
+          "explanation": "Baxter is the retiring apprentice and Trelawny is a common misspelling; Malcolm spells out T-R-E-L-A-W-N-E-Y."
+        },
+        {
+          "number": 2,
+          "type": "FILL_BLANK",
+          "prompt": "Postcode for the civic hall's rear stage service bay where equipment will be unloaded: ______ (WRITE LETTERS AND NUMBERS)",
+          "options": [],
+          "accepted_answers": [
+            "BS1 4TR",
+            "BS14TR"
+          ],
+          "explanation": "BS1 4NE is the pedestrianised box office and BS2 0KL is an old timber yard; the stage loading bay is BS1 4TR."
+        },
+        {
+          "number": 3,
+          "type": "FILL_BLANK",
+          "prompt": "Number of reed stops scheduled for cleaning and re-tonguing during this visit: ______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "14",
+            "fourteen"
+          ],
+          "explanation": "Of 64 total stops, 18 are reeds, and 4 Pedal reeds were restored last autumn, leaving 14 reed stops for this visit."
+        },
+        {
+          "number": 4,
+          "type": "MCQ",
+          "prompt": "Why does Malcolm require overnight access to complete the final reed-pipe tuning?",
+          "options": [
+            "A. Heavy daytime bus traffic causes the organ bellows weights to vibrate",
+            "B. Daytime rehearsals and uneven hall heating cycles destabilise pipe pitch",
+            "C. Venue insurance forbids loft scaffolding while the foyer café is open"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Daytime rehearsals and uneven hall heating cycles destabilise pipe pitch"
+          ],
+          "explanation": "Malcolm rules out traffic vibration and café insurance, explaining daytime rehearsals and heating cycles cause reed pitch to drift."
+        },
+        {
+          "number": 5,
+          "type": "FILL_BLANK",
+          "prompt": "Traditional material selected to re-leather the hinged gussets of the main bellows: alum-tawed ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "sheepskin"
+          ],
+          "explanation": "Neoprene stiffens and calfskin is too thick for corner folds; Malcolm exclusively uses alum-tawed sheepskin."
+        },
+        {
+          "number": 6,
+          "type": "FILL_BLANK",
+          "prompt": "Steady auditorium temperature required for 48 hours prior to final reed voicing: ______ degrees Celsius (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "19",
+            "nineteen"
+          ],
+          "explanation": "16°C frost-guard is too cold and 22°C concert warmth bakes wooden flutes; Malcolm specifies a steady 19 degrees Celsius."
+        },
+        {
+          "number": 7,
+          "type": "MCQ",
+          "prompt": "What hidden fault did last month's borescope inspection reveal inside the organ loft?",
+          "options": [
+            "A. Roof condensation had corroded soldered joints along two wind trunks",
+            "B. Woodworm beetles had weakened the oak console pedalboard",
+            "C. Recently installed stage cables were obstructing the swell shutters"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Roof condensation had corroded soldered joints along two wind trunks"
+          ],
+          "explanation": "The oak pedalboard and swell shutters were unaffected; slow roof condensation corroded tin-lead solder joints on two zinc wind trunks."
+        },
+        {
+          "number": 8,
+          "type": "FILL_BLANK",
+          "prompt": "Confirmed net restoration cost after deducting listed-building heritage VAT relief: £______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "14,850",
+            "14850"
+          ],
+          "explanation": "£17,200 was the initial gross quote and £16,100 excluded secondary bellows; after heritage VAT relief the net total is £14,850."
+        },
+        {
+          "number": 9,
+          "type": "FILL_BLANK",
+          "prompt": "Confirmed date for the civic hall's inaugural handover recital: ______ November (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "19",
+            "19th",
+            "nineteen"
+          ],
+          "explanation": "12 November was the original target and 15 November clashed with the Lord Mayor's banquet; the recital is locked for 19 November."
+        },
+        {
+          "number": 10,
+          "type": "MCQ",
+          "prompt": "What must Eleanor ask hall security to arrange before Monday's restoration work starts?",
+          "options": [
+            "A. A temporary traffic closure permit outside the riverside box office",
+            "B. Additional padded pipe trolleys for crossing the marble foyer",
+            "C. Temporary isolation of the stage smoke-beam alarms during soldering"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Temporary isolation of the stage smoke-beam alarms during soldering"
+          ],
+          "explanation": "Road closures and extra trolleys aren't needed, but security must isolate the stage smoke-beam alarms while wind trunks are soldered."
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "title": "Part 2: Reclaimed Limestone Quarry Geological Amphitheatre Orientation (Q11–20)",
+      "context": "You will hear a geopark ranger welcoming visitors to the Crickdale Reclaimed Limestone Quarry Park and explaining its geological amphitheatre and outdoor trail map.",
+      "script_turns": [
+        {
+          "speaker": "Ranger",
+          "text": "Good morning everyone, and welcome to Crickdale Quarry Geopark. I'm Dr. Harriet Okafor, lead ranger here on the Mendip escarpment. Before we walk down into the stone amphitheatre, let's put the park's history straight. Industrial crews carved the deepest extraction bench back in 1962, and our conservation trust formally took over the deeds in 1994—however, commercial blasting actually ceased seven years earlier, in 1987, once groundwater springs began flooding the lowest pit."
+        },
+        {
+          "speaker": "Ranger",
+          "text": "As we stroll along the upper quarry rim, you'll spot a small flock of black-fleeced Hebridean sheep grazing the chalky turf. People sometimes guess they're here to scuff up fresh ammonite fossils for visiting schools, or to sell heritage wool for footpath maintenance. Actually, their real ecological job is selective autumn browsing: without them nibbling back invasive hawthorn and bramble scrub, woody saplings would quickly shade out our rare calcareous bee orchids."
+        },
+        {
+          "speaker": "Ranger",
+          "text": "Now look down into our showpiece: the carved limestone amphitheatre bowl. When we opened it to summer chamber concerts a decade ago, it seated four hundred and fifty people. After last winter's terraced bench expansion, the fixed stone seating holds exactly 640 spectators—not seven hundred, which is the fire-marshal ceiling only when we include standing guests on the grassy top bank."
+        },
+        {
+          "speaker": "Ranger",
+          "text": "Two brief safety notices for today's visit. Firstly, the western scree scramble trail stays closed until Friday afternoon. That's not because of yesterday's rainfall—the crusher-house culvert drained overnight—and our university geologists finished their Carboniferous core drilling on Tuesday. Instead, a pair of nesting peregrine falcons are still fledging two chicks on the upper cliff ledge, so we're giving them total peace. Secondly, our afternoon guided fossil-casting workshop at the Field Barn normally starts at 13:45 on bank holidays, though today we've shifted it slightly to 14:30 so afternoon train arrivals can join."
+        },
+        {
+          "speaker": "Ranger",
+          "text": "Right, unfold your quarry park map showing six lettered points, Zones A through F, set around the central Flooded Sump Lake. We'll begin on the upper rim with the Carboniferous Coral-Reef Exposure Wall, where 340-million-year-old fossilised rugose corals gleam in the cut rock face. Walk clockwise along the upper rim path past the old brick explosives magazine, and you'll reach that wall immediately beyond it at Zone C."
+        },
+        {
+          "speaker": "Ranger",
+          "text": "Next, for anyone curious about why singers love performing here without microphones, visit our Acoustic Echo-Testing Plinth. Stand on the brass floor disc and clap once to hear a crystal-clear reflection off the curved quarry wall. You'll find the plinth at Zone A—positioned directly north of the Flooded Sump Lake, right beside the raised timber boardwalk."
+        },
+        {
+          "speaker": "Ranger",
+          "text": "Down inside the basin, industrial-history fans shouldn't miss the Restored Narrow-Gauge Tippler Wagon Display, showing the iron ore-carts that once hauled crushed limestone to the canal wharf. It used to sit up near the coach park, yet we moved the iron trackbed down onto the sheltered lower quarry bench, directly south of the Amphitheatre Stage—marked as Zone E on your map."
+        },
+        {
+          "speaker": "Ranger",
+          "text": "Walking back toward the old industrial terrace brings you to the towering stone Lime-Kiln Chimney. Look directly opposite the chimney across the crushed-stone terrace, and you'll see Zone B: that low vaulted bunker is our Historical Quarry Blasting-Shelter Exhibit, complete with original warning sirens and shot-firer logs."
+        },
+        {
+          "speaker": "Ranger",
+          "text": "Finally, let's locate our Calcifying Tufa-Moss Viewing Platform, where mineral-saturated spring water coats green moss cushions in living limestone crust. Our early blueprint placed a dry display tank in Zone D, adjacent to the coach park west of the Visitor Orientation Barn—now used purely for school picnic tables—before our hydrologists rightly insisted on building the real platform beside the Karst Spring Outflow at the eastern end of the gorge, which is Zone F."
+        }
+      ],
+      "questions": [
+        {
+          "number": 11,
+          "type": "FILL_BLANK",
+          "prompt": "Year commercial limestone blasting halted at the Crickdale quarry: ______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "1987"
+          ],
+          "explanation": "1962 was the deepest bench cut and 1994 was the trust handover; commercial blasting ceased in 1987."
+        },
+        {
+          "number": 12,
+          "type": "MCQ",
+          "prompt": "Why do park rangers graze Hebridean sheep along the upper quarry rim each autumn?",
+          "options": [
+            "A. Their hooves dislodge fresh fossils along the school-group paths",
+            "B. Wool sales provide essential winter funding for footpath repairs",
+            "C. Their grazing prevents invasive scrub from shading out rare orchids"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Their grazing prevents invasive scrub from shading out rare orchids"
+          ],
+          "explanation": "Dr. Okafor dismisses fossil exposure and wool funding, explaining sheep browse back hawthorn and bramble so calcareous orchids aren't shaded out."
+        },
+        {
+          "number": 13,
+          "type": "FILL_BLANK",
+          "prompt": "Current fixed stone seating capacity of the expanded limestone amphitheatre bowl: ______ spectators (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "640",
+            "six hundred and forty"
+          ],
+          "explanation": "450 was the original capacity and 700 includes standing lawn guests; fixed stone seating now holds 640."
+        },
+        {
+          "number": 14,
+          "type": "MCQ",
+          "prompt": "Why is the western scree scramble trail closed until Friday afternoon?",
+          "options": [
+            "A. Nesting peregrine falcons are still fledging chicks on the upper cliff",
+            "B. Overnight rain flooded the drainage culvert beneath the crusher house",
+            "C. Geologists are drilling rock cores from the Carboniferous strata"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Nesting peregrine falcons are still fledging chicks on the upper cliff"
+          ],
+          "explanation": "The culvert drained overnight and core drilling ended Tuesday; the closure protects fledging peregrine falcon chicks."
+        },
+        {
+          "number": 15,
+          "type": "FILL_BLANK",
+          "prompt": "Revised start time for today's guided fossil-casting workshop at the Field Barn: ______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "14:30",
+            "14.30"
+          ],
+          "explanation": "13:45 is the bank-holiday time; today's workshop has shifted to 14:30 for afternoon train arrivals."
+        },
+        {
+          "number": 16,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Which zone contains the Carboniferous Coral-Reef Exposure Wall?",
+          "options": [
+            "A. Zone A (Directly north of the Flooded Sump Lake, beside the timber boardwalk)",
+            "B. Zone B (Opposite the Lime-Kiln Chimney, across the crushed-stone terrace)",
+            "C. Zone C (Immediately beyond the old explosives magazine, clockwise along the upper rim)",
+            "D. Zone D (Adjacent to the coach park, west of the Visitor Orientation Barn)",
+            "E. Zone E (On the sheltered lower quarry bench, south of the Amphitheatre Stage)",
+            "F. Zone F (Beside the Karst Spring Outflow, at the eastern end of the gorge)"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Zone C (Immediately beyond the old explosives magazine, clockwise along the upper rim)"
+          ],
+          "explanation": "Walking clockwise along the upper rim immediately beyond the old explosives magazine leads to the Coral-Reef Exposure Wall at Zone C."
+        },
+        {
+          "number": 17,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Where is the Acoustic Echo-Testing Plinth situated?",
+          "options": [
+            "A. Zone A (Directly north of the Flooded Sump Lake, beside the timber boardwalk)",
+            "B. Zone B (Opposite the Lime-Kiln Chimney, across the crushed-stone terrace)",
+            "C. Zone C (Immediately beyond the old explosives magazine, clockwise along the upper rim)",
+            "D. Zone D (Adjacent to the coach park, west of the Visitor Orientation Barn)",
+            "E. Zone E (On the sheltered lower quarry bench, south of the Amphitheatre Stage)",
+            "F. Zone F (Beside the Karst Spring Outflow, at the eastern end of the gorge)"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Zone A (Directly north of the Flooded Sump Lake, beside the timber boardwalk)"
+          ],
+          "explanation": "The brass Acoustic Echo-Testing Plinth stands at Zone A, directly north of the Flooded Sump Lake beside the boardwalk."
+        },
+        {
+          "number": 18,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Where has the Restored Narrow-Gauge Tippler Wagon Display been placed?",
+          "options": [
+            "A. Zone A (Directly north of the Flooded Sump Lake, beside the timber boardwalk)",
+            "B. Zone B (Opposite the Lime-Kiln Chimney, across the crushed-stone terrace)",
+            "C. Zone C (Immediately beyond the old explosives magazine, clockwise along the upper rim)",
+            "D. Zone D (Adjacent to the coach park, west of the Visitor Orientation Barn)",
+            "E. Zone E (On the sheltered lower quarry bench, south of the Amphitheatre Stage)",
+            "F. Zone F (Beside the Karst Spring Outflow, at the eastern end of the gorge)"
+          ],
+          "accepted_answers": [
+            "E",
+            "E. Zone E (On the sheltered lower quarry bench, south of the Amphitheatre Stage)"
+          ],
+          "explanation": "Relocated away from the coach park, the Tippler Wagon Display sits at Zone E on the lower quarry bench south of the stage."
+        },
+        {
+          "number": 19,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Which zone houses the Historical Quarry Blasting-Shelter Exhibit?",
+          "options": [
+            "A. Zone A (Directly north of the Flooded Sump Lake, beside the timber boardwalk)",
+            "B. Zone B (Opposite the Lime-Kiln Chimney, across the crushed-stone terrace)",
+            "C. Zone C (Immediately beyond the old explosives magazine, clockwise along the upper rim)",
+            "D. Zone D (Adjacent to the coach park, west of the Visitor Orientation Barn)",
+            "E. Zone E (On the sheltered lower quarry bench, south of the Amphitheatre Stage)",
+            "F. Zone F (Beside the Karst Spring Outflow, at the eastern end of the gorge)"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Zone B (Opposite the Lime-Kiln Chimney, across the crushed-stone terrace)"
+          ],
+          "explanation": "Directly opposite the Lime-Kiln Chimney across the crushed-stone terrace stands the vaulted Blasting-Shelter Exhibit at Zone B."
+        },
+        {
+          "number": 20,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Where was the Calcifying Tufa-Moss Viewing Platform ultimately constructed?",
+          "options": [
+            "A. Zone A (Directly north of the Flooded Sump Lake, beside the timber boardwalk)",
+            "B. Zone B (Opposite the Lime-Kiln Chimney, across the crushed-stone terrace)",
+            "C. Zone C (Immediately beyond the old explosives magazine, clockwise along the upper rim)",
+            "D. Zone D (Adjacent to the coach park, west of the Visitor Orientation Barn)",
+            "E. Zone E (On the sheltered lower quarry bench, south of the Amphitheatre Stage)",
+            "F. Zone F (Beside the Karst Spring Outflow, at the eastern end of the gorge)"
+          ],
+          "accepted_answers": [
+            "F",
+            "F. Zone F (Beside the Karst Spring Outflow, at the eastern end of the gorge)"
+          ],
+          "explanation": "Zone D near the coach park was an early blueprint now used for picnic tables; the real platform sits at Zone F beside the Karst Spring Outflow."
+        }
+      ]
+    },
+    {
+      "part": 3,
+      "title": "Part 3: Environmental Law Seminar on Precautionary Moratoria for Seabed Mining (Q21–30)",
+      "context": "You will hear two international environmental law postgraduate students, Freya and Tariq, debating precautionary moratoria on deep-seabed mining with their seminar tutor, Prof. Lindqvist.",
+      "script_turns": [
+        {
+          "speaker": "Prof. Lindqvist",
+          "text": "Good afternoon, Freya and Tariq. Before you draft your joint policy brief on precautionary moratoria under the UN Convention on the Law of the Sea, let's stress-test your opposing legal arguments. Freya, you've written strongly against invoking the 1994 Implementing Agreement's 'two-year rule'—why do you view it as such a threat to the International Seabed Authority?"
+        },
+        {
+          "speaker": "Freya",
+          "text": "Because it flips regulatory logic upside down. It's not about landlocked states vetoing licences or diverting royalties away from developing nations—the real institutional danger is procedural coercion. Once a sponsoring state triggers that two-year countdown, the Authority is pressured to consider and potentially grant provisional commercial exploitation contracts even when binding environmental baseline regulations still aren't finalised. Issuing permits before the rulebook exists hollows out the Authority's credibility."
+        },
+        {
+          "speaker": "Tariq",
+          "text": "I hear that, Freya, yet I'm wary of treating an indefinite moratorium as a moral shortcut. Every battery mineral we refuse to lift from the abyssal floor still has to be strip-mined somewhere on land—often clearing tropical rainforests for nickel laterites. That said, I won't claim seabed extraction eliminates rainforest mining overnight, and I fully accept the International Tribunal has clear jurisdiction over sponsoring states. Where I actually share your alarm is the draft Mining Code's wording: it forbids 'serious harm' to the marine environment, yet leaves that threshold so vaguely defined that no court could reliably enforce it."
+        },
+        {
+          "speaker": "Prof. Lindqvist",
+          "text": "I'm glad you've both landed on that exact statutory gap, Tariq—vague harm thresholds invite endless litigation regardless of whether you favour mining or a pause. Now let's audit the four legal precedents and instruments you've cited in your draft bibliography. First, the 2011 ITLOS Seabed Disputes Chamber Advisory Opinion—Freya?"
+        },
+        {
+          "speaker": "Freya",
+          "text": "Originally I thought it created a strict-liability compensation fund backed by contractor bonds, but re-reading paragraph 110 showed something subtler. Its true landmark contribution was spelling out stringent 'due diligence' obligations for states that sponsor private mining firms—meaning rich and developing sponsoring states alike must enact robust domestic oversight laws rather than acting as flags of convenience."
+        },
+        {
+          "speaker": "Prof. Lindqvist",
+          "text": "Spot on. Next, Tariq, you referenced Norway's Arctic Seabed Licensing Framework as proof that regulated extraction is already advancing. What's the catch?"
+        },
+        {
+          "speaker": "Tariq",
+          "text": "I had to qualify that section after double-checking maritime boundaries. Norway's licensing round operates strictly within its own extended national continental shelf, so it doesn't actually test the multilateral governance machinery required in international waters—the Area beyond national jurisdiction."
+        },
+        {
+          "speaker": "Prof. Lindqvist",
+          "text": "Crucial jurisdictional distinction. What about the 1991 Madrid Protocol on Antarctic Mineral Resources, which campaigners frequently invoke as a model for the deep sea?"
+        },
+        {
+          "speaker": "Freya",
+          "text": "It's tempting to draw a straight parallel, though Prof. Lindqvist's seminar notes forced me to rethink it. Unlike a temporary precautionary pause that can lift once ecological baselines mature, the Madrid Protocol imposes a permanent, blanket ban on all commercial mineral extraction—regardless of future scientific advances—subject only to a notoriously difficult treaty review."
+        },
+        {
+          "speaker": "Tariq",
+          "text": "And finally, the Corporate EV-Battery Sourcing Pledge signed by several European automakers. Campaigners celebrate it as a market-led moratorium, yet from a hard-law perspective it's fragile: it rests purely on voluntary corporate commitments rather than binding statutory limits, so firms can quietly walk away whenever lithium or cobalt prices spike."
+        },
+        {
+          "speaker": "Prof. Lindqvist",
+          "text": "Sharp analysis across all four. So where do you two find common ground for your joint brief? Tariq, are you willing to concede any pause at all?"
+        },
+        {
+          "speaker": "Tariq",
+          "text": "Not because Pacific island states wouldn't see royalty income, and certainly not because battery chemists have eliminated cobalt everywhere—they haven't. However, I will concede that a time-bound precautionary pause makes hard legal sense until independent benthic plume-monitoring data matures enough to anchor quantitative 'serious harm' triggers."
+        },
+        {
+          "speaker": "Prof. Lindqvist",
+          "text": "That's a nuanced, publishable position. Make sure your opening section anchors the entire argument in UNCLOS Article 136—the foundational principle declaring deep-seabed resources the Common Heritage of Mankind."
+        },
+        {
+          "speaker": "Freya",
+          "text": "Definitely—Common Heritage of Mankind sits right in our executive summary. On duration, Tariq initially suggested a five-year pause, which marine ecologists say is far too brief to measure slow abyssal recovery, whereas a thirty-year freeze would be dead on arrival diplomatically. We've compromised on proposing a reviewable 10-year precautionary pause."
+        },
+        {
+          "speaker": "Prof. Lindqvist",
+          "text": "Ten years is politically credible and scientifically defensible. Lastly, remember which ISA organ your mock amicus brief should be addressed to. The Assembly sets broad policy and the Legal and Technical Commission only advises; executive approval of exploitation rules rests with the ISA Council—so direct your formal submission to the Council."
+        }
+      ],
+      "questions": [
+        {
+          "number": 21,
+          "type": "MCQ",
+          "prompt": "Why does Freya believe triggering the UNCLOS 'two-year rule' damages the International Seabed Authority's credibility?",
+          "options": [
+            "A. It forces regulators to weigh exploitation contracts before binding ecological rules exist",
+            "B. It enables landlocked member states to block commercial exploration permits",
+            "C. It diverts mineral royalty payments away from developing sponsoring states"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. It forces regulators to weigh exploitation contracts before binding ecological rules exist"
+          ],
+          "explanation": "Freya dismisses landlocked vetoes and royalty diversion, arguing the rule coerces the ISA into considering permits before environmental rules are finalised."
+        },
+        {
+          "number": 22,
+          "type": "MCQ",
+          "prompt": "On which legal assessment do Tariq and Prof. Lindqvist directly agree?",
+          "options": [
+            "A. Ocean mining will halt tropical rainforest nickel extraction within a decade",
+            "B. The International Tribunal lacks legal authority over sponsoring governments",
+            "C. Draft ISA standards leave 'serious harm' too imprecise for judicial enforcement"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Draft ISA standards leave 'serious harm' too imprecise for judicial enforcement"
+          ],
+          "explanation": "Tariq rejects both A and B, and Prof. Lindqvist agrees with his warning that vague 'serious harm' thresholds cannot be reliably enforced in court."
+        },
+        {
+          "number": 23,
+          "type": "MATCHING",
+          "prompt": "Match the 2011 ITLOS Seabed Disputes Chamber Advisory Opinion to its core legal significance:",
+          "options": [
+            "A. Lacks binding penalties against vessels operating under non-signatory flags",
+            "B. Creates a strict-liability fund financed by advance contractor bonds",
+            "C. Depends on non-binding corporate pledges that firms can abandon during price spikes",
+            "D. Operates solely within national continental shelves rather than international waters",
+            "E. Defines rigorous due-diligence oversight duties for states sponsoring private miners",
+            "F. Imposes a permanent blanket prohibition on extraction regardless of new science"
+          ],
+          "accepted_answers": [
+            "E",
+            "E. Defines rigorous due-diligence oversight duties for states sponsoring private miners"
+          ],
+          "explanation": "Freya corrects her initial assumption about a strict-liability fund, explaining it established stringent due-diligence oversight duties for sponsoring states."
+        },
+        {
+          "number": 24,
+          "type": "MATCHING",
+          "prompt": "Match Norway's Arctic Seabed Licensing Framework to the jurisdictional limit Tariq identifies:",
+          "options": [
+            "A. Lacks binding penalties against vessels operating under non-signatory flags",
+            "B. Creates a strict-liability fund financed by advance contractor bonds",
+            "C. Depends on non-binding corporate pledges that firms can abandon during price spikes",
+            "D. Operates solely within national continental shelves rather than international waters",
+            "E. Defines rigorous due-diligence oversight duties for states sponsoring private miners",
+            "F. Imposes a permanent blanket prohibition on extraction regardless of new science"
+          ],
+          "accepted_answers": [
+            "D",
+            "D. Operates solely within national continental shelves rather than international waters"
+          ],
+          "explanation": "Tariq qualifies his citation by noting Norway's framework applies strictly inside its own continental shelf, not international waters."
+        },
+        {
+          "number": 25,
+          "type": "MATCHING",
+          "prompt": "Match the 1991 Madrid Protocol on Antarctic Mineral Resources to why it differs from a precautionary pause:",
+          "options": [
+            "A. Lacks binding penalties against vessels operating under non-signatory flags",
+            "B. Creates a strict-liability fund financed by advance contractor bonds",
+            "C. Depends on non-binding corporate pledges that firms can abandon during price spikes",
+            "D. Operates solely within national continental shelves rather than international waters",
+            "E. Defines rigorous due-diligence oversight duties for states sponsoring private miners",
+            "F. Imposes a permanent blanket prohibition on extraction regardless of new science"
+          ],
+          "accepted_answers": [
+            "F",
+            "F. Imposes a permanent blanket prohibition on extraction regardless of new science"
+          ],
+          "explanation": "Freya explains that unlike a temporary pause, the Madrid Protocol establishes a permanent blanket ban on mineral extraction regardless of scientific advances."
+        },
+        {
+          "number": 26,
+          "type": "MATCHING",
+          "prompt": "Match the Corporate EV-Battery Sourcing Pledge to Tariq's primary legal criticism:",
+          "options": [
+            "A. Lacks binding penalties against vessels operating under non-signatory flags",
+            "B. Creates a strict-liability fund financed by advance contractor bonds",
+            "C. Depends on non-binding corporate pledges that firms can abandon during price spikes",
+            "D. Operates solely within national continental shelves rather than international waters",
+            "E. Defines rigorous due-diligence oversight duties for states sponsoring private miners",
+            "F. Imposes a permanent blanket prohibition on extraction regardless of new science"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Depends on non-binding corporate pledges that firms can abandon during price spikes"
+          ],
+          "explanation": "Tariq argues the automaker pledge rests on voluntary commitments rather than statutory limits, letting firms walk away when metal prices spike."
+        },
+        {
+          "number": 27,
+          "type": "MCQ",
+          "prompt": "What key concession does Tariq make to Freya for their joint policy brief?",
+          "options": [
+            "A. Sponsoring Pacific island nations gain almost no fiscal value from royalties",
+            "B. A time-limited pause is warranted until independent plume-monitoring data matures",
+            "C. Electric-vehicle manufacturers have successfully removed cobalt from all batteries"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. A time-limited pause is warranted until independent plume-monitoring data matures"
+          ],
+          "explanation": "Tariq rejects A and C, conceding that a time-bound pause makes legal sense until independent plume data anchors quantitative harm thresholds."
+        },
+        {
+          "number": 28,
+          "type": "FILL_BLANK",
+          "prompt": "Foundational UNCLOS Article 136 doctrine declaring deep-seabed wealth belongs to all humanity: Common ______ of Mankind (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "Heritage"
+          ],
+          "explanation": "Prof. Lindqvist instructs them to anchor the brief in Article 136's Common Heritage of Mankind principle."
+        },
+        {
+          "number": 29,
+          "type": "FILL_BLANK",
+          "prompt": "Compromise duration of the reviewable precautionary pause proposed in the students' joint brief: ______ years (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "10",
+            "ten"
+          ],
+          "explanation": "5 years was too short for abyssal recovery and 30 years diplomatically unviable; they compromised on 10 years."
+        },
+        {
+          "number": 30,
+          "type": "FILL_BLANK",
+          "prompt": "Executive organ of the International Seabed Authority to which the mock amicus brief must be addressed: the ISA ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "Council"
+          ],
+          "explanation": "The Assembly sets broad policy and the Legal and Technical Commission advises; executive rule approval rests with the ISA Council."
+        }
+      ]
+    },
+    {
+      "part": 4,
+      "title": "Part 4: Polymetallic Abyssal Manganese Nodules & Benthic Plume Persistence (Q31–40)",
+      "context": "You will hear a deep-sea oceanography lecture examining the geological formation of abyssal manganese nodules, the dynamics of mining-induced sediment plumes, and long-term benthic ecosystem recovery.",
+      "script_turns": [
+        {
+          "speaker": "Dr. Henrik Solberg",
+          "text": "Good morning. Four to five kilometres beneath the rolling swells of the eastern equatorial Pacific lies the Clarion-Clipperton Zone—an abyssal plain roughly half the width of the continental United States, carpeted in potato-sized metallic concretions called polymetallic manganese nodules. Because these dark, concentric cobbles are enriched in nickel, copper, cobalt, and rare-earth elements essential for grid-scale batteries, deep-ocean engineering consortia view them as an untapped mineral frontier. Today I'll examine how these nodules form over geological epochs, how industrial collection disturbs abyssal sediments, and why benthic plumes persist far longer than coastal analogies might suggest."
+        },
+        {
+          "speaker": "Dr. Henrik Solberg",
+          "text": "Firstly, consider the extraordinary timescale of nodule genesis. Unlike hydrothermal sulphide chimneys that crystallise around volcanic vents within decades, abyssal manganese nodules accrete around tiny nuclei—such as ancient shark teeth or foraminiferal shells—at rates of just two to 10 millimetres per million years. Consequently, harvesting a mature nodule field doesn't resemble felling a managed forest; it strips away a geological formation that cannot regenerate on any human timescale. Ecologically, those cobbles play a disproportionate role across thousands of square kilometres of featureless mud: they provide the sole hard substrate where sessile organisms—including stalked glass sponges, delicate soft corals, and giant single-celled xenophyophores—can anchor themselves above the sediment boundary layer."
+        },
+        {
+          "speaker": "Dr. Henrik Solberg",
+          "text": "Moving on to the mechanics of extraction: prototype seabed collectors crawl across the ooze on wide caterpillar tracks, using directed water jets to lift nodules from the top ten to fifteen centimetres of biologically active sediment. Crucially, environmental impact isn't confined to the physical tracks crushed by the vehicle. As the collector sweeps forward, it kicks up a dense, near-bottom turbidity current—the collector plume—that drifts across sluggish abyssal currents and blankets unmined neighbouring habitats in fine clay, clogging the delicate feeding apparatus of filter-feeding sponges and corals kilometres down-current."
+        },
+        {
+          "speaker": "Dr. Henrik Solberg",
+          "text": "Furthermore, once nodules are pumped up several kilometres of riser pipe to a surface support vessel, the ore slurry must be dewatered before bulk shipment. Returning that sediment-laden wastewater into the ocean generates a second disturbance: the midwater discharge plume. Even when operators release return water well below the sunlit surface layer—typically between one thousand and two thousand metres deep—fine suspended mineral particles linger for weeks, scattering bioluminescent mating signals and interfering with fragile gelatinous fauna such as jellyfish and siphonophores that dominate the mesopelagic food web."
+        },
+        {
+          "speaker": "Dr. Henrik Solberg",
+          "text": "How quickly does an abyssal plain bounce back once the machinery departs? Our best empirical benchmark remains the 1989 DISCOL plough-track experiment in the Peru Basin, where researchers deliberately disturbed a patch of nodule-rich seafloor to simulate mining. When autonomous submersibles revisited that exact site 26 years later, the plough furrows looked almost freshly cut, mobile scavengers had barely recolonised the scraped sediment, and microbial carbon cycling remained depressed by more than half. The underlying reason is energetic scarcity: down at four thousand metres, near-freezing water slows metabolic rates to a crawl, and ecosystems depend entirely on a sparse trickle of organic marine snow drifting down from sunlit plankton blooms kilometres overhead."
+        },
+        {
+          "speaker": "Dr. Henrik Solberg",
+          "text": "Notably, benthic geochemistry threw oceanographers a major surprise in 2024. While deploying sealed benthic incubation chambers across undisturbed Clarion-Clipperton nodule fields, researchers recorded net increases in dissolved oxygen inside pitch-black water—a phenomenon dubbed dark oxygen. Although the findings are still undergoing rigorous independent replication, the leading hypothesis proposes that uneven electrical voltage potentials across manganese-oxide mineral layers act like natural geobatteries, catalysing electrochemical seawater splitting on the nodule surface. If verified, removing nodules wouldn't merely erase physical habitat; it could alter an unexpected local oxygen source for abyssal microbes."
+        },
+        {
+          "speaker": "Dr. Henrik Solberg",
+          "text": "In contrast to terrestrial open-pit mines where topsoil can be re-graded and replanted within years, active deep-sea restoration is practically impossible at four-hundred-atmosphere pressures. Environmental managers therefore rely on spatial planning—designating unmined preservation refuges interspersed among contract blocks so larval stages can gradually drift back and reseed scarred tracts. Yet numerical plume models warn that unless these protected strips are positioned strictly up-current of extraction zones, drifting sediment clouds could degrade the very refuges meant to safeguard biodiversity."
+        },
+        {
+          "speaker": "Dr. Henrik Solberg",
+          "text": "In conclusion, polymetallic nodule fields force us to confront a stark mismatch between industrial and geological clocks. Commercial mining leases typically run for thirty years, whereas the benthic habitats and mineral substrates they erase require millennia—and in the case of nodules themselves, millions of years—to recover. Any responsible ocean governance framework must weigh short-term battery-metal supply chains honestly against ecological footprints that will outlast human civilisations."
+        }
+      ],
+      "questions": [
+        {
+          "number": 31,
+          "type": "FILL_BLANK",
+          "prompt": "Upper accretion rate of abyssal manganese nodules over a one-million-year span: ______ millimetres (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "10",
+            "ten"
+          ],
+          "explanation": "Dr. Solberg contrasts rapid hydrothermal chimneys with nodules accreting at just two to 10 millimetres per million years."
+        },
+        {
+          "number": 32,
+          "type": "FILL_BLANK",
+          "prompt": "Rare ecological anchoring surface provided by nodules for sponges and corals on muddy abyssal plains: hard ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "substrate"
+          ],
+          "explanation": "Across featureless mud, nodules provide the sole hard substrate where stalked glass sponges, corals, and xenophyophores anchor."
+        },
+        {
+          "number": 33,
+          "type": "MCQ",
+          "prompt": "Why do tracked seabed collectors harm abyssal life well beyond their direct harvest paths?",
+          "options": [
+            "A. Resuspended clay plumes drift down-current and smother filter-feeding fauna",
+            "B. High-pressure water jets heat bottom layers past deep-sea thermal limits",
+            "C. Vehicle floodlights cause lasting blindness among abyssal fish populations"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Resuspended clay plumes drift down-current and smother filter-feeding fauna"
+          ],
+          "explanation": "Collectors kick up a near-bottom turbidity current that blankets unmined habitats in fine clay, clogging filter-feeding sponges and corals."
+        },
+        {
+          "number": 34,
+          "type": "FILL_BLANK",
+          "prompt": "Oceanic depth zone where dewatered return slurry threatens bioluminescent signalling and gelatinous fauna: the ______ discharge plume (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "midwater"
+          ],
+          "explanation": "Dewatered ore wastewater released between 1,000 and 2,000 metres forms a midwater discharge plume that disrupts gelatinous mesopelagic fauna."
+        },
+        {
+          "number": 35,
+          "type": "FILL_BLANK",
+          "prompt": "Interval after the 1989 Peru Basin plough experiment when tracks remained crisp and microbial cycling depressed: ______ years (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "26",
+            "twenty-six"
+          ],
+          "explanation": "When submersibles revisited the 1989 DISCOL site 26 years later, furrows looked freshly cut and microbial carbon cycling stayed depressed."
+        },
+        {
+          "number": 36,
+          "type": "FILL_BLANK",
+          "prompt": "Scarce surface-derived organic detritus on which abyssal seafloor communities depend for energy: marine ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "snow"
+          ],
+          "explanation": "Slow recovery reflects energetic scarcity: abyssal ecosystems rely on a sparse trickle of organic marine snow from sunlit waters."
+        },
+        {
+          "number": 37,
+          "type": "FILL_BLANK",
+          "prompt": "Unexpected gas production recently measured inside pitch-black benthic chambers above nodule fields: dark ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "oxygen"
+          ],
+          "explanation": "In 2024, researchers recorded net dissolved oxygen increases inside dark benthic chambers, termed dark oxygen."
+        },
+        {
+          "number": 38,
+          "type": "FILL_BLANK",
+          "prompt": "Hypothesised physical driver across manganese-oxide layers capable of splitting seawater electrochemically: electrical ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "voltage"
+          ],
+          "explanation": "The leading hypothesis proposes uneven electrical voltage potentials across manganese-oxide layers act as geobatteries splitting seawater."
+        },
+        {
+          "number": 39,
+          "type": "FILL_BLANK",
+          "prompt": "Unmined seafloor zones positioned up-current of extraction blocks to supply larvae for recolonisation: preservation ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "refuges"
+          ],
+          "explanation": "Managers designate unmined preservation refuges among contract blocks, which must sit up-current to avoid plume degradation."
+        },
+        {
+          "number": 40,
+          "type": "MCQ",
+          "prompt": "What central takeaway does Dr. Solberg emphasise in closing his lecture?",
+          "options": [
+            "A. Active seabed restoration can rebuild nodule habitats within a thirty-year lease",
+            "B. Ecological recovery timescales span millennia, vastly outlasting commercial mining leases",
+            "C. Deep-sea nodule harvesting poses fewer long-term footprints than coastal aquaculture"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Ecological recovery timescales span millennia, vastly outlasting commercial mining leases"
+          ],
+          "explanation": "Dr. Solberg contrasts thirty-year commercial leases with benthic recovery spanning millennia and nodule regeneration taking millions of years."
+        }
+      ]
+    }
+  ]
+}

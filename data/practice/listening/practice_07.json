@@ -1,0 +1,793 @@
+{
+  "mock_number": 7,
+  "exam_standard": "2026 CD-IELTS",
+  "pool_type": "practice_bank",
+  "difficulty_tier": "hard_band9",
+  "slug": "listening-hard-practice-07",
+  "title": "Hard Practice 07 — Hydroponic Lease Negotiation, Lighthouse Foghorn Station & Thermoelectric Fabrics",
+  "duration_minutes": 30,
+  "sections_json": [
+    {
+      "part": 1,
+      "title": "Part 1: Commercial Warehouse Bay Lease Negotiation for Culinary Mushroom Cultivation (Q1–10)",
+      "context": "You will hear a telephone conversation between a commercial estates officer at an industrial trust and a specialty-fungi entrepreneur negotiating the lease of a disused warehouse bay.",
+      "script_turns": [
+        {
+          "speaker": "Agent",
+          "text": "Good morning, Canalway Industrial Trust, Commercial Lettings, Martin speaking. How can I help?"
+        },
+        {
+          "speaker": "Applicant",
+          "text": "Morning Martin, it's Sonia Patel calling from Urban Mycelium. We inspected your disused warehouse bay—Unit 4B—last Tuesday and we'd like to move ahead with formal heads of terms for our culinary mushroom farm."
+        },
+        {
+          "speaker": "Agent",
+          "text": "Lovely to hear from you, Sonia. Since your company has only been trading for eighteen months, our trustees require a named personal guarantor on the lease. Should I list you, or your co-director Mr. Fletcher?"
+        },
+        {
+          "speaker": "Applicant",
+          "text": "Originally Mr. Fletcher was going to sign, actually, wait—our accountant changed that yesterday so our seed investor is acting as guarantor instead. His surname is Delacroix, spelled D-E-L-A-C-R-O-I-X."
+        },
+        {
+          "speaker": "Agent",
+          "text": "Delacroix—noted and spelled out. Now let me double-check the exact internal footprint so your fit-out drawings are accurate. The whole brick block measures 620 square metres, and Unit 4A next door is 280. Our old brochure listed Unit 4B at 360 square metres, sorry, that was before we partitioned off the shared rear plant room—the actual usable floor area you're leasing is 340 square metres."
+        },
+        {
+          "speaker": "Applicant",
+          "text": "Three hundred and forty square metres still fits twelve fruiting racks comfortably. Could you confirm the exact postcode for our insurer? My notes have LS11 9AB."
+        },
+        {
+          "speaker": "Agent",
+          "text": "No, LS11 9AB is our central estate office by the lock gates, and don't mix it up with LS9 8DR on your current lock-up either. Unit 4B's loading yard uses LS11 9HT."
+        },
+        {
+          "speaker": "Applicant",
+          "text": "LS11 9HT, got it. Now onto the rent. The listing quoted £2,200 a month, and on Tuesday you mentioned £1,950 if we committed to five years. If we accept a three-year break clause and handle our own racking and washdown fit-out instead of asking the trust to install shelving, can we meet at £1,850 per month?"
+        },
+        {
+          "speaker": "Agent",
+          "text": "Let me check my notes from the estates committee—yes, because you're waiving the landlord shelving allowance, we can agree to £1,850 a month. However, there is one non-negotiable structural condition before you start misting oyster mushrooms: you must cut a stainless-steel floor gully along the fruiting zone."
+        },
+        {
+          "speaker": "Applicant",
+          "text": "We're happy to install a gully, though out of curiosity, is that a local food-hygiene rule or a worry about odours reaching the printers next door?"
+        },
+        {
+          "speaker": "Agent",
+          "text": "Neither—it's purely structural. Continuous high-humidity misting pools along expansion joints, and if water seeps beneath that 1960s concrete slab it corrodes the steel rebar underneath. Speaking of humidity, how damp do your fruiting tents actually get?"
+        },
+        {
+          "speaker": "Applicant",
+          "text": "Our dark incubation rooms stay around 65 percent, and if you push past 95 percent you trigger bacterial blotch on the caps. So our automated ultrasonic foggers hold the fruiting tents right at 85 percent relative humidity."
+        },
+        {
+          "speaker": "Agent",
+          "text": "85 percent—that explains why the gully matters. When would you like key handover and the joint dilapidation survey? The outgoing timber merchant isn't clearing his forklifts until 1 September, so that's out."
+        },
+        {
+          "speaker": "Applicant",
+          "text": "15 September would push us past our autumn restaurant supply contracts. Could we do Monday 8 September instead?"
+        },
+        {
+          "speaker": "Agent",
+          "text": "Monday 8 September works cleanly—I'll book our surveyor for 9:30 a.m. Anything else you need our maintenance team to check before signing?"
+        },
+        {
+          "speaker": "Applicant",
+          "text": "Yes, please! We don't need a gas boiler or a rainwater sub-meter, as we're using electric autoclaves—so we really need your electrician to confirm that three-phase power is live at the bay's distribution board."
+        },
+        {
+          "speaker": "Agent",
+          "text": "I'll get Dave to test the three-phase breaker tomorrow. One last environmental query for our waste log: will you be bringing in manure or composted straw? We had a fungus-gnat issue with a previous horticulture tenant."
+        },
+        {
+          "speaker": "Applicant",
+          "text": "Not at all—we grow strictly on pasteurised hardwood sawdust blended with a little wheat bran, which stays completely odour-free and pest-free."
+        },
+        {
+          "speaker": "Agent",
+          "text": "Hardwood sawdust—the trustees will be relieved to hear that. Please email your public-liability certificate to our lettings desk and quote lease enquiry reference CW-732."
+        }
+      ],
+      "questions": [
+        {
+          "number": 1,
+          "type": "FILL_BLANK",
+          "prompt": "Surname of the personal guarantor to be named on the warehouse lease heads of terms: Mr. ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "Delacroix"
+          ],
+          "explanation": "Sonia Patel is the caller and Fletcher was originally planned, but their accountant switched the guarantor to seed investor Mr. Delacroix (D-E-L-A-C-R-O-I-X)."
+        },
+        {
+          "number": 2,
+          "type": "FILL_BLANK",
+          "prompt": "Actual usable internal floor area of warehouse Unit 4B after partitioning off the plant room: ______ square metres (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "340",
+            "three hundred and forty",
+            "three hundred forty"
+          ],
+          "explanation": "620 sq m is the whole block, 280 sq m is Unit 4A, and 360 sq m was the old brochure figure; usable space in Unit 4B is 340 sq m."
+        },
+        {
+          "number": 3,
+          "type": "FILL_BLANK",
+          "prompt": "Confirmed postcode for the Unit 4B loading yard required by the insurer: ______ (WRITE LETTERS AND NUMBERS)",
+          "options": [],
+          "accepted_answers": [
+            "LS11 9HT",
+            "LS119HT"
+          ],
+          "explanation": "LS11 9AB is the estate office and LS9 8DR is Sonia's current lock-up; Unit 4B's postcode is LS11 9HT."
+        },
+        {
+          "number": 4,
+          "type": "FILL_BLANK",
+          "prompt": "Agreed monthly rent after waiving the landlord's shelving allowance: £______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "1850",
+            "1,850",
+            "one thousand eight hundred and fifty"
+          ],
+          "explanation": "£2,200 was the listing price and £1,950 was for a five-year term; waiving shelving lowers the monthly rent to £1,850."
+        },
+        {
+          "number": 5,
+          "type": "MCQ",
+          "prompt": "Why does Martin require a stainless-steel floor gully before mushroom misting starts?",
+          "options": [
+            "A. Standing mist runoff can seep beneath the slab and corrode structural rebar",
+            "B. Local food-safety inspectors forbid unsealed concrete in mushroom farms",
+            "C. Neighbouring printing tenants complained about damp odours through vents"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Standing mist runoff can seep beneath the slab and corrode structural rebar"
+          ],
+          "explanation": "Martin dismisses hygiene rules and printer odours, explaining water pooling along joints can seep under the 1960s slab and corrode steel rebar."
+        },
+        {
+          "number": 6,
+          "type": "FILL_BLANK",
+          "prompt": "Target relative humidity maintained by the ultrasonic foggers inside the fruiting tents: ______ percent (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "85",
+            "eighty-five"
+          ],
+          "explanation": "Incubation rooms stay at 65% and 95% triggers bacterial blotch; fruiting tents are held at 85% relative humidity."
+        },
+        {
+          "number": 7,
+          "type": "FILL_BLANK",
+          "prompt": "Confirmed date in September for key handover and the joint dilapidation survey: ______ September (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "8",
+            "8th",
+            "eight"
+          ],
+          "explanation": "1 September clashes with forklift clearance and 15 September misses Sonia's restaurant contracts; they agree on Monday 8 September."
+        },
+        {
+          "number": 8,
+          "type": "MCQ",
+          "prompt": "Which utility check must the landlord's electrician complete before Sonia signs the lease?",
+          "options": [
+            "A. Connecting a dedicated gas boiler for steam sterilisation",
+            "B. Confirming that three-phase electrical power is live at the distribution board",
+            "C. Installing a dedicated sub-meter on the estate rainwater tank"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Confirming that three-phase electrical power is live at the distribution board"
+          ],
+          "explanation": "Sonia says they do not need a gas boiler or rainwater sub-meter because they run electric autoclaves, needing live three-phase power."
+        },
+        {
+          "number": 9,
+          "type": "FILL_BLANK",
+          "prompt": "Main pasteurised growing medium used instead of composted straw to avoid fungus gnats: hardwood ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "sawdust"
+          ],
+          "explanation": "Sonia confirms they avoid manure and composted straw, growing strictly on pasteurised hardwood sawdust with wheat bran."
+        },
+        {
+          "number": 10,
+          "type": "FILL_BLANK",
+          "prompt": "Reference number Sonia must quote when emailing her public-liability certificate: ______ (WRITE LETTERS AND NUMBERS)",
+          "options": [],
+          "accepted_answers": [
+            "CW-732",
+            "CW732"
+          ],
+          "explanation": "Martin asks Sonia to quote lease enquiry reference CW-732 when emailing her certificate."
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "title": "Part 2: Skerry Point Heritage Fog-Signal Station Briefing & Compound Plan (Q11–20)",
+      "context": "You will hear a senior coastal warden welcoming visitors to the restored Skerry Point Lighthouse and Fog-Signal Station and explaining the compound layout before a live diaphone demonstration.",
+      "script_turns": [
+        {
+          "speaker": "Warden",
+          "text": "Good afternoon, everyone, and welcome out to Skerry Point Headland. Before we fire up our heritage fog-signal station, let's get a few dates straight because our souvenir postcards still mix them up. Trinity House erected this stone lighthouse compound back in 1894 and converted the main oil lantern to automated electric power in 1979. Yet the roaring compressed-air diaphone foghorn stayed in active service for another eight years—it wasn't finally decommissioned until 1987, once satellite GPS made acoustic coastal warnings obsolete."
+        },
+        {
+          "speaker": "Warden",
+          "text": "Today we're running a live heritage demonstration at half past two, though you'll notice we only sound two brief two-second blasts rather than the historic five-second cadence every minute. People sometimes assume our restored cast-iron air receivers can't hold full pressure anymore, or that maritime law forbids longer blasts in clear weather. Actually, the compressors run as powerfully as ever—the real reason is that coastal ecologists restrict prolonged low-frequency blasts throughout spring and summer so we don't startle cliff-nesting seabirds off their ledges."
+        },
+        {
+          "speaker": "Warden",
+          "text": "How far could that horn reach in its heyday? When the Victorian contractors pitched the installation, they promised a range of twelve nautical miles, whereas in fierce onshore headwinds mariners sometimes struggled to hear it past four miles. Official Admiralty charts eventually logged a dependable calm-fog range of nine nautical miles."
+        },
+        {
+          "speaker": "Warden",
+          "text": "Two practical safety notices before we inspect the grounds. First, if you're walking back to the village car park via the cliff-edge footpath, it hasn't been closed completely until low tide, nor do you need a guided escort—instead, a short signed diversion routes walkers fifty metres inland past the old coastguard cottages because of recent winter chalk slippage."
+        },
+        {
+          "speaker": "Warden",
+          "text": "Second, even with shortened demonstration blasts, acoustic pressure inside the masonry engine bay is punishing. Before stepping through the porch into the compressor house, every single visitor must take and fit a pair of foam earplugs from the green dispenser—they're mandatory for all ages."
+        },
+        {
+          "speaker": "Warden",
+          "text": "Now open your folded compound plan showing six lettered zones, Zones A through F, laid out around the Central Lighthouse Courtyard. Looking directly north from the white tower onto the exposed rocky promontory—Zone A—you'll spot the Twin Cast-Iron Diaphone Trumpets, angled seaward so acoustic shockwaves project cleanly across the shipping lane."
+        },
+        {
+          "speaker": "Warden",
+          "text": "Move clockwise to Zone B on the northeast terrace, adjacent to the domed rainwater cistern. That glass-fronted hut is our Coastal Bird-Observation Shelter, stocked with spotting scopes for viewing kittiwakes. Continuing south along the east boundary wall, directly opposite the historic coal store, stands Zone C—the Restored Diesel Air-Compressor House where today's demonstration takes place."
+        },
+        {
+          "speaker": "Warden",
+          "text": "Originally, our Keeper's Logbook and Maritime Archive Room was squeezed into the damp ground floor of the tower, rather than where you'll visit it today. Last winter we moved the entire paper collection out to Zone D in the southeast corner, just beyond the painted white flagstaff, where dehumidifiers protect the nineteenth-century ledgers."
+        },
+        {
+          "speaker": "Warden",
+          "text": "Flanking the main entrance gate in the south compound sits Zone E, the old brick Oil-Drum Store—please note that Zone E is locked today while volunteers catalogue archival timber spares. Finally, walk clockwise past the brass courtyard sundial to Zone F on the west clifftop, where we display the restored Victorian Rocket-Line Lifesaving Cart once hauled by horses to shipwrecks."
+        }
+      ],
+      "questions": [
+        {
+          "number": 11,
+          "type": "FILL_BLANK",
+          "prompt": "Year in which Trinity House finally decommissioned the Skerry Point diaphone foghorn: ______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "1987"
+          ],
+          "explanation": "1894 was when the station was built and 1979 when the lantern was automated; the foghorn was decommissioned in 1987."
+        },
+        {
+          "number": 12,
+          "type": "MCQ",
+          "prompt": "Why is today's live foghorn demonstration limited to two short blasts instead of the historic five-second cadence?",
+          "options": [
+            "A. The restored iron air receivers can no longer safely withstand full pressure",
+            "B. Modern maritime regulations prohibit five-second horn blasts in clear visibility",
+            "C. Coastal ecologists limit long low-frequency blasts to protect cliff-nesting seabirds"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Coastal ecologists limit long low-frequency blasts to protect cliff-nesting seabirds"
+          ],
+          "explanation": "The warden rejects receiver-pressure and maritime-law assumptions, citing ecological restrictions to avoid startling cliff-nesting seabirds."
+        },
+        {
+          "number": 13,
+          "type": "FILL_BLANK",
+          "prompt": "Dependable calm-fog acoustic range officially recorded on Admiralty charts: ______ nautical miles (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "9",
+            "nine"
+          ],
+          "explanation": "Contractors promised 12 miles and headwinds cut it to 4 miles; official Admiralty charts recorded a dependable 9 nautical miles."
+        },
+        {
+          "number": 14,
+          "type": "MCQ",
+          "prompt": "What arrangement applies today to visitors walking back to the village car park along the cliff-edge path?",
+          "options": [
+            "A. The footpath is shut entirely until low tide exposes the beach staircase",
+            "B. A brief marked diversion leads walkers inland past the old coastguard cottages",
+            "C. Walkers must join a guided escort wearing high-visibility vests"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. A brief marked diversion leads walkers inland past the old coastguard cottages"
+          ],
+          "explanation": "The path is neither closed until low tide nor escort-only; a short signed diversion routes walkers 50 metres inland due to chalk slippage."
+        },
+        {
+          "number": 15,
+          "type": "FILL_BLANK",
+          "prompt": "Mandatory hearing-protection item visitors must fit before entering the compressor house: foam ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "earplugs"
+          ],
+          "explanation": "Even with shortened blasts, every visitor must take and fit foam earplugs from the green dispenser at the porch."
+        },
+        {
+          "number": 16,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Where is the Restored Diesel Air-Compressor House situated?",
+          "options": [
+            "A. Zone A (North promontory, directly seaward of white tower)",
+            "B. Zone B (Northeast terrace, adjacent to rainwater cistern)",
+            "C. Zone C (East boundary wall, opposite historic coal store)",
+            "D. Zone D (Southeast corner, just beyond white flagstaff)",
+            "E. Zone E (South compound, flanking main entrance gate)",
+            "F. Zone F (West clifftop, clockwise past brass sundial)"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Zone C (East boundary wall, opposite historic coal store)"
+          ],
+          "explanation": "Along the east boundary wall, directly opposite the historic coal store, stands Zone C, the Restored Diesel Air-Compressor House."
+        },
+        {
+          "number": 17,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Which zone holds the Twin Cast-Iron Diaphone Trumpets?",
+          "options": [
+            "A. Zone A (North promontory, directly seaward of white tower)",
+            "B. Zone B (Northeast terrace, adjacent to rainwater cistern)",
+            "C. Zone C (East boundary wall, opposite historic coal store)",
+            "D. Zone D (Southeast corner, just beyond white flagstaff)",
+            "E. Zone E (South compound, flanking main entrance gate)",
+            "F. Zone F (West clifftop, clockwise past brass sundial)"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Zone A (North promontory, directly seaward of white tower)"
+          ],
+          "explanation": "Directly north of the white tower on the exposed rocky promontory sits Zone A with the Twin Cast-Iron Diaphone Trumpets."
+        },
+        {
+          "number": 18,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Where was the Keeper's Logbook and Maritime Archive Room relocated?",
+          "options": [
+            "A. Zone A (North promontory, directly seaward of white tower)",
+            "B. Zone B (Northeast terrace, adjacent to rainwater cistern)",
+            "C. Zone C (East boundary wall, opposite historic coal store)",
+            "D. Zone D (Southeast corner, just beyond white flagstaff)",
+            "E. Zone E (South compound, flanking main entrance gate)",
+            "F. Zone F (West clifftop, clockwise past brass sundial)"
+          ],
+          "accepted_answers": [
+            "D",
+            "D. Zone D (Southeast corner, just beyond white flagstaff)"
+          ],
+          "explanation": "Moved out of the damp tower ground floor, the Archive Room now occupies Zone D in the southeast corner just beyond the flagstaff."
+        },
+        {
+          "number": 19,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Where can visitors view the Victorian Rocket-Line Lifesaving Cart?",
+          "options": [
+            "A. Zone A (North promontory, directly seaward of white tower)",
+            "B. Zone B (Northeast terrace, adjacent to rainwater cistern)",
+            "C. Zone C (East boundary wall, opposite historic coal store)",
+            "D. Zone D (Southeast corner, just beyond white flagstaff)",
+            "E. Zone E (South compound, flanking main entrance gate)",
+            "F. Zone F (West clifftop, clockwise past brass sundial)"
+          ],
+          "accepted_answers": [
+            "F",
+            "F. Zone F (West clifftop, clockwise past brass sundial)"
+          ],
+          "explanation": "Clockwise past the brass sundial on the west clifftop lies Zone F, displaying the Victorian Rocket-Line Lifesaving Cart."
+        },
+        {
+          "number": 20,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Which zone contains the Coastal Bird-Observation Shelter?",
+          "options": [
+            "A. Zone A (North promontory, directly seaward of white tower)",
+            "B. Zone B (Northeast terrace, adjacent to rainwater cistern)",
+            "C. Zone C (East boundary wall, opposite historic coal store)",
+            "D. Zone D (Southeast corner, just beyond white flagstaff)",
+            "E. Zone E (South compound, flanking main entrance gate)",
+            "F. Zone F (West clifftop, clockwise past brass sundial)"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Zone B (Northeast terrace, adjacent to rainwater cistern)"
+          ],
+          "explanation": "Clockwise on the northeast terrace, adjacent to the domed rainwater cistern, stands Zone B, the Coastal Bird-Observation Shelter."
+        }
+      ]
+    },
+    {
+      "part": 3,
+      "title": "Part 3: Public Health Tutorial on Sugar-Tax Pass-Through Elasticity Across Regions (Q21–30)",
+      "context": "You will hear two public-health policy postgraduate students, Mei and Ewan, debating retail pass-through elasticity of regional sugar-sweetened beverage taxes with their supervisor, Prof. Haddad.",
+      "script_turns": [
+        {
+          "speaker": "Prof. Haddad",
+          "text": "Welcome back, both of you. Let's examine your comparative review of sugar-sweetened beverage taxes and retail pass-through elasticity. Mei, after combing through five years of supermarket scanner data, what single pattern caught you off guard?"
+        },
+        {
+          "speaker": "Mei",
+          "text": "I'd assumed the biggest surprise would be shoppers migrating to untaxed fruit juices or rural shops absorbing the levy. Actually, what genuinely stunned me was how differently manufacturers behaved under tiered thresholds versus flat volumetric taxes. Under a tiered levy, major bottlers quietly reformulated their recipes months before the tax even took effect—slashing added sugar to dodge the top bracket rather than simply passing the surcharge straight onto shelf prices."
+        },
+        {
+          "speaker": "Ewan",
+          "text": "Which shows why looking solely at checkout price rises misses half the public-health impact. Though Mei, in your draft memo you argued that cross-border shopping basically guts municipal soda taxes—aren't you overstating that?"
+        },
+        {
+          "speaker": "Mei",
+          "text": "Well, if a city imposes a penny-per-ounce levy and drivers can cross the county line in ten minutes to fill their boot with untaxed crates, doesn't that wipe out the health dividend?"
+        },
+        {
+          "speaker": "Ewan",
+          "text": "I won't deny border leakage is real right along municipal boundaries—supermarkets two miles outside the city line definitely see a bump. Yet once you stratify by transport access, overall sugary-drink consumption still falls substantially among lower-income urban households without cars, which is precisely the demographic facing the steepest diabetes burden."
+        },
+        {
+          "speaker": "Prof. Haddad",
+          "text": "A crucial nuance—aggregate city-border sales mask stark distributional gains. Before we review the four regional studies, let's check whether you spotted the recurring flaw in industry-funded pass-through audits."
+        },
+        {
+          "speaker": "Mei",
+          "text": "Oh, definitely—it wasn't inflation indexing or restaurant fountain exclusions. Several industry papers sampled shelf prices during temporary two-for-one promotional weeks and treated those short-term discounts as proof that supermarkets were permanently absorbing the tax."
+        },
+        {
+          "speaker": "Ewan",
+          "text": "Exactly—once the promotional cycle ended six weeks later, full pass-through snapped right back. Prof. Haddad, that's why we excluded promotional-only snapshots from our meta-table."
+        },
+        {
+          "speaker": "Prof. Haddad",
+          "text": "Spot on—all three of us are on the same page there. Now let's run through the four benchmark regional evaluations in your literature chapter. First, the UK Soft Drinks Industry Levy Evaluation—Ewan?"
+        },
+        {
+          "speaker": "Ewan",
+          "text": "That's the clearest showcase of supply-side reformulation: even though average shelf prices moved far less than predicted, rapid recipe changes cut total sugar sold in soft drinks by roughly a third within two years."
+        },
+        {
+          "speaker": "Mei",
+          "text": "Second, the Berkeley Municipal Excise Study highlighted sharp retail-format divergence. Pass-through hit nearly one hundred percent inside large urban supermarket chains, whereas small independent corner shops passed through less than half the tax to retain loyal neighbourhood regulars."
+        },
+        {
+          "speaker": "Prof. Haddad",
+          "text": "Interesting contrast in market power. What about the Catalonia Regional Beverage Audit?"
+        },
+        {
+          "speaker": "Mei",
+          "text": "There we saw strategic cross-subsidisation: several major supermarket groups over-shifted the levy by raising prices on zero-sugar diet variants at the exact same time, blurring the relative price signal meant to nudge shoppers away from full-sugar cans."
+        },
+        {
+          "speaker": "Ewan",
+          "text": "And fourth, the Philadelphia Pre-Implementation Scanner Review taught us a lesson about timing. Households bulk-bought crates during the fortnight immediately preceding the launch date, which artificially inflated the apparent post-tax sales plunge during month one before demand settled."
+        },
+        {
+          "speaker": "Prof. Haddad",
+          "text": "Crisp synthesis. Now, for your own difference-in-differences econometrics chapter: you originally proposed pulling scanner panels across forty regional supermarket postcodes, didn't you? Narrow that to twenty-four tightly matched border-and-interior pairs instead—forty leaves you with noisy rural outliers that weaken parallel-trends validation."
+        },
+        {
+          "speaker": "Ewan",
+          "text": "Twenty-four matched postcodes will tighten our standard errors considerably. Mei, alongside median household income and store density, are you still pushing for an extra seasonal control?"
+        },
+        {
+          "speaker": "Mei",
+          "text": "Yes—we must include weekly ambient temperature in the regression. An unseasonably warm fortnight in May spikes cold-beverage volume far more than a five-percent price shift, so omitting temperature biases elasticity estimates."
+        },
+        {
+          "speaker": "Prof. Haddad",
+          "text": "Agreed—add weekly temperature. Finally, you had 19 November down to circulate your cleaned regression tables ahead of the departmental seminar, right? I've just been called away to a WHO roundtable that week, so we've changed the circulation deadline to 12 November."
+        }
+      ],
+      "questions": [
+        {
+          "number": 21,
+          "type": "MCQ",
+          "prompt": "What finding from five years of scanner data most surprised Mei?",
+          "options": [
+            "A. Rural convenience stores absorbed the entire levy rather than raising shelf prices",
+            "B. Shoppers switched straight to untaxed fruit juices containing comparable sugar",
+            "C. Bottlers reformulated recipes ahead of tiered taxes instead of merely hiking retail prices"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Bottlers reformulated recipes ahead of tiered taxes instead of merely hiking retail prices"
+          ],
+          "explanation": "Mei expected juice switching or rural absorption, but was stunned by manufacturers reformulating recipes early under tiered levies to avoid top brackets."
+        },
+        {
+          "number": 22,
+          "type": "MCQ",
+          "prompt": "What is Ewan's stance on Mei's claim that cross-border shopping undermines municipal soda taxes?",
+          "options": [
+            "A. He agrees completely that border leakage eliminates all measurable health gains",
+            "B. He accepts border leakage exists yet maintains consumption still drops markedly among car-free lower-income residents",
+            "C. He contends cross-border shopping affects luxury confectionery rather than soft drinks"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. He accepts border leakage exists yet maintains consumption still drops markedly among car-free lower-income residents"
+          ],
+          "explanation": "Ewan concedes border leakage occurs near municipal lines, but stresses consumption still falls substantially among lower-income urban households without cars."
+        },
+        {
+          "number": 23,
+          "type": "MCQ",
+          "prompt": "Which methodological flaw do Prof. Haddad, Mei, and Ewan all agree invalidates several industry-funded pass-through studies?",
+          "options": [
+            "A. Misinterpreting temporary supermarket promotional discounts as permanent tax absorption",
+            "B. Failing to adjust multi-year beverage prices for general consumer inflation",
+            "C. Leaving restaurant fountain beverages out of national retail scanner panels"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Misinterpreting temporary supermarket promotional discounts as permanent tax absorption"
+          ],
+          "explanation": "All three agree that sampling temporary two-for-one promotional weeks misrepresented short-term discounts as permanent tax absorption."
+        },
+        {
+          "number": 24,
+          "type": "MATCHING",
+          "prompt": "Match the UK Soft Drinks Industry Levy Evaluation to its primary empirical finding:",
+          "options": [
+            "A. Tax revenue dropped after year one mainly because tourists avoided local cafes",
+            "B. Pass-through approached 100% in urban chains yet stayed below half in independent corner shops",
+            "C. Rapid recipe reformulation cut total beverage sugar sold by roughly a third despite modest price rises",
+            "D. Retailers simultaneously raised prices on diet variants, blunting the incentive to switch",
+            "E. Pre-launch household stockpiling exaggerated the apparent drop in first-month sales"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Rapid recipe reformulation cut total beverage sugar sold by roughly a third despite modest price rises"
+          ],
+          "explanation": "Ewan notes the UK tiered levy spurred rapid reformulation, cutting total sugar sold by roughly a third despite modest shelf-price changes."
+        },
+        {
+          "number": 25,
+          "type": "MATCHING",
+          "prompt": "Match the Berkeley Municipal Excise Study to its primary empirical finding:",
+          "options": [
+            "A. Tax revenue dropped after year one mainly because tourists avoided local cafes",
+            "B. Pass-through approached 100% in urban chains yet stayed below half in independent corner shops",
+            "C. Rapid recipe reformulation cut total beverage sugar sold by roughly a third despite modest price rises",
+            "D. Retailers simultaneously raised prices on diet variants, blunting the incentive to switch",
+            "E. Pre-launch household stockpiling exaggerated the apparent drop in first-month sales"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Pass-through approached 100% in urban chains yet stayed below half in independent corner shops"
+          ],
+          "explanation": "Mei contrasts nearly 100% pass-through in large urban chains with under 50% in small independent corner shops."
+        },
+        {
+          "number": 26,
+          "type": "MATCHING",
+          "prompt": "Match the Catalonia Regional Beverage Audit to its primary empirical finding:",
+          "options": [
+            "A. Tax revenue dropped after year one mainly because tourists avoided local cafes",
+            "B. Pass-through approached 100% in urban chains yet stayed below half in independent corner shops",
+            "C. Rapid recipe reformulation cut total beverage sugar sold by roughly a third despite modest price rises",
+            "D. Retailers simultaneously raised prices on diet variants, blunting the incentive to switch",
+            "E. Pre-launch household stockpiling exaggerated the apparent drop in first-month sales"
+          ],
+          "accepted_answers": [
+            "D",
+            "D. Retailers simultaneously raised prices on diet variants, blunting the incentive to switch"
+          ],
+          "explanation": "Mei describes cross-subsidisation in Catalonia where supermarkets raised zero-sugar diet drink prices alongside sugary cans."
+        },
+        {
+          "number": 27,
+          "type": "MATCHING",
+          "prompt": "Match the Philadelphia Pre-Implementation Scanner Review to its primary empirical finding:",
+          "options": [
+            "A. Tax revenue dropped after year one mainly because tourists avoided local cafes",
+            "B. Pass-through approached 100% in urban chains yet stayed below half in independent corner shops",
+            "C. Rapid recipe reformulation cut total beverage sugar sold by roughly a third despite modest price rises",
+            "D. Retailers simultaneously raised prices on diet variants, blunting the incentive to switch",
+            "E. Pre-launch household stockpiling exaggerated the apparent drop in first-month sales"
+          ],
+          "accepted_answers": [
+            "E",
+            "E. Pre-launch household stockpiling exaggerated the apparent drop in first-month sales"
+          ],
+          "explanation": "Ewan explains households bulk-bought crates in the fortnight before launch, artificially inflating the apparent month-one sales plunge."
+        },
+        {
+          "number": 28,
+          "type": "FILL_BLANK",
+          "prompt": "Revised number of matched regional supermarket postcodes selected for the econometrics dataset: ______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "24",
+            "twenty-four"
+          ],
+          "explanation": "They originally planned forty postcodes, but Prof. Haddad instructs them to narrow to twenty-four matched border-and-interior pairs."
+        },
+        {
+          "number": 29,
+          "type": "FILL_BLANK",
+          "prompt": "Additional weekly environmental control variable Mei insists on adding to prevent biased elasticity estimates: ambient ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "temperature"
+          ],
+          "explanation": "Mei insists on adding weekly ambient temperature because warm spells spike cold-drink sales independently of price."
+        },
+        {
+          "number": 30,
+          "type": "FILL_BLANK",
+          "prompt": "New deadline for circulating cleaned regression tables ahead of the departmental seminar: ______ November (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "12",
+            "12th",
+            "twelve"
+          ],
+          "explanation": "19 November clashed with Prof. Haddad's WHO roundtable, so the deadline moved forward to 12 November."
+        }
+      ]
+    },
+    {
+      "part": 4,
+      "title": "Part 4: Wearable Bismuth-Telluride Thermoelectric Textiles for Body-Heat Harvesting (Q31–40)",
+      "context": "You will hear a materials-engineering lecture examining how doped bismuth-telluride semiconductor yarns woven into flexible garments harvest human body heat to power wearable medical electronics.",
+      "script_turns": [
+        {
+          "speaker": "Dr. Henrik Lindholm",
+          "text": "Good afternoon. Even at complete rest, an adult human body radiates roughly one hundred watts of metabolic heat into the surrounding room—far more energy than a continuous health-monitoring patch ever needs. Over the past decade, materials engineers have worked to capture a tiny fraction of that wasted warmth directly inside everyday clothing, creating self-powered thermoelectric textiles that eliminate bulky coin-cell batteries."
+        },
+        {
+          "speaker": "Dr. Henrik Lindholm",
+          "text": "Firstly, let's clarify the solid-state physics at work. Wearable thermoelectric generators exploit the Seebeck effect: whenever a temperature gradient bridges two ends of a semiconductor—here, warm human skin at around thirty-four degrees Celsius versus cooler indoor air at twenty-two degrees—mobile charge carriers diffuse from the hot junction toward the cold side. By wiring alternating electron-rich n-type and hole-rich p-type elements electrically in series and thermally in parallel, that steady flow of body heat generates a clean, silent direct-current voltage with zero moving parts."
+        },
+        {
+          "speaker": "Dr. Henrik Lindholm",
+          "text": "Moving on to materials selection, engineering an efficient room-temperature generator demands a stubborn physical paradox: the semiconductor must conduct electricity almost like a metal, yet conduct heat almost like glass. Engineers capture this balance in a dimensionless figure of merit known as ZT, which rises with electrical conductivity and drops as heat leakage grows. If thermal energy races across the material too quickly, the temperature difference collapses immediately. Near human body temperature, doped bismuth telluride remains the unrivalled benchmark precisely because its heavy crystal lattice scatters heat-carrying phonons, yielding unusually low thermal conductivity alongside high electrical mobility."
+        },
+        {
+          "speaker": "Dr. Henrik Lindholm",
+          "text": "However, translating bismuth telluride from industrial refrigeration modules into comfortable garments is notoriously difficult. Conventional modules rely on rigid ceramic pellets soldered between brittle alumina plates. If you sew rigid pellets onto a curved forearm or elbow, ordinary joint flexion cracks the solder joints within days, while solid plates trap perspiration against the wearer's skin."
+        },
+        {
+          "speaker": "Dr. Henrik Lindholm",
+          "text": "Consequently, recent research groups have abandoned flat rigid tiles in favour of dip-coated or electrospun semiconductor yarns interlaced into a three-dimensional knitted fabric, linked at the junctions with stretchable silver-ink or liquid-metal interconnects. Crucially, unlike flat woven cloth where heat merely leaks sideways along the yarn, a thick spacer-knitted architecture aligns the thermoelectric legs perpendicularly through the garment thickness—bridging skin to ambient air cleanly while preserving breathability and drape."
+        },
+        {
+          "speaker": "Dr. Henrik Lindholm",
+          "text": "Notably, realistic expectations about power output are essential here. Because a garment-covered wrist typically maintains only a three-to-five-degree temperature drop across a few millimetres of fabric, harvested power density indoors sits in the modest range of tens of microwatts per square centimetre—though brisk outdoor walking accelerates convective cooling across the outer cloth and can briefly triple that figure. Even so, it remains orders of magnitude too feeble to run a bright smartwatch screen or a cellular modem, yet paired with a miniature step-up voltage booster, a wrist cuff or chest band easily trickle-charges ultra-low-power cardiac and sweat-lactate biosensors indefinitely."
+        },
+        {
+          "speaker": "Dr. Henrik Lindholm",
+          "text": "Furthermore, commercial viability hinges on surviving real-world laundering and confronting supply-chain sustainability. Exposed inorganic semiconductor yarns tarnish in salty sweat and fray during spin cycles, so engineers now seal the coated fibres inside an ultra-thin, vapour-permeable silicone elastomer that withstands fifty domestic washes without stiffening the fabric. Equally pressing is raw-material scarcity: tellurium is a rare by-product of electrolytic copper refining, raising both cost volatility and end-of-life toxicity concerns if millions of garments enter landfill."
+        },
+        {
+          "speaker": "Dr. Henrik Lindholm",
+          "text": "In contrast to heavy inorganic chalcogenides, a parallel branch of flexible electronics investigates organic conductive polymers—such as doped PEDOT blends—printed directly onto cotton or polyester threads. Although these carbon-based polymers are lightweight, abundant, and non-toxic, their room-temperature conversion efficiency currently lags well behind bismuth telluride, restricting them for now to niche temperature-sensing patches rather than sustained power harvesting."
+        },
+        {
+          "speaker": "Dr. Henrik Lindholm",
+          "text": "In conclusion, wearable thermoelectric textiles will not replace wall chargers for power-hungry consumer gadgets anytime soon. Yet as breathable silicone encapsulation matures and medical-grade ultra-low-power chips shrink further, bismuth-telluride knitted garments are poised to make their first commercial breakthrough as maintenance-free, battery-less power sources for continuous clinical monitoring patches—particularly in post-operative recovery wards and remote care for elderly patients who struggle with frequent recharging."
+        }
+      ],
+      "questions": [
+        {
+          "number": 31,
+          "type": "FILL_BLANK",
+          "prompt": "Solid-state physical principle converting the skin-to-air temperature difference directly into DC voltage: the ______ effect (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "Seebeck"
+          ],
+          "explanation": "Dr. Lindholm explains wearable thermoelectric generators exploit the Seebeck effect to turn a temperature gradient into DC voltage."
+        },
+        {
+          "number": 32,
+          "type": "FILL_BLANK",
+          "prompt": "Crucial property produced by bismuth telluride's heavy lattice scattering phonons near body temperature: unusually low thermal ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "conductivity"
+          ],
+          "explanation": "Bismuth telluride remains the room-temperature benchmark because it pairs high electrical mobility with unusually low thermal conductivity."
+        },
+        {
+          "number": 33,
+          "type": "FILL_BLANK",
+          "prompt": "Conventional rigid semiconductor elements whose solder joints fracture when stitched onto flexing limbs: ceramic ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "pellets"
+          ],
+          "explanation": "Traditional modules use rigid ceramic pellets between alumina plates, which crack under joint flexion and trap perspiration."
+        },
+        {
+          "number": 34,
+          "type": "FILL_BLANK",
+          "prompt": "Three-dimensional textile geometry that orients thermoelectric yarns perpendicularly from skin to air: ______ fabric (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "knitted"
+          ],
+          "explanation": "Unlike flat woven cloth, a three-dimensional knitted (spacer-knitted) fabric channels heat perpendicularly through the cloth thickness."
+        },
+        {
+          "number": 35,
+          "type": "MCQ",
+          "prompt": "Why are body-heat harvesting fabrics suited to clinical biosensors rather than bright-display smartwatches?",
+          "options": [
+            "A. Bismuth-telluride yarns shield and disrupt short-range wireless antennas",
+            "B. Human skin temperature fluctuates too erratically to trickle-charge any circuit",
+            "C. Small skin-to-air temperature drops yield only tens of microwatts per square centimetre"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Small skin-to-air temperature drops yield only tens of microwatts per square centimetre"
+          ],
+          "explanation": "A 3–5°C drop yields tens of microwatts/cm²—far too little for bright screens or modems, yet ample for ultra-low-power biosensors."
+        },
+        {
+          "number": 36,
+          "type": "FILL_BLANK",
+          "prompt": "Typical indoor electrical power density harvested across a garment-covered wrist: tens of ______ per square centimetre (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "microwatts"
+          ],
+          "explanation": "Dr. Lindholm states harvested power density indoors sits in the modest range of tens of microwatts per square centimetre."
+        },
+        {
+          "number": 37,
+          "type": "FILL_BLANK",
+          "prompt": "Vapour-permeable protective barrier sealing semiconductor yarns against sweat and fifty domestic washes: ______ elastomer (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "silicone"
+          ],
+          "explanation": "Engineers seal coated fibres in an ultra-thin, vapour-permeable silicone elastomer that survives fifty domestic washes."
+        },
+        {
+          "number": 38,
+          "type": "FILL_BLANK",
+          "prompt": "Scarce copper-refining by-product in bismuth telluride that raises price volatility and landfill toxicity concerns: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "tellurium"
+          ],
+          "explanation": "Tellurium is a rare by-product of electrolytic copper refining, posing cost volatility and end-of-life toxicity issues."
+        },
+        {
+          "number": 39,
+          "type": "FILL_BLANK",
+          "prompt": "Abundant, non-toxic organic alternative printed onto threads despite lagging conversion efficiency: conductive ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "polymers"
+          ],
+          "explanation": "A parallel branch explores organic conductive polymers like PEDOT blends, which are non-toxic though less efficient at room temperature."
+        },
+        {
+          "number": 40,
+          "type": "MCQ",
+          "prompt": "What primary commercial outlook does Dr. Lindholm predict for bismuth-telluride thermoelectric textiles?",
+          "options": [
+            "A. Their earliest commercial success will be battery-free power for continuous medical monitoring patches",
+            "B. Organic conductive polymers have already surpassed bismuth telluride in room-temperature power output",
+            "C. Encapsulating yarns in silicone must be abandoned to preserve fabric breathability"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Their earliest commercial success will be battery-free power for continuous medical monitoring patches"
+          ],
+          "explanation": "Dr. Lindholm concludes they will not replace consumer gadget chargers soon, but will break through first as battery-less power sources for clinical patches."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,771 @@
+{
+  "mock_number": 24,
+  "exam_standard": "2026 CD-IELTS",
+  "pool_type": "practice_bank",
+  "difficulty_tier": "hard_band9",
+  "slug": "listening-hard-practice-24",
+  "title": "Hard Practice 24 — Custom Eyewear Dispensing, River Weir Fish Pass & Paleogenomic Diets",
+  "duration_minutes": 30,
+  "sections_json": [
+    {
+      "part": 1,
+      "title": "Part 1: Ordering High-Index Prism Lenses at a Specialist Optician (Q1–10)",
+      "context": "You will hear a phone conversation between a specialist dispensing optician and a returning patient ordering custom high-index prism lenses with anti-reflective coating.",
+      "script_turns": [
+        {
+          "speaker": "Optician",
+          "text": "Good afternoon, Aldgate Specialist Dispensing Opticians, Hannah speaking. How can I help you today?"
+        },
+        {
+          "speaker": "Patient",
+          "text": "Hello Hannah, I had a binocular-vision assessment at your clinic last Thursday and I'm calling to confirm my custom lens order. My surname is Kellett."
+        },
+        {
+          "speaker": "Optician",
+          "text": "Let me pull up your file—is that Kellogg, K-E-L-L-O-G-G?"
+        },
+        {
+          "speaker": "Patient",
+          "text": "No, sorry, people always mishear it over the phone. It's Kellett—spelled K-E-L-L-E-T-T, double L, double T. My first name is Alistair."
+        },
+        {
+          "speaker": "Optician",
+          "text": "Got you, Mr. Alistair Kellett. Could you read me the prescription reference code from the top right of your dispensing slip so I link the latest orthoptic measurements rather than your 2023 file?"
+        },
+        {
+          "speaker": "Patient",
+          "text": "Sure, it says PR-428—wait, actually, let me put my reading glasses on properly. I've transposed the last two digits; it's PR-482."
+        },
+        {
+          "speaker": "Optician",
+          "text": "PR-482, yes, that's opened last Thursday's prism chart. Because your horizontal correction has increased slightly, we discussed upgrading from your previous 1.67 lens material. Standard 1.60 resin would look noticeably thick at the nasal edge, so did you want to go ahead with the ultra-thin 1.74 high-index option?"
+        },
+        {
+          "speaker": "Patient",
+          "text": "Yes, definitely go with 1.74. I wear these fourteen hours a day at a drafting table, so keeping the weight down matters a lot."
+        },
+        {
+          "speaker": "Optician",
+          "text": "Sensible choice. Let me double-check the prism values the optometrist signed off on. Your left eye remains at 2.0 base-out, and your right eye—which was 2.5 on your old pair—has now been stepped up to 3.5 prism dioptres. Does that match your copy?"
+        },
+        {
+          "speaker": "Patient",
+          "text": "That's right, 3.5 for the right eye. Now, about the frame: I originally had my heart set on that rimless brushed-titanium mount I tried on in the showroom."
+        },
+        {
+          "speaker": "Optician",
+          "text": "I remember you liking that one, Mr. Kellett, and titanium itself is wonderfully light. However, with a 3.5-dioptre prism, one side of the lens is unavoidably wedge-shaped. On a rimless drill-mount, that thicker base edge sits completely exposed in profile and catches internal reflections. A full-rimmed Italian acetate frame hides the wedge cleanly and grips the lens securely."
+        },
+        {
+          "speaker": "Patient",
+          "text": "Ah, I hadn't thought about the exposed edge. Let's switch to the tortoiseshell acetate frame instead, then. And what about the anti-reflective treatment? I don't want that distracting blue-light tint that makes white paper look yellow."
+        },
+        {
+          "speaker": "Optician",
+          "text": "We'll skip the blue-filter altogether and apply our broadband neutral anti-reflective stack. On top of the standard water-repellent seal, I recommend adding the oleophobic topcoat—it actively repels skin oils and fingerprints, which is a lifesaver on high-index lenses that otherwise show every smudge."
+        },
+        {
+          "speaker": "Patient",
+          "text": "Yes, please add the oleophobic layer. What does that bring the total to?"
+        },
+        {
+          "speaker": "Optician",
+          "text": "Originally with the rimless titanium frame, the quote was £495. Moving to the acetate frame lowers it to £460, and because you're a returning patient we've applied your £45 loyalty credit, bringing the final balance to £415."
+        },
+        {
+          "speaker": "Patient",
+          "text": "£415 is very reasonable. Is there anything unusual I should expect when I first put the new prism strength on?"
+        },
+        {
+          "speaker": "Optician",
+          "text": "With a one-dioptre jump on the right side, don't be alarmed if pavements seem to slope slightly or straight doorframes bow a touch for the first forty-eight hours. Your visual cortex recalibrates quickly, though I'd avoid driving unfamiliar motorway routes on day one until that mild spatial distortion settles."
+        },
+        {
+          "speaker": "Patient",
+          "text": "Good to know. Once the lenses are glazed, could you courier the spare case and cleaning kit to my home address? Let me give you the postcode: BS6 7LP—no, wait, that's my old flat in Redland. My office is BS1 4TR, and our new house is BS8 3QP—sorry, 3QP is the pharmacy on the corner; we're BS8 3QT."
+        },
+        {
+          "speaker": "Optician",
+          "text": "BS8 3QT, logged. Finally, let's book your in-person collection and pantoscopic-tilt adjustment for next Friday, 19 June. I have 2:15 p.m. or 3:15 p.m. open—actually, wait, our specialist glazing courier doesn't drop off prism orders until 3:30 p.m. on Fridays. Could you manage 3:45 p.m.?"
+        },
+        {
+          "speaker": "Patient",
+          "text": "3:45 p.m. on Friday 19 June suits me perfectly. Thanks very much, Hannah."
+        }
+      ],
+      "questions": [
+        {
+          "number": 1,
+          "type": "FILL_BLANK",
+          "prompt": "Surname of the returning patient placing the custom lens order: Mr. Alistair ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "Kellett"
+          ],
+          "explanation": "Hannah mishears the name as Kellogg, and the patient corrects her to Kellett (K-E-L-L-E-T-T)."
+        },
+        {
+          "number": 2,
+          "type": "FILL_BLANK",
+          "prompt": "Updated orthoptic prescription reference code on the dispensing slip: ______ (WRITE LETTERS AND NUMBERS)",
+          "options": [],
+          "accepted_answers": [
+            "PR-482",
+            "PR482"
+          ],
+          "explanation": "The patient initially reads PR-428, then corrects his transposed digits to PR-482."
+        },
+        {
+          "number": 3,
+          "type": "FILL_BLANK",
+          "prompt": "Refractive index chosen for the ultra-thin lens material: ______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "1.74"
+          ],
+          "explanation": "1.60 is standard and 1.67 was his previous pair; he confirms upgrading to 1.74."
+        },
+        {
+          "number": 4,
+          "type": "FILL_BLANK",
+          "prompt": "New horizontal prism power prescribed for the patient's right eye: ______ dioptres (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "3.5"
+          ],
+          "explanation": "2.0 is his left eye and 2.5 was his old right-eye strength; the new right-eye prescription is 3.5 prism dioptres."
+        },
+        {
+          "number": 5,
+          "type": "MCQ",
+          "prompt": "Why does Hannah advise Alistair against ordering the rimless brushed-titanium frame?",
+          "options": [
+            "A. Rimless mounts leave the thicker wedge edge of a prism lens exposed and prone to reflections",
+            "B. Brushed titanium reacts chemically with broadband anti-reflective coatings",
+            "C. Ultra-thin 1.74 resin is too heavy to rest comfortably on titanium nose pads"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Rimless mounts leave the thicker wedge edge of a prism lens exposed and prone to reflections"
+          ],
+          "explanation": "Hannah praises titanium's lightness but warns that a rimless drill-mount leaves the wedge-shaped prism base edge exposed and catching internal reflections."
+        },
+        {
+          "number": 6,
+          "type": "FILL_BLANK",
+          "prompt": "Additional coating layer selected to repel skin oils and fingerprints: ______ topcoat (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "oleophobic"
+          ],
+          "explanation": "They skip the blue-filter tint and add the oleophobic topcoat on top of the water-repellent seal."
+        },
+        {
+          "number": 7,
+          "type": "FILL_BLANK",
+          "prompt": "Final price payable after switching frames and applying the loyalty credit: £______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "415"
+          ],
+          "explanation": "£495 was the titanium quote and £460 was the acetate quote before the £45 loyalty credit reduced the final total to £415."
+        },
+        {
+          "number": 8,
+          "type": "MCQ",
+          "prompt": "What temporary effect does Hannah warn Alistair to expect when first wearing the stronger prism lenses?",
+          "options": [
+            "A. Yellowing of white drafting paper caused by the anti-reflective stack",
+            "B. Blurred distance focus when driving on motorways after sunset",
+            "C. Slight apparent sloping of floors and bowing of straight doorframes during adaptation"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Slight apparent sloping of floors and bowing of straight doorframes during adaptation"
+          ],
+          "explanation": "Yellowing was the rejected blue-filter tint; Hannah warns that pavements may seem to slope and doorframes bow for the first 48 hours."
+        },
+        {
+          "number": 9,
+          "type": "FILL_BLANK",
+          "prompt": "Confirmed home delivery postcode for the spare case and cleaning kit: ______ (WRITE LETTERS AND NUMBERS)",
+          "options": [],
+          "accepted_answers": [
+            "BS8 3QT",
+            "BS83QT"
+          ],
+          "explanation": "BS6 7LP is his old flat, BS1 4TR is his office, and BS8 3QP is the corner pharmacy; his home postcode is BS8 3QT."
+        },
+        {
+          "number": 10,
+          "type": "FILL_BLANK",
+          "prompt": "Confirmed collection and adjustment appointment time on Friday 19 June: ______ p.m. (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "3:45",
+            "3.45"
+          ],
+          "explanation": "2:15 and 3:15 precede the 3:30 p.m. glazing courier arrival, so they book 3:45 p.m."
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "title": "Part 2: Restored River Navigation Weir & Salmon Fish-Ladder Viewing Gallery (Q11–20)",
+      "context": "You will hear a river conservation warden welcoming visitors to the newly restored Thornford Navigation Weir and explaining the site map for its salmon fish-ladder viewing gallery.",
+      "script_turns": [
+        {
+          "speaker": "Warden",
+          "text": "Good morning, everyone, and welcome down to Thornford Navigation Weir. Before you explore the footbridges and the riverbanks, let me give you a quick bit of background on why this stretch of water looks so different from five years ago. The original dressed-stone weir spanning the channel here was constructed in 1842—visitors often confuse that with 1829, when Parliament passed the local River Navigation Act, or 1856, when the eastern wing-wall was rebuilt after a winter ice jam—to maintain deep water for grain barges heading upstream."
+        },
+        {
+          "speaker": "Warden",
+          "text": "For nearly two centuries, though, that steep masonry drop acted as an almost impassable wall for migratory fish. In the 1960s, engineers poured a smooth concrete apron across the foot of the weir, which only made matters worse: returning Atlantic salmon threw themselves repeatedly against the vertical sheet of white water until they exhausted their energy reserves and dropped back downstream unspawned. Two years ago, our river trust finally broke up that concrete barrier and built a stepped pool-and-traverse fish ladder alongside a natural boulder ramp."
+        },
+        {
+          "speaker": "Warden",
+          "text": "Designing the hydraulics took careful calibration. Our initial hydraulic model aimed for a flow velocity of 1.8 metres per second through the resting baffles, yet field trials showed that exhausted autumn grilse struggled in anything that brisk. We actually lowered the baffle notches to hold maximum water velocity at 1.4 metres per second, giving salmon calm eddies where they can pause and recover between leaps."
+        },
+        {
+          "speaker": "Warden",
+          "text": "A couple of practical notes before we look at the site map. If you head down into the underwater gallery this afternoon, you might notice the viewing panes look distinctly amber. People often assume that's just peat-stained runoff from the moorlands or algae waiting for our weekly brush-down, when in fact our rangers slide polarised amber filter screens across the glass on bright afternoons so visitor silhouettes and camera reflections don't spook fish mid-climb. Also, please note a schedule change for October: because salmon runs peak around dusk, we've extended closing time for the lower viewing gallery from 5:00 p.m. to 6:30 p.m.—Wait, sorry, the main car-park barrier still locks at 7:00 p.m., so don't linger past 6:30 inside the chamber."
+        },
+        {
+          "speaker": "Warden",
+          "text": "Now, please unfold your waterproof site map showing six lettered zones, A through F, arranged around the Central Weir Footbridge. Let's start on the north bank, immediately upstream of the cast-iron sluice gates at Zone A. That stone apron now houses our Historic Hand-Cranked Capstan Display, salvaged from the old lock chamber so visitors can see how nineteenth-century boatmen winched barges against the current."
+        },
+        {
+          "speaker": "Warden",
+          "text": "Just downstream on the north bank, opposite the old limestone millrace, you'll see Zone B marked on your sheet. Originally we planned to put the telemetry hut there, but floodwaters scoured the bank last winter, so Zone B is currently fenced off as a restricted maintenance compound. Instead, walk across to the central gravel island, adjacent to the timber footbridge pier—that's Zone C. Built directly into the flank of the island sits our Submerged Glass Viewing Gallery, where three thick acrylic windows look straight into the mid-ladder resting pool."
+        },
+        {
+          "speaker": "Warden",
+          "text": "Continue over the footbridge onto the south bank and follow the gravel path clockwise beyond the willow copse to reach Zone D. That cedar-clad cabin is the Acoustic Fish-Counter Telemetry Hut—relocated from Zone B—where live sonar silhouettes tally every salmon and sea trout passing through the notch. From there, turn back along the south bank directly west of the brick lock-keeper's cottage to Zone E, which is our Eel-Pass Bristle Channel Observation Deck; tiny glass eels wriggle up damp nylon brushes there rather than leaping the main weir. Finally, if you've brought binoculars, stroll out to Zone F on the eastern river bend, downstream of the stone gauging arch, where the Otter Holts and Reedbed Boardwalk let you watch for riverside wildlife without disturbing the main migration channel."
+        }
+      ],
+      "questions": [
+        {
+          "number": 11,
+          "type": "FILL_BLANK",
+          "prompt": "Year in which the original dressed-stone navigation weir was built: ______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "1842"
+          ],
+          "explanation": "1829 was the River Navigation Act and 1856 was a wing-wall repair; the original weir was constructed in 1842."
+        },
+        {
+          "number": 12,
+          "type": "MCQ",
+          "prompt": "Why did the conservation trust demolish the 1960s concrete apron at the foot of the weir?",
+          "options": [
+            "A. Heavy winter ice jams had fractured its eastern foundations",
+            "B. Migrating salmon wore themselves out failing to clear the steep vertical drop",
+            "C. Grain barges could no longer draft safely across the shallow concrete slab"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Migrating salmon wore themselves out failing to clear the steep vertical drop"
+          ],
+          "explanation": "Returning Atlantic salmon threw themselves repeatedly against the vertical white water until they exhausted their energy reserves and dropped back unspawned."
+        },
+        {
+          "number": 13,
+          "type": "FILL_BLANK",
+          "prompt": "Revised maximum water velocity maintained inside the fish-ladder resting baffles: ______ metres per second (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "1.4"
+          ],
+          "explanation": "The initial hydraulic model aimed for 1.8 m/s, which proved too brisk, so notches were lowered to hold maximum velocity at 1.4 m/s."
+        },
+        {
+          "number": 14,
+          "type": "MCQ",
+          "prompt": "What explains the amber tint visible on the underwater viewing gallery windows on sunny afternoons?",
+          "options": [
+            "A. Rangers deploy polarised filters so reflections do not startle migrating fish",
+            "B. Peat-rich moorland water stains the river channel after heavy rainfall",
+            "C. Microscopic algae coats the acrylic panes between weekly cleanings"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Rangers deploy polarised filters so reflections do not startle migrating fish"
+          ],
+          "explanation": "The warden notes visitors often assume peat runoff or algae, when in fact rangers slide polarised amber filter screens across the glass to stop silhouettes startling fish."
+        },
+        {
+          "number": 15,
+          "type": "FILL_BLANK",
+          "prompt": "Extended October closing time for the lower viewing gallery: ______ p.m. (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "6:30",
+            "6.30"
+          ],
+          "explanation": "Closing time was extended from 5:00 p.m. to 6:30 p.m. for dusk salmon runs (7:00 p.m. is the car-park barrier)."
+        },
+        {
+          "number": 16,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Where is the Acoustic Fish-Counter Telemetry Hut now located?",
+          "options": [
+            "A. Zone A (North bank, immediately upstream of the cast-iron sluice gates)",
+            "B. Zone B (North bank, opposite the old limestone millrace)",
+            "C. Zone C (Central gravel island, adjacent to the timber footbridge pier)",
+            "D. Zone D (South bank, clockwise beyond the willow copse)",
+            "E. Zone E (South bank, directly west of the brick lock-keeper's cottage)",
+            "F. Zone F (Eastern river bend, downstream of the stone gauging arch)"
+          ],
+          "accepted_answers": [
+            "D",
+            "D. Zone D (South bank, clockwise beyond the willow copse)"
+          ],
+          "explanation": "Originally planned for Zone B, the telemetry hut was relocated to Zone D on the south bank, clockwise beyond the willow copse."
+        },
+        {
+          "number": 17,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Which zone houses the Submerged Glass Viewing Gallery?",
+          "options": [
+            "A. Zone A (North bank, immediately upstream of the cast-iron sluice gates)",
+            "B. Zone B (North bank, opposite the old limestone millrace)",
+            "C. Zone C (Central gravel island, adjacent to the timber footbridge pier)",
+            "D. Zone D (South bank, clockwise beyond the willow copse)",
+            "E. Zone E (South bank, directly west of the brick lock-keeper's cottage)",
+            "F. Zone F (Eastern river bend, downstream of the stone gauging arch)"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Zone C (Central gravel island, adjacent to the timber footbridge pier)"
+          ],
+          "explanation": "The Submerged Glass Viewing Gallery is built into the central gravel island at Zone C, adjacent to the timber footbridge pier."
+        },
+        {
+          "number": 18,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Where are the Otter Holts and Reedbed Boardwalk situated?",
+          "options": [
+            "A. Zone A (North bank, immediately upstream of the cast-iron sluice gates)",
+            "B. Zone B (North bank, opposite the old limestone millrace)",
+            "C. Zone C (Central gravel island, adjacent to the timber footbridge pier)",
+            "D. Zone D (South bank, clockwise beyond the willow copse)",
+            "E. Zone E (South bank, directly west of the brick lock-keeper's cottage)",
+            "F. Zone F (Eastern river bend, downstream of the stone gauging arch)"
+          ],
+          "accepted_answers": [
+            "F",
+            "F. Zone F (Eastern river bend, downstream of the stone gauging arch)"
+          ],
+          "explanation": "The Otter Holts and Reedbed Boardwalk lie at Zone F on the eastern river bend, downstream of the stone gauging arch."
+        },
+        {
+          "number": 19,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Where can visitors inspect the Historic Hand-Cranked Capstan Display?",
+          "options": [
+            "A. Zone A (North bank, immediately upstream of the cast-iron sluice gates)",
+            "B. Zone B (North bank, opposite the old limestone millrace)",
+            "C. Zone C (Central gravel island, adjacent to the timber footbridge pier)",
+            "D. Zone D (South bank, clockwise beyond the willow copse)",
+            "E. Zone E (South bank, directly west of the brick lock-keeper's cottage)",
+            "F. Zone F (Eastern river bend, downstream of the stone gauging arch)"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Zone A (North bank, immediately upstream of the cast-iron sluice gates)"
+          ],
+          "explanation": "The capstan display sits on the north bank stone apron at Zone A, immediately upstream of the cast-iron sluice gates."
+        },
+        {
+          "number": 20,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Which zone contains the Eel-Pass Bristle Channel Observation Deck?",
+          "options": [
+            "A. Zone A (North bank, immediately upstream of the cast-iron sluice gates)",
+            "B. Zone B (North bank, opposite the old limestone millrace)",
+            "C. Zone C (Central gravel island, adjacent to the timber footbridge pier)",
+            "D. Zone D (South bank, clockwise beyond the willow copse)",
+            "E. Zone E (South bank, directly west of the brick lock-keeper's cottage)",
+            "F. Zone F (Eastern river bend, downstream of the stone gauging arch)"
+          ],
+          "accepted_answers": [
+            "E",
+            "E. Zone E (South bank, directly west of the brick lock-keeper's cottage)"
+          ],
+          "explanation": "Directly west of the brick lock-keeper's cottage on the south bank sits Zone E, the Eel-Pass Bristle Channel Observation Deck."
+        }
+      ]
+    },
+    {
+      "part": 3,
+      "title": "Part 3: Archaeology Seminar Contesting Dental-Calculus Starch Bias (Q21–30)",
+      "context": "You will hear an archaeology supervisor, Dr. Evelyn Marsh, and two postgraduate researchers, Callum and Priya, debating preservation and contamination biases in dental-calculus starch analysis.",
+      "script_turns": [
+        {
+          "speaker": "Dr. Marsh",
+          "text": "Right, let's unpack the draft methodology chapter you both circulated on prehistoric dietary reconstructions. Callum, you struck a pretty combative tone in section two—especially toward those recent papers arguing Mesolithic coastal foragers depended far more heavily on wild tubers than previously thought. Why the pushback?"
+        },
+        {
+          "speaker": "Callum",
+          "text": "I'm not denying they ate roots and rhizomes, Evelyn. My issue is treating dental-calculus microfossil counts as a faithful mirror of total calorie intake. Mineralised plaque acts like a selective sieve: dense, semi-crystalline starch granules lodge readily in salivary tartar and survive millennia, whereas lean venison, marine fish, and rendered fats leave zero microscopic starch trace. So the method structurally inflates plant staples while rendering animal proteins invisible."
+        },
+        {
+          "speaker": "Priya",
+          "text": "I'd go even further on the laboratory side. When I audited twelve landmark starch-grain papers from the 2000s, half of them never ran environmental blanks to rule out modern airborne contamination—from powdered latex gloves, bench dust, even staff eating sandwiches down the corridor. Honestly, that's the single biggest vulnerability in the early literature."
+        },
+        {
+          "speaker": "Dr. Marsh",
+          "text": "You're spot on there, Priya. Without strict clean-room blanks, finding a wheat-like granule on a Palaeolithic molar tells you more about the lab technician's lunch than about Ice Age foraging. Now, before we design our own extraction protocol, let's walk through the four published case studies in your literature table so we know which specific pitfalls to avoid. First, the Danube Gorge Mesolithic Assemblage—Callum?"
+        },
+        {
+          "speaker": "Callum",
+          "text": "Originally I thought their cereal-starch identifications were solid, until I checked the burial-sediment controls. Microscopic soil-dwelling fungal spores had percolated into cracked tartar post-mortem, and under standard bright-field lighting the authors mistook those fungal spores for domesticated cereal grains."
+        },
+        {
+          "speaker": "Priya",
+          "text": "Next is the Levant Natufian Mortar and Plaque Study. Their excavation hygiene was actually exemplary—no modern lab contamination at all. The catch was thermal damage: simmering wild barley gruels in hot water gelatinised the starch granules before they ever entered plaque, swelling them into featureless blobs that lost all diagnostic shape."
+        },
+        {
+          "speaker": "Dr. Marsh",
+          "text": "Which means negative starch counts can just reflect thorough cooking rather than an absence of plants. What did you make of the Orkney Neolithic Burial Re-analysis?"
+        },
+        {
+          "speaker": "Priya",
+          "text": "That one was a chemical-processing own goal. To speed up decalcification, the lab soaked the tartar samples in concentrated hydrochloric acid—which completely dissolved the delicate, thin-walled legume starches they were hoping to recover, leaving only hardy grass phytoliths behind."
+        },
+        {
+          "speaker": "Callum",
+          "text": "And finally, the Baltic Hunter-Gatherer Comparative Survey. They avoided harsh acids and ran proper blanks, yet tried to convert raw granule tallies directly into percentage-of-diet graphs. The trouble is that salivary chemistry and plaque accumulation rates vary wildly from one person to the next, so two individuals eating identical meals can trap tenfold different starch counts—meaning you simply can't extrapolate quantitative dietary ratios."
+        },
+        {
+          "speaker": "Dr. Marsh",
+          "text": "A very crisp four-way diagnosis. Given all those caveats, Callum, should we ditch starch microscopy altogether for our dissertation cohort and rely purely on bulk nitrogen-isotope ratios from bone collagen?"
+        },
+        {
+          "speaker": "Callum",
+          "text": "Hold on—I wouldn't throw the baby out with the bathwater. Bulk isotopes are brilliant for gauging overall trophic level, sure, yet they smear plant foods into one undifferentiated baseline. They can't tell you whether someone gathered wild hazelnuts, water chestnuts, or einkorn wheat—only microscopy gives you taxonomic resolution on specific wild seeds."
+        },
+        {
+          "speaker": "Dr. Marsh",
+          "text": "Fair point—complementarity beats replacement. So if we keep microscopy, let's fix the extraction chemistry first. Instead of hydrochloric acid, we'll decalcify our tartar chips slowly using EDTA, a gentle chelating agent that lifts the calcium matrix without corroding fragile starches."
+        },
+        {
+          "speaker": "Priya",
+          "text": "EDTA takes longer, but it's worth it. For contamination monitoring, I originally budgeted for two negative-control blank slides per extraction batch—wait, no, given that we share the corridor with the botany herbarium, let's double that to four blank control slides every run so any airborne starch drift is caught immediately."
+        },
+        {
+          "speaker": "Dr. Marsh",
+          "text": "Four blanks per batch is rigorous—actually, let's log them in the supplementary table too. And to counter the animal-protein blind spot Callum flagged, we'll split each calculus chip and send half for proteomics, so milk and meat peptides preserved inside the same plaque layer are verified directly alongside the plant microfossils."
+        }
+      ],
+      "questions": [
+        {
+          "number": 21,
+          "type": "MCQ",
+          "prompt": "Why does Callum challenge claims that Mesolithic coastal groups relied predominantly on wild tubers?",
+          "options": [
+            "A. Wild tubers decay too slowly in coastal soils to leave reliable pollen signatures",
+            "B. Prehistoric cooking vessels seldom survive in Mesolithic shoreline middens",
+            "C. Dental plaque selectively preserves dense starches while leaving animal proteins unrepresented"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Dental plaque selectively preserves dense starches while leaving animal proteins unrepresented"
+          ],
+          "explanation": "Callum argues tartar acts as a selective sieve trapping starch granules while lean meat, fish, and fats leave no microscopic starch trace."
+        },
+        {
+          "number": 22,
+          "type": "MCQ",
+          "prompt": "What do Priya and Dr. Marsh agree is the gravest weakness in early dental-calculus starch studies?",
+          "options": [
+            "A. Inadequate blank controls to rule out modern airborne laboratory contamination",
+            "B. Failure to use scanning electron microscopes alongside bright-field optics",
+            "C. Sampling plaque exclusively from posterior molars rather than front teeth"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Inadequate blank controls to rule out modern airborne laboratory contamination"
+          ],
+          "explanation": "Priya identifies the lack of environmental blanks for glove powder and dust as the biggest vulnerability, and Dr. Marsh explicitly agrees."
+        },
+        {
+          "number": 23,
+          "type": "MATCHING",
+          "prompt": "Match the Danube Gorge Mesolithic Assemblage to the methodological flaw identified in the seminar:",
+          "options": [
+            "A. Powdered latex gloves introduced modern starch onto microscope slides",
+            "B. Wet cooking gelatinised granules and erased their diagnostic shapes",
+            "C. Post-burial soil fungal spores were mistaken for domesticated cereal starches",
+            "D. Individual differences in plaque formation prevented quantitative diet percentages",
+            "E. Strong acid extraction destroyed fragile legume starches"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Post-burial soil fungal spores were mistaken for domesticated cereal starches"
+          ],
+          "explanation": "Callum notes soil-dwelling fungal spores percolated into cracked tartar and were misidentified as domesticated cereal grains."
+        },
+        {
+          "number": 24,
+          "type": "MATCHING",
+          "prompt": "Match the Levant Natufian Mortar and Plaque Study to the methodological flaw identified in the seminar:",
+          "options": [
+            "A. Powdered latex gloves introduced modern starch onto microscope slides",
+            "B. Wet cooking gelatinised granules and erased their diagnostic shapes",
+            "C. Post-burial soil fungal spores were mistaken for domesticated cereal starches",
+            "D. Individual differences in plaque formation prevented quantitative diet percentages",
+            "E. Strong acid extraction destroyed fragile legume starches"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Wet cooking gelatinised granules and erased their diagnostic shapes"
+          ],
+          "explanation": "Priya explains simmering wild barley gruels gelatinised the granules into featureless blobs lacking diagnostic morphology."
+        },
+        {
+          "number": 25,
+          "type": "MATCHING",
+          "prompt": "Match the Orkney Neolithic Burial Re-analysis to the methodological flaw identified in the seminar:",
+          "options": [
+            "A. Powdered latex gloves introduced modern starch onto microscope slides",
+            "B. Wet cooking gelatinised granules and erased their diagnostic shapes",
+            "C. Post-burial soil fungal spores were mistaken for domesticated cereal starches",
+            "D. Individual differences in plaque formation prevented quantitative diet percentages",
+            "E. Strong acid extraction destroyed fragile legume starches"
+          ],
+          "accepted_answers": [
+            "E",
+            "E. Strong acid extraction destroyed fragile legume starches"
+          ],
+          "explanation": "Soaking tartar in concentrated hydrochloric acid dissolved thin-walled legume starches, leaving only hardy phytoliths."
+        },
+        {
+          "number": 26,
+          "type": "MATCHING",
+          "prompt": "Match the Baltic Hunter-Gatherer Comparative Survey to the methodological flaw identified in the seminar:",
+          "options": [
+            "A. Powdered latex gloves introduced modern starch onto microscope slides",
+            "B. Wet cooking gelatinised granules and erased their diagnostic shapes",
+            "C. Post-burial soil fungal spores were mistaken for domesticated cereal starches",
+            "D. Individual differences in plaque formation prevented quantitative diet percentages",
+            "E. Strong acid extraction destroyed fragile legume starches"
+          ],
+          "accepted_answers": [
+            "D",
+            "D. Individual differences in plaque formation prevented quantitative diet percentages"
+          ],
+          "explanation": "Callum points out salivary chemistry and plaque accumulation rates vary too widely between individuals to convert granule counts into diet percentages."
+        },
+        {
+          "number": 27,
+          "type": "MCQ",
+          "prompt": "How does Callum respond when Dr. Marsh proposes abandoning starch microscopy in favour of bulk nitrogen isotopes?",
+          "options": [
+            "A. He supports dropping microscopy to reduce clean-room consumable expenses",
+            "B. He argues bulk isotopes blur plant diversity and cannot identify specific wild seeds",
+            "C. He contends bone-collagen isotopes are unreliable in coastal burial environments"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. He argues bulk isotopes blur plant diversity and cannot identify specific wild seeds"
+          ],
+          "explanation": "Callum warns against abandoning microscopy because bulk isotopes smear plant foods into one baseline and cannot distinguish specific seeds like hazelnuts or einkorn."
+        },
+        {
+          "number": 28,
+          "type": "FILL_BLANK",
+          "prompt": "Gentle chelating agent Dr. Marsh selects to decalcify tartar without damaging starches: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "EDTA"
+          ],
+          "explanation": "Instead of hydrochloric acid, Dr. Marsh specifies decalcifying tartar chips slowly using EDTA."
+        },
+        {
+          "number": 29,
+          "type": "FILL_BLANK",
+          "prompt": "Revised number of negative-control blank slides Priya will run with every extraction batch: ______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "4",
+            "four"
+          ],
+          "explanation": "Priya originally budgeted for two blanks, then doubles it to four blank control slides per run due to the nearby botany herbarium."
+        },
+        {
+          "number": 30,
+          "type": "FILL_BLANK",
+          "prompt": "Biomolecular analysis paired with microscopy on split plaque samples to detect dairy and meat peptides: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "proteomics"
+          ],
+          "explanation": "Dr. Marsh decides to split each calculus chip and send half for proteomics to verify milk and meat peptides directly."
+        }
+      ]
+    },
+    {
+      "part": 4,
+      "title": "Part 4: Ancient Shotgun Metagenomics & Neolithic Pastoralist Lactase Persistence (Q31–40)",
+      "context": "You will hear a palaeogenetics lecture examining how ancient shotgun metagenomics has overturned textbook explanations for the evolution of adult lactase persistence among prehistoric pastoralists.",
+      "script_turns": [
+        {
+          "speaker": "Prof. Alistair Vance",
+          "text": "Good morning, everyone. In evolutionary biology textbooks, the rise of adult lactase persistence—the genetic ability to keep digesting milk sugar well past weaning—has long been celebrated as the cleanest example of gene-culture coevolution in humans. The neat story went like this: Neolithic farmers domesticated cattle, started drinking milk, and natural selection immediately rewarded anyone carrying the persistence mutation. Over the past five years, however, ancient shotgun metagenomics has forced us to dismantle that tidy timeline and rebuild it from scratch."
+        },
+        {
+          "speaker": "Prof. Alistair Vance",
+          "text": "Firstly, let's clarify what distinguishes shotgun metagenomics from older targeted DNA assays. Rather than using pre-designed primers to amplify a single gene of interest, shotgun sequencing indiscriminately reads every surviving DNA fragment inside an archaeological specimen. When palaeogeneticists drill into the ultra-dense petrous bone of the inner ear—which shields host DNA from soil microbes far better than ribs or femurs—or sample mineralised dental calculus, they recover a composite library spanning the human genome, oral flora, and even bloodstream pathogens. Crucially, to prove these short fragments aren't modern laboratory contaminants, bioinformaticians inspect their ends for chemical deamination, a characteristic cytosine-to-thymine decay signature that accumulates predictably over centuries of burial."
+        },
+        {
+          "speaker": "Prof. Alistair Vance",
+          "text": "Moving on to the dietary puzzle itself: in most mammals, production of the intestinal enzyme lactase switches off after infancy, leaving adults unable to split the milk disaccharide lactose cleanly in the small intestine. In modern northern Europeans, a single regulatory variant upstream of the lactase gene keeps that enzyme active throughout life. For decades, archaeologists assumed this allele spread hand-in-hand with the earliest dairy herds."
+        },
+        {
+          "speaker": "Prof. Alistair Vance",
+          "text": "However, when researchers paired organic lipid residues trapped inside thousands of prehistoric pottery sherds with newly sequenced ancient genomes across Europe, a startling chronological gulf appeared. Chemical milk fats prove that early farmers were milking cows, sheep, and goats routinely by 7000 BCE. Yet shotgun human genomes from those exact same settlements show the lactase-persistence variant remained virtually undetectable for roughly four thousand years, only surging rapidly during the Bronze Age after 2000 BCE."
+        },
+        {
+          "speaker": "Prof. Alistair Vance",
+          "text": "Why did prehistoric Europeans herd dairy livestock for four millennia without evolving widespread adult tolerance? The answer lies partly in culinary technology. Even today, lactase non-persistent adults rarely suffer severe symptoms from modest dairy intake—especially once fresh milk is fermented into cheese or yoghurt, a process that strips out the vast majority of milk sugar while preserving fat, protein, and calcium. Under stable harvests, non-persistent farmers thrived perfectly well on fermented dairy."
+        },
+        {
+          "speaker": "Prof. Alistair Vance",
+          "text": "Consequently, explaining the abrupt Bronze Age selective sweep requires looking beyond everyday nutrition toward acute crisis. According to the famine-and-pathogen hypothesis, whenever crop failures triggered severe famine, starving communities exhausted their stored fermented reserves and fell back on raw, unfermented milk. At the same time, rising human and livestock densities amplified zoonotic gut infections. In an already malnourished, infected individual, the osmotic diarrhoea triggered by undigested milk sugar could push dehydration across a fatal threshold—turning a mild digestive nuisance into a lethal selective filter."
+        },
+        {
+          "speaker": "Prof. Alistair Vance",
+          "text": "Notably, shotgun metagenomics has delivered independent microbial backing for this pathogen-pressure model. By screening non-human reads from prehistoric pastoralist teeth, teams have recovered ancient genomes of both plague bacteria and Salmonella enterica, demonstrating that early herding settlements endured recurrent waves of enteric and zoonotic disease precisely during the era when lactase persistence accelerated."
+        },
+        {
+          "speaker": "Prof. Alistair Vance",
+          "text": "In contrast, if we widen our geographical lens beyond Europe, we find that human adaptation to dairying followed no single genetic script. Pastoralist populations in East Africa and the Arabian Peninsula harbour entirely different regulatory mutations in the same enhancer region, all independently keeping the lactase gene switched on—a textbook showcase of convergent evolution driven by parallel subsistence crises."
+        },
+        {
+          "speaker": "Prof. Alistair Vance",
+          "text": "In conclusion, ancient shotgun metagenomics has transformed our view of prehistoric diets precisely because it refuses to isolate human DNA from its ecological context. By capturing host ancestry, dietary adaptations, and co-evolving pathogens simultaneously from a single skeletal specimen, it reminds us that human evolution was shaped not merely by what our ancestors ate in times of plenty, but by what kept them alive when harvests failed and epidemics struck."
+        }
+      ],
+      "questions": [
+        {
+          "number": 31,
+          "type": "FILL_BLANK",
+          "prompt": "Dense inner-ear skeletal structure favoured by palaeogeneticists for shielding ancient human DNA from soil microbes: ______ bone (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "petrous"
+          ],
+          "explanation": "Prof. Vance explains researchers drill into the ultra-dense petrous bone of the inner ear rather than ribs or femurs."
+        },
+        {
+          "number": 32,
+          "type": "FILL_BLANK",
+          "prompt": "Predictable terminal DNA decay pattern checked by bioinformaticians to verify fragments are genuinely ancient: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "deamination"
+          ],
+          "explanation": "Bioinformaticians inspect fragment ends for chemical deamination (cytosine-to-thymine decay) to distinguish ancient DNA from modern contaminants."
+        },
+        {
+          "number": 33,
+          "type": "FILL_BLANK",
+          "prompt": "Milk disaccharide that adult mammals without lactase cannot break down efficiently in the small intestine: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "lactose"
+          ],
+          "explanation": "When lactase switches off after infancy, adults cannot split the milk disaccharide lactose cleanly."
+        },
+        {
+          "number": 34,
+          "type": "MCQ",
+          "prompt": "What unexpected discrepancy emerged when pottery milk-fat residues were compared against ancient European genomes?",
+          "options": [
+            "A. Early farmers carried the lactase-persistence variant centuries before domesticating ruminants",
+            "B. Prehistoric Europeans practised dairying for millennia before the persistence mutation became common",
+            "C. Neolithic ceramic vessels held fermented cereals rather than animal dairy lipids"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Prehistoric Europeans practised dairying for millennia before the persistence mutation became common"
+          ],
+          "explanation": "Pottery lipids show routine milking by 7000 BCE, yet shotgun genomes reveal the persistence variant stayed virtually undetectable for roughly four thousand years."
+        },
+        {
+          "number": 35,
+          "type": "FILL_BLANK",
+          "prompt": "Approximate interval between early European dairying evidence and the rapid Bronze Age rise of lactase persistence: ______ years (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "4000",
+            "four thousand"
+          ],
+          "explanation": "The persistence variant remained virtually undetectable for roughly four thousand years before surging after 2000 BCE."
+        },
+        {
+          "number": 36,
+          "type": "FILL_BLANK",
+          "prompt": "Fermented dairy food named alongside yoghurt that stripped out milk sugar during stable Neolithic harvests: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "cheese"
+          ],
+          "explanation": "Fermenting fresh milk into cheese or yoghurt strips out most milk sugar while preserving fat, protein, and calcium."
+        },
+        {
+          "number": 37,
+          "type": "MCQ",
+          "prompt": "Under the famine-and-pathogen hypothesis, why did natural selection favour lactase persistence so sharply in the Bronze Age?",
+          "options": [
+            "A. Raw milk consumed during crop failures and gut infections triggered fatal dehydration in non-persistent adults",
+            "B. Northern latitude winters made fresh milk the sole dietary source of vitamin D",
+            "C. Bronze Age cattle breeds produced milk too rich in fat to ferment into yoghurt"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Raw milk consumed during crop failures and gut infections triggered fatal dehydration in non-persistent adults"
+          ],
+          "explanation": "During famines and zoonotic gut infections, osmotic diarrhoea from raw milk pushed dehydration past a fatal threshold in non-persistent individuals."
+        },
+        {
+          "number": 38,
+          "type": "FILL_BLANK",
+          "prompt": "Enteric bacterial pathogen recovered alongside plague DNA from ancient pastoralist teeth: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "Salmonella"
+          ],
+          "explanation": "Shotgun screening of pastoralist teeth recovered ancient genomes of both plague bacteria and Salmonella enterica."
+        },
+        {
+          "number": 39,
+          "type": "FILL_BLANK",
+          "prompt": "Evolutionary phenomenon demonstrated by East African, Arabian, and European herders acquiring separate persistence mutations: ______ evolution (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "convergent"
+          ],
+          "explanation": "Independent regulatory mutations in different pastoralist regions represent a textbook showcase of convergent evolution."
+        },
+        {
+          "number": 40,
+          "type": "MCQ",
+          "prompt": "What overarching strength of ancient shotgun metagenomics does Prof. Vance emphasise in his conclusion?",
+          "options": [
+            "A. It eliminates the risk of modern laboratory contamination during bone drilling",
+            "B. It predicts future zoonotic outbreaks solely from modern livestock genomes",
+            "C. It retrieves host genetics, dietary adaptations, and ancient pathogens together from one specimen"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. It retrieves host genetics, dietary adaptations, and ancient pathogens together from one specimen"
+          ],
+          "explanation": "Prof. Vance concludes that shotgun metagenomics refuses to isolate human DNA from its ecological context, capturing host ancestry, dietary adaptations, and pathogens simultaneously from a single specimen."
+        }
+      ]
+    }
+  ]
+}

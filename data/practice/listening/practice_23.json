@@ -1,0 +1,795 @@
+{
+  "mock_number": 23,
+  "exam_standard": "2026 CD-IELTS",
+  "pool_type": "practice_bank",
+  "difficulty_tier": "hard_band9",
+  "slug": "listening-hard-practice-23",
+  "title": "Hard Practice 23 — Acoustic Piano Removals, Ironworks Blast Furnace & Synthetic Aperture Radar",
+  "duration_minutes": 30,
+  "sections_json": [
+    {
+      "part": 1,
+      "title": "Part 1: Booking Crane-Assisted Second-Floor Delivery for a Baby Grand Piano (Q1–10)",
+      "context": "You will hear a telephone conversation between a specialist musical-instrument haulage dispatcher and a concert pianist arranging a crane-assisted second-floor window delivery for a vintage baby grand piano.",
+      "script_turns": [
+        {
+          "speaker": "Dispatcher",
+          "text": "Good morning, Broadwood Specialist Piano Removals, Martin speaking. How can I assist you?"
+        },
+        {
+          "speaker": "Customer",
+          "text": "Hello Martin, I'm moving into a Georgian townhouse in Bath next month and need to book a crane-assisted lift into my second-floor drawing room for a 1928 Bechstein baby grand."
+        },
+        {
+          "speaker": "Dispatcher",
+          "text": "Lovely instrument—we hoist Bechsteins across Bath every week. Let's open your marine-and-transit insurance schedule first. I've got a provisional enquiry here under Mr. Harrington?"
+        },
+        {
+          "speaker": "Customer",
+          "text": "Oh, sorry, Harrington is my landlord who rang about parking access. And don't use my professional stage name Doyle either—actually, the fine-art policy is registered under my married surname, Ms. Blenkinsop. That's B-L-E-N-K-I-N-S-O-P."
+        },
+        {
+          "speaker": "Dispatcher",
+          "text": "Blenkinsop, got it. Next, I need the exact destination postcode so our rigging surveyor can verify overhead street-lamp clearance and kerbs."
+        },
+        {
+          "speaker": "Customer",
+          "text": "Let me check the tenancy agreement—BA1 2QR... wait, no, 2QR is my current flat near the station, and BA1 5LT is the letting agent's office on Milsom Street. Here we go: the townhouse is BA1 5LP."
+        },
+        {
+          "speaker": "Dispatcher",
+          "text": "BA1 5LP—that's right up near the Royal Crescent. Now, let's verify the piano's kerb weight with the legs and pedal lyre detached. Did you estimate around two hundred and forty kilograms?"
+        },
+        {
+          "speaker": "Customer",
+          "text": "That was my rough guess, though I suspect I was thinking of my old tall upright."
+        },
+        {
+          "speaker": "Dispatcher",
+          "text": "You were—two hundred and forty is a heavy studio upright, whereas a full salon grand hits three hundred and fifteen. Checking our Bechstein Model L specification chart, a 167-centimetre baby grand weighs two hundred and eighty-five kilograms—easily within our spider-crane's boom rating."
+        },
+        {
+          "speaker": "Customer",
+          "text": "Two hundred and eighty-five kilograms, understood. I also had a glazier measure the second-floor sash window yesterday. With the sash frame sitting in place it's only one hundred and forty centimetres tall, which sounded too tight—actually, once he lifts out the lower sash pane completely, we get a clear vertical opening of one hundred and fifty-eight centimetres."
+        },
+        {
+          "speaker": "Dispatcher",
+          "text": "One hundred and fifty-eight centimetres is ample—we only need one hundred and fifty to pass the piano safely on its edge. Just to be certain you don't want us to attempt the internal stone staircase instead?"
+        },
+        {
+          "speaker": "Customer",
+          "text": "I wondered if that might be cheaper, since the stair treads look reasonably wide and the heritage officer didn't object."
+        },
+        {
+          "speaker": "Dispatcher",
+          "text": "We've surveyed that exact terrace before: the cantilevered stone treads are fine on the straight runs, yet the tight quarter-turn landing simply can't swing the piano's body length without concentrating an unsafe point load on a single unsupported stone step. External window hoisting is genuinely the only safe option."
+        },
+        {
+          "speaker": "Customer",
+          "text": "Fair enough—definitely no risks with the stonework! What's the all-inclusive price? Your website mentioned nine hundred and twenty pounds."
+        },
+        {
+          "speaker": "Dispatcher",
+          "text": "Nine hundred and twenty pounds covers standard ground-floor haulage without crane hire. Adding the tracked spider-crane, four riggers, and full all-risks transit cover brings a weekday lift to one thousand four hundred and eighty pounds—not one thousand six hundred and fifty, which only applies if you book a Saturday slot."
+        },
+        {
+          "speaker": "Customer",
+          "text": "One thousand four hundred and eighty pounds on a weekday works for me. Is there anything I need to sort out with Bath Council beforehand?"
+        },
+        {
+          "speaker": "Dispatcher",
+          "text": "Yes, this is crucial: our crane is electric-hydraulic so you don't need a noise exemption, and the street lamps sit well clear of the boom. However, you must apply to the council at least five working days ahead for a temporary suspension of three residents' parking bays directly beneath your drawing-room window—otherwise we can't deploy our outrigger stabilisers."
+        },
+        {
+          "speaker": "Customer",
+          "text": "I'll submit the bay-suspension form online this afternoon. How do you actually protect the polished ebony case during the tilt?"
+        },
+        {
+          "speaker": "Dispatcher",
+          "text": "Blankets alone can slip under tension, and a rigid crate wouldn't fit through the sash aperture. Instead, we strap the piano's flat bass spine onto a custom padded timber skid before attaching the nylon hoisting slings."
+        },
+        {
+          "speaker": "Customer",
+          "text": "A padded skid sounds reassuring. Once it's standing in the drawing room, can my piano tuner come round three days later? I have a recital recording soon."
+        },
+        {
+          "speaker": "Dispatcher",
+          "text": "Three days is far too early—even an upright needs seven days after a move. Because your drawing room was newly plastered, give the spruce soundboard fourteen days to acclimatise to the room's humidity before tuning, or the pitch will drift straight back out."
+        },
+        {
+          "speaker": "Customer",
+          "text": "Fourteen days—I'll tell my tuner. Finally, what time should we start rigging on Wednesday 10 June? Half-past seven?"
+        },
+        {
+          "speaker": "Dispatcher",
+          "text": "Bath's residential loading curfew bars crane setup before eight o'clock, and ten o'clock clashes with school-run delivery vans clogging the crescent. Let's book our crew to start rigging at 8:30 a.m."
+        },
+        {
+          "speaker": "Customer",
+          "text": "Wednesday 10 June at 8:30 a.m. is locked in. Thanks very much, Martin."
+        }
+      ],
+      "questions": [
+        {
+          "number": 1,
+          "type": "FILL_BLANK",
+          "prompt": "Policyholder surname to be recorded on the transit insurance schedule: Ms. ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "Blenkinsop"
+          ],
+          "explanation": "Harrington is the landlord and Doyle is her stage name; the policy is held under her married surname, Blenkinsop (B-L-E-N-K-I-N-S-O-P)."
+        },
+        {
+          "number": 2,
+          "type": "FILL_BLANK",
+          "prompt": "Destination postcode for the Georgian townhouse crane survey: ______ (WRITE LETTERS AND NUMBERS)",
+          "options": [],
+          "accepted_answers": [
+            "BA1 5LP",
+            "BA15LP"
+          ],
+          "explanation": "BA1 2QR is her old flat and BA1 5LT is the letting agent's office; the townhouse destination is BA1 5LP."
+        },
+        {
+          "number": 3,
+          "type": "FILL_BLANK",
+          "prompt": "Official weight of the 1928 Bechstein baby grand with legs and lyre removed: ______ kilograms (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "285",
+            "two hundred and eighty-five"
+          ],
+          "explanation": "240 kg is a studio upright and 315 kg is a full salon grand; the 167 cm Bechstein baby grand weighs 285 kg."
+        },
+        {
+          "number": 4,
+          "type": "FILL_BLANK",
+          "prompt": "Clear vertical height of the second-floor window opening once the lower sash pane is removed: ______ centimetres (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "158",
+            "one hundred and fifty-eight"
+          ],
+          "explanation": "140 cm is with the sash still in place and 150 cm is the minimum needed; removing the lower pane gives 158 cm."
+        },
+        {
+          "number": 5,
+          "type": "MCQ",
+          "prompt": "Why does Martin reject carrying the baby grand up the townhouse's internal stone staircase?",
+          "options": [
+            "A. Conservation officers prohibit moving large instruments past historic plasterwork",
+            "B. The straight sections of the staircase are too narrow for four removers",
+            "C. The tight quarter-turn landing cannot take the piano's length and concentrated weight"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. The tight quarter-turn landing cannot take the piano's length and concentrated weight"
+          ],
+          "explanation": "The heritage officer did not object and the straight treads are wide enough; the problem is the tight quarter-turn landing and unsafe point load on an unsupported stone step."
+        },
+        {
+          "number": 6,
+          "type": "FILL_BLANK",
+          "prompt": "Confirmed weekday all-inclusive fee for haulage, spider-crane hire, and insurance: £______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "1480",
+            "1,480",
+            "one thousand four hundred and eighty"
+          ],
+          "explanation": "£920 is ground-floor haulage only and £1,650 is the Saturday rate; the weekday crane-assisted total is £1,480."
+        },
+        {
+          "number": 7,
+          "type": "MCQ",
+          "prompt": "What municipal permission must the customer obtain at least five working days before the lift?",
+          "options": [
+            "A. Temporary suspension of three residents' parking bays below the window",
+            "B. Advance approval to disconnect overhead street-lamp wiring during rigging",
+            "C. A residential noise-exemption permit for the hydraulic crane engine"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Temporary suspension of three residents' parking bays below the window"
+          ],
+          "explanation": "The electric-hydraulic crane needs no noise permit and clears the lamps; she must suspend three residents' parking bays for the outriggers."
+        },
+        {
+          "number": 8,
+          "type": "FILL_BLANK",
+          "prompt": "Protective timber support strapped along the piano's flat spine before hoisting: a padded ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "skid"
+          ],
+          "explanation": "Blankets slip and crates are too bulky; the crew straps the piano's bass spine onto a custom padded timber skid."
+        },
+        {
+          "number": 9,
+          "type": "FILL_BLANK",
+          "prompt": "Recommended acclimatisation interval before tuning the piano in the newly plastered room: ______ days (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "14",
+            "fourteen"
+          ],
+          "explanation": "3 days is far too soon and 7 days is for uprights; Martin recommends 14 days for the spruce soundboard to settle."
+        },
+        {
+          "number": 10,
+          "type": "FILL_BLANK",
+          "prompt": "Confirmed start time for crane rigging on Wednesday 10 June: ______ a.m. (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "8:30",
+            "8.30"
+          ],
+          "explanation": "7:30 a.m. breaches the 8:00 a.m. curfew and 10:00 a.m. clashes with delivery vans; they lock in 8:30 a.m."
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "title": "Part 2: Cinderford Valley 19th-Century Ironworks Blast-Furnace Heritage Park Orientation (Q11–20)",
+      "context": "You will hear an industrial heritage curator welcoming engineering history visitors to the preserved Cinderford Valley Ironworks and explaining the site's furnace compound map.",
+      "script_turns": [
+        {
+          "speaker": "Curator",
+          "text": "Good morning, everyone, and welcome to Cinderford Valley Ironworks Heritage Park. Standing beside this towering sandstone masonry pyramid, you're looking at one of Britain's best-preserved Victorian coke-fired blast furnaces. Let me quickly correct a date still misprinted on the valley footpath sign: although the canal wharf below us opened in 1836, Furnace Number One wasn't actually blown in until 1842—and it ran almost continuously until Furnace Number Two's lining collapsed in 1858."
+        },
+        {
+          "speaker": "Curator",
+          "text": "Ironmasters built furnaces tucked against steep hillsides for a simple gravitational reason: barrow-men could wheel raw ingredients straight across a level charging bridge into the furnace throat rather than hoisting them vertically. Every charge layered local ironstone ore with metallurgical coke—charcoal smelting having been abandoned in this valley a century earlier—together with crushed limestone, which acted as a chemical flux to bind silicate rock impurities into liquid glassy slag."
+        },
+        {
+          "speaker": "Curator",
+          "text": "What truly transformed Cinderford's profitability in the late 1840s was adopting James Beaumont Neilson's hot-blast stove technology. Rather than blowing freezing valley air straight into the hearth, engineers routed waste furnace gas through cast-iron pipe stoves to pre-heat the air blast past three hundred degrees Celsius. That single modification slashed the tonnage of coke burned per ton of pig iron by nearly half—making lower-grade local ores commercially viable for the first time."
+        },
+        {
+          "speaker": "Curator",
+          "text": "Two visitor updates before we tour the yard. First, the upper iron charging bridge is closed to unaccompanied visitors for the rest of this month—not because of nesting peregrines or loose roof sheeting, which were last spring's jobs, but because conservation masons are repointing frost-damaged lime mortar along the stone parapet. Second, check your printed brochure for the live Victorian nail-forging demonstration: it was originally scheduled for 1:45 p.m., sorry, we've pushed it back to 2:15 p.m. today so the anvil hammering doesn't clash with the heritage steam-locomotive shunting run."
+        },
+        {
+          "speaker": "Curator",
+          "text": "Now open your folded site plan displaying six lettered zones, A through F, arranged around the Central Casting Yard where molten pig iron once ran into sand moulds. Begin at the southern gateway beside the ticket kiosk. Immediately west of the stone weighbridge office stands Zone D—our Pattern-Maker's Timber Loft, displaying hand-carved mahogany gear wheels. Originally the pattern shop sat east of the weighbridge, until an 1861 spark fire forced the foundry manager to rebuild it on the sheltered western side."
+        },
+        {
+          "speaker": "Curator",
+          "text": "Walking clockwise along the western boundary, just past the tall cast-iron blowing-engine house, brings you to Zone F. That long brick terrace houses our restored Beehive Coking-Oven Battery, where local coal was baked for seventy-two hours without oxygen to drive off sulphur before entering the furnace."
+        },
+        {
+          "speaker": "Curator",
+          "text": "Climb clockwise up to the northern escarpment, directly behind the stone charging ramp, and you'll find Zone A—the Calcining Kiln and Ore-Crushing Yard, where raw ironstone nodules were roasted to burn off moisture and carbon dioxide before charging. Keep following the ridge east to the northeast terrace adjacent to the canal aqueduct: that's Zone B, which many visitors mistake for the crane wharf, though it's actually our closed archival ledger store with no public entry."
+        },
+        {
+          "speaker": "Curator",
+          "text": "Drop down to the eastern bank, directly opposite the brick cooling pond, to reach Zone C—the domed Cowper Hot-Blast Stove Ruins, where you can still inspect the chequerboard firebrick lining inside the open shell. Finally, stroll across to the southwest slope, just beyond the gleaming blue-green vitrified slag mound, to inspect Zone E: that's our surviving Hydraulic Canal-Basin Foundry Crane, still pivoted on its original granite plinth where finished cast-iron bridge girders were swung directly onto narrowboats."
+        }
+      ],
+      "questions": [
+        {
+          "number": 11,
+          "type": "FILL_BLANK",
+          "prompt": "Exact year in which Cinderford's Furnace Number One was first blown in: ______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "1842"
+          ],
+          "explanation": "1836 was when the canal wharf opened and 1858 was when Furnace Number Two collapsed; Furnace Number One was blown in 1842."
+        },
+        {
+          "number": 12,
+          "type": "FILL_BLANK",
+          "prompt": "Crushed flux material added with ironstone and coke to bind silicate impurities into liquid slag: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "limestone"
+          ],
+          "explanation": "Sandstone formed the masonry and charcoal was abandoned earlier; crushed limestone acted as the chemical flux."
+        },
+        {
+          "number": 13,
+          "type": "MCQ",
+          "prompt": "What was the main economic impact of installing Neilson's hot-blast stoves at Cinderford?",
+          "options": [
+            "A. It removed the need to roast raw ironstone nodules before charging",
+            "B. Pre-heating the air blast nearly halved the coke required per ton of pig iron",
+            "C. It enabled workers to cast finished steel bridge girders directly from the hearth"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Pre-heating the air blast nearly halved the coke required per ton of pig iron"
+          ],
+          "explanation": "Pre-heating the air blast past 300°C slashed coke consumption per ton of pig iron by nearly half, making lower-grade ores profitable."
+        },
+        {
+          "number": 14,
+          "type": "MCQ",
+          "prompt": "Why is the upper iron charging bridge closed to unaccompanied visitors this month?",
+          "options": [
+            "A. Nesting peregrine falcons are being protected inside the masonry flue",
+            "B. Recent gales loosened corrugated sheeting above the charging throat",
+            "C. Conservation masons are repointing frost-damaged mortar along the parapet"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Conservation masons are repointing frost-damaged mortar along the parapet"
+          ],
+          "explanation": "Peregrines and roof sheeting were last spring's jobs; this month masons are repointing frost-damaged lime mortar along the stone parapet."
+        },
+        {
+          "number": 15,
+          "type": "FILL_BLANK",
+          "prompt": "Revised afternoon start time for the live Victorian nail-forging demonstration: ______ p.m. (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "2:15",
+            "2.15"
+          ],
+          "explanation": "Originally listed at 1:45 p.m., the forging demonstration moved to 2:15 p.m. to avoid clashing with the steam-locomotive shunting run."
+        },
+        {
+          "number": 16,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Where is the Pattern-Maker's Timber Loft situated?",
+          "options": [
+            "A. Zone A (North escarpment, directly behind the stone charging ramp)",
+            "B. Zone B (Northeast terrace, adjacent to the canal aqueduct)",
+            "C. Zone C (East bank, opposite the brick cooling pond)",
+            "D. Zone D (South gateway, immediately west of the weighbridge office)",
+            "E. Zone E (Southwest slope, beyond the vitrified slag mound)",
+            "F. Zone F (West boundary, clockwise past the cast-iron blowing-engine house)"
+          ],
+          "accepted_answers": [
+            "D",
+            "D. Zone D (South gateway, immediately west of the weighbridge office)"
+          ],
+          "explanation": "Rebuilt west of the weighbridge after an 1861 fire, the Pattern-Maker's Timber Loft sits at Zone D."
+        },
+        {
+          "number": 17,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Which zone contains the restored Beehive Coking-Oven Battery?",
+          "options": [
+            "A. Zone A (North escarpment, directly behind the stone charging ramp)",
+            "B. Zone B (Northeast terrace, adjacent to the canal aqueduct)",
+            "C. Zone C (East bank, opposite the brick cooling pond)",
+            "D. Zone D (South gateway, immediately west of the weighbridge office)",
+            "E. Zone E (Southwest slope, beyond the vitrified slag mound)",
+            "F. Zone F (West boundary, clockwise past the cast-iron blowing-engine house)"
+          ],
+          "accepted_answers": [
+            "F",
+            "F. Zone F (West boundary, clockwise past the cast-iron blowing-engine house)"
+          ],
+          "explanation": "Walking clockwise along the western boundary past the blowing-engine house leads to Zone F, the Beehive Coking-Oven Battery."
+        },
+        {
+          "number": 18,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Where is the Calcining Kiln and Ore-Crushing Yard located?",
+          "options": [
+            "A. Zone A (North escarpment, directly behind the stone charging ramp)",
+            "B. Zone B (Northeast terrace, adjacent to the canal aqueduct)",
+            "C. Zone C (East bank, opposite the brick cooling pond)",
+            "D. Zone D (South gateway, immediately west of the weighbridge office)",
+            "E. Zone E (Southwest slope, beyond the vitrified slag mound)",
+            "F. Zone F (West boundary, clockwise past the cast-iron blowing-engine house)"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Zone A (North escarpment, directly behind the stone charging ramp)"
+          ],
+          "explanation": "On the northern escarpment directly behind the stone charging ramp sits Zone A, the Calcining Kiln and Ore-Crushing Yard."
+        },
+        {
+          "number": 19,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Where can visitors inspect the Cowper Hot-Blast Stove Ruins?",
+          "options": [
+            "A. Zone A (North escarpment, directly behind the stone charging ramp)",
+            "B. Zone B (Northeast terrace, adjacent to the canal aqueduct)",
+            "C. Zone C (East bank, opposite the brick cooling pond)",
+            "D. Zone D (South gateway, immediately west of the weighbridge office)",
+            "E. Zone E (Southwest slope, beyond the vitrified slag mound)",
+            "F. Zone F (West boundary, clockwise past the cast-iron blowing-engine house)"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Zone C (East bank, opposite the brick cooling pond)"
+          ],
+          "explanation": "Down on the eastern bank directly opposite the brick cooling pond stand the domed Cowper Hot-Blast Stove Ruins at Zone C."
+        },
+        {
+          "number": 20,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Where is the surviving Hydraulic Canal-Basin Foundry Crane positioned?",
+          "options": [
+            "A. Zone A (North escarpment, directly behind the stone charging ramp)",
+            "B. Zone B (Northeast terrace, adjacent to the canal aqueduct)",
+            "C. Zone C (East bank, opposite the brick cooling pond)",
+            "D. Zone D (South gateway, immediately west of the weighbridge office)",
+            "E. Zone E (Southwest slope, beyond the vitrified slag mound)",
+            "F. Zone F (West boundary, clockwise past the cast-iron blowing-engine house)"
+          ],
+          "accepted_answers": [
+            "E",
+            "E. Zone E (Southwest slope, beyond the vitrified slag mound)"
+          ],
+          "explanation": "Zone B is the closed archival ledger store; the surviving Hydraulic Foundry Crane sits at Zone E on the southwest slope beyond the slag mound."
+        }
+      ]
+    },
+    {
+      "part": 3,
+      "title": "Part 3: Remote-Sensing Tutorial on Radar Speckle Filtering over Tropical Wetlands (Q21–30)",
+      "context": "You will hear two geospatial science postgraduate students, Hannah and Dev, discussing synthetic aperture radar (SAR) speckle-filtering algorithms for mapping flooded tropical wetlands with their supervisor, Dr. Mateo Silva.",
+      "script_turns": [
+        {
+          "speaker": "Dr. Silva",
+          "text": "Let's look at your preliminary flood-extent maps from the central Congo Basin. Since optical satellites are practically blind beneath persistent equatorial cloud, synthetic aperture radar is indispensable—yet raw SAR imagery looks like salt-and-pepper static because of multiplicative speckle. Dev, you tested a nine-by-nine spatial boxcar mean filter first. How did that hold up?"
+        },
+        {
+          "speaker": "Dev",
+          "text": "Terribly, to be honest. Visually it smoothed out the open lagoons nicely, and GPU runtime was trivial, yet it completely smeared narrow twenty-metre drainage channels and blurred the sharp boundary between open water and flooded swamp canopy. Our wetland area estimates drifted by nearly eighteen percent."
+        },
+        {
+          "speaker": "Hannah",
+          "text": "We also ran into a wavelength bottleneck with our Sentinel-1 C-band tiles. Because C-band microwaves are only five-and-a-half centimetres long, they mostly scatter off the upper leaves of dense tropical swamp forest instead of reaching the water surface underneath. Switching to longer twenty-four-centimetre L-band radar from ALOS-2 penetrated the closed foliage far better and lit up standing floodwater beneath the trees."
+        },
+        {
+          "speaker": "Dr. Silva",
+          "text": "Spot on, Hannah—L-band's deeper canopy penetration is why double-bounce returns off standing water and vertical tree trunks stand out so clearly over flooded forest, whereas C-band struggles once leaf area index gets high. Now, Hannah, last week you proposed ranking our candidate speckle filters purely by Equivalent Number of Looks—ENL—over calm lagoons. Did you stick with that?"
+        },
+        {
+          "speaker": "Hannah",
+          "text": "Actually, no—I completely reversed course after running the benchmarks. ENL is easy to calculate over flat water, sure, yet it's dangerously one-sided: the dumbest heavy-blurring filter scores the highest ENL while quietly erasing every narrow creek and hydrological edge in the scene!"
+        },
+        {
+          "speaker": "Dr. Silva",
+          "text": "Glad you caught that trap early. Let's walk through the four specialised speckle filters you shortlisted so we document each algorithm's operational weakness cleanly. Start with the Refined Lee Adaptive Filter—Dev?"
+        },
+        {
+          "speaker": "Dev",
+          "text": "Refined Lee uses oriented directional windows to avoid averaging across boundaries, so it keeps narrow channels crisp. Its persistent flaw is that right along high-contrast riverbank edges, the narrow window contains too few pixels, leaving visible strips of residual granular noise hugging the shoreline."
+        },
+        {
+          "speaker": "Hannah",
+          "text": "Next, we tested the Multi-Temporal Quegan Filter. By averaging across stacked satellite passes rather than adjacent pixels, it preserves spatial resolution remarkably well over static urban areas. However, over tropical wetlands, requiring long multi-temporal stacks smears out rapidly shifting seasonal flood pulses—you end up averaging flooded and dry dates together."
+        },
+        {
+          "speaker": "Dr. Silva",
+          "text": "Exactly why temporal filtering needs change-detection masking first. What happened with the Non-Local Means SAR-BM3D filter?"
+        },
+        {
+          "speaker": "Dev",
+          "text": "Originally I expected SAR-BM3D to win outright because patch-matching works miracles on optical photos. Yet when we tuned it over heterogeneous, non-stationary swamp-forest textures, it hallucinated artificial blocky artefacts—little tiled patterns that our classifier mistook for rectangular agricultural plots."
+        },
+        {
+          "speaker": "Hannah",
+          "text": "And finally, the Classic Frost Exponential Filter. It runs fast and handles moderate forest texture without tiling, wait—sorry, I misspoke earlier when I called it edge-blind; it actually preserves broad shorelines fairly well, yet its exponential weighting over-smooths isolated bright point targets, wiping out tiny wooden stilt settlements built along the levee."
+        },
+        {
+          "speaker": "Dr. Silva",
+          "text": "Four very sharp trade-offs. Let's lock in your fieldwork validation design. Hannah, what ground-truth instruments are you deploying along the floodplain transect to verify satellite inundation depth?"
+        },
+        {
+          "speaker": "Hannah",
+          "text": "We're installing eight solar-powered ultrasonic gauges clipped to timber posts—far more reliable than float switches, which get jammed by drifting water hyacinths."
+        },
+        {
+          "speaker": "Dr. Silva",
+          "text": "Ultrasonic gauges are a smart call. For your dry-season reference baseline, you originally planned six Sentinel-1 scenes, and Dev suggested twenty-four to maximise noise reduction. Twenty-four pushes you straight into the wet-season flood wave, whereas six is slightly thin—retain at least twelve dry-season acquisitions instead."
+        },
+        {
+          "speaker": "Dev",
+          "text": "Twelve dry-season scenes—we'll filter the archive tonight. Anything else we must include in our filter evaluation appendix?"
+        },
+        {
+          "speaker": "Dr. Silva",
+          "text": "Yes—never publish filtered SAR maps without inspecting the ratio image, formed by dividing the original intensity by the filtered output. If your ratio image looks like pure random white noise, the filter succeeded; if faint outlines of rivers or villages show through, you've stripped real ground structure into the noise layer."
+        }
+      ],
+      "questions": [
+        {
+          "number": 21,
+          "type": "MCQ",
+          "prompt": "Why does Dev conclude that a nine-by-nine spatial boxcar mean filter is unsuitable for wetland radar mapping?",
+          "options": [
+            "A. It smears narrow drainage channels and blurs the edge between water and flooded canopy",
+            "B. It amplifies phase-interference static whenever wind ripples cross open lagoons",
+            "C. It demands prohibitive GPU processing time on Sentinel-1 archives"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. It smears narrow drainage channels and blurs the edge between water and flooded canopy"
+          ],
+          "explanation": "GPU runtime was trivial, yet the boxcar filter smeared 20-metre drainage channels and blurred water-canopy edges, skewing wetland area by 18%."
+        },
+        {
+          "number": 22,
+          "type": "MCQ",
+          "prompt": "What do Hannah and Dr. Silva agree about using L-band rather than C-band radar over dense swamp forest?",
+          "options": [
+            "A. C-band microwaves penetrate closed equatorial canopies more effectively than L-band",
+            "B. Longer L-band wavelengths penetrate foliage better to reveal standing water underneath",
+            "C. Neither band can detect double-bounce scattering beneath vertical tree trunks"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Longer L-band wavelengths penetrate foliage better to reveal standing water underneath"
+          ],
+          "explanation": "Hannah notes 24 cm L-band penetrates closed foliage to light up standing water, and Dr. Silva agrees L-band's deeper canopy penetration highlights double-bounce returns."
+        },
+        {
+          "number": 23,
+          "type": "MCQ",
+          "prompt": "Why did Hannah abandon her original plan to rank speckle filters solely by Equivalent Number of Looks (ENL)?",
+          "options": [
+            "A. ENL cannot be calculated over homogeneous open-water lagoons",
+            "B. ENL unfairly favours unfiltered single-look complex radar images",
+            "C. High ENL scores reward aggressive blurring that erases narrow hydrological features"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. High ENL scores reward aggressive blurring that erases narrow hydrological features"
+          ],
+          "explanation": "ENL is easy to compute over calm water, yet it is one-sided because heavy blurring achieves the highest ENL while wiping out narrow creeks and edges."
+        },
+        {
+          "number": 24,
+          "type": "MATCHING",
+          "prompt": "Match the Refined Lee Adaptive Filter to its main operational limitation:",
+          "options": [
+            "A. Leaves strips of residual granular noise along high-contrast riverbank edges",
+            "B. Relies on long multi-date stacks that blur fast-changing seasonal flood pulses",
+            "C. Generates artificial blocky patterns over heterogeneous forest textures",
+            "D. Over-smooths isolated bright point targets such as small stilt settlements",
+            "E. Requires discarding cross-polarised radar channels before convergence"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Leaves strips of residual granular noise along high-contrast riverbank edges"
+          ],
+          "explanation": "Dev explains that Refined Lee's narrow directional windows contain too few pixels along high-contrast riverbanks, leaving residual granular noise."
+        },
+        {
+          "number": 25,
+          "type": "MATCHING",
+          "prompt": "Match the Multi-Temporal Quegan Filter to its main operational limitation:",
+          "options": [
+            "A. Leaves strips of residual granular noise along high-contrast riverbank edges",
+            "B. Relies on long multi-date stacks that blur fast-changing seasonal flood pulses",
+            "C. Generates artificial blocky patterns over heterogeneous forest textures",
+            "D. Over-smooths isolated bright point targets such as small stilt settlements",
+            "E. Requires discarding cross-polarised radar channels before convergence"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Relies on long multi-date stacks that blur fast-changing seasonal flood pulses"
+          ],
+          "explanation": "Hannah explains that requiring long multi-temporal stacks smears rapidly shifting seasonal flood pulses by averaging wet and dry dates."
+        },
+        {
+          "number": 26,
+          "type": "MATCHING",
+          "prompt": "Match the Non-Local Means SAR-BM3D Filter to its main operational limitation:",
+          "options": [
+            "A. Leaves strips of residual granular noise along high-contrast riverbank edges",
+            "B. Relies on long multi-date stacks that blur fast-changing seasonal flood pulses",
+            "C. Generates artificial blocky patterns over heterogeneous forest textures",
+            "D. Over-smooths isolated bright point targets such as small stilt settlements",
+            "E. Requires discarding cross-polarised radar channels before convergence"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Generates artificial blocky patterns over heterogeneous forest textures"
+          ],
+          "explanation": "Dev notes that over non-stationary swamp-forest textures, SAR-BM3D hallucinated artificial blocky/tiled artefacts mistaken for farm plots."
+        },
+        {
+          "number": 27,
+          "type": "MATCHING",
+          "prompt": "Match the Classic Frost Exponential Filter to its main operational limitation:",
+          "options": [
+            "A. Leaves strips of residual granular noise along high-contrast riverbank edges",
+            "B. Relies on long multi-date stacks that blur fast-changing seasonal flood pulses",
+            "C. Generates artificial blocky patterns over heterogeneous forest textures",
+            "D. Over-smooths isolated bright point targets such as small stilt settlements",
+            "E. Requires discarding cross-polarised radar channels before convergence"
+          ],
+          "accepted_answers": [
+            "D",
+            "D. Over-smooths isolated bright point targets such as small stilt settlements"
+          ],
+          "explanation": "Hannah corrects herself and notes Frost preserves broad shorelines well, yet over-smooths isolated bright point targets like wooden stilt villages."
+        },
+        {
+          "number": 28,
+          "type": "FILL_BLANK",
+          "prompt": "Solar-powered ground instruments Hannah will install along the transect to validate flood depth: ultrasonic ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "gauges"
+          ],
+          "explanation": "Float switches jam on water hyacinths; Hannah plans to deploy solar-powered ultrasonic gauges clipped to timber posts."
+        },
+        {
+          "number": 29,
+          "type": "FILL_BLANK",
+          "prompt": "Minimum number of dry-season Sentinel-1 acquisitions Dr. Silva instructs them to retain: ______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "12",
+            "twelve"
+          ],
+          "explanation": "6 scenes is too thin and 24 runs into the wet season; Dr. Silva specifies retaining at least 12 dry-season acquisitions."
+        },
+        {
+          "number": 30,
+          "type": "FILL_BLANK",
+          "prompt": "Diagnostic check Dr. Silva insists they inspect to verify real ground edges were not removed as noise: the ______ image (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "ratio"
+          ],
+          "explanation": "Inspecting the ratio image (original divided by filtered intensity) confirms whether pure random noise or real river/village outlines were stripped."
+        }
+      ]
+    },
+    {
+      "part": 4,
+      "title": "Part 4: Interferometric Synthetic Aperture Radar for Millimetre-Scale Urban Subsidence (Q31–40)",
+      "context": "You will hear a geodesy and Earth-observation lecture explaining how Interferometric Synthetic Aperture Radar (InSAR) measures millimetre-scale ground sinking across modern cities and guides civil-engineering maintenance.",
+      "script_turns": [
+        {
+          "speaker": "Prof. Ingrid Lindqvist",
+          "text": "Good afternoon. Across coastal deltas and inland sedimentary basins—from Jakarta and Mexico City to London's Thames clay—entire neighbourhoods are quietly sinking by several millimetres to tens of centimetres every year. Traditional spirit-levelling surveys carried out by field crews along roads can take months and only sample sparse benchmarks. Today we'll explore how satellite Interferometric Synthetic Aperture Radar—known as InSAR—maps urban ground deformation at millimetre precision from seven hundred kilometres in space."
+        },
+        {
+          "speaker": "Prof. Ingrid Lindqvist",
+          "text": "Firstly, how can an orbiting radar sensor operating at C-band wavelengths of five-point-six centimetres detect vertical ground shifts smaller than a coat of paint? The secret doesn't lie in spatial pixel resolution, which is typically several metres across; rather, it exploits radar phase. Each microwave pulse travels from the satellite down to a rooftop and back, arriving at a precise fractional point in its sinusoidal wave cycle. By subtracting the phase recorded on Tuesday from the phase recorded twelve days later over the exact same orbital track, geodesists generate an interferogram whose coloured fringes reveal sub-centimetre range changes."
+        },
+        {
+          "speaker": "Prof. Ingrid Lindqvist",
+          "text": "However, a single two-pass interferogram is notoriously fragile. Two major error sources can masquerade as ground subsidence or wipe out the signal completely. The first is the lower atmosphere: uneven pockets of tropospheric water vapour slow down radar microwaves unpredictably, painting swirling false deformation fringes across a city even when the ground hasn't budged a micron. The second obstacle is temporal decorrelation: over parks, riverbanks, and suburban gardens, leaf growth, rainfall, and wind sway alter microscopic surface geometry within days, meaning vegetation destroys phase coherence almost immediately."
+        },
+        {
+          "speaker": "Prof. Ingrid Lindqvist",
+          "text": "In contrast, hard angular urban structures—steel bridge piers, concrete roof parapets, railway gantries, and street-lamp poles—return remarkably consistent radar echoes year after year. Consequently, modern geodesists rely on Persistent Scatterer InSAR, or PS-InSAR. Instead of trusting every pixel in a single pair, PS-InSAR analyses stacks of at least twenty-five archived satellite scenes—ten scenes being too noisy to isolate atmospheric artefacts cleanly—tracking hundreds of thousands of stable point reflectors known as persistent scatterers to extract average subsidence velocities accurate to roughly one millimetre per year."
+        },
+        {
+          "speaker": "Prof. Ingrid Lindqvist",
+          "text": "Furthermore, once engineers obtain a city-wide velocity map, interpreting the physical mechanism beneath the pavement is critical. Many alluvial aquifers display harmless elastic seasonal motion: groundwater abstraction lowers the surface a few millimetres in August, and winter rainfall allows porous sands to rebound upward again. Notably, however, when heavy industrial or municipal pumping depressurises fine-grained clay aquitards, microscopic platelet structures collapse permanently. Once clay compaction sets in, that lost aquifer storage capacity can never be recovered even if pumping ceases completely."
+        },
+        {
+          "speaker": "Prof. Ingrid Lindqvist",
+          "text": "Moving on to orbital viewing geometry, a subtle pitfall catches many non-specialists off guard. Because radar satellites illuminate Earth sideways rather than straight down, a single pass measures displacement strictly along its oblique line of sight—a mixture of vertical sinking and east-west horizontal sliding. To decompose true vertical subsidence from lateral slope creep, analysts combine ascending south-to-north orbits with descending north-to-south passes. Moreover, because InSAR phase differences are inherently relative to a chosen reference point inside the image, analysts must anchor their velocity maps to deeply founded bedrock monuments equipped with continuous GNSS receivers so absolute sinking isn't missed."
+        },
+        {
+          "speaker": "Prof. Ingrid Lindqvist",
+          "text": "Why does millimetre-level precision matter to municipal asset managers? Uniform sinking across a wide alluvial plain rarely cracks masonry because entire blocks descend together like a raft; what tears urban infrastructure apart is differential settlement—where one side of a street rests on stiff glacial gravel while the opposite side sits on compressible marine clay. Even a two-millimetre annual gradient across a single road junction gradually twists bridge bearings, jams railway switch-points, and stresses underground tunnel linings. In particular, rigid buried utilities—above all, pressurised water pipelines—suffer repeated shear fractures along those geological transition zones long before visible surface cracks appear in street asphalt."
+        },
+        {
+          "speaker": "Prof. Ingrid Lindqvist",
+          "text": "In conclusion, free European Sentinel-1 archives have turned satellite subsidence mapping from an academic curiosity into an operational civic watchdog. Yet radar interferometry is never a standalone replacement for physical bridge strain gauges or field inspections. Its highest value emerges when civil engineers integrate satellite velocity maps alongside traditional ground levelling and borehole piezometers—catching slow-moving ground hazards years before costly structural failures occur."
+        }
+      ],
+      "questions": [
+        {
+          "number": 31,
+          "type": "FILL_BLANK",
+          "prompt": "Wave property subtracted across repeat satellite passes to resolve sub-centimetre ground range changes: radar ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "phase"
+          ],
+          "explanation": "Prof. Lindqvist explains that millimetre sensitivity comes not from pixel resolution but from comparing fractional radar phase between passes."
+        },
+        {
+          "number": 32,
+          "type": "FILL_BLANK",
+          "prompt": "Unevenly distributed atmospheric component that slows microwaves and creates false deformation fringes: water ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "vapour",
+            "vapor"
+          ],
+          "explanation": "Uneven pockets of tropospheric water vapour delay radar waves and paint false deformation fringes across an interferogram."
+        },
+        {
+          "number": 33,
+          "type": "FILL_BLANK",
+          "prompt": "Urban surface type where leaf growth and wind sway rapidly destroy interferometric phase coherence: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "vegetation"
+          ],
+          "explanation": "Over parks and gardens, leaf growth, rain, and wind mean vegetation destroys phase coherence within days."
+        },
+        {
+          "number": 34,
+          "type": "FILL_BLANK",
+          "prompt": "Minimum number of archived satellite scenes required for PS-InSAR to isolate atmospheric noise and achieve millimetre precision: at least ______ scenes (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "25",
+            "twenty-five"
+          ],
+          "explanation": "A single pair is fragile and 10 scenes are too noisy; PS-InSAR analyses stacks of at least 25 archived satellite scenes."
+        },
+        {
+          "number": 35,
+          "type": "FILL_BLANK",
+          "prompt": "Term for stable urban point reflectors such as bridge piers and steel gantries tracked across multi-year stacks: persistent ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "scatterers"
+          ],
+          "explanation": "PS-InSAR tracks hundreds of thousands of stable urban point reflectors known as persistent scatterers."
+        },
+        {
+          "number": 36,
+          "type": "MCQ",
+          "prompt": "Why does Prof. Lindqvist stress distinguishing elastic seasonal motion from clay aquitard compaction?",
+          "options": [
+            "A. Elastic seasonal swelling causes far worse cracking in Victorian brick masonry",
+            "B. Permanent collapse of clay platelets causes irreversible loss of aquifer storage capacity",
+            "C. Satellite radar can only measure reversible seasonal rebound, not permanent sinking"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Permanent collapse of clay platelets causes irreversible loss of aquifer storage capacity"
+          ],
+          "explanation": "Porous sands rebound elastically in winter, whereas depressurised clay aquitards collapse permanently so lost storage capacity can never be recovered."
+        },
+        {
+          "number": 37,
+          "type": "FILL_BLANK",
+          "prompt": "Oblique measurement axis along which a single side-looking radar orbit detects combined vertical and horizontal motion: line of ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "sight"
+          ],
+          "explanation": "Side-looking radar measures strictly along its oblique line of sight, requiring ascending and descending passes to separate vertical and horizontal motion."
+        },
+        {
+          "number": 38,
+          "type": "FILL_BLANK",
+          "prompt": "Deeply anchored geodetic benchmarks paired with continuous GNSS receivers to tie relative satellite maps to an absolute datum: ______ monuments (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "bedrock"
+          ],
+          "explanation": "Relative InSAR maps must be anchored to deeply founded bedrock monuments equipped with continuous GNSS receivers."
+        },
+        {
+          "number": 39,
+          "type": "FILL_BLANK",
+          "prompt": "Buried municipal infrastructure highlighted as especially prone to shear fractures across clay-to-gravel boundaries: pressurised water ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "pipelines"
+          ],
+          "explanation": "Differential settlement along geological transitions repeatedly fractures rigid buried utilities, above all pressurised water pipelines."
+        },
+        {
+          "number": 40,
+          "type": "MCQ",
+          "prompt": "What is Prof. Lindqvist's concluding advice to civil engineers deploying satellite subsidence monitoring?",
+          "options": [
+            "A. Pair satellite velocity maps with ground levelling and borehole piezometers rather than relying on radar alone",
+            "B. Replace physical bridge strain gauges with Sentinel-1 passes to cut routine inspection costs",
+            "C. Limit InSAR monitoring strictly to coastal megacities situated on marine deltas"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Pair satellite velocity maps with ground levelling and borehole piezometers rather than relying on radar alone"
+          ],
+          "explanation": "Prof. Lindqvist concludes InSAR is not a standalone replacement for physical gauges; its highest value comes from integrating it with ground levelling and borehole piezometers."
+        }
+      ]
+    }
+  ]
+}

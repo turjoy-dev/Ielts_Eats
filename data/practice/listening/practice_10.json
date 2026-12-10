@@ -1,0 +1,786 @@
+{
+  "mock_number": 10,
+  "exam_standard": "2026 CD-IELTS",
+  "pool_type": "practice_bank",
+  "difficulty_tier": "hard_band9",
+  "slug": "listening-hard-practice-10",
+  "title": "Hard Practice 10 — Glacier Trek Permit, Wind-Tunnel Facility & Mycorrhizal Carbon Trade",
+  "duration_minutes": 30,
+  "sections_json": [
+    {
+      "part": 1,
+      "title": "Part 1: Alpine Glacier-Crossing Permit & Avalanche Beacon Hire (Q1–10)",
+      "context": "You will hear a phone call between a mountain-safety ranger and a mountaineer applying for a summer glacier-crossing permit and hiring an avalanche transceiver.",
+      "script_turns": [
+        {
+          "speaker": "Ranger",
+          "text": "Good morning, North Ridge Alpine Ranger Office, Callum speaking. How can I help you today?"
+        },
+        {
+          "speaker": "Climber",
+          "text": "Morning Callum. I'm ringing to apply for a summer glacier-crossing permit for next week and also to reserve an avalanche beacon from your hire locker. My climbing partner Mark Hendricks filled in our preliminary form online, actually, sorry—he's stepped down as rope leader because of a sprained wrist, so the permit needs to go under my name instead: Freya Kowalski. That's spelled K-O-W-A-L-S-K-Y—wait, no, forgive me, I'm half asleep—it's an I at the end, not a Y: K-O-W-A-L-S-K-I."
+        },
+        {
+          "speaker": "Ranger",
+          "text": "Got that—Freya Kowalski, with an I. Now, how many climbers will be roped together on the icefield? We cap single-permit parties at six for crevasse-rescue efficiency."
+        },
+        {
+          "speaker": "Climber",
+          "text": "Originally six of us signed up from our Edinburgh mountaineering club, though two had to pull out last month with knee injuries, leaving four. Then yesterday my younger brother—who's a qualified winter mountain leader—managed to get leave from work, so that brings us to five climbers in total."
+        },
+        {
+          "speaker": "Ranger",
+          "text": "Five is a sensible number for a glacier traverse. Let me check which sector code you're requesting. Were you hoping for GL-204 across the West Icefall?"
+        },
+        {
+          "speaker": "Climber",
+          "text": "We looked at GL-204 first, yes, but your bulletin said serac collapse closed the lower icefall until August. I wrote down GL-209 from the brochure—wait, no, GL-209 is the winter ski-touring pass, isn't it? We want the summer North Col high traverse, which is GL-214."
+        },
+        {
+          "speaker": "Ranger",
+          "text": "Spot on, GL-214 is open and well bridged at the moment. Now let's sort out your transceiver hire. Daily rental for a modern three-antenna digital beacon is £18, and if you wanted our full crevasse-rescue pulley kit that's £140 as a deposit. For the beacon alone, however, we just hold a refundable deposit of £95 on your card, returned in full when you hand the unit back undamaged."
+        },
+        {
+          "speaker": "Climber",
+          "text": "£95 is fine—we already own pulleys and ice screws, so we just need the extra digital beacon for my brother. Out of curiosity, he does still have an old single-antenna analogue transceiver at home; could we save the hire fee and bring that instead?"
+        },
+        {
+          "speaker": "Ranger",
+          "text": "I strongly advise against it, and our permit terms actually rule out single-antenna units on GL-214. Battery life in the cold is fine on both, and there's no VHF interference issue, but older analogue models really struggle to separate overlapping signals when more than one climber is buried at once. Three-antenna digital units mark and suppress the first signal automatically."
+        },
+        {
+          "speaker": "Climber",
+          "text": "Fair enough—definitely worth hiring the digital one then. What time do we need to leave the upper refuge? The leaflet I downloaded from early June mentioned a 5:30 a.m. cut-off."
+        },
+        {
+          "speaker": "Ranger",
+          "text": "That's changed since the warm spell hit last fortnight. Because fierce afternoon sun softens the snow bridges after eleven o'clock, our mandatory departure cut-off from the refuge is now 4:15 a.m. sharp—any party leaving later loses its permit validation."
+        },
+        {
+          "speaker": "Climber",
+          "text": "4:15 a.m. noted—an early brew then! And for a five-person rope team, is our 8-millimetre ski-mountaineering cord acceptable, or do we need to lug our heavy 11-millimetre crag rope?"
+        },
+        {
+          "speaker": "Ranger",
+          "text": "Eight millimetres is too thin for five people hauling a fallen climber over a sharp crevasse lip, while eleven is overkill on snow. Our station minimum for a five-person glacier team is a 9-millimetre dry-treated dynamic rope."
+        },
+        {
+          "speaker": "Climber",
+          "text": "Brilliant, we've got a brand-new 9-millimetre dry rope ready to go. Is there anything we have to do at the trailhead checkpoint before setting off?"
+        },
+        {
+          "speaker": "Ranger",
+          "text": "Yes—we don't test snow-bollard anchors or helicopter hand signals down in the valley, as those are covered in your self-declaration. Instead, every member of the rope team has to complete a timed transceiver fine-search and probe strike in our gravel practice pit before the duty warden stamps the permit."
+        },
+        {
+          "speaker": "Climber",
+          "text": "We've been drilling that all spring, so no worries there. One quick thing—I packed spare crampon anti-balling plates and I'll buy spare headlamp batteries from your shop, but I realised on the train that I left my storm whistle at home. Do you sell them?"
+        },
+        {
+          "speaker": "Ranger",
+          "text": "No need to buy one—we lend out pea-less storm whistles completely free of charge at the desk; just drop your whistle back with the beacon."
+        },
+        {
+          "speaker": "Climber",
+          "text": "Lovely. Lastly, what happens to our permit fee if gale-force winds force you to close the North Col on our scheduled morning?"
+        },
+        {
+          "speaker": "Ranger",
+          "text": "We don't issue partial cash refunds, nor do we shunt glacier parties onto the lower moraine trail. Instead, your permit transfers automatically without any penalty to any open weather window within the next fourteen days."
+        }
+      ],
+      "questions": [
+        {
+          "number": 1,
+          "type": "FILL_BLANK",
+          "prompt": "Surname of the mountaineer listed as lead permit holder for the glacier crossing: Freya ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "Kowalski"
+          ],
+          "explanation": "Mark Hendricks stepped down due to a sprained wrist, and Freya corrects her spelling from -Y to -I: Kowalski."
+        },
+        {
+          "number": 2,
+          "type": "FILL_BLANK",
+          "prompt": "Final number of climbers roped together in the permit party: ______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "5",
+            "five"
+          ],
+          "explanation": "Six originally signed up and two pulled out leaving four, then Freya's brother joined yesterday, bringing the party to five."
+        },
+        {
+          "number": 3,
+          "type": "FILL_BLANK",
+          "prompt": "Official route sector code for the summer North Col high traverse: ______ (WRITE LETTERS AND NUMBERS)",
+          "options": [],
+          "accepted_answers": [
+            "GL-214",
+            "GL214"
+          ],
+          "explanation": "GL-204 is closed by serac collapse and GL-209 is the winter ski-touring pass; the open summer route is GL-214."
+        },
+        {
+          "number": 4,
+          "type": "FILL_BLANK",
+          "prompt": "Refundable security deposit held for hiring the digital avalanche beacon alone: £______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "95",
+            "ninety-five"
+          ],
+          "explanation": "£18 is the daily rental fee and £140 is the deposit for the full crevasse-rescue kit; the beacon-only deposit is £95."
+        },
+        {
+          "number": 5,
+          "type": "MCQ",
+          "prompt": "Why does the ranger station prohibit older single-antenna analogue transceivers on GL-214?",
+          "options": [
+            "A. They cannot reliably separate overlapping signals in multiple-burial rescues",
+            "B. Their batteries lose charge too quickly at sub-zero alpine temperatures",
+            "C. Their broadcasts interfere with the refuge's emergency VHF radio network"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. They cannot reliably separate overlapping signals in multiple-burial rescues"
+          ],
+          "explanation": "Callum explicitly rules out battery drain and VHF interference, noting analogue units struggle to isolate overlapping signals when more than one climber is buried."
+        },
+        {
+          "number": 6,
+          "type": "FILL_BLANK",
+          "prompt": "Revised mandatory departure cut-off time from the upper refuge: ______ a.m. (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "4:15",
+            "4.15"
+          ],
+          "explanation": "The early-June cut-off of 5:30 a.m. was moved forward to 4:15 a.m. because warm afternoon sun softens snow bridges after 11:00."
+        },
+        {
+          "number": 7,
+          "type": "FILL_BLANK",
+          "prompt": "Minimum dynamic rope diameter permitted for a five-person glacier team: ______ millimetres (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "9",
+            "nine"
+          ],
+          "explanation": "8 mm cord is too thin and 11 mm is unnecessary overkill; the station minimum for five climbers is 9 millimetres."
+        },
+        {
+          "number": 8,
+          "type": "MCQ",
+          "prompt": "What practical check must every team member pass at the trailhead before the permit is stamped?",
+          "options": [
+            "A. Constructing a load-bearing snow-bollard anchor in the practice pit",
+            "B. Demonstrating standard valley helicopter-winch hand signals",
+            "C. Performing a timed beacon fine-search and successful probe strike"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Performing a timed beacon fine-search and successful probe strike"
+          ],
+          "explanation": "Snow-bollard anchors and helicopter signals are not tested at the trailhead; each climber must pass a timed fine-search and probe strike."
+        },
+        {
+          "number": 9,
+          "type": "FILL_BLANK",
+          "prompt": "Safety item Freya left at home that the ranger desk lends free of charge: a storm ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "whistle"
+          ],
+          "explanation": "She packed anti-balling plates and is buying headlamp batteries, whereas the station lends out pea-less storm whistles for free."
+        },
+        {
+          "number": 10,
+          "type": "MCQ",
+          "prompt": "What happens to the permit fee if high winds close the North Col on the team's booked morning?",
+          "options": [
+            "A. Fifty per cent of the fee is refunded when the hire beacon is returned",
+            "B. The permit transfers free of charge to any open window within two weeks",
+            "C. Rangers automatically reassign the team to the lower moraine route"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. The permit transfers free of charge to any open window within two weeks"
+          ],
+          "explanation": "Callum states there are no partial cash refunds or moraine reroutes; the permit transfers without penalty to any open date within fourteen days."
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "title": "Part 2: Farnham Historic Aerodynamic Wind-Tunnel Heritage Centre Tour (Q11–20)",
+      "context": "You will hear a heritage-centre curator welcoming aviation-engineering visitors to a restored mid-twentieth-century wind-tunnel research complex and explaining its floor plan.",
+      "script_turns": [
+        {
+          "speaker": "Curator",
+          "text": "Welcome everyone to the Farnham Historic Wind-Tunnel Heritage Centre. Before we walk beneath the great wooden return duct, let me clear up a date that even our older railway posters got wrong. Although the Air Ministry surveyed this marshy valley floor in 1931, and the separate high-speed transonic annex didn't open until 1938, the 24-foot main wind tunnel standing above us was actually commissioned in 1935—just in time to test the retractable undercarriages of Britain's first all-metal monoplanes."
+        },
+        {
+          "speaker": "Curator",
+          "text": "If you glance up at the vast curved ceiling, you'll notice it isn't built from riveted steel plate at all, but from tongue-and-groove Honduras mahogany. Visitors often assume timber was chosen to stop damp valley air rusting the structure, or to muffle propeller roar for neighbouring cottages. In reality, our acoustic logs show it was deafening outside either way; the engineers specified hand-planed mahogany because its glassy, seamless joints kept boundary-layer turbulence along the duct walls to an absolute minimum."
+        },
+        {
+          "speaker": "Curator",
+          "text": "Powering that colossal six-bladed fan required serious electrical muscle. Originally in 1935 the twin direct-current drive motors drew 1,200 kilowatts at full throttle—enough to dim the streetlights in Farnham—wait, sorry, that figure applies only to the first eight years. After the 1943 armature rewind for heavy bomber propeller trials, peak electrical draw climbed to 2,000 kilowatts, which meant tests could only run during off-peak night tariffs."
+        },
+        {
+          "speaker": "Curator",
+          "text": "One quick housekeeping note before we look at the map: the suspended catwalk overlooking the upper balance room is temporarily roped off today. Don't worry, the oak floorboards passed their structural load audit with flying colours last month, and the documentary crew finished their filming on Tuesday. The closure is simply because our metal conservators are re-tensioning the overhead brass suspension wires that hold the model-rigging frame."
+        },
+        {
+          "speaker": "Curator",
+          "text": "During our afternoon demonstration, we'll switch on the small educational smoke tunnel to show wing-tip stall vortices. Historically, researchers experimented with fine chalk dust, which ruined the fan bearings, and dry-ice mist, which sank too rapidly in the test section. Instead, they perfected a heated nozzle rack that injected atomised paraffin vapour—producing razor-sharp white streamlines under strobe lamps."
+        },
+        {
+          "speaker": "Curator",
+          "text": "Now please unfold your site floor plan centred on the circular Central Turntable Hall, with five lettered bays marked Zones A through E. Let's start right at the southern end beside the main control desk. Directly opposite that desk, tucked into the south-east corner, is Zone C—this houses the legendary Six-Component Mechanical Force Balance, an intricate brass weighbridge capable of measuring lift, drag, and yawing moments simultaneously."
+        },
+        {
+          "speaker": "Curator",
+          "text": "From the turntable, walk straight north until you pass behind the towering mahogany diffuser cone. There you'll find Zone A, the Schlieren Supersonic Optics Vault, where twin parabolic mirrors once photographed shockwaves using microsecond spark flashes."
+        },
+        {
+          "speaker": "Curator",
+          "text": "Next, look to the western edge of the plan. Originally our Hand-Carved Mahogany Scale-Model Workshop occupied the ground-floor south-west wing, but after a winter roof leak damaged the veneer press, we relocated the entire workshop upstairs. So follow the spiral staircase clockwise up to the west mezzanine—that's Zone E, where our volunteer pattern-makers still shape aerofoils with spokeshaves."
+        },
+        {
+          "speaker": "Curator",
+          "text": "Returning downstairs, take the east corridor that runs adjacent to the brick transformer substation. Halfway along on the left sits Zone B, home to the Mercury Manometer Calibration Bank—a twenty-foot glass wall of vertical pressure tubes now filled with dyed water for safety."
+        },
+        {
+          "speaker": "Curator",
+          "text": "Finally, walk past the glass-walled observation gallery into the south-west wing that the model makers vacated. That heavy blast-walled chamber is Zone D, our Decommissioned Radial Engine Test Cell, complete with its original twin-row aero-engine mounted on a thrust cradle. Feel free to explore in any order, and meet back at the turntable at half past three."
+        }
+      ],
+      "questions": [
+        {
+          "number": 11,
+          "type": "FILL_BLANK",
+          "prompt": "Exact year the 24-foot main wind tunnel was officially commissioned: ______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "1935"
+          ],
+          "explanation": "1931 was the valley survey and 1938 was the transonic annex; the main 24-foot tunnel was commissioned in 1935."
+        },
+        {
+          "number": 12,
+          "type": "MCQ",
+          "prompt": "Why did engineers line the original return-circuit duct with Honduras mahogany instead of steel?",
+          "options": [
+            "A. Damp valley air rapidly corroded riveted steel panelling",
+            "B. Timber panelling dampened propeller noise for local residents",
+            "C. Smooth wooden joints minimised airflow turbulence along the walls"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Smooth wooden joints minimised airflow turbulence along the walls"
+          ],
+          "explanation": "The curator dismisses rust and noise suppression, explaining that hand-planed mahogany kept boundary-layer turbulence to a minimum."
+        },
+        {
+          "number": 13,
+          "type": "FILL_BLANK",
+          "prompt": "Peak electrical power drawn by the twin drive motors after the 1943 rewind: ______ kilowatts (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "2000",
+            "2,000"
+          ],
+          "explanation": "1,200 kilowatts was the original 1935 rating; the curator corrects this to 2,000 kilowatts following the 1943 armature rewind."
+        },
+        {
+          "number": 14,
+          "type": "MCQ",
+          "prompt": "Why is the suspended catwalk above the balance room closed to visitors today?",
+          "options": [
+            "A. Conservators are re-tensioning the overhead brass suspension wires",
+            "B. Its oak floorboards failed a recent structural load inspection",
+            "C. A film crew is recording acoustic tests inside the upper gallery"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Conservators are re-tensioning the overhead brass suspension wires"
+          ],
+          "explanation": "The floorboards passed inspection and the film crew left Tuesday; the closure is for re-tensioning the overhead brass suspension wires."
+        },
+        {
+          "number": 15,
+          "type": "FILL_BLANK",
+          "prompt": "Substance atomised through heated nozzles to visualise wing-stall vortices: ______ vapour (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "paraffin"
+          ],
+          "explanation": "Chalk dust damaged bearings and dry-ice mist sank too fast; researchers used atomised paraffin vapour."
+        },
+        {
+          "number": 16,
+          "type": "MAP_LABEL",
+          "prompt": "Floor Plan Labelling: Where is the Six-Component Mechanical Force Balance located?",
+          "options": [
+            "A. Zone A (North bay behind the mahogany diffuser cone)",
+            "B. Zone B (East corridor adjacent to the brick transformer substation)",
+            "C. Zone C (South-east corner opposite the main control desk)",
+            "D. Zone D (South-west wing beyond the glass-walled observation gallery)",
+            "E. Zone E (West mezzanine reached clockwise via the spiral stair)"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Zone C (South-east corner opposite the main control desk)"
+          ],
+          "explanation": "Directly opposite the main control desk in the south-east corner sits Zone C, housing the Six-Component Mechanical Force Balance."
+        },
+        {
+          "number": 17,
+          "type": "MAP_LABEL",
+          "prompt": "Floor Plan Labelling: Which zone contains the Schlieren Supersonic Optics Vault?",
+          "options": [
+            "A. Zone A (North bay behind the mahogany diffuser cone)",
+            "B. Zone B (East corridor adjacent to the brick transformer substation)",
+            "C. Zone C (South-east corner opposite the main control desk)",
+            "D. Zone D (South-west wing beyond the glass-walled observation gallery)",
+            "E. Zone E (West mezzanine reached clockwise via the spiral stair)"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Zone A (North bay behind the mahogany diffuser cone)"
+          ],
+          "explanation": "Walking straight north behind the mahogany diffuser cone leads to Zone A, the Schlieren Supersonic Optics Vault."
+        },
+        {
+          "number": 18,
+          "type": "MAP_LABEL",
+          "prompt": "Floor Plan Labelling: Where is the Hand-Carved Mahogany Scale-Model Workshop now situated?",
+          "options": [
+            "A. Zone A (North bay behind the mahogany diffuser cone)",
+            "B. Zone B (East corridor adjacent to the brick transformer substation)",
+            "C. Zone C (South-east corner opposite the main control desk)",
+            "D. Zone D (South-west wing beyond the glass-walled observation gallery)",
+            "E. Zone E (West mezzanine reached clockwise via the spiral stair)"
+          ],
+          "accepted_answers": [
+            "E",
+            "E. Zone E (West mezzanine reached clockwise via the spiral stair)"
+          ],
+          "explanation": "After a roof leak in the south-west wing (decoy), the workshop was relocated up the spiral stair clockwise to Zone E on the west mezzanine."
+        },
+        {
+          "number": 19,
+          "type": "MAP_LABEL",
+          "prompt": "Floor Plan Labelling: Which zone houses the Mercury Manometer Calibration Bank?",
+          "options": [
+            "A. Zone A (North bay behind the mahogany diffuser cone)",
+            "B. Zone B (East corridor adjacent to the brick transformer substation)",
+            "C. Zone C (South-east corner opposite the main control desk)",
+            "D. Zone D (South-west wing beyond the glass-walled observation gallery)",
+            "E. Zone E (West mezzanine reached clockwise via the spiral stair)"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Zone B (East corridor adjacent to the brick transformer substation)"
+          ],
+          "explanation": "Along the east corridor adjacent to the brick transformer substation sits Zone B, home to the Mercury Manometer Calibration Bank."
+        },
+        {
+          "number": 20,
+          "type": "MAP_LABEL",
+          "prompt": "Floor Plan Labelling: Where is the Decommissioned Radial Engine Test Cell positioned?",
+          "options": [
+            "A. Zone A (North bay behind the mahogany diffuser cone)",
+            "B. Zone B (East corridor adjacent to the brick transformer substation)",
+            "C. Zone C (South-east corner opposite the main control desk)",
+            "D. Zone D (South-west wing beyond the glass-walled observation gallery)",
+            "E. Zone E (West mezzanine reached clockwise via the spiral stair)"
+          ],
+          "accepted_answers": [
+            "D",
+            "D. Zone D (South-west wing beyond the glass-walled observation gallery)"
+          ],
+          "explanation": "Beyond the glass-walled observation gallery in the south-west wing vacated by the model makers lies Zone D, the Radial Engine Test Cell."
+        }
+      ]
+    },
+    {
+      "part": 3,
+      "title": "Part 3: Media Ethics Tutorial on Synthetic Voice Cloning Disclosure Standards (Q21–30)",
+      "context": "You will hear two media-law postgraduate students, Owen and Mei, debating mandatory disclosure standards for synthetic AI voice cloning with their tutor, Dr. Patel.",
+      "script_turns": [
+        {
+          "speaker": "Dr. Patel",
+          "text": "Come in, both of you. I've read your draft policy brief on mandatory disclosure for synthetic voice cloning in journalism and commercial audio. Before we dissect the technical standards, let's test your opening recommendation: requiring a three-second spoken disclaimer at the start of any podcast using a cloned presenter voice. Owen, you sounded enthusiastic about that last week—still convinced?"
+        },
+        {
+          "speaker": "Owen",
+          "text": "Actually, I've gone completely cold on it after looking at how listeners consume audio in practice. At first I worried ad networks might strip the opening bumper, or that listeners would assume the journalism itself was sloppy, yet neither turned out to be the real weakness. The fatal flaw is that almost half of modern audiences either scrub straight past the intro or only ever encounter a twenty-second excerpt reposted on social media—so the upfront warning vanishes completely."
+        },
+        {
+          "speaker": "Mei",
+          "text": "I came to the exact same conclusion. Once a quote gets clipped and circulated out of context, a front-loaded disclaimer offers zero protection. That's why I wondered whether broadcasters should embed a faint, periodic chime underneath synthetic speech every thirty seconds."
+        },
+        {
+          "speaker": "Dr. Patel",
+          "text": "Hold on—mixing consoles can insert periodic cues easily enough, and habituation is manageable with varied pitch. My real hesitation is accessibility: visually impaired listeners who rely on synthetic screen-readers and audio news digests all day find overlaid beeps exhausting and exclusionary. You'd end up penalising the very audience that depends most heavily on spoken media."
+        },
+        {
+          "speaker": "Mei",
+          "text": "That's a huge blind spot we hadn't weighed properly. Let's run through the four regulatory and technical disclosure mechanisms we tabled in section three, because each has a distinct failure mode. First, cryptographic C2PA provenance headers embedded inside the audio file itself."
+        },
+        {
+          "speaker": "Owen",
+          "text": "On paper C2PA looks bulletproof, because it cryptographically signs the origin of the waveform. In reality, its survival hinges entirely on downstream streaming and social platforms voluntarily preserving those metadata fields when files are uploaded—and right now most major platforms wipe file headers routinely during compression."
+        },
+        {
+          "speaker": "Dr. Patel",
+          "text": "Exactly—metadata dies at the platform border. What about imperceptible spectral audio watermarking woven directly into the frequency bands?"
+        },
+        {
+          "speaker": "Mei",
+          "text": "That survives basic file-header stripping, yes, which is why studio engineers love it. However, independent stress tests show the watermark degrades sharply—or disappears outright—the moment someone plays the clip through a smart speaker and re-records it on a phone, or compresses it heavily for messaging apps."
+        },
+        {
+          "speaker": "Owen",
+          "text": "Right, the analogue-hole problem. Next on our list was mandatory biometric voice-registry pre-clearance—where every generated clip must ping a central government database to verify the speaker's consent before playback."
+        },
+        {
+          "speaker": "Dr. Patel",
+          "text": "Think about how that behaves outside pre-recorded adverts. For live breaking-news broadcasts using real-time simultaneous voice translation, routing every utterance through a central verification handshake introduces unacceptable latency—it simply breaks live broadcasting."
+        },
+        {
+          "speaker": "Mei",
+          "text": "And finally, our fourth model: estate-managed likeness licensing for archival and documentary voices. Earlier I thought the issue was that deceased performers' families lacked legal standing, wait—no, after checking the recent statutory amendments, estates do have clear standing now. The real snag is that negotiating bespoke estate clearances creates crushing legal overhead for tiny independent documentary makers who can't afford specialist IP counsel."
+        },
+        {
+          "speaker": "Dr. Patel",
+          "text": "Sharply put. Now let's turn to living voice actors signing commercial cloning contracts. Mei, last seminar you argued that unionised actors should simply accept higher flat-fee buyouts with a twelve-month expiry. Have you shifted your stance?"
+        },
+        {
+          "speaker": "Mei",
+          "text": "I have, yes. Twelve-month sunset clauses sound neat, yet a single cloned voice can still be deployed in a partisan political ad during month two. Instead of blanket buyouts—even well-paid ones—contracts must switch to purpose-specific usage licences, so an actor who approves an audiobook clone can veto its use in financial or electoral campaigns."
+        },
+        {
+          "speaker": "Owen",
+          "text": "I back that completely. In our draft clause on revoking consent, I originally proposed giving studios a ninety-day grace period to retire a withdrawn voice model from commercial rotation. Thinking about reputational harm, though, ninety days feels glacial."
+        },
+        {
+          "speaker": "Dr. Patel",
+          "text": "Far too sluggish—cut that notice period to thirty days. Any well-engineered deployment pipeline can swap out a voice weights file in a month. Also, make sure your brief specifies that platforms must maintain an immutable cryptographic audit trail logging every authorised synthetic generation, so regulators can inspect disputes without trawling raw user audio."
+        },
+        {
+          "speaker": "Owen",
+          "text": "Audit trail—great phrasing, I'll add that into section four. And we're still aiming to email the final brief to the parliamentary committee clerk by 18 November, aren't we?"
+        },
+        {
+          "speaker": "Dr. Patel",
+          "text": "No, sorry—the clerk emailed this morning to say the oral evidence timetable has moved forward. We must submit by 12 November now, otherwise our recommendations won't make the briefing pack."
+        }
+      ],
+      "questions": [
+        {
+          "number": 21,
+          "type": "MCQ",
+          "prompt": "What weakness do both Owen and Mei identify in placing a spoken disclaimer at the beginning of a cloned-voice podcast?",
+          "options": [
+            "A. Listeners interpret upfront disclosures as evidence of poor editorial accuracy",
+            "B. Syndication platforms routinely delete opening bumpers to insert adverts",
+            "C. Audiences skipping intros or hearing short clips online never encounter the warning"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Audiences skipping intros or hearing short clips online never encounter the warning"
+          ],
+          "explanation": "Owen dismisses ad-stripping and perceived sloppiness; both students agree the fatal flaw is audiences scrubbing past intros or encountering clipped excerpts on social media."
+        },
+        {
+          "number": 22,
+          "type": "MCQ",
+          "prompt": "Why does Dr. Patel advise against embedding periodic audible chimes beneath synthetic news narration?",
+          "options": [
+            "A. Standard radio mixing consoles cannot generate subtle background tones reliably",
+            "B. It imposes an exhausting listening burden on visually impaired audiences",
+            "C. Listeners rapidly tune out repetitive chimes through auditory habituation"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. It imposes an exhausting listening burden on visually impaired audiences"
+          ],
+          "explanation": "Dr. Patel notes consoles can add chimes and habituation is manageable, but visually impaired listeners relying on audio feeds all day find overlaid beeps exhausting and exclusionary."
+        },
+        {
+          "number": 23,
+          "type": "MATCHING",
+          "prompt": "Match Cryptographic C2PA file-header provenance to its main operational weakness:",
+          "options": [
+            "A. Degrades or vanishes when played over a loudspeaker or heavily compressed",
+            "B. Imposes prohibitive legal negotiation costs on small independent filmmakers",
+            "C. Leaves deceased performers' estates without statutory legal standing",
+            "D. Relies on downstream platforms voluntarily preserving embedded metadata",
+            "E. Introduces delays incompatible with live simultaneous broadcast translation"
+          ],
+          "accepted_answers": [
+            "D",
+            "D. Relies on downstream platforms voluntarily preserving embedded metadata"
+          ],
+          "explanation": "Owen explains C2PA hinges on downstream streaming and social platforms voluntarily preserving metadata headers, which most currently wipe."
+        },
+        {
+          "number": 24,
+          "type": "MATCHING",
+          "prompt": "Match Imperceptible spectral audio watermarking to its main operational weakness:",
+          "options": [
+            "A. Degrades or vanishes when played over a loudspeaker or heavily compressed",
+            "B. Imposes prohibitive legal negotiation costs on small independent filmmakers",
+            "C. Leaves deceased performers' estates without statutory legal standing",
+            "D. Relies on downstream platforms voluntarily preserving embedded metadata",
+            "E. Introduces delays incompatible with live simultaneous broadcast translation"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Degrades or vanishes when played over a loudspeaker or heavily compressed"
+          ],
+          "explanation": "Mei explains spectral watermarks degrade or disappear when re-recorded over-the-air from a speaker or heavily compressed for messaging apps."
+        },
+        {
+          "number": 25,
+          "type": "MATCHING",
+          "prompt": "Match Mandatory biometric voice-registry pre-clearance to its main operational weakness:",
+          "options": [
+            "A. Degrades or vanishes when played over a loudspeaker or heavily compressed",
+            "B. Imposes prohibitive legal negotiation costs on small independent filmmakers",
+            "C. Leaves deceased performers' estates without statutory legal standing",
+            "D. Relies on downstream platforms voluntarily preserving embedded metadata",
+            "E. Introduces delays incompatible with live simultaneous broadcast translation"
+          ],
+          "accepted_answers": [
+            "E",
+            "E. Introduces delays incompatible with live simultaneous broadcast translation"
+          ],
+          "explanation": "Dr. Patel points out that central verification handshakes create latency that breaks live simultaneous translation broadcasts."
+        },
+        {
+          "number": 26,
+          "type": "MATCHING",
+          "prompt": "Match Estate-managed likeness licensing to its main operational weakness:",
+          "options": [
+            "A. Degrades or vanishes when played over a loudspeaker or heavily compressed",
+            "B. Imposes prohibitive legal negotiation costs on small independent filmmakers",
+            "C. Leaves deceased performers' estates without statutory legal standing",
+            "D. Relies on downstream platforms voluntarily preserving embedded metadata",
+            "E. Introduces delays incompatible with live simultaneous broadcast translation"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Imposes prohibitive legal negotiation costs on small independent filmmakers"
+          ],
+          "explanation": "Mei corrects her earlier assumption about legal standing (decoy C) and identifies crushing legal overhead for tiny independent documentary makers."
+        },
+        {
+          "number": 27,
+          "type": "MCQ",
+          "prompt": "What revised position does Mei adopt regarding commercial voice-actor cloning contracts?",
+          "options": [
+            "A. Flat-fee buyouts should carry an automatic twelve-month expiry clause",
+            "B. Broad buyouts should be replaced by purpose-specific usage licences",
+            "C. Performers should receive per-broadcast royalties rather than upfront fees"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Broad buyouts should be replaced by purpose-specific usage licences"
+          ],
+          "explanation": "Mei abandons her earlier twelve-month flat-fee buyout view and argues for purpose-specific usage licences so actors can veto political or financial misuse."
+        },
+        {
+          "number": 28,
+          "type": "FILL_BLANK",
+          "prompt": "Shortened grace period Dr. Patel recommends for studios to retire a withdrawn voice model: ______ days (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "30",
+            "thirty"
+          ],
+          "explanation": "Owen originally proposed ninety days, which Dr. Patel cuts down to thirty days."
+        },
+        {
+          "number": 29,
+          "type": "FILL_BLANK",
+          "prompt": "Immutable cryptographic record platforms must keep for every authorised synthetic voice generation: an audit ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "trail"
+          ],
+          "explanation": "Dr. Patel instructs the students to require an immutable cryptographic audit trail so regulators can inspect disputes."
+        },
+        {
+          "number": 30,
+          "type": "FILL_BLANK",
+          "prompt": "Updated submission deadline for the parliamentary committee policy brief: ______ November (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "12",
+            "12th",
+            "twelve"
+          ],
+          "explanation": "18 November was the previous target; the committee clerk moved the deadline forward to 12 November."
+        }
+      ]
+    },
+    {
+      "part": 4,
+      "title": "Part 4: Subterranean Ectomycorrhizal Fungal Networks & Reciprocal Phosphorus Exchange (Q31–40)",
+      "context": "You will hear a forest-ecology lecture examining subterranean ectomycorrhizal fungal networks, biological market dynamics, and reciprocal carbon-phosphorus exchange in temperate woodlands.",
+      "script_turns": [
+        {
+          "speaker": "Prof. Alistair McBride",
+          "text": "Good afternoon. Walk through a mature Scottish pinewood or a temperate oak forest, and the vast majority of the biological economy sits invisibly beneath your boots. Nearly all dominant northern forest trees form intimate subterranean partnerships with ectomycorrhizal fungi—ancient symbioses that predate the evolution of flowering plants by hundreds of millions of years. Today we'll examine how these fungal networks trade mineral phosphorus for photosynthetic carbon, and why modern soil ecologists increasingly model them as competitive biological markets rather than harmonious woodland cooperatives."
+        },
+        {
+          "speaker": "Prof. Alistair McBride",
+          "text": "Firstly, let's clarify the microscopic anatomy that distinguishes ectomycorrhizal fungi from their arbuscular cousins found in grasslands. Rather than piercing through the cell membranes of the host plant, ectomycorrhizal fungi wrap fine feeder roots in a dense protective mantle and weave a labyrinthine intercellular lattice between the outer cortical cells—a structure botanists call the Hartig net. It's across this intricate extracellular interface that every sugar molecule and mineral ion changes hands."
+        },
+        {
+          "speaker": "Prof. Alistair McBride",
+          "text": "Moving on to foraging mechanics: tree roots themselves are relatively coarse, quickly exhausting soluble orthophosphate in the narrow millimetre-wide depletion zone directly around them. Fungal partners overcome that bottleneck by radiating vast webs of microscopic thread-like filaments known as hyphae into tiny soil pores inaccessible to roots. Because these filaments are orders of magnitude finer than root hairs, a single cubic centimetre of woodland humus can contain several metres of active fungal mycelium. Armed with extracellular phosphatase enzymes and low-molecular-weight organic acids, these filaments liberate bound organic phosphorus from decaying leaf litter and etch weatherable apatite mineral grains directly, unlocking nutrient pools that trees could never tap unaided."
+        },
+        {
+          "speaker": "Prof. Alistair McBride",
+          "text": "However, this exchange is far from unconditional charity. Controlled split-root microcosm experiments—where a single fungal network simultaneously colonises two host roots supplied with different amounts of sunlight—reveal striking economic calculation. When a fungus encounters a shaded root offering meagre sugars, it doesn't surrender its scavenged nutrients passively. Instead, it stockpiles absorbed phosphorus inside specialised polyphosphate granules, withholding delivery until exchange rates improve, while preferentially funnelling phosphate toward well-lit host roots delivering abundant carbon. Equally, host trees enforce their own reciprocal sanctions: when researchers artificially block phosphorus supply from one fungal strain, the host tree selectively reduces sucrose flow to that underperforming partner and diverts carbohydrates toward more generous fungal colonists."
+        },
+        {
+          "speaker": "Prof. Alistair McBride",
+          "text": "In contrast to passive diffusion models, ecologists now track these dynamic trade flows using heavy carbon-13 and radioactive carbon-14 isotope tracing. By pulsing labelled carbon dioxide into a tree's canopy and sampling neighbouring root tips days later, researchers can quantify exact bidirectional carbon fluxes. Notably, in nutrient-impoverished boreal and sub-alpine soils, conifer stands routinely divert between fifteen and thirty per cent—peaking at up to thirty per cent—of their annual photosynthetically fixed carbon straight underground to pay their fungal suppliers."
+        },
+        {
+          "speaker": "Prof. Alistair McBride",
+          "text": "Furthermore, these quantitative tracing studies have prompted a sharp reassessment of the popular media metaphor known as the 'Wood Wide Web'. While shared hyphal links certainly span between individual trees—and even across different tree genera—recent global meta-analyses show that net carbon transfer from one mature canopy tree to another is usually minuscule compared to what the fungus consumes for its own respiration and fruiting. Consequently, many forest ecologists now criticise the metaphor for romanticising tree-to-tree altruism while overlooking the fungus's own evolutionary self-interest in hedging its bets across multiple carbon hosts."
+        },
+        {
+          "speaker": "Prof. Alistair McBride",
+          "text": "Turning finally to woodland management and anthropogenic threats: two widespread practices rapidly unravel these below-ground markets. The first is chronic atmospheric nitrogen deposition drifting from intensive livestock farms and fertiliser runoff. When excess mineral nitrogen saturates forest humus, host trees can absorb nutrients directly without paying a steep carbon tax, so they abruptly curtail sugar subsidies and shed their diverse fungal partners. The second threat is industrial soil disturbance: deep mechanical ploughing prior to commercial replanting physically shears subterranean hyphal networks into disconnected fragments that can take decades to reassemble."
+        },
+        {
+          "speaker": "Prof. Alistair McBride",
+          "text": "In conclusion, sustaining resilient temperate forests requires managing the hidden fungal economy alongside timber yields. Rather than clearing entire slopes down to bare mineral earth, progressive silviculture now retains scattered mature stands—known as legacy trees—whose intact root mantles act as living biological inoculum banks, rapidly colonising regenerating saplings and anchoring forest phosphorus cycling for the next century."
+        }
+      ],
+      "questions": [
+        {
+          "number": 31,
+          "type": "FILL_BLANK",
+          "prompt": "Extracellular fungal lattice woven between outer root cells without piercing cell membranes: the Hartig ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "net"
+          ],
+          "explanation": "Prof. McBride defines the labyrinthine intercellular interface around outer cortical cells as the Hartig net."
+        },
+        {
+          "number": 32,
+          "type": "FILL_BLANK",
+          "prompt": "Microscopic thread-like fungal structures capable of extracting phosphorus from tiny soil pores beyond root reach: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "hyphae"
+          ],
+          "explanation": "Fungi overcome the root depletion zone by radiating webs of microscopic thread-like filaments called hyphae."
+        },
+        {
+          "number": 33,
+          "type": "FILL_BLANK",
+          "prompt": "Internal storage form in which fungi hoard absorbed phosphorus until host sugar supply improves: ______ granules (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "polyphosphate"
+          ],
+          "explanation": "When exchange terms are poor, fungi stockpile phosphorus inside specialised polyphosphate granules."
+        },
+        {
+          "number": 34,
+          "type": "MCQ",
+          "prompt": "What do split-root microcosm experiments demonstrate about ectomycorrhizal fungal behaviour?",
+          "options": [
+            "A. Fungi allocate more phosphorus to host roots that return greater quantities of carbon",
+            "B. Fungi equalise phosphorus delivery to rescue shaded saplings from starvation",
+            "C. Fungi cease secreting phosphatase enzymes whenever host sunlight declines"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Fungi allocate more phosphorus to host roots that return greater quantities of carbon"
+          ],
+          "explanation": "Split-root trials show fungi withhold phosphorus from shaded roots and preferentially funnel it toward well-lit roots delivering abundant carbon."
+        },
+        {
+          "number": 35,
+          "type": "FILL_BLANK",
+          "prompt": "Experimental method employing heavy and radioactive carbon forms to quantify below-ground sugar flows: isotope ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "tracing"
+          ],
+          "explanation": "Ecologists measure bidirectional carbon fluxes using heavy carbon-13 and radioactive carbon-14 isotope tracing."
+        },
+        {
+          "number": 36,
+          "type": "FILL_BLANK",
+          "prompt": "Upper share of annual fixed carbon that boreal conifers can allocate below ground to fungal partners: up to ______ per cent (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "30",
+            "thirty"
+          ],
+          "explanation": "Conifers divert between fifteen (lower bound decoy) and thirty per cent, peaking at up to thirty per cent in nutrient-poor soils."
+        },
+        {
+          "number": 37,
+          "type": "MCQ",
+          "prompt": "Why do many forest ecologists challenge the popular 'Wood Wide Web' metaphor?",
+          "options": [
+            "A. Fungal filaments are unable to link trees belonging to separate genera",
+            "B. Below-ground nutrient trading occurs solely during winter dormancy",
+            "C. It overstates cooperative altruism while ignoring fungal evolutionary self-interest"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. It overstates cooperative altruism while ignoring fungal evolutionary self-interest"
+          ],
+          "explanation": "The lecturer states shared links do cross genera, but the metaphor romanticises altruism while overlooking the fungus's own evolutionary self-interest."
+        },
+        {
+          "number": 38,
+          "type": "FILL_BLANK",
+          "prompt": "Agricultural pollutant whose excessive deposition prompts woodland trees to abandon mycorrhizal partners: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "nitrogen"
+          ],
+          "explanation": "Chronic atmospheric nitrogen deposition saturates forest humus, letting trees absorb nutrients directly and shed their fungal partners."
+        },
+        {
+          "number": 39,
+          "type": "FILL_BLANK",
+          "prompt": "Pre-replanting soil preparation method that physically severs subterranean fungal networks: mechanical ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "ploughing"
+          ],
+          "explanation": "Deep mechanical ploughing prior to commercial replanting shears subterranean hyphal networks into disconnected fragments."
+        },
+        {
+          "number": 40,
+          "type": "FILL_BLANK",
+          "prompt": "Mature standing trees retained during timber harvests to preserve a living fungal inoculum bank: ______ trees (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "legacy"
+          ],
+          "explanation": "Progressive silviculture retains scattered mature stands called legacy trees to colonise regenerating saplings."
+        }
+      ]
+    }
+  ]
+}

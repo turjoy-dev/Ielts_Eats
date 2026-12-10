@@ -1,0 +1,779 @@
+{
+  "mock_number": 12,
+  "exam_standard": "2026 CD-IELTS",
+  "pool_type": "practice_bank",
+  "difficulty_tier": "hard_band9",
+  "slug": "listening-hard-practice-12",
+  "title": "Hard Practice 12 — Import Quarantine Booking, Alpine Railway Viaduct & Bioluminescent Forestry",
+  "duration_minutes": 30,
+  "sections_json": [
+    {
+      "part": 1,
+      "title": "Part 1: Import Quarantine Clearance for Relocating Two Rescue Greyhounds (Q1–10)",
+      "context": "You will hear a telephone conversation between an animal-health quarantine officer at a UK Border Control Post and a relocating pet owner arranging import clearance for two rescue greyhounds.",
+      "script_turns": [
+        {
+          "speaker": "Officer",
+          "text": "Good morning, Animal Reception and Quarantine Clearance Desk, Fiona speaking. How can I help you today?"
+        },
+        {
+          "speaker": "Caller",
+          "text": "Hello Fiona. I'm moving back to Surrey from Lisbon next month and I need to book statutory import clearance for my two rescue greyhounds, Juno and Moss. I submitted the provisional pre-notification under my maiden name, Henderson, on Tuesday, but our pet relocation broker advised me to match my current passport instead. So the registered owner's surname should be Dempsey—sorry, people often write Dempster with a T-E-R at the end, or drop the E, so let me spell it clearly: D-E-M-P-S-E-Y."
+        },
+        {
+          "speaker": "Officer",
+          "text": "Dempsey, D-E-M-P-S-E-Y—I've updated the manifest right away. Now, since Portugal is a Part One listed country, your dogs won't need full four-month kennel isolation provided their microchip and rabies paperwork are spotless. Could you read out the Animal Health Certificate reference code?"
+        },
+        {
+          "speaker": "Caller",
+          "text": "Let me pull up the PDF. We used to travel under their old EU pet passport number EU-3104, which obviously isn't valid for entry into Great Britain anymore. The new certificate issued by the official vet in Cascais reads AHC-4982K—wait, no, my reading glasses aren't on; the last two digits are transposed. It's actually AHC-4928K."
+        },
+        {
+          "speaker": "Officer",
+          "text": "Got it, AHC-4928K. Let me check where the airline's manifest cargo handler will transfer them upon landing at Heathrow. Have you booked collection through the main cargo terminal at TW6 3XA?"
+        },
+        {
+          "speaker": "Caller",
+          "text": "Not the cargo terminal itself—the airline transfers live animals directly to your approved quarantine reception compound near Colnbrook. I jotted down SL3 0BN from an old leaflet, though the broker emailed a correction yesterday saying that's the commercial equine depot next door. Your small-animal compound is SL3 0BP, isn't it?"
+        },
+        {
+          "speaker": "Officer",
+          "text": "Spot on, SL3 0BP. Speaking of the flight, are Juno and Moss travelling together in a single jumbo crate? I know bonded greyhounds sometimes settle better side by side."
+        },
+        {
+          "speaker": "Caller",
+          "text": "We did ask the airline about that, because neither dog has any medical issues and quarantine doesn't mind shared bedding during non-commercial checks. Unfortunately, IATA live-animal rules prohibit co-crating any adult dogs weighing over fourteen kilograms, and both of mine are around twenty-six kilos. So they're booked into two separate ventilated crates."
+        },
+        {
+          "speaker": "Officer",
+          "text": "Quite right—safety during turbulence comes first. Now, which arrival date are we locking into the veterinary inspection rota? I see a provisional slot pencilled in for 18 October."
+        },
+        {
+          "speaker": "Caller",
+          "text": "We originally booked 18 October, then shifted to 21 October when our removal van was delayed, only to discover the Lisbon cargo handler operates a live-animal embargo on Tuesdays. So the confirmed flight now lands on Friday 24 October."
+        },
+        {
+          "speaker": "Officer",
+          "text": "Friday 24 October is wide open on our morning shift. Let's confirm the statutory reception and customs-clearance fee. Normally we charge £340 per dog, which would come to £680 for a pair. However, because both greyhounds arrive on the same airway bill under one non-commercial owner, our multi-pet tariff brings the combined total down to £595."
+        },
+        {
+          "speaker": "Caller",
+          "text": "That's a welcome relief—£595 covers the lot, then? I was terrified our paperwork might trigger a blood-titre quarantine hold. The rabies boosters were given weeks after their microchips, and their brindle coat colours were listed fine, yet the Portuguese ministry clerk nearly sent us back because the clinic's veterinary signature didn't have an embossed ink stamp alongside it. Luckily we caught that before sealing the folder."
+        },
+        {
+          "speaker": "Officer",
+          "text": "Good catch—an unstamped signature is our number-one reason for holding animals overnight. Don't forget the mandatory tapeworm treatment against Echinococcus multilocularis before boarding. People often confuse it with the old forty-eight-hour ferry window or a seventy-two-hour rule, whereas the statutory window is no less than twenty-four hours and no more than 120 hours prior to scheduled UK arrival."
+        },
+        {
+          "speaker": "Caller",
+          "text": "Twenty-four to 120 hours—our vet is administering the praziquantel tablets on Tuesday afternoon, which puts us comfortably inside that bracket. Quick question on crate comfort: I know rawhide chews and heavy ceramic bowls are banned in transit, so is it alright to line each crate with an unwashed fleece blanket from our sofa so it smells of home?"
+        },
+        {
+          "speaker": "Officer",
+          "text": "Yes, a single unwashed fleece blanket per crate is completely fine and helps calm nervous sighthounds. Lastly, when you arrive in person at the Border Control Post to collect them, don't bother bringing their adoption contracts or council registration forms—what we legally require is printed proof of your own passenger flight arriving within five days of the dogs, confirming it's a genuine non-commercial relocation."
+        },
+        {
+          "speaker": "Caller",
+          "text": "I'll print my boarding pass and itinerary tonight. Thanks so much for walking me through everything, Fiona."
+        }
+      ],
+      "questions": [
+        {
+          "number": 1,
+          "type": "FILL_BLANK",
+          "prompt": "Confirmed surname of the registered owner on the import manifest: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "Dempsey"
+          ],
+          "explanation": "Henderson was her maiden name and Dempster is a common misspelling; she spells out Dempsey (D-E-M-P-S-E-Y)."
+        },
+        {
+          "number": 2,
+          "type": "FILL_BLANK",
+          "prompt": "Valid Animal Health Certificate reference code issued in Cascais: ______ (WRITE LETTERS AND NUMBERS)",
+          "options": [],
+          "accepted_answers": [
+            "AHC-4928K",
+            "AHC4928K"
+          ],
+          "explanation": "EU-3104 is an expired EU passport and AHC-4982K had transposed digits; she corrects it to AHC-4928K."
+        },
+        {
+          "number": 3,
+          "type": "FILL_BLANK",
+          "prompt": "Postcode for the approved small-animal quarantine reception compound: ______ (WRITE LETTERS AND NUMBERS)",
+          "options": [],
+          "accepted_answers": [
+            "SL3 0BP",
+            "SL30BP"
+          ],
+          "explanation": "TW6 3XA is the main cargo terminal and SL3 0BN is the equine depot; the small-animal compound is SL3 0BP."
+        },
+        {
+          "number": 4,
+          "type": "MCQ",
+          "prompt": "Why must Juno and Moss travel in separate crates on the flight from Lisbon?",
+          "options": [
+            "A. Airline welfare regulations forbid co-crating adult dogs above fourteen kilograms",
+            "B. UK quarantine inspectors prohibit shared bedding during non-commercial checks",
+            "C. One greyhound is undergoing isolation for a recent medical condition"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Airline welfare regulations forbid co-crating adult dogs above fourteen kilograms"
+          ],
+          "explanation": "The caller rules out medical issues and quarantine bedding bans, explaining IATA rules forbid co-crating adult dogs over 14 kg."
+        },
+        {
+          "number": 5,
+          "type": "FILL_BLANK",
+          "prompt": "Confirmed arrival date for the greyhounds' cargo flight into Heathrow: ______ October (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "24",
+            "24th",
+            "twenty-four"
+          ],
+          "explanation": "18 October was changed due to a van delay and 21 October hit a Tuesday embargo; the confirmed date is 24 October."
+        },
+        {
+          "number": 6,
+          "type": "FILL_BLANK",
+          "prompt": "Combined statutory reception and clearance tariff for both dogs under the multi-pet rate: £______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "595",
+            "five hundred and ninety-five"
+          ],
+          "explanation": "Single-dog rate is £340 (£680 doubled), but the multi-pet tariff on one airway bill lowers the combined total to £595."
+        },
+        {
+          "number": 7,
+          "type": "MCQ",
+          "prompt": "Which paperwork defect almost caused a quarantine delay in Portugal?",
+          "options": [
+            "A. The rabies vaccinations were recorded before the microchips were implanted",
+            "B. The dogs' brindle coat descriptions were omitted from the certificate",
+            "C. The clinic vet's signature was missing an official embossed ink stamp"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. The clinic vet's signature was missing an official embossed ink stamp"
+          ],
+          "explanation": "Boosters and coat colours were fine, but the ministry clerk nearly rejected the folder because the signature lacked an embossed ink stamp."
+        },
+        {
+          "number": 8,
+          "type": "FILL_BLANK",
+          "prompt": "Maximum statutory time before UK arrival that tapeworm tablets may be administered: ______ hours (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "120",
+            "one hundred and twenty"
+          ],
+          "explanation": "The officer dismisses 48-hour and 72-hour misconceptions, confirming the upper limit is 120 hours before arrival."
+        },
+        {
+          "number": 9,
+          "type": "FILL_BLANK",
+          "prompt": "Permitted personal comfort item the owner plans to place inside each travel crate: an unwashed fleece ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "blanket"
+          ],
+          "explanation": "Rawhide chews and ceramic bowls are banned, whereas a single unwashed fleece blanket per crate is approved."
+        },
+        {
+          "number": 10,
+          "type": "MCQ",
+          "prompt": "What document must the owner present in person when collecting the dogs at the Border Control Post?",
+          "options": [
+            "A. Original Portuguese shelter adoption contracts for both animals",
+            "B. Printed evidence of the owner's own passenger flight within five days",
+            "C. A residency registration letter from the local Surrey council"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Printed evidence of the owner's own passenger flight within five days"
+          ],
+          "explanation": "Adoption contracts and council letters are dismissed; the officer requires printed proof of the owner's flight within five days."
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "title": "Part 2: High-Altitude Stone Railway Viaduct Engineering Visitor Trail (Q11–20)",
+      "context": "You will hear a heritage civil engineer welcoming visitors to the Valserina High-Altitude Stone Railway Viaduct and explaining the layout of its outdoor engineering trail.",
+      "script_turns": [
+        {
+          "speaker": "Guide",
+          "text": "Good morning everyone, and welcome up to 1,420 metres at the Valserina Viaduct Visitor Terrace. My name's Alistair McBride, and I'm one of the conservation engineers looking after this six-arch alpine masterpiece. Before we walk the rim trail, let me clear up a couple of dates you'll see misprinted on souvenir postcards. Preliminary trigonometrical surveys of this gorge finished in 1898, and the first foundation caissons went down in 1901, yet the viaduct didn't actually open to scheduled steam trains until 1904—two winters late after an unexpected spring avalanche swept away the quarry tramway."
+        },
+        {
+          "speaker": "Guide",
+          "text": "Visitors often ask why chief engineer Giovanni Bernasconi insisted on hand-dressed dolomite limestone rather than erecting a far cheaper cast-iron girder span. It wasn't because of foundry strikes in Zurich, nor were metal bridges prohibited by any cantonal reserve rules—the reserve didn't exist back then. Bernasconi had watched iron trusses on neighbouring passes corrode alarmingly under relentless freeze-thaw cycles combined with sulfurous locomotive coal smoke, so he bet on dry-cut masonry that could shrug off alpine winters for centuries."
+        },
+        {
+          "speaker": "Guide",
+          "text": "Look straight across at the central pier plunging into the glacial torrent below. The original 1899 blueprint called for a fifty-four-metre pier, yet riverbed scouring forced crews to excavate fourteen metres deeper into solid bedrock. That gives the central pier a true structural height of 68 metres—not seventy-two metres, which is the figure you get if you count the decorative granite parapet spires above the trackbed."
+        },
+        {
+          "speaker": "Guide",
+          "text": "Two quick operational updates before we unfold your trail maps. Firstly, the lower gorge footbridge is closed to pedestrians until midday—not for mortar repointing on pier three, which finished yesterday, and not because of the steam special filming tomorrow, but because overnight meltwater dislodged loose scree onto the northern approach steps. Secondly, our final funicular shuttle down to the valley station used to leave at 17:15 on the summer timetable; however, we've revised that this week to 16:45 because dusk now falls much earlier behind the west ridge."
+        },
+        {
+          "speaker": "Guide",
+          "text": "Right, spread out your visitor trail map showing six lettered points, Zones A through F, looping around the central Visitor Chalet. Let's start with our newest masonry exhibit, the Hydraulic Lime-Mortar Kiln Reconstruction. If you follow the rim path clockwise out of the chalet, pass right through the timber avalanche gallery, and stop immediately beyond its exit, you'll find the kiln standing in Zone D."
+        },
+        {
+          "speaker": "Guide",
+          "text": "Next, for anyone interested in modern structural monitoring, our Acoustic Strain-Gauge Telemetry Hut tracks micro-vibrations whenever express trains cross the arches. Instead of sitting up on the rim, it's tucked down beside the upper glacial weir, directly south of the closed footbridge—that's marked as Zone F on your sheet."
+        },
+        {
+          "speaker": "Guide",
+          "text": "If you're keen to photograph the classic sweeping curve of all six arches, head straight for the Panoramic Photography Balcony. Originally we placed a viewing platform near the ticket kiosk, but spruce saplings grew right across the sightline, so we built the cantilevered steel balcony in Zone B—directly north of the Visitor Chalet, overlooking the eastern abutment."
+        },
+        {
+          "speaker": "Guide",
+          "text": "Continuing west from the chalet along the cobbled switchback brings you to the bronze Quarryman's Monument. Look directly opposite the monument across the cobbles and you'll spot Zone C, our Victorian Timber Centring Model Pavilion, where a one-to-twenty scale wooden falsework frame shows how masons supported each arch before locking the keystone."
+        },
+        {
+          "speaker": "Guide",
+          "text": "Finally, let's check the Alpine Rock-Fall Netting Demonstration. On last year's leaflet it was listed at Zone A, adjacent to the funicular car park west of the ticket kiosk, which is now strictly reserved for maintenance vans. We relocated the live tension-net exhibit down onto the terraced ledge directly beneath Arch Four—that's Zone E—so you can inspect full-scale impact anchors right against the cliff face."
+        }
+      ],
+      "questions": [
+        {
+          "number": 11,
+          "type": "FILL_BLANK",
+          "prompt": "Year the Valserina stone viaduct officially opened to scheduled steam rail traffic: ______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "1904"
+          ],
+          "explanation": "1898 was the survey year and 1901 saw the foundation caissons; scheduled steam trains began running in 1904."
+        },
+        {
+          "number": 12,
+          "type": "MCQ",
+          "prompt": "Why did Giovanni Bernasconi select dolomite masonry instead of cast-iron girders for the viaduct?",
+          "options": [
+            "A. Industrial strikes at Zurich ironworks delayed girder shipments by two winters",
+            "B. Freeze-thaw conditions and acidic coal smoke rapidly corroded alpine metal spans",
+            "C. Cantonal wildlife statutes forbade metallic bridges inside the glacial gorge"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Freeze-thaw conditions and acidic coal smoke rapidly corroded alpine metal spans"
+          ],
+          "explanation": "Alistair rules out strikes and wildlife rules, explaining iron trusses corroded under freeze-thaw cycles and sulfurous coal smoke."
+        },
+        {
+          "number": 13,
+          "type": "FILL_BLANK",
+          "prompt": "True structural height of the central masonry pier from bedrock to trackbed: ______ metres (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "68",
+            "sixty-eight"
+          ],
+          "explanation": "54 m was the initial blueprint and 72 m includes decorative spires; deeper bedrock excavation yielded a 68-metre pier."
+        },
+        {
+          "number": 14,
+          "type": "MCQ",
+          "prompt": "Why is the lower gorge footbridge temporarily closed to visitors this morning?",
+          "options": [
+            "A. Overnight meltwater washed loose scree onto its northern approach steps",
+            "B. Conservation masons are repointing frost-damaged mortar on pier three",
+            "C. Film crews are occupying the riverbanks for a heritage steam special"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Overnight meltwater washed loose scree onto its northern approach steps"
+          ],
+          "explanation": "Mortar work ended yesterday and filming is tomorrow; today's closure is due to meltwater dislodging scree onto the steps."
+        },
+        {
+          "number": 15,
+          "type": "FILL_BLANK",
+          "prompt": "Revised departure time of the final funicular shuttle down to the valley station: ______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "16:45",
+            "16.45"
+          ],
+          "explanation": "The summer departure of 17:15 has been brought forward this week to 16:45 due to earlier dusk."
+        },
+        {
+          "number": 16,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Which zone contains the Hydraulic Lime-Mortar Kiln Reconstruction?",
+          "options": [
+            "A. Zone A (Adjacent to the funicular car park, west of the ticket kiosk)",
+            "B. Zone B (North of the Visitor Chalet, overlooking the eastern abutment)",
+            "C. Zone C (Opposite the Quarryman's Monument, across the cobbled switchback)",
+            "D. Zone D (Immediately beyond the timber avalanche gallery, clockwise along the rim path)",
+            "E. Zone E (On the terraced ledge directly beneath Arch Four)",
+            "F. Zone F (Beside the upper glacial weir, south of the footbridge)"
+          ],
+          "accepted_answers": [
+            "D",
+            "D. Zone D (Immediately beyond the timber avalanche gallery, clockwise along the rim path)"
+          ],
+          "explanation": "Following the rim path clockwise past the timber avalanche gallery leads straight to the kiln reconstruction at Zone D."
+        },
+        {
+          "number": 17,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Where is the Acoustic Strain-Gauge Telemetry Hut positioned?",
+          "options": [
+            "A. Zone A (Adjacent to the funicular car park, west of the ticket kiosk)",
+            "B. Zone B (North of the Visitor Chalet, overlooking the eastern abutment)",
+            "C. Zone C (Opposite the Quarryman's Monument, across the cobbled switchback)",
+            "D. Zone D (Immediately beyond the timber avalanche gallery, clockwise along the rim path)",
+            "E. Zone E (On the terraced ledge directly beneath Arch Four)",
+            "F. Zone F (Beside the upper glacial weir, south of the footbridge)"
+          ],
+          "accepted_answers": [
+            "F",
+            "F. Zone F (Beside the upper glacial weir, south of the footbridge)"
+          ],
+          "explanation": "Rather than sitting on the rim, the telemetry hut is located down beside the upper glacial weir south of the footbridge at Zone F."
+        },
+        {
+          "number": 18,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Where is the Panoramic Photography Balcony located?",
+          "options": [
+            "A. Zone A (Adjacent to the funicular car park, west of the ticket kiosk)",
+            "B. Zone B (North of the Visitor Chalet, overlooking the eastern abutment)",
+            "C. Zone C (Opposite the Quarryman's Monument, across the cobbled switchback)",
+            "D. Zone D (Immediately beyond the timber avalanche gallery, clockwise along the rim path)",
+            "E. Zone E (On the terraced ledge directly beneath Arch Four)",
+            "F. Zone F (Beside the upper glacial weir, south of the footbridge)"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Zone B (North of the Visitor Chalet, overlooking the eastern abutment)"
+          ],
+          "explanation": "The old viewing spot near the kiosk was blocked by spruce trees, so the cantilevered balcony was built at Zone B north of the chalet."
+        },
+        {
+          "number": 19,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Which zone houses the Victorian Timber Centring Model Pavilion?",
+          "options": [
+            "A. Zone A (Adjacent to the funicular car park, west of the ticket kiosk)",
+            "B. Zone B (North of the Visitor Chalet, overlooking the eastern abutment)",
+            "C. Zone C (Opposite the Quarryman's Monument, across the cobbled switchback)",
+            "D. Zone D (Immediately beyond the timber avalanche gallery, clockwise along the rim path)",
+            "E. Zone E (On the terraced ledge directly beneath Arch Four)",
+            "F. Zone F (Beside the upper glacial weir, south of the footbridge)"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Zone C (Opposite the Quarryman's Monument, across the cobbled switchback)"
+          ],
+          "explanation": "Zone C stands directly opposite the Quarryman's Monument across the cobbled switchback."
+        },
+        {
+          "number": 20,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Where has the Alpine Rock-Fall Netting Demonstration been relocated?",
+          "options": [
+            "A. Zone A (Adjacent to the funicular car park, west of the ticket kiosk)",
+            "B. Zone B (North of the Visitor Chalet, overlooking the eastern abutment)",
+            "C. Zone C (Opposite the Quarryman's Monument, across the cobbled switchback)",
+            "D. Zone D (Immediately beyond the timber avalanche gallery, clockwise along the rim path)",
+            "E. Zone E (On the terraced ledge directly beneath Arch Four)",
+            "F. Zone F (Beside the upper glacial weir, south of the footbridge)"
+          ],
+          "accepted_answers": [
+            "E",
+            "E. Zone E (On the terraced ledge directly beneath Arch Four)"
+          ],
+          "explanation": "Zone A is its outdated location from last year's leaflet; the demonstration was moved to Zone E on the terraced ledge beneath Arch Four."
+        }
+      ]
+    },
+    {
+      "part": 3,
+      "title": "Part 3: Industrial Design Tutorial on Right-to-Repair Modularity in Hearing Aids (Q21–30)",
+      "context": "You will hear two industrial design postgraduate students, Sora and Callum, discussing right-to-repair modularity in behind-the-ear hearing aids with their tutor, Dr. Mehta.",
+      "script_turns": [
+        {
+          "speaker": "Dr. Mehta",
+          "text": "Come in, both of you. Last week I asked you to audit clinical return logs from three regional audiology trusts before sketching your modular hearing-aid housings. Callum, did the failure breakdown match what you expected?"
+        },
+        {
+          "speaker": "Callum",
+          "text": "Not entirely, no. I'd assumed battery fade would account for eighty percent of warranty write-offs, and that older wearers would struggle with tiny fasteners—which they do, of course. What genuinely stunned me, though, was discovering that nearly half of the sealed units binned as irreparable still had perfectly intact digital signal processors inside. Clinics were tossing out £400 worth of microelectronics simply because a £6 microphone mesh or glued lithium cell couldn't be swapped without cracking the ultrasonic weld."
+        },
+        {
+          "speaker": "Sora",
+          "text": "It's infuriating waste, yet when I spoke to acoustic engineers at the conference, they weren't just defending planned obsolescence out of greed. Modern behind-the-ear shells sit right in a warm, salty sweat zone. If we switch from ultrasonically welded housings to snap-fit modular casings without radically tightening our silicone gasket tolerances, moisture ingress will ruin the circuit board within six months."
+        },
+        {
+          "speaker": "Dr. Mehta",
+          "text": "Sora's put her finger on the central engineering tension. Going back to disposable zinc-air cells isn't the answer either—elderly users drop those tiny tabs constantly—and medical-grade 3D-printed polymers already pass biocompatibility tests with ease. The real hurdle is preserving sweat resistance across a user-openable seam."
+        },
+        {
+          "speaker": "Callum",
+          "text": "Right, which is why we benchmarked four existing right-to-repair prototypes in our literature matrix. Shall we run through our verdicts? First up is the Copenhagen Slide-Cell Prototype."
+        },
+        {
+          "speaker": "Sora",
+          "text": "Originally I worried its bay-door mechanism would add too much bulk behind the ear for spectacle wearers, yet their recessed elastomeric collar is genuinely clever. It lets wearers slide out a spent battery cartridge with zero tools while keeping water completely out of the core chamber."
+        },
+        {
+          "speaker": "Dr. Mehta",
+          "text": "Impressive balance. Now what went wrong with the Stuttgart Snap-Shell Concept? Their press release looked promising."
+        },
+        {
+          "speaker": "Callum",
+          "text": "On paper it did, until we checked the independent lab annex. Once technicians popped the polymer clips open four or five times, microscopic flexing broke the perimeter seal, so the units failed accelerated salt-spray corrosion testing miserably."
+        },
+        {
+          "speaker": "Sora",
+          "text": "In contrast, the Bristol Open-DSP Module didn't reinvent the plastic shell at all—its real breakthrough is software freedom. Instead of forcing patients to visit a locked brand franchise just to tweak high-frequency gain, it runs open-source fitting firmware that any independent audiologist can calibrate."
+        },
+        {
+          "speaker": "Dr. Mehta",
+          "text": "Breaking proprietary firmware locks is half the right-to-repair battle. And the fourth case—the Osaka Mag-Dock Hearing Aid?"
+        },
+        {
+          "speaker": "Callum",
+          "text": "That one taught us a hilarious but vital lesson. They replaced fragile ribbon cables with exposed magnetic pogo contacts so modules clicked together effortlessly. Sounds brilliant—except in field trials, retired woodworkers and mechanics found those magnets attracting fine ferrous workshop dust, shorting out the charging rail."
+        },
+        {
+          "speaker": "Dr. Mehta",
+          "text": "What a classic real-world failure mode you'd never spot in a sterile CAD render. Now let's lock down the brief for your own studio prototype. Sora, I noticed your latest CAD assembly specifies miniature titanium Torx screws on the battery hatch. I'd strongly advise dropping those."
+        },
+        {
+          "speaker": "Sora",
+          "text": "Because titanium interferes with the Bluetooth antenna, or because of supplier lead times?"
+        },
+        {
+          "speaker": "Dr. Mehta",
+          "text": "Neither—lead times are fine and titanium's non-magnetic. The issue is ergonomics: patients with arthritic fingers can't apply steady axial pressure, so they routinely cam out and strip miniature screw heads on their first attempt. Switch to a tactile quarter-turn bayonet latch instead."
+        },
+        {
+          "speaker": "Callum",
+          "text": "That makes total sense. On waterproof standards, we originally aimed for full IP68 submersion, though Sora pointed out IP54 splash resistance is far too weak for summer exercise. We've settled on IP67 as our realistic studio target—fully dust-tight and safe against accidental immersion."
+        },
+        {
+          "speaker": "Sora",
+          "text": "And for mass, our early mock-up hit six grams, which pinched behind the pinna, whereas three point two grams proved impossible once we added the compression gasket. So we've agreed on a strict ceiling of 4.5 grams per ear-piece."
+        },
+        {
+          "speaker": "Dr. Mehta",
+          "text": "IP67 and 4.5 grams—ambitious yet achievable. Who's testing the quarter-turn latch for dexterity next fortnight? Please tell me you're not just recruiting undergraduates from the university robotics club again."
+        },
+        {
+          "speaker": "Callum",
+          "text": "Ha, definitely not—we actually booked a volunteer session with a local arthritis charity on Wednesday afternoon so we get honest feedback from people with reduced pinch grip."
+        }
+      ],
+      "questions": [
+        {
+          "number": 21,
+          "type": "MCQ",
+          "prompt": "What aspect of the clinical audiology return logs surprised Callum most?",
+          "options": [
+            "A. Battery exhaustion accounted for over four-fifths of warranty returns",
+            "B. Older patients struggled unexpectedly with miniature screw fasteners",
+            "C. Roughly half of scrapped units still contained working signal processors"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Roughly half of scrapped units still contained working signal processors"
+          ],
+          "explanation": "Callum had already assumed battery fade and fastener issues; what stunned him was nearly half of discarded units retaining intact signal processors."
+        },
+        {
+          "number": 22,
+          "type": "MCQ",
+          "prompt": "On which engineering challenge do Sora and Dr. Mehta directly agree?",
+          "options": [
+            "A. Openable modular seams risk sweat damage unless gasket seals are tightly engineered",
+            "B. Returning to disposable zinc-air cells is the safest way to eliminate epoxy glue",
+            "C. Medical-grade 3D-printed casings struggle to pass skin biocompatibility standards"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Openable modular seams risk sweat damage unless gasket seals are tightly engineered"
+          ],
+          "explanation": "Dr. Mehta rules out zinc-air cells and biocompatibility hurdles, agreeing with Sora that keeping sweat out of an openable seam is the core tension."
+        },
+        {
+          "number": 23,
+          "type": "MATCHING",
+          "prompt": "Match the Copenhagen Slide-Cell Prototype to the group's principal evaluation:",
+          "options": [
+            "A. Removes proprietary software barriers through open-source calibration tools",
+            "B. Creates excessive bulk behind the ear for people who wear glasses",
+            "C. Cuts clinic repair costs but still demands specialist micro-soldering",
+            "D. Suffers seal degradation and corrosion after several disassembly cycles",
+            "E. Uses exposed magnetic connectors that trap metallic workshop debris",
+            "F. Combines waterproof protection with tool-free battery cartridge replacement"
+          ],
+          "accepted_answers": [
+            "F",
+            "F. Combines waterproof protection with tool-free battery cartridge replacement"
+          ],
+          "explanation": "Sora rejects her initial worry about bulk for spectacle wearers and praises its elastomeric collar for tool-free cartridge swaps with waterproofing."
+        },
+        {
+          "number": 24,
+          "type": "MATCHING",
+          "prompt": "Match the Stuttgart Snap-Shell Concept to its primary technical failure:",
+          "options": [
+            "A. Removes proprietary software barriers through open-source calibration tools",
+            "B. Creates excessive bulk behind the ear for people who wear glasses",
+            "C. Cuts clinic repair costs but still demands specialist micro-soldering",
+            "D. Suffers seal degradation and corrosion after several disassembly cycles",
+            "E. Uses exposed magnetic connectors that trap metallic workshop debris",
+            "F. Combines waterproof protection with tool-free battery cartridge replacement"
+          ],
+          "accepted_answers": [
+            "D",
+            "D. Suffers seal degradation and corrosion after several disassembly cycles"
+          ],
+          "explanation": "Callum notes that opening the polymer clips four or five times broke the seal, causing failure in accelerated salt-spray corrosion testing."
+        },
+        {
+          "number": 25,
+          "type": "MATCHING",
+          "prompt": "Match the Bristol Open-DSP Module to its main right-to-repair contribution:",
+          "options": [
+            "A. Removes proprietary software barriers through open-source calibration tools",
+            "B. Creates excessive bulk behind the ear for people who wear glasses",
+            "C. Cuts clinic repair costs but still demands specialist micro-soldering",
+            "D. Suffers seal degradation and corrosion after several disassembly cycles",
+            "E. Uses exposed magnetic connectors that trap metallic workshop debris",
+            "F. Combines waterproof protection with tool-free battery cartridge replacement"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Removes proprietary software barriers through open-source calibration tools"
+          ],
+          "explanation": "Sora explains its breakthrough is open-source fitting firmware allowing any independent audiologist to calibrate it without brand locks."
+        },
+        {
+          "number": 26,
+          "type": "MATCHING",
+          "prompt": "Match the Osaka Mag-Dock Hearing Aid to its unexpected field-trial drawback:",
+          "options": [
+            "A. Removes proprietary software barriers through open-source calibration tools",
+            "B. Creates excessive bulk behind the ear for people who wear glasses",
+            "C. Cuts clinic repair costs but still demands specialist micro-soldering",
+            "D. Suffers seal degradation and corrosion after several disassembly cycles",
+            "E. Uses exposed magnetic connectors that trap metallic workshop debris",
+            "F. Combines waterproof protection with tool-free battery cartridge replacement"
+          ],
+          "accepted_answers": [
+            "E",
+            "E. Uses exposed magnetic connectors that trap metallic workshop debris"
+          ],
+          "explanation": "Exposed magnetic pogo contacts attracted fine ferrous workshop dust in field trials, shorting the charging rail."
+        },
+        {
+          "number": 27,
+          "type": "MCQ",
+          "prompt": "Why does Dr. Mehta instruct Sora to remove miniature titanium Torx screws from her battery hatch?",
+          "options": [
+            "A. Titanium fasteners interfere with wireless Bluetooth antenna reception",
+            "B. Wearers with arthritic hands often strip tiny screw heads during opening",
+            "C. Custom medical-grade fasteners will not arrive before the studio deadline"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Wearers with arthritic hands often strip tiny screw heads during opening"
+          ],
+          "explanation": "Dr. Mehta rules out antenna interference and lead times, explaining arthritic users cam out and strip miniature screw heads."
+        },
+        {
+          "number": 28,
+          "type": "FILL_BLANK",
+          "prompt": "Agreed dust-and-water protection rating for the students' final prototype: ______ (WRITE LETTERS AND NUMBERS)",
+          "options": [],
+          "accepted_answers": [
+            "IP67"
+          ],
+          "explanation": "IP68 was their original goal and IP54 was rejected as too weak; they settled on IP67."
+        },
+        {
+          "number": 29,
+          "type": "FILL_BLANK",
+          "prompt": "Maximum weight ceiling set for each modular ear-piece: ______ grams (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "4.5",
+            "four point five"
+          ],
+          "explanation": "6 grams pinched behind the ear and 3.2 grams was impossible with a gasket; they agreed on 4.5 grams."
+        },
+        {
+          "number": 30,
+          "type": "FILL_BLANK",
+          "prompt": "Community organisation Callum will partner with to evaluate latch dexterity: a local ______ charity (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "arthritis"
+          ],
+          "explanation": "Instead of recruiting robotics club undergraduates, Callum arranged testing with a local arthritis charity."
+        }
+      ]
+    },
+    {
+      "part": 4,
+      "title": "Part 4: Luciferin Metabolic Engineering & Bioluminescent Street-Canopy Trials (Q31–40)",
+      "context": "You will hear a plant synthetic biology lecture examining metabolic engineering of self-sustaining bioluminescent trees and the practical constraints revealed by urban park trials.",
+      "script_turns": [
+        {
+          "speaker": "Prof. Alistair Finch",
+          "text": "Good afternoon, everyone. Imagine walking through a city park after midnight where overhead tree branches cast a soft emerald glow across the footpath without drawing a single watt from the municipal electricity grid. Over the past decade, synthetic biologists have moved bioluminescent forestry from speculative science fiction into living greenhouse saplings and early sheltered park trials. Today I want to examine the biochemistry that finally made autonomous plant glow viable, alongside the sobering thermodynamic and ecological bottlenecks that still constrain urban deployment."
+        },
+        {
+          "speaker": "Prof. Alistair Finch",
+          "text": "Firstly, why did thirty years of glowing-plant experiments stall before the recent breakthrough? Early teams inserted firefly luciferase genes into tobacco and poplar seedlings, yet those plants remained stubbornly dark unless researchers sprayed their leaves with expensive synthetic luciferin solutions—because higher plants lack the enzymatic machinery to manufacture firefly luciferin internally. Bacterial lux operons fared no better inside plant chloroplasts, producing faint light alongside toxic aldehyde by-products that yellowed mature foliage. In contrast, the turning point arrived when molecular biologists decoded a self-sustaining four-gene pathway from tropical bioluminescent fungi such as Neonothopanus nambi. Crucially, this fungal cycle feeds directly off caffeic acid, an everyday organic metabolite that woody plants already produce in abundance to build cell walls and UV pigments. Four enzymes convert caffeic acid into hispidin, oxidise it to emit a green photon, and then recycle the spent molecule seamlessly back into caffeic acid."
+        },
+        {
+          "speaker": "Prof. Alistair Finch",
+          "text": "Moving on to the metabolic engineering challenge inside living trees: borrowing caffeic acid from a sapling's native biochemistry isn't free. If you over-express the fungal enzymes indiscriminately across vascular tissue, you siphon away the very phenylpropanoid precursors required to synthesise lignin—the rigid structural polymer that keeps tree trunks upright against winter gales. In early transgenic poplar lines, researchers observed visibly brighter shoots paired with worryingly brittle stems and stunted root architecture. Even more subtly, luminescence wasn't uniform across the crown: freshly unfurling buds and flower petals shone several times brighter than older shaded leaves, simply because metabolic turnover is highest in rapidly dividing meristem tissue."
+        },
+        {
+          "speaker": "Prof. Alistair Finch",
+          "text": "However, clever genetic circuit design has largely mitigated that structural penalty. Rather than forcing foliage to burn cellular energy continuously under midday sun—when nobody can see a faint green glow anyway—newer constructs wire the luciferase gene behind a darkness-activated promoter. Consequently, the metabolic drain switches off at dawn and ramps up only after twilight, conserving precious photosynthetic sugars for normal daytime growth."
+        },
+        {
+          "speaker": "Prof. Alistair Finch",
+          "text": "Even with nocturnal gating, we must be candid about physics. Photons emitted by chemical oxidation carry a strict energetic price tag. Under optimised greenhouse conditions, the brightest engineered foliage currently tops out at roughly 2 lumens per square metre—compared with fifteen to twenty lux delivered on asphalt by a standard municipal LED streetlamp. Furthermore, chlorophyll absorbs a portion of the emitted light before it even escapes the leaf surface. As a result, bioluminescent avenues cannot realistically illuminate fast-moving arterial roads; their practical niche is low-glare pedestrian wayfinding along park walkways, cycle tracks, and botanical courtyards."
+        },
+        {
+          "speaker": "Prof. Alistair Finch",
+          "text": "Notably, urban ecologists have also raised legitimate biosafety questions ahead of open-air street-canopy pilots. Nocturnal pollinators—particularly hawkmoths and night-flying beetles—navigate by subtle pale floral contrast against dark foliage; bathing an entire canopy in steady green luminescence could mask blossom cues and disrupt local pollination networks. Beyond behavioural disturbance, regulators rightly demand airtight biocontainment so engineered traits cannot cross-pollinate wild woodland relatives. To achieve this, field-trial nurseries now engineer cytoplasmic male sterility into every ornamental sapling, ensuring the trees produce zero viable pollen while still flowering normally."
+        },
+        {
+          "speaker": "Prof. Alistair Finch",
+          "text": "In conclusion, bioluminescent forestry shouldn't be marketed as a magic replacement that will switch off city streetlamps overnight. Municipal planners in pilot dark-sky districts across northern Europe have found that cutting harsh overhead glare matters just as much as saving kilowatt-hours, since narrow-spectrum green leaf emission scatters far less upward skyglow than broad-spectrum white diodes. Instead, when paired with ecological dark-sky corridors, engineered street canopies offer a genuinely compelling complement to municipal LEDs—delivering gentle ambient orientation in low-glare public spaces while teaching us far more about balancing synthetic metabolic pathways inside long-lived woody perennials."
+        }
+      ],
+      "questions": [
+        {
+          "number": 31,
+          "type": "FILL_BLANK",
+          "prompt": "Native plant compound tapped by the engineered pathway to fuel continuous light emission: ______ acid (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "caffeic"
+          ],
+          "explanation": "The fungal bioluminescence cycle feeds directly off caffeic acid, which woody plants already produce in abundance."
+        },
+        {
+          "number": 32,
+          "type": "FILL_BLANK",
+          "prompt": "Biological kingdom from which the autonomous four-gene glow cycle was originally sourced: tropical ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "fungi"
+          ],
+          "explanation": "Prof. Finch contrasts failed firefly genes with the self-sustaining four-gene pathway decoded from tropical bioluminescent fungi."
+        },
+        {
+          "number": 33,
+          "type": "MCQ",
+          "prompt": "Why were earlier glowing-plant trials using firefly genes impractical for autonomous street trees?",
+          "options": [
+            "A. Firefly enzymes break down rapidly under cool outdoor night temperatures",
+            "B. Dense tree bark blocks the yellow-green wavelength emitted by luciferase",
+            "C. Plants cannot manufacture firefly luciferin themselves without external spraying"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Plants cannot manufacture firefly luciferin themselves without external spraying"
+          ],
+          "explanation": "Firefly-gene plants stayed dark unless sprayed with costly luciferin because higher plants lack the machinery to synthesise it internally."
+        },
+        {
+          "number": 34,
+          "type": "FILL_BLANK",
+          "prompt": "Wood-strengthening cell-wall polymer whose synthesis can be compromised by excessive precursor diversion: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "lignin"
+          ],
+          "explanation": "Over-expressing the fungal enzymes siphons phenylpropanoid precursors needed for lignin, causing brittle stems."
+        },
+        {
+          "number": 35,
+          "type": "FILL_BLANK",
+          "prompt": "Regulatory DNA switch employed to restrict enzyme expression exclusively to night-time hours: darkness-activated ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "promoter"
+          ],
+          "explanation": "Wiring luciferase behind a darkness-activated promoter halts metabolic drain at dawn and preserves daytime growth."
+        },
+        {
+          "number": 36,
+          "type": "FILL_BLANK",
+          "prompt": "Peak luminous output currently reached by engineered leaves in optimised greenhouse tests: ______ lumens per square metre (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "2",
+            "two"
+          ],
+          "explanation": "Compared with 15–20 lux from LEDs, the brightest engineered foliage currently tops out at roughly 2 lumens per square metre."
+        },
+        {
+          "number": 37,
+          "type": "FILL_BLANK",
+          "prompt": "Realistic municipal role suited to dimly glowing park avenues rather than arterial roads: pedestrian ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "wayfinding"
+          ],
+          "explanation": "Given low output and chlorophyll absorption, their practical niche is low-glare pedestrian wayfinding along park walkways."
+        },
+        {
+          "number": 38,
+          "type": "FILL_BLANK",
+          "prompt": "Night-active insect group whose blossom navigation could be impaired by canopy glow: nocturnal ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "pollinators"
+          ],
+          "explanation": "Steady green canopy luminescence could mask pale floral contrast and disrupt nocturnal pollinators such as hawkmoths and beetles."
+        },
+        {
+          "number": 39,
+          "type": "FILL_BLANK",
+          "prompt": "Biocontainment trait engineered into trial saplings to prevent modified genes escaping via pollen: male ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "sterility"
+          ],
+          "explanation": "Nurseries engineer cytoplasmic male sterility into saplings so they produce zero viable pollen."
+        },
+        {
+          "number": 40,
+          "type": "MCQ",
+          "prompt": "What overall verdict does Prof. Finch reach regarding bioluminescent urban forestry?",
+          "options": [
+            "A. Ecological hazards render open-air park installations permanently unfeasible",
+            "B. Engineered trees will supplement rather than replace city LEDs in low-glare spaces",
+            "C. Municipal lighting budgets can be eliminated once poplar trunks become less brittle"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Engineered trees will supplement rather than replace city LEDs in low-glare spaces"
+          ],
+          "explanation": "Prof. Finch concludes bioluminescent canopies won't switch off streetlamps overnight, but offer a compelling complement to LEDs in low-glare public spaces."
+        }
+      ]
+    }
+  ]
+}

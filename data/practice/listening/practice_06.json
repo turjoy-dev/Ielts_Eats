@@ -1,0 +1,786 @@
+{
+  "mock_number": 6,
+  "exam_standard": "2026 CD-IELTS",
+  "pool_type": "practice_bank",
+  "difficulty_tier": "hard_band9",
+  "slug": "listening-hard-practice-06",
+  "title": "Hard Practice 06 — Antiquarian Map Appraisal, Salt-Mine Sanatorium & Magnetoreception",
+  "duration_minutes": 30,
+  "sections_json": [
+    {
+      "part": 1,
+      "title": "Part 1: Maritime Chart Provenance Verification & Auction Valuation Booking (Q1–10)",
+      "context": "You will hear a telephone conversation between a senior cartography specialist at an auction house and a caller arranging provenance verification and valuation for a collection of antique maritime charts.",
+      "script_turns": [
+        {
+          "speaker": "Specialist",
+          "text": "Good afternoon, Alder and Finch Maritime Auctions, Cartography Department, Clive speaking. How can I help you today?"
+        },
+        {
+          "speaker": "Caller",
+          "text": "Hello Clive. I'm calling about a folio of seventeenth- and eighteenth-century sea charts I've inherited from my late uncle, Captain Hargreaves, and we'd like to book a provenance verification and auction valuation. My own name is Tessa Bramwell—actually, wait, sorry, our solicitor advised that the consignment receipt must be issued in the name of the legal estate executor instead. That's Mr. Kowalski, spelled K-O-W-A-L-S-K-I."
+        },
+        {
+          "speaker": "Specialist",
+          "text": "Kowalski, got it—I've logged him as the consignor of record. Now, roughly how many individual charts are we looking at? We cap private valuation appointments at ten sheets per sitting so I can examine each watermark properly."
+        },
+        {
+          "speaker": "Caller",
+          "text": "Well, there were twelve loose sheets tucked inside his mahogany chart chest originally, though when I sorted through them yesterday I realised three were nineteenth-century lithograph reprints, and two more have severe damp rot along the coastlines. So I'm only bringing in seven genuine copperplate charts—no, hang on, I double-checked the Baltic folio this morning and one of those damp sheets is actually salvageable—wait, no, my conservator friend just texted to leave the damp ones out for now, so definitely seven charts."
+        },
+        {
+          "speaker": "Specialist",
+          "text": "Seven copperplate charts fits a single appointment comfortably. Would you like our fine-art courier to collect the portfolio from Devon, or will you bring it up to London in person?"
+        },
+        {
+          "speaker": "Caller",
+          "text": "We'd much rather use your insured courier for the pickup, then Mr. Kowalski and I will travel up for the viewing-room appraisal. The postcode is EX8 2BL—oh, sorry, that's my uncle's old boathouse down by the estuary, and EX4 6QR is the solicitor's chambers. The house where the charts are stored is EX8 2LP."
+        },
+        {
+          "speaker": "Specialist",
+          "text": "EX8 2LP, confirmed. Let me outline our fee structure so there aren't any surprises. A straightforward verbal auction estimate costs sixty pounds, while a full UV-fluorescence restoration report runs to two hundred and ten pounds. Because you're requesting formal provenance verification—which includes beta-radiography paper-watermark matching and Raman ink spectroscopy—the non-refundable laboratory charge is £135 per lot."
+        },
+        {
+          "speaker": "Caller",
+          "text": "One hundred and thirty-five pounds sounds entirely reasonable given we need ironclad authenticity before consigning. By the way, the largest Dutch East Indies chart has been rolled tightly in a tin canister for decades. Should I flatten it under heavy books tonight so it's easier for your courier to pack?"
+        },
+        {
+          "speaker": "Specialist",
+          "text": "Please don't touch it—I'm so glad you asked! Seventeenth-century laid rag paper loses flexibility when stored dry, and unrolling it outside a controlled humidity chamber can snap the brittle fold lines right across the engraved coastline. Just leave it inside the canister and our packers will bring a rigid archival tube."
+        },
+        {
+          "speaker": "Caller",
+          "text": "Thank goodness I checked. When can we come into the viewing room for the inspection?"
+        },
+        {
+          "speaker": "Specialist",
+          "text": "Let's look at June. Thursday 12 June is completely blocked out for our naval-medals sale, and I'm flying to Amsterdam on Monday 16 June to inspect a Dutch atlas. How does Thursday 19 June look for you?"
+        },
+        {
+          "speaker": "Caller",
+          "text": "Thursday 19 June works nicely. Could we aim for 1:30 p.m.?"
+        },
+        {
+          "speaker": "Specialist",
+          "text": "Our security vault doesn't finish logging incoming courier crates until 2:00 p.m., and 3:00 p.m. pushes us close to losing good north-window daylight. Let's settle on 2:15 p.m. instead."
+        },
+        {
+          "speaker": "Caller",
+          "text": "2:15 p.m. on 19 June is perfect. Also, I found a bundle of family keepsakes alongside the charts—a brass map tube engraved with initials, a 1950s local newspaper clipping about my uncle, and a faded ships-chandler invoice from 1702 naming the frigate that carried the charts. Should I bother bringing any of that?"
+        },
+        {
+          "speaker": "Specialist",
+          "text": "Bring that 1702 ships-chandler invoice without fail! Collectors pay a huge premium when a chart can be tied directly to a documented historic vessel, whereas brass tubes and modern clippings rarely move the hammer price. One last detail: you mentioned one chart is dated 1694—does the decorative title cartouche show a tiny unshaded dolphin beside the compass rose?"
+        },
+        {
+          "speaker": "Caller",
+          "text": "Yes, I noticed a little dolphin right under the scrollwork! I wondered why it looked unfinished."
+        },
+        {
+          "speaker": "Specialist",
+          "text": "That's thrilling—second-state printings erased the dolphin and replaced it with a royal crest, so you may have a rare first-state impression. Tell Mr. Kowalski to bring photo ID on the day and give reception your consignment reference number MC-408."
+        }
+      ],
+      "questions": [
+        {
+          "number": 1,
+          "type": "FILL_BLANK",
+          "prompt": "Surname of the legal estate executor to be listed on the maritime chart consignment receipt: Mr. ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "Kowalski"
+          ],
+          "explanation": "Hargreaves was the late uncle and Bramwell is the caller; she corrects herself to register the executor, Mr. Kowalski (K-O-W-A-L-S-K-I)."
+        },
+        {
+          "number": 2,
+          "type": "FILL_BLANK",
+          "prompt": "Total number of genuine copperplate charts being submitted for the appointment: ______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "7",
+            "seven"
+          ],
+          "explanation": "Twelve sheets were in the chest originally, minus three lithograph reprints and two damp-damaged sheets, leaving seven charts."
+        },
+        {
+          "number": 3,
+          "type": "FILL_BLANK",
+          "prompt": "Confirmed postcode for the insured fine-art courier collection: ______ (WRITE LETTERS AND NUMBERS)",
+          "options": [],
+          "accepted_answers": [
+            "EX8 2LP",
+            "EX82LP"
+          ],
+          "explanation": "EX8 2BL is the old boathouse and EX4 6QR is the solicitor's chambers; the charts are stored at EX8 2LP."
+        },
+        {
+          "number": 4,
+          "type": "FILL_BLANK",
+          "prompt": "Non-refundable laboratory provenance-verification fee per lot: £______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "135",
+            "one hundred and thirty-five",
+            "one hundred thirty-five"
+          ],
+          "explanation": "£60 is a verbal estimate and £210 is a full restoration report; formal watermark and ink-spectroscopy verification costs £135."
+        },
+        {
+          "number": 5,
+          "type": "MCQ",
+          "prompt": "Why does Clive warn the caller against flattening the rolled Dutch East Indies chart at home?",
+          "options": [
+            "A. Doing so voids the auction house's fine-art transit insurance policy",
+            "B. Household book bindings transfer acidic dyes onto copperplate ink",
+            "C. Unrolling dry brittle rag paper without humidification risks snapping its folds"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Unrolling dry brittle rag paper without humidification risks snapping its folds"
+          ],
+          "explanation": "Clive explains that dry seventeenth-century rag paper loses flexibility and can snap along brittle fold lines outside a humidity chamber."
+        },
+        {
+          "number": 6,
+          "type": "FILL_BLANK",
+          "prompt": "Confirmed date in June for the viewing-room chart inspection: ______ June (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "19",
+            "19th",
+            "nineteen"
+          ],
+          "explanation": "12 June is booked for a medals sale and 16 June Clive is in Amsterdam; they confirm Thursday 19 June."
+        },
+        {
+          "number": 7,
+          "type": "FILL_BLANK",
+          "prompt": "Agreed start time for the private viewing-room appointment: ______ p.m. (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "2:15",
+            "2.15"
+          ],
+          "explanation": "1:30 p.m. is before the vault finishes logging crates at 2:00 p.m., and 3:00 p.m. risks losing north-window daylight; they agree on 2:15 p.m."
+        },
+        {
+          "number": 8,
+          "type": "MCQ",
+          "prompt": "Which accompanying item does Clive believe could substantially raise the auction hammer price?",
+          "options": [
+            "A. A 1702 ships-chandler invoice tying the folio to a named frigate",
+            "B. An engraved nineteenth-century brass map canister bearing initials",
+            "C. A 1950s regional newspaper feature profiling Captain Hargreaves"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. A 1702 ships-chandler invoice tying the folio to a named frigate"
+          ],
+          "explanation": "Clive states collectors pay a huge premium for documented vessel provenance from the 1702 invoice, whereas brass tubes and clippings rarely affect price."
+        },
+        {
+          "number": 9,
+          "type": "FILL_BLANK",
+          "prompt": "Engraved motif on the 1694 cartouche indicating a scarce first-state printing: an unshaded ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "dolphin"
+          ],
+          "explanation": "Later second-state printings replaced the motif with a royal crest; the unshaded dolphin signals a rare first-state impression."
+        },
+        {
+          "number": 10,
+          "type": "FILL_BLANK",
+          "prompt": "Consignment reference code Mr. Kowalski must quote at auction-house reception: ______ (WRITE LETTERS AND NUMBERS)",
+          "options": [],
+          "accepted_answers": [
+            "MC-408",
+            "MC408"
+          ],
+          "explanation": "Clive instructs Mr. Kowalski to bring photo ID and quote consignment reference number MC-408."
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "title": "Part 2: Brineholm Subterranean Rock-Salt Mine Gallery & Lift Orientation (Q11–20)",
+      "context": "You will hear a heritage guide briefing visitors at the surface lamp room of Brineholm Rock-Salt Mine before they descend to the converted subterranean visitor gallery and respiratory sanatorium.",
+      "script_turns": [
+        {
+          "speaker": "Guide",
+          "text": "Welcome to Brineholm Deep Salt Mine and Respiratory Sanatorium, everyone. Before we step into the hoisting cage, let me clear up a couple of figures that still appear on outdated tourist leaflets. Although our working rock-salt extraction shafts plunge down to 240 metres and the old Victorian ventilation drift sits at 110 metres, the converted visitor gallery and sanatorium we're descending to today lies exactly 185 metres beneath the Cheshire meadows."
+        },
+        {
+          "speaker": "Guide",
+          "text": "Down there, the ambient air stays at a remarkably crisp twelve degrees Celsius year-round. Visitors often assume we chill the caverns to keep historic timber pit-props from warping or to stop brine seepage from spreading, yet clinicians maintain that exact cool, low-humidity microclimate for a medical reason: it suppresses airborne fungal spores while keeping dry micro-crystalline salt aerosols evenly suspended for asthma patients."
+        },
+        {
+          "speaker": "Guide",
+          "text": "A quick word on lift safety before boarding. Historically, twenty-four miners packed onto each deck of the double-deck cage, and last season's brochure still lists a visitor limit of twenty. However, updated underground mine-rescue protocols changed that cap this spring—we now allow a strict maximum of sixteen visitors per descent."
+        },
+        {
+          "speaker": "Guide",
+          "text": "You'll also notice our modern electric winding drum outside the headframe. People often ask whether the original 1884 steam winding engine is still kept behind a bulkhead as an emergency backup, or whether it was scrapped after the 1978 brine-pump failure. In fact, neither—engineers dismantled it carefully in 1981 and transferred the entire cast-iron assembly to the regional industrial museum in Manchester, where it still turns under compressed air."
+        },
+        {
+          "speaker": "Guide",
+          "text": "Before we hand out hard hats, please glance down at your feet. Raw halite grit is surprisingly corrosive to fine leather and turns slick wherever damp brine condenses, so anyone wearing open sandals or smooth dress shoes must collect a pair of rubber-soled overshoes from the lamp-room counter—they slip straight over your own footwear and are included in your ticket."
+        },
+        {
+          "speaker": "Guide",
+          "text": "Now unfold your subterranean lift map showing the six lettered zones, Zones A through F, radiating around the Central Lift Lobby. When the cage gates open, you'll be facing due north toward a colossal carved salt pillar. Step directly north of the Lift Lobby, just beyond that salt pillar, and you'll enter Zone A—our Subterranean Chapel of St. Barbara, complete with chandeliers sculpted from translucent halite."
+        },
+        {
+          "speaker": "Guide",
+          "text": "Turning clockwise to the northeast corner, adjacent to the vaulted acoustic dome, lies Zone B. That's the Brine-Crystal Chamber Concert Stage, where string quartets perform because the rough-hewn salt walls eliminate harsh reverberation. Continue down the east corridor opposite the ventilation intake and you'll pass Zone C, the historic explosives magazine—that gallery is sealed off this month while geotechnical engineers install fresh rock-bolts, so please don't cross the barrier."
+        },
+        {
+          "speaker": "Guide",
+          "text": "Originally, our Halotherapy Inhalation Lounge sat in that east corridor too, rather than where you'll find it today, but cold draughts from the ventilation intake disturbed resting patients. Instead, we relocated the Inhalation Lounge to Zone D, the sheltered southeast alcove just south of the underground tramway."
+        },
+        {
+          "speaker": "Guide",
+          "text": "Continuing clockwise past the illuminated brine pool brings you to Zone E in the southwest chamber—that's our Emergency Refuge and First-Aid Station, stocked with independent oxygen scrubbers and satellite relays. Finally, head north to Zone F, the wide west gallery directly opposite the Lift Lobby, where you can explore our Narrow-Gauge Pony-Haulage Exhibition before riding the cage back to daylight."
+        }
+      ],
+      "questions": [
+        {
+          "number": 11,
+          "type": "FILL_BLANK",
+          "prompt": "Exact depth below ground level of the converted salt-mine visitor gallery and sanatorium: ______ metres (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "185",
+            "one hundred and eighty-five",
+            "one hundred eighty-five"
+          ],
+          "explanation": "240 metres is the working extraction shaft and 110 metres is the Victorian ventilation drift; the visitor gallery sits at 185 metres."
+        },
+        {
+          "number": 12,
+          "type": "MCQ",
+          "prompt": "Why do clinicians keep the subterranean halotherapy caverns at a constant twelve degrees Celsius?",
+          "options": [
+            "A. To stop historic timber pit-props from warping in underground moisture",
+            "B. To prevent mineral brine seepage from expanding across visitor walkways",
+            "C. To inhibit airborne fungal spores while keeping dry salt aerosols suspended"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. To inhibit airborne fungal spores while keeping dry salt aerosols suspended"
+          ],
+          "explanation": "The guide dismisses timber warping and brine seepage as misconceptions, explaining the cool dry air suppresses fungal spores and suspends salt aerosols."
+        },
+        {
+          "number": 13,
+          "type": "FILL_BLANK",
+          "prompt": "Current maximum number of visitors permitted inside the hoisting cage per descent: ______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "16",
+            "sixteen"
+          ],
+          "explanation": "24 was the historic miner capacity and 20 appeared in last season's brochure; updated rescue rules cap each descent at sixteen."
+        },
+        {
+          "number": 14,
+          "type": "MCQ",
+          "prompt": "What became of the mine's original 1884 steam winding engine?",
+          "options": [
+            "A. It was scrapped following the 1978 underground brine-pump failure",
+            "B. It was dismantled and relocated to a regional industrial museum",
+            "C. It remains sealed behind a bulkhead as a standby emergency generator"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. It was dismantled and relocated to a regional industrial museum"
+          ],
+          "explanation": "The guide refutes both scrapping and emergency backup theories, stating engineers transferred it to the regional industrial museum in Manchester in 1981."
+        },
+        {
+          "number": 15,
+          "type": "FILL_BLANK",
+          "prompt": "Protective footwear item visitors in open sandals or smooth shoes must borrow at the lamp room: rubber-soled ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "overshoes"
+          ],
+          "explanation": "Because raw halite grit corrodes leather and gets slick, visitors must borrow rubber-soled overshoes at the lamp-room counter."
+        },
+        {
+          "number": 16,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Where is the Halotherapy Inhalation Lounge currently located?",
+          "options": [
+            "A. Zone A (Directly north of Lift Lobby, beyond carved salt pillar)",
+            "B. Zone B (Northeast corner, adjacent to acoustic dome)",
+            "C. Zone C (East corridor, opposite ventilation intake)",
+            "D. Zone D (Southeast alcove, south of underground tramway)",
+            "E. Zone E (Southwest chamber, clockwise past brine pool)",
+            "F. Zone F (West gallery, directly opposite Lift Lobby)"
+          ],
+          "accepted_answers": [
+            "D",
+            "D. Zone D (Southeast alcove, south of underground tramway)"
+          ],
+          "explanation": "It originally sat in the east corridor (Zone C), but draughts prompted relocation to Zone D, the sheltered southeast alcove south of the tramway."
+        },
+        {
+          "number": 17,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Which zone houses the Subterranean Chapel of St. Barbara?",
+          "options": [
+            "A. Zone A (Directly north of Lift Lobby, beyond carved salt pillar)",
+            "B. Zone B (Northeast corner, adjacent to acoustic dome)",
+            "C. Zone C (East corridor, opposite ventilation intake)",
+            "D. Zone D (Southeast alcove, south of underground tramway)",
+            "E. Zone E (Southwest chamber, clockwise past brine pool)",
+            "F. Zone F (West gallery, directly opposite Lift Lobby)"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Zone A (Directly north of Lift Lobby, beyond carved salt pillar)"
+          ],
+          "explanation": "Directly north of the Lift Lobby, beyond the carved salt pillar, sits Zone A, the Subterranean Chapel of St. Barbara."
+        },
+        {
+          "number": 18,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Where can visitors view the Narrow-Gauge Pony-Haulage Exhibition?",
+          "options": [
+            "A. Zone A (Directly north of Lift Lobby, beyond carved salt pillar)",
+            "B. Zone B (Northeast corner, adjacent to acoustic dome)",
+            "C. Zone C (East corridor, opposite ventilation intake)",
+            "D. Zone D (Southeast alcove, south of underground tramway)",
+            "E. Zone E (Southwest chamber, clockwise past brine pool)",
+            "F. Zone F (West gallery, directly opposite Lift Lobby)"
+          ],
+          "accepted_answers": [
+            "F",
+            "F. Zone F (West gallery, directly opposite Lift Lobby)"
+          ],
+          "explanation": "Zone F, the wide west gallery directly opposite the Lift Lobby, displays the Narrow-Gauge Pony-Haulage Exhibition."
+        },
+        {
+          "number": 19,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Where is the Brine-Crystal Chamber Concert Stage situated?",
+          "options": [
+            "A. Zone A (Directly north of Lift Lobby, beyond carved salt pillar)",
+            "B. Zone B (Northeast corner, adjacent to acoustic dome)",
+            "C. Zone C (East corridor, opposite ventilation intake)",
+            "D. Zone D (Southeast alcove, south of underground tramway)",
+            "E. Zone E (Southwest chamber, clockwise past brine pool)",
+            "F. Zone F (West gallery, directly opposite Lift Lobby)"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Zone B (Northeast corner, adjacent to acoustic dome)"
+          ],
+          "explanation": "Clockwise in the northeast corner, adjacent to the acoustic dome, lies Zone B, the Brine-Crystal Chamber Concert Stage."
+        },
+        {
+          "number": 20,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Which zone contains the Emergency Refuge and First-Aid Station?",
+          "options": [
+            "A. Zone A (Directly north of Lift Lobby, beyond carved salt pillar)",
+            "B. Zone B (Northeast corner, adjacent to acoustic dome)",
+            "C. Zone C (East corridor, opposite ventilation intake)",
+            "D. Zone D (Southeast alcove, south of underground tramway)",
+            "E. Zone E (Southwest chamber, clockwise past brine pool)",
+            "F. Zone F (West gallery, directly opposite Lift Lobby)"
+          ],
+          "accepted_answers": [
+            "E",
+            "E. Zone E (Southwest chamber, clockwise past brine pool)"
+          ],
+          "explanation": "Clockwise past the illuminated brine pool lies Zone E in the southwest chamber, housing the Emergency Refuge and First-Aid Station."
+        }
+      ]
+    },
+    {
+      "part": 3,
+      "title": "Part 3: Cognitive Ergonomics Tutorial on Cockpit Alert Fatigue in Regional Aviation (Q21–30)",
+      "context": "You will hear two aerospace-ergonomics postgraduate students, Priya and Callum, discussing cockpit alert fatigue in regional turboprop aircraft with their supervisor, Dr. Mensah.",
+      "script_turns": [
+        {
+          "speaker": "Dr. Mensah",
+          "text": "Let's unpack your preliminary findings on flight-deck alert fatigue across regional turboprop fleets. Priya, you spent last week auditing sixty hours of de-identified flight-data and cockpit-audio logs—did anything jump out that contradicted the standard literature?"
+        },
+        {
+          "speaker": "Priya",
+          "text": "Quite a bit, actually. I'd expected crews to mute low-priority hydraulic captions during cruise, or to find a stark gap between captains and first officers. What genuinely threw me was that forty-seven percent of all master-caution chimes weren't genuine hardware failures at all—they were transient sensor glitches during rapid descents into icing conditions. Pilots were cancelling the chime out of sheer reflex within half a second, before even glancing up at the annunciator panel."
+        },
+        {
+          "speaker": "Callum",
+          "text": "Classic cry-wolf habituation. Once crews learn that nearly every amber chime is a false alarm, their reaction time to a genuine bleed-air leak stretches dangerously."
+        },
+        {
+          "speaker": "Priya",
+          "text": "Exactly—which is why I'm tempted to recommend shifting secondary cautions off the audio channel altogether and delivering them via subtle tactile pulses in the control yoke instead."
+        },
+        {
+          "speaker": "Callum",
+          "text": "I can see the appeal of freeing up pilots' ears when ATC radio chatter is relentless, don't get me wrong. My reservation is that regional turboprops experience heavy airframe buffeting in rough crosswinds—a subtle haptic vibration could easily get masked by ordinary control-column shudder, leaving the crew completely unaware."
+        },
+        {
+          "speaker": "Dr. Mensah",
+          "text": "That's a very sharp operational critique, Callum. Rather than adding new sensory channels prematurely, shouldn't we look at phase-of-flight inhibition logic? What's your consensus on suppressing non-critical maintenance advisories below one thousand feet on final approach?"
+        },
+        {
+          "speaker": "Priya",
+          "text": "I'm completely sold on automatic suppression below a thousand feet—colour-coding amber versus cyan captions isn't enough when a pilot's visual scan is locked onto the runway threshold."
+        },
+        {
+          "speaker": "Callum",
+          "text": "Agreed. Obviously you'd never allow a manual switch to silence stall or terrain warnings, yet holding back routine lavatory-sensor or galley-bus advisories until after touchdown keeps cognitive bandwidth clear when it matters most."
+        },
+        {
+          "speaker": "Dr. Mensah",
+          "text": "Good—we're all aligned on phase-of-flight inhibition. Now let's critique the four published mitigation studies you've shortlisted for your literature review. Starting with the Zurich Regional Simulator Trial—Callum?"
+        },
+        {
+          "speaker": "Callum",
+          "text": "On paper their harmonic multi-tone alert suite looked elegant, except their acoustic engineers calibrated the pitches in an anechoic studio and completely forgot the low-frequency propeller blade-pass hum inside older turboprop cockpits—it drowned out half the softer advisory tones."
+        },
+        {
+          "speaker": "Priya",
+          "text": "Next is the Montreal Commuter Fleet Audit. They implemented aggressive software filtering that slashed nuisance chimes by seventy percent, which initially looked like a triumph—until an incident review revealed the filter also suppressed early voltage-drop warnings, delaying crew recognition of a cascading electrical fault."
+        },
+        {
+          "speaker": "Dr. Mensah",
+          "text": "A textbook demonstration of the false-alarm versus missed-detection trade-off. What about the Leeds Cognitive-Load Study?"
+        },
+        {
+          "speaker": "Priya",
+          "text": "Their statistical modelling was immaculate, yet when I checked the methods appendix, every single participant was a well-rested undergraduate student flying a desktop sim at 10 a.m.—nothing like a regional crew wrapping up their fourth night sector in freezing rain."
+        },
+        {
+          "speaker": "Callum",
+          "text": "Whereas the Toulouse Glass-Cockpit Retrofit actually used line pilots in full-motion sims. Crews improved dramatically during the first two weeks of trials, though as soon as instructors injected a sudden crosswind go-around with an engine failure, pilots abandoned the new hierarchical checklist and reverted straight to their old scan habits."
+        },
+        {
+          "speaker": "Dr. Mensah",
+          "text": "Spot on across all four. Turning to your own qualitative follow-up with active regional captains: you originally proposed interviewing thirty pilots, didn't you? Trim that down to eighteen—transcribing and coding thirty semi-structured interviews properly would swamp your dissertation timetable."
+        },
+        {
+          "speaker": "Priya",
+          "text": "Eighteen captains is far more manageable. Callum, for the simulator leg, are we sticking with heart-rate variability alongside eye-tracking to detect cognitive tunnelling?"
+        },
+        {
+          "speaker": "Callum",
+          "text": "Actually, I've changed my mind on heart-rate variability—it lags by several seconds after an alert fires. Tracking pupil dilation through the eye-tracker gives us an instantaneous, non-invasive measure of mental workload spikes instead."
+        },
+        {
+          "speaker": "Dr. Mensah",
+          "text": "Smart switch—pupil dilation pairs cleanly with gaze fixation. One last administrative point: you had 31 October pencilled in for submitting your revised ethics protocol, right? The departmental review board just moved its autumn sitting forward, so your hard deadline is now 24 October."
+        }
+      ],
+      "questions": [
+        {
+          "number": 21,
+          "type": "MCQ",
+          "prompt": "What aspect of the regional turboprop flight-deck logs most surprised Priya?",
+          "options": [
+            "A. Senior captains noticed visual amber warnings significantly faster than first officers",
+            "B. Almost half of all master-caution chimes stemmed from transient sensor glitches rather than real faults",
+            "C. Crews routinely muted low-priority hydraulic captions during the cruise phase"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Almost half of all master-caution chimes stemmed from transient sensor glitches rather than real faults"
+          ],
+          "explanation": "Priya expected muted hydraulic captions or captain/FO gaps, but was thrown by 47% of master-caution chimes being transient sensor glitches."
+        },
+        {
+          "number": 22,
+          "type": "MCQ",
+          "prompt": "What is Callum's attitude toward Priya's suggestion of using tactile control-yoke pulses for secondary alerts?",
+          "options": [
+            "A. He endorses rolling it out across regional turboprop fleets immediately",
+            "B. He rejects the principle of reducing auditory cockpit clutter as unnecessary",
+            "C. He sees merit in easing radio congestion but fears turbulence could disguise the vibrations"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. He sees merit in easing radio congestion but fears turbulence could disguise the vibrations"
+          ],
+          "explanation": "Callum acknowledges freeing up pilots' ears is appealing, yet warns airframe buffeting in crosswinds could mask subtle haptic pulses."
+        },
+        {
+          "number": 23,
+          "type": "MCQ",
+          "prompt": "What alert-management principle do Dr. Mensah, Priya, and Callum all agree on?",
+          "options": [
+            "A. Routine maintenance advisories should be automatically suppressed below one thousand feet on approach",
+            "B. Pilots should receive a manual override switch to mute stall warnings in heavy workload",
+            "C. Differentiating caption colours alone is sufficient to prevent visual overload near touchdown"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Routine maintenance advisories should be automatically suppressed below one thousand feet on approach"
+          ],
+          "explanation": "All three align on phase-of-flight inhibition suppressing non-critical advisories below 1,000 feet, rejecting manual stall mutes and colour-only cues."
+        },
+        {
+          "number": 24,
+          "type": "MATCHING",
+          "prompt": "Match the Zurich Regional Simulator Trial to the methodological or design flaw identified in the tutorial:",
+          "options": [
+            "A. Cut nuisance alerts but inadvertently delayed recognition of a cascading electrical failure",
+            "B. Failed to capture operational fatigue because participants were rested university students",
+            "C. Achieved accuracy gains only after pilots completed forty hours of transition training",
+            "D. Produced early improvements that vanished when crews faced high-workload emergencies",
+            "E. Ignored masking by low-frequency turboprop cabin noise when selecting alert pitches"
+          ],
+          "accepted_answers": [
+            "E",
+            "E. Ignored masking by low-frequency turboprop cabin noise when selecting alert pitches"
+          ],
+          "explanation": "Callum notes the Zurich trial calibrated chimes in an anechoic studio and overlooked turboprop blade-pass hum drowning out softer tones."
+        },
+        {
+          "number": 25,
+          "type": "MATCHING",
+          "prompt": "Match the Montreal Commuter Fleet Audit to the operational drawback identified in the tutorial:",
+          "options": [
+            "A. Cut nuisance alerts but inadvertently delayed recognition of a cascading electrical failure",
+            "B. Failed to capture operational fatigue because participants were rested university students",
+            "C. Achieved accuracy gains only after pilots completed forty hours of transition training",
+            "D. Produced early improvements that vanished when crews faced high-workload emergencies",
+            "E. Ignored masking by low-frequency turboprop cabin noise when selecting alert pitches"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Cut nuisance alerts but inadvertently delayed recognition of a cascading electrical failure"
+          ],
+          "explanation": "Priya explains aggressive filtering cut nuisance chimes by 70% yet suppressed early voltage-drop alerts during a cascading electrical fault."
+        },
+        {
+          "number": 26,
+          "type": "MATCHING",
+          "prompt": "Match the Leeds Cognitive-Load Study to the validity limitation identified in the tutorial:",
+          "options": [
+            "A. Cut nuisance alerts but inadvertently delayed recognition of a cascading electrical failure",
+            "B. Failed to capture operational fatigue because participants were rested university students",
+            "C. Achieved accuracy gains only after pilots completed forty hours of transition training",
+            "D. Produced early improvements that vanished when crews faced high-workload emergencies",
+            "E. Ignored masking by low-frequency turboprop cabin noise when selecting alert pitches"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Failed to capture operational fatigue because participants were rested university students"
+          ],
+          "explanation": "Priya points out every participant was a well-rested undergraduate flying at 10 a.m., unlike fatigued night-sector crews."
+        },
+        {
+          "number": 27,
+          "type": "MATCHING",
+          "prompt": "Match the Toulouse Glass-Cockpit Retrofit to the behavioural limitation identified in the tutorial:",
+          "options": [
+            "A. Cut nuisance alerts but inadvertently delayed recognition of a cascading electrical failure",
+            "B. Failed to capture operational fatigue because participants were rested university students",
+            "C. Achieved accuracy gains only after pilots completed forty hours of transition training",
+            "D. Produced early improvements that vanished when crews faced high-workload emergencies",
+            "E. Ignored masking by low-frequency turboprop cabin noise when selecting alert pitches"
+          ],
+          "accepted_answers": [
+            "D",
+            "D. Produced early improvements that vanished when crews faced high-workload emergencies"
+          ],
+          "explanation": "Callum observes pilots improved for two weeks but reverted to old scan habits during a crosswind go-around with an engine failure."
+        },
+        {
+          "number": 28,
+          "type": "FILL_BLANK",
+          "prompt": "Revised target sample of active regional captains for the semi-structured interviews: ______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "18",
+            "eighteen"
+          ],
+          "explanation": "They originally planned thirty interviews, but Dr. Mensah instructs them to trim the sample to eighteen."
+        },
+        {
+          "number": 29,
+          "type": "FILL_BLANK",
+          "prompt": "Physiological indicator Callum selects instead of heart-rate variability to track real-time workload spikes: ______ dilation (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "pupil"
+          ],
+          "explanation": "Callum rejects heart-rate variability because of its lag and switches to tracking pupil dilation via the eye-tracker."
+        },
+        {
+          "number": 30,
+          "type": "FILL_BLANK",
+          "prompt": "Revised submission deadline for the departmental ethics protocol: ______ October (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "24",
+            "24th",
+            "twenty-four"
+          ],
+          "explanation": "31 October was the original date, but the review board moved its sitting forward to 24 October."
+        }
+      ]
+    },
+    {
+      "part": 4,
+      "title": "Part 4: Cryptochrome Quantum Spin Dynamics in Avian Magnetoreception (Q31–40)",
+      "context": "You will hear a biophysics lecture examining how nocturnal migratory songbirds detect Earth's geomagnetic field via light-activated cryptochrome proteins and quantum radical-pair spin dynamics.",
+      "script_turns": [
+        {
+          "speaker": "Prof. Eleanor Vance",
+          "text": "Good morning, everyone. Every autumn, solitary juvenile European robins—birds that have never flown the route before—launch into the night sky and navigate thousands of kilometres across darkened continents. To hold a steady migratory heading when cloud cover obscures the stars, these songbirds rely on an internal geomagnetic sensor. Yet Earth's magnetic field is astonishingly feeble—roughly fifty microtesla, over a hundred times weaker than a household fridge magnet—so explaining how warm biological tissue even registers it has challenged biophysicists for half a century."
+        },
+        {
+          "speaker": "Prof. Eleanor Vance",
+          "text": "Firstly, behavioural experiments inside orientation cages revealed a striking clue: the avian magnetic sensor does not behave like a hiker's polarity compass that distinguishes magnetic north from south. Instead, robins sense the axial tilt of geomagnetic field lines dipping into Earth's crust relative to the pull of gravity—meaning they possess an inclination compass that distinguishes poleward from equatorward directions."
+        },
+        {
+          "speaker": "Prof. Eleanor Vance",
+          "text": "Moving on to the anatomical and molecular machinery behind this compass, researchers noticed that robins lose their directional bearings completely in total darkness or under pure red illumination. The compass only switches on when short-wavelength blue photons strike specialised double-cone photoreceptor cells inside the bird's retina. Embedded within those retinal cells sits the prime molecular suspect: a light-sensitive flavoprotein known as cryptochrome 4."
+        },
+        {
+          "speaker": "Prof. Eleanor Vance",
+          "text": "How, then, can a single protein translate a tiny magnetic field into a neural signal? When a blue photon excites the flavin cofactor nestled at the heart of cryptochrome 4, an electron leaps rapidly along a precisely spaced chain of tryptophan residues. This ultrafast jump leaves two unpaired electrons spatially separated across the molecule, creating what quantum chemists term a spin-correlated radical pair."
+        },
+        {
+          "speaker": "Prof. Eleanor Vance",
+          "text": "Notably, because those two unpaired electrons originate from the same molecular bond, their intrinsic quantum spins remain entangled, oscillating coherently between an antiparallel singlet state and a parallel triplet state. Driven by tiny magnetic hyperfine interactions with neighbouring nitrogen and hydrogen nuclei inside the protein, this quantum oscillation is exquisitely sensitive to external fields. Although Earth's geomagnetic field is far too weak to break chemical bonds or physically twist a protein open, it subtly tilts the rate of interconversion between singlet and triplet states depending on how the protein is aligned with the field lines. Consequently, as a robin tilts its head, the relative yield of downstream signalling products shifts across the eye, potentially overlaying a faint light-or-dark directional pattern onto its normal vision. In vitro spectroscopy has even shown that purified robin cryptochrome 4 responds far more sharply to magnetic fields than equivalent proteins isolated from non-migratory chickens or pigeons."
+        },
+        {
+          "speaker": "Prof. Eleanor Vance",
+          "text": "However, extraordinary claims in quantum biology demand extraordinary experimental proof. The most persuasive behavioural test came from exposing caged robins to ultra-weak oscillating radiofrequency noise in the megahertz band—comparable to background static leaked by ordinary laboratory electronics. Classical compass models built around tiny iron-oxide crystals are completely immune to such minuscule radio waves, yet robins became wholly disoriented, precisely because oscillating megahertz fields resonate with and scramble electron spin transitions."
+        },
+        {
+          "speaker": "Prof. Eleanor Vance",
+          "text": "Furthermore, biophysicists still wrestle with a formidable thermodynamic paradox. For the geomagnetic field to imprint a measurable directional bias on the radical pair, quantum spin coherence must persist for at least one microsecond. Inside a warm, jostling, water-filled avian cell at forty degrees Celsius, molecular collisions normally trigger rapid thermal decoherence that wipes out fragile quantum states orders of magnitude faster. Understanding how the rigid protein pocket around cryptochrome 4 shields spin states from surrounding thermal vibrations remains an intense frontier of spectroscopy."
+        },
+        {
+          "speaker": "Prof. Eleanor Vance",
+          "text": "In contrast to this light-dependent retinal compass, migratory birds also employ a second, independent magnetic sense to establish geographic position—their equivalent of a map rather than a compass. Severing the ophthalmic branch of the trigeminal nerve, which innervates iron-rich mineral deposits in the upper beak, leaves a robin's directional compass untouched yet strips away its ability to correct for sideways wind displacement."
+        },
+        {
+          "speaker": "Prof. Eleanor Vance",
+          "text": "In conclusion, while the radical-pair mechanism inside retinal cryptochrome 4 stands as our most compelling explanation for the avian inclination compass, it is clearly only half of a dual-sensory navigational suite—and cracking how living proteins preserve quantum spin coherence at body temperature could eventually inspire room-temperature solid-state magnetometers far beyond ornithology."
+        }
+      ],
+      "questions": [
+        {
+          "number": 31,
+          "type": "FILL_BLANK",
+          "prompt": "Category of directional sensor used by robins, which gauges the dip angle of geomagnetic lines against gravity: an ______ compass (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "inclination"
+          ],
+          "explanation": "Prof. Vance contrasts it with a polarity compass, explaining robins use an inclination compass distinguishing poleward from equatorward tilt."
+        },
+        {
+          "number": 32,
+          "type": "FILL_BLANK",
+          "prompt": "Ocular tissue hosting the double-cone photoreceptors where cryptochrome 4 is concentrated: the ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "retina"
+          ],
+          "explanation": "Short-wavelength photons strike double-cone photoreceptor cells inside the bird's retina, where cryptochrome 4 sits."
+        },
+        {
+          "number": 33,
+          "type": "FILL_BLANK",
+          "prompt": "Portion of the visible spectrum necessary to trigger the electron-transfer reaction in cryptochrome 4: ______ light (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "blue"
+          ],
+          "explanation": "Robins lose bearings in darkness or pure red illumination; the compass activates when short-wavelength blue photons excite the flavin cofactor."
+        },
+        {
+          "number": 34,
+          "type": "FILL_BLANK",
+          "prompt": "Series of amino-acid building blocks guiding electron hopping away from the excited flavin core: ______ residues (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "tryptophan"
+          ],
+          "explanation": "An excited electron leaps rapidly along a precisely spaced chain of tryptophan residues to form a spatially separated radical pair."
+        },
+        {
+          "number": 35,
+          "type": "MCQ",
+          "prompt": "By what mechanism does Earth's feeble magnetic field generate a biological signal in cryptochrome 4?",
+          "options": [
+            "A. It mechanically rotates the flavoprotein to force open adjacent ion channels",
+            "B. It alters the singlet-to-triplet spin conversion ratio, changing chemical product yields",
+            "C. It shifts the absorption peak of retinal photoreceptors toward red wavelengths"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. It alters the singlet-to-triplet spin conversion ratio, changing chemical product yields"
+          ],
+          "explanation": "The field is too weak to twist proteins or break bonds; instead, it tilts interconversion between singlet and triplet states, altering downstream signalling yields."
+        },
+        {
+          "number": 36,
+          "type": "FILL_BLANK",
+          "prompt": "Type of low-level megahertz electromagnetic disturbance whose disorienting effect on robins supports the quantum model: ______ noise (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "radiofrequency"
+          ],
+          "explanation": "Ultra-weak oscillating radiofrequency noise disrupts spin transitions and disorients robins, whereas iron-oxide crystal models would be unaffected."
+        },
+        {
+          "number": 37,
+          "type": "FILL_BLANK",
+          "prompt": "Minimum timescale over which electron spin correlation must endure to detect Earth's field: one ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "microsecond"
+          ],
+          "explanation": "Prof. Vance states quantum spin coherence must persist for at least one microsecond to imprint a measurable directional bias."
+        },
+        {
+          "number": 38,
+          "type": "FILL_BLANK",
+          "prompt": "Cellular thermodynamic phenomenon caused by warm molecular collisions that threatens fragile spin states: thermal ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "decoherence"
+          ],
+          "explanation": "Inside a 40°C water-filled cell, molecular collisions normally trigger rapid thermal decoherence."
+        },
+        {
+          "number": 39,
+          "type": "FILL_BLANK",
+          "prompt": "Anatomical structure innervated by the trigeminal nerve that underpins the bird's separate positional map sense: the upper ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "beak"
+          ],
+          "explanation": "The ophthalmic branch of the trigeminal nerve innervates iron-rich mineral deposits in the upper beak for positional map sensing."
+        },
+        {
+          "number": 40,
+          "type": "MCQ",
+          "prompt": "What overarching assessment does Prof. Vance offer at the close of the lecture?",
+          "options": [
+            "A. Retinal cryptochrome 4 alone explains both compass orientation and positional map navigation",
+            "B. Laboratory radiofrequency studies have disproved the viability of quantum effects in warm tissue",
+            "C. Radical-pair dynamics best explain the avian compass, though how proteins protect spin coherence remains unsolved"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Radical-pair dynamics best explain the avian compass, though how proteins protect spin coherence remains unsolved"
+          ],
+          "explanation": "Prof. Vance concludes the radical-pair model is the strongest compass explanation within a dual-sensory suite, while preserving coherence at body temperature remains an open frontier."
+        }
+      ]
+    }
+  ]
+}

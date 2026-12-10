@@ -1,0 +1,793 @@
+{
+  "mock_number": 8,
+  "exam_standard": "2026 CD-IELTS",
+  "pool_type": "practice_bank",
+  "difficulty_tier": "hard_band9",
+  "slug": "listening-hard-practice-08",
+  "title": "Hard Practice 08 — Ceramic Kiln Relocation, Floating Harbour Dockyard & Atmospheric Rivers",
+  "duration_minutes": 30,
+  "sections_json": [
+    {
+      "part": 1,
+      "title": "Part 1: Contracting Specialist Riggers to Relocate a Three-Phase Electric Pottery Kiln (Q1–10)",
+      "context": "You will hear a telephone conversation between a studio potter and a heavy-rigging coordinator arranging the specialist relocation of a three-phase electric ceramic kiln.",
+      "script_turns": [
+        {
+          "speaker": "Coordinator",
+          "text": "Good morning, Apex Specialist Rigging, Hannah speaking. How can I help you today?"
+        },
+        {
+          "speaker": "Potter",
+          "text": "Morning, Hannah. I'm moving my ceramics workshop across Bristol next month and I need an experienced crew to shift a top-loading three-phase electric kiln. It's far too fragile for ordinary removal vans."
+        },
+        {
+          "speaker": "Coordinator",
+          "text": "You're wise not to risk a standard man-and-van—one jolt on a kerb can shear the element grooves right out of the brickwork. Let's open a job sheet. Who should I list as the lead contract holder?"
+        },
+        {
+          "speaker": "Potter",
+          "text": "We trade as Redland Clay Collective, and my co-founder Tom Aldridge handles our social media—actually, don't put Aldridge on the contract because he's away in Cornwall that week. List it under my surname: Kowalski, spelled K-O-W-A-L-S-K-I."
+        },
+        {
+          "speaker": "Coordinator",
+          "text": "Kowalski, got it. Now, what's the dry weight of the kiln once you've emptied out the silicon-carbide shelves and kiln furniture?"
+        },
+        {
+          "speaker": "Potter",
+          "text": "Fully stacked with glaze ware and props it's about 420 kilograms. Without the shelves I thought it was 380—wait, I'm looking at the manufacturer's rating plate on the side casing now. That 380 figure was for the downdraught gas model we nearly bought. Our electric chamber is exactly 345 kilograms dry."
+        },
+        {
+          "speaker": "Coordinator",
+          "text": "345 kilograms is well within our air-ride skate capacity, so we won't need a full gantry. Where are we lifting it from, and where's the new unit?"
+        },
+        {
+          "speaker": "Potter",
+          "text": "We're leaving a basement studio in Bedminster—postcode BS3 4QL—and moving into a ground-floor light-industrial bay near St Philip's Marsh. The estate office gave me BS2 0RT on the brochure—sorry, no, 0RT is the estate security gatehouse at the main roundabout. Our actual bay postcode is BS2 0RN."
+        },
+        {
+          "speaker": "Coordinator",
+          "text": "BS2 0RN, noted. Because you're coming out of a basement at the old studio, I need the exact width of the narrowest corridor or doorway along the exit route. Your kiln jacket's roughly ninety-two centimetres wide, isn't it?"
+        },
+        {
+          "speaker": "Potter",
+          "text": "Spot on—ninety-two centimetres across the steel bands. Originally I measured the narrowest hallway door at 105 centimetres, which felt tight, though my landlord let me pry off the decorative timber beading yesterday, so we've now got a clear 108 centimetres from jamb to jamb."
+        },
+        {
+          "speaker": "Coordinator",
+          "text": "108 centimetres gives our crew eight centimetres of clearance on each side, which is plenty. Right, let's talk pricing. A basic two-rigger ground-floor transfer starts at £680, and jobs requiring a lorry-mounted HIAB crane jump to £920. Since your new bay has wide double doors at street level and we only need our stair-climber out of the basement, your revised all-in quote comes to £740—not £920."
+        },
+        {
+          "speaker": "Potter",
+          "text": "£740 sounds completely fair. Should I pull the soft insulating firebricks out of the kiln wall beforehand to lighten the lift?"
+        },
+        {
+          "speaker": "Coordinator",
+          "text": "Definitely not! People try that all the time and end up regretting it. Those lightweight insulating firebricks become remarkably brittle after dozens of stoneware firings—if you prise them out individually, the mortar edges crumble in your hands. Instead, we pack high-density foam wedges tight inside the chamber so the bricks stay braced as one rigid block inside the steel jacket."
+        },
+        {
+          "speaker": "Potter",
+          "text": "Glad I asked—I'd have made a proper mess of it. When can your team fit us in? Ideally Friday 19 June."
+        },
+        {
+          "speaker": "Coordinator",
+          "text": "Friday 19 June is open. We'd normally arrive at 8:00 a.m. to beat the commuter traffic, or 8:30 a.m. if there's a school-run parking restriction."
+        },
+        {
+          "speaker": "Potter",
+          "text": "Actually, wait—the industrial estate roller shutters at St Philip's don't unlock until 9:00, and the caretaker needs ten minutes to clear the loading apron. Could we schedule your crew for 9:15 a.m. instead?"
+        },
+        {
+          "speaker": "Coordinator",
+          "text": "9:15 a.m. on Friday 19 June works fine. Two quick preparation points before we wrap up. First, our riggers can unbolt your overhead fume-extraction canopy and tape down the digital thermocouple controller on the lid, however we aren't legally permitted to touch live three-phase tails. You'll need a certified electrician to isolate and disconnect the armoured cable from the rotary switch before we arrive."
+        },
+        {
+          "speaker": "Potter",
+          "text": "Understood—my electrician's already booked for Thursday afternoon. What about the Victorian quarry tiles in our old hallway? The landlord's obsessed with them."
+        },
+        {
+          "speaker": "Coordinator",
+          "text": "Don't worry, we never roll heavy skates straight over ceramic tiles, and corrugated cardboard just shreds under load. We'll lay interlocking plywood sheets along the entire corridor to spread the point weight evenly."
+        },
+        {
+          "speaker": "Potter",
+          "text": "Brilliant. Do you have a booking reference I can put on the deposit transfer?"
+        },
+        {
+          "speaker": "Coordinator",
+          "text": "Yes—ignore the provisional estimate code QT-119 on our email header; your live job reference is RG-482. Pop RG-482 in the payment reference and we'll see you at 9:15 on the nineteenth."
+        }
+      ],
+      "questions": [
+        {
+          "number": 1,
+          "type": "FILL_BLANK",
+          "prompt": "Surname of the potter listed as lead contract holder for the kiln relocation: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "Kowalski"
+          ],
+          "explanation": "Tom Aldridge is away in Cornwall, so the caller asks to register the contract under his own surname, Kowalski (K-O-W-A-L-S-K-I)."
+        },
+        {
+          "number": 2,
+          "type": "FILL_BLANK",
+          "prompt": "Verified dry weight of the three-phase electric kiln without shelves: ______ kilograms (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "345",
+            "three hundred and forty-five"
+          ],
+          "explanation": "420 kg is fully stacked and 380 kg was the gas model; the rating plate confirms 345 kilograms dry."
+        },
+        {
+          "number": 3,
+          "type": "FILL_BLANK",
+          "prompt": "Exact postcode of the new ground-floor industrial bay near St Philip's Marsh: ______ (WRITE LETTERS AND NUMBERS)",
+          "options": [],
+          "accepted_answers": [
+            "BS2 0RN",
+            "BS20RN"
+          ],
+          "explanation": "BS3 4QL is the old Bedminster studio and BS2 0RT is the estate security gatehouse; the new bay is BS2 0RN."
+        },
+        {
+          "number": 4,
+          "type": "FILL_BLANK",
+          "prompt": "Clear width of the narrowest exit doorway after removing the timber beading: ______ centimetres (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "108",
+            "one hundred and eight"
+          ],
+          "explanation": "It originally measured 105 cm, but removing the decorative beading widened the clearance to 108 centimetres."
+        },
+        {
+          "number": 5,
+          "type": "FILL_BLANK",
+          "prompt": "Revised all-inclusive rigging quote without a lorry-mounted crane: £______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "740",
+            "seven hundred and forty"
+          ],
+          "explanation": "£680 is a basic ground-floor move and £920 includes a HIAB crane; using a stair-climber only brings the quote to £740."
+        },
+        {
+          "number": 6,
+          "type": "MCQ",
+          "prompt": "Why does Hannah advise against removing the kiln's insulating firebricks before transit?",
+          "options": [
+            "A. Removing the bricks voids the manufacturer's electrical safety warranty",
+            "B. The outer steel casing warps without the downward weight of the bricks",
+            "C. Fired insulating bricks are brittle and crumble along their edges if handled separately"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Fired insulating bricks are brittle and crumble along their edges if handled separately"
+          ],
+          "explanation": "Hannah warns that fired insulating bricks become brittle and crumble along mortar edges when prised out individually, so foam wedges keep them braced together."
+        },
+        {
+          "number": 7,
+          "type": "FILL_BLANK",
+          "prompt": "Confirmed crew arrival time on Friday 19 June: ______ a.m. (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "9:15",
+            "9.15"
+          ],
+          "explanation": "8:00 and 8:30 are rejected because the estate shutters open at 9:00 and need ten minutes to clear; they agree on 9:15 a.m."
+        },
+        {
+          "number": 8,
+          "type": "MCQ",
+          "prompt": "What preparation task must be completed by a third-party specialist before the riggers arrive?",
+          "options": [
+            "A. Isolating and disconnecting the hardwired three-phase power cable",
+            "B. Unbolting the overhead fume-extraction canopy above the kiln",
+            "C. Securing the digital thermocouple controller mounted on the lid"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Isolating and disconnecting the hardwired three-phase power cable"
+          ],
+          "explanation": "The riggers can unbolt the canopy and tape the lid controller, but a certified electrician must isolate and disconnect the armoured three-phase cable."
+        },
+        {
+          "number": 9,
+          "type": "FILL_BLANK",
+          "prompt": "Material of the interlocking protective sheets laid across the quarry-tiled hallway: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "plywood"
+          ],
+          "explanation": "Hannah rejects corrugated cardboard because it shreds under load, explaining they lay interlocking plywood sheets instead."
+        },
+        {
+          "number": 10,
+          "type": "FILL_BLANK",
+          "prompt": "Live job reference code to include on the deposit bank transfer: ______ (WRITE LETTERS AND NUMBERS)",
+          "options": [],
+          "accepted_answers": [
+            "RG-482",
+            "RG482"
+          ],
+          "explanation": "QT-119 is only the provisional estimate code; Hannah confirms the live job reference is RG-482."
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "title": "Part 2: Historic Floating Drydock Maritime Engineering Park Orientation (Q11–20)",
+      "context": "You will hear a heritage-park curator welcoming visitors to a restored floating drydock maritime engineering park and explaining the layout plan.",
+      "script_turns": [
+        {
+          "speaker": "Curator",
+          "text": "Good afternoon everyone, and welcome aboard the Albion Floating Drydock Maritime Engineering Park. Before we spread out across the quayside, let's get a couple of historical dates straight, because the town guidebook still prints an old error. The harbour trust commissioned the blueprints for this wrought-iron caisson dock in 1898, yet labour disputes and steel shortages delayed construction—so the dock itself wasn't actually launched until 1904, not 1898."
+        },
+        {
+          "speaker": "Curator",
+          "text": "Visitors often ask why Victorian engineers bothered building a self-floating steel cradle when masonry graving docks already lined the riverbank. The answer lies in the estuary mud beneath our feet. Tidal siltation repeatedly choked the fixed stone docks, forcing expensive dredging every winter. By contrast, a floating drydock could simply be towed out to deeper berths whenever silt accumulated in the inner basin—saving the port authority a fortune."
+        },
+        {
+          "speaker": "Curator",
+          "text": "Down inside the pontoon tanks, we've kept two of the original coal-fired centrifugal ballast pumps alongside the modern electric set. Today's electric pumps can lift a three-thousand-tonne coaster clear of the waterline in thirty-five minutes. People guess the Victorian steam pumps must've taken four hours, though in fact they were surprisingly brisk: they raised a full-sized freighter in eighty-five minutes—sorry, wait, I'm quoting the figure for our smaller trawler dock downriver! This main Albion caisson actually took 110 minutes to pump dry."
+        },
+        {
+          "speaker": "Curator",
+          "text": "Now for two quick operational updates for today's visit. First, our live Rivet-Heating Forge Demonstration has moved indoors to the covered slips. It's nothing to do with our coal supply or heritage insurance—it's simply that gusty south-westerly winds are blowing red-hot embers straight across the yard toward the timber rigging loft. Second, if you're catching the heritage harbour-tug ferry back to the city pier, please note that the 4:30 p.m. sailing printed on your leaflet has changed to 4:10 p.m. because of today's unusually low spring tide over the harbour sill."
+        },
+        {
+          "speaker": "Curator",
+          "text": "Right, unfold your park layout plan, where six lettered zones—Zones A through F—ring the Central Pontoon Deck where we're standing. Let's trace them carefully so nobody gets lost. Directly north of the Central Pontoon Deck, right adjacent to the tall Steam Derrick crane, is Zone B—the Submerged Ballast-Valve Control Gallery. Originally that control room sat on the eastern quay, before a storm surge convinced engineers to mount it high beside the derrick."
+        },
+        {
+          "speaker": "Curator",
+          "text": "If you walk clockwise from the derrick along the eastern quay wall, just past the Bollard Promenade, you'll reach Zone C. That glazed pavilion houses our Scale-Model Hydrodynamics Tank, where school groups test hull drag in miniature wave channels. Keep heading south from there, past the long Timber Mould Loft, and down on the south-east slipway lies Zone D—the Copper-Sheathing and Hull-Scraping Workshop, where shipwrights still hand-hammer bronze tacks onto oak planking."
+        },
+        {
+          "speaker": "Curator",
+          "text": "Now cross to the western side of the harbour basin. We originally planned to tuck our Maritime Sound-Archive Listening Cabin into Zone F, the west inner berth directly opposite Zone C, however vibrating diesel engines from working harbour tugs ruined the audio recordings. Instead, we moved the Maritime Sound-Archive Listening Cabin to Zone E, up on the quieter south-west embankment overlooking the Tidal Sluice—leaving Zone F empty for visiting workboats."
+        },
+        {
+          "speaker": "Curator",
+          "text": "Finally, follow the quayside north from the sluice right up to the north-west corner opposite the Caisson Gate: that broad cobbled apron is Zone A, our Hydraulic Capstan and Chain-Testing Yard, where you can watch a twenty-tonne anchor link tensioned on the original 1912 proof bed. Enjoy the park, and don't miss that 4:10 ferry!"
+        }
+      ],
+      "questions": [
+        {
+          "number": 11,
+          "type": "FILL_BLANK",
+          "prompt": "Actual launch year of the Albion floating wrought-iron caisson drydock: ______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "1904"
+          ],
+          "explanation": "1898 was when the blueprints were commissioned; delays meant the floating drydock was not launched until 1904."
+        },
+        {
+          "number": 12,
+          "type": "MCQ",
+          "prompt": "What primary operational advantage did the floating drydock offer over fixed stone graving docks in this estuary?",
+          "options": [
+            "A. It could be towed to deeper moorings whenever silt built up in the basin",
+            "B. It required no mechanical pumps to evacuate seawater from the hull cradle",
+            "C. It could accommodate warships twice the length of traditional masonry docks"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. It could be towed to deeper moorings whenever silt built up in the basin"
+          ],
+          "explanation": "Tidal siltation repeatedly choked fixed stone docks, whereas the floating drydock could be towed to deeper berths."
+        },
+        {
+          "number": 13,
+          "type": "FILL_BLANK",
+          "prompt": "Time taken by the original steam pumps to lift a freighter dry in the main Albion caisson: ______ minutes (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "110",
+            "one hundred and ten"
+          ],
+          "explanation": "35 minutes is for modern electric pumps and 85 minutes was for the smaller trawler dock; the main caisson took 110 minutes."
+        },
+        {
+          "number": 14,
+          "type": "MCQ",
+          "prompt": "Why has the Rivet-Heating Forge Demonstration been moved indoors to the covered slips today?",
+          "options": [
+            "A. High tides delayed the coal delivery to the quayside bunker",
+            "B. Heritage insurers banned open-hearth fires near historic lifeboats",
+            "C. Strong south-westerly gusts are carrying sparks toward the timber rigging loft"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Strong south-westerly gusts are carrying sparks toward the timber rigging loft"
+          ],
+          "explanation": "The curator rules out coal and insurance, explaining that gusty south-westerly winds are blowing embers toward the timber rigging loft."
+        },
+        {
+          "number": 15,
+          "type": "FILL_BLANK",
+          "prompt": "Revised departure time of the heritage harbour-tug ferry to the city pier: ______ p.m. (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "4:10",
+            "4.10"
+          ],
+          "explanation": "The printed 4:30 p.m. sailing has been moved forward to 4:10 p.m. due to the low spring tide."
+        },
+        {
+          "number": 16,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Where is the Submerged Ballast-Valve Control Gallery located?",
+          "options": [
+            "A. Zone A (North-west corner opposite the Caisson Gate)",
+            "B. Zone B (Directly north of the Central Pontoon Deck, adjacent to the Steam Derrick)",
+            "C. Zone C (Eastern quay wall, clockwise past the Bollard Promenade)",
+            "D. Zone D (South-east slipway beyond the Timber Mould Loft)",
+            "E. Zone E (South-west embankment overlooking the Tidal Sluice)",
+            "F. Zone F (West inner berth, directly opposite Zone C across the basin)"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Zone B (Directly north of the Central Pontoon Deck, adjacent to the Steam Derrick)"
+          ],
+          "explanation": "Moved from the eastern quay after a storm surge, the Control Gallery sits at Zone B directly north of the Central Pontoon Deck beside the Steam Derrick."
+        },
+        {
+          "number": 17,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Where is the Copper-Sheathing and Hull-Scraping Workshop situated?",
+          "options": [
+            "A. Zone A (North-west corner opposite the Caisson Gate)",
+            "B. Zone B (Directly north of the Central Pontoon Deck, adjacent to the Steam Derrick)",
+            "C. Zone C (Eastern quay wall, clockwise past the Bollard Promenade)",
+            "D. Zone D (South-east slipway beyond the Timber Mould Loft)",
+            "E. Zone E (South-west embankment overlooking the Tidal Sluice)",
+            "F. Zone F (West inner berth, directly opposite Zone C across the basin)"
+          ],
+          "accepted_answers": [
+            "D",
+            "D. Zone D (South-east slipway beyond the Timber Mould Loft)"
+          ],
+          "explanation": "Heading south past the Timber Mould Loft to the south-east slipway leads to Zone D, the Copper-Sheathing and Hull-Scraping Workshop."
+        },
+        {
+          "number": 18,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Which zone houses the Hydraulic Capstan and Chain-Testing Yard?",
+          "options": [
+            "A. Zone A (North-west corner opposite the Caisson Gate)",
+            "B. Zone B (Directly north of the Central Pontoon Deck, adjacent to the Steam Derrick)",
+            "C. Zone C (Eastern quay wall, clockwise past the Bollard Promenade)",
+            "D. Zone D (South-east slipway beyond the Timber Mould Loft)",
+            "E. Zone E (South-west embankment overlooking the Tidal Sluice)",
+            "F. Zone F (West inner berth, directly opposite Zone C across the basin)"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Zone A (North-west corner opposite the Caisson Gate)"
+          ],
+          "explanation": "The cobbled apron at the north-west corner opposite the Caisson Gate is Zone A, housing the Hydraulic Capstan and Chain-Testing Yard."
+        },
+        {
+          "number": 19,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Where has the Maritime Sound-Archive Listening Cabin been relocated?",
+          "options": [
+            "A. Zone A (North-west corner opposite the Caisson Gate)",
+            "B. Zone B (Directly north of the Central Pontoon Deck, adjacent to the Steam Derrick)",
+            "C. Zone C (Eastern quay wall, clockwise past the Bollard Promenade)",
+            "D. Zone D (South-east slipway beyond the Timber Mould Loft)",
+            "E. Zone E (South-west embankment overlooking the Tidal Sluice)",
+            "F. Zone F (West inner berth, directly opposite Zone C across the basin)"
+          ],
+          "accepted_answers": [
+            "E",
+            "E. Zone E (South-west embankment overlooking the Tidal Sluice)"
+          ],
+          "explanation": "Zone F was rejected due to vibrating tug engines; the Listening Cabin moved to Zone E on the quieter south-west embankment."
+        },
+        {
+          "number": 20,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Where is the Scale-Model Hydrodynamics Tank positioned?",
+          "options": [
+            "A. Zone A (North-west corner opposite the Caisson Gate)",
+            "B. Zone B (Directly north of the Central Pontoon Deck, adjacent to the Steam Derrick)",
+            "C. Zone C (Eastern quay wall, clockwise past the Bollard Promenade)",
+            "D. Zone D (South-east slipway beyond the Timber Mould Loft)",
+            "E. Zone E (South-west embankment overlooking the Tidal Sluice)",
+            "F. Zone F (West inner berth, directly opposite Zone C across the basin)"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Zone C (Eastern quay wall, clockwise past the Bollard Promenade)"
+          ],
+          "explanation": "Walking clockwise along the eastern quay wall past the Bollard Promenade brings visitors to Zone C, the Scale-Model Hydrodynamics Tank."
+        }
+      ]
+    },
+    {
+      "part": 3,
+      "title": "Part 3: Educational Psychology Seminar Contesting Spaced-Interleaving Transfer in Physics (Q21–30)",
+      "context": "You will hear two postgraduate researchers, Liam and Nadia, discussing the limits of spaced-interleaving transfer in undergraduate physics with their seminar tutor, Dr. Patel.",
+      "script_turns": [
+        {
+          "speaker": "Dr. Patel",
+          "text": "Right, let's unpack your replication analysis of spaced interleaving in first-year mechanics. Liam, when you started this literature audit, you assumed mixing conservation-of-momentum and rotational-torque questions across weeks would outperform blocked homework across the board. Did our department's autumn exam data actually confirm that?"
+        },
+        {
+          "speaker": "Liam",
+          "text": "Not cleanly, which honestly threw me. On single-principle items where students merely had to spot which formula applied, the interleaved cohort beat the blocked group by fourteen percentage points. Yet the moment we looked at novel multi-step synthesis problems—where two physical laws had to be chained together—that advantage vanished completely. Both groups plateaued around fifty-eight percent."
+        },
+        {
+          "speaker": "Nadia",
+          "text": "Which fits what cognitive-load theorists have been warning about for years: interleaving trains discriminative contrast, not deep structural integration. What really caught my eye, though, was the post-practice confidence survey. Blocked students rated their exam readiness nearly a full point higher on a five-point scale, even though they couldn't tell a work-energy question from an impulse question a fortnight later."
+        },
+        {
+          "speaker": "Dr. Patel",
+          "text": "Exactly—that's the classic fluency illusion. Repeating ten identical inclined-plane problems in a row feels effortless by problem six, so learners mistake short-term procedural smoothness for durable mastery and never notice they can't discriminate between problem types once the chapter heading disappears."
+        },
+        {
+          "speaker": "Liam",
+          "text": "Before we design our spring pilot, let's review the four published physics-education interventions we shortlisted—because every single one has a methodological snag. Starting with the Uppsala Kinematics Trial, Nadia?"
+        },
+        {
+          "speaker": "Nadia",
+          "text": "Uppsala reported an eye-popping effect size, until I compared their final exam script against the weekly problem sheets. Almost two-thirds of the test questions recycled the exact surface phrasing—down to the same lift-cable and frictionless-pulley wording—from the homework sets. So they measured verbatim recognition rather than genuine transfer."
+        },
+        {
+          "speaker": "Liam",
+          "text": "Whereas the Delft Electromagnetism Study wrote brand-new exam items, their allocation wasn't truly randomised. Students were allowed to opt into the experimental interleaved seminar, and sure enough, the highest-scoring calculus freshmen disproportionately volunteered for it, inflating the apparent benefit."
+        },
+        {
+          "speaker": "Dr. Patel",
+          "text": "Classic self-selection bias. What did you make of the Toronto Optics Intervention?"
+        },
+        {
+          "speaker": "Liam",
+          "text": "Originally I thought Toronto's sample was too small to control for spatial ability—wait, no, their sample was actually over four hundred undergraduates. Their real blunder was operationalising interleaving poorly: instead of mixing genuinely confusable optics laws like thin-lens refraction and diffraction gratings, they shuffled optics questions alongside completely unrelated stoichiometry problems from general chemistry. That doesn't sharpen category discrimination at all."
+        },
+        {
+          "speaker": "Nadia",
+          "text": "And finally, the Melbourne Thermodynamics Cohort did mix confusable cycles properly, yet their platform withheld worked solutions for seven days in the interleaved arm while giving instant feedback to the blocked arm. By delaying feedback for a full week, they completely confounded spacing with retrieval-feedback timing."
+        },
+        {
+          "speaker": "Dr. Patel",
+          "text": "A razor-sharp critique of all four. Now, Liam, you mentioned running our spring pilot entirely through an asynchronous online quiz portal to save tutorial hours. Nadia, are you convinced?"
+        },
+        {
+          "speaker": "Nadia",
+          "text": "I'm really not. Automatic timestamps are lovely in theory, and the browser renders vector diagrams fine nowadays, but if you leave undergraduates unproctored on a weekly portal, half of them will simply open all twelve questions, copy the similar ones onto scratch paper, and solve them in self-made blocks anyway—wrecking our experimental manipulation."
+        },
+        {
+          "speaker": "Liam",
+          "text": "Fair point—we'd better lock the sequence inside supervised studio workshops instead. How wide should the spacing interval be between interleaved sets? I was thinking two days, though Nadia floated ten days."
+        },
+        {
+          "speaker": "Dr. Patel",
+          "text": "Ten days causes excessive decay for novices, while two days barely clears working memory. Originally I leaned toward seven days, however because the mechanics labs run twice weekly, a four-day gap fits the timetable neatly without triggering floor effects. Let's lock in 4 days."
+        },
+        {
+          "speaker": "Nadia",
+          "text": "Four days works. And for our post-task cognitive-load rubric, should we measure intrinsic difficulty and extraneous interface clutter?"
+        },
+        {
+          "speaker": "Dr. Patel",
+          "text": "Measure those as controls, certainly, but the variable we actually need to isolate is germane load—the deliberate mental effort students invest in building transferable schemas across problem categories."
+        },
+        {
+          "speaker": "Liam",
+          "text": "Got it—germane load. I'll draft the ethics amendment tonight. The committee meets on 15 October and semester starts on 22 October, so we have until the fifteenth, right?"
+        },
+        {
+          "speaker": "Dr. Patel",
+          "text": "Sorry, no—the faculty clerk changed the paperwork cut-off yesterday because of the autumn recess. Every amendment has to be uploaded by 9 October, not the fifteenth, or we'll be pushed back to January."
+        }
+      ],
+      "questions": [
+        {
+          "number": 21,
+          "type": "MCQ",
+          "prompt": "What finding from the department's autumn mechanics exam surprised Liam?",
+          "options": [
+            "A. Blocked-practice students outperformed interleaved learners on every conceptual item",
+            "B. Interleaved students completed the final exam in significantly less time",
+            "C. Interleaving improved formula selection but gave no edge on unfamiliar multi-step problems"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Interleaving improved formula selection but gave no edge on unfamiliar multi-step problems"
+          ],
+          "explanation": "Liam notes the interleaved cohort gained 14 percentage points on single-principle formula spotting, yet the advantage vanished on novel multi-step synthesis problems."
+        },
+        {
+          "number": 22,
+          "type": "MCQ",
+          "prompt": "On what point do Nadia and Dr. Patel agree regarding students' confidence surveys?",
+          "options": [
+            "A. Blocked repetition creates a false sense of mastery that hides poor problem discrimination",
+            "B. Interleaved students deliberately understate their readiness to lower tutor expectations",
+            "C. First-year physics learners lack the terminology to report mental exhaustion accurately"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Blocked repetition creates a false sense of mastery that hides poor problem discrimination"
+          ],
+          "explanation": "Nadia highlights overconfident blocked students failing to distinguish question types, and Dr. Patel agrees repetitive blocks create a fluency illusion masking poor discrimination."
+        },
+        {
+          "number": 23,
+          "type": "MATCHING",
+          "prompt": "Match the Uppsala Kinematics Trial to its primary methodological flaw:",
+          "options": [
+            "A. Withholding solutions for a week confounded spacing with delayed feedback",
+            "B. Stronger students disproportionately volunteered for the interleaved group",
+            "C. Small sample size failed to separate spatial skill from practice schedule",
+            "D. Exam items reused surface wording verbatim from practice homework",
+            "E. Practice sets mixed unrelated chemistry items rather than confusable physics concepts"
+          ],
+          "accepted_answers": [
+            "D",
+            "D. Exam items reused surface wording verbatim from practice homework"
+          ],
+          "explanation": "Nadia discovered nearly two-thirds of Uppsala's exam items recycled exact surface phrasing from weekly homework sheets."
+        },
+        {
+          "number": 24,
+          "type": "MATCHING",
+          "prompt": "Match the Delft Electromagnetism Study to its primary methodological flaw:",
+          "options": [
+            "A. Withholding solutions for a week confounded spacing with delayed feedback",
+            "B. Stronger students disproportionately volunteered for the interleaved group",
+            "C. Small sample size failed to separate spatial skill from practice schedule",
+            "D. Exam items reused surface wording verbatim from practice homework",
+            "E. Practice sets mixed unrelated chemistry items rather than confusable physics concepts"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Stronger students disproportionately volunteered for the interleaved group"
+          ],
+          "explanation": "Liam explains Delft lacked true randomisation, allowing high-scoring calculus freshmen to opt into the interleaved seminar."
+        },
+        {
+          "number": 25,
+          "type": "MATCHING",
+          "prompt": "Match the Toronto Optics Intervention to its primary methodological flaw:",
+          "options": [
+            "A. Withholding solutions for a week confounded spacing with delayed feedback",
+            "B. Stronger students disproportionately volunteered for the interleaved group",
+            "C. Small sample size failed to separate spatial skill from practice schedule",
+            "D. Exam items reused surface wording verbatim from practice homework",
+            "E. Practice sets mixed unrelated chemistry items rather than confusable physics concepts"
+          ],
+          "accepted_answers": [
+            "E",
+            "E. Practice sets mixed unrelated chemistry items rather than confusable physics concepts"
+          ],
+          "explanation": "Liam corrects his earlier assumption about sample size and notes Toronto shuffled optics with unrelated general chemistry stoichiometry problems."
+        },
+        {
+          "number": 26,
+          "type": "MATCHING",
+          "prompt": "Match the Melbourne Thermodynamics Cohort to its primary methodological flaw:",
+          "options": [
+            "A. Withholding solutions for a week confounded spacing with delayed feedback",
+            "B. Stronger students disproportionately volunteered for the interleaved group",
+            "C. Small sample size failed to separate spatial skill from practice schedule",
+            "D. Exam items reused surface wording verbatim from practice homework",
+            "E. Practice sets mixed unrelated chemistry items rather than confusable physics concepts"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Withholding solutions for a week confounded spacing with delayed feedback"
+          ],
+          "explanation": "Nadia explains Melbourne withheld worked solutions for seven days only in the interleaved arm, confounding spacing with feedback timing."
+        },
+        {
+          "number": 27,
+          "type": "MCQ",
+          "prompt": "Why does Nadia object to running the spring pilot through an unproctored online quiz portal?",
+          "options": [
+            "A. Browser platforms struggle to display vector-field diagrams cleanly",
+            "B. Unsupervised students are likely to regroup similar questions into self-made blocks",
+            "C. Automated portal timestamps fail to capture genuine reading latency"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Unsupervised students are likely to regroup similar questions into self-made blocks"
+          ],
+          "explanation": "Nadia concedes diagrams and timestamps work fine, but warns unproctored students will copy similar items onto paper and solve them in blocks."
+        },
+        {
+          "number": 28,
+          "type": "FILL_BLANK",
+          "prompt": "Agreed spacing interval between interleaved problem sets in the spring pilot: ______ days (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "4",
+            "four"
+          ],
+          "explanation": "Dr. Patel rejects 2, 7, and 10 days, locking in a 4-day gap to match the twice-weekly mechanics labs."
+        },
+        {
+          "number": 29,
+          "type": "FILL_BLANK",
+          "prompt": "Target cognitive-load dimension Dr. Patel wants isolated in the post-task rubric: ______ load (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "germane"
+          ],
+          "explanation": "While intrinsic and extraneous load serve as controls, Dr. Patel specifies isolating germane load—effort devoted to schema building."
+        },
+        {
+          "number": 30,
+          "type": "FILL_BLANK",
+          "prompt": "Revised deadline for uploading the departmental ethics amendment: ______ October (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "9",
+            "9th",
+            "nine"
+          ],
+          "explanation": "15 October is the committee meeting and 22 October is semester start; the clerk moved the paperwork cut-off to 9 October."
+        }
+      ]
+    },
+    {
+      "part": 4,
+      "title": "Part 4: Orographic Precipitation Extremes Driven by Pacific Atmospheric Rivers (Q31–40)",
+      "context": "You will hear a hydrometeorology lecture examining how Pacific atmospheric rivers interact with coastal mountain ranges to trigger extreme rainfall and flood hazards.",
+      "script_turns": [
+        {
+          "speaker": "Prof. Alistair McLeod",
+          "text": "Good morning, everyone. Today we're examining one of the most potent hydrological engines in the mid-latitude atmosphere: Pacific atmospheric rivers, and the mechanisms by which they unleash extreme orographic precipitation along western continental margins. Picture a ribbon of concentrated water vapour stretching more than two thousand kilometres across the ocean, yet rarely exceeding five hundred kilometres in width. Inside this filament, a powerful low-level jet—roughly one to two kilometres above the sea surface—races ahead of an extratropical cold front, channelling moisture at rates rivalling twenty times the average discharge of the Amazon River."
+        },
+        {
+          "speaker": "Prof. Alistair McLeod",
+          "text": "Firstly, it's worth grasping just how disproportionate these corridors are in Earth's global water budget. Although active atmospheric rivers cover less than ten percent of the planet's mid-latitude circumference at any given moment, satellite microwave retrievals show they account for over 90 percent of all poleward water-vapour transport outside the tropics. Consequently, western coastlines from California and British Columbia to Chile and Norway depend heavily on a handful of winter landfalls for their annual freshwater supply."
+        },
+        {
+          "speaker": "Prof. Alistair McLeod",
+          "text": "Moving on to the physics of landfall: an atmospheric river drifting harmlessly over open ocean rarely produces catastrophic rain on its own. The transformation occurs when that saturated air stream collides nearly perpendicularly with a steep coastal barrier such as the Sierra Nevada or the Olympic Mountains. Forced sharply upward along the windward slope, the ascending air encounters lower atmospheric pressure and undergoes rapid adiabatic expansion, cooling to its dew point and condensing vast quantities of liquid droplets within hours. Because condensation itself releases latent heat, the air parcel resists cooling slightly, sustaining buoyancy and prolonging heavy downpours across the upper ridges."
+        },
+        {
+          "speaker": "Prof. Alistair McLeod",
+          "text": "However, total rainfall volume alone doesn't explain why certain landfalls cause catastrophic basin-wide flooding while comparable storms pass quietly. Notably, the altitude of the freezing level plays a decisive hydrological role. When a warm subtropical atmospheric river pushes the snow line several hundred metres higher than normal, heavy rain falls directly onto high-elevation snowpack that would ordinarily store winter moisture as solid ice. This rain-on-snow mechanism melts the upper snow layers simultaneously, multiplying peak river runoff far beyond what precipitation gauges alone would imply."
+        },
+        {
+          "speaker": "Prof. Alistair McLeod",
+          "text": "Furthermore, the geological aftermath can be just as destructive as riverine inundation. Along mountainous Pacific coastlines increasingly scarred by severe summer wildfires, burned soils develop a water-repellent crust that prevents infiltration. When an intense atmospheric river stalls over those steep, denuded catchments for twenty-four hours, saturated ash, boulders, and mud mobilise into fast-moving debris flows capable of burying highways and culverts in minutes."
+        },
+        {
+          "speaker": "Prof. Alistair McLeod",
+          "text": "In contrast to hurricanes, where wind speed dominates damage assessments, forecasters needed a classification scheme that recognises both the beneficial and hazardous sides of these moisture plumes. To address this, hydrologists Marty Ralph and Jonathan Cordeira introduced a 5-category intensity scale—running from AR1 through AR5—based on integrated vapour transport and storm duration. Whereas AR4 and AR5 events are predominantly hazardous, moderate AR1 and AR2 landfalls perform a vital ecological and agricultural service in semi-arid western valleys by gradually replenishing depleted aquifers after multi-year droughts."
+        },
+        {
+          "speaker": "Prof. Alistair McLeod",
+          "text": "Forecasting the exact landfall latitude three to five days ahead remains notoriously tricky because the North Pacific has few surface weather stations. Consequently, winter reconnaissance aircraft now fly directly across incoming moisture filaments, releasing expendable instrument packages called dropsondes that parachute down to the waves, transmitting vertical profiles of wind, pressure, and humidity straight into numerical weather models. These targeted observations have measurably tightened landfall track errors, enabling a major shift in dam governance known as Forecast-Informed Reservoir Operations. Under this protocol, water managers use verified multi-day storm forecasts to release reservoir storage selectively ahead of an extreme AR, carving out flood-control space without wasting water unnecessarily during dry winters."
+        },
+        {
+          "speaker": "Prof. Alistair McLeod",
+          "text": "To summarise, atmospheric rivers sit right on the razor's edge between water security and natural disaster. Looking ahead under greenhouse warming, thermodynamics dictates that a warmer Pacific atmosphere will hold roughly seven percent more vapour per degree Celsius, intensifying peak moisture fluxes. In conclusion, however, we shouldn't treat global climate-model projections as infallible local blueprints: their relatively coarse spatial grid spacing still smooths out sharp mountain topography, systematically under-representing localised orographic extremes. Bridging that gap with kilometre-scale regional downscaling is therefore the defining challenge for twenty-first-century coastal flood engineering."
+        }
+      ],
+      "questions": [
+        {
+          "number": 31,
+          "type": "FILL_BLANK",
+          "prompt": "Fast-moving airflow core situated one to two kilometres above the ocean that funnels moisture ahead of a cold front: low-level ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "jet"
+          ],
+          "explanation": "Prof. McLeod describes a powerful low-level jet racing ahead of an extratropical cold front to channel moisture."
+        },
+        {
+          "number": 32,
+          "type": "FILL_BLANK",
+          "prompt": "Share of total mid-latitude poleward water-vapour movement accounted for by atmospheric rivers: over ______ percent (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "90",
+            "ninety"
+          ],
+          "explanation": "While covering under 10% of mid-latitude circumference, atmospheric rivers carry over 90 percent of poleward water-vapour transport."
+        },
+        {
+          "number": 33,
+          "type": "FILL_BLANK",
+          "prompt": "Thermodynamic mechanism cooling maritime air as steep mountain slopes force it upward into lower pressure: adiabatic ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "expansion"
+          ],
+          "explanation": "Ascending air encounters lower atmospheric pressure and undergoes rapid adiabatic expansion, cooling to its dew point."
+        },
+        {
+          "number": 34,
+          "type": "MCQ",
+          "prompt": "Why does an unusually high freezing level during a warm atmospheric river intensify downstream flooding?",
+          "options": [
+            "A. Warmer air releases less latent heat, causing droplets to fall prematurely",
+            "B. Frozen valley soils stop rainwater from draining into coastal aquifers",
+            "C. Liquid rain strikes upland snowpack and triggers rapid combined meltwater runoff"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Liquid rain strikes upland snowpack and triggers rapid combined meltwater runoff"
+          ],
+          "explanation": "When the snow line rises, rain falls onto high-elevation snowpack, creating rain-on-snow melt that multiplies peak river runoff."
+        },
+        {
+          "number": 35,
+          "type": "FILL_BLANK",
+          "prompt": "Rapid slope-failure hazard unleashed when stalled atmospheric rivers soak steep wildfire-scarred catchments: ______ flows (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "debris"
+          ],
+          "explanation": "Water-repellent burned soils channel intense rain into fast-moving debris flows of ash, boulders, and mud."
+        },
+        {
+          "number": 36,
+          "type": "FILL_BLANK",
+          "prompt": "Number of tiers on the Ralph–Cordeira scale distinguishing helpful from destructive atmospheric rivers: ______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "5",
+            "five"
+          ],
+          "explanation": "Ralph and Cordeira created a 5-category intensity scale (AR1 through AR5) based on vapour transport and duration."
+        },
+        {
+          "number": 37,
+          "type": "FILL_BLANK",
+          "prompt": "Parachuting atmospheric sensors deployed from reconnaissance aircraft to improve North Pacific forecasts: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "dropsondes"
+          ],
+          "explanation": "Reconnaissance aircraft release expendable instrument packages called dropsondes that transmit vertical profiles of wind, pressure, and humidity."
+        },
+        {
+          "number": 38,
+          "type": "FILL_BLANK",
+          "prompt": "Adaptive dam-management framework that releases water selectively ahead of forecasted extreme landfalls: Forecast-Informed Reservoir ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "Operations"
+          ],
+          "explanation": "Improved landfall forecasts support Forecast-Informed Reservoir Operations, freeing flood-control space only when needed."
+        },
+        {
+          "number": 39,
+          "type": "FILL_BLANK",
+          "prompt": "Underground water reserves gradually restored by moderate AR1 and AR2 winter storms in semi-arid valleys: depleted ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "aquifers"
+          ],
+          "explanation": "Moderate AR1 and AR2 landfalls perform a vital agricultural service by replenishing depleted aquifers after droughts."
+        },
+        {
+          "number": 40,
+          "type": "MCQ",
+          "prompt": "What key shortcoming of global climate models does Prof. McLeod identify for future atmospheric river planning?",
+          "options": [
+            "A. Broad spatial grids flatten steep terrain and underestimate localised mountain rainfall peaks",
+            "B. Satellite microwave sensors lose accuracy over heavily forested coastal ridges",
+            "C. Pacific weather buoys cannot track sea-surface warming during winter storms"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Broad spatial grids flatten steep terrain and underestimate localised mountain rainfall peaks"
+          ],
+          "explanation": "Prof. McLeod concludes coarse spatial grid spacing smooths out sharp mountain topography, under-representing localised orographic extremes."
+        }
+      ]
+    }
+  ]
+}

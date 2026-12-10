@@ -1,0 +1,774 @@
+{
+  "mock_number": 16,
+  "exam_standard": "2026 CD-IELTS",
+  "pool_type": "practice_bank",
+  "difficulty_tier": "hard_band9",
+  "slug": "listening-hard-practice-16",
+  "title": "Hard Practice 16 — Sailcloth Loft Repair, Botanical Dye Works & Acoustic Metamaterials",
+  "duration_minutes": 30,
+  "sections_json": [
+    {
+      "part": 1,
+      "title": "Part 1: Storm-Jib Recutting & UV-Stitch Reinforcement Order (Q1–10)",
+      "context": "You will hear a telephone conversation between a yacht owner and a head sailmaker at a marine sail loft arranging the recutting and UV-stitch reinforcement of a storm jib.",
+      "script_turns": [
+        {
+          "speaker": "Sailmaker",
+          "text": "Solent Rig and Sail Loft, Callum speaking. How can I help you today?"
+        },
+        {
+          "speaker": "Owner",
+          "text": "Hi Callum, it's Harriet Pemberton here—you serviced our mainsail battens last October. I've got an older hank-on storm jib from our thirty-eight-foot cutter that needs recutting and fresh UV stitching before our autumn Biscay crossing. Actually, since I'm travelling for work next week, please list my co-skipper as the collection contact instead of me. His surname's Bramwell—that's B-R-A-M-W-E-L-L. Not Hargreaves; he's just the boatyard rigger who dropped the bag off."
+        },
+        {
+          "speaker": "Sailmaker",
+          "text": "Got it, Bramwell noted on the job sheet. And if we need our van to return the sail straight to your pontoon locker, are you still berthed down at Gosport Marina under PO12 1FJ?"
+        },
+        {
+          "speaker": "Owner",
+          "text": "Wait, no—PO12 1FJ is the chandlery on the corner, and PO12 4AB is the dry-stack office across the creek. Our actual marina berth gatehouse uses PO12 1FL. Better double-check that so the driver doesn't leave it by the fuel quay."
+        },
+        {
+          "speaker": "Sailmaker",
+          "text": "PO12 1FL, locked in. I've just rolled your storm jib out across the loft floor. At the moment the luff measures nine point two metres, which is a touch tall if you're moving it onto your new inner removable forestay. Were you thinking of trimming it down to eight point six metres?"
+        },
+        {
+          "speaker": "Owner",
+          "text": "Originally I wrote eight point six on the enquiry slip, sorry—after we measured the clearance above the deck winch yesterday, we realised that'd still foul the pulpit rails in heavy swell. Let's cut the luff right down to 8.4 metres instead so the tack sits cleanly above green water."
+        },
+        {
+          "speaker": "Sailmaker",
+          "text": "Eight point four metres is much smarter for offshore work; it'll also flatten the draft nicely in forty knots. While we're recutting the head and tack, I'd recommend reinforcing the clew patch with heavier woven Dacron. We keep nine-ounce cloth for coastal genoas and thirteen-ounce for ocean trades, though thirteen would be far too stiff to flake cleanly on a small foredeck. Eleven ounces gives you the sweet spot."
+        },
+        {
+          "speaker": "Owner",
+          "text": "Eleven ounces sounds ideal—let's go with 11 ounces. And for the leech-tape restitching, my partner suggested saving a bit by sticking with standard bonded polyester thread. Is upgrading to PTFE thread really worth the surcharge?"
+        },
+        {
+          "speaker": "Sailmaker",
+          "text": "Honestly, on a storm sail you might keep stowed for years and then suddenly rely on in a gale, standard polyester gets brittle under ultraviolet light far sooner than people expect. PTFE-bonded thread doesn't make the seams any cheaper to re-tension and it won't stop salt crystals stiffening the cloth, but it resists ultraviolet degradation across multiple offshore seasons without rotting out."
+        },
+        {
+          "speaker": "Owner",
+          "text": "You've convinced me—put PTFE down for every seam. What's the damage looking like financially?"
+        },
+        {
+          "speaker": "Sailmaker",
+          "text": "The basic recut alone is £260, and with the Dacron clew patch and PTFE stitching on our standard two-week turnaround that comes to £340. Since you want the UV sacrificial strip added and express five-day completion, the list price was originally £410—actually, because you're a Royal Southern Cruising Club member, your loyalty discount brings the total down to £385."
+        },
+        {
+          "speaker": "Owner",
+          "text": "Three hundred and eighty-five pounds is very fair. Did you notice anything else worrying when you laid the sail out? I was half-expecting mildew along the folds or a couple of bent brass piston hanks."
+        },
+        {
+          "speaker": "Sailmaker",
+          "text": "No mildew at all—the cloth is bone-dry—and every single brass hank snaps shut crisply. What I did spot along the foot hem, though, is a patch of chafe marks where it's obviously been rubbing against an unguarded stanchion wire. We'll lay an adhesive insignia-cloth chafe strip over that at no extra cost."
+        },
+        {
+          "speaker": "Owner",
+          "text": "Oh, brilliant catch, thank you. What about the tack ring itself? The old webbing loop looked a bit frayed."
+        },
+        {
+          "speaker": "Sailmaker",
+          "text": "It was indeed—we'll strip that out and fit a pressed stainless-steel thimble inside the tack corner so a soft shackle won't chew through the cloth under load."
+        },
+        {
+          "speaker": "Owner",
+          "text": "Lovely. So when can Bramwell swing by on Friday 19 June? Would 14:30 work?"
+        },
+        {
+          "speaker": "Sailmaker",
+          "text": "Wait, our adhesive seam tape needs to cure under weighted rollers until 15:45 on Friday afternoon, so 14:30's too tight. Could he make it at 16:15?"
+        },
+        {
+          "speaker": "Owner",
+          "text": "16:15 works fine—he finishes his shift at four. Does he need a job reference for the boatyard security barrier?"
+        },
+        {
+          "speaker": "Sailmaker",
+          "text": "Yes, tell him to quote job ticket SJ-472 at the harbourmaster gatehouse—not SJ-427, which was your spinnaker chute from last summer."
+        }
+      ],
+      "questions": [
+        {
+          "number": 1,
+          "type": "FILL_BLANK",
+          "prompt": "Surname of the co-skipper nominated as the sail-loft collection contact: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "Bramwell"
+          ],
+          "explanation": "Pemberton is the caller and Hargreaves is the boatyard rigger; she asks Callum to list her co-skipper Bramwell (B-R-A-M-W-E-L-L)."
+        },
+        {
+          "number": 2,
+          "type": "FILL_BLANK",
+          "prompt": "Marina berth gatehouse postcode for courier return: ______ (WRITE LETTERS AND NUMBERS)",
+          "options": [],
+          "accepted_answers": [
+            "PO12 1FL",
+            "PO121FL"
+          ],
+          "explanation": "PO12 1FJ is the chandlery and PO12 4AB is the dry-stack office; the caller corrects the marina berth gatehouse postcode to PO12 1FL."
+        },
+        {
+          "number": 3,
+          "type": "FILL_BLANK",
+          "prompt": "Confirmed luff length of the storm jib after recutting: ______ metres (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "8.4",
+            "eight point four"
+          ],
+          "explanation": "The current luff is 9.2 metres and the enquiry slip originally stated 8.6 metres, but the owner revises it down to 8.4 metres."
+        },
+        {
+          "number": 4,
+          "type": "FILL_BLANK",
+          "prompt": "Weight of woven Dacron cloth chosen for the reinforced clew patch: ______ ounces (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "11",
+            "eleven"
+          ],
+          "explanation": "Nine-ounce cloth is for coastal genoas and thirteen-ounce is too stiff for the foredeck; they select eleven-ounce Dacron."
+        },
+        {
+          "number": 5,
+          "type": "MCQ",
+          "prompt": "Why does Callum advise upgrading from standard polyester to PTFE-bonded thread?",
+          "options": [
+            "A. It lowers the labour cost of re-tensioning stretched leech seams",
+            "B. It stops dried sea salt from stiffening the surrounding sailcloth",
+            "C. It withstands ultraviolet breakdown over several offshore seasons"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. It withstands ultraviolet breakdown over several offshore seasons"
+          ],
+          "explanation": "Callum explicitly dismisses cheaper re-tensioning and salt stiffening, stressing that PTFE resists ultraviolet degradation across multiple offshore seasons."
+        },
+        {
+          "number": 6,
+          "type": "FILL_BLANK",
+          "prompt": "Discounted total quote including UV sacrificial strip and express completion: £______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "385",
+            "three hundred and eighty-five"
+          ],
+          "explanation": "£260 is the base recut, £340 is standard turnaround, and £410 is the undiscounted express price; the club discount lowers the total to £385."
+        },
+        {
+          "number": 7,
+          "type": "MCQ",
+          "prompt": "What secondary defect did Callum discover along the sail's foot hem?",
+          "options": [
+            "A. Abrasion caused by rubbing against an exposed stanchion wire",
+            "B. Damp mildew patches formed along winter storage creases",
+            "C. Two distorted brass piston hanks that failed to close cleanly"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Abrasion caused by rubbing against an exposed stanchion wire"
+          ],
+          "explanation": "Callum confirms there is no mildew and all brass hanks work crisply; the defect is chafe marks from an unguarded stanchion wire."
+        },
+        {
+          "number": 8,
+          "type": "FILL_BLANK",
+          "prompt": "Stainless-steel fitting installed in the tack corner to protect soft shackles: pressed ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "thimble"
+          ],
+          "explanation": "Callum replaces the frayed webbing loop with a pressed stainless-steel thimble inside the tack corner."
+        },
+        {
+          "number": 9,
+          "type": "FILL_BLANK",
+          "prompt": "Agreed pickup time on Friday 19 June once seam adhesive has cured: ______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "16:15",
+            "16.15"
+          ],
+          "explanation": "14:30 is rejected because the adhesive cures until 15:45; they confirm collection at 16:15."
+        },
+        {
+          "number": 10,
+          "type": "FILL_BLANK",
+          "prompt": "Loft job ticket code required at the harbourmaster gatehouse: ______ (WRITE LETTERS AND NUMBERS)",
+          "options": [],
+          "accepted_answers": [
+            "SJ-472",
+            "SJ472"
+          ],
+          "explanation": "SJ-427 was last summer's spinnaker repair; the current storm-jib job ticket is SJ-472."
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "title": "Part 2: Calderbank Victorian Indigo & Madder Dye-Works Museum Orientation (Q11–20)",
+      "context": "You will hear a museum curator introducing visitors to the restored Calderbank Victorian Dye Works and guiding them through the site floor plan.",
+      "script_turns": [
+        {
+          "speaker": "Curator",
+          "text": "Welcome everyone to Calderbank Victorian Dye Works, the last surviving botanical textile-dyeing complex along the Calder valley. Before we wander across the cobbles, let's clear up one date that several regional guidebooks still print incorrectly. Although founder Thomas Halstead purchased the river weir here in 1876 and rebuilt the north roof after a chimney fire in 1891, it wasn't until 1883 that the works abandoned its creaking waterwheel and converted to steam-heated copper dye vats."
+        },
+        {
+          "speaker": "Curator",
+          "text": "When you step inside the main vat hall shortly, you'll notice the circular indigo vessels aren't perched on raised brick plinths like the tin-mordant kettles next door—instead, they're sunk almost flush into the York-stone flagstones. People often assume that was done to satisfy Victorian factory drainage bylaws or so apprentices could skim froth more comfortably, yet the real reason was thermal: indigo fermentation requires an oxygen-free alkaline bath held near fifty degrees Celsius, and packing earth tightly around sunken masonry insulated the liquor at a steady temperature overnight."
+        },
+        {
+          "speaker": "Curator",
+          "text": "Alongside imported Bengal indigo cakes, Calderbank built its international reputation on deep Turkey-red woollens. Rather than relying on early synthetic coal-tar dyes, which initially faded badly in sea air, the firm dried tonnes of madder root in its attic kilns before milling it into scarlet pigment. Even after chemical alizarin undercut botanical growers in the late 1870s, coastal railway companies still specified Calderbank's natural madder cloth for guard uniforms."
+        },
+        {
+          "speaker": "Curator",
+          "text": "A couple of practical reminders for today's visit. Our rucksack lockers are currently free to use, though you're welcome to carry small daypacks around the courtyard, and guided groups aren't capped today. Inside the historic sample-ledger gallery, however, photography is strictly prohibited—even with flash switched off—because prolonged screen and sensor light accelerates fading in the nineteenth-century silk swatches. Also, please note a timing change: our live natural-indigo dipping demonstration was originally scheduled for 13:45, but we've moved it to 14:20 so the afternoon school coach from Halifax can watch the cloth oxidise from yellow-green to deep blue."
+        },
+        {
+          "speaker": "Curator",
+          "text": "Now, please unfold your site floor plan showing six lettered areas, Zones A through F, arranged around the Central Sluice Courtyard. Let's start with the Restored Woad and Indigo Vat Hall. That sits directly ahead of us in Zone A, inside the north brick arcade right beside the millrace weir, where fresh river water was originally diverted straight into the rinsing troughs."
+        },
+        {
+          "speaker": "Curator",
+          "text": "Next, look clockwise to the northeast corner, directly opposite the tall octagonal boiler chimney. That's Zone B—currently our coal-bunker café and bookshop, so don't mistake it for a working gallery. Continuing east beyond the arched timber loading bay brings you into Zone C, which houses the Madder-Root Grinding and Kiln Annex; you can still see the cast-iron edge-runner stones used to crush dried roots."
+        },
+        {
+          "speaker": "Curator",
+          "text": "Now, where should you go for the Copper Mordant Mixing Room? Older leaflets still mark it in Zone A beside the weir, actually, but after winter floodwater seeped under the north flagstones three years ago, we relocated the entire alum-and-iron mordant display to Zone D—the southeast pavilion adjacent to the rainwater cistern."
+        },
+        {
+          "speaker": "Curator",
+          "text": "Follow the cobbled lane along the southern perimeter to Zone E, the south terrace overlooking the former bleaching meadow. That breezy open platform holds our reconstructed Open-Air Skein Drying Frames, where dyed wool hanks hang in the valley wind. Finally, head clockwise back toward the entrance and descend the stone steps on the western side to Zone F—the west vaulted cellar beneath the pattern-clerk's office. Because subterranean stonework keeps humidity remarkably stable, we converted Zone F into our Victorian Pattern-Book Conservation Studio, where archivists repair fragile recipe ledgers."
+        }
+      ],
+      "questions": [
+        {
+          "number": 11,
+          "type": "FILL_BLANK",
+          "prompt": "Year Calderbank Dye Works converted from waterwheel power to steam-heated copper vats: ______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "1883"
+          ],
+          "explanation": "1876 was the weir purchase and 1891 was the chimney fire; steam-heated copper vats replaced the waterwheel in 1883."
+        },
+        {
+          "number": 12,
+          "type": "MCQ",
+          "prompt": "Why were the Victorian indigo fermentation vats sunk deep into the stone floor?",
+          "options": [
+            "A. To allow apprentices to skim surface froth without ladders",
+            "B. To meet nineteenth-century factory effluent and drainage rules",
+            "C. Because surrounding earth insulated the alkaline bath at a stable warmth"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Because surrounding earth insulated the alkaline bath at a stable warmth"
+          ],
+          "explanation": "The curator dismisses froth skimming and drainage bylaws as misconceptions, explaining that packed earth insulated the sunken masonry overnight."
+        },
+        {
+          "number": 13,
+          "type": "FILL_BLANK",
+          "prompt": "Botanical root dried in the attic kilns to manufacture Turkey-red wool pigment: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "madder"
+          ],
+          "explanation": "The firm dried tonnes of madder root in its attic kilns before milling it into scarlet Turkey-red pigment."
+        },
+        {
+          "number": 14,
+          "type": "MCQ",
+          "prompt": "Which visitor rule is strictly enforced inside the historic sample-ledger gallery today?",
+          "options": [
+            "A. Guided visitor groups are capped at twelve people per room",
+            "B. No photography is permitted even with camera flash disabled",
+            "C. All daypacks must be stored inside the gatehouse lockers"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. No photography is permitted even with camera flash disabled"
+          ],
+          "explanation": "Daypacks are permitted and groups are uncapped today, whereas photography is strictly prohibited even without flash to protect delicate swatches."
+        },
+        {
+          "number": 15,
+          "type": "FILL_BLANK",
+          "prompt": "Rescheduled start time for the live natural-indigo dipping demonstration: ______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "14:20",
+            "14.20"
+          ],
+          "explanation": "Originally set for 13:45, the demonstration was moved to 14:20 for the Halifax school coach."
+        },
+        {
+          "number": 16,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Where is the Restored Woad and Indigo Vat Hall located?",
+          "options": [
+            "A. Zone A (North brick arcade beside the millrace weir)",
+            "B. Zone B (Northeast corner directly opposite the boiler chimney)",
+            "C. Zone C (East wing beyond the arched timber loading bay)",
+            "D. Zone D (Southeast pavilion adjacent to the rainwater cistern)",
+            "E. Zone E (South terrace overlooking the former bleaching meadow)",
+            "F. Zone F (West vaulted cellar beneath the pattern-clerk's office)"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Zone A (North brick arcade beside the millrace weir)"
+          ],
+          "explanation": "The curator locates the Restored Woad and Indigo Vat Hall directly ahead in Zone A, inside the north brick arcade beside the millrace weir."
+        },
+        {
+          "number": 17,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Which zone houses the Madder-Root Grinding and Kiln Annex?",
+          "options": [
+            "A. Zone A (North brick arcade beside the millrace weir)",
+            "B. Zone B (Northeast corner directly opposite the boiler chimney)",
+            "C. Zone C (East wing beyond the arched timber loading bay)",
+            "D. Zone D (Southeast pavilion adjacent to the rainwater cistern)",
+            "E. Zone E (South terrace overlooking the former bleaching meadow)",
+            "F. Zone F (West vaulted cellar beneath the pattern-clerk's office)"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Zone C (East wing beyond the arched timber loading bay)"
+          ],
+          "explanation": "Zone B is the café decoy; continuing east beyond the arched timber loading bay leads to Zone C, the Madder-Root Grinding and Kiln Annex."
+        },
+        {
+          "number": 18,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Where has the Copper Mordant Mixing Room been relocated?",
+          "options": [
+            "A. Zone A (North brick arcade beside the millrace weir)",
+            "B. Zone B (Northeast corner directly opposite the boiler chimney)",
+            "C. Zone C (East wing beyond the arched timber loading bay)",
+            "D. Zone D (Southeast pavilion adjacent to the rainwater cistern)",
+            "E. Zone E (South terrace overlooking the former bleaching meadow)",
+            "F. Zone F (West vaulted cellar beneath the pattern-clerk's office)"
+          ],
+          "accepted_answers": [
+            "D",
+            "D. Zone D (Southeast pavilion adjacent to the rainwater cistern)"
+          ],
+          "explanation": "Older leaflets still show it in Zone A, but flood damage prompted relocation to Zone D, the southeast pavilion adjacent to the rainwater cistern."
+        },
+        {
+          "number": 19,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Where are the reconstructed Open-Air Skein Drying Frames situated?",
+          "options": [
+            "A. Zone A (North brick arcade beside the millrace weir)",
+            "B. Zone B (Northeast corner directly opposite the boiler chimney)",
+            "C. Zone C (East wing beyond the arched timber loading bay)",
+            "D. Zone D (Southeast pavilion adjacent to the rainwater cistern)",
+            "E. Zone E (South terrace overlooking the former bleaching meadow)",
+            "F. Zone F (West vaulted cellar beneath the pattern-clerk's office)"
+          ],
+          "accepted_answers": [
+            "E",
+            "E. Zone E (South terrace overlooking the former bleaching meadow)"
+          ],
+          "explanation": "Along the southern perimeter, Zone E on the south terrace overlooking the former bleaching meadow holds the Open-Air Skein Drying Frames."
+        },
+        {
+          "number": 20,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Which zone contains the Victorian Pattern-Book Conservation Studio?",
+          "options": [
+            "A. Zone A (North brick arcade beside the millrace weir)",
+            "B. Zone B (Northeast corner directly opposite the boiler chimney)",
+            "C. Zone C (East wing beyond the arched timber loading bay)",
+            "D. Zone D (Southeast pavilion adjacent to the rainwater cistern)",
+            "E. Zone E (South terrace overlooking the former bleaching meadow)",
+            "F. Zone F (West vaulted cellar beneath the pattern-clerk's office)"
+          ],
+          "accepted_answers": [
+            "F",
+            "F. Zone F (West vaulted cellar beneath the pattern-clerk's office)"
+          ],
+          "explanation": "Down the western stone steps, Zone F in the west vaulted cellar beneath the pattern-clerk's office houses the Pattern-Book Conservation Studio."
+        }
+      ]
+    },
+    {
+      "part": 3,
+      "title": "Part 3: Urban Acoustics Tutorial on Porous Asphalt Longevity in Freeze-Thaw Climates (Q21–30)",
+      "context": "You will hear two civil-engineering master's students, Mei and Toby, debating the durability and acoustic decay of porous asphalt road surfaces in cold climates with their supervisor, Dr. Brennan.",
+      "script_turns": [
+        {
+          "speaker": "Dr. Brennan",
+          "text": "Morning both. You've spent the past fortnight auditing municipal highway datasets on open-graded porous asphalt—so-called quiet pavements—across northern Europe. Toby, what stood out most sharply once you plotted the five-year acoustic logs?"
+        },
+        {
+          "speaker": "Toby",
+          "text": "Honestly, I'd assumed the road surface would physically crack or rut first, and that noise reduction would drop off alongside structural wear. What completely caught me off guard was how rapidly the tyre-noise attenuation vanished while the pavement still looked structurally immaculate. Within thirty months, fine winter de-icing grit and brake dust had plugged the interconnected voids so thoroughly that decibel levels bounced straight back to dense tarmac—long before a single pothole appeared."
+        },
+        {
+          "speaker": "Mei",
+          "text": "That matches the Dutch maintenance audits I pulled. Contractors keep promising that high-pressure vacuum sweeping restores the original acoustic absorption, yet it only works if councils sweep early and often. Wait—I originally thought an annual clean was enough, didn't I? Actually, the core samples showed that once you let silt sit undisturbed past eighteen months, wet-dry cycles and road salts cement the fines irreversibly deep inside the stone skeleton. After that, even 200-bar water jets barely shift the top five millimetres."
+        },
+        {
+          "speaker": "Dr. Brennan",
+          "text": "Spot on, Mei—delaying that initial vacuum pass beyond eighteen months effectively turns a maintenance task into an impossible rescue operation. Chemical solvents don't help either, and nobody can afford twice-weekly motorway closures. Now, before we design our local trial section, let's pin down the dominant failure mode in each of the four European case studies you're citing. Toby, start with the Gothenburg Ring-Road Trial."
+        },
+        {
+          "speaker": "Toby",
+          "text": "Everyone expected freeze-thaw ice expansion to be the culprit in Sweden, yet the forensic cores showed something else: studded winter tyres mechanically ground away the polymer-modified binder from the top aggregate layer before clogging even became severe."
+        },
+        {
+          "speaker": "Mei",
+          "text": "Whereas in the Alpine Brenner Approach Study, studded tyres were banned on heavy lorries. There, once fine grit choked the lower drainage pores, brine-laden meltwater pooled inside the voids, refroze overnight, and prised loose stones straight out of the matrix—classic ravelling."
+        },
+        {
+          "speaker": "Dr. Brennan",
+          "text": "A textbook freeze-thaw mechanism. What about the Rotterdam Port Feeder Corridor? That's maritime, so frost wasn't the main issue."
+        },
+        {
+          "speaker": "Toby",
+          "text": "Right—originally I guessed summer heat caused bitumen bleeding there, because container yards get scorching. Looking closely at the junction profiles, though, it was repeated heavy-freight braking and turning that sheared the fine two-layer wearing course right off its binder tack coat."
+        },
+        {
+          "speaker": "Mei",
+          "text": "And finally, the Flemish Rural Bypass Monitoring wasn't brought down by heavy braking or frost at all—tractor tyres dragged sticky agricultural clay onto the carriageway from adjoining farm lanes during sugar-beet harvest, sealing the surface drainage channels in a single autumn."
+        },
+        {
+          "speaker": "Dr. Brennan",
+          "text": "Clean distinctions across all four. Now, for our own municipal test strip along the steep university hill, the city acoustics officer wants us to trial a rubberised twin-layer porous asphalt. Mei, you looked hesitant when that came up in Tuesday's briefing—why?"
+        },
+        {
+          "speaker": "Mei",
+          "text": "It's not the groundwater leaching—the crumb-rubber leachate tests actually passed local standards—and the quarry confirmed they can supply modified binder before winter. My worry is geometry: the university hill has tight bus-stop bays on a seven-percent gradient, and I'm unconvinced a high-void top layer can resist the torsional shear from articulated buses pulling out."
+        },
+        {
+          "speaker": "Dr. Brennan",
+          "text": "A very valid mechanical reservation. We can mitigate that by keeping the bus-bay aprons in dense stone-mastic asphalt and restricting the porous twin-layer to the free-flowing uphill lanes. What interconnected air-void ratio should we specify for the upper layer? We initially drafted eighteen percent, and the lab technician floated twenty-six percent for maximum sound absorption."
+        },
+        {
+          "speaker": "Toby",
+          "text": "Eighteen percent clogs too fast in British drizzle, yet twenty-six percent loses stone-on-stone interlock under winter frost. Let's compromise at twenty-two percent—that preserves acoustic benefit without sacrificing shear durability."
+        },
+        {
+          "speaker": "Dr. Brennan",
+          "text": "Agreed—22 percent goes into the specification. And rather than setting up roadside pass-by microphones, which pick up student chatter and leaf blowers, how will we isolate tyre-road noise?"
+        },
+        {
+          "speaker": "Mei",
+          "text": "We'll mount a dual-microphone acoustic enclosure directly behind the rear tyre of the department's test van—the close-proximity method—so we get repeatable decibel profiles every hundred metres."
+        },
+        {
+          "speaker": "Dr. Brennan",
+          "text": "Good call. One last administrative date: the coring rig isn't booked until 18 November, so people keep assuming that's our paperwork cutoff, but the municipal highways ethics and safety form must be uploaded by 11 November without fail."
+        }
+      ],
+      "questions": [
+        {
+          "number": 21,
+          "type": "MCQ",
+          "prompt": "What aspect of the five-year porous asphalt logs surprised Toby most?",
+          "options": [
+            "A. Winter de-icing grit unexpectedly doubled wet-weather skid resistance",
+            "B. Electric vehicles produced louder low-frequency rumble than diesel vans",
+            "C. Noise-reduction performance disappeared well before visible road wear developed"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Noise-reduction performance disappeared well before visible road wear developed"
+          ],
+          "explanation": "Toby expected structural cracking to accompany acoustic loss, but was surprised that tyre-noise attenuation vanished within thirty months while the road still looked structurally immaculate."
+        },
+        {
+          "number": 22,
+          "type": "MCQ",
+          "prompt": "On what point do Mei and Dr. Brennan both agree concerning high-pressure vacuum sweeping?",
+          "options": [
+            "A. Chemical solvents outperform water jets when loosening compacted rubber dust",
+            "B. Waiting longer than eighteen months lets trapped silt harden irreversibly inside voids",
+            "C. Twice-weekly motorway sweeping is cost-effective on urban ring roads"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Waiting longer than eighteen months lets trapped silt harden irreversibly inside voids"
+          ],
+          "explanation": "Mei notes silt cements irreversibly past eighteen months, and Dr. Brennan agrees delaying past eighteen months turns maintenance into an impossible rescue operation."
+        },
+        {
+          "number": 23,
+          "type": "MATCHING",
+          "prompt": "Match the Gothenburg Ring-Road Trial to its dominant failure mechanism:",
+          "options": [
+            "A. Studded winter tyres abraded the surface binder before pore clogging peaked",
+            "B. Salty meltwater refroze inside choked voids and prised aggregate loose",
+            "C. Agricultural clay tracked from side lanes sealed the drainage channels",
+            "D. Heavy freight braking sheared the thin wearing course at junctions",
+            "E. High summer temperatures caused bitumen to bleed into the air voids"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Studded winter tyres abraded the surface binder before pore clogging peaked"
+          ],
+          "explanation": "Although frost was expected, forensic cores in Gothenburg revealed studded winter tyres ground away the binder before clogging became severe."
+        },
+        {
+          "number": 24,
+          "type": "MATCHING",
+          "prompt": "Match the Alpine Brenner Approach Study to its dominant failure mechanism:",
+          "options": [
+            "A. Studded winter tyres abraded the surface binder before pore clogging peaked",
+            "B. Salty meltwater refroze inside choked voids and prised aggregate loose",
+            "C. Agricultural clay tracked from side lanes sealed the drainage channels",
+            "D. Heavy freight braking sheared the thin wearing course at junctions",
+            "E. High summer temperatures caused bitumen to bleed into the air voids"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Salty meltwater refroze inside choked voids and prised aggregate loose"
+          ],
+          "explanation": "Mei explains that in the Brenner study, brine-laden meltwater pooled in choked pores, refroze overnight, and caused ravelling."
+        },
+        {
+          "number": 25,
+          "type": "MATCHING",
+          "prompt": "Match the Rotterdam Port Feeder Corridor to its dominant failure mechanism:",
+          "options": [
+            "A. Studded winter tyres abraded the surface binder before pore clogging peaked",
+            "B. Salty meltwater refroze inside choked voids and prised aggregate loose",
+            "C. Agricultural clay tracked from side lanes sealed the drainage channels",
+            "D. Heavy freight braking sheared the thin wearing course at junctions",
+            "E. High summer temperatures caused bitumen to bleed into the air voids"
+          ],
+          "accepted_answers": [
+            "D",
+            "D. Heavy freight braking sheared the thin wearing course at junctions"
+          ],
+          "explanation": "Toby initially guessed summer bitumen bleeding, but junction profiles showed heavy-freight braking and turning sheared off the wearing course."
+        },
+        {
+          "number": 26,
+          "type": "MATCHING",
+          "prompt": "Match the Flemish Rural Bypass Monitoring to its dominant failure mechanism:",
+          "options": [
+            "A. Studded winter tyres abraded the surface binder before pore clogging peaked",
+            "B. Salty meltwater refroze inside choked voids and prised aggregate loose",
+            "C. Agricultural clay tracked from side lanes sealed the drainage channels",
+            "D. Heavy freight braking sheared the thin wearing course at junctions",
+            "E. High summer temperatures caused bitumen to bleed into the air voids"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Agricultural clay tracked from side lanes sealed the drainage channels"
+          ],
+          "explanation": "Mei notes tractor tyres dragged agricultural clay onto the carriageway during harvest, sealing the drainage channels."
+        },
+        {
+          "number": 27,
+          "type": "MCQ",
+          "prompt": "Why is Mei reluctant to lay rubberised twin-layer porous asphalt across the entire university hill?",
+          "options": [
+            "A. She doubts the open-void surface will resist turning shear from articulated buses",
+            "B. Crumb-rubber leachates failed local urban groundwater toxicity limits",
+            "C. The regional quarry cannot supply modified binder before winter frosts"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. She doubts the open-void surface will resist turning shear from articulated buses"
+          ],
+          "explanation": "Mei confirms leachate tests passed and binder supply is ready; her concern is torsional shear from articulated buses pulling out on a 7% gradient."
+        },
+        {
+          "number": 28,
+          "type": "FILL_BLANK",
+          "prompt": "Agreed interconnected air-void target for the upper porous asphalt layer: ______ percent (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "22",
+            "twenty-two"
+          ],
+          "explanation": "18% clogs too quickly and 26% loses interlock under frost; they compromise on 22 percent."
+        },
+        {
+          "number": 29,
+          "type": "FILL_BLANK",
+          "prompt": "On-vehicle acoustic testing technique chosen to eliminate roadside background interference: close-______ method (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "proximity"
+          ],
+          "explanation": "Mei selects the close-proximity method, mounting microphones behind the test van's rear tyre."
+        },
+        {
+          "number": 30,
+          "type": "FILL_BLANK",
+          "prompt": "Mandatory upload deadline for the municipal highways ethics and safety form: ______ November (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "11",
+            "11th",
+            "eleven"
+          ],
+          "explanation": "18 November is when the coring rig arrives; Dr. Brennan stresses the ethics and safety form is due on 11 November."
+        }
+      ]
+    },
+    {
+      "part": 4,
+      "title": "Part 4: Sub-Wavelength Helmholtz Acoustic Metamaterials for Low-Frequency Noise Shielding (Q31–40)",
+      "context": "You will hear an acoustic-physics lecture examining how sub-wavelength Helmholtz metamaterials attenuate low-frequency mechanical noise and the engineering barriers to scaling them.",
+      "script_turns": [
+        {
+          "speaker": "Prof. Alistair Finch",
+          "text": "Good afternoon. Walk beside an electrical substation, a rooftop chiller plant, or a marine diesel bulkhead, and you'll encounter one of acoustics' most stubborn adversaries: low-frequency tonal noise between fifty and five hundred hertz. Ordinary fibrous insulation—mineral wool, melamine foam, heavy gypsum partitions—struggles dramatically in this band because of the acoustic mass law. Put simply, blocking a two-hundred-hertz sound wave, whose wavelength in air exceeds one point seven metres, conventionally demands either massive concrete walls or porous absorbers at least a quarter of a wavelength thick—roughly forty centimetres of bulky padding that neither aircraft cabins nor compact urban plant rooms can spare."
+        },
+        {
+          "speaker": "Prof. Alistair Finch",
+          "text": "Firstly, let's examine how sub-wavelength acoustic metamaterials sidestep that geometric penalty. Rather than relying on brute bulk density, engineers tile a thin panel with periodic arrays of miniature Helmholtz resonators. If you've ever blown across the rim of an empty glass bottle and heard a deep hum, you've excited a Helmholtz resonator. Mechanically, it behaves like a tiny spring-and-mass oscillator: the plug of air sitting inside the narrow neck oscillates back and forth as the moving mass, compressing and expanding the trapped volume of air inside the backing cavity, which acts as the elastic spring."
+        },
+        {
+          "speaker": "Prof. Alistair Finch",
+          "text": "However, a conventional bottle-shaped cavity tuned down to one hundred hertz is still inconveniently deep for architectural panelling. To shrink the total thickness to a twentieth of the sound wavelength—just a few centimetres—designers fold the internal propagation path into tightly coiled labyrinthine channels. By forcing acoustic waves to meander along a spiral or zig-zag corridor before reaching the backing volume, the structure mimics a far longer acoustic cavity inside a wafer-thin tile."
+        },
+        {
+          "speaker": "Prof. Alistair Finch",
+          "text": "Notably, something counter-intuitive occurs right near the panel's resonant frequency. Because the oscillating air slugs inside the necks move out of phase with the incoming pressure wave, the metamaterial's effective bulk modulus turns negative across a narrow stop-band. Instead of allowing acoustic energy to propagate straight through the partition, the array reflects or destructively cancels the wave. Simultaneously, inside those millimetre-wide folded slits, intense velocity gradients against the rigid walls generate visco-thermal dissipation, converting trapped acoustic vibrations into imperceptibly tiny amounts of heat."
+        },
+        {
+          "speaker": "Prof. Alistair Finch",
+          "text": "In contrast to broadband porous foam, a single uniform array of identical Helmholtz cavities suffers from an obvious limitation: it is sharply tuned, shielding perhaps a twenty-hertz slice while letting neighbouring tones sail straight through. Consequently, recent laboratory prototypes arrange dozens of cavities with progressively graded depths side by side—a strategy dubbed rainbow trapping. Each sub-cell captures a slightly different frequency component, stitching adjacent resonant dips together into a continuous low-frequency attenuation band."
+        },
+        {
+          "speaker": "Prof. Alistair Finch",
+          "text": "Furthermore, metamaterials unlock an architecture that solid concrete barriers can never match: ventilated sound shielding. By carving an open central passage lined along its perimeter with helical Helmholtz side-branches, engineers build acoustic liners that mute low-frequency fan hum by over twenty decibels while permitting uninterrupted airflow through heating ducts, server-rack exhausts, and jet-engine nacelles. Crucially, because the pressure drop across an open central bore remains modest, building-services engineers do not have to install oversized booster fans to compensate for aerodynamic drag—a penalty that routinely plagues conventional baffled silencers."
+        },
+        {
+          "speaker": "Prof. Alistair Finch",
+          "text": "Still, translating sleek laboratory tiles into industrial hardware faces stubborn real-world friction. Inside factory ventilation streams, oil mist, airborne lint, and humid condensation gradually coat miniature resonator throats—narrowing the neck cross-section and detuning the panel away from the target motor hum. Some teams are experimenting with removable hydrophobic mesh screens and self-cleaning acoustic cartridges, though every added maintenance step erodes the lifecycle business case. Manufacturing economics pose an equally steep hurdle: most academic benchmarks rely on slow resin stereolithography 3D printing, which is wildly uneconomic for covering a hundred-square-metre turbine hall. Replacing resin printers with snap-fit polycarbonate tiles produced by high-volume injection moulding is therefore a top commercial priority."
+        },
+        {
+          "speaker": "Prof. Alistair Finch",
+          "text": "In conclusion, sub-wavelength Helmholtz metamaterials won't render traditional mineral wool obsolete for general broadband room acoustics any time soon, nor do they require exotic metallic alloys to pass building fire codes. Rather, their true value lies in surgically neutralising persistent, narrowband mechanical hums in tight, airflow-critical spaces where conventional bulk barriers are physically impossible."
+        }
+      ],
+      "questions": [
+        {
+          "number": 31,
+          "type": "FILL_BLANK",
+          "prompt": "Acoustic principle explaining why conventional barriers require heavy partitions or thick padding against long wavelengths: the ______ law (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "mass"
+          ],
+          "explanation": "Prof. Finch cites the acoustic mass law to explain why low-frequency waves conventionally demand massive concrete walls or thick absorbers."
+        },
+        {
+          "number": 32,
+          "type": "FILL_BLANK",
+          "prompt": "Region of a Helmholtz resonator whose air plug acts as the oscillating mass against the spring-like backing chamber: the narrow ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "neck"
+          ],
+          "explanation": "The plug of air inside the narrow neck oscillates as the moving mass against the compressible air inside the backing cavity."
+        },
+        {
+          "number": 33,
+          "type": "FILL_BLANK",
+          "prompt": "Folded internal geometry used to mimic a deep acoustic chamber inside a thin tile: ______ channels (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "labyrinthine"
+          ],
+          "explanation": "Designers fold the internal propagation path into tightly coiled labyrinthine channels to reduce thickness to a twentieth of a wavelength."
+        },
+        {
+          "number": 34,
+          "type": "MCQ",
+          "prompt": "What physical effect enables a Helmholtz metamaterial panel to block sound near its resonant frequency?",
+          "options": [
+            "A. Air molecules inside the cavity accelerate beyond the local speed of sound",
+            "B. Out-of-phase air oscillation yields a negative effective bulk modulus that cancels transmission",
+            "C. The outer polymer casing vibrates in phase to shift sound into ultrasonic bands"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Out-of-phase air oscillation yields a negative effective bulk modulus that cancels transmission"
+          ],
+          "explanation": "Near resonance, oscillating air slugs move out of phase with incoming waves, making the effective bulk modulus negative and reflecting or cancelling the wave."
+        },
+        {
+          "number": 35,
+          "type": "FILL_BLANK",
+          "prompt": "Boundary-layer mechanism along narrow folded slits that turns trapped acoustic energy into minute heat: visco-thermal ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "dissipation"
+          ],
+          "explanation": "Intense velocity gradients against the rigid slit walls generate visco-thermal dissipation, converting vibrations into tiny amounts of heat."
+        },
+        {
+          "number": 36,
+          "type": "FILL_BLANK",
+          "prompt": "Technique of pairing cavities of progressively varying depths to broaden low-frequency sound absorption: ______ trapping (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "rainbow"
+          ],
+          "explanation": "Graded-depth arrays stitch adjacent resonant dips together through a strategy called rainbow trapping."
+        },
+        {
+          "number": 37,
+          "type": "FILL_BLANK",
+          "prompt": "Operational benefit of open-centre helical liners inside HVAC ducts and aircraft nacelles: uninterrupted ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "airflow"
+          ],
+          "explanation": "Ventilated metamaterial liners mute fan hum by over 20 dB while permitting uninterrupted airflow."
+        },
+        {
+          "number": 38,
+          "type": "FILL_BLANK",
+          "prompt": "Moisture-related fouling agent mentioned alongside oil mist and lint that detunes miniature resonator throats: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "condensation"
+          ],
+          "explanation": "Prof. Finch warns that oil mist, airborne lint, and humid condensation coat resonator throats and shift their tuning."
+        },
+        {
+          "number": 39,
+          "type": "FILL_BLANK",
+          "prompt": "Mass-production process proposed to replace slow resin 3D printing for polycarbonate acoustic tiles: ______ moulding (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "injection"
+          ],
+          "explanation": "High-volume injection moulding of snap-fit polycarbonate tiles is prioritised over slow stereolithography 3D printing."
+        },
+        {
+          "number": 40,
+          "type": "MCQ",
+          "prompt": "What final assessment does Prof. Finch make regarding the practical role of acoustic metamaterials?",
+          "options": [
+            "A. They are best reserved for targeted narrowband hums in tight, ventilated installations",
+            "B. They will soon replace mineral wool across standard residential broadband insulation",
+            "C. They require metallic alloys rather than polymers to satisfy building fire regulations"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. They are best reserved for targeted narrowband hums in tight, ventilated installations"
+          ],
+          "explanation": "Prof. Finch explicitly rejects replacing mineral wool or needing exotic metallic alloys, concluding their value is neutralising persistent narrowband mechanical hums in tight, airflow-critical spaces."
+        }
+      ]
+    }
+  ]
+}

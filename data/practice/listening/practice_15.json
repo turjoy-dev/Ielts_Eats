@@ -1,0 +1,780 @@
+{
+  "mock_number": 15,
+  "exam_standard": "2026 CD-IELTS",
+  "pool_type": "practice_bank",
+  "difficulty_tier": "hard_band9",
+  "slug": "listening-hard-practice-15",
+  "title": "Hard Practice 15 — Bespoke Orthotics Clinic, Coastal Radar Bunker & Glacial Isostatic Rebound",
+  "duration_minutes": 30,
+  "sections_json": [
+    {
+      "part": 1,
+      "title": "Part 1: Booking a 3D Gait-Analysis Consultation for Marathon Orthotics (Q1–10)",
+      "context": "You will hear a telephone conversation between a sports podiatry clinic receptionist and a marathon runner booking a 3D gait-analysis consultation for custom orthotic insoles.",
+      "script_turns": [
+        {
+          "speaker": "Receptionist",
+          "text": "Good morning, StrideLab Sports Podiatry Clinic, Nadia speaking. How can I help you today?"
+        },
+        {
+          "speaker": "Runner",
+          "text": "Hi Nadia. I'm training for an autumn marathon and my sports doctor, Dr. Bellamy, referred me for a 3D biomechanical gait analysis and custom orthotic insoles because of recurring arch soreness."
+        },
+        {
+          "speaker": "Receptionist",
+          "text": "We can certainly get you booked in. Let me pull up your referral record—could you give me your full name and spell your surname for me?"
+        },
+        {
+          "speaker": "Runner",
+          "text": "Sure, it's Owen Tregenza. People constantly write Tregenna with a double N, so watch out—it's spelled T-R-E-G-E-N-Z-A."
+        },
+        {
+          "speaker": "Receptionist",
+          "text": "T-R-E-G-E-N-Z-A—yes, Dr. Bellamy's referral note is right here. Now, I see you've visited our Marylebone branch before, postcode W1U 6RL, haven't you?"
+        },
+        {
+          "speaker": "Runner",
+          "text": "That's right, I went there for a calf massage last winter. Should I come back to Marylebone for the gait scan?"
+        },
+        {
+          "speaker": "Receptionist",
+          "text": "Actually, no—only our Clerkenwell flagship has the instrumented force-plate treadmill and infrared motion cameras. That's at EC1V 9BD—wait, sorry, 9BD is our physiotherapy annex two doors down; the main gait lab entrance is EC1V 9BP."
+        },
+        {
+          "speaker": "Runner",
+          "text": "EC1V 9BP in Clerkenwell, got it. Do you need my current training volume for the intake form?"
+        },
+        {
+          "speaker": "Receptionist",
+          "text": "Yes please, just your average weekly distance right now."
+        },
+        {
+          "speaker": "Runner",
+          "text": "Before the soreness started I was hitting seventy kilometres a week. I dropped back to fifty-five in January, and since last Monday Dr. Bellamy told me to cap it strictly at 40 kilometres—forty kilometres a week until we fix my pronation."
+        },
+        {
+          "speaker": "Receptionist",
+          "text": "Forty kilometres noted—very sensible not to push through it. Let me clarify our fee structure so there are no surprises. A routine podiatry check is £90, while a full 3D gait analysis and laser foot scan is £115. If you then decide to order bespoke milled carbon-fibre insoles, those are billed separately at £240 on approval."
+        },
+        {
+          "speaker": "Runner",
+          "text": "That's clear—so £115 on the day for the 3D consultation and scan. When is your next available slot? I was hoping for Wednesday 4 March."
+        },
+        {
+          "speaker": "Receptionist",
+          "text": "Wednesday 4 March is completely full, and on Friday 6 March our lead biomechanist is lecturing at a sports-medicine symposium. Our earliest opening is Monday 9 March at 09:15 a.m."
+        },
+        {
+          "speaker": "Runner",
+          "text": "Monday 9 March is fine—wait, I've got a fasting blood test at my GP surgery until half past nine that morning. Do you have anything slightly later?"
+        },
+        {
+          "speaker": "Receptionist",
+          "text": "Let me check—yes, a cancellation just opened at 10:45 a.m. on Monday 9 March. Shall I lock that in for you?"
+        },
+        {
+          "speaker": "Runner",
+          "text": "10:45 a.m. is ideal. Once the laser scan is done, how long do the custom insoles take to arrive? My race is in eight weeks."
+        },
+        {
+          "speaker": "Receptionist",
+          "text": "Off-the-shelf heat-moulded inserts take five working days, whereas CNC-milled bespoke orthotics take 12 working days—twelve working days from scan to courier dispatch—which still leaves you plenty of time to break them in gradually."
+        },
+        {
+          "speaker": "Runner",
+          "text": "Great. Should I bring a brand-new pair of race trainers so the orthotics fit snugly?"
+        },
+        {
+          "speaker": "Receptionist",
+          "text": "Actually, please bring your most worn-out pair of everyday running trainers instead, because the asymmetrical rubber wear pattern along the outsole gives our clinician vital clues about how your heel strikes. Also, avoid doing a hard speed or tempo run right before your appointment—fatigued calf muscles distort your natural stride mechanics on the pressure plate. Your booking reference for reception check-in is GAI-734."
+        }
+      ],
+      "questions": [
+        {
+          "number": 1,
+          "type": "FILL_BLANK",
+          "prompt": "Surname of the marathon runner booking the gait consultation: Owen ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "Tregenza"
+          ],
+          "explanation": "Bellamy is his referring doctor and 'Tregenna' is rejected as a common misspelling; his surname is Tregenza (T-R-E-G-E-N-Z-A)."
+        },
+        {
+          "number": 2,
+          "type": "FILL_BLANK",
+          "prompt": "Postcode for the Clerkenwell gait-analysis laboratory entrance: ______ (WRITE LETTERS AND NUMBERS)",
+          "options": [],
+          "accepted_answers": [
+            "EC1V 9BP"
+          ],
+          "explanation": "W1U 6RL is the Marylebone branch and EC1V 9BD is the physiotherapy annex; the main gait lab entrance is EC1V 9BP."
+        },
+        {
+          "number": 3,
+          "type": "FILL_BLANK",
+          "prompt": "Runner's current weekly training distance cap advised by his doctor: ______ kilometres (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "40",
+            "forty"
+          ],
+          "explanation": "He previously ran 70 km and dropped to 55 km in January, but is now strictly capped at 40 kilometres a week."
+        },
+        {
+          "number": 4,
+          "type": "FILL_BLANK",
+          "prompt": "Consultation fee payable on the day for the 3D gait analysis and laser foot scan: £______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "115"
+          ],
+          "explanation": "£90 is a routine check and £240 is billed later for milled carbon-fibre insoles; the 3D gait analysis and scan costs £115."
+        },
+        {
+          "number": 5,
+          "type": "MCQ",
+          "prompt": "Why is Friday 6 March unavailable for Owen's gait consultation?",
+          "options": [
+            "A. The instrumented force-plate treadmill is undergoing annual calibration",
+            "B. The clinic's lead biomechanist is speaking at a professional symposium",
+            "C. All morning and afternoon assessment slots have already been reserved"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. The clinic's lead biomechanist is speaking at a professional symposium"
+          ],
+          "explanation": "Wednesday 4 March is fully booked (decoy C), whereas on Friday 6 March the lead biomechanist is lecturing at a sports-medicine symposium."
+        },
+        {
+          "number": 6,
+          "type": "FILL_BLANK",
+          "prompt": "Confirmed start time for the Monday 9 March appointment: ______ a.m. (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "10:45"
+          ],
+          "explanation": "09:15 a.m. clashed with his GP blood test lasting until 09:30, so Nadia books the 10:45 a.m. cancellation slot."
+        },
+        {
+          "number": 7,
+          "type": "FILL_BLANK",
+          "prompt": "Production turnaround time for CNC-milled bespoke orthotic insoles: ______ working days (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "12",
+            "twelve"
+          ],
+          "explanation": "Five working days applies only to off-the-shelf heat-moulded inserts; bespoke CNC-milled orthotics take twelve working days."
+        },
+        {
+          "number": 8,
+          "type": "MCQ",
+          "prompt": "Why does Nadia ask Owen to bring worn-out running trainers rather than brand-new ones?",
+          "options": [
+            "A. Stiff new midsoles interfere with the infrared motion-capture markers",
+            "B. Worn trainers stretch more easily to accommodate thick carbon shells",
+            "C. Uneven outsole tread wear reveals diagnostic evidence of heel-strike asymmetry"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Uneven outsole tread wear reveals diagnostic evidence of heel-strike asymmetry"
+          ],
+          "explanation": "Nadia explains that asymmetrical rubber wear along the outsole gives the clinician vital clues about heel strike."
+        },
+        {
+          "number": 9,
+          "type": "FILL_BLANK",
+          "prompt": "Booking reference code required for reception check-in: ______ (WRITE LETTERS AND NUMBERS)",
+          "options": [],
+          "accepted_answers": [
+            "GAI-734"
+          ],
+          "explanation": "Nadia provides the booking reference GAI-734 at the end of the call."
+        },
+        {
+          "number": 10,
+          "type": "MCQ",
+          "prompt": "Why should Owen avoid a hard tempo run immediately before his appointment?",
+          "options": [
+            "A. Tired calf muscles can skew his normal gait pattern on the pressure plate",
+            "B. Swollen arches prevent an accurate 3D laser scan of his bare feet",
+            "C. Elevated heart rates trigger safety cut-offs on the clinic treadmill"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Tired calf muscles can skew his normal gait pattern on the pressure plate"
+          ],
+          "explanation": "Nadia warns that fatigued calf muscles distort natural stride mechanics on the pressure plate."
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "title": "Part 2: Decommissioned Coastal Cliffside Radar Bunker Museum Orientation (Q11–20)",
+      "context": "You will hear a heritage guide welcoming visitors to a decommissioned Cold War coastal cliffside radar bunker and explaining the underground layout plan.",
+      "script_turns": [
+        {
+          "speaker": "Heritage Guide",
+          "text": "Good morning everyone, and welcome down the chalk incline into St. Margaret's Cliffside Radar Bunker. Before we step past the steel blast doors, let me give you a brisk orientation and clear up a few misconceptions that still circulate online."
+        },
+        {
+          "speaker": "Heritage Guide",
+          "text": "First, dating the bunker: local guidebooks frequently state it opened in 1951. In truth, royal engineers only began excavating the chalk headland in 1951, and although the Air Ministry originally scheduled commissioning for 1953, severe winter water seepage delayed electronics installation—so the station didn't actually go fully operational until 1954."
+        },
+        {
+          "speaker": "Heritage Guide",
+          "text": "Similarly, people love repeating that we're standing forty-five metres underground. That figure actually measures the height of the surface radar mast above the cliff edge! Here on the main operations deck, there are exactly 32 metres—thirty-two metres of solid reinforced chalk overhead, enough to withstand a near-miss blast."
+        },
+        {
+          "speaker": "Heritage Guide",
+          "text": "A few safety and timetable notes before we inspect the map. Whenever you enter the lower cable tunnel, you must wear one of the high-visibility bump caps hanging by the rack—not because of loose rockfalls, which are completely sealed behind steel ribs, but because low blast-door lintels and overhead ventilation ducting sit right at forehead height. Also, you'll notice the original cathode-ray radar screens in the plotting well are kept heavily dimmed. That isn't to save electricity; running vintage tubes at full brightness rapidly burns out their irreplaceable phosphor coatings. Lastly, our afternoon guided talk inside the standby diesel vault has been shifted from 1:45 p.m. to 2:15 p.m. while engineers test the emergency sump pumps."
+        },
+        {
+          "speaker": "Heritage Guide",
+          "text": "Now unfold your laminated floor plan showing six lettered chambers—Zones A through F—radiating off the Central Blast-Lock Rotunda where we're gathered. Take your time orienting north at the top of the page."
+        },
+        {
+          "speaker": "Heritage Guide",
+          "text": "Heading straight north from the rotunda through the decontamination shower corridor leads into Zone A. That double-height concrete chamber is the Air-Filtration & Positive-Pressure Plant, still housing the gigantic charcoal scrubbers built to keep fallout outside."
+        },
+        {
+          "speaker": "Heritage Guide",
+          "text": "If you move clockwise to the north-eastern spur, immediately adjacent to the vertical lift shaft, you'll step into Zone B—the Two-Tier Interceptor Plotting Well, where Royal Air Force controllers tracked unidentified aircraft across the North Sea on backlit perspex tables."
+        },
+        {
+          "speaker": "Heritage Guide",
+          "text": "Continuing south-east past the acoustic baffle doors brings you to Zone C. Originally that space served as the officers' canteen—wait, sorry, no, the canteen was up on the surface camp; Zone C is the Encrypted Teleprinter & Cipher Room, displaying original punch-tape relays."
+        },
+        {
+          "speaker": "Heritage Guide",
+          "text": "Directly south of the rotunda sits Zone D, which is temporarily closed this fortnight while contractors replace rusted dehumidifier ducting. Directly west of Zone D, tucked into the south-western corner opposite the lift shaft, is Zone E—the Twin-Engine Standby Diesel Generator Vault, where two marine-grade engines could power the entire bunker for fourteen days off-grid."
+        },
+        {
+          "speaker": "Heritage Guide",
+          "text": "Finally, walking north along the western corridor—directly opposite the Plotting Well—brings you to Zone F, the Crew Dormitory & Emergency Sickbay. You'll see triple-stacked canvas bunks bolted into the chalk wall, recently restored using original 1950s wool blankets donated by veterans' families. Mind your heads through the blast doors, and enjoy exploring!"
+        }
+      ],
+      "questions": [
+        {
+          "number": 11,
+          "type": "FILL_BLANK",
+          "prompt": "Year in which the coastal radar bunker became fully operational: ______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "1954"
+          ],
+          "explanation": "Excavation began in 1951 and commissioning was scheduled for 1953, but water seepage delayed full operation until 1954."
+        },
+        {
+          "number": 12,
+          "type": "FILL_BLANK",
+          "prompt": "Actual depth of reinforced chalk above the main underground operations deck: ______ metres (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "32",
+            "thirty-two"
+          ],
+          "explanation": "45 metres is the height of the surface radar mast; the main operations deck lies 32 metres underground."
+        },
+        {
+          "number": 13,
+          "type": "MCQ",
+          "prompt": "Why are visitors required to wear bump caps inside the lower cable tunnel?",
+          "options": [
+            "A. Loose chalk fragments occasionally detach from unlined ceiling vaults",
+            "B. Low lighting makes narrow cable trenches difficult to see clearly",
+            "C. Low steel door frames and overhead ventilation ducts pose head hazards"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Low steel door frames and overhead ventilation ducts pose head hazards"
+          ],
+          "explanation": "The guide explicitly rules out rockfalls (decoy A) and cites low blast-door lintels and overhead ventilation ducting at forehead height."
+        },
+        {
+          "number": 14,
+          "type": "MCQ",
+          "prompt": "Why are the vintage cathode-ray radar displays kept dimmed during tours?",
+          "options": [
+            "A. Full brightness quickly degrades their irreplaceable phosphor coatings",
+            "B. Dimming reduces heat build-up inside the sealed plotting chamber",
+            "C. Standby museum transformers cannot supply full high-voltage power"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Full brightness quickly degrades their irreplaceable phosphor coatings"
+          ],
+          "explanation": "It is not to save electricity; running vintage tubes at full brightness rapidly burns out irreplaceable phosphor coatings."
+        },
+        {
+          "number": 15,
+          "type": "FILL_BLANK",
+          "prompt": "Revised start time for the afternoon guided talk in the standby diesel vault: ______ p.m. (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "2:15"
+          ],
+          "explanation": "The talk moved from 1:45 p.m. to 2:15 p.m. while engineers test the emergency sump pumps."
+        },
+        {
+          "number": 16,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Which zone contains the Twin-Engine Standby Diesel Generator Vault?",
+          "options": [
+            "A. Zone A (North of the rotunda via the decontamination corridor)",
+            "B. Zone B (North-eastern spur adjacent to the vertical lift shaft)",
+            "C. Zone C (South-eastern chamber beyond the acoustic baffle doors)",
+            "D. Zone D (Directly south of the central rotunda)",
+            "E. Zone E (South-western corner west of Zone D)",
+            "F. Zone F (Western corridor opposite the north-eastern spur)"
+          ],
+          "accepted_answers": [
+            "E",
+            "E. Zone E (South-western corner west of Zone D)"
+          ],
+          "explanation": "Directly west of Zone D in the south-western corner lies Zone E, the Twin-Engine Standby Diesel Generator Vault."
+        },
+        {
+          "number": 17,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Where is the Two-Tier Interceptor Plotting Well situated?",
+          "options": [
+            "A. Zone A (North of the rotunda via the decontamination corridor)",
+            "B. Zone B (North-eastern spur adjacent to the vertical lift shaft)",
+            "C. Zone C (South-eastern chamber beyond the acoustic baffle doors)",
+            "D. Zone D (Directly south of the central rotunda)",
+            "E. Zone E (South-western corner west of Zone D)",
+            "F. Zone F (Western corridor opposite the north-eastern spur)"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Zone B (North-eastern spur adjacent to the vertical lift shaft)"
+          ],
+          "explanation": "Moving clockwise to the north-eastern spur adjacent to the lift shaft leads into Zone B, the Interceptor Plotting Well."
+        },
+        {
+          "number": 18,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Which zone houses the Crew Dormitory & Emergency Sickbay?",
+          "options": [
+            "A. Zone A (North of the rotunda via the decontamination corridor)",
+            "B. Zone B (North-eastern spur adjacent to the vertical lift shaft)",
+            "C. Zone C (South-eastern chamber beyond the acoustic baffle doors)",
+            "D. Zone D (Directly south of the central rotunda)",
+            "E. Zone E (South-western corner west of Zone D)",
+            "F. Zone F (Western corridor opposite the north-eastern spur)"
+          ],
+          "accepted_answers": [
+            "F",
+            "F. Zone F (Western corridor opposite the north-eastern spur)"
+          ],
+          "explanation": "North along the western corridor, directly opposite the Plotting Well, is Zone F, the Crew Dormitory & Emergency Sickbay."
+        },
+        {
+          "number": 19,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Where is the Air-Filtration & Positive-Pressure Plant located?",
+          "options": [
+            "A. Zone A (North of the rotunda via the decontamination corridor)",
+            "B. Zone B (North-eastern spur adjacent to the vertical lift shaft)",
+            "C. Zone C (South-eastern chamber beyond the acoustic baffle doors)",
+            "D. Zone D (Directly south of the central rotunda)",
+            "E. Zone E (South-western corner west of Zone D)",
+            "F. Zone F (Western corridor opposite the north-eastern spur)"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Zone A (North of the rotunda via the decontamination corridor)"
+          ],
+          "explanation": "Straight north from the rotunda through the decontamination shower corridor lies Zone A, the Air-Filtration Plant."
+        },
+        {
+          "number": 20,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Which zone holds the Encrypted Teleprinter & Cipher Room?",
+          "options": [
+            "A. Zone A (North of the rotunda via the decontamination corridor)",
+            "B. Zone B (North-eastern spur adjacent to the vertical lift shaft)",
+            "C. Zone C (South-eastern chamber beyond the acoustic baffle doors)",
+            "D. Zone D (Directly south of the central rotunda)",
+            "E. Zone E (South-western corner west of Zone D)",
+            "F. Zone F (Western corridor opposite the north-eastern spur)"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Zone C (South-eastern chamber beyond the acoustic baffle doors)"
+          ],
+          "explanation": "The guide corrects the canteen slip and identifies Zone C, south-east past the acoustic baffle doors, as the Encrypted Teleprinter & Cipher Room."
+        }
+      ]
+    },
+    {
+      "part": 3,
+      "title": "Part 3: Agricultural Economics Seminar on Parametric Drought Triggers in Lending (Q21–30)",
+      "context": "You will hear two agricultural-economics postgraduate students, Mina and Tobias, debating parametric drought-insurance triggers embedded in rural smallholder loans with their seminar leader, Prof. Okafor.",
+      "script_turns": [
+        {
+          "speaker": "Prof. Okafor",
+          "text": "Welcome back, everyone. Today we're dissecting index-linked credit—specifically rural bank loans paired with parametric drought triggers that automatically forgive interest or disburse cash whenever satellite rainfall dips below a preset threshold. Tobias, last week you argued that steep upfront insurance premiums were the primary reason smallholders refused to renew these bundled loans. Did your household survey data back that up?"
+        },
+        {
+          "speaker": "Tobias",
+          "text": "Actually, I had to rethink that completely once I read the open-ended interviews. Even where donors subsidised seventy percent of the premium, renewal rates still collapsed below a quarter in year two. What truly alienated farmers was basis risk—situations where a farmer's own maize plot withered under a localised dry spell, yet the nearest reference weather station recorded adequate rain, leaving them with zero payout and a full loan balance."
+        },
+        {
+          "speaker": "Mina",
+          "text": "That matches the behavioural literature. Once a single village experiences a visible false negative—crop failure without a payout—trust evaporates across the entire cooperative for years. That said, I still think bundling parametric triggers directly into seasonal credit is far more viable than selling standalone drought policies to cash-strapped farmers."
+        },
+        {
+          "speaker": "Prof. Okafor",
+          "text": "I'm completely with Mina on that point. When the trigger sits inside the loan contract, commercial lenders face lower default volatility and can trim risk margins, while farmers don't have to scrape together scarce planting-season cash for a separate insurance premium."
+        },
+        {
+          "speaker": "Tobias",
+          "text": "Agreed—bundling solves the liquidity hurdle, provided we shrink that basis-risk gap. Mina, in your draft spatial model you proposed averaging satellite precipitation across thirty-kilometre grid squares. Isn't that still far too coarse for hilly terrain?"
+        },
+        {
+          "speaker": "Mina",
+          "text": "You're right—thirty kilometres smoothed out entire valley rain shadows. I've revised the design to blend radar-calibrated infrared imagery with ground rain gauges at a 5-kilometre resolution—five kilometres rather than thirty—which cuts false negatives by nearly forty percent."
+        },
+        {
+          "speaker": "Prof. Okafor",
+          "text": "Much sharper. Now let's evaluate the four regional rural-lending pilots you summarised for today's seminar. First, the Northern Kenya Pastoralist Credit Pilot—Tobias?"
+        },
+        {
+          "speaker": "Tobias",
+          "text": "Their vegetation-index trigger worked smoothly, except payouts were routed through regional bank branches requiring physical paperwork—so cash arrived four months after the drought peaked, far too late for herders to buy emergency fodder before livestock perished."
+        },
+        {
+          "speaker": "Mina",
+          "text": "Next is the Andhra Pradesh Groundnut Loan Scheme. On paper the rainfall gauge density looked impressive, yet several rural lenders quietly hiked interest rates by three percentage points to pocket the government's risk-subsidy margin instead of passing savings on to borrowers."
+        },
+        {
+          "speaker": "Prof. Okafor",
+          "text": "A textbook example of subsidy capture by intermediaries. What did you uncover in the Northern Ghana Maize Cooperative Trial?"
+        },
+        {
+          "speaker": "Mina",
+          "text": "Originally I praised their low default rate, until I noticed the loan officers never translated the probabilistic trigger rules into local dialects—so farmers wrongly assumed any poor harvest guaranteed debt cancellation, sparking mass protests when pest damage wasn't covered."
+        },
+        {
+          "speaker": "Tobias",
+          "text": "Meanwhile, the Oaxaca Coffee Microcredit Programme communicated its rules clearly, yet it calibrated its drought threshold using only eight years of historical rainfall—far too short a baseline to capture multi-decade El Niño dry cycles accurately."
+        },
+        {
+          "speaker": "Prof. Okafor",
+          "text": "Excellent diagnosis across all four schemes. Before we wrap up, one crucial agronomic caution for your own contract design: why is it dangerous to base a drought trigger solely on total cumulative rainfall over an entire four-month growing season?"
+        },
+        {
+          "speaker": "Mina",
+          "text": "Because crops don't care only about total millimetres—they care about timing. A violent cloudburst in month one followed by three dry weeks during pollination destroys yields completely, even though seasonal totals look normal."
+        },
+        {
+          "speaker": "Prof. Okafor",
+          "text": "Precisely—split your index into weighted germination and flowering windows. Also ensure mobile-money payouts clear within 14 days—fourteen days maximum after a trigger breach—so households don't resort to distress asset sales. Finally, note a timetable shift: upload your revised seminar paper by 16 February, not 19 February as originally listed, since external examiners need three extra days before the reading-week board."
+        }
+      ],
+      "questions": [
+        {
+          "number": 21,
+          "type": "MCQ",
+          "prompt": "What did Tobias conclude was the main reason smallholders stopped renewing bundled drought loans?",
+          "options": [
+            "A. Upfront insurance premiums remained unaffordable even with donor subsidies",
+            "B. Localised crop losses went uncompensated when reference gauges recorded adequate rain",
+            "C. Commercial banks refused to lend to villages with high historical default rates"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Localised crop losses went uncompensated when reference gauges recorded adequate rain"
+          ],
+          "explanation": "Tobias initially blamed steep premiums (decoy A) but found basis risk—local crop failure receiving zero payout because the reference station recorded rain—drove non-renewal."
+        },
+        {
+          "number": 22,
+          "type": "MCQ",
+          "prompt": "On what advantage of bundling parametric triggers into loans do Mina and Prof. Okafor agree?",
+          "options": [
+            "A. It eliminates the need for satellite imagery in hilly agricultural regions",
+            "B. It guarantees compensation for pest outbreaks as well as severe droughts",
+            "C. It spares cash-poor farmers from funding a separate policy during planting season"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. It spares cash-poor farmers from funding a separate policy during planting season"
+          ],
+          "explanation": "Mina favours bundling over standalone policies for cash-strapped farmers, and Prof. Okafor agrees it removes the need to scrape together planting-season cash while lowering lender default risk."
+        },
+        {
+          "number": 23,
+          "type": "MATCHING",
+          "prompt": "Match the Northern Kenya Pastoralist Credit Pilot to its primary operational flaw:",
+          "options": [
+            "A. Borrowers misunderstood coverage limits because contract terms were not translated",
+            "B. Drought thresholds were set using an overly brief historical weather record",
+            "C. Paper-based branch disbursements arrived months too late to protect livestock",
+            "D. Satellite vegetation sensors were obscured by persistent coastal cloud cover",
+            "E. Lending institutions captured public subsidies instead of lowering borrower interest"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Paper-based branch disbursements arrived months too late to protect livestock"
+          ],
+          "explanation": "Tobias explains that physical paperwork at regional bank branches delayed payouts by four months, too late to buy emergency fodder."
+        },
+        {
+          "number": 24,
+          "type": "MATCHING",
+          "prompt": "Match the Andhra Pradesh Groundnut Loan Scheme to its primary operational flaw:",
+          "options": [
+            "A. Borrowers misunderstood coverage limits because contract terms were not translated",
+            "B. Drought thresholds were set using an overly brief historical weather record",
+            "C. Paper-based branch disbursements arrived months too late to protect livestock",
+            "D. Satellite vegetation sensors were obscured by persistent coastal cloud cover",
+            "E. Lending institutions captured public subsidies instead of lowering borrower interest"
+          ],
+          "accepted_answers": [
+            "E",
+            "E. Lending institutions captured public subsidies instead of lowering borrower interest"
+          ],
+          "explanation": "Mina notes rural lenders hiked interest rates by three percentage points to pocket the government's risk-subsidy margin."
+        },
+        {
+          "number": 25,
+          "type": "MATCHING",
+          "prompt": "Match the Northern Ghana Maize Cooperative Trial to its primary operational flaw:",
+          "options": [
+            "A. Borrowers misunderstood coverage limits because contract terms were not translated",
+            "B. Drought thresholds were set using an overly brief historical weather record",
+            "C. Paper-based branch disbursements arrived months too late to protect livestock",
+            "D. Satellite vegetation sensors were obscured by persistent coastal cloud cover",
+            "E. Lending institutions captured public subsidies instead of lowering borrower interest"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Borrowers misunderstood coverage limits because contract terms were not translated"
+          ],
+          "explanation": "Loan officers never translated probabilistic trigger rules into local dialects, so farmers wrongly expected payouts for pest damage."
+        },
+        {
+          "number": 26,
+          "type": "MATCHING",
+          "prompt": "Match the Oaxaca Coffee Microcredit Programme to its primary operational flaw:",
+          "options": [
+            "A. Borrowers misunderstood coverage limits because contract terms were not translated",
+            "B. Drought thresholds were set using an overly brief historical weather record",
+            "C. Paper-based branch disbursements arrived months too late to protect livestock",
+            "D. Satellite vegetation sensors were obscured by persistent coastal cloud cover",
+            "E. Lending institutions captured public subsidies instead of lowering borrower interest"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Drought thresholds were set using an overly brief historical weather record"
+          ],
+          "explanation": "Oaxaca calibrated its trigger using only eight years of rainfall data, missing multi-decade El Niño dry cycles."
+        },
+        {
+          "number": 27,
+          "type": "MCQ",
+          "prompt": "Why do Mina and Prof. Okafor reject basing drought triggers purely on total seasonal rainfall?",
+          "options": [
+            "A. Early heavy storms can mask brief dry spells during critical pollination stages",
+            "B. Cumulative rainfall records are more vulnerable to tampering by local officials",
+            "C. Multi-month totals delay insurance payouts until after the harvest finishes"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Early heavy storms can mask brief dry spells during critical pollination stages"
+          ],
+          "explanation": "Mina explains that a cloudburst in month one followed by dry weeks during pollination ruins yields even when total seasonal rainfall looks normal."
+        },
+        {
+          "number": 28,
+          "type": "FILL_BLANK",
+          "prompt": "Revised spatial grid resolution adopted by Mina to reduce false negatives: ______ kilometres (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "5",
+            "five"
+          ],
+          "explanation": "Mina originally proposed thirty-kilometre grids but revised the model to a five-kilometre resolution."
+        },
+        {
+          "number": 29,
+          "type": "FILL_BLANK",
+          "prompt": "Maximum target window for clearing mobile-money payouts after a trigger breach: ______ days (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "14",
+            "fourteen"
+          ],
+          "explanation": "Prof. Okafor specifies mobile-money payouts must clear within fourteen days maximum to prevent distress asset sales."
+        },
+        {
+          "number": 30,
+          "type": "FILL_BLANK",
+          "prompt": "Updated submission deadline for the revised seminar paper: ______ February (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "16"
+          ],
+          "explanation": "The deadline moved forward from 19 February to 16 February to give external examiners three extra days."
+        }
+      ]
+    },
+    {
+      "part": 4,
+      "title": "Part 4: Post-Glacial Isostatic Rebound & Sea-Level Divergence in Scandinavia (Q31–40)",
+      "context": "You will hear a Quaternary geophysics lecture examining how post-glacial isostatic adjustment drives contrasting relative sea-level trends across northern Europe.",
+      "script_turns": [
+        {
+          "speaker": "Dr. Ingrid Lindholm",
+          "text": "Good morning. If you walk through the coastal towns of northern Sweden or western Finland today, you'll encounter a geographical puzzle that baffles visitors raised on headlines about rising oceans. Seventeenth-century wooden boathouses and iron mooring rings sit stranded hundreds of metres inland among pine forests, while harbours built by medieval traders have turned into dry pasture. Yet just a few hundred kilometres further south, along the shores of Denmark and the Netherlands, coastal engineers are spending billions raising sea dykes against encroaching tides. Explaining this striking regional divergence requires looking deep beneath Earth's crust to a slow geological recovery known as glacial isostatic adjustment."
+        },
+        {
+          "speaker": "Dr. Ingrid Lindholm",
+          "text": "Firstly, picture northern Europe during the Last Glacial Maximum, roughly twenty thousand years ago. An immense dome of ice—the Fennoscandian Ice Sheet—blanketed Scandinavia, reaching an extraordinary thickness of around three kilometres over central Sweden and the Gulf of Bothnia. That colossal mass didn't merely rest passively on top of bedrock; it flexed the rigid outer lithosphere downward by hundreds of metres, slowly squeezing semi-fluid rock in the underlying upper mantle—the asthenosphere—laterally outward away from the centre of the load."
+        },
+        {
+          "speaker": "Dr. Ingrid Lindholm",
+          "text": "When rapid planetary warming melted that ice sheet away around ten thousand years ago, the colossal weight vanished in a geological blink. However, solid mantle rock behaves like an ultra-viscous fluid over millennia, meaning the depressed crust couldn't snap back instantaneously. Instead, displaced mantle material has been oozing sluggishly back inward ever since, steadily pushing the formerly glaciated landmass upward. Along Sweden's High Coast on the northern Gulf of Bothnia, vertical land uplift still peaks at nearly ten millimetres per year—easily outstripping current global average sea-level rise of roughly three to four millimetres annually. Consequently, relative sea level there continues to fall, adding square kilometres of brand-new shoreline every single decade."
+        },
+        {
+          "speaker": "Dr. Ingrid Lindholm",
+          "text": "In contrast, consider what happened just beyond the southern rim of the ancient ice sheet—across southern Denmark, northern Germany, and the Low Countries. While the central ice load pushed Scandinavia down, the displaced mantle rock bulged upward around the periphery, creating an elevated ring geophysicists call a glacial forebulge. Once the ice disappeared and mantle rock began flowing back northward beneath Scandinavia, that peripheral forebulge lost its support and started to collapse. Today, parts of the southern North Sea basin are actively subsiding by one to two millimetres every year. That downward tectonic motion compounds global ocean thermal expansion and polar ice-sheet melt, meaning southern Baltic and North Sea coasts experience faster relative sea-level rise than the worldwide average."
+        },
+        {
+          "speaker": "Dr. Ingrid Lindholm",
+          "text": "Moving on to how modern geophysicists untangle vertical land motion from genuine increases in ocean water volume: century-old mechanical tide gauges measure only relative height—they can't tell whether the sea is rising or the pier is sinking. To solve that ambiguity, researchers anchor permanent satellite-navigation receivers—known as GNSS stations—directly into stable crystalline bedrock beside historical tide gauges, tracking crustal uplift with sub-millimetre precision. Pairing these ground measurements with satellite gravimetry missions allows scientists to map regional variations in upper-mantle viscosity across northern Europe."
+        },
+        {
+          "speaker": "Dr. Ingrid Lindholm",
+          "text": "Furthermore, post-glacial rebound isn't merely an academic curiosity—it reshapes everyday engineering and property law. In Finland and northern Sweden, municipal surveyors must periodically redraw coastal boundaries to allocate newly emerged land parcels, while shallow shipping fairways serving timber and steel ports require continual dredging so cargo vessels don't scrape rising granite shoals. Meanwhile, bridge abutments and coastal wastewater outfalls designed for last century's waterlines gradually lose hydraulic clearance."
+        },
+        {
+          "speaker": "Dr. Ingrid Lindholm",
+          "text": "Notably, this millennia-long era of land emergence won't remain unchallenged everywhere. Because glacial uplift decays exponentially over time whereas twenty-first-century greenhouse warming is accelerating ice loss from Greenland and West Antarctica, climate projections indicate a critical crossover point. Around mid-century, global sea-level rise is expected to overtake slower uplift rates along southern Swedish cities such as Malmö and Gothenburg, flipping their historic trend from gradual emergence to net coastal inundation."
+        },
+        {
+          "speaker": "Dr. Ingrid Lindholm",
+          "text": "In conclusion, sea-level change is never a uniform bathtub effect: regional coastal resilience depends equally on projecting future polar ice melt and accounting for the lingering deep-Earth memory of the last Ice Age."
+        }
+      ],
+      "questions": [
+        {
+          "number": 31,
+          "type": "FILL_BLANK",
+          "prompt": "Approximate peak thickness of the Fennoscandian Ice Sheet over central Sweden during the Last Glacial Maximum: ______ kilometres (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "3",
+            "three"
+          ],
+          "explanation": "Dr. Lindholm states the Fennoscandian Ice Sheet reached an extraordinary thickness of around three kilometres over central Sweden and the Gulf of Bothnia."
+        },
+        {
+          "number": 32,
+          "type": "FILL_BLANK",
+          "prompt": "Semi-fluid upper-mantle layer displaced outward beneath the flexed lithosphere under glacial weight: the ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "asthenosphere"
+          ],
+          "explanation": "The downward flex squeezed semi-fluid rock in the underlying upper mantle—the asthenosphere—laterally outward."
+        },
+        {
+          "number": 33,
+          "type": "FILL_BLANK",
+          "prompt": "Current maximum annual rate of vertical land uplift recorded along Sweden's High Coast: nearly ______ millimetres (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "10",
+            "ten"
+          ],
+          "explanation": "Vertical land uplift along Sweden's High Coast still peaks at nearly ten millimetres per year, outpacing global sea-level rise."
+        },
+        {
+          "number": 34,
+          "type": "MCQ",
+          "prompt": "Why are southern North Sea coastlines experiencing faster relative sea-level rise than the global mean?",
+          "options": [
+            "A. Warm Atlantic currents cause stronger local thermal expansion than elsewhere",
+            "B. Rapid coastal dredging removes protective offshore granite shoals",
+            "C. A former peripheral glacial forebulge is gradually sinking beneath the region"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. A former peripheral glacial forebulge is gradually sinking beneath the region"
+          ],
+          "explanation": "As mantle rock flows back northward, the peripheral glacial forebulge collapses and subsides by 1–2 mm/year, compounding global sea-level rise."
+        },
+        {
+          "number": 35,
+          "type": "FILL_BLANK",
+          "prompt": "Solid geological substrate into which permanent GNSS receivers are fixed to track vertical motion: crystalline ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "bedrock"
+          ],
+          "explanation": "Researchers anchor permanent GNSS stations directly into stable crystalline bedrock beside historical tide gauges."
+        },
+        {
+          "number": 36,
+          "type": "FILL_BLANK",
+          "prompt": "Deep-Earth mechanical property mapped by combining ground uplift receivers with satellite gravimetry: upper-mantle ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "viscosity"
+          ],
+          "explanation": "Pairing GNSS ground measurements with satellite gravimetry allows scientists to map regional variations in upper-mantle viscosity."
+        },
+        {
+          "number": 37,
+          "type": "FILL_BLANK",
+          "prompt": "Ongoing port-maintenance intervention required to keep rising northern shipping channels navigable: continual ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "dredging"
+          ],
+          "explanation": "Shallow shipping fairways serving timber and steel ports require continual dredging so vessels do not scrape rising granite shoals."
+        },
+        {
+          "number": 38,
+          "type": "FILL_BLANK",
+          "prompt": "Submerged rocky hazards that increasingly threaten cargo vessels in rebounding northern ports: granite ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "shoals"
+          ],
+          "explanation": "Cargo vessels risk scraping rising granite shoals unless shallow shipping fairways are continually dredged."
+        },
+        {
+          "number": 39,
+          "type": "FILL_BLANK",
+          "prompt": "Municipal drainage structures mentioned alongside bridge abutments as losing clearance due to land uplift: wastewater ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "outfalls"
+          ],
+          "explanation": "Bridge abutments and coastal wastewater outfalls designed for last century's waterlines gradually lose hydraulic clearance."
+        },
+        {
+          "number": 40,
+          "type": "MCQ",
+          "prompt": "What mid-century shift do climate projections anticipate for southern Swedish cities such as Malmö and Gothenburg?",
+          "options": [
+            "A. Crustal uplift will accelerate as Baltic winter sea ice disappears",
+            "B. Accelerating global sea-level rise will surpass local uplift, causing net coastal inundation",
+            "C. Tectonic subsidence will halt once mantle flow reaches equilibrium"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Accelerating global sea-level rise will surpass local uplift, causing net coastal inundation"
+          ],
+          "explanation": "Because uplift decays exponentially while polar melt accelerates, global sea-level rise is projected to overtake slower uplift in Malmö and Gothenburg around mid-century, flipping them to net inundation."
+        }
+      ]
+    }
+  ]
+}

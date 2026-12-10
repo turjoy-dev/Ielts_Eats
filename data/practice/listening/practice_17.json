@@ -1,0 +1,784 @@
+{
+  "mock_number": 17,
+  "exam_standard": "2026 CD-IELTS",
+  "pool_type": "practice_bank",
+  "difficulty_tier": "hard_band9",
+  "slug": "listening-hard-practice-17",
+  "title": "Hard Practice 17 — Genealogy Archive Access, Cable-Car Depot & Epigenetic Stress Inheritance",
+  "duration_minutes": 30,
+  "sections_json": [
+    {
+      "part": 1,
+      "title": "Part 1: County Archive Microfilm Reader & Parish-Vault Reservation (Q1–10)",
+      "context": "You will hear a telephone conversation between a senior county archivist and a visiting family historian reserving microfilm readers and original parish registers.",
+      "script_turns": [
+        {
+          "speaker": "Archivist",
+          "text": "North Riding County Archive searchroom, Owen speaking. How may I help you?"
+        },
+        {
+          "speaker": "Researcher",
+          "text": "Good morning Owen. I'm calling to book a microfilm reader and request original nineteenth-century parish registers from your strongroom vaults for next Tuesday. You might still have an expired reader card under my married name, Aldridge, or my colleague Dr. Fawcett's project—actually, please issue the new pass under my birth surname, Kowalski. That's spelled K-O-W-A-L-S-K-I."
+        },
+        {
+          "speaker": "Archivist",
+          "text": "Kowalski, thank you—I'll update your digital profile right away. Just to verify your residential record on our county archive network, are you still registered under YO1 7PJ?"
+        },
+        {
+          "speaker": "Researcher",
+          "text": "Wait, no—YO1 7PJ is the central lending library across the square, and YO10 5DD is the university history department where I used to lecture. My home postcode for the reader ticket is YO1 7PL."
+        },
+        {
+          "speaker": "Archivist",
+          "text": "YO1 7PL, got it. Now, which parish baptism reels would you like pulled for the microfilm cabinet? Let me check—PR-390 is the 1790s marriage index and PR-306 covers vestry poor-rate accounts."
+        },
+        {
+          "speaker": "Researcher",
+          "text": "Sorry, I nearly read out the wrong line from my notebook—I don't need the marriage index this trip. It's the 1812 to 1848 baptism rolls I'm after, catalogue number PR-309."
+        },
+        {
+          "speaker": "Archivist",
+          "text": "PR-309 is available. You also mentioned examining original parchment registers from the climate-controlled vault. Just so you can plan your order slips, how many volumes were you hoping to spread out together?"
+        },
+        {
+          "speaker": "Researcher",
+          "text": "I'd hoped to cross-reference four volumes side by side like I do with printed census books."
+        },
+        {
+          "speaker": "Archivist",
+          "text": "Ah, we allow three printed paper ledgers at once, but for fragile vellum and parchment registers our conservation rule strictly caps desk production at two volumes at a time. Once you return one, our vault runner can fetch the next."
+        },
+        {
+          "speaker": "Researcher",
+          "text": "Two volumes at a time is completely understandable. Now, for the high-resolution microfilm scanner, would an afternoon booking be quieter?"
+        },
+        {
+          "speaker": "Archivist",
+          "text": "Actually, I'd strongly advise taking a morning slot instead. Afternoon glare isn't an issue since we fitted blackout blinds, and our vault runners keep fetching reels until four, yet local history societies block-book our sole USB-export scanner every afternoon after one o'clock."
+        },
+        {
+          "speaker": "Researcher",
+          "text": "Oh, thank goodness you warned me—definitely put me down for the morning slot! If I want to take non-flash phone photos of the original parchment entries for personal research, what's the permit fee? I saw £32 listed on your website."
+        },
+        {
+          "speaker": "Archivist",
+          "text": "£32 is the commercial publication licence, and £8 only covers a bundle of standard black-and-white photocopies. A non-refundable single-day personal photography permit costs £14, payable by card at reception."
+        },
+        {
+          "speaker": "Researcher",
+          "text": "Fourteen pounds is very reasonable. What do I need to leave in the cloakroom lockers before stepping into the strongroom reading bay? I'll bring my laptop, my fountain pen, and a pair of white cotton gloves."
+        },
+        {
+          "speaker": "Archivist",
+          "text": "You're very welcome to bring your laptop into the bay, and we actually discourage cotton gloves nowadays because clean, dry bare hands give far safer grip on curled vellum—we only ask for nitrile gloves on photographic plates. What you must lock away outside is your fountain pen and any bottled ink; only standard graphite pencils are allowed near manuscripts."
+        },
+        {
+          "speaker": "Researcher",
+          "text": "Pencils only, no fountain pen—understood. And how do readers stop stiff seventeenth- and eighteenth-century bindings from snapping shut?"
+        },
+        {
+          "speaker": "Archivist",
+          "text": "Our desk invigilator will hand you a wedge-shaped foam book cradle along with weighted fabric straps so the spine never gets forced flat."
+        },
+        {
+          "speaker": "Researcher",
+          "text": "Brilliant. Shall I arrive at 09:00 sharp on Tuesday 23 September when the doors open?"
+        },
+        {
+          "speaker": "Archivist",
+          "text": "Wait—vault climate equilibration checks don't wrap up until 09:30 on Tuesdays, so the first strongroom pull doesn't reach the desks until 09:45. If you arrive at 09:45, your reels and parchment volumes will be waiting."
+        },
+        {
+          "speaker": "Researcher",
+          "text": "09:45 on Tuesday 23 September it is. Do I need a desk reference code for reception?"
+        },
+        {
+          "speaker": "Archivist",
+          "text": "Yes, please quote ARC-814 at the searchroom desk—don't mix it up with ARC-841, which was your probate enquiry from last spring."
+        }
+      ],
+      "questions": [
+        {
+          "number": 1,
+          "type": "FILL_BLANK",
+          "prompt": "Birth surname requested for the researcher's updated county archive pass: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "Kowalski"
+          ],
+          "explanation": "Aldridge is her married name on an expired card and Dr. Fawcett is her colleague; she asks for the pass under Kowalski (K-O-W-A-L-S-K-I)."
+        },
+        {
+          "number": 2,
+          "type": "FILL_BLANK",
+          "prompt": "Researcher's residential postcode verified for the reader ticket: ______ (WRITE LETTERS AND NUMBERS)",
+          "options": [],
+          "accepted_answers": [
+            "YO1 7PL",
+            "YO17PL"
+          ],
+          "explanation": "YO1 7PJ is the central lending library and YO10 5DD is the university history department; her home postcode is YO1 7PL."
+        },
+        {
+          "number": 3,
+          "type": "FILL_BLANK",
+          "prompt": "Microfilm catalogue code requested for the 1812–1848 parish baptism rolls: ______ (WRITE LETTERS AND NUMBERS)",
+          "options": [],
+          "accepted_answers": [
+            "PR-309",
+            "PR309"
+          ],
+          "explanation": "PR-390 is the 1790s marriage index and PR-306 is vestry accounts; she requests baptism reel PR-309."
+        },
+        {
+          "number": 4,
+          "type": "FILL_BLANK",
+          "prompt": "Maximum number of original parchment registers permitted on a reading desk simultaneously: ______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "2",
+            "two"
+          ],
+          "explanation": "She hoped for four and paper ledgers allow three, but fragile parchment registers are capped at two volumes at a time."
+        },
+        {
+          "number": 5,
+          "type": "MCQ",
+          "prompt": "Why does Owen recommend reserving a morning session for the high-resolution microfilm scanner?",
+          "options": [
+            "A. Afternoon sunlight creates glare across the viewing glass",
+            "B. Local history groups pre-book the only USB-export unit after 1:00 p.m.",
+            "C. Vault staff stop retrieving fragile microfilm reels after midday"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Local history groups pre-book the only USB-export unit after 1:00 p.m."
+          ],
+          "explanation": "Owen rules out glare (blackout blinds) and midday reel cutoffs (runners work until 4 p.m.); local history societies block-book the sole USB-export scanner after 1 p.m."
+        },
+        {
+          "number": 6,
+          "type": "FILL_BLANK",
+          "prompt": "Fee for a non-refundable single-day personal photography permit: £______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "14",
+            "fourteen"
+          ],
+          "explanation": "£32 is the commercial publication licence and £8 is for photocopies; the single-day personal photography permit is £14."
+        },
+        {
+          "number": 7,
+          "type": "MCQ",
+          "prompt": "Which item must the researcher store in a cloakroom locker before entering the manuscript bay?",
+          "options": [
+            "A. Her fountain pen and any bottled ink",
+            "B. Her portable laptop computer",
+            "C. Her graphite pencils and notebook"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Her fountain pen and any bottled ink"
+          ],
+          "explanation": "Laptops and graphite pencils are allowed in the bay, while fountain pens and bottled ink must be locked away outside."
+        },
+        {
+          "number": 8,
+          "type": "FILL_BLANK",
+          "prompt": "Protective support issued by the desk invigilator to prevent stress on stiff bindings: foam book ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "cradle"
+          ],
+          "explanation": "Owen explains the invigilator provides a wedge-shaped foam book cradle along with weighted fabric straps."
+        },
+        {
+          "number": 9,
+          "type": "FILL_BLANK",
+          "prompt": "Confirmed arrival time on Tuesday 23 September for the first vault delivery: ______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "09:45",
+            "9:45",
+            "09.45",
+            "9.45"
+          ],
+          "explanation": "09:00 is too early because vault climate checks end at 09:30; the first strongroom pull arrives at 09:45."
+        },
+        {
+          "number": 10,
+          "type": "FILL_BLANK",
+          "prompt": "Desk reservation code to present at searchroom reception: ______ (WRITE LETTERS AND NUMBERS)",
+          "options": [],
+          "accepted_answers": [
+            "ARC-814",
+            "ARC814"
+          ],
+          "explanation": "ARC-841 was last spring's probate enquiry; the new desk reservation reference is ARC-814."
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "title": "Part 2: Craigmore Mountain Funicular Heritage Winding-House Tour & Station Map (Q11–20)",
+      "context": "You will hear a heritage railway engineer welcoming visitors to the summit winding house of the Craigmore Mountain Funicular and explaining the station layout map.",
+      "script_turns": [
+        {
+          "speaker": "Engineer",
+          "text": "Good afternoon everyone, and welcome up to Craigmore Summit Station, four hundred metres above the valley floor. Before we inspect the machinery hall, let's get our engineering chronology straight, because the brass plaque outside is slightly misleading. The railway first carried slate quarrymen and Victorian tourists in 1898 using gravity water-ballast tanks, and we replaced the original iron haulage rope with braided steel in 1934—yet the crucial electrification milestone happened in 1927, when our three-phase electric winding motor replaced the water-ballast system altogether."
+        },
+        {
+          "speaker": "Engineer",
+          "text": "Visitors often ask why we can't run the red and green carriages independently like ordinary trams. Both cars are permanently shackled to opposite ends of a single continuous steel cable looping around the giant summit drum. That arrangement isn't designed to scrape ice off the guide pulleys or let cars pause at separate mid-slope halts—in fact, they always meet at the central passing loop. Instead, the heavy descending carriage directly counterbalances the ascending carriage, slashing the electrical power needed to haul forty passengers up a thirty-two-degree gradient."
+        },
+        {
+          "speaker": "Engineer",
+          "text": "Safety is naturally everyone's next question: what happens if the haulage cable ever goes slack? Underneath each bogie sits a spring-loaded automatic wedge brake. The instant cable tension drops below a preset threshold, steel jaws snap shut and clamp straight onto the mushroom-headed running rail, bringing a fully laden car to a smooth halt within two metres—no electricity or driver reaction required."
+        },
+        {
+          "speaker": "Engineer",
+          "text": "Now for two operational notices before we head inside. First, you'll still be able to view our restored 1927 mahogany control console and peek inside the timber carriage workshop, but the lower tension-wheel pit directly beneath the summit platform is temporarily off-limits today while inspectors ultrasonic-test the counterweight shaft. Second, please note a schedule adjustment: our next downhill heritage carriage run was originally timed for 15:10, yet we've shifted departure to 15:35 so our track greasers can finish checking the passing-loop switch."
+        },
+        {
+          "speaker": "Engineer",
+          "text": "Let's turn to your printed station map showing six lettered zones, Zones A through F, surrounding the Upper Summit Concourse. Right in front of us on the northern flank sits Zone A—the north glass gallery overlooking the main haulage drum. That's our Electric Winding-Drum Viewing Gallery, where you can watch the four-metre cast-iron wheel reverse rotation on every trip."
+        },
+        {
+          "speaker": "Engineer",
+          "text": "Moving clockwise to the northeast corner brings you to Zone B, the stone annex right beside the old water-ballast cistern. Wait—if you're holding last year's guidebook, it still lists the Historic Water-Ballast Valve Exhibit over in Zone F near the turnstiles, doesn't it? Actually, we moved those brass sluice valves into Zone B last winter so they sit directly beside the original cistern they once fed."
+        },
+        {
+          "speaker": "Engineer",
+          "text": "Continue east across the cobbled apron to Zone C, the east timber shed directly opposite the passing-loop overlook. That fragrant building is our Carriage Carpentry and Varnish Workshop, where retired coachbuilders still hand-plane teak window frames. Directly south of the shed, in the southeast courtyard adjacent to the snow-plough siding, you'll find Zone D—our Alpine Rescue and Snow-Clearance Display, featuring the 1952 rotary blower."
+        },
+        {
+          "speaker": "Engineer",
+          "text": "Now, skip past Zone E—the south gantry above the cable-greasing channel is strictly staff-only because of open lubricant troughs—and loop round to the western entrance. Beyond the brass ticket turnstiles lies Zone F, the west slate bay. Since moving the water valves out, we've transformed Zone F into our Vintage Ticket-Office and Signal Museum, complete with working bell-code telegraphs from 1904."
+        }
+      ],
+      "questions": [
+        {
+          "number": 11,
+          "type": "FILL_BLANK",
+          "prompt": "Year the Craigmore Funicular replaced water-ballast haulage with an electric winding motor: ______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "1927"
+          ],
+          "explanation": "1898 was the opening year and 1934 was the braided steel cable upgrade; electrification replaced water-ballast tanks in 1927."
+        },
+        {
+          "number": 12,
+          "type": "MCQ",
+          "prompt": "Why are both funicular carriages permanently attached to opposite ends of one continuous haulage cable?",
+          "options": [
+            "A. It allows each carriage to stop independently at different mid-slope platforms",
+            "B. It scrapes winter ice continuously from the central guide pulleys",
+            "C. The weight of the descending carriage counterbalances the climbing carriage"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. The weight of the descending carriage counterbalances the climbing carriage"
+          ],
+          "explanation": "The engineer explicitly rules out ice scraping and independent halts, explaining that the descending car counterbalances the ascending car to slash electrical load."
+        },
+        {
+          "number": 13,
+          "type": "FILL_BLANK",
+          "prompt": "Emergency mechanical system that clamps onto the steel rail if haulage cable tension fails: automatic ______ brake (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "wedge"
+          ],
+          "explanation": "Underneath each bogie sits a spring-loaded automatic wedge brake that clamps onto the running rail if tension drops."
+        },
+        {
+          "number": 14,
+          "type": "MCQ",
+          "prompt": "Which area of the summit winding complex is closed to visitors during today's tour?",
+          "options": [
+            "A. The lower tension-wheel pit beneath the summit platform",
+            "B. The restored 1927 mahogany control console room",
+            "C. The timber carriage carpentry and varnish shed"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. The lower tension-wheel pit beneath the summit platform"
+          ],
+          "explanation": "Both the mahogany console and timber workshop are open, whereas the lower tension-wheel pit is off-limits for ultrasonic counterweight-shaft testing."
+        },
+        {
+          "number": 15,
+          "type": "FILL_BLANK",
+          "prompt": "Revised departure time for the next downhill heritage carriage service: ______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "15:35",
+            "15.35"
+          ],
+          "explanation": "Originally timed for 15:10, the downhill departure was shifted to 15:35 while greasers inspect the passing-loop switch."
+        },
+        {
+          "number": 16,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Where is the Electric Winding-Drum Viewing Gallery positioned?",
+          "options": [
+            "A. Zone A (North glass gallery overlooking the main haulage drum)",
+            "B. Zone B (Northeast stone annex beside the old water-ballast cistern)",
+            "C. Zone C (East timber shed directly opposite the passing-loop overlook)",
+            "D. Zone D (Southeast courtyard adjacent to the snow-plough siding)",
+            "E. Zone E (South gantry above the cable-greasing channel)",
+            "F. Zone F (West slate bay beyond the ticket turnstiles)"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Zone A (North glass gallery overlooking the main haulage drum)"
+          ],
+          "explanation": "Zone A on the northern flank overlooking the main haulage drum is the Electric Winding-Drum Viewing Gallery."
+        },
+        {
+          "number": 17,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Which zone now houses the Historic Water-Ballast Valve Exhibit?",
+          "options": [
+            "A. Zone A (North glass gallery overlooking the main haulage drum)",
+            "B. Zone B (Northeast stone annex beside the old water-ballast cistern)",
+            "C. Zone C (East timber shed directly opposite the passing-loop overlook)",
+            "D. Zone D (Southeast courtyard adjacent to the snow-plough siding)",
+            "E. Zone E (South gantry above the cable-greasing channel)",
+            "F. Zone F (West slate bay beyond the ticket turnstiles)"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Zone B (Northeast stone annex beside the old water-ballast cistern)"
+          ],
+          "explanation": "Last year's guidebook listed it in Zone F, but it was relocated to Zone B beside the old water-ballast cistern."
+        },
+        {
+          "number": 18,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Where is the Carriage Carpentry and Varnish Workshop located?",
+          "options": [
+            "A. Zone A (North glass gallery overlooking the main haulage drum)",
+            "B. Zone B (Northeast stone annex beside the old water-ballast cistern)",
+            "C. Zone C (East timber shed directly opposite the passing-loop overlook)",
+            "D. Zone D (Southeast courtyard adjacent to the snow-plough siding)",
+            "E. Zone E (South gantry above the cable-greasing channel)",
+            "F. Zone F (West slate bay beyond the ticket turnstiles)"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Zone C (East timber shed directly opposite the passing-loop overlook)"
+          ],
+          "explanation": "East across the cobbled apron, Zone C directly opposite the passing-loop overlook is the Carriage Carpentry and Varnish Workshop."
+        },
+        {
+          "number": 19,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Where can visitors see the Alpine Rescue and Snow-Clearance Display?",
+          "options": [
+            "A. Zone A (North glass gallery overlooking the main haulage drum)",
+            "B. Zone B (Northeast stone annex beside the old water-ballast cistern)",
+            "C. Zone C (East timber shed directly opposite the passing-loop overlook)",
+            "D. Zone D (Southeast courtyard adjacent to the snow-plough siding)",
+            "E. Zone E (South gantry above the cable-greasing channel)",
+            "F. Zone F (West slate bay beyond the ticket turnstiles)"
+          ],
+          "accepted_answers": [
+            "D",
+            "D. Zone D (Southeast courtyard adjacent to the snow-plough siding)"
+          ],
+          "explanation": "South of the timber shed, Zone D in the southeast courtyard adjacent to the snow-plough siding holds the Alpine Rescue and Snow-Clearance Display."
+        },
+        {
+          "number": 20,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Which zone has been converted into the Vintage Ticket-Office and Signal Museum?",
+          "options": [
+            "A. Zone A (North glass gallery overlooking the main haulage drum)",
+            "B. Zone B (Northeast stone annex beside the old water-ballast cistern)",
+            "C. Zone C (East timber shed directly opposite the passing-loop overlook)",
+            "D. Zone D (Southeast courtyard adjacent to the snow-plough siding)",
+            "E. Zone E (South gantry above the cable-greasing channel)",
+            "F. Zone F (West slate bay beyond the ticket turnstiles)"
+          ],
+          "accepted_answers": [
+            "F",
+            "F. Zone F (West slate bay beyond the ticket turnstiles)"
+          ],
+          "explanation": "Zone E is staff-only; after moving the valves out, Zone F in the west slate bay beyond the turnstiles became the Vintage Ticket-Office and Signal Museum."
+        }
+      ]
+    },
+    {
+      "part": 3,
+      "title": "Part 3: Bioethics Seminar on Informed Consent in Longitudinal Biobank Cohorts (Q21–30)",
+      "context": "You will hear two bioethics postgraduate students, Priya and Sam, discussing informed consent models for long-term genomic biobanks with their seminar leader, Prof. Okafor.",
+      "script_turns": [
+        {
+          "speaker": "Prof. Okafor",
+          "text": "Let's unpack your comparative review of consent governance in thirty-year population biobanks. Priya, you argued quite forcefully against relying on static, one-time broad consent forms at initial recruitment. What's the core ethical weakness?"
+        },
+        {
+          "speaker": "Priya",
+          "text": "It isn't that public hospitals ban broad consent—most ethics boards still sign off on it—and paper archiving isn't the problem either. The trouble is epistemic: when a twenty-five-year-old donates a blood vial today, they literally cannot anticipate secondary commercial partnerships or generative AI-training pipelines that won't even be invented for another two decades. Calling a single signature in 2026 'informed' about 2046 stretches the word past breaking point."
+        },
+        {
+          "speaker": "Sam",
+          "text": "That's fair, though the flip side gets messy fast when we talk about returning incidental genomic findings to volunteers. Originally I argued that researchers ought to email every participant their complete raw sequencing file out of sheer transparency—actually, after reading the clinical genetics audits, I've completely reversed my view. Dumping hundreds of variants of uncertain significance onto anxious patients causes needless surgical interventions. We should only disclose clinically actionable variants where proven preventative treatments exist."
+        },
+        {
+          "speaker": "Prof. Okafor",
+          "text": "I'm glad you reconsidered that, Sam—I couldn't agree more. Blanket non-disclosure is ethically indefensible if you spot a treatable hereditary cardiomyopathy, yet raw data dumps overwhelm both donors and GPs. Automatic feedback must stay strictly anchored to clinically actionable variants with established interventions. Now, let's audit the four international cohort case studies in your seminar handout. Start with the Nordic Dynamic-Portal Pilot, Priya."
+        },
+        {
+          "speaker": "Priya",
+          "text": "On paper, their smartphone consent portal looked like a bioethicist's dream—granular autonomy in real time. In practice, sending volunteers fourteen separate digital re-consent pings in a single year triggered severe notification fatigue, and nearly a third of the cohort either muted alerts or withdrew completely."
+        },
+        {
+          "speaker": "Sam",
+          "text": "Next is the Pacific Island Opt-Out Registry. Administrators assumed automatic enrolment with an opt-out leaflet would maximise statistical power, yet skipping affirmative community consultation deeply eroded public trust among underrepresented rural communities, who felt their biological heritage was being mined without permission."
+        },
+        {
+          "speaker": "Prof. Okafor",
+          "text": "A sharp reminder that convenience never substitutes for legitimacy. What happened in the Central European Study-Specific Cohort?"
+        },
+        {
+          "speaker": "Priya",
+          "text": "They went to the opposite extreme—requiring fresh narrow consent for every single research hypothesis. When a respiratory pandemic hit, ethics officers spent nine months chasing signatures across forty clinics, paralysing urgent cross-cohort data sharing right when clinicians needed it most."
+        },
+        {
+          "speaker": "Sam",
+          "text": "And finally, the North American Birth-to-Adulthood Biobank wasn't tripped up by commercial profit disputes—their samples were strictly non-profit. Their bottleneck was logistical: legally they had to re-consent paediatric donors once those children turned eighteen, but almost half the cohort had moved away and couldn't be traced through outdated postal addresses."
+        },
+        {
+          "speaker": "Prof. Okafor",
+          "text": "Every model has a fracture line. So for our own proposed regional biobank protocol, Priya suggested a tiered digital consent dashboard. Sam, you didn't look entirely sold—why?"
+        },
+        {
+          "speaker": "Sam",
+          "text": "Don't get me wrong—our hospital IT team confirmed they can host an encrypted web portal, and data-protection regulators are happy to audit tiered logs. What worries me is equity: older donors or volunteers in low-connectivity rural valleys without reliable broadband risk being quietly shut out of ongoing governance choices if we make the dashboard digital-only."
+        },
+        {
+          "speaker": "Priya",
+          "text": "Good catch—we should pair the dashboard with a toll-free postal and telephone opt-in track. And when a newly approved research tier wants to draw on stored samples, how much advance notice should donors get? I originally wrote fourteen days, and Sam floated sixty days."
+        },
+        {
+          "speaker": "Prof. Okafor",
+          "text": "Fourteen days is too tight for postal mailings, while sixty days stalls time-sensitive clinical trials. Thirty days strikes the right balance—plenty of time to opt out without freezing legitimate science."
+        },
+        {
+          "speaker": "Sam",
+          "text": "30 days works well. Who should vet external pharmaceutical or biotech access requests on behalf of participants?"
+        },
+        {
+          "speaker": "Priya",
+          "text": "Rather than leaving it solely to university lawyers, our draft proposes an independent donor stewardship committee—with at least half its voting seats held by cohort volunteers."
+        },
+        {
+          "speaker": "Prof. Okafor",
+          "text": "Excellent safeguard. Just watch the calendar: the autumn ethics panel convenes on 31 October, so people keep assuming that's our hand-in date, whereas the revised bioethics protocol draft must reach the secretariat by 24 October."
+        }
+      ],
+      "questions": [
+        {
+          "number": 21,
+          "type": "MCQ",
+          "prompt": "Why does Priya criticise static one-time broad consent forms in thirty-year genomic biobanks?",
+          "options": [
+            "A. Volunteers cannot foresee future commercial or AI-training uses decades later",
+            "B. Paper consent signatures deteriorate before longitudinal follow-up finishes",
+            "C. Public hospital ethics boards have banned broad consent across clinical cohorts"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Volunteers cannot foresee future commercial or AI-training uses decades later"
+          ],
+          "explanation": "Priya notes ethics boards still approve broad consent and paper archiving isn't the issue; the flaw is that donors cannot anticipate secondary commercial or AI uses decades ahead."
+        },
+        {
+          "number": 22,
+          "type": "MCQ",
+          "prompt": "What do Sam and Prof. Okafor both agree on regarding the return of incidental genetic findings?",
+          "options": [
+            "A. Complete raw sequencing files should be emailed directly to every volunteer",
+            "B. Researchers should enforce blanket non-disclosure to avoid patient anxiety",
+            "C. Automatic disclosure should be restricted to clinically actionable variants with proven treatments"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Automatic disclosure should be restricted to clinically actionable variants with proven treatments"
+          ],
+          "explanation": "Sam reverses his earlier raw-data view, and Prof. Okafor agrees automatic feedback must stay anchored to clinically actionable variants with established preventative treatments."
+        },
+        {
+          "number": 23,
+          "type": "MATCHING",
+          "prompt": "Match the Nordic Dynamic-Portal Pilot to its primary operational critique:",
+          "options": [
+            "A. Frequent digital re-consent alerts caused participant fatigue and dropouts",
+            "B. Opt-out enrolment undermined public trust in underrepresented rural communities",
+            "C. Narrow study-by-study consent delayed urgent pandemic cross-cohort sharing",
+            "D. Blanket commercial licensing provoked backlash over unshared drug profits",
+            "E. Re-contacting paediatric donors at age eighteen failed due to outdated addresses"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Frequent digital re-consent alerts caused participant fatigue and dropouts"
+          ],
+          "explanation": "Priya reports that fourteen re-consent pings in a single year triggered severe notification fatigue and caused nearly a third to mute alerts or withdraw."
+        },
+        {
+          "number": 24,
+          "type": "MATCHING",
+          "prompt": "Match the Pacific Island Opt-Out Registry to its primary operational critique:",
+          "options": [
+            "A. Frequent digital re-consent alerts caused participant fatigue and dropouts",
+            "B. Opt-out enrolment undermined public trust in underrepresented rural communities",
+            "C. Narrow study-by-study consent delayed urgent pandemic cross-cohort sharing",
+            "D. Blanket commercial licensing provoked backlash over unshared drug profits",
+            "E. Re-contacting paediatric donors at age eighteen failed due to outdated addresses"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Opt-out enrolment undermined public trust in underrepresented rural communities"
+          ],
+          "explanation": "Sam explains that automatic opt-out enrolment skipped community consultation and eroded trust among underrepresented rural communities."
+        },
+        {
+          "number": 25,
+          "type": "MATCHING",
+          "prompt": "Match the Central European Study-Specific Cohort to its primary operational critique:",
+          "options": [
+            "A. Frequent digital re-consent alerts caused participant fatigue and dropouts",
+            "B. Opt-out enrolment undermined public trust in underrepresented rural communities",
+            "C. Narrow study-by-study consent delayed urgent pandemic cross-cohort sharing",
+            "D. Blanket commercial licensing provoked backlash over unshared drug profits",
+            "E. Re-contacting paediatric donors at age eighteen failed due to outdated addresses"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Narrow study-by-study consent delayed urgent pandemic cross-cohort sharing"
+          ],
+          "explanation": "Requiring fresh narrow consent for every hypothesis took nine months during a respiratory pandemic, paralysing urgent cross-cohort data sharing."
+        },
+        {
+          "number": 26,
+          "type": "MATCHING",
+          "prompt": "Match the North American Birth-to-Adulthood Biobank to its primary operational critique:",
+          "options": [
+            "A. Frequent digital re-consent alerts caused participant fatigue and dropouts",
+            "B. Opt-out enrolment undermined public trust in underrepresented rural communities",
+            "C. Narrow study-by-study consent delayed urgent pandemic cross-cohort sharing",
+            "D. Blanket commercial licensing provoked backlash over unshared drug profits",
+            "E. Re-contacting paediatric donors at age eighteen failed due to outdated addresses"
+          ],
+          "accepted_answers": [
+            "E",
+            "E. Re-contacting paediatric donors at age eighteen failed due to outdated addresses"
+          ],
+          "explanation": "Sam dismisses commercial profit disputes (samples were non-profit), noting nearly half the paediatric cohort could not be traced at age eighteen via outdated postal addresses."
+        },
+        {
+          "number": 27,
+          "type": "MCQ",
+          "prompt": "Why is Sam hesitant about adopting a digital-only tiered consent dashboard for the regional biobank?",
+          "options": [
+            "A. Hospital IT staff lack capacity to host encrypted participant portals",
+            "B. Older and low-connectivity volunteers could be marginalised from governance choices",
+            "C. Data-protection regulators refuse to audit tiered electronic preference logs"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Older and low-connectivity volunteers could be marginalised from governance choices"
+          ],
+          "explanation": "Sam confirms hospital IT can host the portal and regulators accept tiered logs; his concern is equity for older donors or rural volunteers without reliable broadband."
+        },
+        {
+          "number": 28,
+          "type": "FILL_BLANK",
+          "prompt": "Advance notice period agreed before stored samples enter a newly approved research tier: ______ days (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "30",
+            "thirty"
+          ],
+          "explanation": "Fourteen days is too tight for postal mail and sixty days stalls trials; Prof. Okafor and Sam settle on 30 days."
+        },
+        {
+          "number": 29,
+          "type": "FILL_BLANK",
+          "prompt": "Independent volunteer-led body proposed to vet external commercial access requests: donor ______ committee (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "stewardship"
+          ],
+          "explanation": "Priya proposes an independent donor stewardship committee with at least half its voting seats held by cohort volunteers."
+        },
+        {
+          "number": 30,
+          "type": "FILL_BLANK",
+          "prompt": "Secretariat submission deadline for the revised bioethics protocol draft: ______ October (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "24",
+            "24th",
+            "twenty-four"
+          ],
+          "explanation": "31 October is when the autumn ethics panel convenes; the revised draft is due to the secretariat by 24 October."
+        }
+      ]
+    },
+    {
+      "part": 4,
+      "title": "Part 4: Transgenerational DNA Methylation Signatures in Plant Abiotic Stress Memory (Q31–40)",
+      "context": "You will hear a plant molecular genetics lecture exploring how DNA methylation encodes abiotic stress memory across plant generations and the limits of epigenetic crop priming.",
+      "script_turns": [
+        {
+          "speaker": "Dr. Helena Lindqvist",
+          "text": "Good morning. Unlike animals, rooted plants cannot migrate when a sudden heatwave, soil salinity spike, or prolonged drought strikes. Instead, they rely on rapid transcriptional reprogramming to survive—and intriguingly, some offspring of stressed parents seem pre-adapted to tolerate the same environmental shock even without a single change in their underlying DNA base sequence. Today we'll dissect the molecular machinery behind transgenerational DNA methylation in plant abiotic stress memory, and separate genuine inheritance from experimental illusion."
+        },
+        {
+          "speaker": "Dr. Helena Lindqvist",
+          "text": "Firstly, why is stable epigenetic inheritance far more plausible in flowering plants than in mammals? In mammals, two sweeping waves of genome-wide erasure scrub almost all chemical methyl tags off DNA during early embryogenesis and germline formation. In contrast, flowering plants do not set aside a segregated germline at the start of life. Instead, their reproductive cells differentiate late in development directly from somatic meristem tissue in the growing shoot—meaning chemical marks acquired during a parent plant's vegetative life stand a realistic chance of entering pollen and ovules intact."
+        },
+        {
+          "speaker": "Dr. Helena Lindqvist",
+          "text": "At the biochemical level, plant cytosine methylation operates across three sequence contexts—CG, CHG, and CHH, where H denotes adenine, thymine, or cytosine. While symmetrical CG tags are faithfully copied during routine DNA replication by maintenance methyltransferases, asymmetrical CHH marks near stress-responsive gene promoters have no mirror-image template on the opposite strand and must be continuously rebuilt through a pathway known as RNA-directed DNA methylation. Here, twenty-four-nucleotide small interfering RNAs act like molecular GPS beacons, guiding methyltransferase enzymes back to exact genomic coordinates after stress exposure so chromatin stays tightly tuned."
+        },
+        {
+          "speaker": "Dr. Helena Lindqvist",
+          "text": "Notably, stress-induced methylation shifts do not target protein-coding genes alone. A huge fraction of these differentially methylated regions clusters around transposons—mobile genetic elements scattered throughout plant chromosomes. During severe heat or osmotic shock, temporary hypomethylation can awaken dormant transposons adjacent to defence genes, altering nearby transcription; swiftly re-silencing those elements afterwards protects the genome from catastrophic structural rearrangements. In several cereal genomes where repetitive DNA exceeds eighty percent of total chromosomal length, keeping those mobile sequences restrained during acute heatwaves is just as vital as activating protective heat-shock proteins."
+        },
+        {
+          "speaker": "Dr. Helena Lindqvist",
+          "text": "However, proving true transgenerational epigenetic inheritance requires extraordinary experimental discipline. Suppose you expose a parent generation of *Arabidopsis* to drought, collect its seeds, and observe superior drought tolerance in the immediate F1 seedlings. Does that prove inherited DNA methylation? Not necessarily. Because developing embryos mature physically inside the stressed mother plant, first-generation offspring routinely inherit non-epigenetic maternal effects—such as altered seed-coat thickness, stored starch reserves, or abscisic acid hormone provisioning. Consequently, rigorous geneticists demand that altered methylation and stress tolerance persist into stress-free F2 or F3 progeny before declaring true transgenerational memory."
+        },
+        {
+          "speaker": "Dr. Helena Lindqvist",
+          "text": "Furthermore, even when genuine F2 memory occurs, evolution rarely locks stress marks in permanently. Plants deploy specialised DNA glycosylase enzymes to perform active demethylation, stripping away stress-induced tags after one or two benign generations. Why evolve an eraser? Keeping drought-defence pathways perpetually switched on carries a heavy metabolic cost: when favourable rainfall returns, permanently primed plants suffer reduced yield and slower canopy expansion compared with unprimed neighbours, so resetting the epigenome prevents maladaptive trade-offs."
+        },
+        {
+          "speaker": "Dr. Helena Lindqvist",
+          "text": "To map these subtle chemical shifts at single-base resolution, researchers rely on whole-genome bisulfite sequencing, which chemically converts unmethylated cytosines into uracil while leaving methylated cytosines intact. Alongside model *Arabidopsis*, multi-generation salinity-priming trials in rice have revealed reproducible methylation signatures across ion-transporter loci that hold steady for up to three unstressed generations inside controlled growth chambers."
+        },
+        {
+          "speaker": "Dr. Helena Lindqvist",
+          "text": "Translating those chamber results into commercial agriculture, however, faces a formidable bottleneck: under unpredictable field conditions—where drought collides simultaneously with fungal pathogens, fluctuating night temperatures, and patchy soil nutrients—laboratory-induced methylation marks frequently drift or vanish unevenly across a crop stand. Even seed-treatment companies experimenting with mild pre-sowing osmotic shocks must carefully audit whether epigenetic priming survives industrial drying, transit, and multi-season warehouse storage. In conclusion, plant epigenetic stress memory has not replaced conventional selective breeding, nor does it rewrite underlying nucleotide sequences. Rather, its realistic promise lies in offering reversible, non-transgenic acclimation—a flexible physiological buffer that persists only while environmental selective pressure favours it."
+        }
+      ],
+      "questions": [
+        {
+          "number": 31,
+          "type": "FILL_BLANK",
+          "prompt": "Type of shoot meristem tissue from which plant reproductive cells differentiate late in life, aiding epigenetic transmission: ______ tissue (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "somatic"
+          ],
+          "explanation": "Unlike mammals with an early segregated germline, plant reproductive cells differentiate late from somatic meristem tissue in the growing shoot."
+        },
+        {
+          "number": 32,
+          "type": "FILL_BLANK",
+          "prompt": "Twenty-four-nucleotide RNA molecules that guide methyltransferase enzymes to rebuild asymmetrical CHH marks: small ______ RNAs (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "interfering"
+          ],
+          "explanation": "Dr. Lindqvist explains that 24-nucleotide small interfering RNAs act as molecular GPS beacons during RNA-directed DNA methylation."
+        },
+        {
+          "number": 33,
+          "type": "FILL_BLANK",
+          "prompt": "Mobile chromosomal elements whose swift re-silencing prevents genomic instability after severe heat or osmotic shock: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "transposons"
+          ],
+          "explanation": "Stress-induced differentially methylated regions cluster heavily around transposons, which must be re-silenced to prevent structural rearrangements."
+        },
+        {
+          "number": 34,
+          "type": "MCQ",
+          "prompt": "Why do molecular geneticists insist on testing stress-free F2 or F3 progeny before confirming transgenerational epigenetic inheritance?",
+          "options": [
+            "A. Cytosine methylation tags cannot be sequenced reliably until the third generation",
+            "B. Somatic stress priming occurs exclusively in long-lived woody perennials",
+            "C. First-generation seedlings may reflect direct maternal seed provisioning rather than inherited marks"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. First-generation seedlings may reflect direct maternal seed provisioning rather than inherited marks"
+          ],
+          "explanation": "F1 embryos mature inside the stressed mother and inherit maternal effects such as seed-coat thickness, starch reserves, or hormones, so F2/F3 persistence is required."
+        },
+        {
+          "number": 35,
+          "type": "FILL_BLANK",
+          "prompt": "Enzymatic resetting mechanism that erases stress-induced methyl tags after benign generations: active ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "demethylation"
+          ],
+          "explanation": "Plants deploy specialised DNA glycosylase enzymes to perform active demethylation and strip away stress-induced tags."
+        },
+        {
+          "number": 36,
+          "type": "FILL_BLANK",
+          "prompt": "Agronomic penalty observed alongside slower canopy expansion when drought pathways stay permanently active in wet seasons: reduced ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "yield"
+          ],
+          "explanation": "When favourable rainfall returns, permanently primed plants suffer reduced yield and slower canopy expansion."
+        },
+        {
+          "number": 37,
+          "type": "FILL_BLANK",
+          "prompt": "Single-base chemical-conversion assay used to distinguish methylated from unmethylated cytosines across plant genomes: ______ sequencing (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "bisulfite"
+          ],
+          "explanation": "Researchers use whole-genome bisulfite sequencing to convert unmethylated cytosines to uracil while leaving methylated ones intact."
+        },
+        {
+          "number": 38,
+          "type": "FILL_BLANK",
+          "prompt": "Staple cereal crop highlighted alongside Arabidopsis for holding salinity-primed methylation signatures across three generations: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "rice"
+          ],
+          "explanation": "Multi-generation salinity-priming trials in rice revealed reproducible methylation signatures across ion-transporter loci."
+        },
+        {
+          "number": 39,
+          "type": "FILL_BLANK",
+          "prompt": "Real-world farming environment where competing pathogens and patchy soils cause laboratory methylation marks to drift: unpredictable ______ conditions (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "field"
+          ],
+          "explanation": "Under unpredictable field conditions, laboratory-induced methylation marks frequently drift or vanish unevenly."
+        },
+        {
+          "number": 40,
+          "type": "MCQ",
+          "prompt": "What overarching conclusion does Dr. Lindqvist draw regarding epigenetic stress memory in crop science?",
+          "options": [
+            "A. It has already superseded conventional selective breeding across commercial cereal farms",
+            "B. It supplies reversible, non-transgenic acclimation that endures mainly while selective pressure persists",
+            "C. It permanently edits underlying nucleotide sequences after two successive drought cycles"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. It supplies reversible, non-transgenic acclimation that endures mainly while selective pressure persists"
+          ],
+          "explanation": "Dr. Lindqvist explicitly rejects replacing selective breeding or rewriting nucleotide sequences, concluding it offers reversible, non-transgenic acclimation while selective pressure favours it."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,756 @@
+{
+  "mock_number": 21,
+  "exam_standard": "2026 CD-IELTS",
+  "pool_type": "practice_bank",
+  "difficulty_tier": "hard_band9",
+  "slug": "listening-hard-practice-21",
+  "title": "Hard Practice 21 — Scuba Compressor Service, Maritime Signal Tower & Urban Micro-Hydro",
+  "duration_minutes": 30,
+  "sections_json": [
+    {
+      "part": 1,
+      "title": "Part 1: Statutory Hydrostatic Scuba Cylinder Testing & Compressor Service (Q1–10)",
+      "context": "You will hear a phone call between a commercial dive centre manager and an accredited cylinder-testing technician arranging statutory hydrostatic testing and a breathing-air purity check.",
+      "script_turns": [
+        {
+          "speaker": "Technician",
+          "text": "Good morning, Solent Pressure Testing and Compressor Services, Owen speaking. How can I help?"
+        },
+        {
+          "speaker": "Dive Manager",
+          "text": "Hi Owen, it's Hannah from Breakwater Commercial Diving. We need to book our autumn batch of steel scuba cylinders in for their statutory five-year hydrostatic water-jacket test, plus a quarterly breathing-air purity check on our main compressor."
+        },
+        {
+          "speaker": "Technician",
+          "text": "No problem at all, Hannah. Who should I list as the registered equipment signatory on the IDEST compliance certificate? Is it still yourself, Hannah McAllister?"
+        },
+        {
+          "speaker": "Dive Manager",
+          "text": "Actually, our insurance underwriter now requires our workshop lead to countersign—I was about to say Mr. Kowalski, sorry, he transferred to our Plymouth yard last month. Please put it under our new lead technician instead: Mr. Barrowclough—that's spelled B-A-R-R-O-W-C-L-O-U-G-H."
+        },
+        {
+          "speaker": "Technician",
+          "text": "Barrowclough, noted. How many steel cylinders are coming in for the full hydrostatic test this round?"
+        },
+        {
+          "speaker": "Dive Manager",
+          "text": "We pulled fourteen cylinders off the hire rack yesterday. Four of those only require the two-and-a-half-year visual inspection, and two failed our own neck-thread gauge check so we're scrapping them. That leaves exactly eight cylinders needing the full hydrostatic pressure test."
+        },
+        {
+          "speaker": "Technician",
+          "text": "Eight full hydrostatic tests, got it. Are those standard compressed-air cylinders, or do any need oxygen-clean certification for enriched nitrox blends? Visual-only inspections are twenty-four pounds, full hydrostatic with oxygen-clean degreasing is sixty-two pounds, and standard air-service hydrostatic testing is forty-six pounds per cylinder."
+        },
+        {
+          "speaker": "Dive Manager",
+          "text": "They're all standard compressed-air cylinders—we keep our nitrox twins on a separate spring cycle—so the forty-six-pound rate applies. And just to confirm, they all use modern M25 metric neck threads, not the old imperial three-quarter-inch valves."
+        },
+        {
+          "speaker": "Technician",
+          "text": "Brilliant, M25 metric valves make re-valving much faster. One crucial preparation reminder before our collection van arrives: please do not vent the cylinders completely empty. Leave at least ten bar of positive residual pressure inside each tank."
+        },
+        {
+          "speaker": "Dive Manager",
+          "text": "Right—because if a tank drops to zero bar near the seafront, humid salt air can creep past the valve seat and pit the internal steel wall with corrosion."
+        },
+        {
+          "speaker": "Technician",
+          "text": "Spot on, and pitted steel fails inspection on the spot. Now, for the van pickup—shall our driver head to your harbour slipway kiosk at PL4 0LP?"
+        },
+        {
+          "speaker": "Dive Manager",
+          "text": "No, sorry, the slipway lane is far too tight for a tail-lift van to turn around. Send the driver to our compressor depot two streets inland—that postcode is PL4 0DW."
+        },
+        {
+          "speaker": "Technician",
+          "text": "PL4 0DW, logged. We can collect on Wednesday 8 October at 8:30 a.m. and run the compressor air-purity test at the same time so we're checking carbon monoxide and oil mist under the European breathing-air standard."
+        },
+        {
+          "speaker": "Dive Manager",
+          "text": "Wait—the island ferry crew occupies our depot loading bay until nine o'clock on Wednesdays. Could your driver arrive at 9:15 a.m. instead? That also gives us time to warm up the compressor block before you draw the air sample."
+        },
+        {
+          "speaker": "Technician",
+          "text": "9:15 a.m. on Wednesday 8 October works nicely. Please chalk job reference HT-739 onto the pallet tag—not HT-793, which was your July compressor overhaul—and our driver will leave temporary loan cylinders if needed."
+        },
+        {
+          "speaker": "Dive Manager",
+          "text": "Reference HT-739, all set. Thanks very much, Owen."
+        }
+      ],
+      "questions": [
+        {
+          "number": 1,
+          "type": "FILL_BLANK",
+          "prompt": "Surname of the new lead technician to be listed on the compliance certificate: Mr. ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "Barrowclough"
+          ],
+          "explanation": "McAllister is the manager and Kowalski transferred to Plymouth; the new signatory is Mr. Barrowclough."
+        },
+        {
+          "number": 2,
+          "type": "FILL_BLANK",
+          "prompt": "Exact number of steel cylinders requiring the full five-year hydrostatic test: ______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "8",
+            "eight"
+          ],
+          "explanation": "Out of 14 cylinders pulled from the rack, 4 only need visual checks and 2 are being scrapped, leaving 8 for full hydrostatic testing."
+        },
+        {
+          "number": 3,
+          "type": "FILL_BLANK",
+          "prompt": "Agreed unit charge for standard air-service hydrostatic testing: £______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "46",
+            "forty-six"
+          ],
+          "explanation": "£24 is visual-only and £62 is for oxygen-clean nitrox service; standard compressed-air hydrostatic testing is £46 per cylinder."
+        },
+        {
+          "number": 4,
+          "type": "FILL_BLANK",
+          "prompt": "Metric neck-thread specification fitted to all cylinders in this batch: ______ (WRITE LETTERS AND NUMBERS)",
+          "options": [],
+          "accepted_answers": [
+            "M25"
+          ],
+          "explanation": "Hannah confirms all cylinders use modern M25 metric neck threads rather than old imperial valves."
+        },
+        {
+          "number": 5,
+          "type": "FILL_BLANK",
+          "prompt": "Minimum residual pressure that must remain inside each tank before collection: ______ bar (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "10",
+            "ten"
+          ],
+          "explanation": "Owen instructs the dive centre to leave at least ten bar of positive residual pressure inside each tank."
+        },
+        {
+          "number": 6,
+          "type": "MCQ",
+          "prompt": "Why must scuba cylinders retain positive air pressure prior to hydrostatic testing?",
+          "options": [
+            "A. To stop humid sea air entering the valve and corroding the interior steel wall",
+            "B. To allow the testing technician to measure carbon-monoxide levels inside each tank",
+            "C. To prevent the water-jacket pressure gauge from reading inaccurately"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. To stop humid sea air entering the valve and corroding the interior steel wall"
+          ],
+          "explanation": "Hannah notes and Owen confirms that empty tanks let humid salt air creep past the valve seat and pit the internal steel wall."
+        },
+        {
+          "number": 7,
+          "type": "FILL_BLANK",
+          "prompt": "Correct postcode for the inland compressor depot where the van will collect: ______ (WRITE LETTERS AND NUMBERS)",
+          "options": [],
+          "accepted_answers": [
+            "PL4 0DW",
+            "PL40DW"
+          ],
+          "explanation": "PL4 0LP is the cramped slipway kiosk; the driver is directed to the compressor depot at PL4 0DW."
+        },
+        {
+          "number": 8,
+          "type": "MCQ",
+          "prompt": "Why does Hannah request moving the Wednesday collection from 8:30 a.m. to 9:15 a.m.?",
+          "options": [
+            "A. The accreditation inspector cannot witness the purity test before nine o'clock",
+            "B. Temporary loan cylinders are not delivered to the harbour until mid-morning",
+            "C. The ferry crew uses the loading bay until nine and the compressor needs warming up"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. The ferry crew uses the loading bay until nine and the compressor needs warming up"
+          ],
+          "explanation": "Hannah explains the island ferry crew occupies the loading bay until 9:00 a.m., and 9:15 a.m. also lets them warm up the compressor block."
+        },
+        {
+          "number": 9,
+          "type": "FILL_BLANK",
+          "prompt": "Confirmed van arrival time on Wednesday 8 October: ______ a.m. (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "9:15",
+            "9.15"
+          ],
+          "explanation": "8:30 a.m. clashed with the ferry crew using the bay until 9:00 a.m.; they confirm 9:15 a.m."
+        },
+        {
+          "number": 10,
+          "type": "FILL_BLANK",
+          "prompt": "Active job reference code to mark on the cylinder pallet tag: ______ (WRITE LETTERS AND NUMBERS)",
+          "options": [],
+          "accepted_answers": [
+            "HT-739",
+            "HT739"
+          ],
+          "explanation": "HT-793 was the July compressor overhaul; the active booking reference is HT-739."
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "title": "Part 2: 19th-Century Harbour Semaphore Signal Tower Museum Orientation & Map (Q11–20)",
+      "context": "You will hear a museum curator welcoming visitors to Beacon Head Semaphore Tower, a restored 19th-century Admiralty coastal signalling station, and explaining the courtyard and gallery map.",
+      "script_turns": [
+        {
+          "speaker": "Curator",
+          "text": "Good morning, everyone, and welcome up to Beacon Head Semaphore Tower, overlooking the outer harbour narrows. Before we explore the grounds, let me clear up a date that is often misquoted on local harbour plaques: the Admiralty didn't commission this brick signal tower in 1831—that's the year the coastal revenue cutters were reassigned down the coast. Original dockyard ledgers prove the tower began transmitting coded messages in 1826, linking the naval anchorage directly to Whitehall."
+        },
+        {
+          "speaker": "Curator",
+          "text": "Before electric telegraph cables were laid along railway lines in the 1840s, this optical chain was the fastest communication network in Britain. On a clear morning, a short naval dispatch relayed across fourteen hilltop stations could reach London in just eighteen minutes—compared with roughly forty minutes for a galloping courier merely to reach the county barracks inland. Naturally, thick Channel sea-fret brought the entire optical system to a halt, which is why the watchmen kept blue signal flares and brass speaking trumpets on standby."
+        },
+        {
+          "speaker": "Curator",
+          "text": "A quick safety and schedule update before we unfold the site map. First, access to the upper timber sighting gallery is strictly capped at six visitors at any one time. That isn't because the oak joists are weak—we reinforced the beams last winter—it's because heavy footfall shakes the brass Dolland sighting telescope mounted on the parapet and knocks its crosshairs out of alignment."
+        },
+        {
+          "speaker": "Curator",
+          "text": "Second, our live mechanical-arm signalling demonstration—where volunteers crank the counterweight winches to spell out historical naval alerts—was listed in the leaflet for 1:30 p.m., then shifted to 2:00 p.m. Actually, sorry, the harbour authority is running a mandatory foghorn acoustic check at two o'clock, so we've moved our live signalling demonstration to 2:30 p.m. instead so you can hear the commentary clearly."
+        },
+        {
+          "speaker": "Curator",
+          "text": "Now please open the grounds orientation map inside your brochure. You'll see six lettered zones, A through F, set around the Central Flagstaff Courtyard where we are standing. Let's trace them carefully so you don't miss anything."
+        },
+        {
+          "speaker": "Curator",
+          "text": "Starting directly north of the Central Flagstaff Courtyard, perched right on the cliffside parapet overlooking the breakwater, stands Zone E—the Restored Two-Arm Semaphore Mast, complete with its original cast-iron gear quadrant. Immediately adjacent to Zone E on its eastern side, tucked inside the sheltered brick casemate, is Zone C, the Signalman's Codebook & Cipher Room, where leather-bound Admiralty dictionaries are kept under low-UV glass."
+        },
+        {
+          "speaker": "Curator",
+          "text": "Moving clockwise along the eastern stone wall, just beyond the rainwater cistern, brings you to Zone A—the Coastal Fog-Bell & Oil-Lantern Pavilion, displaying a rare fresnel harbour lens salvaged in 1894. Directly opposite Zone A across the flagstone courtyard, along the western wing, lies Zone F, the Naval Weather-Log & Barograph Gallery—originally displayed in the north casemate until salt spray through the gun ports forced us to relocate the delicate brass ink drums into the drier western rooms."
+        },
+        {
+          "speaker": "Curator",
+          "text": "Finally, walk south-west from the weather gallery, passing the granite capstan near the main gatehouse, to find Zone B: that whitewashed cottage is the Watchkeeper's Kitchen & Mess, showing how off-duty naval pensioners lived on site year-round. Zone D in the south-eastern corner is our private timber-conservation workshop and is closed to the public today."
+        }
+      ],
+      "questions": [
+        {
+          "number": 11,
+          "type": "FILL_BLANK",
+          "prompt": "Documented year in which Beacon Head Semaphore Tower began transmitting Admiralty messages: ______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "1826"
+          ],
+          "explanation": "1831 was when revenue cutters were reassigned; dockyard ledgers prove the tower began transmitting in 1826."
+        },
+        {
+          "number": 12,
+          "type": "MCQ",
+          "prompt": "Why does the museum limit entry to the upper sighting gallery to six visitors at a time?",
+          "options": [
+            "A. Heavy footsteps vibrate the parapet and knock the brass sighting telescope out of alignment",
+            "B. The historic oak floor joists are awaiting structural reinforcement",
+            "C. Sea-fret visibility restricts supervision along the narrow spiral steps"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Heavy footsteps vibrate the parapet and knock the brass sighting telescope out of alignment"
+          ],
+          "explanation": "The curator notes the oak joists were already reinforced; the cap prevents footsteps from shaking the brass Dolland telescope out of alignment."
+        },
+        {
+          "number": 13,
+          "type": "FILL_BLANK",
+          "prompt": "Time taken on a clear morning to relay a coded naval dispatch to London across fourteen stations: ______ minutes (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "18",
+            "eighteen"
+          ],
+          "explanation": "Forty minutes was the courier ride to the county barracks; the optical semaphore chain reached London in eighteen minutes."
+        },
+        {
+          "number": 14,
+          "type": "FILL_BLANK",
+          "prompt": "Final revised start time for the live mechanical-arm signalling demonstration: ______ p.m. (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "2:30",
+            "2.30"
+          ],
+          "explanation": "Listed for 1:30 p.m. and initially moved to 2:00 p.m., it was corrected to 2:30 p.m. to avoid the 2:00 p.m. foghorn acoustic check."
+        },
+        {
+          "number": 15,
+          "type": "MCQ",
+          "prompt": "Why was the Naval Weather-Log & Barograph Gallery moved out of the north casemate?",
+          "options": [
+            "A. Ultraviolet sunlight faded the leather-bound Admiralty dictionaries",
+            "B. Counterweight winches created excessive noise during demonstrations",
+            "C. Salt spray entering through the gun ports threatened the brass barograph instruments"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Salt spray entering through the gun ports threatened the brass barograph instruments"
+          ],
+          "explanation": "Salt spray coming through the north casemate gun ports forced the museum to move the delicate brass ink drums into the drier western wing."
+        },
+        {
+          "number": 16,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Where is the Restored Two-Arm Semaphore Mast situated?",
+          "options": [
+            "A. Zone A (Eastern stone wall beyond the rainwater cistern)",
+            "B. Zone B (South-west whitewashed cottage past the granite capstan)",
+            "C. Zone C (North-eastern sheltered brick casemate)",
+            "D. Zone D (South-eastern corner workshop)",
+            "E. Zone E (Directly north of Central Flagstaff Courtyard on cliffside parapet)",
+            "F. Zone F (Western wing opposite the eastern wall)"
+          ],
+          "accepted_answers": [
+            "E",
+            "E. Zone E (Directly north of Central Flagstaff Courtyard on cliffside parapet)"
+          ],
+          "explanation": "Directly north of the Central Flagstaff Courtyard on the cliffside parapet stands Zone E, the Restored Two-Arm Semaphore Mast."
+        },
+        {
+          "number": 17,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Which zone houses the Signalman's Codebook & Cipher Room?",
+          "options": [
+            "A. Zone A (Eastern stone wall beyond the rainwater cistern)",
+            "B. Zone B (South-west whitewashed cottage past the granite capstan)",
+            "C. Zone C (North-eastern sheltered brick casemate)",
+            "D. Zone D (South-eastern corner workshop)",
+            "E. Zone E (Directly north of Central Flagstaff Courtyard on cliffside parapet)",
+            "F. Zone F (Western wing opposite the eastern wall)"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Zone C (North-eastern sheltered brick casemate)"
+          ],
+          "explanation": "Immediately adjacent to Zone E on its eastern side inside the brick casemate is Zone C, the Signalman's Codebook & Cipher Room."
+        },
+        {
+          "number": 18,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Where is the Coastal Fog-Bell & Oil-Lantern Pavilion located?",
+          "options": [
+            "A. Zone A (Eastern stone wall beyond the rainwater cistern)",
+            "B. Zone B (South-west whitewashed cottage past the granite capstan)",
+            "C. Zone C (North-eastern sheltered brick casemate)",
+            "D. Zone D (South-eastern corner workshop)",
+            "E. Zone E (Directly north of Central Flagstaff Courtyard on cliffside parapet)",
+            "F. Zone F (Western wing opposite the eastern wall)"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Zone A (Eastern stone wall beyond the rainwater cistern)"
+          ],
+          "explanation": "Moving clockwise along the eastern stone wall beyond the rainwater cistern brings you to Zone A, the Coastal Fog-Bell & Oil-Lantern Pavilion."
+        },
+        {
+          "number": 19,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Where is the Naval Weather-Log & Barograph Gallery now located?",
+          "options": [
+            "A. Zone A (Eastern stone wall beyond the rainwater cistern)",
+            "B. Zone B (South-west whitewashed cottage past the granite capstan)",
+            "C. Zone C (North-eastern sheltered brick casemate)",
+            "D. Zone D (South-eastern corner workshop)",
+            "E. Zone E (Directly north of Central Flagstaff Courtyard on cliffside parapet)",
+            "F. Zone F (Western wing opposite the eastern wall)"
+          ],
+          "accepted_answers": [
+            "F",
+            "F. Zone F (Western wing opposite the eastern wall)"
+          ],
+          "explanation": "Directly opposite Zone A across the courtyard along the western wing lies Zone F, the Naval Weather-Log & Barograph Gallery."
+        },
+        {
+          "number": 20,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Which zone contains the Watchkeeper's Kitchen & Mess?",
+          "options": [
+            "A. Zone A (Eastern stone wall beyond the rainwater cistern)",
+            "B. Zone B (South-west whitewashed cottage past the granite capstan)",
+            "C. Zone C (North-eastern sheltered brick casemate)",
+            "D. Zone D (South-eastern corner workshop)",
+            "E. Zone E (Directly north of Central Flagstaff Courtyard on cliffside parapet)",
+            "F. Zone F (Western wing opposite the eastern wall)"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Zone B (South-west whitewashed cottage past the granite capstan)"
+          ],
+          "explanation": "South-west from the weather gallery past the granite capstan stands Zone B, the Watchkeeper's Kitchen & Mess (Zone D is the closed workshop)."
+        }
+      ]
+    },
+    {
+      "part": 3,
+      "title": "Part 3: Civil Engineering Tutorial Debating In-Pipe Pressure-Reducing Hydro Turbines (Q21–30)",
+      "context": "You will hear a hydraulics tutor, Dr. Mensah, and two final-year civil engineering students, Sophie and Liam, debating the engineering and regulatory trade-offs of replacing pressure-reducing valves with in-pipe micro-hydro turbines.",
+      "script_turns": [
+        {
+          "speaker": "Dr. Mensah",
+          "text": "Let's review your design critique on in-pipe energy recovery. Liam, in your preliminary memo you wrote that swapping out mechanical pressure-reducing valves for inline hydro turbines would automatically slash background pipe leakage by thirty percent. After modelling the diurnal demand curve, do you still hold that view?"
+        },
+        {
+          "speaker": "Liam",
+          "text": "No, I had to revise that claim quite sharply. An inline turbine only converts excess hydraulic head into torque when water is actually moving fast through the runner. At three o'clock in the morning, when residential demand plunges to a trickle, a fixed-geometry turbine barely drops the pressure at all—so without a parallel bypass valve actively throttling overnight flow, downstream pressure spikes right back up and leakage worsens."
+        },
+        {
+          "speaker": "Sophie",
+          "text": "That's exactly why water utilities treat energy recovery as strictly secondary to pressure stability. Even when the payback math looks attractive on paper, operations directors hesitate because a single bearing-seal weep contaminating potable drinking water triggers catastrophic regulatory fines that wipe out a decade of electricity savings."
+        },
+        {
+          "speaker": "Dr. Mensah",
+          "text": "You've hit the nail on the head, Sophie—and I'm glad you both appreciate that drinking-water hygiene liability, not turbine hardware cost, is the single biggest brake on utility adoption. Now let's compare the four municipal pilot deployments you audited in chapter three. First, the Bristol Hilltop Trunk Main—Sophie?"
+        },
+        {
+          "speaker": "Sophie",
+          "text": "On paper Bristol had ideal topography, with seventy metres of spare head. Yet once the unit was commissioned, builders discovered the underground chamber had been poured around an unmapped fibre-optic duct, leaving zero crane access to hoist the heavy stator out for routine bearing inspections."
+        },
+        {
+          "speaker": "Liam",
+          "text": "Next, the Zurich Alpine Gravity Feed: their alpine snowmelt head was rock-steady, and the Pelton runner hit eighty percent efficiency. The snag was acoustic—high-frequency hydraulic whine travelled directly down the ductile-iron pipe walls into adjacent apartment basements, prompting noise abatement orders until they fitted rubber expansion joints."
+        },
+        {
+          "speaker": "Dr. Mensah",
+          "text": "Structure-borne pipe noise is surprisingly easy to overlook in residential districts. What about the Portland Conduit Bypass, Liam?"
+        },
+        {
+          "speaker": "Liam",
+          "text": "Initially I assumed their in-pipe spherical turbine struggled because of seasonal flow swings. Actually, when I checked the maintenance logs, their real headache was fine glacial silt carried down from the reservoir after heavy storms, which abraded the composite impeller tips within nine months and forced premature re-blading."
+        },
+        {
+          "speaker": "Sophie",
+          "text": "Whereas the Sheffield Industrial Feeder had crystal-clear treated water, ample vault space, and steady round-the-clock factory demand, the site suffered repeated grid-export curtailment: because the local distribution transformer was already saturated by neighbouring warehouse rooftop solar arrays, the distribution network operator refused permission to sell surplus daytime kilowatt-hours back onto the feeder."
+        },
+        {
+          "speaker": "Dr. Mensah",
+          "text": "A sharp cross-section of real-world failure modes. Now let's lock in the specifications for your own hydraulic bench rig in the fluids lab. Last week you proposed bolting your test turbine into a one-hundred-and-fifty-millimetre bypass pipe. Why have you scaled that down?"
+        },
+        {
+          "speaker": "Sophie",
+          "text": "Our lab's recirculating centrifugal pump simply can't sustain four bar of upstream head across a hundred-and-fifty-millimetre bore without cavitating. Stepping down to a one-hundred-millimetre steel pipe lets us test full-head pressure drops safely across the entire flow range."
+        },
+        {
+          "speaker": "Liam",
+          "text": "We also dialled back our target wire-to-water efficiency benchmark. Seventy-two percent looked plausible using manufacturer brochures, yet once we accounted for inverter conversion losses and magnetic-coupling drag at partial load, sixty-five percent is a far more defensible engineering target."
+        },
+        {
+          "speaker": "Dr. Mensah",
+          "text": "Sixty-five percent wire-to-water on a compact bench rig is thoroughly respectable—much better to under-promise and validate cleanly against calibrated flow-meter telemetry than chase optimistic brochure numbers. Finally, regarding your workshop fabrication slot: your finalised CAD manifold drawings were originally scheduled for 21 March, but the university CNC machinist is away at a conference that week, so please submit the signed-off drawings by 14 March instead."
+        }
+      ],
+      "questions": [
+        {
+          "number": 21,
+          "type": "MCQ",
+          "prompt": "Why does Liam revise his earlier claim that inline hydro turbines automatically cut pipe leakage?",
+          "options": [
+            "A. Turbine runners obstruct daytime peak flows and force utilities to raise reservoir levels",
+            "B. Low overnight flow fails to create enough pressure drop unless a bypass valve also throttles the line",
+            "C. Mechanical pressure-reducing valves wear out faster when placed upstream of generators"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Low overnight flow fails to create enough pressure drop unless a bypass valve also throttles the line"
+          ],
+          "explanation": "Liam explains that during 3 a.m. low demand, a fixed-geometry turbine barely drops pressure, so downstream pressure spikes and leakage worsens without a parallel bypass valve."
+        },
+        {
+          "number": 22,
+          "type": "MCQ",
+          "prompt": "What do Sophie and Dr. Mensah agree is the foremost obstacle slowing utility adoption of in-pipe turbines?",
+          "options": [
+            "A. Prohibitive upfront purchase prices for custom generator hardware",
+            "B. Insufficient topographic elevation drop in most urban water networks",
+            "C. Severe regulatory liability if mechanical seal failures contaminate potable water"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Severe regulatory liability if mechanical seal failures contaminate potable water"
+          ],
+          "explanation": "Sophie points to catastrophic fines from bearing-seal contamination, and Dr. Mensah agrees drinking-water hygiene liability—not hardware cost—is the biggest brake."
+        },
+        {
+          "number": 23,
+          "type": "MATCHING",
+          "prompt": "Match the Bristol Hilltop Trunk Main pilot to its primary operational issue:",
+          "options": [
+            "A. Pipe-transmitted vibration caused noise complaints in nearby residential buildings",
+            "B. Local electrical network congestion prevented exporting surplus generated power",
+            "C. Chemical disinfectant dosing corroded the cast-iron generator housing",
+            "D. Underground utility obstructions blocked crane lifting for routine servicing",
+            "E. Suspended mineral particles rapidly eroded the turbine blades after storms"
+          ],
+          "accepted_answers": [
+            "D",
+            "D. Underground utility obstructions blocked crane lifting for routine servicing"
+          ],
+          "explanation": "Sophie notes the chamber was built around an unmapped fibre-optic duct, leaving zero crane access to hoist the stator for bearing inspections."
+        },
+        {
+          "number": 24,
+          "type": "MATCHING",
+          "prompt": "Match the Zurich Alpine Gravity Feed pilot to its primary operational issue:",
+          "options": [
+            "A. Pipe-transmitted vibration caused noise complaints in nearby residential buildings",
+            "B. Local electrical network congestion prevented exporting surplus generated power",
+            "C. Chemical disinfectant dosing corroded the cast-iron generator housing",
+            "D. Underground utility obstructions blocked crane lifting for routine servicing",
+            "E. Suspended mineral particles rapidly eroded the turbine blades after storms"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Pipe-transmitted vibration caused noise complaints in nearby residential buildings"
+          ],
+          "explanation": "Liam notes high-frequency hydraulic whine travelled down ductile-iron pipes into apartment basements, triggering noise abatement orders."
+        },
+        {
+          "number": 25,
+          "type": "MATCHING",
+          "prompt": "Match the Portland Conduit Bypass pilot to its primary operational issue:",
+          "options": [
+            "A. Pipe-transmitted vibration caused noise complaints in nearby residential buildings",
+            "B. Local electrical network congestion prevented exporting surplus generated power",
+            "C. Chemical disinfectant dosing corroded the cast-iron generator housing",
+            "D. Underground utility obstructions blocked crane lifting for routine servicing",
+            "E. Suspended mineral particles rapidly eroded the turbine blades after storms"
+          ],
+          "accepted_answers": [
+            "E",
+            "E. Suspended mineral particles rapidly eroded the turbine blades after storms"
+          ],
+          "explanation": "Liam corrects his assumption about seasonal flow, explaining fine glacial silt after storms abraded the composite impeller tips within nine months."
+        },
+        {
+          "number": 26,
+          "type": "MATCHING",
+          "prompt": "Match the Sheffield Industrial Feeder pilot to its primary operational issue:",
+          "options": [
+            "A. Pipe-transmitted vibration caused noise complaints in nearby residential buildings",
+            "B. Local electrical network congestion prevented exporting surplus generated power",
+            "C. Chemical disinfectant dosing corroded the cast-iron generator housing",
+            "D. Underground utility obstructions blocked crane lifting for routine servicing",
+            "E. Suspended mineral particles rapidly eroded the turbine blades after storms"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Local electrical network congestion prevented exporting surplus generated power"
+          ],
+          "explanation": "Sophie explains the local distribution transformer was saturated by rooftop solar, preventing the utility from exporting surplus daytime electricity."
+        },
+        {
+          "number": 27,
+          "type": "MCQ",
+          "prompt": "Why did Sophie and Liam reduce the pipe diameter planned for their laboratory test rig?",
+          "options": [
+            "A. The lab's recirculating pump would cavitate trying to hold four bar across a wider bore",
+            "B. Workshop machinists lacked tooling to flange a 150-millimetre steel manifold",
+            "C. Magnetic couplings only fit standard 100-millimetre commercial pipework"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. The lab's recirculating pump would cavitate trying to hold four bar across a wider bore"
+          ],
+          "explanation": "Sophie explains the lab pump cannot sustain four bar of upstream head across a 150-mm bore without cavitating, so they stepped down to 100 mm."
+        },
+        {
+          "number": 28,
+          "type": "FILL_BLANK",
+          "prompt": "Revised steel pipe bore selected for the university hydraulic test rig: ______ millimetres (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "100",
+            "one hundred"
+          ],
+          "explanation": "They scaled down from 150 millimetres to a 100-millimetre steel pipe."
+        },
+        {
+          "number": 29,
+          "type": "FILL_BLANK",
+          "prompt": "Realistic wire-to-water efficiency benchmark set after factoring in inverter and coupling losses: ______ percent (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "65",
+            "sixty-five"
+          ],
+          "explanation": "Liam lowers the brochure figure of 72% to a more defensible target of 65%."
+        },
+        {
+          "number": 30,
+          "type": "FILL_BLANK",
+          "prompt": "New submission deadline for the signed-off CAD manifold drawings: ______ March (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "14",
+            "14th",
+            "fourteen"
+          ],
+          "explanation": "Originally due 21 March, Dr. Mensah brings the deadline forward to 14 March because the CNC machinist is away."
+        }
+      ]
+    },
+    {
+      "part": 4,
+      "title": "Part 4: Conduit Micro-Hydropower Energy Recovery in Municipal Gravity Water Mains (Q31–40)",
+      "context": "You will hear an urban water-energy systems lecture examining how municipal gravity water mains can recover clean electricity through in-conduit micro-hydropower and Pumps-as-Turbines without building dams.",
+      "script_turns": [
+        {
+          "speaker": "Prof. Helena Lindholm",
+          "text": "Good morning, everyone. When most people picture hydropower, they imagine towering concrete dams flooding river valleys and blocking fish migration. Yet beneath almost every hilly city in the world flows a hidden, fully engineered river network that already wastes enormous amounts of gravitational potential energy every single hour: our pressurised municipal drinking-water mains. Today we investigate conduit micro-hydropower—specifically how cities harvest surplus hydraulic head inside gravity water pipes."
+        },
+        {
+          "speaker": "Prof. Helena Lindholm",
+          "text": "Firstly, consider why excess pressure exists in urban distribution networks at all. When treated water descends from an upland storage reservoir down into low-lying urban districts, static pressure climbs by roughly one bar for every ten metres of elevation drop. Left unchecked, that force would split ageing underground joints and rupture domestic appliances. Traditionally, utilities install mechanical Pressure-Reducing Valves—or PRVs—which deliberately throttle the flow and dissipate that excess energy purely as useless turbulence and low-grade heat."
+        },
+        {
+          "speaker": "Prof. Helena Lindholm",
+          "text": "Moving on to the energy-recovery hardware, replacing or paralleling a PRV with a micro-hydro generator turns wasted head into continuous zero-carbon electricity. However, commissioning bespoke Francis or Pelton micro-turbines for sub-hundred-kilowatt urban vaults is often prohibitively expensive, costing three to five times more per kilowatt than utility-scale hydro. Consequently, engineers increasingly turn to an ingenious off-the-shelf alternative known as Pumps-as-Turbines—or PATs—which are simply mass-produced industrial centrifugal pumps run in reverse, with pressurised water spinning the impeller to drive the induction motor as a generator."
+        },
+        {
+          "speaker": "Prof. Helena Lindholm",
+          "text": "In contrast to custom turbines, PATs slash capital expenditure by up to seventy percent and rely on globally available spare parts stocked by municipal workshops everywhere. Yet they come with a well-known hydraulic drawback that complicates control-system design: unlike precision Francis turbines, standard centrifugal pumps lack adjustable guide vanes. As a result, whenever municipal water consumption fluctuates sharply between the morning breakfast surge and the quiet nocturnal trough, a fixed-speed PAT suffers a steep drop in conversion efficiency and struggles to hold downstream service pressure steady without active electronic regulation."
+        },
+        {
+          "speaker": "Prof. Helena Lindholm",
+          "text": "Furthermore, hydraulic engineers must guard rigorously against a destructive transient phenomenon called water hammer. If an electrical fault abruptly trips the generator off the grid, the unloaded impeller accelerates toward runaway speed, altering flow resistance instantaneously and launching a high-velocity pressure shockwave backward up the trunk main. In brittle nineteenth-century cast-iron pipes, an undamped surge can burst the street wide open. Modern conduit installations therefore combine variable-speed electronic inverters with fast-acting bypass relief valves and pressurised surge vessels to absorb sudden load rejections harmlessly."
+        },
+        {
+          "speaker": "Prof. Helena Lindholm",
+          "text": "Notably, because every drop passing through the runner is destined for household taps, sanitary design is strictly non-negotiable across European and North American water regulations. Conventional oil-lubricated shaft seals risk leaching petroleum hydrocarbons or wear debris into treated drinking water, exposing utilities to severe public-health liabilities. To satisfy strict potable-water regulations, manufacturers now specify hermetically sealed magnetic couplings—transmitting torque across a solid stainless-steel containment shroud so no rotating shaft ever penetrates the wet pressure boundary."
+        },
+        {
+          "speaker": "Prof. Helena Lindholm",
+          "text": "Looking at real-world economics, individual municipal conduit units are modest in scale, typically generating between ten and one hundred and fifty kilowatts per pressure-reduction chamber. Yet unlike intermittent rooftop solar panels or seasonal wind turbines, gravity water mains run twenty-four hours a day across every season with highly predictable seasonal curves. That steady baseload output is ideal for powering on-site telemetry, automated chlorine dosing pumps, and district booster stations directly behind the meter—avoiding retail grid tariffs and achieving capital payback periods as short as four to seven years on high-head alpine or foothill corridors."
+        },
+        {
+          "speaker": "Prof. Helena Lindholm",
+          "text": "In conclusion, conduit micro-hydropower will never replace utility-scale wind farms or national transmission assets, nor is it economically viable on flat coastal plains where drinking water must be mechanically pumped uphill in the first place. Nevertheless, for hilly cities seeking to decarbonise energy-intensive water utilities with zero ecological footprint, no river-barrier permitting delays, and decades of underground civil life already paid for, harvesting the quiet gravitational energy already rushing beneath our pavements is one of civil engineering's cleanest low-hanging fruits."
+        }
+      ],
+      "questions": [
+        {
+          "number": 31,
+          "type": "FILL_BLANK",
+          "prompt": "Approximate increase in static water pressure for every ten metres of downward elevation drop: ______ bar (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "1",
+            "one"
+          ],
+          "explanation": "Prof. Lindholm explains static pressure climbs by roughly one bar for every ten metres of elevation drop."
+        },
+        {
+          "number": 32,
+          "type": "FILL_BLANK",
+          "prompt": "Wasteful physical form into which conventional pressure-reducing valves dissipate surplus head alongside heat: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "turbulence"
+          ],
+          "explanation": "Conventional PRVs throttle flow and dissipate excess gravitational energy purely as useless turbulence and low-grade heat."
+        },
+        {
+          "number": 33,
+          "type": "FILL_BLANK",
+          "prompt": "Mass-produced industrial devices operated in reverse to cut micro-hydro capital costs by up to 70%: ______ pumps (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "centrifugal"
+          ],
+          "explanation": "Pumps-as-Turbines (PATs) are mass-produced industrial centrifugal pumps run in reverse to drive the motor as a generator."
+        },
+        {
+          "number": 34,
+          "type": "MCQ",
+          "prompt": "Why do fixed-speed Pumps-as-Turbines lose conversion efficiency across daily urban demand cycles?",
+          "options": [
+            "A. Induction motors overheat whenever water pressure drops below ten metres of head",
+            "B. Municipal chlorine dosing corrodes reverse-running impellers during nocturnal troughs",
+            "C. Standard pumps have no adjustable guide vanes to adapt to changing flow rates"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Standard pumps have no adjustable guide vanes to adapt to changing flow rates"
+          ],
+          "explanation": "Unlike precision Francis turbines, standard centrifugal pumps lack adjustable guide vanes, causing steep efficiency drops as daily demand fluctuates."
+        },
+        {
+          "number": 35,
+          "type": "FILL_BLANK",
+          "prompt": "Destructive pressure-shockwave phenomenon triggered if a sudden electrical fault trips the generator: ______ (NO MORE THAN TWO WORDS)",
+          "options": [],
+          "accepted_answers": [
+            "water hammer"
+          ],
+          "explanation": "Prof. Lindholm warns engineers must guard against a destructive transient phenomenon called water hammer."
+        },
+        {
+          "number": 36,
+          "type": "FILL_BLANK",
+          "prompt": "Pressurised damping hardware paired with bypass relief valves to absorb sudden load rejections: ______ vessels (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "surge"
+          ],
+          "explanation": "Modern installations combine inverters with fast-acting bypass relief valves and pressurised surge vessels."
+        },
+        {
+          "number": 37,
+          "type": "FILL_BLANK",
+          "prompt": "Hermetically sealed torque-transfer components used so rotating shafts never breach potable water lines: ______ couplings (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "magnetic"
+          ],
+          "explanation": "To meet potable-water hygiene rules, manufacturers specify hermetically sealed magnetic couplings across a stainless-steel shroud."
+        },
+        {
+          "number": 38,
+          "type": "FILL_BLANK",
+          "prompt": "Typical upper output ceiling for an individual municipal conduit micro-hydro installation: ______ kilowatts (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "150",
+            "one hundred and fifty",
+            "one hundred fifty"
+          ],
+          "explanation": "Individual municipal conduit units typically generate between ten and one hundred and fifty kilowatts."
+        },
+        {
+          "number": 39,
+          "type": "FILL_BLANK",
+          "prompt": "Shortest typical capital payback period achieved on high-head alpine or foothill conduits: ______ years (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "4",
+            "four"
+          ],
+          "explanation": "High-head alpine or foothill corridors can achieve capital payback periods as short as four to seven years."
+        },
+        {
+          "number": 40,
+          "type": "MCQ",
+          "prompt": "Which geographical setting does Prof. Lindholm explicitly rule out as unsuitable for conduit micro-hydropower?",
+          "options": [
+            "A. Flat coastal plains where water must be mechanically pumped uphill",
+            "B. Foothill corridors feeding automated chlorine dosing stations",
+            "C. Upland cities with nineteenth-century cast-iron trunk mains"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Flat coastal plains where water must be mechanically pumped uphill"
+          ],
+          "explanation": "Prof. Lindholm concludes conduit micro-hydro is not economically viable on flat coastal plains where water must be pumped uphill in the first place."
+        }
+      ]
+    }
+  ]
+}

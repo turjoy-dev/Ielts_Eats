@@ -1,0 +1,791 @@
+{
+  "mock_number": 9,
+  "exam_standard": "2026 CD-IELTS",
+  "pool_type": "practice_bank",
+  "difficulty_tier": "hard_band9",
+  "slug": "listening-hard-practice-09",
+  "title": "Hard Practice 09 — Precision Watch Servicing, Monastic Herb Garden & Piezoelectric Roadways",
+  "duration_minutes": 30,
+  "sections_json": [
+    {
+      "part": 1,
+      "title": "Part 1: Booking a Mechanical Chronograph Overhaul with Pressure-Seal Testing (Q1–10)",
+      "context": "You will hear a phone call between a specialist watchmaker and a customer booking a full mechanical overhaul and pressure-seal test for a vintage chronograph.",
+      "script_turns": [
+        {
+          "speaker": "Horologist",
+          "text": "Good afternoon, Clerkenwell Precision Watchmakers, Claire speaking. How can I help you?"
+        },
+        {
+          "speaker": "Client",
+          "text": "Hello Claire. I've inherited a vintage Swiss mechanical chronograph from my late father and I'd like to book a complete movement overhaul along with a pressure-seal test."
+        },
+        {
+          "speaker": "Horologist",
+          "text": "We'd be delighted to look after it—vintage column-wheel chronographs are our speciality. Let's get a bench intake form started. What surname should I register the job under?"
+        },
+        {
+          "speaker": "Client",
+          "text": "My maternal grandfather's surname, Hargreaves, is engraved on the caseback because he bought it originally—actually, don't put Hargreaves on the invoice or my insurer gets confused. List it under my surname: Bramwell, spelled B-R-A-M-W-E-L-L."
+        },
+        {
+          "speaker": "Horologist",
+          "text": "Bramwell, noted. Do you happen to know roughly which year the chronograph was manufactured? That helps me check whether we still hold original pusher gaskets in stock."
+        },
+        {
+          "speaker": "Client",
+          "text": "I always thought it was 1974—wait, let me flip open the stamped guarantee booklet sitting in front of me. Sorry, no, 1974 was when my dad had the bracelet adjusted; the original purchase stamp from Geneva is actually 1971."
+        },
+        {
+          "speaker": "Horologist",
+          "text": "1971—lovely era, and we carry authentic nitrile seals for that calibre. Once the overhaul's finished, will you collect it in person or would you prefer our insured specialist courier?"
+        },
+        {
+          "speaker": "Client",
+          "text": "Insured courier, please. My home flat in Battersea is SW11 3LP, though I'm never in during working hours, so let's deliver it to my architecture studio in Clerkenwell instead: EC1V 9BP—oh, pardon me, 9BP was our old ground-floor annex before we moved next door last month. Our current studio postcode is EC1V 9BQ."
+        },
+        {
+          "speaker": "Horologist",
+          "text": "EC1V 9BQ, got it. Now, regarding the pressure-seal test: modern dive watches get tested to twenty bar and basic dress watches to three bar. For a 1971 twin-pusher chronograph fitted with fresh crown and pusher gaskets, we run both dry vacuum and wet pressure certification up to 5 bar—not ten bar, because excessive overpressure can stress aged acrylic bezel retainers."
+        },
+        {
+          "speaker": "Client",
+          "text": "Five bar is plenty—I only want peace of mind in heavy London rain, not scuba diving. What's the estimated cost for the full service?"
+        },
+        {
+          "speaker": "Horologist",
+          "text": "A basic three-hand clean-and-oil is £420, while a full mechanical chronograph disassembly, ultrasonic wash, re-lubrication, and pressure test starts at £590. Factoring in a fresh mainspring and complete gasket set normally brings it to £650—however, since you aren't requesting dial restoration or hand reluming, we waive part of the prep charge, so your confirmed quote is £615 rather than £650."
+        },
+        {
+          "speaker": "Client",
+          "text": "£615 sounds very reasonable. While the case is stripped down, should we have the stainless steel machine-polished to remove the light cuff scratches?"
+        },
+        {
+          "speaker": "Horologist",
+          "text": "I'd strongly advise against machine-polishing it. Ultrasonic cleaning won't harm the steel and we obviously remove the movement first, yet buffing wheels inevitably round off the crisp factory bevels along the lugs—and collectors immediately knock a quarter off the watch's value once those sharp edges are gone. A gentle hand-clean keeps all its character intact."
+        },
+        {
+          "speaker": "Client",
+          "text": "Good catch—let's leave the case unpolished then. Can I drop it off next Wednesday, 12 August?"
+        },
+        {
+          "speaker": "Horologist",
+          "text": "Wednesday 12 August is open. Originally I had 10:00 a.m. free, or 11:00 a.m. if you'd rather miss the morning rush."
+        },
+        {
+          "speaker": "Client",
+          "text": "I've got a dental check-up until 10:30, so 11:00 a.m. would work—wait, is 11:00 definitely free?"
+        },
+        {
+          "speaker": "Horologist",
+          "text": "Actually, sorry—I just spotted I'm supervising an apprentice hairspring assessment at 11:00. Could we shift your drop-off to 11:45 a.m. instead?"
+        },
+        {
+          "speaker": "Client",
+          "text": "11:45 a.m. on Wednesday 12 August suits me nicely. One last question: the stopwatch seconds hand sticks at two o'clock instead of snapping back to twelve, so I've been clicking the lower pusher to loosen it up. Is that alright?"
+        },
+        {
+          "speaker": "Horologist",
+          "text": "Please stop doing that straight away! Never wind the crown or trigger the stopwatch pushers on an unserviced vintage movement—old lubricants dry into gummy sludge that acts like grinding paste on tiny brass pivots. Don't worry about storing it flat or taking the leather strap off, just leave it stopped. From your description, the hairspring's probably fine; it's almost certainly a worn reset hammer that needs re-profiling or replacing."
+        },
+        {
+          "speaker": "Client",
+          "text": "I won't touch a button until Wednesday. Do I need a reference code for reception?"
+        },
+        {
+          "speaker": "Horologist",
+          "text": "Yes—ignore the automated web enquiry code ENQ-304; quote bench ticket CW-738 when you arrive at 11:45 and I'll bring out the microscope."
+        }
+      ],
+      "questions": [
+        {
+          "number": 1,
+          "type": "FILL_BLANK",
+          "prompt": "Customer surname registered on the watchmaker's bench intake form: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "Bramwell"
+          ],
+          "explanation": "Hargreaves is engraved on the caseback, but the caller asks to register the invoice under his own surname, Bramwell (B-R-A-M-W-E-L-L)."
+        },
+        {
+          "number": 2,
+          "type": "FILL_BLANK",
+          "prompt": "Verified original purchase year stamped inside the Geneva guarantee booklet: ______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "1971"
+          ],
+          "explanation": "1974 was when the bracelet was adjusted; checking the booklet confirms the watch was purchased in 1971."
+        },
+        {
+          "number": 3,
+          "type": "FILL_BLANK",
+          "prompt": "Insured courier return postcode for the client's current Clerkenwell studio: ______ (WRITE LETTERS AND NUMBERS)",
+          "options": [],
+          "accepted_answers": [
+            "EC1V 9BQ",
+            "EC1V9BQ"
+          ],
+          "explanation": "SW11 3LP is his home flat and EC1V 9BP was the old annex; the current studio postcode is EC1V 9BQ."
+        },
+        {
+          "number": 4,
+          "type": "FILL_BLANK",
+          "prompt": "Recommended maximum water-resistance test pressure for the 1971 chronograph: ______ bar (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "5",
+            "five"
+          ],
+          "explanation": "20 bar is for dive watches, 3 bar for dress watches, and 10 bar risks stressing aged bezel retainers; Claire certifies it to 5 bar."
+        },
+        {
+          "number": 5,
+          "type": "FILL_BLANK",
+          "prompt": "Confirmed total fee for the movement overhaul, seals, and pressure test: £______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "615",
+            "six hundred and fifteen"
+          ],
+          "explanation": "£420 is a basic clean, £590 is the base chronograph fee, and £650 includes prep waived here; the confirmed quote is £615."
+        },
+        {
+          "number": 6,
+          "type": "MCQ",
+          "prompt": "Why does Claire advise against machine-polishing the chronograph's steel case?",
+          "options": [
+            "A. Ultrasonic cleaning solutions strip away the protective coating afterward",
+            "B. Buffing rounds off crisp factory lug bevels and reduces collector value",
+            "C. Polishing paste can leak past the pushers into the movement pivots"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Buffing rounds off crisp factory lug bevels and reduces collector value"
+          ],
+          "explanation": "Claire explains buffing wheels round off sharp factory bevels along the lugs, cutting collector value by a quarter."
+        },
+        {
+          "number": 7,
+          "type": "FILL_BLANK",
+          "prompt": "Confirmed drop-off appointment time on Wednesday 12 August: ______ a.m. (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "11:45",
+            "11.45"
+          ],
+          "explanation": "10:00 clashed with a dental check-up and 11:00 clashed with Claire's apprentice assessment; they agree on 11:45 a.m."
+        },
+        {
+          "number": 8,
+          "type": "MCQ",
+          "prompt": "What does Claire warn the client not to do before bringing the watch in?",
+          "options": [
+            "A. Leave the watch resting flat with the dial facing upward",
+            "B. Remove the vintage leather strap prior to the inspection",
+            "C. Wind the crown or press the stopwatch pushers while oils are dried"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Wind the crown or press the stopwatch pushers while oils are dried"
+          ],
+          "explanation": "Claire explicitly tells him not to wind the crown or click the pushers because dried lubricants grind down the brass pivots."
+        },
+        {
+          "number": 9,
+          "type": "FILL_BLANK",
+          "prompt": "Chronograph component Claire suspects is worn and causing the seconds hand to stick: reset ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "hammer"
+          ],
+          "explanation": "Claire rules out the hairspring and says the sticking stopwatch hand is almost certainly a worn reset hammer."
+        },
+        {
+          "number": 10,
+          "type": "FILL_BLANK",
+          "prompt": "Bench ticket reference code to quote at reception on arrival: ______ (WRITE LETTERS AND NUMBERS)",
+          "options": [],
+          "accepted_answers": [
+            "CW-738",
+            "CW738"
+          ],
+          "explanation": "ENQ-304 is only the automated web enquiry code; Claire issues bench ticket CW-738."
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "title": "Part 2: Walled Medieval Monastic Apothecary Garden Orientation & Plot Map (Q11–20)",
+      "context": "You will hear a botanical heritage guide introducing visitors to a restored walled medieval monastic apothecary garden and explaining its six-plot layout.",
+      "script_turns": [
+        {
+          "speaker": "Guide",
+          "text": "Welcome, everyone, to the Walled Infirmary Apothecary Garden here at St Jude's Priory. Before you wander among the herbs, let me correct a stubborn date error carved on the car-park sign outside. Although the Benedictine priory itself was founded in 1185, our parchment roll chronicles show the infirmary cloister wall and its physic garden weren't actually laid out until 1242—not 1185—following a severe winter fever outbreak across the valley."
+        },
+        {
+          "speaker": "Guide",
+          "text": "As you glance around the raised rectangular beds, notice they're edged with woven willow hurdles rather than dressed limestone blocks. Visitors sometimes assume limestone would've harmed the plants or been reserved for cathedral repairs—actually, most culinary herbs thrive on alkaline lime! The real reason was purely practical: winter frost heave constantly cracked rigid masonry borders, whereas lay brothers could weave replacement willow hurdles cheaply every spring from the river osier beds."
+        },
+        {
+          "speaker": "Guide",
+          "text": "Our botanical team reconstructs the medieval pharmacopoeia strictly from thirteenth-century abbey inventories. Those Latin lists named ninety-five core remedies, and last summer our volunteer catalogue climbed to 130 species. However, after we separated several mislabelled mint hybrids and removed four aggressive modern cultivars this spring, we currently cultivate exactly 118 documented medicinal plant species inside these walls."
+        },
+        {
+          "speaker": "Guide",
+          "text": "Two quick notices for your visit this afternoon. First, the timber Distillation Still-House by the north gate is closed to general walk-ins today. There isn't a school workshop in there, nor are we airing out essential-oil fumes—heritage masons are actually re-pointing fresh lime mortar around the copper alembic flue so the chimney draws safely for next weekend's lavender harvest. Second, our free illustrated talk on illuminated herbal manuscripts in the Chapter Room has shifted from 2:30 p.m. to 3:15 p.m., giving everyone extra time to finish the cloister walk."
+        },
+        {
+          "speaker": "Guide",
+          "text": "Now let's open your folded garden plot map, centred on the stone Octagonal Wellhead right behind me, with six lettered beds—Plots A through F—arranged around the paths. Let's start in the north-east corner, tucked snugly against the warm south-facing brick of the old bakehouse wall: that sheltered sun-trap is Plot A, our Mediterranean Aromatic and Fever-Herb Beds, where southern rosemary, sage, and rue survive English frosts thanks to stored brick warmth."
+        },
+        {
+          "speaker": "Guide",
+          "text": "Moving clockwise, directly east of the Central Octagonal Wellhead beside the Espalier Pear Walk lies Plot B. Originally we intended to plant our Natural Dye-Plant and Woad Border in Plot B, however the overhanging pear boughs cast far too much summer shade for woad to yield rich indigo pigment. Instead, we relocated the Natural Dye-Plant and Woad Border all the way across to Plot F on the bright north-west terrace, directly opposite Plot A across the Herb Drying Barn—leaving Plot B purely as a quiet shade-tolerant turf bank."
+        },
+        {
+          "speaker": "Guide",
+          "text": "Continue clockwise into the south-east quadrant, immediately adjacent to the carved Cloister Archway, and you'll find Plot C: that's the Monastic Bee-Bole and Pollinator Border, lined with recessed stone wall alcoves that once sheltered woven straw skeps supplying beeswax for altar candles and wound salves."
+        },
+        {
+          "speaker": "Guide",
+          "text": "Directly south of the Wellhead, bordering the damp stone channel of the Fishpond Millstream, is Plot D—the Marsh-Mallow and Wet-Meadow Root Trench, where moisture-loving meadowsweet and marsh-mallow roots were harvested for soothing cough syrups. Finally, step into the south-west corner behind the locked wrought-iron railing: that's Plot E, our Poisonous Alkaloid and Nightshade Cage—moved there away from the busy archway once family visits grew, so children can inspect deadly belladonna and monkshood safely from outside the bars. Enjoy the garden!"
+        }
+      ],
+      "questions": [
+        {
+          "number": 11,
+          "type": "FILL_BLANK",
+          "prompt": "Documented year the priory's walled physic garden was actually laid out: ______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "1242"
+          ],
+          "explanation": "1185 was when the priory was founded; chronicles confirm the walled physic garden was laid out in 1242."
+        },
+        {
+          "number": 12,
+          "type": "MCQ",
+          "prompt": "Why were the medieval raised beds edged with woven willow hurdles instead of cut limestone?",
+          "options": [
+            "A. Quarry stone was restricted exclusively to abbey roof repairs",
+            "B. Alkaline limestone runoff killed the priory's culinary herbs",
+            "C. Willow hurdles could be replaced cheaply whenever winter frost heaved the soil"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Willow hurdles could be replaced cheaply whenever winter frost heaved the soil"
+          ],
+          "explanation": "The guide dismisses quarry restrictions and alkaline harm, explaining frost heave cracked stone whereas lay brothers replaced willow hurdles cheaply each spring."
+        },
+        {
+          "number": 13,
+          "type": "FILL_BLANK",
+          "prompt": "Current number of documented medicinal plant species grown inside the walled garden: ______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "118",
+            "one hundred and eighteen"
+          ],
+          "explanation": "95 was the medieval list and 130 was last summer's catalogue before removing hybrids and modern cultivars; the current total is 118."
+        },
+        {
+          "number": 14,
+          "type": "MCQ",
+          "prompt": "Why is the Distillation Still-House closed to general visitors this afternoon?",
+          "options": [
+            "A. Masons are re-pointing lime mortar around the copper alembic chimney flue",
+            "B. A visiting school botany group has booked the distillation benches",
+            "C. Concentrated lavender-oil fumes require two hours of mechanical extraction"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Masons are re-pointing lime mortar around the copper alembic chimney flue"
+          ],
+          "explanation": "The guide rules out a school workshop and oil fumes, stating heritage masons are re-pointing lime mortar around the copper alembic flue."
+        },
+        {
+          "number": 15,
+          "type": "FILL_BLANK",
+          "prompt": "Revised start time for the illuminated herbal-manuscript talk in the Chapter Room: ______ p.m. (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "3:15",
+            "3.15"
+          ],
+          "explanation": "The talk has been pushed back from 2:30 p.m. to 3:15 p.m. to give visitors time to finish the cloister walk."
+        },
+        {
+          "number": 16,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Where is the Poisonous Alkaloid and Nightshade Cage located?",
+          "options": [
+            "A. Plot A (North-east corner, sheltered against the warm south-facing bakehouse wall)",
+            "B. Plot B (Directly east of the Central Octagonal Wellhead, beside the Espalier Pear Walk)",
+            "C. Plot C (South-east quadrant, adjacent to the Cloister Archway)",
+            "D. Plot D (Directly south of the Wellhead, bordering the Fishpond Millstream)",
+            "E. Plot E (South-west corner, enclosed behind the wrought-iron railing)",
+            "F. Plot F (North-west terrace, opposite Plot A across the Herb Drying Barn)"
+          ],
+          "accepted_answers": [
+            "E",
+            "E. Plot E (South-west corner, enclosed behind the wrought-iron railing)"
+          ],
+          "explanation": "Moved away from the archway for child safety, the Poisonous Alkaloid and Nightshade Cage sits in Plot E behind the wrought-iron railing."
+        },
+        {
+          "number": 17,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Where are the Mediterranean Aromatic and Fever-Herb Beds cultivated?",
+          "options": [
+            "A. Plot A (North-east corner, sheltered against the warm south-facing bakehouse wall)",
+            "B. Plot B (Directly east of the Central Octagonal Wellhead, beside the Espalier Pear Walk)",
+            "C. Plot C (South-east quadrant, adjacent to the Cloister Archway)",
+            "D. Plot D (Directly south of the Wellhead, bordering the Fishpond Millstream)",
+            "E. Plot E (South-west corner, enclosed behind the wrought-iron railing)",
+            "F. Plot F (North-west terrace, opposite Plot A across the Herb Drying Barn)"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Plot A (North-east corner, sheltered against the warm south-facing bakehouse wall)"
+          ],
+          "explanation": "Plot A in the north-east corner uses stored heat from the south-facing bakehouse wall to protect Mediterranean herbs from frost."
+        },
+        {
+          "number": 18,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Which plot contains the Marsh-Mallow and Wet-Meadow Root Trench?",
+          "options": [
+            "A. Plot A (North-east corner, sheltered against the warm south-facing bakehouse wall)",
+            "B. Plot B (Directly east of the Central Octagonal Wellhead, beside the Espalier Pear Walk)",
+            "C. Plot C (South-east quadrant, adjacent to the Cloister Archway)",
+            "D. Plot D (Directly south of the Wellhead, bordering the Fishpond Millstream)",
+            "E. Plot E (South-west corner, enclosed behind the wrought-iron railing)",
+            "F. Plot F (North-west terrace, opposite Plot A across the Herb Drying Barn)"
+          ],
+          "accepted_answers": [
+            "D",
+            "D. Plot D (Directly south of the Wellhead, bordering the Fishpond Millstream)"
+          ],
+          "explanation": "Directly south of the Wellhead beside the damp Fishpond Millstream lies Plot D, the Marsh-Mallow and Wet-Meadow Root Trench."
+        },
+        {
+          "number": 19,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Where has the Natural Dye-Plant and Woad Border been relocated?",
+          "options": [
+            "A. Plot A (North-east corner, sheltered against the warm south-facing bakehouse wall)",
+            "B. Plot B (Directly east of the Central Octagonal Wellhead, beside the Espalier Pear Walk)",
+            "C. Plot C (South-east quadrant, adjacent to the Cloister Archway)",
+            "D. Plot D (Directly south of the Wellhead, bordering the Fishpond Millstream)",
+            "E. Plot E (South-west corner, enclosed behind the wrought-iron railing)",
+            "F. Plot F (North-west terrace, opposite Plot A across the Herb Drying Barn)"
+          ],
+          "accepted_answers": [
+            "F",
+            "F. Plot F (North-west terrace, opposite Plot A across the Herb Drying Barn)"
+          ],
+          "explanation": "Plot B proved too shaded by pear trees, so the Natural Dye-Plant and Woad Border moved to the sunlit north-west terrace at Plot F."
+        },
+        {
+          "number": 20,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Where is the Monastic Bee-Bole and Pollinator Border situated?",
+          "options": [
+            "A. Plot A (North-east corner, sheltered against the warm south-facing bakehouse wall)",
+            "B. Plot B (Directly east of the Central Octagonal Wellhead, beside the Espalier Pear Walk)",
+            "C. Plot C (South-east quadrant, adjacent to the Cloister Archway)",
+            "D. Plot D (Directly south of the Wellhead, bordering the Fishpond Millstream)",
+            "E. Plot E (South-west corner, enclosed behind the wrought-iron railing)",
+            "F. Plot F (North-west terrace, opposite Plot A across the Herb Drying Barn)"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Plot C (South-east quadrant, adjacent to the Cloister Archway)"
+          ],
+          "explanation": "Plot C in the south-east quadrant next to the Cloister Archway holds the Monastic Bee-Bole and Pollinator Border."
+        }
+      ]
+    },
+    {
+      "part": 3,
+      "title": "Part 3: Transport Planning Tutorial Debating Night-Time Autonomous Freight Consolidation (Q21–30)",
+      "context": "You will hear two transport-planning postgraduate students, Sam and Priya, debating the feasibility of night-time autonomous urban freight consolidation with their supervisor, Dr. Morales.",
+      "script_turns": [
+        {
+          "speaker": "Dr. Morales",
+          "text": "Let's dive into your freight-corridor feasibility study. Sam, your draft argues that shifting high-street restocking to autonomous electric consolidation pods between midnight and 5 a.m. could cut morning peak van traffic by nearly a third. Priya, you didn't look entirely sold during the briefing."
+        },
+        {
+          "speaker": "Priya",
+          "text": "On pure road capacity, Sam's numbers stack up—and off-peak electricity tariffs are actually dirt cheap, while modern LiDAR handles wet cobblestones better than people think. My real worry is the receiving end. Supermarket chains have automated dock-doors and night porters, yet independent bakeries and pharmacies don't. Forcing unattended midnight drop-offs either pushes overtime wage bills onto tiny shops or leaves perishable crates stranded on the pavement."
+        },
+        {
+          "speaker": "Sam",
+          "text": "That's a fair challenge—though I'd assumed switching from diesel vans to whisper-quiet electric pods would at least persuade residents' associations to relax night-delivery bans."
+        },
+        {
+          "speaker": "Dr. Morales",
+          "text": "Careful there, Sam. Acoustic surveys from London and Paris tell a very different story. Electric drivetrains certainly silence exhaust rumble, yet what actually wakes residents living above high-street shops at 2 a.m. isn't the motor—it's steel roll-cages clattering over kerb drop-plates and mandatory reversing alarms."
+        },
+        {
+          "speaker": "Sam",
+          "text": "Right—I see what you mean. Even a silent electric chassis doesn't solve tail-lift beeps and rattling metal cages, so swapping powertrains alone won't satisfy municipal noise bylaws."
+        },
+        {
+          "speaker": "Dr. Morales",
+          "text": "Exactly. Before we refine your model, let's audit the four European night-freight trials you tabulated, because each one hit a distinct operational bottleneck. Priya, start with the Rotterdam Micro-Hub Pilot."
+        },
+        {
+          "speaker": "Priya",
+          "text": "Rotterdam had immaculate software and smooth kerbside access, yet it stalled commercially because rival wholesale distributors refused to share live consignment manifests with the neutral hub operator—they were terrified competitors would deduce their retail client lists and pricing tiers."
+        },
+        {
+          "speaker": "Sam",
+          "text": "Next was the Ghent Historic-Core Trial. Originally I thought parking wardens had disrupted their unloading windows—wait, no, that was an unrelated daytime courier dispute. Ghent's real headache was street geometry: tight medieval kerbs and retractable steel bollards repeatedly confused the autonomous path-planner, forcing remote human tele-operators to take over steering almost every block."
+        },
+        {
+          "speaker": "Dr. Morales",
+          "text": "Which destroys the labour-saving business case overnight. What went wrong in the Zurich Chilled-Grocery Corridor?"
+        },
+        {
+          "speaker": "Priya",
+          "text": "Zurich nailed the navigation, however their pods carried auxiliary rooftop refrigeration compressors that kicked in with a loud hum outside ground-floor apartment windows, breaching the canton's strict nocturnal decibel caps."
+        },
+        {
+          "speaker": "Sam",
+          "text": "And finally, the Milan Perimeter-Depot Scheme: their battery-swap stations were zoned way out beyond the outer ring road because central land was too pricey, so pods burned up nearly twenty-two percent of their shift running empty deadhead kilometres just to swap packs."
+        },
+        {
+          "speaker": "Dr. Morales",
+          "text": "Sharp diagnosis across all four cases. Priya, to solve the unattended-delivery hurdle for independent shops, you proposed asking the city council to fund shared kerbside smart lockers along every high street. Sam, would that fly?"
+        },
+        {
+          "speaker": "Sam",
+          "text": "Honestly, I doubt it. Pedestrian sightlines can be managed by tucking lockers into side alleys, and obviously small grocers don't own refrigerated vaults already, but local councils are practically broke right now. Unless major logistics operators co-invest in the hardware, no municipal treasurer is signing off on a multi-million-pound locker rollout."
+        },
+        {
+          "speaker": "Dr. Morales",
+          "text": "Agreed—a public-private co-funding clause is essential. Now let's pin down two technical parameters for your simulation. First, drop the vehicle weight class: standard delivery vans sit at 3.5 tonnes and urban rigid lorries at 7.5 tonnes, which triggers historic bridge restrictions. Let's cap your modelled consolidation pod at 1.8 tonnes gross weight instead."
+        },
+        {
+          "speaker": "Priya",
+          "text": "1.8 tonnes clears every listed canal bridge in our study area. For the noise-impact appendix, are hourly average decibel contours sufficient?"
+        },
+        {
+          "speaker": "Dr. Morales",
+          "text": "No—hourly averages smooth out the exact sudden clangs that cause sleep awakening. Alongside hourly averages, you must report peak sound-pressure events for every unloading manoeuvre."
+        },
+        {
+          "speaker": "Sam",
+          "text": "Understood—we'll log peak events explicitly. The external examiner visits on 18 November, so I pencilled in 14 November to send you our sensitivity tables."
+        },
+        {
+          "speaker": "Dr. Morales",
+          "text": "Sorry, I'm away at a ministry panel on the fourteenth. Upload the sensitivity tables by 11 November instead—not 14 November—so I can verify your congestion coefficients before the weekend."
+        }
+      ],
+      "questions": [
+        {
+          "number": 21,
+          "type": "MCQ",
+          "prompt": "What primary objection does Priya raise against autonomous midnight-to-5 a.m. high-street deliveries?",
+          "options": [
+            "A. Overnight electricity prices cancel out the operating savings over diesel vans",
+            "B. Unattended drops burden small independent shops that lack automated receiving bays",
+            "C. Autonomous LiDAR sensors fail reliably on wet historic stone streets"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Unattended drops burden small independent shops that lack automated receiving bays"
+          ],
+          "explanation": "Priya notes off-peak tariffs are cheap and LiDAR copes with cobblestones, but warns small shops without automated docks face overtime costs or stranded crates."
+        },
+        {
+          "number": 22,
+          "type": "MCQ",
+          "prompt": "What conclusion do Sam and Dr. Morales reach about relaxing municipal night-noise bans?",
+          "options": [
+            "A. Electric motors completely remove the risk of waking nearby flat residents",
+            "B. Ring-road acoustic walls offer better value than quieter delivery vehicles",
+            "C. Clattering roll-cages and tail-lift alarms disturb sleepers far more than engine noise"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Clattering roll-cages and tail-lift alarms disturb sleepers far more than engine noise"
+          ],
+          "explanation": "Dr. Morales cites Paris and London surveys showing roll-cage clatter and reversing alarms wake residents, and Sam agrees silent electric motors alone will not satisfy noise bylaws."
+        },
+        {
+          "number": 23,
+          "type": "MATCHING",
+          "prompt": "Match the Rotterdam Micro-Hub Pilot to its main operational setback:",
+          "options": [
+            "A. Rival wholesalers refused to share live inventory data with the hub operator",
+            "B. Tight historic kerbs required frequent remote human steering intervention",
+            "C. Distant battery-swap depots generated excessive empty deadhead mileage",
+            "D. Parking wardens repeatedly fined pods during approved unloading periods",
+            "E. Onboard refrigeration compressors exceeded residential night decibel limits"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Rival wholesalers refused to share live inventory data with the hub operator"
+          ],
+          "explanation": "Priya explains Rotterdam stalled because competing wholesalers feared sharing consignment manifests would expose client lists and pricing."
+        },
+        {
+          "number": 24,
+          "type": "MATCHING",
+          "prompt": "Match the Ghent Historic-Core Trial to its main operational setback:",
+          "options": [
+            "A. Rival wholesalers refused to share live inventory data with the hub operator",
+            "B. Tight historic kerbs required frequent remote human steering intervention",
+            "C. Distant battery-swap depots generated excessive empty deadhead mileage",
+            "D. Parking wardens repeatedly fined pods during approved unloading periods",
+            "E. Onboard refrigeration compressors exceeded residential night decibel limits"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Tight historic kerbs required frequent remote human steering intervention"
+          ],
+          "explanation": "Sam corrects his parking-warden recollection and notes narrow medieval kerbs and bollards forced constant remote human tele-operation."
+        },
+        {
+          "number": 25,
+          "type": "MATCHING",
+          "prompt": "Match the Zurich Chilled-Grocery Corridor to its main operational setback:",
+          "options": [
+            "A. Rival wholesalers refused to share live inventory data with the hub operator",
+            "B. Tight historic kerbs required frequent remote human steering intervention",
+            "C. Distant battery-swap depots generated excessive empty deadhead mileage",
+            "D. Parking wardens repeatedly fined pods during approved unloading periods",
+            "E. Onboard refrigeration compressors exceeded residential night decibel limits"
+          ],
+          "accepted_answers": [
+            "E",
+            "E. Onboard refrigeration compressors exceeded residential night decibel limits"
+          ],
+          "explanation": "Priya explains Zurich's auxiliary rooftop refrigeration compressors breached the canton's nocturnal decibel limits outside flats."
+        },
+        {
+          "number": 26,
+          "type": "MATCHING",
+          "prompt": "Match the Milan Perimeter-Depot Scheme to its main operational setback:",
+          "options": [
+            "A. Rival wholesalers refused to share live inventory data with the hub operator",
+            "B. Tight historic kerbs required frequent remote human steering intervention",
+            "C. Distant battery-swap depots generated excessive empty deadhead mileage",
+            "D. Parking wardens repeatedly fined pods during approved unloading periods",
+            "E. Onboard refrigeration compressors exceeded residential night decibel limits"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Distant battery-swap depots generated excessive empty deadhead mileage"
+          ],
+          "explanation": "Sam notes Milan sited battery-swap depots beyond the outer ring road, wasting 22% of shifts on empty deadhead kilometres."
+        },
+        {
+          "number": 27,
+          "type": "MCQ",
+          "prompt": "Why is Sam sceptical of Priya's proposal for council-funded kerbside smart lockers?",
+          "options": [
+            "A. Strained municipal budgets make council funding unlikely without private co-investment",
+            "B. Locker cabinets would block pedestrian visibility around high-street bus stops",
+            "C. Independent retailers already maintain private refrigerated delivery vaults"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Strained municipal budgets make council funding unlikely without private co-investment"
+          ],
+          "explanation": "Sam dismisses sightline concerns and existing vaults, arguing broke local councils will not fund lockers unless private logistics firms co-invest."
+        },
+        {
+          "number": 28,
+          "type": "FILL_BLANK",
+          "prompt": "Maximum gross vehicle weight specified by Dr. Morales for the modelled consolidation pod: ______ tonnes (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "1.8",
+            "one point eight"
+          ],
+          "explanation": "Rejecting 3.5-tonne vans and 7.5-tonne lorries, Dr. Morales caps the modelled pod at 1.8 tonnes to clear listed canal bridges."
+        },
+        {
+          "number": 29,
+          "type": "FILL_BLANK",
+          "prompt": "Additional acoustic metric Dr. Morales requires alongside hourly averages in the night-noise appendix: ______ events (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "peak"
+          ],
+          "explanation": "Because hourly averages smooth out sudden clangs, Dr. Morales instructs them to report peak sound-pressure events."
+        },
+        {
+          "number": 30,
+          "type": "FILL_BLANK",
+          "prompt": "Revised submission deadline for the freight-simulation sensitivity tables: ______ November (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "11",
+            "11th",
+            "eleven"
+          ],
+          "explanation": "18 November is the examiner visit and Dr. Morales is away on 14 November, so she moves the deadline forward to 11 November."
+        }
+      ]
+    },
+    {
+      "part": 4,
+      "title": "Part 4: Embedded Piezoelectric Ceramics for Highway Structural Health Monitoring (Q31–40)",
+      "context": "You will hear a civil-infrastructure engineering lecture examining how embedded piezoelectric ceramic arrays monitor pavement fatigue, axle loads, and structural health beneath modern highways.",
+      "script_turns": [
+        {
+          "speaker": "Prof. Henrik Lindholm",
+          "text": "Good morning. Modern motorway networks carry freight tonnages far heavier than the design envelopes anticipated half a century ago, yet most highway agencies still diagnose pavement deterioration only after potholes or alligator cracks erupt across the surface. Today we'll examine a far more proactive paradigm: embedding piezoelectric ceramic arrays directly inside asphalt and concrete road layers for continuous structural health monitoring."
+        },
+        {
+          "speaker": "Prof. Henrik Lindholm",
+          "text": "Firstly, let's clarify the underlying solid-state physics. Certain non-centrosymmetric crystalline ceramics exhibit the direct piezoelectric effect: whenever a passing heavy goods vehicle compresses the pavement, the crystal lattice distorts slightly, separating internal electrical dipoles and generating a measurable voltage directly proportional to applied mechanical stress. Because no external battery is needed to produce that primary signal, the ceramic responds instantaneously across microsecond traffic impulses."
+        },
+        {
+          "speaker": "Prof. Henrik Lindholm",
+          "text": "For decades, the workhorse material in civil sensing has been lead zirconate titanate—widely abbreviated as PZT—prized for its unusually high electromechanical coupling sensitivity and thermal stability during hot-mix asphalt paving. Moving on to packaging, however, dropping a bare, brittle PZT wafer directly into wet concrete or hot bitumen is a recipe for instant failure. Not only would sharp aggregate stones shatter the wafer under a compaction roller, there's also a subtler wave-physics problem: dense ceramic and porous concrete vibrate differently. Unless engineers match their acoustic impedance closely—typically by encapsulating PZT powder inside a tailored cement-matrix composite—elastic stress waves bounce off the sensor boundary rather than passing cleanly through it, severely distorting the reading."
+        },
+        {
+          "speaker": "Prof. Henrik Lindholm",
+          "text": "Once properly encapsulated inside the asphalt binder course, these embedded arrays transform passive roads into diagnostic instruments. Unlike periodic visual inspections by highway crews, which only spot surface fractures after structural integrity has already been compromised, continuous subsurface strain waveforms detect microscopic fatigue damage and interfacial debonding months or even years before a single crack reaches the carriageway. Furthermore, because the voltage amplitude scales reliably with wheel force, calibrated transverse strips also perform high-speed weigh-in-motion enforcement—flagging illegally overloaded articulated lorries automatically at full motorway speeds without forcing trucks to divert into roadside weighbridges."
+        },
+        {
+          "speaker": "Prof. Henrik Lindholm",
+          "text": "However, surviving beneath a busy motorway is one of the harshest engineering environments on Earth. Highway authorities routinely demand an operational lifespan of at least 15 years from any embedded instrumentation so that sensor replacement aligns with scheduled deep resurfacing cycles rather than causing extra lane closures. Achieving that longevity requires defeating a relentless subterranean enemy: moisture ingress. Winter de-icing brine and rainwater percolating through micro-fissures rapidly corrode unsealed copper electrodes and solder joints, causing signal drift within two winters unless the package is hermetically potted in epoxy resin. Furthermore, asphalt stiffness shifts dramatically between sub-zero winter nights and forty-degree summer afternoons, so embedded strain nodes must be paired with co-located thermistors to keep axle-load calibration accurate across every season."
+        },
+        {
+          "speaker": "Prof. Henrik Lindholm",
+          "text": "In contrast to laboratory prototypes where performance alone dictates material choice, large-scale European road deployments now face strict environmental legislation. Notably, because conventional PZT ceramics contain over sixty percent lead by weight, concerns over heavy-metal toxicity during future pavement milling and recycling are accelerating research into lead-free alternatives—particularly barium titanate and potassium-sodium niobate compounds—even though their raw electrical sensitivity currently trails PZT by roughly a third."
+        },
+        {
+          "speaker": "Prof. Henrik Lindholm",
+          "text": "Let me also dispel a popular media headline that occasionally distracts transport ministries: the idea of paving motorways with piezoelectric tiles to power entire cities. When you run the energy-balance numbers honestly, harvesting bulk electricity from highway traffic is thermodynamically marginal and economically uncompetitive against roadside solar panels—indeed, any extra road deflection that boosts harvested watts also increases rolling resistance and fuel burn in passing lorries! Consequently, piezoelectric pavements shine not as grid-scale power stations, but as self-powered wireless transducers that scavenge just enough milliwatts from passing axles to transmit diagnostic packets to roadside receivers."
+        },
+        {
+          "speaker": "Prof. Henrik Lindholm",
+          "text": "To summarise, cement-matched piezoelectric composites offer unprecedented visibility into hidden pavement fatigue and freight overloading. In conclusion, though, the biggest obstacle to national roll-out isn't asphalt paving rollers or electromagnetic interference from electric trucks—it's data deluge. Streaming high-frequency strain waveforms from thousands of kilometres of motorway would rapidly overwhelm maintenance engineers unless automated edge-filtering algorithms compress raw traffic noise at the roadside and flag only verified structural anomalies."
+        }
+      ],
+      "questions": [
+        {
+          "number": 31,
+          "type": "FILL_BLANK",
+          "prompt": "Physical force that compresses the crystal lattice to generate a proportional electrical signal: mechanical ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "stress"
+          ],
+          "explanation": "Prof. Lindholm explains the direct piezoelectric effect generates a voltage directly proportional to applied mechanical stress."
+        },
+        {
+          "number": 32,
+          "type": "FILL_BLANK",
+          "prompt": "Conventional high-sensitivity ceramic compound abbreviated as PZT in civil sensing: lead zirconate ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "titanate"
+          ],
+          "explanation": "The workhorse sensing ceramic PZT stands for lead zirconate titanate."
+        },
+        {
+          "number": 33,
+          "type": "FILL_BLANK",
+          "prompt": "Wave-propagation property matched via cement-matrix encapsulation to stop elastic signals reflecting off the sensor boundary: acoustic ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "impedance"
+          ],
+          "explanation": "Engineers encapsulate PZT in cement-matrix composites to match acoustic impedance with concrete and prevent wave reflections."
+        },
+        {
+          "number": 34,
+          "type": "MCQ",
+          "prompt": "What key diagnostic advantage do embedded piezoelectric arrays hold over routine visual road inspections?",
+          "options": [
+            "A. Ceramic elements gently warm surrounding asphalt to reseal early micro-cracks",
+            "B. Continuous strain data uncovers hidden subsurface fatigue well before surface cracking appears",
+            "C. Embedded arrays are cheaper to install than standard thermoplastic carriageway markings"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Continuous strain data uncovers hidden subsurface fatigue well before surface cracking appears"
+          ],
+          "explanation": "Visual crews only spot surface fractures after structural damage occurs, whereas subsurface strain waveforms detect fatigue months or years earlier."
+        },
+        {
+          "number": 35,
+          "type": "FILL_BLANK",
+          "prompt": "Automated motorway enforcement application that detects overloaded freight axles without roadside weighbridges: weigh-in-______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "motion"
+          ],
+          "explanation": "Calibrated transverse strips support high-speed weigh-in-motion enforcement at full motorway speeds."
+        },
+        {
+          "number": 36,
+          "type": "FILL_BLANK",
+          "prompt": "Minimum service life highway agencies require from embedded sensors to coincide with major resurfacing cycles: ______ years (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "15",
+            "fifteen"
+          ],
+          "explanation": "Highway authorities demand an operational lifespan of at least 15 years to align with scheduled deep resurfacing."
+        },
+        {
+          "number": 37,
+          "type": "FILL_BLANK",
+          "prompt": "Primary subterranean hazard that corrodes unsealed copper electrodes beneath winter motorways: ______ ingress (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "moisture"
+          ],
+          "explanation": "Prof. Lindholm identifies moisture ingress—carrying winter de-icing brine through micro-fissures—as the main cause of electrode corrosion."
+        },
+        {
+          "number": 38,
+          "type": "FILL_BLANK",
+          "prompt": "Environmental concern driving European research into lead-free barium titanate road ceramics: heavy-metal ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "toxicity"
+          ],
+          "explanation": "Because PZT is over 60% lead by weight, concerns over heavy-metal toxicity during pavement milling drive lead-free research."
+        },
+        {
+          "number": 39,
+          "type": "FILL_BLANK",
+          "prompt": "Practical low-power role where highway piezoelectric devices outperform grid-scale power generation: self-powered wireless ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "transducers"
+          ],
+          "explanation": "Rather than bulk power stations, piezoelectric pavements excel as self-powered wireless transducers scavenging milliwatts to send diagnostic packets."
+        },
+        {
+          "number": 40,
+          "type": "MCQ",
+          "prompt": "What system-wide bottleneck does Prof. Lindholm say must be resolved before national deployment of piezoelectric highways?",
+          "options": [
+            "A. Heavy paving rollers cannot compact hot asphalt evenly above ceramic housings",
+            "B. Electromagnetic interference from electric freight trucks scrambles ceramic voltages",
+            "C. High-frequency raw waveform streams will overwhelm engineers without roadside edge-filtering"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. High-frequency raw waveform streams will overwhelm engineers without roadside edge-filtering"
+          ],
+          "explanation": "Prof. Lindholm rules out paving rollers and truck interference, warning that raw waveform deluge requires automated roadside edge-filtering algorithms."
+        }
+      ]
+    }
+  ]
+}

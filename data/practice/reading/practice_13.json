@@ -1,0 +1,501 @@
+{
+  "mock_number": 13,
+  "exam_standard": "2026 CD-IELTS",
+  "pool_type": "practice_bank",
+  "difficulty_tier": "hard_band9",
+  "slug": "academic-hard-practice-13",
+  "title": "Hard Practice 13 — Victorian Pneumatic Mail, Bioluminescent Fungi & Regulatory Capture",
+  "exam_track": "Academic",
+  "duration_minutes": 60,
+  "passages_json": [
+    {
+      "id": "p1",
+      "title": "Passage 1: Subterranean Cast-Iron Vacuum Dispatch Tubes in Nineteenth-Century Paris (Q1–13)",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "During the mid-nineteenth century, Paris confronted an exasperating urban communications paradox. Although overland electric telegraph lines could flash commercial quotations between London, Berlin, and the French capital in seconds, messages arriving at central Parisian bureaus still crawled across town in horse-drawn omnibuses mired in boulevard traffic. Inspired by Josiah Latimer Clark's 1853 London stock-exchange pneumatic link, French telegraph engineer François-Clément Felbinger and postal administrator Georges Bontemps initiated a far more ambitious subterranean experiment beneath Paris in 1866. Rather than transmitting short Morse pulses over copper wires—which grew severely congested whenever clerks queued hundreds of urgent commercial telegrams—the poste pneumatique propelled rolled paper dispatches sealed inside cylindrical canisters through buried cast-iron pipes. Within two decades, that pilot line connecting the Bourse and the Grand Hôtel multiplied into a dense polygonal grid uniting ministries, stockbrokers, newspapers, and district post offices across every Parisian arrondissement, transforming the physical circulation of civic information."
+        },
+        {
+          "label": "B",
+          "text": "Constructing a dependable citywide pneumatic grid demanded far subtler mechanical ingenuity than merely laying pipes under cobblestones. Each standard wrought-iron or cast-iron conduit measured precisely 65 millimetres in internal diameter and followed sweeping underground bends bolted along the vaulted ceilings of Paris's newly enlarged Haussmannian brick sewers, sparing municipal authorities costly open-trench street excavations. Early dispatch stations did not rely on coal-burning engines; instead, engineers installed hydraulic air compressors powered by municipal water mains, flooding sealed subterranean tanks to compress air upstream while draining twin chambers to induce a partial vacuum downstream. Linked trains of up to ten brass or steel canisters—headed by a flared leather gasket piston called a curseur that formed a tight seal against the oiled pipe bore—accelerated to nearly fifty kilometres per hour under differential pressures near half an atmosphere, traversing central Paris in under fifteen minutes."
+        },
+        {
+          "label": "C",
+          "text": "Sustaining uninterrupted velocity across damp subterranean arteries required rigorous preventative routines and specialised rescue crews. Moisture condensing from humid tunnel air routinely collected inside low pipe sags, while worn leather gaskets or overstuffed cylinders occasionally wedged fast beneath busy intersections. Whenever an inbound train missed its scheduled transit window, station operators manipulated brass valves to exert maximum pneumatic back-pressure or fired a weighted clearing ram down the conduit. If an obstruction refused to budge, diagnostic technicians discharged a blank pistol cartridge into the open breech and timed the returning acoustic echo with a precision chronometer. Exploiting the predictable velocity of sound travelling through confined air, crews triangulated the jammed canister within a few metres of its true position, allowing sewer gangs to descend directly to the affected vault and unbolt the exact flanged joint."
+        },
+        {
+          "label": "D",
+          "text": "Crucially, the subterranean grid outgrew its original financial clientele and evolved into a democratised civic correspondence medium following the launch of the carte pneumatique—affectionately nicknamed the petit bleu after its pale-blue heavy stationery—in 1879. For a modest fee, ordinary Parisians could jot down a dinner invitation, theatrical cancellation, or urgent household plea onto a pre-stamped folding card, deposit it in a dedicated post-office slot, and anticipate hand delivery by uniformed messengers within ninety minutes. Historians of urban modernity, notably French media scholar Christophe Studeny, contend that the petit bleu radically compressed metropolitan social temporality decades before household telephones became commonplace, recalibrating public expectations of punctuality and spontaneous urban sociability. Novelist Marcel Proust famously depended on relentless pneumatic correspondence to orchestrate late-night salon visits and dispatch last-minute manuscript revisions, treating the hissing underground network as a physical extension of Parisian conversational intimacy rather than a merely utilitarian postal conduit."
+        },
+        {
+          "label": "E",
+          "text": "Yet technological historians caution against celebrating the pneumatic network as an effortless Victorian triumph. Upgrading pumping stations from water-driven displacement reservoirs to coal-fired steam compressors—and subsequently to electric rotary blowers—demanded substantial capital investment alongside round-the-clock maintenance teams labouring inside damp, foul-smelling sewer galleries. Moreover, by the early twentieth century, sceptics inside the French Post, Telegraph, and Telephone administration warned that pouring municipal funds into fragile cast-iron piping diverted scarce resources away from upgrading Paris's notoriously sluggish telephone switchboards. Defenders countered that physical pneumatic dispatches guaranteed legally verifiable handwritten signatures, unmistakable textual clarity, and complete protection against inquisitive switchboard operators eavesdropping on sensitive conversations—distinctive safeguards that kept lawyers, newspaper editors, and military staff fiercely loyal to the tubes long after private telephony entered bourgeois homes."
+        },
+        {
+          "label": "F",
+          "text": "Although Paris's public pneumatic service endured remarkably longer than comparable metropolitan systems in London, Vienna, or Berlin—stretching across more than four hundred kilometres of underground piping at its mid-twentieth-century peak—the steady proliferation of telex terminals, facsimile machines, and electronic clearing systems gradually eroded its commercial justification. By the late 1970s, dwindling message traffic left the vast pressurised infrastructure incurring steep operational deficits, compelling postal authorities to close public petit bleu service permanently in 1984. Today, silent cast-iron conduits still hug the brick arches of Parisian sewer tunnels, studied occasionally by industrial archaeologists tracing nineteenth-century spatial engineering. Even so, modern hospital pharmacies and automated industrial laboratories continue relying on closed-loop pneumatic capsule conveyors to whisk blood specimens and sterile medications across sprawling campuses—quietly preserving the exact differential-pressure principles refined beneath nineteenth-century Paris."
+        }
+      ],
+      "questions": [
+        {
+          "number": 1,
+          "type": "TFNG",
+          "prompt": "Engineers mounted Parisian pneumatic conduits inside brick drainage tunnels so they would not have to dig up busy road surfaces.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["TRUE"],
+          "explanation": "Paragraph B states the pipes were bolted along the vaulted ceilings of Haussmannian brick sewers, sparing authorities costly open-trench street excavations."
+        },
+        {
+          "number": 2,
+          "type": "TFNG",
+          "prompt": "From the moment operations commenced in 1866, Paris's underground dispatch stations generated air pressure exclusively using coal-fired steam turbines.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["FALSE"],
+          "explanation": "Paragraph B notes early stations did not rely on coal-burning engines and instead used hydraulic air compressors powered by municipal water mains; Paragraph E confirms coal-fired steam compressors were a later upgrade."
+        },
+        {
+          "number": 3,
+          "type": "TFNG",
+          "prompt": "The blank cartridges used to diagnose pipe blockages were custom-supplied by the French army's central munitions depot.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["NOT GIVEN"],
+          "explanation": "Paragraph C explains technicians discharged a blank pistol cartridge to measure echo travel time, without mentioning who manufactured or supplied the cartridges."
+        },
+        {
+          "number": 4,
+          "type": "TFNG",
+          "prompt": "Certain officials within the French communications agency worried that funding underground tubes hindered improvements to Paris's telephone exchanges.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["TRUE"],
+          "explanation": "Paragraph E reports that sceptics inside the French Post, Telegraph, and Telephone administration warned that funding cast-iron piping diverted scarce resources from upgrading sluggish telephone switchboards."
+        },
+        {
+          "number": 5,
+          "type": "TFNG",
+          "prompt": "Paris discontinued its public pneumatic mail operations several decades sooner than Vienna and Berlin shut down their networks.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["FALSE"],
+          "explanation": "Paragraph F explicitly states that Paris's public pneumatic service endured remarkably longer than comparable systems in London, Vienna, or Berlin."
+        },
+        {
+          "number": 6,
+          "type": "FILL_BLANK",
+          "prompt": "Standard internal bore width adopted across Paris's subterranean iron dispatch pipes: ______ millimetres (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": ["65"],
+          "explanation": "Paragraph B specifies that each standard wrought-iron or cast-iron conduit measured precisely 65 millimetres in internal diameter."
+        },
+        {
+          "number": 7,
+          "type": "FILL_BLANK",
+          "prompt": "Leading leather-skirted piston positioned at the front of linked canister trains to seal against oiled pipe walls: a ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["curseur"],
+          "explanation": "Paragraph B identifies the flared leather gasket piston heading linked canister trains as a curseur."
+        },
+        {
+          "number": 8,
+          "type": "FILL_BLANK",
+          "prompt": "Timing instrument used alongside a blank cartridge echo to calculate the exact position of a jammed cylinder: a precision ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["chronometer"],
+          "explanation": "Paragraph C notes diagnostic technicians timed the returning acoustic echo with a precision chronometer."
+        },
+        {
+          "number": 9,
+          "type": "FILL_BLANK",
+          "prompt": "Popular French nickname for the affordable pale-blue folding dispatch card introduced to ordinary citizens in 1879: the ______ (NO MORE THAN TWO WORDS)",
+          "options": [],
+          "accepted_answers": ["petit bleu"],
+          "explanation": "Paragraph D states the carte pneumatique was affectionately nicknamed the petit bleu after its pale-blue heavy stationery."
+        },
+        {
+          "number": 10,
+          "type": "FILL_BLANK",
+          "prompt": "Contemporary medical dispensary units that still use closed-loop pneumatic capsules alongside industrial laboratories: ______ (NO MORE THAN TWO WORDS)",
+          "options": [],
+          "accepted_answers": ["hospital pharmacies"],
+          "explanation": "Paragraph F observes that modern hospital pharmacies and automated industrial laboratories still rely on closed-loop pneumatic capsule conveyors."
+        },
+        {
+          "number": 11,
+          "type": "MCQ",
+          "prompt": "Why did French postal engineers introduce subterranean pneumatic tubes despite already possessing electric telegraph lines?",
+          "options": [
+            "A. Copper telegraph cables corroded rapidly inside Paris's humid brick sewers",
+            "B. Omnibus operators refused to transport municipal stock quotations across central intersections",
+            "C. Electric telegraph circuits became severely backlogged when clerks queued heavy volumes of urgent messages",
+            "D. International treaties restricted Morse telegraphy strictly to diplomatic correspondence"
+          ],
+          "accepted_answers": ["C", "C. Electric telegraph circuits became severely backlogged when clerks queued heavy volumes of urgent messages"],
+          "explanation": "Paragraph A explains that copper telegraph wires grew severely congested whenever clerks queued hundreds of urgent commercial telegrams, while horse-drawn omnibuses crawled through traffic."
+        },
+        {
+          "number": 12,
+          "type": "MCQ",
+          "prompt": "How did maintenance teams pinpoint persistent canister blockages hidden beneath Parisian streets in Paragraph C?",
+          "options": [
+            "A. By unbolting every flanged sewer pipe sequentially outward from the sending bureau",
+            "B. By injecting pressurised municipal water into the line until surface gauges dropped",
+            "C. By threading calibrated brass measuring rods from the nearest inspection hatch",
+            "D. By measuring the acoustic echo return interval of a blank cartridge fired inside the pipe"
+          ],
+          "accepted_answers": ["D", "D. By measuring the acoustic echo return interval of a blank cartridge fired inside the pipe"],
+          "explanation": "Paragraph C details how technicians fired a blank pistol cartridge into the breech and timed the echo with a chronometer using the known speed of sound in confined air."
+        },
+        {
+          "number": 13,
+          "type": "MCQ",
+          "prompt": "Why did legal professionals and newspaper editors remain loyal to pneumatic dispatches even after private voice telephones appeared?",
+          "options": [
+            "A. Written cards preserved verifiable signatures, textual legibility, and privacy from eavesdropping switchboard staff",
+            "B. Early Parisian telephone exchanges were legally barred from operating after sunset",
+            "C. Pneumatic postage tariffs were permanently subsidised for licensed journalists and magistrates",
+            "D. Subterranean tubes connected Parisian newsrooms directly to provincial railway hubs"
+          ],
+          "accepted_answers": ["A", "A. Written cards preserved verifiable signatures, textual legibility, and privacy from eavesdropping switchboard staff"],
+          "explanation": "Paragraph E notes defenders stressed legally verifiable handwritten signatures, textual clarity, and protection against inquisitive switchboard operators eavesdropping on conversations."
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "title": "Passage 2: Oxyluciferin Emission and Nocturnal Insect Dispersal in Forest Mushrooms (Q14–26)",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Deep inside humid subtropical and temperate woodlands after nightfall, decaying fallen trunks and sodden leaf litter occasionally radiate an eerie, steady yellow-green luminescence known colloquially as foxfire. Across the fungal kingdom, slightly over one hundred documented mushroom species—clustered primarily across four evolutionary lineages including Omphalotus, Armillaria, and the tropical genus Neonothopanus—emit cold visible light peaking between 520 and 530 nanometres. Unlike the brief, neuron-triggered flashes of fireflies or disturbed marine dinoflagellates, luminous fungi sustain an unbroken, low-intensity glow lasting days without specialised optical organs or reflective tissues. For well over a century, mycologists debated why blind organisms devoid of nervous systems would invest scarce metabolic energy generating light in pitch-dark undergrowth, questioning whether fungal bioluminescence served a targeted ecological purpose, conferred hidden defensive advantages, or lingered merely as an incidental chemical byproduct left over from ancient wood-rotting physiology."
+        },
+        {
+          "label": "B",
+          "text": "Deciphering the enzymatic machinery driving fungal light remained frustratingly incomplete until a collaborative Russian, Japanese, and Brazilian consortium led by Ilia Yampolsky, Cassius Stevani, and Anderson Oliveira resolved the entire biosynthetic cycle between 2015 and 2018. Whereas fireflies and luminous bacteria employ structurally unrelated luciferin pigments, every glowing mushroom lineage examined relies upon one conserved precursor compound called hispidin—a widespread phenolic metabolite also produced by numerous non-luminous plants and fungi. An enzyme designated hispidin-3-hydroxylase transforms hispidin into fungal luciferin, which a membrane-bound luciferase enzyme subsequently oxidises using molecular oxygen. That catalytic oxidation yields an unstable, electronically excited oxyluciferin intermediate that decays into caffeic acid—shedding surplus energy as a green photon rather than thermal heat—before a recycling enzyme efficiently converts caffeic acid back into fresh hispidin. Phylogenetic reconstructions further revealed that this four-enzyme cluster emerged once in an ancestral agaric fungus over one hundred million years ago before being repeatedly lost across most descendant lineages."
+        },
+        {
+          "label": "C",
+          "text": "Prior to elucidating that closed biochemical cycle, sceptical mycologists frequently championed a non-adaptive metabolic-exhaust hypothesis, proposing that light emission represented an archaic detoxification side reaction evolved to neutralise destructive reactive oxygen species released during enzymatic wood decay. Under this view, luminous fruiting caps and subterranean fungal threads alike leaked photons passively while dismantling tough plant lignin, deriving no selective gain from optical visibility whatsoever. Advocates emphasised a telling anatomical puzzle: in several Armillaria honey-fungus species, underground root-like rhizomorphs glow vividly inside pitch-black soil where no sighted animal could plausibly perceive them, whereas the above-ground spore-producing mushroom caps remain completely dark. If luminescence invariably functioned to signal nocturnal forest fauna, sceptics reasoned, why would multiple fungal lineages confine light emission exclusively to buried vegetative tissues sealed away from visual observers and nocturnal pollinators alike?"
+        },
+        {
+          "label": "D",
+          "text": "A landmark 2015 field investigation in Brazil's Atlantic Forest by Cassius Stevani, Jay Dunlap, and colleagues sharply undermined any purely accidental explanation for the tropical mushroom Neonothopanus gardneri. Rather than radiating light uniformly day and night, N. gardneri caps followed a strict circadian cycle governed by an internal temperature-compensated clock—suppressing luminescence during bright daylight and intensifying emission exclusively after sunset, a disciplined scheduling pattern consistent with natural selection conserving metabolic resources. To test ecological function directly, researchers moulded translucent acrylic mushroom decoys fitted with green LEDs matched precisely to fungal wavelengths and deployed them alongside unlit sham controls across the forest floor. Adhesive traps coating glowing decoys captured markedly greater numbers of nocturnal rove beetles, fungus gnats, flies, wasps, and ants than dark controls, confirming that green light recruits mobile arthropods able to carry microscopic spores beyond stagnant ground-level air."
+        },
+        {
+          "label": "E",
+          "text": "Comparative ecological research nevertheless indicates that fungal bioluminescence rarely fits a single monolithic script across all four evolutionary lineages. Inside windless tropical understories where calm boundary air traps heavy basidiospores metres from their decaying host log, attracting night-active beetles and dipterans through circadian-timed glowing caps plausibly confers a decisive dispersal edge. Yet field trials investigating temperate Mycena species and North American jack-o'-lantern mushrooms (Omphalotus olearius) have periodically reported weak or inconsistent arthropod recruitment, prompting mycologists such as Dennis Desjardin and Brian Perry to advocate pluralistic evolutionary pathways rather than one universal adaptive formula. In certain lineages, glowing underground mycelium may deter mushroom-grazing springtails or lure predatory centipedes and beetles that consume fungivorous larvae—acting as a nocturnal defensive alarm rather than a spore courier—even if ancestral luminescence originally arose from an antioxidant reaction later co-opted for visual signalling across specialised forest microhabitats."
+        },
+        {
+          "label": "F",
+          "text": "Beyond illuminating woodland evolutionary ecology, discovering that fungal luciferin regenerates smoothly from ordinary caffeic acid—an abundant precursor of vascular plant lignin—has sparked remarkable advances in synthetic biology. Because the four-gene fungal bioluminescence cycle operates self-sufficiently without requiring expensive external chemical reagents, geneticists led by Karen Sarkisyan and Ilia Yampolsky successfully transplanted the mushroom gene cluster into tobacco and petunia plants in 2020, creating autonomous glowing houseplants bright enough to capture on ordinary consumer smartphones. Plant physiologists now deploy this non-invasive luminescence as a live optical biosensor to monitor stress hormones, viral infections, and circadian metabolism inside intact leaves in real time. Although bioengineers caution that engineered glowing street trees remain orders of magnitude too faint to replace municipal LEDs, unravelling a forest mushroom's oxyluciferin cycle has unexpectedly equipped botanists with a living window into cellular dynamics."
+        }
+      ],
+      "questions": [
+        {
+          "number": 14,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the best heading for Paragraph B (Bioluminescent Fungi):",
+          "options": [
+            "i. The non-adaptive view linking luminescence to wood-decay detoxification",
+            "ii. Repurposing the four-gene fungal pathway for glowing plants and live imaging",
+            "iii. How neuron-controlled fungal flashes disorient nocturnal forest predators",
+            "iv. Mapping the conserved hispidin-to-caffeic-acid enzymatic cycle",
+            "v. Why circadian-timed cap light failed to lure tropical beetles",
+            "vi. Divergent ecological hypotheses spanning spore dispersal and pest defence"
+          ],
+          "accepted_answers": ["iv", "iv. Mapping the conserved hispidin-to-caffeic-acid enzymatic cycle"],
+          "explanation": "Paragraph B details Yampolsky, Stevani, and Oliveira's elucidation of the conserved hispidin, luciferase, oxyluciferin, and caffeic acid recycling pathway."
+        },
+        {
+          "number": 15,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the best heading for Paragraph C (Bioluminescent Fungi):",
+          "options": [
+            "i. The non-adaptive view linking luminescence to wood-decay detoxification",
+            "ii. Repurposing the four-gene fungal pathway for glowing plants and live imaging",
+            "iii. How neuron-controlled fungal flashes disorient nocturnal forest predators",
+            "iv. Mapping the conserved hispidin-to-caffeic-acid enzymatic cycle",
+            "v. Why circadian-timed cap light failed to lure tropical beetles",
+            "vi. Divergent ecological hypotheses spanning spore dispersal and pest defence"
+          ],
+          "accepted_answers": ["i", "i. The non-adaptive view linking luminescence to wood-decay detoxification"],
+          "explanation": "Paragraph C outlines the sceptical metabolic-exhaust hypothesis attributing light emission to reactive oxygen detoxification during wood decay, citing buried Armillaria rhizomorphs."
+        },
+        {
+          "number": 16,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the best heading for Paragraph E (Bioluminescent Fungi):",
+          "options": [
+            "i. The non-adaptive view linking luminescence to wood-decay detoxification",
+            "ii. Repurposing the four-gene fungal pathway for glowing plants and live imaging",
+            "iii. How neuron-controlled fungal flashes disorient nocturnal forest predators",
+            "iv. Mapping the conserved hispidin-to-caffeic-acid enzymatic cycle",
+            "v. Why circadian-timed cap light failed to lure tropical beetles",
+            "vi. Divergent ecological hypotheses spanning spore dispersal and pest defence"
+          ],
+          "accepted_answers": ["vi", "vi. Divergent ecological hypotheses spanning spore dispersal and pest defence"],
+          "explanation": "Paragraph E contrasts tropical spore-dispersal benefits with equivocal temperate results and pluralistic roles including deterring springtails or attracting predatory centipedes."
+        },
+        {
+          "number": 17,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the best heading for Paragraph F (Bioluminescent Fungi):",
+          "options": [
+            "i. The non-adaptive view linking luminescence to wood-decay detoxification",
+            "ii. Repurposing the four-gene fungal pathway for glowing plants and live imaging",
+            "iii. How neuron-controlled fungal flashes disorient nocturnal forest predators",
+            "iv. Mapping the conserved hispidin-to-caffeic-acid enzymatic cycle",
+            "v. Why circadian-timed cap light failed to lure tropical beetles",
+            "vi. Divergent ecological hypotheses spanning spore dispersal and pest defence"
+          ],
+          "accepted_answers": ["ii", "ii. Repurposing the four-gene fungal pathway for glowing plants and live imaging"],
+          "explanation": "Paragraph F describes transplanting the four-gene fungal cluster into tobacco and petunia plants and using luminescence as a live optical biosensor."
+        },
+        {
+          "number": 18,
+          "type": "TFNG",
+          "prompt": "Luminous woodland mushrooms synthesise the exact same chemical luciferin molecule previously discovered in fireflies.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["FALSE"],
+          "explanation": "Paragraph B states that whereas fireflies and luminous bacteria employ structurally unrelated luciferin pigments, glowing mushrooms rely on hispidin."
+        },
+        {
+          "number": 19,
+          "type": "TFNG",
+          "prompt": "In Brazil's Atlantic Forest, Neonothopanus gardneri avoided wasting energy by curbing its glow during daylight and peaking after dusk.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["TRUE"],
+          "explanation": "Paragraph D reports N. gardneri caps followed a strict circadian cycle, suppressing luminescence during daylight and intensifying emission exclusively after sunset."
+        },
+        {
+          "number": 20,
+          "type": "TFNG",
+          "prompt": "European horticultural companies have already received municipal contracts to plant luminescent petunias along public park walkways.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["NOT GIVEN"],
+          "explanation": "Paragraph F notes Sarkisyan and Yampolsky engineered glowing tobacco and petunia plants in 2020 and cautions glowing trees cannot replace LEDs, with no mention of municipal contracts in Europe."
+        },
+        {
+          "number": 21,
+          "type": "FILL_BLANK",
+          "prompt": "Upper wavelength limit of the cold yellow-green emission peak radiated by bioluminescent mushrooms: ______ nanometres (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": ["530"],
+          "explanation": "Paragraph A states luminous fungi emit cold visible light peaking between 520 and 530 nanometres."
+        },
+        {
+          "number": 22,
+          "type": "FILL_BLANK",
+          "prompt": "Conserved phenolic precursor molecule transformed into fungal luciferin across every glowing mushroom lineage examined: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["hispidin"],
+          "explanation": "Paragraph B identifies hispidin as the conserved precursor compound converted into fungal luciferin."
+        },
+        {
+          "number": 23,
+          "type": "FILL_BLANK",
+          "prompt": "Subterranean root-like fungal tissues in certain Armillaria species that glow brightly underground while fruiting caps stay dark: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["rhizomorphs"],
+          "explanation": "Paragraph C notes that in several Armillaria species, underground root-like rhizomorphs glow vividly inside pitch-black soil."
+        },
+        {
+          "number": 24,
+          "type": "FILL_BLANK",
+          "prompt": "Translucent synthetic material moulded into LED-illuminated artificial mushrooms during the 2015 Brazilian forest traps study: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["acrylic"],
+          "explanation": "Paragraph D states researchers moulded translucent acrylic mushroom decoys fitted with green LEDs."
+        },
+        {
+          "number": 25,
+          "type": "MCQ",
+          "prompt": "Why did sceptical mycologists cite Armillaria honey fungi as evidence against a universal insect-attraction explanation?",
+          "options": [
+            "A. Their above-ground caps emit infrared wavelengths invisible to forest beetles",
+            "B. They produce bright light inside buried soil structures inaccessible to sighted nocturnal insects",
+            "C. They halt all oxyluciferin production whenever atmospheric humidity rises after rain",
+            "D. Their caffeic acid recycling enzymes operate only inside sun-exposed canopy leaves"
+          ],
+          "accepted_answers": ["B", "B. They produce bright light inside buried soil structures inaccessible to sighted nocturnal insects"],
+          "explanation": "Paragraph C points out that in several Armillaria species, underground rhizomorphs glow vividly inside dark soil where no sighted animal could see them while above-ground caps stay dark."
+        },
+        {
+          "number": 26,
+          "type": "MCQ",
+          "prompt": "What biochemical feature enabled Sarkisyan and Yampolsky to create self-glowing houseplants in 2020 without supplying external chemicals?",
+          "options": [
+            "A. Tobacco roots extract ready-made hispidin directly from symbiotic soil fungi",
+            "B. Fungal luciferase emits green photons independently of atmospheric molecular oxygen",
+            "C. The transplanted four-gene cycle builds fungal luciferin from caffeic acid already abundant in vascular plants",
+            "D. Engineered petals store daytime solar heat and re-emit it through thermal decay after sunset"
+          ],
+          "accepted_answers": ["C", "C. The transplanted four-gene cycle builds fungal luciferin from caffeic acid already abundant in vascular plants"],
+          "explanation": "Paragraph F explains fungal luciferin regenerates from ordinary caffeic acid, an abundant precursor of plant lignin, allowing the four-gene cluster to operate autonomously inside plants."
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "title": "Passage 3: Revolving-Door Expertise and Subtle Cognitive Capture in Financial Oversight (Q27–40)",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Foundational economic theories of regulatory capture, articulated by Nobel laureate George Stigler in 1971, portrayed public watchdogs as bluntly compromised agencies hijacked by concentrated corporate lobbies via overt political coercion, campaign donations, or crude bribery. Under that classic materialist paradigm, regulated firms effectively purchased favourable statutes or lenient enforcement much like any commercial asset. Yet post-2008 inquiries into banking supervision across Washington, London, and Frankfurt exposed a far quieter pathology that defied straightforward corruption narratives. Rarely did senior examiners falsify capital audits in return for illicit payoffs; rather, public supervisors repeatedly sanctioned intricate securitised derivatives and wafer-thin reserve cushions because they genuinely shared Wall Street's reigning risk assumptions. Legal scholar James Kwak and political scientist Daniel Carpenter have termed this softer mechanism 'cultural' or 'cognitive' capture—a gradual convergence of mental frameworks in which public overseers come to interpret the public good through the identical analytical models, technical jargon, and prestige norms of the financial firms they are tasked with policing."
+        },
+        {
+          "label": "B",
+          "text": "Beneath cognitive capture lies a stubborn structural tension surrounding specialised expertise. Effective banking supervision requires fluency in stochastic stress-testing, derivatives clearing architecture, and cross-border liquidity rules that few lifelong civil servants master without prior experience inside major investment banks or corporate law partnerships. Supervisory agencies therefore recruit seasoned risk officers from private finance—while skilled government examiners routinely exit for lucrative compliance directorships at regulated institutions, a bidirectional talent pipeline widely labelled the revolving door. Econometric analyses by Sophie Shive and Margaret Forster, alongside parallel work by David Lucca, Amit Seru, and Francesco Trebbi, uncover an empirical reality that resists simplistic caricature: rather than uniformly breeding corrupt favouritism, private-sector recruitment frequently enhances technical examination capacity during complex market shifts, equipping agencies to audit opaque trading books that generalist inspectors might scarcely comprehend."
+        },
+        {
+          "label": "C",
+          "text": "Crucially, however, Lucca and colleagues identified a telling asymmetry tied to career direction and timing. Regulators entering public agencies from Wall Street did not consistently grant softer treatment to former employers; indeed, certain ex-bankers displayed sharper scepticism because they recognised balance-sheet window dressing almost instantaneously. By contrast, mid-career examiners anticipating future exits into private finance tended to exercise subtler discretion—favouring quiet procedural caution over forceful public sanctions that might alienate prospective employers or brand them as hostile ideologues. Even absent explicit quid-pro-quo bargaining, social-psychology research on professional identity indicates that regular immersion in industry roundtables, joint technical panels, and shared academic conferences gradually blunts adversarial vigilance. Whenever agencies lean heavily on regulated banks for real-time trading data and risk-model calibration, courteous consensus quietly displaces sceptical outside scrutiny, narrowing the range of policy options perceived as technically respectable inside supervisory committees."
+        },
+        {
+          "label": "D",
+          "text": "Demonstrating cognitive capture empirically confronts formidable methodological barriers, because identical supervisory decisions can originate in sincere intellectual error rather than industry-induced bias. Critics of sweeping capture narratives, notably regulatory theorist Lawrence Baxter, warn that commentators too readily mistake widespread epistemic uncertainty for ideological subservience—particularly during euphoric credit booms when independent university economists themselves champion market self-correction. If central bankers underestimated systemic housing-market correlations in 2006 chiefly because prestigious academic finance journals endorsed the exact same flawed equilibrium models, attributing supervisory failure purely to revolving-door proximity risks misdiagnosing the deeper intellectual blind spot. Separating genuine industry-driven distortion from broader professional groupthink demands meticulous archival comparison of internal dissent memoranda, supervisory rating downgrades, and board voting records across multiple economic cycles—evidence that central banks seldom release promptly to outside researchers."
+        },
+        {
+          "label": "E",
+          "text": "Policy remedies designed to neutralise revolving-door incentives consequently entail acute trade-offs between institutional autonomy and technical competence. Enacting sweeping five-year cooling-off prohibitions that bar departing examiners from financial-sector roles might sharply curb anticipatory leniency, yet supervisory agencies caution that rigid bans would cripple recruitment of capable quantitative specialists unwilling to forfeit mid-career mobility for modest civil-service pay. Meanwhile, raising regulatory salaries to private-sector parity remains politically unpalatable during episodes of public fiscal restraint, leaving agencies caught between understaffed expertise and porous professional boundaries. Several reformist jurisdictions have therefore piloted structural counterweights: rotating lead bank-examination teams every 3 years to disrupt cosy interpersonal familiarity, mandating formal logs of anonymised internal dissenting risk opinions, and funding independent public-interest consumer advocates to challenge industry technical filings during rule-making consultations."
+        },
+        {
+          "label": "F",
+          "text": "Ultimately, insulating financial supervision from gradual cognitive drift cannot depend solely on policing individual employment transitions or tightening ethics paperwork. Because intricate capital markets will perpetually require technically fluent watchdogs, completely severing personnel links between public agencies and private finance is neither realistic nor unambiguously beneficial. What differentiates resilient supervisory bodies from captured ones is institutionalised epistemic diversity—deliberately hiring macroeconomists, systems engineers, economic historians, and tail-risk sceptics alongside former bankers, while actively shielding internal challengers who interrogate consensus risk models during exuberant credit booms. Equally vital is cultivating independent supervisory data pipelines so examiners can stress-test complex balance sheets without relying on bank-supplied valuation algorithms. Without protected organisational mechanisms that reward contrarian analysis before systemic losses erupt, even scrupulously honest examiners bound by spotless ethics pledges will remain susceptible to the quiet intellectual gravity of the sector they police."
+        }
+      ],
+      "questions": [
+        {
+          "number": 27,
+          "type": "YNNG",
+          "prompt": "Investigations after 2008 indicated that banking supervisors frequently misread systemic dangers because they sincerely shared Wall Street assumptions rather than taking payoffs.",
+          "options": ["YES", "NO", "NOT GIVEN"],
+          "accepted_answers": ["YES"],
+          "explanation": "Paragraph A states examiners rarely falsified audits for illicit payoffs; instead they approved risky derivatives and thin cushions because they genuinely shared Wall Street's reigning risk assumptions."
+        },
+        {
+          "number": 28,
+          "type": "YNNG",
+          "prompt": "Lucca, Seru, and Trebbi found that former private bankers hired by regulatory bodies invariably treated their previous employers with excessive leniency.",
+          "options": ["YES", "NO", "NOT GIVEN"],
+          "accepted_answers": ["NO"],
+          "explanation": "Paragraph C reports that regulators entering from Wall Street did not consistently grant softer treatment to former employers, and some ex-bankers displayed sharper scepticism."
+        },
+        {
+          "number": 29,
+          "type": "YNNG",
+          "prompt": "European supervisory authorities currently offer quantitative examiners substantially higher base compensation than comparable United States banking regulators.",
+          "options": ["YES", "NO", "NOT GIVEN"],
+          "accepted_answers": ["NOT GIVEN"],
+          "explanation": "Paragraph E mentions modest civil-service pay and political resistance to raising salaries, without comparing European and United States regulatory compensation."
+        },
+        {
+          "number": 30,
+          "type": "YNNG",
+          "prompt": "Lawrence Baxter warns that observers sometimes mislabel supervisory errors rooted in wider intellectual consensus as evidence of industry capture.",
+          "options": ["YES", "NO", "NOT GIVEN"],
+          "accepted_answers": ["YES"],
+          "explanation": "Paragraph D notes Lawrence Baxter warns commentators too readily mistake widespread epistemic uncertainty and academic consensus for ideological subservience."
+        },
+        {
+          "number": 31,
+          "type": "YNNG",
+          "prompt": "The writer concludes that permanently banning all career movement between private financial firms and regulatory bodies offers the most effective shield against cognitive drift.",
+          "options": ["YES", "NO", "NOT GIVEN"],
+          "accepted_answers": ["NO"],
+          "explanation": "Paragraph F explicitly argues that completely severing personnel links between public agencies and private finance is neither realistic nor unambiguously beneficial."
+        },
+        {
+          "number": 32,
+          "type": "FILL_BLANK",
+          "prompt": "Year in which economist George Stigler published his classic model of overt corporate regulatory capture: ______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": ["1971"],
+          "explanation": "Paragraph A notes that foundational economic theories of regulatory capture were articulated by George Stigler in 1971."
+        },
+        {
+          "number": 33,
+          "type": "FILL_BLANK",
+          "prompt": "Common label for the bidirectional movement of skilled specialists between financial regulators and private banks: the ______ (NO MORE THAN TWO WORDS)",
+          "options": [],
+          "accepted_answers": ["revolving door"],
+          "explanation": "Paragraph B defines this bidirectional talent pipeline as the revolving door."
+        },
+        {
+          "number": 34,
+          "type": "FILL_BLANK",
+          "prompt": "Cosmetic accounting tactic that some former private-sector bankers recognise quickly upon joining supervisory agencies: balance-sheet ______ (NO MORE THAN TWO WORDS)",
+          "options": [],
+          "accepted_answers": ["window dressing"],
+          "explanation": "Paragraph C notes certain ex-bankers displayed sharper scepticism because they recognised balance-sheet window dressing almost instantaneously."
+        },
+        {
+          "number": 35,
+          "type": "FILL_BLANK",
+          "prompt": "Scheduled interval piloted by reformist jurisdictions for rotating lead bank-examination teams to limit cosy familiarity: every ______ years (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": ["3"],
+          "explanation": "Paragraph E cites piloting the rotation of lead bank-examination teams every 3 years to disrupt interpersonal familiarity."
+        },
+        {
+          "number": 36,
+          "type": "FILL_BLANK",
+          "prompt": "Organisational safeguard highlighted by the writer in Paragraph F to prevent consensus risk models from going unchallenged: institutionalised ______ (NO MORE THAN TWO WORDS)",
+          "options": [],
+          "accepted_answers": ["epistemic diversity"],
+          "explanation": "Paragraph F asserts that what differentiates resilient supervisory bodies from captured ones is institutionalised epistemic diversity."
+        },
+        {
+          "number": 37,
+          "type": "MCQ",
+          "prompt": "How does Kwak and Carpenter's concept of 'cognitive capture' in Paragraph A differ from Stigler's 1971 framework?",
+          "options": [
+            "A. It stems from shared professional worldviews and risk models rather than explicit bribery or lobbying coercion",
+            "B. It operates exclusively inside European central banks rather than American banking watchdogs",
+            "C. It requires senior examiners to falsify statutory reserve audits deliberately",
+            "D. It prevents private financial institutions from participating in public consultations"
+          ],
+          "accepted_answers": ["A", "A. It stems from shared professional worldviews and risk models rather than explicit bribery or lobbying coercion"],
+          "explanation": "Paragraph A contrasts Stigler's overt coercion and bribery with cognitive capture, a quiet convergence of mental frameworks, models, and prestige norms."
+        },
+        {
+          "number": 38,
+          "type": "MCQ",
+          "prompt": "Why does Paragraph D argue that proving cognitive capture empirically is methodologically challenging?",
+          "options": [
+            "A. Former investment bankers destroy internal correspondence before joining public agencies",
+            "B. Central banks legally prohibit social scientists from reviewing historic board votes",
+            "C. Flawed supervisory judgements can stem from broader academic consensus rather than proximity to industry",
+            "D. Prestigious university journals rejected equilibrium housing models prior to 2006"
+          ],
+          "accepted_answers": ["C", "C. Flawed supervisory judgements can stem from broader academic consensus rather than proximity to industry"],
+          "explanation": "Paragraph D explains identical supervisory choices may stem from sincere intellectual error shared by independent university economists and finance journals rather than revolving-door bias."
+        },
+        {
+          "number": 39,
+          "type": "MCQ",
+          "prompt": "According to Paragraph E, what unintended risk accompanies strict five-year post-employment cooling-off bans for examiners?",
+          "options": [
+            "A. They violate cross-border clearing treaties governing international investment banks",
+            "B. They compel private lenders to abolish their internal compliance departments",
+            "C. They prevent jurisdictions from funding independent public-interest consumer advocates",
+            "D. They discourage skilled quantitative analysts from accepting lower-paid regulatory roles"
+          ],
+          "accepted_answers": ["D", "D. They discourage skilled quantitative analysts from accepting lower-paid regulatory roles"],
+          "explanation": "Paragraph E states agencies warn rigid five-year bans would cripple recruitment of capable quantitative specialists unwilling to forfeit mid-career mobility for modest civil-service pay."
+        },
+        {
+          "number": 40,
+          "type": "MCQ",
+          "prompt": "What central strategy does the writer advocate in Paragraph F to guard financial oversight against subtle intellectual drift?",
+          "options": [
+            "A. Replacing all ex-bankers on examination teams with career ethics attorneys",
+            "B. Recruiting varied disciplinary specialists while protecting internal voices that challenge consensus models",
+            "C. Mandating annual ethics pledges and public asset disclosures for every junior examiner",
+            "D. Freezing derivatives innovation whenever credit markets enter an expansionary phase"
+          ],
+          "accepted_answers": ["B", "B. Recruiting varied disciplinary specialists while protecting internal voices that challenge consensus models"],
+          "explanation": "Paragraph F calls for institutionalised epistemic diversity—recruiting economists, engineers, historians, and sceptics alongside ex-bankers—and shielding internal challengers during credit booms."
+        }
+      ]
+    }
+  ]
+}

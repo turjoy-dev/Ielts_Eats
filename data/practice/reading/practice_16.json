@@ -1,0 +1,501 @@
+{
+  "mock_number": 16,
+  "exam_standard": "2026 CD-IELTS",
+  "pool_type": "practice_bank",
+  "difficulty_tier": "hard_band9",
+  "slug": "academic-hard-practice-16",
+  "title": "Hard Practice 16 — Edo-Period Fireproof Warehouses, Polar Stratospheric Clouds & Trust Repair",
+  "exam_track": "Academic",
+  "duration_minutes": 60,
+  "passages_json": [
+    {
+      "id": "p1",
+      "title": "Passage 1: Thick Earthen-Plaster Dozo Storehouses Against Urban Conflagrations (Q1–13)",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Throughout Japan's Edo period (1603–1868), densely settled wooden capitals endured relentless urban fires dubbed colloquially Edo no hana—the \"flowers of Edo\". Packed rows of timber-and-paper townhouses (machiya), open charcoal braziers, and parched winter winds descending across the Kanto plain turned minor domestic sparks into sweeping firestorms within minutes. Following the catastrophic Great Fire of Meireki in 1657, which levelled more than sixty percent of the capital and claimed roughly 100,000 lives, the Tokugawa shogunate reversed sumptuary edicts that had previously restricted heavy earthen construction to feudal castles. Urban merchants were actively urged to safeguard cloth inventories, rice reserves, and ledgers inside specialised fireproof storehouses known as dozo. Superficially resembling solid masonry vaults, a dozo in reality concealed a stout post-and-beam timber skeleton encased beneath laminated coats of wet clay, chopped straw, and slaked-lime plaster called shikkui. Along bustling commercial avenues in Nihonbashi and provincial castle towns, imposing black-plastered dozo facades doubled as tangible guarantees of solvency for wholesale creditors wary of fire-induced bankruptcy."
+        },
+        {
+          "label": "B",
+          "text": "Erecting an impervious dozo wall demanded painstaking seasonal craftsmanship stretching across up to two years so each earthen layer cured slowly without developing shrinkage fissures that superheated gases could penetrate. Carpenters first framed robust cypress or zelkova posts interwoven with split-bamboo lathing (komai) bound tightly using hemp cordage, creating a resilient mechanical lattice for wet earth. Master plasterers subsequently trowelled on ten to twenty incremental coats of tempered clay blended with fermented rice straw and coarse sand, building total wall thicknesses of 200 to 300 millimetres before burnishing the facade with white or carbon-blackened shikkui lime plaster. Thermally, this thick composite shell operated as a two-stage barrier: immense earthen mass retarded heat conduction for hours, while chemically bound moisture locked inside clay minerals absorbed vast latent heat through vaporisation long before encapsulated timbers could reach their ignition threshold near 260 degrees Celsius."
+        },
+        {
+          "label": "C",
+          "text": "Because gale-driven burning embers (tobihi) routinely vaulted wide streets and canals during major blazes, the roof constituted a storehouse's most hazardous vulnerability. Rather than laying ceramic tiles directly upon exposed rafters, Edo builders capped the inner earthen vault with an independent, heavily mud-packed attic ceiling above which they framed a secondary roof assembly termed an okiyane, or \"placed roof\". Heavy fired clay tiles sat bedded in deep mortar cushions and anchored along the ridge by massive plaster-armoured crest beams. Should intense radiant heat or airborne sparks ignite the protruding wooden eaves, this sacrificial outer roof could burn away or be pulled clear by urban firefighting brigades without rupturing the thick clay dome underneath, keeping stored silk bolts, accounting scrolls, and lacquered heirlooms insulated inside the sealed chamber below. Narrow ventilation slots between the mud ceiling and outer rafters were routinely baffled with plastered projections to block wind-blown cinders from lodging inside the roof cavity."
+        },
+        {
+          "label": "D",
+          "text": "Even three-hundred-millimetre earthen walls offered scant protection if superheated convection currents slipped through doorways or narrow ventilation openings. Builders therefore kept dozo apertures deliberately small and carved stepped door jambs resembling nested puzzle boxes, into which ponderous hinged clay-filled doors—often fifteen centimetres thick and reinforced internally with forged iron plates—fitted snugly across three or four recessed tiers. Equally vital was an operational drill maintained by every merchant household: sunken courtyard tubs beside each entrance held permanent reserves of damp sealing clay. The moment watchtower bells warned of an advancing firestorm, shop clerks slammed the heavy earthen shutters and frantically packed fresh mud into every perimeter seam—an emergency sealing ritual termed medonuri—turning the warehouse into an oxygen-starved kiln where smouldering ignition stalled even while neighbouring wooden blocks collapsed into ash. Surviving merchant manuals warned that unsealing a scorched storehouse too eagerly after a blaze risked sudden flashover as cool outdoor oxygen rushed across superheated wooden shelving and dry cloth."
+        },
+        {
+          "label": "E",
+          "text": "Yet the very mass and rigidity that shielded dozo storehouses from Edo-era fires concealed a perilous structural flaw under severe lateral ground shaking. During the Great Kanto Earthquake of 1923, although isolated dozo warehouses in Tokyo and Yokohama withstood the ensuing three-day firestorm unscathed, pioneering architectural engineer Sano Toshikata's post-disaster audit documented widespread structural failures across hundreds of ageing earthen storehouses. Where sustained seismic shear tore heavy mud cladding loose from decayed hemp bindings or brittle bamboo lathing, huge plaster slabs peeled off intact timber frames, exposing bare wood directly to oncoming flames at the worst conceivable instant. Furthermore, top-heavy tile-and-clay roof assemblies magnified horizontal inertial forces, toppling inadequately braced walls and prompting twentieth-century Japanese building regulations to pivot decisively toward reinforced concrete for commercial vaults."
+        },
+        {
+          "label": "F",
+          "text": "Although steel-reinforced concrete superseded earthen storehouses across dense metropolitan districts, architectural conservationists and building physicists investigating surviving merchant quarters such as Kawagoe and Kurashiki have documented secondary environmental qualities extending well beyond fire defence. Continuous micro-climate instrumentation inside restored nineteenth-century dozo confirms that thick lime-and-clay walls operate as passive hygrothermal buffers, absorbing excess summer monsoon moisture and releasing stored vapour gradually throughout arid winter months without mechanical dehumidifiers. That self-regulating interior prevented mildew on prized textiles and warping in archival woodblocks across generations—stability that sealed concrete repositories maintain only through energy-intensive air-conditioning systems. Consequently, contemporary Japanese sustainable-architecture researchers are adapting traditional earthen-plaster composite panels for low-carbon museums and disaster-resilient regional archives, reframing Edo fire engineering as an enduring model for passive environmental stewardship."
+        }
+      ],
+      "questions": [
+        {
+          "number": 1,
+          "type": "TFNG",
+          "prompt": "Prior to the 1657 Meireki conflagration, government rules limited the use of heavy earthen building techniques largely to fortified aristocratic residences.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["TRUE"],
+          "explanation": "Paragraph A states that after the 1657 Great Fire of Meireki, the Tokugawa shogunate reversed sumptuary edicts that had previously restricted heavy earthen construction to feudal castles."
+        },
+        {
+          "number": 2,
+          "type": "TFNG",
+          "prompt": "Edo artisans sped up storehouse construction by laying down a single thick clay coating and force-drying it beside charcoal braziers.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["FALSE"],
+          "explanation": "Paragraph B explains that erecting a dozo wall took up to two years of slow seasonal curing across ten to twenty incremental clay coats to avoid shrinkage fissures."
+        },
+        {
+          "number": 3,
+          "type": "TFNG",
+          "prompt": "Merchant guilds imposed financial penalties on shop clerks who allowed courtyard tubs of sealing clay to dry out.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["NOT GIVEN"],
+          "explanation": "Paragraph D describes merchant households keeping damp sealing clay in sunken courtyard tubs and clerks packing seams during fires, but mentions nothing about guild fines or penalties."
+        },
+        {
+          "number": 4,
+          "type": "TFNG",
+          "prompt": "Post-earthquake inspections in 1923 demonstrated that thick earthen warehouses resisted violent lateral ground shaking better than any other urban structure.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["FALSE"],
+          "explanation": "Paragraph E notes that Sano Toshikata's audit after the 1923 Great Kanto Earthquake documented widespread structural failures, cladding detachment, and toppled walls under seismic shear."
+        },
+        {
+          "number": 5,
+          "type": "TFNG",
+          "prompt": "Modern enclosed concrete storage facilities generally rely on powered climate machinery to match the indoor humidity stability that earthen storehouses achieve passively.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["TRUE"],
+          "explanation": "Paragraph F reports that thick lime-and-clay walls buffer seasonal moisture passively without dehumidifiers, whereas sealed concrete repositories maintain equivalent stability only through energy-intensive air-conditioning systems."
+        },
+        {
+          "number": 6,
+          "type": "FILL_BLANK",
+          "prompt": "Colloquial Edo-period nickname applied to the frequent urban blazes sweeping across the timber capital: the \"______ of Edo\" (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["flowers"],
+          "explanation": "Paragraph A records that relentless Edo-period urban fires were dubbed colloquially Edo no hana—the \"flowers of Edo\"."
+        },
+        {
+          "number": 7,
+          "type": "FILL_BLANK",
+          "prompt": "Flexible wooden grid tied with hemp cordage inside a dozo wall to grip wet earthen coats: split-bamboo ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["lathing"],
+          "explanation": "Paragraph B describes cypress or zelkova posts interwoven with split-bamboo lathing (komai) bound tightly using hemp cordage."
+        },
+        {
+          "number": 8,
+          "type": "FILL_BLANK",
+          "prompt": "Approximate temperature threshold at which concealed timber structural frames risk catching fire: ______ degrees Celsius (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": ["260"],
+          "explanation": "Paragraph B notes that bound clay moisture absorbs latent heat long before encapsulated timbers reach their ignition threshold near 260 degrees Celsius."
+        },
+        {
+          "number": 9,
+          "type": "FILL_BLANK",
+          "prompt": "Japanese term for the urgent practice of smearing fresh damp mud across storehouse door seams when fire alarms rang: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["medonuri"],
+          "explanation": "Paragraph D identifies the emergency sealing ritual of packing fresh mud into every perimeter seam as medonuri."
+        },
+        {
+          "number": 10,
+          "type": "FILL_BLANK",
+          "prompt": "Construction material that twentieth-century Japanese building regulations increasingly favoured for commercial vaults after 1923: reinforced ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["concrete"],
+          "explanation": "Paragraph E states that seismic failures prompted twentieth-century Japanese building regulations to pivot decisively toward reinforced concrete for commercial vaults."
+        },
+        {
+          "number": 11,
+          "type": "MCQ",
+          "prompt": "According to Paragraph B, why did chemically bound water inside clay wall layers strengthen fire protection?",
+          "options": [
+            "A. It expanded outward during heating to douse flames on adjoining townhouse roofs",
+            "B. It fused the outer lime coating into an airtight ceramic skin during winter curing",
+            "C. It consumed substantial latent heat through vaporisation before internal timbers could ignite",
+            "D. It chilled dry Kanto winds sweeping across the burnished white exterior"
+          ],
+          "accepted_answers": ["C", "C. It consumed substantial latent heat through vaporisation before internal timbers could ignite"],
+          "explanation": "Paragraph B explains that chemically bound moisture locked inside clay minerals absorbed vast latent heat through vaporisation long before encapsulated timbers could reach their ignition threshold."
+        },
+        {
+          "number": 12,
+          "type": "MCQ",
+          "prompt": "What protective benefit did the independent okiyane roof assembly provide during an ember-driven firestorm?",
+          "options": [
+            "A. The sacrificial outer roof could burn away or be pulled down without breaching the inner clay vault",
+            "B. Heavy fired tiles deflected airborne sparks cleanly away from neighbouring merchant lanes",
+            "C. Open attic rafters vented hot convection gases outward through the plastered ridge beam",
+            "D. Removing mortar cushions lightened the roof mass against strong winter gusts"
+          ],
+          "accepted_answers": ["A", "A. The sacrificial outer roof could burn away or be pulled down without breaching the inner clay vault"],
+          "explanation": "Paragraph C notes that if sparks ignited the protruding eaves, the sacrificial outer okiyane roof could burn away or be pulled clear without rupturing the thick clay dome underneath."
+        },
+        {
+          "number": 13,
+          "type": "MCQ",
+          "prompt": "Why are modern sustainable-architecture researchers adapting traditional dozo techniques in Paragraph F?",
+          "options": [
+            "A. Historic districts such as Kurashiki have banned steel-reinforced concrete in public museums",
+            "B. Thick mud-and-bamboo frames outperform steel structures during severe lateral earthquakes",
+            "C. Traditional slaked-lime plaster costs substantially less to produce globally than industrial cement",
+            "D. Earthen-plaster composite walls passively stabilise indoor humidity with minimal operational energy"
+          ],
+          "accepted_answers": ["D", "D. Earthen-plaster composite walls passively stabilise indoor humidity with minimal operational energy"],
+          "explanation": "Paragraph F highlights that lime-and-clay walls function as passive hygrothermal buffers without energy-intensive air-conditioning, inspiring researchers designing low-carbon museums and archives."
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "title": "Passage 2: Nitric-Acid Trihydrate Ice Particles Driving Polar Ozone Depletion (Q14–26)",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "When British Antarctic Survey geophysicist Joseph Farman and colleagues published ground-based spectrophotometry records from Halley Bay in May 1985, their measurements stunned atmospheric chemists worldwide: springtime stratospheric ozone above Antarctica had plummeted by nearly forty percent since the late 1970s. Although Mario Molina and F. Sherwood Rowland had warned a decade earlier that synthetic chlorofluorocarbons (CFCs) would gradually erode stratospheric ozone globally, established gas-phase photochemical models projected declines of only a few percent per decade—nowhere near the catastrophic seasonal chasm opening over the South Pole. Under standard mid-latitude atmospheric conditions, most chlorine liberated from CFCs stays chemically locked inside inert \"reservoir\" molecules, chiefly hydrogen chloride (HCl) and chlorine nitrate (ClONO2). Explaining how those stable reservoirs suddenly unleashed torrents of ozone-destroying chlorine radicals every austral spring forced scientists to look beyond homogeneous gas chemistry toward an eerie, pearlescent cloud layer suspended twenty kilometres overhead."
+        },
+        {
+          "label": "B",
+          "text": "Every Antarctic winter, sustained radiative cooling across months of continuous polar darkness spins up an intense circumpolar jet stream—the stratospheric polar vortex—that isolates frigid polar air from warmer mid-latitude mixing. Inside this sealed atmospheric cauldron, temperatures at altitudes between fifteen and twenty-five kilometres plunge below minus 78 degrees Celsius, crossing a pivotal thermodynamic threshold where normally ultra-dry stratospheric air condenses into tenuous, iridescent veils called polar stratospheric clouds (PSCs). Crucially, atmospheric physicists soon established that the most prevalent PSC population—classified as Type Ia clouds—does not consist of pure water ice, which requires even colder temperatures below minus 85 degrees Celsius to freeze. Instead, laboratory spectroscopy and high-altitude aircraft sampling demonstrated that Type Ia particles crystallise primarily as nitric-acid trihydrate (NAT), a solid stoichiometric compound binding one nitric-acid molecule to three water molecules, alongside supercooled ternary solution droplets (Type Ib) containing sulphuric acid."
+        },
+        {
+          "label": "C",
+          "text": "In 1986, atmospheric chemist Susan Solomon and collaborators proposed a transformative heterogeneous mechanism showing how solid NAT crystal surfaces break the chemical stalemate of stratospheric chlorine. Whereas gas-phase collisions between hydrogen chloride and chlorine nitrate proceed negligibly slowly in dry air, crystalline NAT facets and frigid acidic droplets act as microscopic catalytic workbenches that adsorb gaseous HCl onto their icy lattices. Once immobilised on the particle surface, HCl reacts briskly with impinging chlorine nitrate molecules to expel molecular chlorine back into the surrounding air while sequestering nitric acid within the frozen crystal. Throughout polar winter darkness, this molecular chlorine accumulates quietly in the stratosphere; yet the instant sunlight grazes the Antarctic horizon in late August and September, low-angle ultraviolet rays split those weak chlorine bonds within hours, liberating reactive chlorine monoxide radicals that dismantle thousands of ozone molecules apiece in self-sustaining catalytic loops."
+        },
+        {
+          "label": "D",
+          "text": "Converting reservoir chlorine into reactive species explains only half of the Antarctic ozone crisis; sustaining rapid destruction across October demands preventing liberated chlorine from rapidly recombining with nitrogen oxides back into dormant chlorine nitrate. Here, a remarkable microphysical anomaly among NAT particles exerts decisive influence: in 2001, airborne instruments aboard NASA's ER-2 stratospheric research aircraft detected unexpectedly massive NAT crystals—nicknamed \"NAT rocks\"—measuring ten to twenty micrometres in diameter, far coarser than typical sub-micron cloud droplets. Because these oversized crystals nucleate at extraordinarily sparse number densities, available nitric-acid vapour condenses disproportionately onto a tiny fraction of nuclei, allowing individual particles to grow heavy enough to settle out of the lower stratosphere under gravity. This vertical scavenging process, termed denitrification, permanently strips reactive nitrogen compounds from the ozone layer across spring, keeping chlorine radicals actively destructive until the polar vortex finally dissipates in November."
+        },
+        {
+          "label": "E",
+          "text": "Applying NAT microphysics promptly illuminated why severe ozone holes recur dependably above Antarctica yet emerge only episodically across the Arctic. Flanked by vast northern continents and elevated mountain chains such as the Rockies and Himalayas, the northern hemisphere launches vigorous upward-propagating planetary Rossby waves that repeatedly buffet, distort, and warm the Arctic winter vortex. Consequently, Arctic stratospheric temperatures hover precariously close to the minus 78 degrees Celsius NAT condensation threshold, permitting extensive Type Ia cloud growth and deep denitrification solely during unusually calm, frigid winters—such as 2011 and 2020, when northern ozone deficits briefly approached Antarctic severity. Paradoxically, accumulating tropospheric greenhouse gases intensify radiative cooling aloft in the stratosphere, implying that even while the 1987 Montreal Protocol steadily curbs global halogen inventories, colder future Arctic winters could sporadically spark intense NAT-catalysed ozone episodes across the mid-twenty-first century."
+        },
+        {
+          "label": "F",
+          "text": "Despite four decades of spaceborne lidar monitoring from instruments such as CALIPSO, pinpointing exactly how sparse NAT rocks nucleate inside the real stratosphere remains a stubborn frontier of atmospheric physics. Pure homogeneous freezing of nitric-acid droplets proceeds far too slowly to account for observed large-crystal populations, prompting scientists to investigate heterogeneous seeding by incoming meteoric smoke—nanometre-scale silicate and iron-oxide debris left behind by vaporised interplanetary micrometeoroids—or pre-existing water-ice crystals lofted inside mountain-wave updraughts. Resolving these nucleation pathways has gained urgent policy stakes amid modern proposals for stratospheric aerosol geoengineering, which envision injecting reflective sulphate particles aloft to offset surface warming. Atmospheric modellers warn that deliberately expanding stratospheric aerosol surface area could inadvertently enlarge cold catalytic substrates, accelerating heterogeneous chlorine activation and postponing complete polar ozone recovery by decades unless global halogen concentrations first decline toward pre-industrial baselines."
+        }
+      ],
+      "questions": [
+        {
+          "number": 14,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the best heading for Paragraph B (Polar Stratospheric Clouds):",
+          "options": [
+            "i. Unresolved crystal-seeding pathways and risks surrounding deliberate aerosol injection",
+            "ii. How frozen particle surfaces liberate reactive chlorine upon springtime sunrise",
+            "iii. Why mid-latitude gas-phase photochemistry explains Antarctic springtime ozone losses",
+            "iv. How planetary wave disturbances and upper-atmosphere cooling drive hemispheric contrasts",
+            "v. Thermal isolation within the winter vortex and the chemical makeup of Type Ia clouds",
+            "vi. Conclusive evidence that meteoric dust alone neutralises stratospheric nitrogen reservoirs"
+          ],
+          "accepted_answers": ["v", "v. Thermal isolation within the winter vortex and the chemical makeup of Type Ia clouds"],
+          "explanation": "Paragraph B describes how the stratospheric polar vortex isolates frigid Antarctic winter air below minus 78 degrees Celsius and details the nitric-acid trihydrate composition of Type Ia clouds."
+        },
+        {
+          "number": 15,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the best heading for Paragraph C (Polar Stratospheric Clouds):",
+          "options": [
+            "i. Unresolved crystal-seeding pathways and risks surrounding deliberate aerosol injection",
+            "ii. How frozen particle surfaces liberate reactive chlorine upon springtime sunrise",
+            "iii. Why mid-latitude gas-phase photochemistry explains Antarctic springtime ozone losses",
+            "iv. How planetary wave disturbances and upper-atmosphere cooling drive hemispheric contrasts",
+            "v. Thermal isolation within the winter vortex and the chemical makeup of Type Ia clouds",
+            "vi. Conclusive evidence that meteoric dust alone neutralises stratospheric nitrogen reservoirs"
+          ],
+          "accepted_answers": ["ii", "ii. How frozen particle surfaces liberate reactive chlorine upon springtime sunrise"],
+          "explanation": "Paragraph C outlines Susan Solomon's heterogeneous surface catalysis on NAT crystals converting inert reservoirs into molecular chlorine that splits into reactive radicals when spring sunlight returns."
+        },
+        {
+          "number": 16,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the best heading for Paragraph E (Polar Stratospheric Clouds):",
+          "options": [
+            "i. Unresolved crystal-seeding pathways and risks surrounding deliberate aerosol injection",
+            "ii. How frozen particle surfaces liberate reactive chlorine upon springtime sunrise",
+            "iii. Why mid-latitude gas-phase photochemistry explains Antarctic springtime ozone losses",
+            "iv. How planetary wave disturbances and upper-atmosphere cooling drive hemispheric contrasts",
+            "v. Thermal isolation within the winter vortex and the chemical makeup of Type Ia clouds",
+            "vi. Conclusive evidence that meteoric dust alone neutralises stratospheric nitrogen reservoirs"
+          ],
+          "accepted_answers": ["iv", "iv. How planetary wave disturbances and upper-atmosphere cooling drive hemispheric contrasts"],
+          "explanation": "Paragraph E contrasts consistent Antarctic ozone holes with episodic Arctic losses caused by Rossby wave warming, while noting that stratospheric radiative cooling from greenhouse gases may trigger future Arctic episodes."
+        },
+        {
+          "number": 17,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the best heading for Paragraph F (Polar Stratospheric Clouds):",
+          "options": [
+            "i. Unresolved crystal-seeding pathways and risks surrounding deliberate aerosol injection",
+            "ii. How frozen particle surfaces liberate reactive chlorine upon springtime sunrise",
+            "iii. Why mid-latitude gas-phase photochemistry explains Antarctic springtime ozone losses",
+            "iv. How planetary wave disturbances and upper-atmosphere cooling drive hemispheric contrasts",
+            "v. Thermal isolation within the winter vortex and the chemical makeup of Type Ia clouds",
+            "vi. Conclusive evidence that meteoric dust alone neutralises stratospheric nitrogen reservoirs"
+          ],
+          "accepted_answers": ["i", "i. Unresolved crystal-seeding pathways and risks surrounding deliberate aerosol injection"],
+          "explanation": "Paragraph F examines open questions about NAT nucleation (such as meteoric smoke or mountain-wave ice) and warns that stratospheric sulphate geoengineering could expand catalytic surfaces and delay ozone recovery."
+        },
+        {
+          "number": 18,
+          "type": "TFNG",
+          "prompt": "Type Ia polar stratospheric clouds are composed chiefly of frozen pure water droplets that solidify around minus 78 degrees Celsius.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["FALSE"],
+          "explanation": "Paragraph B clarifies that Type Ia clouds do not consist of pure water ice—which requires temperatures below minus 85 degrees Celsius—but crystallise primarily as nitric-acid trihydrate (NAT)."
+        },
+        {
+          "number": 19,
+          "type": "TFNG",
+          "prompt": "NASA initially commissioned its ER-2 stratospheric flights in order to capture interplanetary meteoric dust samples above the Arctic.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["NOT GIVEN"],
+          "explanation": "Paragraph D mentions NASA's ER-2 aircraft detecting NAT rocks in 2001 and Paragraph F notes meteoric smoke as a nucleation hypothesis, without stating why NASA initially commissioned ER-2 flights."
+        },
+        {
+          "number": 20,
+          "type": "TFNG",
+          "prompt": "Rising greenhouse-gas levels in the lower atmosphere can cool the stratosphere enough to permit occasional severe Arctic ozone losses despite CFC restrictions.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["TRUE"],
+          "explanation": "Paragraph E explains that accumulating tropospheric greenhouse gases intensify radiative cooling aloft, meaning colder future Arctic winters could sporadically spark intense NAT-catalysed ozone episodes despite the Montreal Protocol."
+        },
+        {
+          "number": 21,
+          "type": "FILL_BLANK",
+          "prompt": "Antarctic monitoring station whose spectrophotometry observations first revealed steep springtime ozone loss in 1985: ______ Bay (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["Halley"],
+          "explanation": "Paragraph A states that Joseph Farman and colleagues published ground-based spectrophotometry records from Halley Bay in May 1985."
+        },
+        {
+          "number": 22,
+          "type": "FILL_BLANK",
+          "prompt": "Informal name given to exceptionally large nitric-acid trihydrate crystals observed by stratospheric research aircraft in 2001: NAT ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["rocks"],
+          "explanation": "Paragraph D notes that airborne instruments aboard NASA's ER-2 detected unexpectedly massive NAT crystals nicknamed \"NAT rocks\"."
+        },
+        {
+          "number": 23,
+          "type": "FILL_BLANK",
+          "prompt": "Gravitational scavenging mechanism through which falling heavy crystals permanently remove reactive nitrogen compounds during polar spring: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["denitrification"],
+          "explanation": "Paragraph D names the vertical gravitational removal of reactive nitrogen compounds by settling NAT crystals denitrification."
+        },
+        {
+          "number": 24,
+          "type": "FILL_BLANK",
+          "prompt": "Large-scale atmospheric disturbances launched by northern mountain ranges that repeatedly warm and warp the Arctic winter vortex: planetary ______ waves (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["Rossby"],
+          "explanation": "Paragraph E states that northern continents and mountain chains launch vigorous upward-propagating planetary Rossby waves that buffet and warm the Arctic winter vortex."
+        },
+        {
+          "number": 25,
+          "type": "MCQ",
+          "prompt": "According to Paragraph C, why does rapid Antarctic ozone depletion begin in late August and September rather than mid-winter?",
+          "options": [
+            "A. Solid NAT crystals melt rapidly once polar temperatures fall below minus 78 degrees Celsius",
+            "B. Accumulated molecular chlorine requires returning solar ultraviolet light to split into reactive radicals",
+            "C. Hydrogen chloride cannot adhere to icy crystal lattices until springtime vortex winds weaken",
+            "D. Trapped nitric acid evaporates spontaneously during the darkest weeks of polar winter"
+          ],
+          "accepted_answers": ["B", "B. Accumulated molecular chlorine requires returning solar ultraviolet light to split into reactive radicals"],
+          "explanation": "Paragraph C explains that molecular chlorine accumulates harmlessly in winter darkness until returning late-August and September ultraviolet sunlight splits its weak bonds into reactive chlorine monoxide radicals."
+        },
+        {
+          "number": 26,
+          "type": "MCQ",
+          "prompt": "Why are oversized NAT crystals able to grow heavy enough to fall out of the lower stratosphere in Paragraph D?",
+          "options": [
+            "A. Supercooled sulphuric-acid droplets fuse directly with dense volcanic silicate dust",
+            "B. Warm mid-latitude air streams inject excess water vapour across the vortex edge in October",
+            "C. Sparse nucleation concentrates available nitric-acid vapour onto relatively few growing particles",
+            "D. Low-angle ultraviolet rays compress sub-micron ice crystals into twenty-micrometre aggregates"
+          ],
+          "accepted_answers": ["C", "C. Sparse nucleation concentrates available nitric-acid vapour onto relatively few growing particles"],
+          "explanation": "Paragraph D explains that because NAT rocks nucleate at extraordinarily sparse number densities, available nitric-acid vapour condenses disproportionately onto a tiny fraction of nuclei, enabling gravitational fallout."
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "title": "Passage 3: Apology Timing vs Structural Accountability in Institutional Trust Repair (Q27–40)",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Whenever a hospital network suffers a preventable patient-safety lapse, a bank conceals unauthorised fee practices, or a technology firm exposes millions of user records, corporate crisis manuals prescribe an almost reflexive formula: issue a swift, empathetic apology within the \"golden hour\" to arrest reputational contagion. Borrowing heavily from interpersonal psychology—where immediate contrition between friends or spouses reliably conveys remorse and cools anger—public-relations consultants have long elevated speed of expression as the decisive variable in post-crisis trust repair. Yet a growing body of organisational behaviour and political-science research demonstrates that institutional trust operates along fundamentally different cognitive rails from personal intimacy. When large bureaucracies breach public confidence, stakeholders do not merely appraise emotional warmth; they perform an intuitive risk audit asking whether underlying governance machinery can prevent recurrence—a calculus in which hurried verbal regret frequently collides with demands for verifiable structural accountability."
+        },
+        {
+          "label": "B",
+          "text": "A pivotal analytical distinction emerged from longitudinal experimental studies led by organisational psychologist Peter Kim and colleagues, who showed that an apology's impact hinges sharply on whether a transgression reveals a lapse in competence or a breach of integrity. In competence-based failures—such as an engineering miscalculation or an accidental software outage—stakeholders typically assume the institution remains well-intentioned and view a prompt, candid apology favourably because accepting responsibility signals vigilance and capacity to learn. Conversely, in integrity-based violations involving deception, regulatory evasion, or deliberate safety shortcuts, citizens display what psychologists label a \"negativity asymmetry\": a single dishonest episode carries far heavier diagnostic weight than years of compliant conduct. Under such circumstances, rushing out a polished apology before independent investigators establish the full chain of culpability frequently backfires, intensifying public suspicion that executives are deploying ritualised contrition as a reputational shield rather than confronting systemic misconduct."
+        },
+        {
+          "label": "C",
+          "text": "Subsequent field investigations across airline meltdowns, pharmaceutical recalls, and municipal water-contamination crises have sharpened this insight by isolating the neglected variable of apology timing. Scholars including Cynthia Frantz and, more recently, Nicole Gillespie and Graham Dietz observed that ultra-rapid institutional statements released before root causes are diagnosed routinely fall into an \"epistemic trap\": because leaders cannot yet specify precisely what failed or who authorised risky trade-offs, their apologies default to vague passive phrasing—such as claiming \"mistakes were made\"—that audiences interpret as evasive. Strikingly, controlled vignette experiments demonstrate that a moderately delayed response—paired transparently with an interim acknowledgement that an external audit is underway—frequently rebuilds higher enduring trust than an immediate unsubstantiated mea culpa. Deferring full contrition until factual diagnosis is complete lets an institution anchor remorse to concrete causal admissions, showing stakeholders enough respect to verify facts rather than improvising soothing rhetoric."
+        },
+        {
+          "label": "D",
+          "text": "Even impeccably timed apologies, however, lose credibility rapidly if severed from tangible institutional reform—a divergence political economists examine through signalling theory. Within asymmetric information environments where outsiders cannot inspect internal boardrooms, verbal statements of regret constitute \"cheap talk\": utterances virtually costless to produce and therefore effortlessly mimicked by unrepentant actors hoping to outlast media outrage. Durable trust recalibration demands \"costly signals\"—observable governance commitments that would prove prohibitively painful for an insincere organisation to adopt, such as empowering independent safety ombudsmen with public reporting authority, clawing back executive bonuses linked to compromised metrics, or submitting to binding third-party compliance audits. Empirical reviews of post-scandal banking and aviation overhauls consistently confirm that while candid apologies open an initial window of stakeholder willingness to listen, lasting recovery tracks the visibility and irreversibility of structural safeguards rather than rhetorical eloquence."
+        },
+        {
+          "label": "E",
+          "text": "Why, then, do major corporations and public agencies persist in prioritising immediate scripting over substantive structural change? Legal scholars and institutional sociologists identify two powerful countervailing pressures embedded inside modern corporate governance: litigation aversion and quarterly market impatience. Defence counsel routinely caution executives that explicit causal admissions or voluntary governance concessions risk expanding civil liability in class-action lawsuits, encouraging meticulously sanitised \"non-apologies\" that express sympathy for stakeholder distress while disclaiming legal fault. Simultaneously, algorithmic financial newsfeeds and activist shareholders penalise perceived hesitation during breaking crises, pressuring chief executives into performative crisis theatre within hours—even when genuine structural remediation requires months of supply-chain redesign or cultural overhaul. Across repeated scandal cycles, citizens grow acutely attuned to this predictable script, fostering a corrosive institutional cynicism in which every corporate apology—however sincerely intended—is discounted upfront as rehearsed crisis-management choreography."
+        },
+        {
+          "label": "F",
+          "text": "Synthesising these findings does not imply that organisations should abandon timely communication or retreat into stonewalling silence until exhaustive inquiries conclude. Rather, trust-repair theorists endorse a disciplined two-stage sequence separating rapid empathetic acknowledgement from substantive accountability. Within hours of a breakdown, leaders should openly disclose verified facts, detail immediate harm-containment measures, and commission a credible, time-bound independent investigation—avoiding premature absolution or sweeping assurances they cannot yet substantiate. Only once root-cause evidence enters the public record should the institution unite a specific, non-defensive apology with enforceable structural remedies and transparent progress scorecards that external watchdogs can audit independently. In an era of fragile civic confidence, restoring institutional legitimacy rests less on mastering the theatrical timing of instantaneous remorse than on demonstrating, through verifiable governance architecture, that future public safety no longer depends solely on leaders' goodwill."
+        }
+      ],
+      "questions": [
+        {
+          "number": 27,
+          "type": "YNNG",
+          "prompt": "The writer agrees with public-relations advisers that transferring interpersonal apology habits directly to large bureaucracies reliably repairs civic trust.",
+          "options": ["YES", "NO", "NOT GIVEN"],
+          "accepted_answers": ["NO"],
+          "explanation": "Paragraph A contrasts public-relations consultants' reliance on interpersonal psychology with research showing institutional trust works on fundamentally different cognitive rails requiring verifiable structural accountability."
+        },
+        {
+          "number": 28,
+          "type": "YNNG",
+          "prompt": "According to Peter Kim's experimental work, stakeholders treat a single deliberate act of dishonesty far more harshly than an accidental technical error.",
+          "options": ["YES", "NO", "NOT GIVEN"],
+          "accepted_answers": ["YES"],
+          "explanation": "Paragraph B explains that while competence failures invite favourable responses to candid apologies, integrity violations trigger negativity asymmetry where one dishonest act carries far heavier diagnostic weight."
+        },
+        {
+          "number": 29,
+          "type": "YNNG",
+          "prompt": "Submitting to binding third-party compliance audits typically costs corporations less than defending civil class-action litigation in court.",
+          "options": ["YES", "NO", "NOT GIVEN"],
+          "accepted_answers": ["NOT GIVEN"],
+          "explanation": "Paragraph D mentions binding third-party compliance audits as costly signals and Paragraph E discusses civil liability in class-action lawsuits, but neither compares their financial costs."
+        },
+        {
+          "number": 30,
+          "type": "YNNG",
+          "prompt": "Fast-moving financial news platforms and activist investors frequently push corporate leaders toward immediate symbolic performances rather than slower governance reforms.",
+          "options": ["YES", "NO", "NOT GIVEN"],
+          "accepted_answers": ["YES"],
+          "explanation": "Paragraph E notes that algorithmic financial newsfeeds and activist shareholders penalise hesitation, pressuring chief executives into performative crisis theatre within hours instead of months-long remediation."
+        },
+        {
+          "number": 31,
+          "type": "YNNG",
+          "prompt": "The writer urges organisations caught in a public crisis to remain completely silent until external investigators publish final root-cause reports.",
+          "options": ["YES", "NO", "NOT GIVEN"],
+          "accepted_answers": ["NO"],
+          "explanation": "Paragraph F explicitly states that institutions should not retreat into stonewalling silence, advocating rapid factual disclosure and harm-containment updates within hours as the first stage."
+        },
+        {
+          "number": 32,
+          "type": "FILL_BLANK",
+          "prompt": "Conventional crisis-management window within which corporate manuals urge leaders to deliver an immediate apology: the ______ hour (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["golden"],
+          "explanation": "Paragraph A observes that corporate crisis manuals prescribe issuing a swift apology within the \"golden hour\"."
+        },
+        {
+          "number": 33,
+          "type": "FILL_BLANK",
+          "prompt": "Psychological phenomenon in integrity breaches whereby one deceptive incident outweighs years of compliant conduct: ______ asymmetry (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["negativity"],
+          "explanation": "Paragraph B identifies this diagnostic imbalance in integrity-based violations as \"negativity asymmetry\"."
+        },
+        {
+          "number": 34,
+          "type": "FILL_BLANK",
+          "prompt": "Signalling-theory label for virtually costless verbal regret that insincere institutions can effortlessly imitate: ______ talk (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["cheap"],
+          "explanation": "Paragraph D explains that verbal statements of regret constitute \"cheap talk\" easily mimicked by unrepentant actors."
+        },
+        {
+          "number": 35,
+          "type": "FILL_BLANK",
+          "prompt": "Observable governance reforms—such as clawing back executive bonuses—that insincere organisations find painfully difficult to fake: costly ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["signals"],
+          "explanation": "Paragraph D states that durable trust recalibration demands \"costly signals\" such as independent ombudsmen, bonus clawbacks, or binding compliance audits."
+        },
+        {
+          "number": 36,
+          "type": "FILL_BLANK",
+          "prompt": "Widespread public scepticism fostered by repeated exposure to rehearsed, legally sanitised corporate apologies: institutional ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["cynicism"],
+          "explanation": "Paragraph E warns that predictable crisis scripts across repeated scandal cycles foster a corrosive institutional cynicism."
+        },
+        {
+          "number": 37,
+          "type": "MCQ",
+          "prompt": "What does the \"epistemic trap\" examined in Paragraph C illustrate about ultra-rapid institutional apologies?",
+          "options": [
+            "A. Public audiences routinely dismiss external audits whenever interim updates are released",
+            "B. Immediate statements automatically strip organisations of legal protection in civil courts",
+            "C. Executives who pause for factual verification inevitably forfeit long-term media credibility",
+            "D. Apologising before diagnosing causes produces vague passive phrasing that audiences view as evasive"
+          ],
+          "accepted_answers": ["D", "D. Apologising before diagnosing causes produces vague passive phrasing that audiences view as evasive"],
+          "explanation": "Paragraph C explains that ultra-rapid statements issued before root causes are known default to vague passive phrasing such as \"mistakes were made\", which audiences read as evasive."
+        },
+        {
+          "number": 38,
+          "type": "MCQ",
+          "prompt": "In Paragraph D, how does the writer portray the interplay between verbal apologies and structural safeguards during post-scandal recovery?",
+          "options": [
+            "A. Candid apologies can earn an initial hearing, whereas enduring recovery rests on visible, irreversible governance reforms",
+            "B. Polished verbal regret alone restores confidence provided boardroom transcripts are published",
+            "C. Structural safeguards fail to rebuild trust unless enacted inside the initial golden hour",
+            "D. Signalling theory proves that independent compliance audits remove any need for formal apologies"
+          ],
+          "accepted_answers": ["A", "A. Candid apologies can earn an initial hearing, whereas enduring recovery rests on visible, irreversible governance reforms"],
+          "explanation": "Paragraph D concludes that while candid apologies open an initial window of stakeholder willingness to listen, lasting recovery tracks the visibility and irreversibility of structural safeguards."
+        },
+        {
+          "number": 39,
+          "type": "MCQ",
+          "prompt": "According to Paragraph E, why do corporate defence lawyers frequently favour carefully sanitised \"non-apologies\"?",
+          "options": [
+            "A. Activist investors mandate identical legal templates across international subsidiaries",
+            "B. Explicit causal admissions can broaden a company's civil liability in class-action litigation",
+            "C. Financial newsfeeds automatically suppress technical explanations of supply-chain failures",
+            "D. Expressing sympathy for public distress legally shields executives from regulatory penalties"
+          ],
+          "accepted_answers": ["B", "B. Explicit causal admissions can broaden a company's civil liability in class-action litigation"],
+          "explanation": "Paragraph E states that defence counsel routinely warn executives that explicit causal admissions or voluntary concessions risk expanding civil liability in class-action lawsuits."
+        },
+        {
+          "number": 40,
+          "type": "MCQ",
+          "prompt": "What overarching framework does the writer advocate in Paragraph F for restoring institutional legitimacy after a serious lapse?",
+          "options": [
+            "A. Substituting private compensation agreements for public apologies whenever legal risk arises",
+            "B. Delegating internal supply-chain redesign completely to external media watchdogs",
+            "C. Combining swift factual disclosure and harm containment with evidence-backed apologies and enforceable structural remedies",
+            "D. Training chief executives to deliver immediate emotional assurances before inquiries commence"
+          ],
+          "accepted_answers": ["C", "C. Combining swift factual disclosure and harm containment with evidence-backed apologies and enforceable structural remedies"],
+          "explanation": "Paragraph F recommends a disciplined two-stage sequence: swift factual disclosure, harm containment, and independent inquiry first, followed by specific non-defensive apologies paired with enforceable structural remedies and transparent scorecards."
+        }
+      ]
+    }
+  ]
+}

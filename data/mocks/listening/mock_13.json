@@ -1,0 +1,813 @@
+{
+  "mock_number": 13,
+  "exam_standard": "2026 CD-IELTS",
+  "pool_type": "full_mock",
+  "difficulty_tier": "standard",
+  "slug": "listening-full-mock-13",
+  "title": "Listening Mock 13 — Summer Camp Registration, Historic Castle & Geothermal Heating",
+  "duration_minutes": 30,
+  "sections_json": [
+    {
+      "part": 1,
+      "title": "Part 1: Summer Robotics Day Camp Enrolment (Q1–10)",
+      "context": "You will hear a telephone conversation between a summer camp coordinator and a father enrolling his two children in a week-long youth robotics day camp.",
+      "script_turns": [
+        {
+          "speaker": "Claire",
+          "text": "Good morning, Kestrel Youth Robotics Camp at Oakridge Community College, Claire speaking. How can I help you today?"
+        },
+        {
+          "speaker": "Daniel",
+          "text": "Morning Claire. I'm calling to enrol my two children in your summer robotics day camp. I saw your leaflet at the library yesterday and they've been talking about it non-stop."
+        },
+        {
+          "speaker": "Claire",
+          "text": "That's brilliant to hear! Let's get a booking form started for you straight away. Could I take your children's surname first?"
+        },
+        {
+          "speaker": "Daniel",
+          "text": "Of course. My wife signed up to your mailing list under Bramwell—sorry, that's her maiden name, so please don't file them under that. Both children are registered under my surname, Hargreaves—that's H-A-R-G-R-E-A-V-E-S."
+        },
+        {
+          "speaker": "Claire",
+          "text": "Hargreaves, lovely, got it. And what's your home postcode for our emergency contact register?"
+        },
+        {
+          "speaker": "Daniel",
+          "text": "It's BR2 6LP—wait, no, I still keep giving our old flat! We moved over near the park in February, so our current postcode is BR4 8QT."
+        },
+        {
+          "speaker": "Claire",
+          "text": "BR4 8QT, noted. Now, which August week were you hoping to book? We run identical five-day programmes starting on 3 August, 10 August, and 17 August."
+        },
+        {
+          "speaker": "Daniel",
+          "text": "We'd originally planned on the week beginning 10 August, actually, until my sister reminded us her wedding is on that Saturday. Could we book the week starting 17 August instead?"
+        },
+        {
+          "speaker": "Claire",
+          "text": "Let me check our register—yes, we still have spaces on 17 August. How old are your children?"
+        },
+        {
+          "speaker": "Daniel",
+          "text": "Leo is eleven, and his younger sister Maya just turned eight last month."
+        },
+        {
+          "speaker": "Claire",
+          "text": "For eleven-year-olds we run three specialist streams: Mechanics, Circuits, and Drones. Our Drones group filled up last week, I'm afraid, though both Mechanics and Circuits have benches free."
+        },
+        {
+          "speaker": "Daniel",
+          "text": "Leo already built pulley cranes and gearboxes in his school science club, so he'd love to try something different. Let's put him down for Circuits."
+        },
+        {
+          "speaker": "Claire",
+          "text": "Circuits is hugely popular—they wire up light sensors and ultrasonic bumpers by Thursday. Now, what about Maya?"
+        },
+        {
+          "speaker": "Daniel",
+          "text": "Could Maya sit in the same room as Leo? She's a bit shy around new people on the first morning, and I thought keeping them together might help."
+        },
+        {
+          "speaker": "Claire",
+          "text": "We do have spare desks, and we use safe snap-together connectors rather than soldering irons, so safety isn't the issue. However, the older stream assumes children already know basic block coding and moves quite quickly, which usually leaves complete beginners feeling overwhelmed. Putting Maya in Junior Builders with other eight-year-olds lets her build confidence at the right pace, and they still eat lunch together in the main hall."
+        },
+        {
+          "speaker": "Daniel",
+          "text": "Fair point—she hasn't done any coding yet, so Junior Builders sounds much wiser. Now, what's the fee for both of them?"
+        },
+        {
+          "speaker": "Claire",
+          "text": "Standard tuition is £185 per child, which would normally come to £370. Some parents remember our old ten percent reduction, yet we actually replaced that with a more generous £55 sibling bundle discount this year—bringing your total down to £315 for the week."
+        },
+        {
+          "speaker": "Daniel",
+          "text": "£315 is very reasonable. What time can I drop them off? I start work at nine."
+        },
+        {
+          "speaker": "Claire",
+          "text": "Standard doors open at 9:00 a.m., though we run an optional breakfast club with toast and cereal. It used to open at 8:00 a.m., however we revised it to 8:15 a.m. this summer because the college caretaker only unlocks the courtyard gates at eight sharp."
+        },
+        {
+          "speaker": "Daniel",
+          "text": "8:15 a.m. still gives me plenty of time to catch the train, so let's add the breakfast club for both of them."
+        },
+        {
+          "speaker": "Claire",
+          "text": "Great, that's just £12 extra across the whole week. Before I email your confirmation, do either Leo or Maya have any medical conditions or food allergies?"
+        },
+        {
+          "speaker": "Daniel",
+          "text": "Leo used to have a mild dairy sensitivity when he was a toddler, though he completely outgrew that years ago. Maya, on the other hand, has a strict allergy to sesame—she carries an adrenaline pen in the front pocket of her rucksack."
+        },
+        {
+          "speaker": "Claire",
+          "text": "I'll flag sesame in bold red on our kitchen sheet and alert her group leader. One practical request for Friday afternoon: we supply the USB cable and printed manual, and parents are welcome at our 3:30 showcase, so please bring a sturdy cardboard box when you collect them. Their finished robots have delicate sensor arms that snap easily inside ordinary school bags."
+        },
+        {
+          "speaker": "Daniel",
+          "text": "Good tip—I'll save a shoebox or parcel box for Friday. Do I need to pay the full £315 today?"
+        },
+        {
+          "speaker": "Claire",
+          "text": "No, just a £60 deposit over the phone holds both places. For the remaining balance, we stopped accepting posted cheques last spring, and the reception card desk isn't staffed until camp opens, so simply settle the balance through our online parent portal fourteen days before 17 August."
+        }
+      ],
+      "questions": [
+        {
+          "number": 1,
+          "type": "FILL_BLANK",
+          "prompt": "Surname under which both children should be registered: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "Hargreaves"
+          ],
+          "explanation": "Daniel clarifies that Bramwell is his wife's maiden name and spells the children's registered surname H-A-R-G-R-E-A-V-E-S."
+        },
+        {
+          "number": 2,
+          "type": "FILL_BLANK",
+          "prompt": "Family's current residential postcode for emergency contacts: ______ (WRITE LETTERS AND NUMBERS)",
+          "options": [],
+          "accepted_answers": [
+            "BR4 8QT"
+          ],
+          "explanation": "Daniel corrects himself from his old address postcode BR2 6LP to their current postcode BR4 8QT."
+        },
+        {
+          "number": 3,
+          "type": "FILL_BLANK",
+          "prompt": "Start date of the summer robotics camp week Daniel selects: ______ August (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "17"
+          ],
+          "explanation": "Daniel originally planned for 10 August, then switches to 17 August due to his sister's wedding."
+        },
+        {
+          "number": 4,
+          "type": "FILL_BLANK",
+          "prompt": "Specialist robotics stream chosen for the older sibling, Leo: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "Circuits"
+          ],
+          "explanation": "Drones is full and Leo has already done Mechanics-style gearboxes at school, so Daniel selects Circuits."
+        },
+        {
+          "number": 5,
+          "type": "MCQ",
+          "prompt": "Why does Claire recommend placing Maya in the Junior Builders group rather than with her brother?",
+          "options": [
+            "A. All remaining benches in the older stream have already been booked",
+            "B. Children under ten are not permitted to use the camp's soldering tools",
+            "C. The older stream moves quickly and expects some prior coding experience"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. The older stream moves quickly and expects some prior coding experience"
+          ],
+          "explanation": "Claire notes spare desks exist and snap connectors avoid soldering, but the faster pace assumes basic block coding and overwhelms beginners."
+        },
+        {
+          "number": 6,
+          "type": "FILL_BLANK",
+          "prompt": "Combined weekly camp tuition for both children after the sibling bundle discount: £______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "315"
+          ],
+          "explanation": "Standard fees total £370, and the new £55 sibling bundle discount reduces the weekly tuition to £315."
+        },
+        {
+          "number": 7,
+          "type": "FILL_BLANK",
+          "prompt": "Revised opening time for the optional morning breakfast club this summer: ______ a.m. (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "8:15"
+          ],
+          "explanation": "Breakfast club used to open at 8:00 a.m. but was revised to 8:15 a.m. because the gates unlock at eight."
+        },
+        {
+          "number": 8,
+          "type": "FILL_BLANK",
+          "prompt": "Food ingredient that causes a serious allergic reaction in Maya: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "sesame"
+          ],
+          "explanation": "Leo outgrew mild dairy sensitivity, whereas Maya has a strict allergy to sesame."
+        },
+        {
+          "number": 9,
+          "type": "MCQ",
+          "prompt": "What does Claire ask Daniel to bring when collecting the children on Friday afternoon?",
+          "options": [
+            "A. A sturdy cardboard box to carry their delicate robots home safely",
+            "B. A spare USB cable for transferring their coding projects",
+            "C. Signed permission sheets to attend the afternoon showcase"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. A sturdy cardboard box to carry their delicate robots home safely"
+          ],
+          "explanation": "The camp supplies the USB cable and manual, but Claire asks for a sturdy cardboard box so sensor arms do not snap in school bags."
+        },
+        {
+          "number": 10,
+          "type": "MCQ",
+          "prompt": "How should Daniel pay the remaining camp balance fourteen days before the start date?",
+          "options": [
+            "A. By posting a signed cheque to the community college office",
+            "B. Through the camp's online parent payment portal",
+            "C. By paying with a bank card at the main reception desk"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Through the camp's online parent payment portal"
+          ],
+          "explanation": "Claire explains they no longer take cheques and the reception card desk is unstaffed until camp begins, so the balance is paid via the online parent portal."
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "title": "Part 2: Ravenstone Hilltop Medieval Castle Orientation & Grounds Map (Q11–20)",
+      "context": "You will hear a heritage warden welcoming visitors to Ravenstone Castle, a hilltop medieval fortress, and explaining the layout of the castle grounds using an orientation map.",
+      "script_turns": [
+        {
+          "speaker": "Warden",
+          "text": "Good morning everyone, and welcome up the ridge to Ravenstone Castle. Catch your breath for a moment—that climb from the valley car park certainly wakes the legs up! Before you wander through the main archway, let me share a few historical facts and practical updates so you get the very best out of your visit. Many popular regional guidebooks still print that our limestone fortress was built in 1215, right around Magna Carta. However, recent mortar-core analysis by university archaeologists proves the outer curtain wall actually went up thirty years earlier, in 1184, specifically to control the stone bridge across the river ford below us."
+        },
+        {
+          "speaker": "Warden",
+          "text": "As you walk across the timber drawbridge, you'll probably notice that the deep trench encircling the keep holds closely mown turf rather than water. Visitors often assume the hilltop springs dried up during recent hot summers, or that we drained it to stage summer jousting shows. In truth, medieval military engineers never intended to flood this ditch at all. Ravenstone sits atop fractured chalk bedrock, so standing water would simply have soaked downwards, destabilising the foundations and causing the curtain walls to slump into the valley."
+        },
+        {
+          "speaker": "Warden",
+          "text": "Look closely at the pale grey-gold masonry along the upper battlements and you'll spot where our 1990s conservation team repaired centuries of frost damage. Originally, contractors tried importing dressed sandstone from a large commercial pit in Yorkshire, yet it blistered within two winters against our salty coastal gales. Instead, the trust obtained special planning permission to reopen a tiny disused medieval quarry four miles south at Bramley, allowing masons to carve exact geological matches for the twelfth-century blocks."
+        },
+        {
+          "speaker": "Warden",
+          "text": "A couple of quick operational reminders for today's programme. The spiral staircase climbing to the high watch-walk stays open until 4:30 p.m., though we stop admitting climbers fifteen minutes beforehand so stewards can clear the parapet safely. Also, please note a timing change for our popular birds-of-prey flying demonstration: it was advertised on the valley signboard for 2:15 p.m., however we've shifted it back to 2:45 p.m. today so a visiting primary school coach caught in roadworks doesn't miss the start."
+        },
+        {
+          "speaker": "Warden",
+          "text": "Handheld audio guides are free to collect from the ticket kiosk, and non-flash photography is warmly encouraged across the open grounds. Inside the newly restored Great Hall, though, we don't allow camera tripods or extendable selfie sticks. That's not because of the stone floor or any commercial filming policy—it's simply because the elevated oak viewing walkways are very narrow, and swinging metal poles risk obstructing families or scraping the fragile fourteenth-century wall murals."
+        },
+        {
+          "speaker": "Warden",
+          "text": "Now let's unfold your grounds orientation map, which shows six lettered areas, Zone A through Zone F, arranged around the Central Courtyard just inside the South Gatehouse. Step straight through the gatehouse archway and look immediately to your right, directly opposite the stone courtyard well: Zone D is our Medieval Armoury & Forging Workshop, where our resident smith shapes iron arrowheads. That workshop used to occupy the west curtain wall beside the bakehouse ruins, until we moved it across the courtyard for stronger chimney ventilation. In its place along that sheltered west wall beside the ruined bakehouse ovens—marked Zone A—you'll now find our fragrant Herb & Apothecary Garden, tended by local volunteers growing medicinal lavender, rosemary, and dyers' woad."
+        },
+        {
+          "speaker": "Warden",
+          "text": "If you continue north up to the north-west corner tower overlooking the valley, you'll pass Zone B, the Old Signal Turret—we've temporarily roped that doorway off to protect a maternity roost of rare horseshoe bats, so please admire its stonework from the path. To catch the 2:45 birds-of-prey display at the Falconry Mews & Flying Lawn, don't pause on the terrace directly behind the keep; pass straight through the arched postern gate out onto the far eastern outer rampart near the chestnut grove, which is Zone F, where the kestrels and barn owls catch a clean updraught. Looping back inside the inner walls onto the north terrace directly behind the Great Keep brings you to Zone C, our glass-fronted Archaeological Finds Pavilion, displaying thirteenth-century silver coins and crossbow bolts recovered from the dry moat. Finally, before heading back down the hill, drop into the south-east corner just below the dry moat bridge at Zone E, where the Courtyard Tea Room & Picnic Shelter serves hot leek soup, scones, and cold drinks."
+        }
+      ],
+      "questions": [
+        {
+          "number": 11,
+          "type": "FILL_BLANK",
+          "prompt": "Verified year in which Ravenstone Castle's outer curtain wall was built: ______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "1184"
+          ],
+          "explanation": "Guidebooks mistakenly print 1215, but mortar-core analysis proves the outer curtain wall went up in 1184."
+        },
+        {
+          "number": 12,
+          "type": "MCQ",
+          "prompt": "Why did the medieval builders keep the hilltop trench around the castle dry?",
+          "options": [
+            "A. Natural springs on the ridge dried up completely during summer droughts",
+            "B. The grassy trench was required as an arena for garrison training events",
+            "C. Standing water would have seeped into fractured chalk and weakened the walls"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Standing water would have seeped into fractured chalk and weakened the walls"
+          ],
+          "explanation": "Because Ravenstone stands on fractured chalk bedrock, standing water would have soaked down and destabilised the wall foundations."
+        },
+        {
+          "number": 13,
+          "type": "FILL_BLANK",
+          "prompt": "Location of the reopened quarry that supplied matching limestone for the 1990s repairs: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "Bramley"
+          ],
+          "explanation": "Yorkshire sandstone weathered poorly, so the trust reopened a small disused quarry four miles south at Bramley."
+        },
+        {
+          "number": 14,
+          "type": "FILL_BLANK",
+          "prompt": "Rescheduled start time for today's birds-of-prey flying demonstration: ______ p.m. (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "2:45"
+          ],
+          "explanation": "The display was advertised for 2:15 p.m. but shifted to 2:45 p.m. for a delayed school coach."
+        },
+        {
+          "number": 15,
+          "type": "MCQ",
+          "prompt": "Why are tripods and selfie sticks prohibited inside the restored Great Hall?",
+          "options": [
+            "A. They block narrow oak walkways and could scrape historic wall paintings",
+            "B. Their heavy metal feet damage the ancient stone paving slabs",
+            "C. Visitors using mounted cameras must hold a commercial filming permit"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. They block narrow oak walkways and could scrape historic wall paintings"
+          ],
+          "explanation": "The warden explains it is not about the stone floor or filming policy; narrow walkways get obstructed and poles risk scraping fourteenth-century murals."
+        },
+        {
+          "number": 16,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Where is the Medieval Armoury & Forging Workshop currently located?",
+          "options": [
+            "A. Zone A (West curtain wall beside the ruined bakehouse ovens)",
+            "B. Zone B (North-west corner tower overlooking the valley)",
+            "C. Zone C (North terrace directly behind the Great Keep)",
+            "D. Zone D (East courtyard opposite the stone well)",
+            "E. Zone E (South-east corner below the dry moat bridge)",
+            "F. Zone F (Far eastern outer rampart near the chestnut grove)"
+          ],
+          "accepted_answers": [
+            "D",
+            "D. Zone D (East courtyard opposite the stone well)"
+          ],
+          "explanation": "Moved from the west wall for better ventilation, the Medieval Armoury & Forging Workshop now sits at Zone D opposite the courtyard well."
+        },
+        {
+          "number": 17,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Which zone contains the newly planted Herb & Apothecary Garden?",
+          "options": [
+            "A. Zone A (West curtain wall beside the ruined bakehouse ovens)",
+            "B. Zone B (North-west corner tower overlooking the valley)",
+            "C. Zone C (North terrace directly behind the Great Keep)",
+            "D. Zone D (East courtyard opposite the stone well)",
+            "E. Zone E (South-east corner below the dry moat bridge)",
+            "F. Zone F (Far eastern outer rampart near the chestnut grove)"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Zone A (West curtain wall beside the ruined bakehouse ovens)"
+          ],
+          "explanation": "Along the sheltered west curtain wall beside the ruined bakehouse ovens, Zone A holds the Herb & Apothecary Garden."
+        },
+        {
+          "number": 18,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Where should visitors go for the Falconry Mews & Flying Lawn?",
+          "options": [
+            "A. Zone A (West curtain wall beside the ruined bakehouse ovens)",
+            "B. Zone B (North-west corner tower overlooking the valley)",
+            "C. Zone C (North terrace directly behind the Great Keep)",
+            "D. Zone D (East courtyard opposite the stone well)",
+            "E. Zone E (South-east corner below the dry moat bridge)",
+            "F. Zone F (Far eastern outer rampart near the chestnut grove)"
+          ],
+          "accepted_answers": [
+            "F",
+            "F. Zone F (Far eastern outer rampart near the chestnut grove)"
+          ],
+          "explanation": "Visitors walk past the postern gate out to the far eastern outer rampart near the chestnut grove at Zone F."
+        },
+        {
+          "number": 19,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Which zone houses the Archaeological Finds Pavilion?",
+          "options": [
+            "A. Zone A (West curtain wall beside the ruined bakehouse ovens)",
+            "B. Zone B (North-west corner tower overlooking the valley)",
+            "C. Zone C (North terrace directly behind the Great Keep)",
+            "D. Zone D (East courtyard opposite the stone well)",
+            "E. Zone E (South-east corner below the dry moat bridge)",
+            "F. Zone F (Far eastern outer rampart near the chestnut grove)"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Zone C (North terrace directly behind the Great Keep)"
+          ],
+          "explanation": "Back inside the inner walls on the north terrace directly behind the Great Keep lies Zone C, the Archaeological Finds Pavilion."
+        },
+        {
+          "number": 20,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Where is the Courtyard Tea Room & Picnic Shelter situated?",
+          "options": [
+            "A. Zone A (West curtain wall beside the ruined bakehouse ovens)",
+            "B. Zone B (North-west corner tower overlooking the valley)",
+            "C. Zone C (North terrace directly behind the Great Keep)",
+            "D. Zone D (East courtyard opposite the stone well)",
+            "E. Zone E (South-east corner below the dry moat bridge)",
+            "F. Zone F (Far eastern outer rampart near the chestnut grove)"
+          ],
+          "accepted_answers": [
+            "E",
+            "E. Zone E (South-east corner below the dry moat bridge)"
+          ],
+          "explanation": "In the south-east corner just below the dry moat bridge, Zone E houses the Courtyard Tea Room & Picnic Shelter."
+        }
+      ]
+    },
+    {
+      "part": 3,
+      "title": "Part 3: Urban Transport Seminar on Electric Cargo Bikes for Parcel Delivery (Q21–30)",
+      "context": "You will hear two urban-logistics engineering students, Hannah and Owen, discussing their dissertation research comparing electric cargo bikes for inner-city parcel delivery with their tutor, Dr. Patel.",
+      "script_turns": [
+        {
+          "speaker": "Dr. Patel",
+          "text": "Come in, both of you. I've read your fieldwork notes from shadowing parcel couriers in Bristol and central London last week. Before we examine the specific bike platforms, what surprised you most once you actually saw riders operating in live city traffic?"
+        },
+        {
+          "speaker": "Owen",
+          "text": "Honestly, I'd gone in assuming hill climbs would drain the lithium batteries twice as fast as the brochures claimed, forcing midday panic charges. Yet on real urban shifts, battery range barely caused a single hiccup."
+        },
+        {
+          "speaker": "Hannah",
+          "text": "Same here—and I'd originally worried couriers would lose half their afternoon locking bikes up to stop opportunistic parcel theft on the doorstep. Instead, what ate up the most shift time was hunting for legal kerbside unloading gaps and wrestling wide cargo boxes through staggered pedestrian bollards and narrow chicane barriers."
+        },
+        {
+          "speaker": "Owen",
+          "text": "Watching a rider spend four minutes reversing out of a metal barrier designed to keep mopeds off a canal path really opened my eyes. Street furniture slows e-cargo fleets down far more than traffic lights do."
+        },
+        {
+          "speaker": "Dr. Patel",
+          "text": "That's a sharp observational insight—make sure you quantify those dwell-time penalties in your results chapter. Now, I noticed a disagreement in your draft notes about winter battery charging inside urban micro-hubs. Have you resolved that?"
+        },
+        {
+          "speaker": "Hannah",
+          "text": "At first I argued depots should bolt high-voltage fast chargers onto every bike frame so riders could top up during a twenty-minute lunch break. Owen convinced me that's flawed in British winters, though."
+        },
+        {
+          "speaker": "Owen",
+          "text": "Right—when outdoor yards drop near freezing in January, cold lithium-ion cells resist fast charging, and plugging ten high-draw chargers into an old converted railway arch trips the main breaker. Storing standardized removable battery packs inside heated indoor swapping cabinets solves both cold-weather degradation and sudden power spikes."
+        },
+        {
+          "speaker": "Hannah",
+          "text": "I'm completely won over by the heated swapping-cabinet approach now. Riders click a fresh pack in under thirty seconds, and you don't have to ask couriers to lug heavy batteries home to charge in rented flats."
+        },
+        {
+          "speaker": "Dr. Patel",
+          "text": "Very sensible consensus. Let's review the four electric cargo-bike architectures you compared across your depot interviews, so your comparison matrix is watertight. Remember that all four use 250-watt pedal-assist motors cutting out at twenty-five kilometres per hour, so none of them require a commercial vehicle licence anywhere in Europe. Start with the classic Two-Wheeled Long John."
+        },
+        {
+          "speaker": "Owen",
+          "text": "Couriers praised how naturally the Long John leans into corners like an ordinary bicycle. However, its elongated front cargo bed relies on a long steering rod, and riders warned us that the smaller front wheel turns twitchy and struggles for stability whenever crossing wet or uneven tram tracks at speed."
+        },
+        {
+          "speaker": "Hannah",
+          "text": "Next is the Tilting Three-Wheeler. Originally we assumed its twin front wheels would feel clumsy around roundabouts, yet couriers loved how planted it felt on greasy tarmac. Its surprise maintenance headache was rapid wear on hydraulic brake pads—repeated stop-start braking with two hundred kilos on board chews through pads every few weeks on steep cobbled streets."
+        },
+        {
+          "speaker": "Dr. Patel",
+          "text": "Useful fleet-cost detail. What did you make of the enclosed Four-Wheeled Quadricycle?"
+        },
+        {
+          "speaker": "Owen",
+          "text": "You definitely give up narrow cycle-lane shortcuts with a quadricycle, because its width pushes it into general motor traffic. Yet its locked composite box holds nearly two cubic metres of weatherproof cargo volume—practically rivalling a compact diesel van for bulky commercial orders and multi-crate grocery drops."
+        },
+        {
+          "speaker": "Hannah",
+          "text": "And finally, the Modular Trailer-Rig, where a regular electric bicycle tows a self-braking twin-wheel pod. Because the hitch pivots tightly and couriers can uncouple the pod to wheel it straight into pedestrianised courtyards by hand, it proved easily the best option for narrow historic alleys where rigid frames simply get wedged."
+        },
+        {
+          "speaker": "Dr. Patel",
+          "text": "Clear, well-differentiated profiles across all four models. Turning to your policy evaluation in Chapter Four: several UK councils now offer purchase grants covering a third of a new cargo bike's sticker price. Are you recommending they expand those vehicle rebates?"
+        },
+        {
+          "speaker": "Hannah",
+          "text": "Not on their own, no. Subsidising the bike hardware misses the real structural bottleneck. Sky-high central commercial rents still force parcel operators to lease sorting sheds out by the ring road, miles from dense delivery postcodes—and once couriers spend half an hour pedalling in from the suburbs, e-bikes lose their speed advantage over vans."
+        },
+        {
+          "speaker": "Owen",
+          "text": "Exactly. Rather than just handing out bike rebates, councils would achieve far more by converting underused basement floors of municipal multi-storey car parks into affordable parcel transfer hubs right inside city centres."
+        },
+        {
+          "speaker": "Dr. Patel",
+          "text": "Strong policy critique. Let's finalise your GPS route-logging protocol before Friday. You originally proposed tracking 40 couriers for one single week. I'm glad you reconsidered, because a dry seven-day snapshot tells us nothing about rain delays."
+        },
+        {
+          "speaker": "Owen",
+          "text": "We've switched the sample to 18 couriers logged continuously across four full weeks instead, which captures both weekday commercial peaks and wet-weather shifts without overwhelming our data-cleaning script."
+        },
+        {
+          "speaker": "Dr. Patel",
+          "text": "And double-check your core economic metric. Comparing raw operating cost per kilometre flatters diesel vans on fast orbital roads. Inside a congested city centre, what's the fairer benchmark?"
+        },
+        {
+          "speaker": "Hannah",
+          "text": "Total operating cost per parcel delivered—because cargo bikes drop more stops per hour on dense streets even though their daily mileage is lower."
+        },
+        {
+          "speaker": "Dr. Patel",
+          "text": "Spot on. One last administrative date: before SwiftLeaf Logistics releases raw GPS traces, you must strip residential postcodes and file your anonymised data-sharing protocol with the faculty ethics panel. Don't leave it until 29 May—the committee recesses early for exam marking, so your hard submission deadline is 22 May."
+        }
+      ],
+      "questions": [
+        {
+          "number": 21,
+          "type": "MCQ",
+          "prompt": "What surprised Hannah and Owen most during their fieldwork shadowing city cargo-bike couriers?",
+          "options": [
+            "A. Steep hills depleted lithium batteries much faster than brochures suggested",
+            "B. Riders lost considerable time locking bikes to prevent doorstep parcel theft",
+            "C. Street barriers and scarce kerbside unloading spots caused the heaviest delays"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Street barriers and scarce kerbside unloading spots caused the heaviest delays"
+          ],
+          "explanation": "Neither battery range nor theft proved problematic; instead, finding legal kerbside gaps and manoeuvring through staggered bollards caused the biggest delays."
+        },
+        {
+          "number": 22,
+          "type": "MCQ",
+          "prompt": "Which winter battery strategy do Hannah and Owen ultimately agree works best for urban micro-hubs?",
+          "options": [
+            "A. Bolting high-voltage fast chargers onto individual bike frames for lunchtime boosts",
+            "B. Keeping standardized removable batteries inside heated indoor swapping cabinets",
+            "C. Allowing couriers to charge lightweight battery packs overnight at home"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Keeping standardized removable batteries inside heated indoor swapping cabinets"
+          ],
+          "explanation": "Hannah abandons frame-mounted fast chargers and agrees with Owen that heated indoor swapping cabinets prevent winter cell degradation and tripped depot breakers."
+        },
+        {
+          "number": 23,
+          "type": "MATCHING",
+          "prompt": "Match the Two-Wheeled Long John to its key operational characteristic identified in the seminar:",
+          "options": [
+            "A. Ideal for tight historic alleys because its hitch pivots sharply and detaches by hand",
+            "B. Suffers accelerated hydraulic brake-pad wear under heavy stop-start loads",
+            "C. Triggers commercial vehicle licensing rules across several European cities",
+            "D. Delivers weatherproof cargo capacity close to that of a compact diesel van",
+            "E. Feels unstable when crossing wet or uneven tram tracks at speed"
+          ],
+          "accepted_answers": [
+            "E",
+            "E. Feels unstable when crossing wet or uneven tram tracks at speed"
+          ],
+          "explanation": "Owen explains that the Long John's elongated steering linkage and smaller front wheel become twitchy and unstable on wet or uneven tram tracks."
+        },
+        {
+          "number": 24,
+          "type": "MATCHING",
+          "prompt": "Match the Tilting Three-Wheeler to its key operational characteristic identified in the seminar:",
+          "options": [
+            "A. Ideal for tight historic alleys because its hitch pivots sharply and detaches by hand",
+            "B. Suffers accelerated hydraulic brake-pad wear under heavy stop-start loads",
+            "C. Triggers commercial vehicle licensing rules across several European cities",
+            "D. Delivers weatherproof cargo capacity close to that of a compact diesel van",
+            "E. Feels unstable when crossing wet or uneven tram tracks at speed"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Suffers accelerated hydraulic brake-pad wear under heavy stop-start loads"
+          ],
+          "explanation": "Hannah notes that while couriers liked the trike's balance, heavy stop-start braking wore through hydraulic brake pads every few weeks."
+        },
+        {
+          "number": 25,
+          "type": "MATCHING",
+          "prompt": "Match the Four-Wheeled Quadricycle to its key operational characteristic identified in the seminar:",
+          "options": [
+            "A. Ideal for tight historic alleys because its hitch pivots sharply and detaches by hand",
+            "B. Suffers accelerated hydraulic brake-pad wear under heavy stop-start loads",
+            "C. Triggers commercial vehicle licensing rules across several European cities",
+            "D. Delivers weatherproof cargo capacity close to that of a compact diesel van",
+            "E. Feels unstable when crossing wet or uneven tram tracks at speed"
+          ],
+          "accepted_answers": [
+            "D",
+            "D. Delivers weatherproof cargo capacity close to that of a compact diesel van"
+          ],
+          "explanation": "Owen explains its enclosed composite box offers nearly two cubic metres of weatherproof volume, practically rivalling a compact diesel van."
+        },
+        {
+          "number": 26,
+          "type": "MATCHING",
+          "prompt": "Match the Modular Trailer-Rig to its key operational characteristic identified in the seminar:",
+          "options": [
+            "A. Ideal for tight historic alleys because its hitch pivots sharply and detaches by hand",
+            "B. Suffers accelerated hydraulic brake-pad wear under heavy stop-start loads",
+            "C. Triggers commercial vehicle licensing rules across several European cities",
+            "D. Delivers weatherproof cargo capacity close to that of a compact diesel van",
+            "E. Feels unstable when crossing wet or uneven tram tracks at speed"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Ideal for tight historic alleys because its hitch pivots sharply and detaches by hand"
+          ],
+          "explanation": "Hannah highlights that its sharply pivoting hitch and detachable hand-wheeled pod make it best suited to narrow historic alleys."
+        },
+        {
+          "number": 27,
+          "type": "MCQ",
+          "prompt": "Why do Hannah and Owen consider council cargo-bike purchase grants insufficient on their own?",
+          "options": [
+            "A. Expensive city-centre property rents still push parcel hubs too far from delivery areas",
+            "B. Operators spend rebates on oversized vehicles that congest narrow cycle lanes",
+            "C. Independent couriers are discouraged by lengthy local authority paperwork"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Expensive city-centre property rents still push parcel hubs too far from delivery areas"
+          ],
+          "explanation": "Hannah argues high commercial rents force sorting sheds out to ring roads, stripping e-bikes of their speed advantage in dense centres."
+        },
+        {
+          "number": 28,
+          "type": "FILL_BLANK",
+          "prompt": "Revised number of couriers to be logged over four weeks in the GPS trial: ______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "18"
+          ],
+          "explanation": "They originally planned to track 40 couriers for one week, then switched to 18 couriers across four full weeks."
+        },
+        {
+          "number": 29,
+          "type": "FILL_BLANK",
+          "prompt": "Core financial benchmark chosen to compare cargo bikes with diesel vans in dense zones: operating cost per ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "parcel"
+          ],
+          "explanation": "Rather than cost per kilometre, Hannah confirms they will measure total operating cost per parcel delivered."
+        },
+        {
+          "number": 30,
+          "type": "FILL_BLANK",
+          "prompt": "Final deadline to submit the anonymised data-sharing protocol to the ethics panel: ______ May (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "22"
+          ],
+          "explanation": "Dr. Patel warns not to wait until 29 May because the committee recesses early; the hard deadline is 22 May."
+        }
+      ]
+    },
+    {
+      "part": 4,
+      "title": "Part 4: District Geothermal Heating Networks in Northern Europe (Q31–40)",
+      "context": "You will hear part of a civil-and-energy-engineering lecture examining how non-volcanic northern European cities harness deep geothermal aquifers for municipal district heating.",
+      "script_turns": [
+        {
+          "speaker": "Prof. Alistair McLeod",
+          "text": "Good morning, everyone. When most people hear the phrase geothermal energy, they immediately picture steaming geysers in Iceland or volcanic rift valleys in East Africa, where superheated magma lies barely a kilometre below ground. Yet some of Europe's fastest-growing geothermal installations sit beneath decidedly non-volcanic plains—in Denmark, the Netherlands, northern Germany, and the Paris Basin. Here, there aren't any volcanoes at all; instead, ancient sedimentary basins trap deep saline aquifers warmed steadily by natural terrestrial heat flow. While that water is rarely hot enough to spin steam turbines economically, it's ideally suited to municipal district heating networks warming entire apartment blocks."
+        },
+        {
+          "speaker": "Prof. Alistair McLeod",
+          "text": "Firstly, let's clarify the closed-loop subsurface architecture that makes modern urban geothermal sustainable over decades. You can't simply pump warm mineral water to the surface, extract its heat, and discharge the cooled effluent into a local river—that would trigger ecological thermal pollution and rapidly depressurise the underground reservoir. Instead, engineers drill a paired borehole arrangement known as a doublet. One production well draws warm brine upwards to a central surface heat exchanger, which transfers warmth cleanly into an insulated freshwater city pipe loop. Immediately afterwards, a second reinjection well returns the cooled brine back down into the exact same geological horizon, maintaining reservoir pressure and sustaining output for fifty years or more."
+        },
+        {
+          "speaker": "Prof. Alistair McLeod",
+          "text": "Secondly, geological siting dictates whether a city can tap this resource without prohibitive pumping costs. Across the North European Plain and the Danish Basin, engineers primarily target porous sandstone beds buried between two and three kilometres beneath street level, sealed overhead by impermeable claystone caps. At those depths, aquifer temperatures typically sit between 65 and 90 degrees Celsius. Crucially, thermodynamics strongly favours direct heating over electricity generation at moderate temperatures: whereas a binary geothermal power station converts barely fifteen percent of low-grade heat into kilowatt-hours, feeding warm aquifers straight into district heating achieves thermal conversion efficiencies exceeding 85 percent."
+        },
+        {
+          "speaker": "Prof. Alistair McLeod",
+          "text": "However, engineering a reliable surface plant is far trickier than simply connecting a deep pipe to a municipal radiator grid. Subsurface brines trapped for millions of years aren't pure spring water; in parts of northern Germany and the Netherlands, they carry up to ten times the dissolved salt content of seawater, laced with dissolved carbon dioxide, hydrogen sulphide, and silica. As hot brine loses temperature or drops in pressure inside the heat exchanger, dissolved gases escape out of solution, upsetting chemical equilibrium and causing hard mineral scaling to crust over valves and narrow pipe walls. To prevent degassing and rapid scaling, operators keep the entire primary brine loop sealed under continuous high pressure from wellhead to reinjection pump. Furthermore, because chloride-rich brine aggressively pits conventional carbon steel, engineers frequently specify corrosion-resistant titanium plates inside heat exchangers alongside glass-fibre-reinforced composite borehole casings."
+        },
+        {
+          "speaker": "Prof. Alistair McLeod",
+          "text": "Turning now to surface integration inside historic European cities, engineers face a striking mismatch between underground supply and ageing building stock. Nineteenth-century masonry tenements in Munich or Copenhagen were originally plumbed with small cast-iron radiators needing supply water around 90 degrees Celsius during bitter winter cold snaps. Yet many northern European aquifers deliver closer to 65 degrees at the wellhead. In contrast to the disruptive and costly option of ripping out radiators across tens of thousands of flats, modern utilities pair deep geothermal baseload with large industrial absorption heat pumps that boost supply temperatures on freezing nights. They also construct towering insulated hot-water buffer tanks beside energy centres, storing surplus geothermal warmth overnight so morning shower and heating surges can be met without firing fossil-gas backup boilers."
+        },
+        {
+          "speaker": "Prof. Alistair McLeod",
+          "text": "Furthermore, the most formidable barrier to wider deployment across Europe isn't actually mechanical engineering—it's upfront geological finance. Drilling a single deep doublet costs anywhere from twelve to twenty million euros before operators know with certainty whether the rock at two and a half kilometres has enough natural permeability for strong flow rates. Private banks naturally balk at financing dry-hole risk. Consequently, pioneering countries such as France and the Netherlands established public-private geological risk funds, which reimburse municipal utilities for up to eighty percent of exploration drilling expenditure whenever a borehole fails to meet pre-agreed flow and temperature thresholds."
+        },
+        {
+          "speaker": "Prof. Alistair McLeod",
+          "text": "Nevertheless, financial de-risking alone won't guarantee smooth project approvals if local residents fear induced earth tremors. High-profile deep granite projects near Basel and Strasbourg previously triggered felt seismic events after fluids were forced into stressed crystalline bedrock under extreme pressure. To maintain public trust across northern Europe's softer sedimentary basins, operators now map hidden subsurface faults in high resolution via 3D seismic reflection surveys before a drill rig ever arrives on site, and enforce automated monitoring systems that throttle injection pumps immediately if micro-tremors approach strict ground-velocity limits."
+        },
+        {
+          "speaker": "Prof. Alistair McLeod",
+          "text": "In conclusion, deep district geothermal heating is clearly not a universal blueprint for every village or dispersed suburban estate. Excavating roads and laying twin pre-insulated steel mains only repays its massive civil-engineering capital cost where dense urban neighbourhoods generate high annual heat demand per metre of street trench. Yet across northern Europe's compact metropolitan cores, pairing deep sedimentary doublets with existing district heating grids delivers weather-independent, century-scale baseload warmth—quietly turning ancient aquifers beneath city pavements into one of the most resilient pillars of urban decarbonisation."
+        }
+      ],
+      "questions": [
+        {
+          "number": 31,
+          "type": "FILL_BLANK",
+          "prompt": "Paired production-and-reinjection well system that sustains reservoir pressure: a ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "doublet"
+          ],
+          "explanation": "Prof. McLeod explains engineers drill a paired borehole arrangement called a doublet to extract hot brine and reinject cooled brine."
+        },
+        {
+          "number": 32,
+          "type": "FILL_BLANK",
+          "prompt": "Porous sedimentary rock layer commonly targeted two to three kilometres beneath northern European cities: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "sandstone"
+          ],
+          "explanation": "Across the North European Plain and Danish Basin, engineers primarily target porous sandstone beds sealed by claystone caps."
+        },
+        {
+          "number": 33,
+          "type": "FILL_BLANK",
+          "prompt": "Thermal conversion efficiency exceeded when moderate-temperature aquifers feed direct district heating: ______ percent (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "85"
+          ],
+          "explanation": "Whereas binary power plants reach barely 15 percent, direct district heating achieves thermal conversion efficiencies exceeding 85 percent."
+        },
+        {
+          "number": 34,
+          "type": "MCQ",
+          "prompt": "Why do geothermal operators keep the primary subsurface brine circuit under continuous high pressure?",
+          "options": [
+            "A. To raise the brine's temperature before it enters municipal heating pipes",
+            "B. To prevent dissolved gases escaping and triggering mineral scaling inside equipment",
+            "C. To minimise electricity consumption by deep submersible circulation pumps"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. To prevent dissolved gases escaping and triggering mineral scaling inside equipment"
+          ],
+          "explanation": "Pressure drops allow dissolved gases to escape out of solution, causing hard mineral scaling; maintaining continuous high pressure prevents degassing and scaling."
+        },
+        {
+          "number": 35,
+          "type": "FILL_BLANK",
+          "prompt": "Corrosion-resistant metal specified for heat-exchanger plates exposed to salty chloride brine: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "titanium"
+          ],
+          "explanation": "Because chloride-rich brine pits carbon steel, engineers frequently specify corrosion-resistant titanium plates inside heat exchangers."
+        },
+        {
+          "number": 36,
+          "type": "FILL_BLANK",
+          "prompt": "Lower end of the typical wellhead temperature range for northern European deep aquifers: ______ degrees Celsius (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "65"
+          ],
+          "explanation": "Prof. McLeod notes northern European aquifer temperatures typically sit between 65 and 90 degrees Celsius, often delivering closer to 65 degrees at the wellhead."
+        },
+        {
+          "number": 37,
+          "type": "FILL_BLANK",
+          "prompt": "Insulated thermal-storage vessels built beside energy centres to handle morning heating surges: buffer ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "tanks"
+          ],
+          "explanation": "Utilities construct towering insulated hot-water buffer tanks to store overnight geothermal warmth for morning heating surges."
+        },
+        {
+          "number": 38,
+          "type": "FILL_BLANK",
+          "prompt": "State-backed financial scheme in France and the Netherlands covering up to eighty percent of failed drilling costs: geological risk ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "funds"
+          ],
+          "explanation": "France and the Netherlands created public-private geological risk funds to reimburse utilities when a borehole fails flow or temperature targets."
+        },
+        {
+          "number": 39,
+          "type": "FILL_BLANK",
+          "prompt": "Hidden underground geological features mapped by 3D seismic surveys prior to drilling: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "faults"
+          ],
+          "explanation": "To prevent induced tremors, operators map hidden subsurface faults via 3D seismic reflection surveys before drilling begins."
+        },
+        {
+          "number": 40,
+          "type": "MCQ",
+          "prompt": "What key economic condition does the lecturer identify as essential for deep district geothermal networks to pay back?",
+          "options": [
+            "A. Proximity to volcanic strata containing water hotter than 100 degrees Celsius",
+            "B. Access to cheap off-peak wind electricity for deep reinjection pumps",
+            "C. Compact urban housing density that justifies laying buried insulated mains"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Compact urban housing density that justifies laying buried insulated mains"
+          ],
+          "explanation": "Prof. McLeod concludes that excavating roads and laying twin pre-insulated mains only pays back in dense urban neighbourhoods with high heat demand per metre of street."
+        }
+      ]
+    }
+  ]
+}

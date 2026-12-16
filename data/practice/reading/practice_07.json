@@ -1,0 +1,540 @@
+{
+  "mock_number": 7,
+  "exam_standard": "2026 CD-IELTS",
+  "pool_type": "practice_bank",
+  "difficulty_tier": "hard_band9",
+  "slug": "academic-hard-practice-07",
+  "title": "Hard Practice 07 — Andean Salt Terraces, Metamaterial Thermal Cloaks & Judicial Alibis",
+  "exam_track": "Academic",
+  "duration_minutes": 60,
+  "passages_json": [
+    {
+      "id": "p1",
+      "title": "Passage 1: Brine-Channel Crystallisation Ponds at Pre-Inca Maras Salt Terraces (Q1–13)",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "High above Peru's Sacred Valley, at roughly 3,380 metres elevation along the arid flank of Qaqawiñay Canyon, more than three thousand stepped evaporation basins cascade down a steep alluvial ravine at Salineras de Maras. Unlike coastal saltworks reliant on tidal seawater or broad lowland salars fed by seasonal snowmelt, this highland complex draws exclusively from a single warm hypersaline subterranean spring—known in Quechua as Qoripujio—emerging along deep tectonic fractures from Jurassic evaporite halite beds buried beneath the Cordillera Vilcanota. Discharging at a remarkably steady twenty-five degrees Celsius with dissolved sodium chloride approaching chemical saturation, the underground spring flows continuously throughout the year regardless of severe Andean dry-season droughts. Geoarchaeological radiocarbon dating of organic residues embedded inside lower clay-liner strata confirms that pre-Inca Chanapata and Killke agrarian communities had already terraced the upper canyon walls centuries before the Inca empire consolidated administrative control over Cusco."
+        },
+        {
+          "label": "B",
+          "text": "Converting jagged canyon slopes into a functioning solar-evaporation cascade demanded refined empirical mastery of open-channel hydraulics without mortar, pumps, or metallic valves. Primary arterial conduits cut into compacted earth and dressed limestone trace gentle contour gradients along the ravine perimeter, branching repeatedly into narrower tertiary feeders barely ten centimetres across. Rather than installing mechanical sluices, local salt harvesters—known as salineros—control brine delivery into each polygonal basin using removable earthen stoppers fashioned from wet clay and bundled ichu grass. Once an individual terrace fills to a shallow depth of roughly five centimetres, the inlet notch is plugged so fierce high-altitude solar radiation and katabatic canyon breezes drive rapid evaporation. Because every pond sits slightly below its uphill neighbour, uncontrolled spillover from mismanaged upper tiers would rapidly dilute crystallising crusts downstream; consequently, calibrating spillway levels requires constant collective coordination across adjacent family plots."
+        },
+        {
+          "label": "C",
+          "text": "What elevates Maras beyond crude brine drying is its tacit exploitation of fractional precipitation governed by contrasting mineral solubilities across progressive concentration stages. As intense Andean sunlight concentrates the trapped hypersaline solution, sparingly soluble calcium carbonate and gypsum precipitate first across the basin bed, depositing a dense calcareous seal that prevents porous earthen substrates from leaking precious brine. Only after substantial further evaporation does halite—pure sodium chloride—nucleate along the water-air interface as fragile hopper-shaped flakes prized commercially as flor de sal, before settling into stratified pinkish-white crystalline layers subtly tinted by trace iron oxides and magnesium complexes leached from surrounding red-bed shales. Seasoned harvesters judge brine turbidity, surface crust sheen, and crystal-edge geometry purely by eye, halting their wooden scrapers just millimetres above the bitter, magnesium-concentrated residual mother liquor—termed bittern—which is flushed through drainage notches to protect culinary flavour."
+        },
+        {
+          "label": "D",
+          "text": "Archival ethnohistorical studies by Andean scholars such as Sabine MacCormack and contemporary anthropologists demonstrate that the Maras saltworks survived both Inca imperial expansion and Spanish colonial fiscal extraction largely through a resilient communal tenure regime rooted in reciprocal kinship obligations. Under the traditional ayllu governance structure still administered by the Maras cooperative, individual households do not possess alienable private deeds to specific ponds; instead, member families inherit revocable usufruct rights contingent on contributing reciprocal communal labour—faena—toward desilting feeder canals and rebuilding landslide-damaged terrace rims. While several early colonial chroniclers assumed that Inca state bureaucrats had centrally engineered and confiscated the entire canyon to supply imperial garrisons and highland llama caravans, modern audits of sixteenth-century judicial petitions show that local Maras and Pichingoto lineages retained operational autonomy, fulfilling state obligations by delivering measured ceramic loaves of dried salt rather than ceding direct stewardship of the spring."
+        },
+        {
+          "label": "E",
+          "text": "Although the Qoripujio spring discharges without interruption, viable salt harvesting remains strictly governed by the highland dry season spanning May through November. During the austral summer monsoon, torrential afternoon cloudbursts inundate the shallow pans, dissolving nascent halite crusts and washing suspended clay sediment down the canyon steps. Rather than attempting uneconomic year-round crystallisation, salineros dedicate the wet-season interlude to reconstructing slumped dry-stone retaining walls and tamping fresh impermeable clay into leaky basin floors before clear skies return. During peak dry months, each pond undergoes successive refill-and-evaporation cycles over roughly four weeks until a dense crystalline slab approximately eight centimetres thick accumulates. Workers then harvest three distinct commercial strata sequentially, separating delicate gourmet pink crystals near the upper crust from coarser industrial-grade salt scraped near the mineral bed for livestock supplements and leather curing."
+        },
+        {
+          "label": "F",
+          "text": "In the twenty-first century, however, this millennium-old socio-hydrological landscape confronts intersecting ecological and commercial pressures that test its communal resilience. Accelerating residential growth across the plateau above Maras has introduced untreated septic seepage into shallow karst aquifers, leading hydrogeologists to warn that gradual nitrate infiltration could eventually threaten the spring's prized mineral purity—even though deep fault-bounded brine conduits have thus far shielded the primary discharge from severe surface contamination. Concurrently, surging heritage tourism prompted cooperative leaders in 2019 to prohibit visitors from stepping onto narrow earthen walkways after heavy footfall crumbled dividing walls and introduced microplastic fragments into crystallising basins. Debate continues among Peruvian heritage specialists over whether exporting premium pink culinary salt to overseas luxury markets strengthens traditional cooperative stewardship or inadvertently encourages intensified extraction schedules at the expense of patient long-term terrace upkeep."
+        }
+      ],
+      "questions": [
+        {
+          "number": 1,
+          "type": "TFNG",
+          "prompt": "The underground saltwater source feeding Maras maintains a steady flow even during arid highland months.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["TRUE"],
+          "explanation": "Paragraph A states that the warm hypersaline subterranean spring Qoripujio flows continuously throughout the year regardless of severe Andean dry-season droughts."
+        },
+        {
+          "number": 2,
+          "type": "TFNG",
+          "prompt": "Radiocarbon findings indicate that salt terracing in Qaqawiñay Canyon began only after the Inca empire established rule over Cusco.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["FALSE"],
+          "explanation": "Paragraph A explains that radiocarbon dating of clay-liner strata confirms Chanapata and Killke communities terraced the upper canyon walls centuries before the Inca empire consolidated control over Cusco."
+        },
+        {
+          "number": 3,
+          "type": "TFNG",
+          "prompt": "Poorly managed water levels in higher terraces can disrupt crystal formation inside ponds situated further down the slope.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["TRUE"],
+          "explanation": "Paragraph B notes that uncontrolled spillover from mismanaged upper tiers would rapidly dilute crystallising crusts downstream."
+        },
+        {
+          "number": 4,
+          "type": "TFNG",
+          "prompt": "Spanish colonial officials levied heavier salt tribute demands on Pichingoto lineages than on neighbouring agricultural communities.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["NOT GIVEN"],
+          "explanation": "Paragraph D reports that Maras and Pichingoto lineages fulfilled state obligations with measured ceramic loaves of dried salt, without comparing their tribute burden against neighbouring agricultural communities."
+        },
+        {
+          "number": 5,
+          "type": "TFNG",
+          "prompt": "Untreated sewage from expanding uphill settlements has already severely polluted the deep brine conduits supplying Qoripujio.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["FALSE"],
+          "explanation": "Paragraph F states that deep fault-bounded brine conduits have thus far shielded the primary discharge from severe surface contamination, despite hydrogeologists warning of potential future nitrate infiltration."
+        },
+        {
+          "number": 6,
+          "type": "FILL_BLANK",
+          "prompt": "Deep geological formations beneath the Cordillera Vilcanota from which the subterranean spring dissolves its sodium chloride: evaporite ______ beds (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["halite"],
+          "explanation": "Paragraph A identifies the spring's source as Jurassic evaporite halite beds buried deep beneath the Cordillera Vilcanota."
+        },
+        {
+          "number": 7,
+          "type": "FILL_BLANK",
+          "prompt": "Natural plant material combined with wet clay to form removable inlet stoppers in place of metal sluices: ______ grass (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["ichu"],
+          "explanation": "Paragraph B notes that salineros plug basin inlets using removable earthen stoppers fashioned from wet clay and bundled ichu grass."
+        },
+        {
+          "number": 8,
+          "type": "FILL_BLANK",
+          "prompt": "Bitter magnesium-rich residual liquid flushed from evaporation basins so it does not spoil culinary salt: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["bittern"],
+          "explanation": "Paragraph C identifies the bitter, magnesium-concentrated residual mother liquor flushed through drainage notches as bittern."
+        },
+        {
+          "number": 9,
+          "type": "FILL_BLANK",
+          "prompt": "Reciprocal communal work duty that household members must contribute to maintain inherited usage rights over ponds: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["faena"],
+          "explanation": "Paragraph D explains that member families inherit revocable usufruct rights contingent on contributing reciprocal communal labour—faena."
+        },
+        {
+          "number": 10,
+          "type": "FILL_BLANK",
+          "prompt": "Year in which cooperative leaders barred tourists from walking along narrow earthen paths separating the evaporation basins: ______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": ["2019"],
+          "explanation": "Paragraph F reports that surging heritage tourism prompted cooperative leaders in 2019 to prohibit visitors from stepping onto narrow earthen walkways."
+        },
+        {
+          "number": 11,
+          "type": "MCQ",
+          "prompt": "Why is the early precipitation of calcium carbonate and gypsum advantageous for pond operation in Paragraph C?",
+          "options": [
+            "A. It tints surface halite flakes with trace iron complexes sought by gourmet buyers",
+            "B. It neutralises bitter magnesium compounds so residual brine does not need draining",
+            "C. It forms a mineral barrier across the floor that stops brine seeping through earthen beds",
+            "D. It accelerates evaporation speed during cool overcast canyon afternoons"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. It forms a mineral barrier across the floor that stops brine seeping through earthen beds"
+          ],
+          "explanation": "Paragraph C explains that calcium carbonate and gypsum precipitate first across the basin bed, depositing a dense calcareous seal that prevents porous earthen substrates from leaking brine."
+        },
+        {
+          "number": 12,
+          "type": "MCQ",
+          "prompt": "What do modern examinations of sixteenth-century legal petitions suggest about the historical management of Maras?",
+          "options": [
+            "A. Indigenous Maras and Pichingoto families kept daily control while paying tribute in dried salt",
+            "B. Inca imperial administrators replaced ayllu usufruct customs with transferable private land deeds",
+            "C. Colonial tax collectors permanently confiscated the spring to supply Cusco military outposts",
+            "D. Neighbouring highland clans took over maintenance whenever landslides breached primary canals"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Indigenous Maras and Pichingoto families kept daily control while paying tribute in dried salt"
+          ],
+          "explanation": "Paragraph D notes that modern audits of sixteenth-century judicial petitions show local Maras and Pichingoto lineages retained operational autonomy and fulfilled obligations with measured ceramic loaves of dried salt."
+        },
+        {
+          "number": 13,
+          "type": "MCQ",
+          "prompt": "How do salineros adapt their work routines to the summer monsoon season described in Paragraph E?",
+          "options": [
+            "A. They erect reed shelters over shallow basins so gourmet crystal harvests continue uninterrupted",
+            "B. They divert the Qoripujio discharge into underground limestone cisterns until May",
+            "C. They shift production exclusively toward coarse industrial salt intended for hide tanning",
+            "D. They suspend harvesting and use the rainy months to repair stone walls and reline leaking ponds"
+          ],
+          "accepted_answers": [
+            "D",
+            "D. They suspend harvesting and use the rainy months to repair stone walls and reline leaking ponds"
+          ],
+          "explanation": "Paragraph E explains that rather than attempting uneconomic year-round crystallisation during monsoon downpours, salineros dedicate the wet-season interlude to rebuilding dry-stone retaining walls and tamping fresh clay into leaky floors."
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "title": "Passage 2: Anisotropic Layered Composites for Directional Heat-Flux Shielding (Q14–26)",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Modern high-density microelectronics, hypersonic aerospace leading edges, and solid-state traction batteries confront a persistent thermodynamic bottleneck: waste heat generated inside compact assemblies seldom respects fragile adjacent components. As three-dimensional chip stacking and compact power inverters pack escalating thermal flux densities into ever-narrower enclosures, conventional thermal engineering still relies heavily on isotropic insulators—materials such as silica aerogels or porous ceramic foams whose thermal conductivity remains identical along every spatial axis. Although thickening an isotropic barrier slows heat transfer across an interface, it inevitably traps thermal energy inside neighbouring power sources, driving local temperatures upward until silicon processors throttle or polymer separators degrade. Over the past fifteen years, condensed-matter physicists have therefore explored a counterintuitive alternative adapted from transformation optics: instead of passively obstructing heat, engineered metamaterial cloaks bend conductive thermal flux smoothly around a sheltered central cavity, guiding energy downstream as though the protected object were thermally absent."
+        },
+        {
+          "label": "B",
+          "text": "The analytical blueprint for thermal cloaking emerged in 2008 when physicist C. Z. Fan and collaborators extended coordinate-transformation mathematics—originally formulated to steer electromagnetic microwaves around invisible cylinders—to Fourier's law of heat conduction. Unlike light waves, which travel as oscillating electromagnetic fields capable of phase interference, diffusive heat obeys a parabolic partial differential equation devoid of wave superposition and governed strictly by irreversible entropy production. Nonetheless, Fan's team demonstrated that mathematically stretching a virtual coordinate mesh outward from a central point maps seamlessly onto an exact spatially graded thermal conductivity tensor: radial conductivity must drop close to zero near the inner cavity rim while azimuthal conductivity running around the circumference rises sharply. When an annular shell satisfies this directional ratio, steady-state isotherms curve effortlessly around the protected interior without perturbing external temperature profiles outside the cloak, leaving downstream infrared sensors unable to discern any thermal shadow cast by the hidden core."
+        },
+        {
+          "label": "C",
+          "text": "Translating continuous mathematical tensors into tangible engineering hardware initially seemed formidable because no homogeneous natural crystal displays smooth, radially varying conductivity spanning several orders of magnitude. A pivotal fabrication advance arrived in 2012 when Sébastien Guenneau and colleagues proved through effective-medium theory that an ideal continuous thermal metamaterial can be approximated with striking accuracy using concentric alternating layers of two commonplace off-the-shelf solids—such as highly conductive copper and low-conductivity polydimethylsiloxane (PDMS) elastomer—whose conductivity contrast spans more than three orders of magnitude. Because thermal energy flows effortlessly along continuous metallic rings yet encounters steep resistance when traversing insulating polymer bands radially, the laminated stack reproduces effective-medium anisotropy without demanding intricate nanoscale lithography. Early benchtop prototypes machined from interleaved brass and epoxy plates swiftly confirmed that a central thermocouple remained thermally undisturbed while external heat bypassed the cavity cleanly, establishing layered composites as a viable manufacturing pathway."
+        },
+        {
+          "label": "D",
+          "text": "Yet specialists in applied heat-transfer engineering soon cautioned that impressive steady-state infrared thermographs conceal acute shortcomings under realistic transient operating conditions. Whereas steady conduction depends solely on thermal conductivity, abrupt heating pulses—such as sudden microprocessor power surges or atmospheric re-entry shocks—are governed by thermal diffusivity, which hinges equally on volumetric heat capacity, a parameter that standard bilayer laminates rarely match simultaneously against surrounding host substrates. Consequently, rapid thermal fluctuations routinely provoke noticeable phase lags and ghost hot-spots outside the cloak perimeter, betraying the shielded cavity long before steady equilibrium establishes. Furthermore, as designers shrink concentric rings to sub-millimetre dimensions for semiconductor packaging, microscopic surface roughness and lattice mismatch between dissimilar layers generate parasitic Kapitza boundary resistance, scattering heat-carrying phonons and eroding the high azimuthal conductivity required for clean lateral flux diversion."
+        },
+        {
+          "label": "E",
+          "text": "To transcend the fixed geometry of passive laminates, contemporary research has pivoted toward tunable thermal composites capable of reconfiguring directional heat paths dynamically. Several university groups have constructed bilayer lattices incorporating shape-memory alloy hinges or phase-change vanadium dioxide films whose thermal conductivity jumps abruptly across narrow threshold temperatures, allowing a single shell to switch autonomously between thermal shielding and localized heat concentration without external pumps. Parallel investigations embed convective microfluidic channels inside porous copper rings, enabling miniature actuators to modulate directional conductance continuously in response to shifting thermal loads across aircraft avionics bays. Nevertheless, aerospace reliability engineers warn that introducing circulating liquids or repeated crystalline phase transitions reintroduces cyclic fatigue, hysteretic drift, and sealing leaks—precisely the mechanical failure modes that passive solid-state composites were originally praised for eliminating."
+        },
+        {
+          "label": "F",
+          "text": "Notwithstanding sensationalist media analogies with science-fiction invisibility cloaks, materials scientists increasingly concur that the foremost commercial utility of anisotropic thermal composites lies not in battlefield stealth, but in pragmatic directional heat routing inside densely packed power electronics and electric-vehicle battery packs. By laminating thin graphite-epoxy shells around heat-sensitive lithium-ion cells or optical transceivers, thermal architects can channel runaway warmth laterally away from vulnerable neighbours toward dedicated liquid-cooled cold plates—curbing cascading thermal propagation without bulky vapour chambers. Even so, transitioning laboratory demonstrators into high-volume automotive production requires mastering tight machining tolerances and preventing adhesive delamination across thousands of freeze-thaw operating cycles. Until automated roll-to-roll lamination substantially reduces unit costs, directional thermal metamaterials will likely remain concentrated in aerospace instrumentation, defence infrared decoys, and premium server racks rather than everyday consumer appliances."
+        }
+      ],
+      "questions": [
+        {
+          "number": 14,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the best heading for Paragraph B (Directional Heat-Flux Shielding):",
+          "options": [
+            "i. Replicating ideal directional conductivity with stacked ordinary solids",
+            "ii. Switchable thermal shells and their renewed durability risks",
+            "iii. Why natural single crystals outperform multi-layer stacks in aircraft",
+            "iv. Adapting spatial coordinate mathematics to guide diffusive heat around a core",
+            "v. Eliminating interfacial phonon scattering through cryogenic cooling",
+            "vi. Practical industrial applications and production barriers beyond stealth hype"
+          ],
+          "accepted_answers": [
+            "iv",
+            "iv. Adapting spatial coordinate mathematics to guide diffusive heat around a core"
+          ],
+          "explanation": "Paragraph B outlines Fan and collaborators' 2008 adaptation of coordinate-transformation mathematics to Fourier's law so steady-state isotherms curve around a protected cavity."
+        },
+        {
+          "number": 15,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the best heading for Paragraph C (Directional Heat-Flux Shielding):",
+          "options": [
+            "i. Replicating ideal directional conductivity with stacked ordinary solids",
+            "ii. Switchable thermal shells and their renewed durability risks",
+            "iii. Why natural single crystals outperform multi-layer stacks in aircraft",
+            "iv. Adapting spatial coordinate mathematics to guide diffusive heat around a core",
+            "v. Eliminating interfacial phonon scattering through cryogenic cooling",
+            "vi. Practical industrial applications and production barriers beyond stealth hype"
+          ],
+          "accepted_answers": [
+            "i",
+            "i. Replicating ideal directional conductivity with stacked ordinary solids"
+          ],
+          "explanation": "Paragraph C details Guenneau's 2012 breakthrough approximating continuous tensors using concentric alternating rings of ordinary materials such as copper and PDMS or brass and epoxy."
+        },
+        {
+          "number": 16,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the best heading for Paragraph E (Directional Heat-Flux Shielding):",
+          "options": [
+            "i. Replicating ideal directional conductivity with stacked ordinary solids",
+            "ii. Switchable thermal shells and their renewed durability risks",
+            "iii. Why natural single crystals outperform multi-layer stacks in aircraft",
+            "iv. Adapting spatial coordinate mathematics to guide diffusive heat around a core",
+            "v. Eliminating interfacial phonon scattering through cryogenic cooling",
+            "vi. Practical industrial applications and production barriers beyond stealth hype"
+          ],
+          "accepted_answers": [
+            "ii",
+            "ii. Switchable thermal shells and their renewed durability risks"
+          ],
+          "explanation": "Paragraph E discusses tunable shells using shape-memory alloys, vanadium dioxide, or microfluidic loops, along with reliability engineers' warnings about fatigue and leaks."
+        },
+        {
+          "number": 17,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the best heading for Paragraph F (Directional Heat-Flux Shielding):",
+          "options": [
+            "i. Replicating ideal directional conductivity with stacked ordinary solids",
+            "ii. Switchable thermal shells and their renewed durability risks",
+            "iii. Why natural single crystals outperform multi-layer stacks in aircraft",
+            "iv. Adapting spatial coordinate mathematics to guide diffusive heat around a core",
+            "v. Eliminating interfacial phonon scattering through cryogenic cooling",
+            "vi. Practical industrial applications and production barriers beyond stealth hype"
+          ],
+          "accepted_answers": [
+            "vi",
+            "vi. Practical industrial applications and production barriers beyond stealth hype"
+          ],
+          "explanation": "Paragraph F contrasts science-fiction stealth imagery with real-world electronics and battery cooling uses, plus manufacturing hurdles like delamination and unit costs."
+        },
+        {
+          "number": 18,
+          "type": "TFNG",
+          "prompt": "Diffusive thermal transport relies on wave superposition in the same physical manner as oscillating electromagnetic light.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["FALSE"],
+          "explanation": "Paragraph B explicitly contrasts light waves capable of phase interference with diffusive heat, which obeys a parabolic partial differential equation devoid of wave superposition."
+        },
+        {
+          "number": 19,
+          "type": "TFNG",
+          "prompt": "Sudden changes in heat load can expose a shielded interior before steady thermal equilibrium takes hold.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["TRUE"],
+          "explanation": "Paragraph D explains that rapid thermal fluctuations routinely provoke phase lags and ghost hot-spots outside the cloak perimeter, betraying the shielded cavity before equilibrium establishes."
+        },
+        {
+          "number": 20,
+          "type": "TFNG",
+          "prompt": "Major European electric-vehicle makers have already adopted roll-to-roll laminated graphite-epoxy cloaks across mass-market passenger models.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["NOT GIVEN"],
+          "explanation": "Paragraph F notes that roll-to-roll lamination is still needed to lower unit costs for high-volume automotive supply chains, without claiming European electric-vehicle makers have already adopted it."
+        },
+        {
+          "number": 21,
+          "type": "FILL_BLANK",
+          "prompt": "Class of conventional thermal barriers, including silica aerogels, whose heat conductivity is identical in every spatial direction: ______ insulators (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["isotropic"],
+          "explanation": "Paragraph A defines silica aerogels and porous ceramic foams as isotropic insulators whose thermal conductivity remains identical along every spatial axis."
+        },
+        {
+          "number": 22,
+          "type": "FILL_BLANK",
+          "prompt": "Flexible low-conductivity material interleaved with copper layers in Guenneau's 2012 concentric cloak design: PDMS ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["elastomer"],
+          "explanation": "Paragraph C specifies alternating layers of highly conductive copper and low-conductivity polydimethylsiloxane (PDMS) elastomer."
+        },
+        {
+          "number": 23,
+          "type": "FILL_BLANK",
+          "prompt": "Microscopic interfacial resistance that scatters heat-carrying phonons when laminated rings are miniaturised for microchips: ______ boundary resistance (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["Kapitza"],
+          "explanation": "Paragraph D explains that microscopic surface roughness between sub-millimetre dissimilar layers generates parasitic Kapitza boundary resistance."
+        },
+        {
+          "number": 24,
+          "type": "FILL_BLANK",
+          "prompt": "Phase-change compound integrated into adaptive thermal lattices so conductivity shifts sharply across narrow temperatures: ______ dioxide (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["vanadium"],
+          "explanation": "Paragraph E notes that university groups built bilayer lattices incorporating phase-change vanadium dioxide films whose conductivity jumps across narrow threshold temperatures."
+        },
+        {
+          "number": 25,
+          "type": "MCQ",
+          "prompt": "Why does Paragraph D highlight volumetric heat capacity as a weakness of standard bilayer thermal cloaks?",
+          "options": [
+            "A. It prevents copper rings from conducting steady heat along azimuthal curves",
+            "B. Mismatches with host materials cause thermal distortion during sudden heating pulses",
+            "C. It forces designers to rely on exotic natural crystals for room-temperature prototypes",
+            "D. High volumetric heat capacity eliminates Kapitza resistance across epoxy interfaces"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Mismatches with host materials cause thermal distortion during sudden heating pulses"
+          ],
+          "explanation": "Paragraph D explains that transient heating pulses depend on volumetric heat capacity, which bilayer stacks struggle to match with host substrates, creating phase lags and ghost hot-spots."
+        },
+        {
+          "number": 26,
+          "type": "MCQ",
+          "prompt": "What reservation do aerospace reliability specialists express regarding active tunable thermal shells in Paragraph E?",
+          "options": [
+            "A. Vanadium dioxide layers cannot operate without heavy external cooling pumps",
+            "B. Shape-memory alloy lattices block heat concentration inside avionics bays",
+            "C. Adding moving fluids or phase transitions brings back fatigue and leakage vulnerabilities",
+            "D. Microfluidic actuators permanently fuse porous copper rings during high-altitude flight"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Adding moving fluids or phase transitions brings back fatigue and leakage vulnerabilities"
+          ],
+          "explanation": "Paragraph E notes that aerospace reliability engineers warn circulating liquids or repeated phase transitions reintroduce cyclic fatigue, hysteretic drift, and sealing leaks."
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "title": "Passage 3: Confirmation Bias and Corroboration Inflation in Criminal Alibi Review (Q27–40)",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "In popular courtroom fiction and everyday intuition alike, an honest criminal alibi functions as an effortless shield: an innocent suspect simply recounts their whereabouts at the hour of an offence, nominates witnesses or receipts verifying that account, and secures swift exoneration. Empirical psycholegal scholarship documents a far more sobering reality. Archival reviews of DNA-confirmed wrongful convictions show that weak or prematurely dismissed alibis surface across a striking proportion of miscarriages of justice—rarely because suspects invented elaborate falsehoods, but because investigators, prosecutors, and jurors systematically underestimate the fragility of mundane autobiographical memory and mistakenly equate fluent certainty with factual accuracy. Questioned days or weeks after an unremarkable Tuesday evening, truthful citizens routinely conflate which weekday they purchased groceries or visited relatives, inadvertently introducing minor chronological discrepancies that detectives trained in deception detection often read as calculated fabrications."
+        },
+        {
+          "label": "B",
+          "text": "To model how legal decision-makers evaluate competing alibi claims, forensic psychologists Elizabeth Olson and Gary Wells introduced an influential taxonomy classifying corroborating proof along two dimensions: ease of fabrication for physical documentation and perceived incentive to lie for human witnesses. Within this matrix, time-stamped surveillance footage or automated highway toll logs command substantial investigative credibility, whereas testimony from spouses, parents, or close friends—labelled motivated familiars—is steeply discounted on the presumption that emotional loyalty encourages perjury. Paradoxically, however, time-use surveys confirm that law-abiding adults spend the overwhelming majority of evening and weekend hours—precisely when urban offences peak—either alone or alongside family members rather than disinterested strangers or store clerks. Consequently, the ordinary rhythm of domestic life leaves truthful suspects disproportionately dependent upon the exact category of witness that courts instinctively mistrust, forcing innocent defendants without paper receipts to overcome an uphill sceptical presumption."
+        },
+        {
+          "label": "C",
+          "text": "Once investigators settle upon a prime suspect through a tentative eyewitness identification or anonymous tip, cognitive confirmation bias subtly transforms how every subsequent alibi clue is gathered and interpreted, narrowing investigative tunnel vision around a single preferred narrative. Controlled experimental vignettes conducted by Saul Kassin and colleagues demonstrate that interviewers primed to presume guilt approach alibi verification less as an impartial falsification exercise than as a targeted hunt for contradictions. Such evaluators devote markedly less effort to locating neutral third-party records capable of exonerating a detainee than to probing slight timeline discrepancies for hallmarks of deceit. Even more perversely, when an innocent person notices an honest memory slip—perhaps confusing a Monday gymnasium visit with Wednesday—and candidly corrects their statement, observers overwhelmingly rate the amended narrative as dramatically less trustworthy than an unchanged story, penalising normal memory reconstruction as incriminating backtracking."
+        },
+        {
+          "label": "D",
+          "text": "Perhaps the most troubling dynamic uncovered in contemporary psycholegal research is what Kassin, Kukucka, and collaborators designate corroboration inflation: the power of an initial accusation or police-elicited confession to retroactively warp purportedly independent evidence and induce honest alibi witnesses to recant. In landmark laboratory studies, student participants working alongside an innocent partner initially vouched with high certainty for their companion's uninterrupted presence in the testing room; yet after an experimenter falsely asserted that the partner had confessed to stealing exam materials during a brief hallway errand, nearly half of those truthful witnesses withdrew their support or voiced fatal doubt regarding their own recollection. Case audits of proven false confessions reveal parallel real-world fragility, documenting how relatives and employers who initially confirmed a suspect's whereabouts frequently capitulate once officers invoke authoritative forensic claims or an alleged confession, stripping innocent defendants of their primary courtroom defence."
+        },
+        {
+          "label": "E",
+          "text": "Legal reformers have often expressed optimism that ubiquitous smartphones, contactless transit cards, and automated licence-plate cameras would liberate alibi assessment from the fallibility of human memory and witness credibility. Yet digital forensics scholars caution that electronic audit trails do not automatically cure interpretive asymmetry. Cell-tower triangulation records may situate a handset across a broad multi-kilometre sector without establishing who physically carried the device—and signal handovers between congested urban masts frequently route calls through towers far from a caller's actual street—while defence attorneys representing indigent accused persons frequently lack the technical budgets or timely subpoena powers needed to preserve volatile commercial location logs before telecommunications providers purge them after 30 to 90 days. Conversely, well-resourced prosecutorial extraction units can harvest incriminating messaging metadata rapidly, while benign absences in a suspect's digital footprint—such as leaving a drained battery at home—are occasionally portrayed at trial as deliberate attempts to evade electronic detection."
+        },
+        {
+          "label": "F",
+          "text": "Countering these interlocking psychological and institutional distortions demands moving beyond generic admonitions instructing detectives and jurors to remain open-minded, an exhortation cognitive scientists widely dismiss as ineffective against automatic bias. Instead, reform scholars endorse institutionalising blinded verification protocols modelled on double-blind eyewitness lineups: assigning an independent investigator shielded from confession details and prior suspect theories to gather and test alibi statements and electronic logs early in a case. Complementary safeguards include structured judicial instructions informing jurors that innocent citizens frequently make benign dating mistakes regarding routine evenings, coupled with standardised preservation orders obligating police to secure third-party video and telecom records promptly whenever a plausible alibi emerges. Although no procedural architecture guarantees flawless historical reconstruction, insulating alibi verification from premature guilt presumptions offers a pragmatic defence against mistaking ordinary human forgetfulness for proof of criminality."
+        }
+      ],
+      "questions": [
+        {
+          "number": 27,
+          "type": "YNNG",
+          "prompt": "Routine lapses when recalling mundane dates can cause honest suspects to look deceptive during police questioning.",
+          "options": ["YES", "NO", "NOT GIVEN"],
+          "accepted_answers": ["YES"],
+          "explanation": "Paragraph A explains that truthful citizens routinely conflate mundane weekdays, creating minor chronological discrepancies that detectives trained in deception detection often read as calculated fabrications."
+        },
+        {
+          "number": 28,
+          "type": "YNNG",
+          "prompt": "Under Olson and Wells's classification, statements from close relatives usually carry stronger investigative credibility than automated toll logs.",
+          "options": ["YES", "NO", "NOT GIVEN"],
+          "accepted_answers": ["NO"],
+          "explanation": "Paragraph B states that automated highway toll logs command substantial investigative credibility, whereas testimony from spouses, parents, or close friends is steeply discounted."
+        },
+        {
+          "number": 29,
+          "type": "YNNG",
+          "prompt": "Evaluators tend to judge an innocent suspect more harshly after the person candidly fixes an earlier timeline error.",
+          "options": ["YES", "NO", "NOT GIVEN"],
+          "accepted_answers": ["YES"],
+          "explanation": "Paragraph C notes that when an innocent person corrects an honest memory slip, observers overwhelmingly rate the amended narrative as dramatically less trustworthy, penalising normal memory reconstruction."
+        },
+        {
+          "number": 30,
+          "type": "YNNG",
+          "prompt": "Several European jurisdictions have abolished lay juries in felony trials specifically to eliminate confirmation bias in alibi disputes.",
+          "options": ["YES", "NO", "NOT GIVEN"],
+          "accepted_answers": ["NOT GIVEN"],
+          "explanation": "Paragraph F discusses blinded investigative protocols and judicial instructions to jurors, with no mention of European jurisdictions abolishing lay juries."
+        },
+        {
+          "number": 31,
+          "type": "YNNG",
+          "prompt": "The writer argues that simply reminding detectives and jurors to keep an open mind effectively neutralises unconscious bias during alibi review.",
+          "options": ["YES", "NO", "NOT GIVEN"],
+          "accepted_answers": ["NO"],
+          "explanation": "Paragraph F states that moving beyond generic admonitions to remain open-minded is necessary because cognitive scientists widely dismiss such exhortations as ineffective against automatic bias."
+        },
+        {
+          "number": 32,
+          "type": "FILL_BLANK",
+          "prompt": "Label applied in Olson and Wells's taxonomy to alibi witnesses such as spouses or relatives whose emotional ties lead courts to suspect perjury: motivated ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["familiars"],
+          "explanation": "Paragraph B refers to spouses, parents, or close friends who corroborate an alibi as motivated familiars."
+        },
+        {
+          "number": 33,
+          "type": "FILL_BLANK",
+          "prompt": "Term coined by Kassin, Kukucka, and colleagues for the tendency of an accusation or confession to corrupt independent alibi testimony: corroboration ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["inflation"],
+          "explanation": "Paragraph D defines this retroactive corruption of independent evidence and alibi witnesses as corroboration inflation."
+        },
+        {
+          "number": 34,
+          "type": "FILL_BLANK",
+          "prompt": "Upper retention window, in days, after which telecommunications carriers may delete commercial location records if not preserved in time: ______ days (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": ["90"],
+          "explanation": "Paragraph E notes that telecommunications providers often purge volatile commercial location logs after 30 to 90 days."
+        },
+        {
+          "number": 35,
+          "type": "FILL_BLANK",
+          "prompt": "Mobile-network location method that places a phone within a wide zone without proving who carried it: cell-tower ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["triangulation"],
+          "explanation": "Paragraph E explains that cell-tower triangulation records situate a handset across a broad multi-kilometre sector without establishing who physically carried the device."
+        },
+        {
+          "number": 36,
+          "type": "FILL_BLANK",
+          "prompt": "Identification procedure cited by legal reformers as a blueprint for assigning an uninformed officer to investigate alibi claims: ______ eyewitness lineups (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["double-blind"],
+          "explanation": "Paragraph F advocates blinded verification protocols modelled on double-blind eyewitness lineups."
+        },
+        {
+          "number": 37,
+          "type": "MCQ",
+          "prompt": "What ironic mismatch between human routines and courtroom scepticism does Paragraph B identify?",
+          "options": [
+            "A. Automated toll logs fail most frequently during late-night hours when street offences increase",
+            "B. Store clerks and neutral bystanders are statistically more prone to perjury than close friends",
+            "C. Innocent citizens seldom recall whether they travelled alone during weekend evenings",
+            "D. People typically spend peak crime hours alone or with relatives, whose testimony courts discount most"
+          ],
+          "accepted_answers": [
+            "D",
+            "D. People typically spend peak crime hours alone or with relatives, whose testimony courts discount most"
+          ],
+          "explanation": "Paragraph B highlights that law-abiding adults spend most evening and weekend hours alone or with family members, leaving truthful suspects dependent on motivated familiars whom courts mistrust."
+        },
+        {
+          "number": 38,
+          "type": "MCQ",
+          "prompt": "What did the laboratory study described in Paragraph D reveal about truthful alibi witnesses?",
+          "options": [
+            "A. Almost half abandoned or doubted their accurate memory after hearing a fabricated claim that their partner had confessed",
+            "B. Most participants invented matching false alibis to protect partners accused of taking exam materials",
+            "C. Witnesses held firm to their initial accounts unless shown manipulated security-camera footage",
+            "D. Corroborators recanted exclusively when interviewed by senior legal authority figures"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Almost half abandoned or doubted their accurate memory after hearing a fabricated claim that their partner had confessed"
+          ],
+          "explanation": "Paragraph D reports that after an experimenter falsely claimed the innocent partner had confessed, nearly half of the truthful student witnesses withdrew their support or voiced fatal doubt."
+        },
+        {
+          "number": 39,
+          "type": "MCQ",
+          "prompt": "Why do digital forensics scholars in Paragraph E argue that electronic records have not resolved alibi evaluation bias?",
+          "options": [
+            "A. Telecom companies refuse to surrender messaging metadata even to prosecutorial agencies",
+            "B. Funding gaps and ambiguous location data let prosecutors exploit digital absences more readily than defence teams can save fleeting records",
+            "C. Contactless transit cards and licence-plate cameras operate exclusively inside metropolitan centres",
+            "D. Juries consistently give less weight to smartphone logs than to testimony from family members"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Funding gaps and ambiguous location data let prosecutors exploit digital absences more readily than defence teams can save fleeting records"
+          ],
+          "explanation": "Paragraph E highlights imprecise triangulation, defence funding/subpoena barriers before 30-to-90-day purges, rapid prosecutorial extraction, and framing benign phone absences as evasive."
+        },
+        {
+          "number": 40,
+          "type": "MCQ",
+          "prompt": "Which institutional approach does the writer advocate in Paragraph F to improve alibi assessment?",
+          "options": [
+            "A. Disallowing testimony from relatives unless corroborated by contemporaneous telecom records",
+            "B. Locking suspects into their earliest timeline statements without permitting later corrections",
+            "C. Separating alibi verification from guilt-presuming detectives alongside juror education and prompt data preservation",
+            "D. Delegating early alibi screening entirely to automated digital-forensics software"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Separating alibi verification from guilt-presuming detectives alongside juror education and prompt data preservation"
+          ],
+          "explanation": "Paragraph F endorses blinded verification protocols led by an independent investigator shielded from prior theories, plus structured judicial instructions for jurors and standardised preservation orders."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,501 @@
+{
+  "mock_number": 19,
+  "exam_standard": "2026 CD-IELTS",
+  "pool_type": "practice_bank",
+  "difficulty_tier": "hard_band9",
+  "slug": "academic-hard-practice-19",
+  "title": "Hard Practice 19 — Ancient Chinese Seismoscopes, Coral Acoustic Recruitment & Land Value Tax",
+  "exam_track": "Academic",
+  "duration_minutes": 60,
+  "passages_json": [
+    {
+      "id": "p1",
+      "title": "Passage 1: Inverted-Pendulum Inertia Triggers in Zhang Heng's Han-Dynasty Seismoscope (Q1–13)",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "In 132 CE, amid the political turmoil and recurrent provincial tremors of China's Eastern Han dynasty, the polymathic Chief Astronomer Zhang Heng unveiled a remarkable bronze instrument at the imperial court in Luoyang. Known as the houfeng didong yi, this domed wine-jar vessel stood roughly six feet across, cast from resonant bronze and embossed externally with mountains, tortoises, birds, and beasts. Unlike modern seismographs that trace continuous waveforms onto rotating drums or digital memory chips, Zhang's apparatus functioned purely as a directional seismoscope engineered to detect remote earthquakes imperceptible to court officials and announce the compass azimuth of their epicentre. Eight bronze dragons riveted symmetrically around the upper shoulder each gripped a polished copper ball loosely inside hinged jaws, aligned directly above eight seated bronze toads with upturned mouths. Whenever distant seismic waves swept beneath Luoyang, a single dragon supposedly unlatched its jaw, dropping its pellet into the waiting toad below with a crisp metallic chime audible throughout the observatory."
+        },
+        {
+          "label": "B",
+          "text": "The most celebrated operational test recorded in the fifth-century Hou Hanshu (Book of the Later Han) occurred around 138 CE, when one western-facing dragon released its copper sphere on a calm afternoon when nobody inside the capital perceived any tremor underfoot. Sceptical court scholars immediately mocked the bronze vessel as flawed, arguing that an unprompted chime betrayed speculative arrogance rather than physical mastery. Several days later, however, exhausted couriers galloped through Luoyang's gates carrying emergency dispatches of a catastrophic earthquake in Longxi Commandery—more than 500 kilometres west of the capital in present-day Gansu Province—matching the triggered dragon's directional bearing with uncanny fidelity. Because the original casting vanished during the subsequent collapse of Han rule, bequeathing later generations only a terse 196-character chronicle passage, historians and mechanical engineers have debated how its concealed interior linkage achieved such selective directional sensitivity."
+        },
+        {
+          "label": "C",
+          "text": "Influential twentieth-century reconstructions by Japanese seismologist Akitsune Imamura and Chinese museum historian Wang Zhenduo interpreted the chronicle's central column—termed the duzhu—as an inverted pendulum balanced precariously upright upon a tapered pivot. In Wang's iconic 1951 cutaway model exhibited in Beijing, initial horizontal ground acceleration during a remote tremor caused the slender upright rod to topple toward the incoming shock, driving one of eight radial sliders outward to lever open the corresponding dragon's jaw. Yet when geophysicists later subjected Wang's inverted-pendulum blueprint to rigorous shake-table testing, debilitating dynamical flaws surfaced. Because an inverted column teeters at unstable equilibrium, routine ambient disturbances—passing oxcarts, heavy palace footsteps, or slamming courtyard gates—could easily knock it over prematurely, or else send it rebounding chaotically across the interior chamber to dislodge two or three balls simultaneously instead of isolating a single bearing."
+        },
+        {
+          "label": "D",
+          "text": "Seeking to reconcile the Han chronicle's claim of crisp single-sphere discrimination with modern crustal physics, a multidisciplinary team led by Feng Rui at the China Earthquake Administration re-examined the ancient text alongside contemporary seismological records in 2005. Modelling the Longxi quake's wave propagation across more than 500 kilometres of continental rock, they realised that faint high-frequency P-waves reach distant observatories first, whereas energetic surface Rayleigh and Love waves arrive noticeably later, generating slow horizontal ground swells with oscillation periods between two and five seconds. Any inverted column rigid enough to ignore everyday palace vibrations possessed far too high a natural frequency to resonate cleanly with those sluggish teleseismic waves. Feng's colleagues therefore proposed a suspended hanging pendulum—hung from an internal crossbar inside the dome like a weighted temple bell clapper—paired with a precision radial locking assembly."
+        },
+        {
+          "label": "E",
+          "text": "In Feng Rui's hanging-pendulum reconstruction, Newtonian inertia holds the heavy bronze bob momentarily stationary while the rigid exterior vessel shifts laterally beneath it during the dominant horizontal lurch of a distant quake. Crucially, the team coupled the suspended mass to a delicately balanced spherical trigger resting in a shallow central ring; only sustained low-frequency displacement exceeding a calibrated mechanical threshold could roll that internal trigger down one of eight grooved channels to unlatch a single dragon jaw, while simultaneously wedging the remaining seven channels shut against erratic aftershocks. When tested on hydraulic seismic simulators replaying genuine historical waveforms—including the 1976 Tangshan rupture and scaled synthetic Longxi tremors—the suspended apparatus consistently ignored sharp high-frequency shocks mimicking nearby urban traffic yet reliably released the exact azimuth ball whenever distant low-frequency ground waves passed underneath."
+        },
+        {
+          "label": "F",
+          "text": "Even so, archaeomechanics specialists warn that laboratory plausibility cannot substitute for surviving Han bronze hardware. Critics point out that the laconic Hou Hanshu passage mentions eight mechanical tracks radiating around a central pillar without explicitly describing an overhead suspension truss, leaving conceptual room for hybrid architectures such as a heavily damped, gimbal-mounted inverted rod stabilised by internal counterweight collars. Regardless of whether Zhang Heng suspended his inertial reference mass from the upper dome or counterbalanced it from the pedestal floor, his vessel embodied two foundational pillars of modern observatory seismometry: inertial decoupling of a proof mass and mechanical filtering of low-frequency teleseismic motion. More than seventeen centuries before European physicists formulated differential harmonic-oscillator equations, Han artisan-scholars had already distilled empirical insight into crustal resonance into an enduring landmark of geophysical engineering."
+        }
+      ],
+      "questions": [
+        {
+          "number": 1,
+          "type": "TFNG",
+          "prompt": "Zhang Heng's Han-era apparatus was built to register distant tremors without tracing a continuous visual waveform of ground movement.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["TRUE"],
+          "explanation": "Paragraph A contrasts modern waveform-tracing seismographs with Zhang's directional seismoscope, which detected remote earthquakes and signalled epicentre azimuth without recording continuous waveforms."
+        },
+        {
+          "number": 2,
+          "type": "TFNG",
+          "prompt": "Imperial scholars in Luoyang immediately accepted the western dragon's signal as genuine proof of a remote tremor before couriers arrived.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["FALSE"],
+          "explanation": "Paragraph B notes that sceptical court scholars initially mocked the bronze vessel as flawed until couriers arrived several days later reporting the Longxi earthquake."
+        },
+        {
+          "number": 3,
+          "type": "TFNG",
+          "prompt": "Wang Zhenduo cast his 1951 Beijing display model using recycled bronze excavated from Eastern Han royal tombs.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["NOT GIVEN"],
+          "explanation": "Paragraph C discusses Wang Zhenduo's 1951 cutaway model exhibited in Beijing without stating where its construction materials came from."
+        },
+        {
+          "number": 4,
+          "type": "TFNG",
+          "prompt": "At distances exceeding 500 kilometres from an earthquake source, sluggish surface waves normally reach monitoring stations ahead of high-frequency P-waves.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["FALSE"],
+          "explanation": "Paragraph D specifies that faint high-frequency P-waves reach distant observatories first, while energetic surface Rayleigh and Love waves arrive noticeably later."
+        },
+        {
+          "number": 5,
+          "type": "TFNG",
+          "prompt": "During hydraulic simulator trials, Feng Rui's hanging-mass prototype resisted abrupt simulated traffic jolts while still signalling remote low-frequency earthquakes accurately.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["TRUE"],
+          "explanation": "Paragraph E confirms that the suspended apparatus consistently ignored sharp high-frequency shocks mimicking nearby traffic yet reliably released the exact azimuth ball during distant low-frequency waves."
+        },
+        {
+          "number": 6,
+          "type": "FILL_BLANK",
+          "prompt": "Exact year in which Chief Astronomer Zhang Heng presented his bronze seismoscope to the Eastern Han imperial court: ______ CE (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": ["132"],
+          "explanation": "Paragraph A states that Zhang Heng unveiled the bronze instrument at the imperial court in Luoyang in 132 CE."
+        },
+        {
+          "number": 7,
+          "type": "FILL_BLANK",
+          "prompt": "Cast-bronze figures positioned around the base of the vessel with upturned mouths to receive falling copper pellets: seated bronze ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["toads"],
+          "explanation": "Paragraph A describes eight seated bronze toads with upturned mouths positioned directly beneath the dragons."
+        },
+        {
+          "number": 8,
+          "type": "FILL_BLANK",
+          "prompt": "Western territory devastated by the catastrophic earthquake whose news vindicated Zhang Heng's directional warning: ______ Commandery (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["Longxi"],
+          "explanation": "Paragraph B reports that couriers brought dispatches of a catastrophic earthquake in Longxi Commandery more than 500 kilometres west of Luoyang."
+        },
+        {
+          "number": 9,
+          "type": "FILL_BLANK",
+          "prompt": "Classical Chinese term used in the Han chronicle for the vertical central shaft inside the bronze jar: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["duzhu"],
+          "explanation": "Paragraph C refers to the chronicle's central column as the duzhu."
+        },
+        {
+          "number": 10,
+          "type": "FILL_BLANK",
+          "prompt": "Twentieth-century Chinese earthquake whose authentic seismic waveform was replayed on hydraulic simulators to validate Feng Rui's reconstruction: the 1976 ______ rupture (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["Tangshan"],
+          "explanation": "Paragraph E notes that simulator trials replayed genuine historical waveforms including the 1976 Tangshan rupture."
+        },
+        {
+          "number": 11,
+          "type": "MCQ",
+          "prompt": "Why did shake-table experiments expose serious weaknesses in Wang Zhenduo's 1951 inverted-pendulum reconstruction?",
+          "options": [
+            "A. Its tapered pivot corroded too rapidly to sustain a calibrated natural frequency",
+            "B. The heavy bronze dome silenced the metallic chime whenever a copper ball fell",
+            "C. Its unstable equilibrium triggered false alarms from local vibrations and caused multi-ball rebounds",
+            "D. The Han chronicle explicitly ruled out using radial sliders to unlatch the dragon jaws"
+          ],
+          "accepted_answers": ["C", "C. Its unstable equilibrium triggered false alarms from local vibrations and caused multi-ball rebounds"],
+          "explanation": "Paragraph C explains that because an inverted column teeters at unstable equilibrium, everyday ambient disturbances could topple it prematurely or cause chaotic rebounds dislodging multiple balls."
+        },
+        {
+          "number": 12,
+          "type": "MCQ",
+          "prompt": "How does Feng Rui's hanging-pendulum mechanism stop erratic aftershocks from releasing additional copper balls?",
+          "options": [
+            "A. The displaced internal trigger blocks the other seven radial grooves once one dragon jaw opens",
+            "B. A counterweight collar automatically freezes the hanging crossbar after the first chime",
+            "C. High-frequency P-waves seal the central ring seat before slower surface waves arrive",
+            "D. The rigid exterior jar tilts away from the seven remaining toads immediately upon impact"
+          ],
+          "accepted_answers": ["A", "A. The displaced internal trigger blocks the other seven radial grooves once one dragon jaw opens"],
+          "explanation": "Paragraph E states that once the internal spherical trigger rolls down one grooved channel to unlatch a jaw, it simultaneously wedges the remaining seven channels shut against aftershocks."
+        },
+        {
+          "number": 13,
+          "type": "MCQ",
+          "prompt": "What methodological reservation do archaeomechanics specialists raise in Paragraph F?",
+          "options": [
+            "A. Hydraulic simulators exaggerate the strength of low-frequency teleseismic surface swells",
+            "B. Zhang Heng intentionally altered his technical notes to conceal observatory secrets",
+            "C. European harmonic-oscillator equations show hanging bronze clappers cannot detect earthquakes",
+            "D. Lacking surviving physical hardware, the brief chronicle cannot rule out damped hybrid designs"
+          ],
+          "accepted_answers": ["D", "D. Lacking surviving physical hardware, the brief chronicle cannot rule out damped hybrid designs"],
+          "explanation": "Paragraph F cautions that laboratory plausibility cannot replace surviving bronze hardware and that the brief Hou Hanshu text does not explicitly name an overhead truss, leaving room for damped gimbal-mounted hybrids."
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "title": "Passage 2: Reef Soundscape Playback Guiding Pelagic Larval Settlement on Degraded Atolls (Q14–26)",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Healthy tropical coral reefs rank among the loudest biological habitats in the shallow ocean, broadcasting an unbroken nocturnal chorus of snapping shrimp cavitation crackles, sea-urchin grazing scrapes, and territorial fish grunts audible several kilometres offshore. When prolonged marine heatwaves bleach stony corals and collapse intricate aragonite skeletons into flattened rubble banks, however, those reefs fall eerily silent. That acoustic vacuum creates a self-reinforcing ecological bottleneck. Most reef-building corals and demersal fishes spend their earliest weeks as microscopic pelagic larvae drifting through open oceanic currents before locating suitable benthic substrate on which to metamorphose. Because underwater visibility drops to a few metres in turbid coastal plumes and dissolved chemical trails shear unpredictably across reversing tidal eddies, dispersing larvae depend heavily on directional reef soundscapes to orient homeward—meaning silent degraded atolls rarely attract the fresh juvenile recruits required for natural recovery."
+        },
+        {
+          "label": "B",
+          "text": "Recognising that larval sensory homing might be co-opted for active habitat restoration, marine bioacousticians led by Stephen Simpson and Timothy Gordon pioneered 'acoustic enrichment' on dead coral patches along Australia's northern Great Barrier Reef in 2017. Rather than manually transplanting fragile hatchery-reared fish, the researchers moored waterproof underwater loudspeakers beside isolated rubble patches and played back high-fidelity digital recordings captured from vibrant nearby reefs throughout the peak late-spring settlement window. Over six consecutive weeks, acoustically enriched rubble plots recruited roughly twice as many juvenile damselfish as silent control patches, and newly settled individuals stayed resident on the rubble rather than dispersing once broadcast playback ceased. Equally important, the artificial soundscape lifted overall species richness by nearly fifty percent across every functional trophic guild—including algae-cropping herbivores essential for grazing smothering turf seaweeds off bare limestone so coral polyps can re-establish."
+        },
+        {
+          "label": "C",
+          "text": "Extending acoustic enrichment from swimming fish juveniles to microscopic coral planulae initially met stiff biological scepticism, because cnidarian larvae possess neither bony inner-ear otoliths nor gas-filled swim bladders capable of registering acoustic pressure fluctuations. Controlled electrophysiology and field choice-chamber experiments published in 2024 by Woods Hole Oceanographic Institution ecologist Nadège Aoki overturned that scepticism. Coral planulae are sheathed in dense carpets of microscopic hair-like cilia that deflect in response to tiny oscillatory water-particle motions produced by low-frequency reef choruses—effectively feeling rhythmic fluid vibration rather than hearing scalar pressure waves. When researchers suspended porous ceramic settlement tiles inside acoustic rigs near degraded Caribbean reefs and replayed healthy-reef soundtracks, larvae of the mustard hill coral settled at densities up to seven times greater than on silent controls, though this recruitment boost faded sharply beyond 30 metres from the speaker source."
+        },
+        {
+          "label": "D",
+          "text": "That steep spatial attenuation exposes a stubborn physical bottleneck in bioacoustic restoration: submerged point-source speakers produce far weaker particle-velocity gradients relative to acoustic pressure than the sprawling, multi-layered biological chorus of a living three-dimensional reef. Conventional cylindrical marine transducers radiate energy from a compact diaphragm whose particle motion decays rapidly with distance, confining effective invertebrate guidance to tight halos only tens of metres wide unless projector arrays are packed closely together. Compounding that range limit, inexpensive commercial underwater speakers routinely distort harmonic frequencies below 300 hertz—precisely the low-frequency band dominated by vocalising reef fishes and closely tracked by invertebrate mechanoreceptors. Bioacoustic engineers have therefore begun prototyping tuned multi-driver projector arrays powered by anchored solar buoys, aiming to reproduce authentic directional particle-motion vectors without exhausting marine battery banks within a few nights. Calibrating transducer phase alignment across multiple depth layers also prevents unnatural standing-wave nulls that might otherwise confuse incoming crustacean and coral recruits navigating along sloping reef crests."
+        },
+        {
+          "label": "E",
+          "text": "Beyond transducer physics, reef ecologists caution that indiscriminately broadcasting vibrant reef recordings over flattened storm rubble risks manufacturing an 'ecological trap'—enticing naive juveniles into barren sites devoid of branching shelter, dependable planktonic food, or benign water quality. Follow-up surveys across Indo-Pacific pilot trials revealed that wherever loudspeakers operated atop featureless coral rubble lacking structural crevices, newly recruited damselfish and cardinalfish endured severe nocturnal predation from roving lizardfish and moray eels within seventy-two hours of settlement. Restoration teams consequently avoid deploying sound lures in isolation, pairing underwater broadcasts with modular 3D-printed terracotta reef-stars or mineral-accretion lattice frames that supply immediate micro-refugia. Giving acoustically recruited fish instant hiding spaces allows enough herbivores to survive through early adulthood, graze back competing macroalgae, and jump-start genuine biogenic carbonate framework recovery."
+        },
+        {
+          "label": "F",
+          "text": "An equally formidable threat is anthropogenic marine noise drowning out both natural and artificially broadcast reef choruses across heavily trafficked coastal archipelagos. Low-frequency engine rumble from outboard skiffs, inter-island ferries, and harbour dredging overlaps squarely with the 100-to-1,000-hertz acoustic window that pelagic larvae exploit to navigate onshore, slashing effective detection radii by more than half inside busy lagoons. Controlled field trials in French Polynesia demonstrated that even brief motorboat passes disrupted larval swimming orientation within seconds, causing fish recruits to scatter aimlessly away from healthy playback cues. Scaling acoustic enrichment from experimental rubble patches to entire degraded atolls will therefore require pairing ruggedised solar-powered loudspeaker arrays with quiet seasonal marine corridors that enforce strict vessel speed limits during peak lunar spawning windows. Emerging low-cavitation electric outboard motors could further reduce coastal acoustic masking around community-managed reef sanctuaries, allowing both natural choruses and restoration broadcasts to propagate cleanly across outer lagoon channels."
+        }
+      ],
+      "questions": [
+        {
+          "number": 14,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the best heading for Paragraph B (Coral Acoustic Recruitment):",
+          "options": [
+            "i. Vessel engine noise masking critical low-frequency larval orientation bands",
+            "ii. Why attracting recruits to featureless rubble without shelter can backfire",
+            "iii. Selective breeding of coral cilia to prolong open-ocean larval drift",
+            "iv. Early Great Barrier Reef trials boosting juvenile fish numbers and diversity",
+            "v. Transducer limits in replicating particle motion across wide reef zones",
+            "vi. Uncovering how earless coral larvae detect oscillatory water vibration"
+          ],
+          "accepted_answers": ["iv", "iv. Early Great Barrier Reef trials boosting juvenile fish numbers and diversity"],
+          "explanation": "Paragraph B details Simpson and Gordon's 2017 Great Barrier Reef loudspeaker trials, which doubled juvenile damselfish recruitment and raised species richness by nearly fifty percent."
+        },
+        {
+          "number": 15,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the best heading for Paragraph C (Coral Acoustic Recruitment):",
+          "options": [
+            "i. Vessel engine noise masking critical low-frequency larval orientation bands",
+            "ii. Why attracting recruits to featureless rubble without shelter can backfire",
+            "iii. Selective breeding of coral cilia to prolong open-ocean larval drift",
+            "iv. Early Great Barrier Reef trials boosting juvenile fish numbers and diversity",
+            "v. Transducer limits in replicating particle motion across wide reef zones",
+            "vi. Uncovering how earless coral larvae detect oscillatory water vibration"
+          ],
+          "accepted_answers": ["vi", "vi. Uncovering how earless coral larvae detect oscillatory water vibration"],
+          "explanation": "Paragraph C explains how Nadège Aoki's 2024 research showed coral planulae lacking otoliths or swim bladders sense oscillatory water-particle motion via microscopic cilia."
+        },
+        {
+          "number": 16,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the best heading for Paragraph E (Coral Acoustic Recruitment):",
+          "options": [
+            "i. Vessel engine noise masking critical low-frequency larval orientation bands",
+            "ii. Why attracting recruits to featureless rubble without shelter can backfire",
+            "iii. Selective breeding of coral cilia to prolong open-ocean larval drift",
+            "iv. Early Great Barrier Reef trials boosting juvenile fish numbers and diversity",
+            "v. Transducer limits in replicating particle motion across wide reef zones",
+            "vi. Uncovering how earless coral larvae detect oscillatory water vibration"
+          ],
+          "accepted_answers": ["ii", "ii. Why attracting recruits to featureless rubble without shelter can backfire"],
+          "explanation": "Paragraph E warns of an 'ecological trap' in which playback over featureless rubble exposes newly settled juveniles to severe nocturnal predation unless paired with physical shelter."
+        },
+        {
+          "number": 17,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the best heading for Paragraph F (Coral Acoustic Recruitment):",
+          "options": [
+            "i. Vessel engine noise masking critical low-frequency larval orientation bands",
+            "ii. Why attracting recruits to featureless rubble without shelter can backfire",
+            "iii. Selective breeding of coral cilia to prolong open-ocean larval drift",
+            "iv. Early Great Barrier Reef trials boosting juvenile fish numbers and diversity",
+            "v. Transducer limits in replicating particle motion across wide reef zones",
+            "vi. Uncovering how earless coral larvae detect oscillatory water vibration"
+          ],
+          "accepted_answers": ["i", "i. Vessel engine noise masking critical low-frequency larval orientation bands"],
+          "explanation": "Paragraph F examines how low-frequency engine rumble from skiffs, ferries, and dredging overlaps the 100-to-1,000-hertz navigation window and disrupts larval orientation."
+        },
+        {
+          "number": 18,
+          "type": "TFNG",
+          "prompt": "Because cloudy coastal water and reversing tides weaken visual and chemical signals, ocean-drifting larvae rely heavily on sound to find healthy reefs.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["TRUE"],
+          "explanation": "Paragraph A notes that visibility drops to a few metres in turbid plumes and chemical trails shear erratically across reversing eddies, leaving larvae heavily dependent on directional reef soundscapes."
+        },
+        {
+          "number": 19,
+          "type": "TFNG",
+          "prompt": "Young damselfish lured onto Great Barrier Reef rubble plots by underwater recordings immediately abandoned those patches once playback stopped.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["FALSE"],
+          "explanation": "Paragraph B explicitly states that newly settled individuals stayed resident on the rubble rather than dispersing once broadcast playback ceased."
+        },
+        {
+          "number": 20,
+          "type": "TFNG",
+          "prompt": "Authorities in French Polynesia have already outlawed all commercial ferries from entering degraded coral lagoons during spawning seasons.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["NOT GIVEN"],
+          "explanation": "Paragraph F reports French Polynesian field trials on motorboat disruption and recommends quiet seasonal corridors with vessel speed limits, without claiming ferries have already been outlawed."
+        },
+        {
+          "number": 21,
+          "type": "FILL_BLANK",
+          "prompt": "Marine crustaceans whose cavitation crackles form part of the continuous night-time chorus on thriving coral reefs: ______ (NO MORE THAN TWO WORDS)",
+          "options": [],
+          "accepted_answers": ["snapping shrimp"],
+          "explanation": "Paragraph A attributes the loud nocturnal chorus of healthy coral reefs partly to snapping shrimp cavitation crackles."
+        },
+        {
+          "number": 22,
+          "type": "FILL_BLANK",
+          "prompt": "Microscopic hair-like projections blanketing coral planulae that bend in response to underwater particle vibration: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["cilia"],
+          "explanation": "Paragraph C notes that coral planulae are sheathed in dense carpets of microscopic hair-like cilia that deflect with water-particle motion."
+        },
+        {
+          "number": 23,
+          "type": "FILL_BLANK",
+          "prompt": "Radius from the underwater loudspeaker beyond which coral larval settlement enhancement declined steeply in Caribbean trials: ______ metres (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": ["30"],
+          "explanation": "Paragraph C reports that the sevenfold recruitment boost on Caribbean tiles faded sharply beyond 30 metres from the speaker source."
+        },
+        {
+          "number": 24,
+          "type": "FILL_BLANK",
+          "prompt": "Modular clay structures paired with acoustic playback to offer immediate hiding crevices against nocturnal reef predators: 3D-printed ______ reef-stars (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["terracotta"],
+          "explanation": "Paragraph E explains that restoration teams pair underwater broadcasts with modular 3D-printed terracotta reef-stars to supply immediate micro-refugia."
+        },
+        {
+          "number": 25,
+          "type": "MCQ",
+          "prompt": "Why did marine biologists initially doubt that reef sound recordings could guide microscopic coral larvae?",
+          "options": [
+            "A. Coral planulae remain fused to parent colonies until adult skeletons harden",
+            "B. Cnidarian larvae lack bony otoliths and gas-filled bladders used to sense sound pressure",
+            "C. Low-frequency fish grunts travel too slowly across reversing Caribbean tidal eddies",
+            "D. Porous ceramic settlement tiles block water-particle motion below 300 hertz"
+          ],
+          "accepted_answers": ["B", "B. Cnidarian larvae lack bony otoliths and gas-filled bladders used to sense sound pressure"],
+          "explanation": "Paragraph C notes that extending acoustic enrichment to coral planulae met initial scepticism because cnidarian larvae possess neither bony inner-ear otoliths nor gas-filled swim bladders."
+        },
+        {
+          "number": 26,
+          "type": "MCQ",
+          "prompt": "Which engineering limitation restricts conventional underwater loudspeakers in Paragraph D?",
+          "options": [
+            "A. Anchored solar buoys attract predatory lizardfish and moray eels to bare limestone",
+            "B. High-frequency snapping-shrimp crackles shatter marine diaphragms within a few nights",
+            "C. Acoustic pressure waves disappear entirely within three metres of cylindrical transducers",
+            "D. Particle-velocity fields decay rapidly with distance and inexpensive speakers distort low frequencies"
+          ],
+          "accepted_answers": ["D", "D. Particle-velocity fields decay rapidly with distance and inexpensive speakers distort low frequencies"],
+          "explanation": "Paragraph D explains that point-source transducers experience rapid particle-motion decay with distance and that cheap commercial units distort harmonic frequencies below 300 hertz."
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "title": "Passage 3: Split-Rate Land Value Taxation and Urban Infill Construction Elasticity (Q27–40)",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Across North American and European cities confronting chronic housing affordability crises, conventional municipal property taxes quietly penalise the exact investment local leaders claim to champion: building compact housing and upgrading ageing commercial stock. Because a standard unified property tax charges an identical statutory rate on both the underlying urban site and any structure standing upon it, a developer who replaces an asphalt surface parking lot with a six-storey mixed-use apartment block immediately triggers a steep recurring tax hike, whereas a speculative owner holding an overgrown vacant parcel beside a subway station pays a modest annual bill. Seeking to invert this perverse incentive without sacrificing local public revenue, urban economists since Henry George have promoted a 'split-rate' land value tax that taxes unimproved land value heavily while sharply cutting or eliminating levies on buildings and physical improvements."
+        },
+        {
+          "label": "B",
+          "text": "In pure microeconomic theory, taxing unimproved site value approaches the rare fiscal benchmark of zero deadweight loss. Because the aggregate physical supply of urban land inside a central business district is essentially fixed, landowners cannot respond to a heavier site levy by shrinking the earth or hauling downtown parcels across jurisdictional borders; instead, the recurring tax capitalises directly into lower upfront land purchase prices while leaving the marginal return on bricks, timber, and construction labour completely untaxed. Equally important, raising annual holding costs on prime underused lots exerts steady financial pressure on absentee speculators either to develop housing themselves or sell to builders willing to deploy capital productively. Proponents therefore contend that shifting local revenue off structures and onto land raises urban infill construction elasticity—the speed and scale with which new housing completions respond to rising rents—while curbing leapfrog suburban sprawl along metropolitan fringes."
+        },
+        {
+          "label": "C",
+          "text": "Empirical evidence from Pennsylvania, the sole US state where more than a dozen municipalities experimented extensively with split-rate taxation during the late twentieth century, offers a prized natural laboratory for evaluating those claims. In a landmark 1997 econometric study, economists Wallace Oates and Robert Schwab compared Pittsburgh—which lifted its municipal land tax rate to nearly six times its building rate in 1979—against fourteen rust-belt peer cities enduring comparable steel-industry decline. While commercial building permits slumped sharply across neighbouring industrial centres throughout the 1980s, Pittsburgh recorded an unexpected 70 percent surge in annual building-permit value, driven overwhelmingly by downtown infill redevelopment rather than peripheral greenfield expansion. Subsequent panel analyses of smaller Pennsylvania municipalities including Harrisburg and Allentown similarly documented measurable declines in surface parking lots and vacant central parcels after split-rate adoption, even during stretches of sluggish regional demand. Crucially, those gains emerged without municipalities cutting essential fire, transit, or school budgets, reinforcing claims that site-value shifts can remain strictly revenue-neutral while catalysing compact private construction."
+        },
+        {
+          "label": "D",
+          "text": "Yet sceptical urbanists warn against treating Pennsylvania's twentieth-century construction rebound as a guaranteed template for modern housing markets, citing formidable valuation and political bottlenecks that routinely blunt split-rate elasticity in practice. Above all, administering a split-rate levy requires county assessors to isolate the market value of bare urban dirt from the value of standing improvements with legally defensible accuracy—a notoriously contentious exercise inside densely built historic quarters where unimproved vacant lots rarely change hands. Tellingly, when Pittsburgh repealed its split-rate system in 2001, the reversal stemmed not from collapsing construction volume, but from an overdue, chaotic county-wide reassessment that abruptly inflated annual tax bills for long-time residents in gentrifying districts, igniting fierce electoral backlash. Without transparent geospatial valuation models recalibrated smoothly every year rather than once per decade, sudden valuation shocks rapidly erode taxpayer consent."
+        },
+        {
+          "label": "E",
+          "text": "A second structural obstacle is regulatory: even a flawlessly assessed split-rate tax cannot expand infill housing elasticity if rigid municipal zoning codes legally outlaw denser residential construction on the very parcels being taxed. Urban economist Richard Dye and colleagues demonstrated through empirical simulations that levying stiff land taxes inside exclusionary single-family zones—where apartment blocks, duplexes, and backyard flats remain prohibited—merely transfers wealth from existing landowners to city treasuries without producing a single extra dwelling unit. Inside such supply-constrained neighbourhoods, owners lack legal permission to amortise steeper land levies across multiple rentable apartments, intensifying political hostility while infill construction stays frozen. Contemporary fiscal reformers consequently emphasise that split-rate taxation works effectively not as a standalone panacea, but as an economic catalyst paired explicitly with transit-corridor upzoning and predictable ministerial building approvals."
+        },
+        {
+          "label": "F",
+          "text": "Distributional anxieties over 'land-rich, cash-poor' retirees residing in modest cottages atop rapidly appreciating urban sites likewise dominate city council hearings, yet public-finance scholars argue such hardships are readily solvable through targeted fiscal circuit-breakers. Permitting elderly or lower-income owner-occupiers to defer annual land-tax increases as low-interest liens settled only upon voluntary property sale or estate transfer shields vulnerable households from forced displacement while preserving the holding-cost penalty on corporate land-bankers and speculative parking operators. Ultimately, the enduring lesson from both economic theory and Pennsylvania's turbulent municipal history is that local tax design shapes metropolitan skylines far more profoundly than casual observers realise. Cities prepared to combine accurate annual land assessments, flexible transit-area zoning, and humane deferral safeguards can convert the municipal property tax from a brake on housing supply into a durable engine of compact, affordable urban growth."
+        }
+      ],
+      "questions": [
+        {
+          "number": 27,
+          "type": "YNNG",
+          "prompt": "Standard unified municipal property taxes impose ongoing fiscal charges that deter owners from redeveloping surface parking lots into multi-storey housing.",
+          "options": ["YES", "NO", "NOT GIVEN"],
+          "accepted_answers": ["YES"],
+          "explanation": "Paragraph A states that unified property taxes levy the same rate on land and buildings, imposing a steep recurring tax hike on a developer replacing a surface parking lot with a six-storey apartment block."
+        },
+        {
+          "number": 28,
+          "type": "YNNG",
+          "prompt": "Microeconomic theory predicts that heavier site taxation shrinks the physical quantity of central urban land available for housing development.",
+          "options": ["YES", "NO", "NOT GIVEN"],
+          "accepted_answers": ["NO"],
+          "explanation": "Paragraph B notes that the aggregate physical supply of urban land inside a central business district is essentially fixed and landowners cannot shrink or relocate downtown parcels."
+        },
+        {
+          "number": 29,
+          "type": "YNNG",
+          "prompt": "Pittsburgh ended its split-rate tax regime in 2001 chiefly because of voter anger over a disorderly reassessment rather than falling construction output.",
+          "options": ["YES", "NO", "NOT GIVEN"],
+          "accepted_answers": ["YES"],
+          "explanation": "Paragraph D explicitly attributes Pittsburgh's 2001 repeal not to collapsing construction volume, but to a chaotic county-wide reassessment that abruptly raised bills and ignited fierce electoral backlash."
+        },
+        {
+          "number": 30,
+          "type": "YNNG",
+          "prompt": "Harrisburg and Allentown experienced faster resident population inflows during the 1980s than every other industrial municipality in Pennsylvania.",
+          "options": ["YES", "NO", "NOT GIVEN"],
+          "accepted_answers": ["NOT GIVEN"],
+          "explanation": "Paragraph C reports that Harrisburg and Allentown recorded measurable declines in surface parking lots and vacant central parcels, without making any claim about comparative population inflows."
+        },
+        {
+          "number": 31,
+          "type": "YNNG",
+          "prompt": "The writer contends that a split-rate land tax acting alone will unlock substantial apartment construction inside strict single-family zones.",
+          "options": ["YES", "NO", "NOT GIVEN"],
+          "accepted_answers": ["NO"],
+          "explanation": "Paragraph E explains that a split-rate tax cannot expand infill elasticity where rigid zoning outlaws denser construction and emphasises it is not a standalone panacea without upzoning."
+        },
+        {
+          "number": 32,
+          "type": "FILL_BLANK",
+          "prompt": "Economic thinker whose tradition inspired urban economists advocating heavy land levies alongside lighter building taxes: Henry ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["George"],
+          "explanation": "Paragraph A notes that urban economists since Henry George have promoted a split-rate land value tax."
+        },
+        {
+          "number": 33,
+          "type": "FILL_BLANK",
+          "prompt": "Microeconomic efficiency distortion that theoretical land-value taxation approaches zero on because central urban land supply is fixed: ______ loss (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["deadweight"],
+          "explanation": "Paragraph B opens by stating that taxing unimproved site value approaches the rare fiscal benchmark of zero deadweight loss."
+        },
+        {
+          "number": 34,
+          "type": "FILL_BLANK",
+          "prompt": "Reported percentage increase in Pittsburgh's annual building-permit value during the 1980s relative to rust-belt peers: ______ percent (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": ["70"],
+          "explanation": "Paragraph C reports that Pittsburgh recorded an unexpected 70 percent surge in annual building-permit value throughout the 1980s."
+        },
+        {
+          "number": 35,
+          "type": "FILL_BLANK",
+          "prompt": "Local land-use rules that must be reformed alongside split-rate taxation if landowners are legally allowed to build denser infill apartments: municipal ______ codes (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["zoning"],
+          "explanation": "Paragraph E warns that split-rate taxation cannot expand infill elasticity if rigid municipal zoning codes legally outlaw denser residential construction."
+        },
+        {
+          "number": 36,
+          "type": "FILL_BLANK",
+          "prompt": "Financial instrument allowing retired or lower-income owner-occupiers to postpone annual land-tax rises until property sale or estate transfer: low-interest ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["liens"],
+          "explanation": "Paragraph F proposes letting elderly or lower-income owner-occupiers defer annual land-tax increases as low-interest liens settled upon voluntary sale or estate transfer."
+        },
+        {
+          "number": 37,
+          "type": "MCQ",
+          "prompt": "According to Paragraph B, how does taxing unimproved urban land influence property markets in theory?",
+          "options": [
+            "A. The recurring site levy capitalises into lower upfront land prices while leaving building returns untaxed",
+            "B. Absentee landowners pass the entire site tax forward onto construction workers via reduced timber wages",
+            "C. Upfront downtown parcel prices climb steeply as speculators stockpile untaxed surface lots",
+            "D. Developers desert central business districts to pursue leapfrog construction on metropolitan fringes"
+          ],
+          "accepted_answers": ["A", "A. The recurring site levy capitalises into lower upfront land prices while leaving building returns untaxed"],
+          "explanation": "Paragraph B explains that a heavier site levy capitalises directly into lower upfront land purchase prices while leaving the marginal return on bricks, timber, and construction labour untaxed."
+        },
+        {
+          "number": 38,
+          "type": "MCQ",
+          "prompt": "Why does separating bare land value from building value pose an assessment challenge in Paragraph D?",
+          "options": [
+            "A. State statutes prohibit municipal assessors from adopting geospatial valuation models",
+            "B. Historic commercial towers depreciate too rapidly to track annual construction permits",
+            "C. Densely built historic quarters offer very few sales of unimproved vacant lots as price benchmarks",
+            "D. Gentrifying residents in Pennsylvania refused to let assessors inspect interior renovations"
+          ],
+          "accepted_answers": ["C", "C. Densely built historic quarters offer very few sales of unimproved vacant lots as price benchmarks"],
+          "explanation": "Paragraph D notes that separating bare dirt from standing improvements is notoriously contentious inside densely built historic quarters where unimproved vacant lots rarely change hands."
+        },
+        {
+          "number": 39,
+          "type": "MCQ",
+          "prompt": "What did Richard Dye and colleagues conclude about imposing split-rate taxes inside exclusionary single-family zones?",
+          "options": [
+            "A. Higher site levies spontaneously legalise backyard flats and duplex conversions",
+            "B. They transfer revenue from landowners to city treasuries without generating any additional housing",
+            "C. They soften political resistance by cutting overall tax bills for single-family homeowners",
+            "D. They raise transit-corridor apartment completions faster than ministerial permitting reforms"
+          ],
+          "accepted_answers": ["B", "B. They transfer revenue from landowners to city treasuries without generating any additional housing"],
+          "explanation": "Paragraph E states that Dye and colleagues showed stiff land taxes inside exclusionary single-family zones merely transfer wealth from landowners to city treasuries without producing a single extra dwelling unit."
+        },
+        {
+          "number": 40,
+          "type": "MCQ",
+          "prompt": "How does Paragraph F propose protecting 'land-rich, cash-poor' retirees without weakening incentives on speculative land-bankers?",
+          "options": [
+            "A. By permanently exempting all residential urban lots from split-rate land assessments",
+            "B. By capping county property reassessments to once every ten years across gentrifying districts",
+            "C. By allowing qualifying owner-occupiers to defer tax increases as low-interest liens repaid upon sale or transfer",
+            "D. By taxing corporate parking operators solely on the value of their paved asphalt improvements"
+          ],
+          "accepted_answers": ["C", "C. By allowing qualifying owner-occupiers to defer tax increases as low-interest liens repaid upon sale or transfer"],
+          "explanation": "Paragraph F recommends letting elderly or lower-income owner-occupiers defer annual land-tax increases as low-interest liens settled upon voluntary property sale or estate transfer."
+        }
+      ]
+    }
+  ]
+}

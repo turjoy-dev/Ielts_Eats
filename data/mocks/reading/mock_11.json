@@ -1,0 +1,649 @@
+{
+  "mock_number": 11,
+  "exam_standard": "2026 CD-IELTS",
+  "pool_type": "full_mock",
+  "difficulty_tier": "standard",
+  "slug": "academic-full-mock-11",
+  "title": "Reading Mock 11 — Silk Road Caravanserais, Glacier Microbes & Rebound Effects",
+  "exam_track": "Academic",
+  "duration_minutes": 60,
+  "passages_json": [
+    {
+      "id": "p1",
+      "title": "Passage 1: Architectural Design and Security of Silk Road Caravanserais (Q1–13)",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Across the vast arid corridor stretching from central Anatolia through the Iranian plateau to the oasis cities of Transoxiana, medieval transcontinental trade depended on a remarkable network of roadside inns known as caravanserais. Rather than appearing at random settlements, these monumental hostels were spaced roughly thirty kilometres apart—the maximum distance a heavily laden camel train could traverse safely in a single day's march between sunrise and dusk. Financed by Seljuk, Timurid, and Safavid monarchs, wealthy viziers, or charitable religious endowments called waqf, caravanserais transformed perilous steppe and mountain crossings into predictable commercial arteries. By guaranteeing fresh water, fortified rest, and dependable waystations across hundreds of desolate leagues, state patrons enabled silk, spices, porcelain, lapis lazuli, medicinal herbs, and silver coinage to circulate continuously between East Asia, Persia, and Mediterranean ports."
+        },
+        {
+          "label": "B",
+          "text": "Because merchant caravans transported portable fortunes across sparsely policed frontier terrain, caravanserai architects prioritized defensive resilience above outward ornament. Viewed from the desert horizon, a typical rural caravanserai resembled a compact fortress. Windowless perimeter walls constructed of baked brick or dressed ashlar stone rose six to eight metres high, braced along the corners and flanks with semicircular buttresses and lookout turrets capable of withstanding raids by nomadic horsemen. Entry was strictly funnelled through a single monumental portal—known in Persian architecture as a pishtaq—fitted with iron-sheathed oak doors heavy enough to resist battering rams. Immediately behind this threshold lay a narrow vaulted vestibule overlooked by an upper guardroom, forcing incoming riders to dismount while sentries inspected cargo seals, recorded arrivals in ink ledgers, and lowered massive timber crossbars securely at nightfall."
+        },
+        {
+          "label": "C",
+          "text": "Stepping beyond that austere defensive portal revealed a remarkably tranquil and thermally intelligent interior. Most caravanserais followed an inward-facing courtyard plan bordered by two-storey arcades that buffered guests against scouring desert winds and extreme diurnal temperature swings. Thick masonry walls absorbed intense midday heat and gradually radiated warmth during freezing highland nights, moderating indoor climates without mechanical aid. Spatial zoning inside the enclosure was equally disciplined: ground-level vaulted bays opening onto the central yard sheltered camels, horses, mules, and stacked bales of freight, while upper-storey chambers provided merchants with cleaner, quieter sleeping quarters equipped with recessed wall niches for oil lamps, personal saddlebags, and small hearths. At the courtyard's centre stood a covered stone cistern or octagonal fountain fed by subterranean qanat channels, preserving cool, uncontaminated drinking water throughout parched summer months."
+        },
+        {
+          "label": "D",
+          "text": "Major imperial caravanserais operated as self-contained micro-towns capable of accommodating several hundred travellers and their beasts simultaneously. Dedicated service annexes frequently housed a domed bathhouse, a modest prayer hall, a blacksmith's forge for re-shoeing draft animals, and a veterinary stall tended by experienced grooms. Licensed moneychangers weighed foreign silver and gold coinage on calibrated scales, while resident scribes drafted bilingual letters of credit that spared traders from hauling bulky bullion through bandit-infested passes. Remarkably, under many Seljuk royal charters, guests of every creed, language, and nationality were entitled to three nights of complimentary lodging, bread, and animal fodder. Rulers embraced this generosity from sharp fiscal pragmatism, recognizing that safe, thriving long-distance commerce ultimately produced far greater urban customs revenue than collecting modest gate tolls from weary merchants."
+        },
+        {
+          "label": "E",
+          "text": "Maintaining security inside such cosmopolitan enclosures required clear legal accountability alongside astute architectural surveillance. Each caravanserai was administered by a resident warden, the karvansaradar, who commanded armed night watchmen responsible for bolting the main portal at sunset and keeping it sealed until dawn, when every trader verified that his sealed bales remained intact. Under administrative statutes enforced by several dynasties, if goods vanished inside a locked caravanserai, the warden and the regional treasury bore joint financial liability to compensate the victim—a stringent sanction designed to deter collusion with local brigands. Architecture reinforced this legal regime through passive mutual monitoring: because every ground-floor storeroom opened onto one unobstructed courtyard, any suspicious nocturnal movement around stacked merchandise remained immediately visible from the upper sleeping galleries, discouraging opportunistic pilferage without requiring heavy military garrisons."
+        },
+        {
+          "label": "F",
+          "text": "From the seventeenth century onward, the rise of European oceanic shipping lanes and, later, transcontinental railways steadily diverted luxury freight away from overland camel trails, leaving hundreds of remote caravanserais roofless or repurposed as pastoral livestock enclosures. Yet contemporary architectural historians and arid-zone urban planners increasingly examine surviving monuments—such as Sultan Han in central Anatolia and Ribat-i Sharaf in northeastern Iran—as sophisticated masterclasses in passive environmental engineering. Their high thermal mass, wind-deflecting perimeter walls, shaded arcades, and gravity-fed cisterns achieved reliable year-round comfort centuries before electric air conditioning or mechanized climate control existed. Ongoing conservation programmes led by regional heritage ministries and international bodies therefore safeguard not merely romantic relics of medieval overland trade, but practical architectural blueprints for durable, low-energy desert infrastructure in an era of intensifying climatic stress."
+        }
+      ],
+      "questions": [
+        {
+          "number": 1,
+          "type": "TFNG",
+          "prompt": "Roadside inns along Silk Road corridors were positioned at intervals matching the daily travel limit of loaded camel trains.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "TRUE"
+          ],
+          "explanation": "Paragraph A explains that caravanserais were spaced roughly thirty kilometres apart to match the maximum distance a heavily laden camel train could safely cover in one day."
+        },
+        {
+          "number": 2,
+          "type": "TFNG",
+          "prompt": "Outer walls of rural caravanserais featured wide ground-level windows so sentries could scan surrounding plains.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "FALSE"
+          ],
+          "explanation": "Paragraph B states that rural caravanserais had windowless perimeter walls six to eight metres high, with entry restricted to a single fortified portal."
+        },
+        {
+          "number": 3,
+          "type": "TFNG",
+          "prompt": "Pack animals and merchandise were kept on the upper level while travelling traders slept in ground-floor vaults.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "FALSE"
+          ],
+          "explanation": "Paragraph C reverses this arrangement: ground-level vaulted bays sheltered animals and freight bales, whereas upper-storey chambers provided merchants with quieter sleeping quarters."
+        },
+        {
+          "number": 4,
+          "type": "TFNG",
+          "prompt": "Certain Seljuk decrees guaranteed visiting merchants short-term accommodation without charge regardless of background or faith.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "TRUE"
+          ],
+          "explanation": "Paragraph D notes that under many Seljuk royal charters, guests of every creed, language, and nationality received three nights of complimentary lodging, bread, and fodder."
+        },
+        {
+          "number": 5,
+          "type": "TFNG",
+          "prompt": "Female travellers crossing central Anatolia were housed inside separate walled annexes attached to imperial caravanserais.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "NOT GIVEN"
+          ],
+          "explanation": "Paragraph A through Paragraph F never mention separate walled annexes or dedicated quarters for female travellers."
+        },
+        {
+          "number": 6,
+          "type": "FILL_BLANK",
+          "prompt": "Charitable religious endowments that helped fund Silk Road caravanserais alongside royal patrons: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "waqf"
+          ],
+          "explanation": "Paragraph A states that caravanserais were financed by monarchs, viziers, or charitable religious endowments called waqf."
+        },
+        {
+          "number": 7,
+          "type": "FILL_BLANK",
+          "prompt": "Persian architectural term for the single imposing entrance gateway leading into a fortified caravanserai: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "pishtaq"
+          ],
+          "explanation": "Paragraph B identifies the single monumental entrance portal in Persian architecture as a pishtaq."
+        },
+        {
+          "number": 8,
+          "type": "FILL_BLANK",
+          "prompt": "Underground water conduits that kept central courtyard cisterns and fountains supplied during summer: ______ channels (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "qanat"
+          ],
+          "explanation": "Paragraph C explains that central stone cisterns or fountains were fed by subterranean qanat channels."
+        },
+        {
+          "number": 9,
+          "type": "FILL_BLANK",
+          "prompt": "Number of nights of free shelter, bread, and fodder commonly granted to travellers under Seljuk charters: ______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "3",
+            "three"
+          ],
+          "explanation": "Paragraph D specifies that travellers under many Seljuk royal charters were entitled to three nights of complimentary lodging, bread, and animal fodder."
+        },
+        {
+          "number": 10,
+          "type": "FILL_BLANK",
+          "prompt": "Title of the resident superintendent who managed armed night guards and oversaw gate locking: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "karvansaradar"
+          ],
+          "explanation": "Paragraph E names the resident warden administering each caravanserai the karvansaradar."
+        },
+        {
+          "number": 11,
+          "type": "MCQ",
+          "prompt": "Why did Seljuk rulers offer complimentary lodging and supplies inside major royal caravanserais?",
+          "options": [
+            "A. To discourage foreign traders from settling permanently in Anatolian cities",
+            "B. To fulfil naval trade treaties signed with Mediterranean merchant republics",
+            "C. Because secure, flourishing commerce generated greater urban customs taxes than gate fees",
+            "D. Because religious statutes forbade collecting any commercial duties from caravans"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Because secure, flourishing commerce generated greater urban customs taxes than gate fees"
+          ],
+          "explanation": "Paragraph D explains that rulers acted from fiscal pragmatism, recognizing that safe, thriving long-distance commerce yielded far greater urban customs revenue than modest gate tolls."
+        },
+        {
+          "number": 12,
+          "type": "MCQ",
+          "prompt": "How did the interior layout of a caravanserai reinforce security against theft after nightfall?",
+          "options": [
+            "A. Ground-level storerooms were sealed behind solid brick partitions without doors",
+            "B. Unobstructed views from upper galleries exposed any suspicious movement near freight bays",
+            "C. Subterranean water channels could be diverted to flood the central yard during raids",
+            "D. Permanent infantry units patrolled inside every merchant's sleeping chamber"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Unobstructed views from upper galleries exposed any suspicious movement near freight bays"
+          ],
+          "explanation": "Paragraph E explains that because every ground-floor storeroom faced one open courtyard, suspicious nocturnal movement around stacked merchandise was immediately visible from the upper galleries."
+        },
+        {
+          "number": 13,
+          "type": "MCQ",
+          "prompt": "According to Paragraph F, why do modern arid-zone planners study monuments such as Sultan Han and Ribat-i Sharaf?",
+          "options": [
+            "A. Their wooden roof trusses demonstrate advanced seismic shock absorption",
+            "B. Their coastal masonry withstood marine erosion for nearly eight centuries",
+            "C. Their monumental portals inspired nineteenth-century railway terminal halls",
+            "D. Their thermal mass, shaded arcades, and cisterns demonstrate passive low-energy design"
+          ],
+          "accepted_answers": [
+            "D",
+            "D. Their thermal mass, shaded arcades, and cisterns demonstrate passive low-energy design"
+          ],
+          "explanation": "Paragraph F highlights Sultan Han and Ribat-i Sharaf as masterclasses in passive environmental engineering using thermal mass, wind-deflecting walls, shaded arcades, and gravity-fed cisterns."
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "title": "Passage 2: Cryoconite Microbial Communities Accelerating Glacier Melt (Q14–26)",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Across the summer melt zones of the Greenland Ice Sheet, Alpine valley glaciers, and Antarctic dry-valley icefields, sunlit white ice is frequently pockmarked by dark, water-filled cylindrical pits spanning from a few centimetres to more than a metre across. First named cryoconite—literally cold rock dust—by the Swedish-Finnish explorer Adolf Erik Nordenskiöld during his 1870 Greenland expedition, the dark sediment resting on the floor of these holes was long dismissed by glaciologists as passive wind-blown mineral silt. Modern microscopy, genomic sequencing, and field radiometry have decisively overturned that view. Cryoconite is not inert dirt; it is a cohesive biological-mineral consortium whose dark organic pigmentation lowers surface albedo sharply, absorbing incoming solar radiation and driving localized melting that bores each pit vertically downward into the surrounding glacier ice."
+        },
+        {
+          "label": "B",
+          "text": "At the microscopic scale, cryoconite assembles into spherical dark granules typically one to three millimetres wide, woven together like miniature soils by filamentous cyanobacteria such as Phormidium and Leptolyngbya. These photosynthetic microbes secrete sticky extracellular polymeric substances—gelatinous sugar-protein matrices—that capture airborne mineral grains, volcanic ash, and soot drifting in from distant boreal wildfires or industrial chimneys. Within each millimetre-scale pellet thrive diverse ecological webs comprising heterotrophic bacteria, glacial algae, fungi, and microscopic grazers including rotifers and tardigrades that survive winter freezing in dormant states. Crucially, dark humic residues and protective melanin-like pigments manufactured by these organisms darken the sediment far more intensely than bare quartz or feldspar dust alone ever could, anchoring solar heat directly at the boundary between liquid meltwater and solid glacier ice."
+        },
+        {
+          "label": "C",
+          "text": "The radiative consequences of this microbial colonization are substantial. Fresh winter snow reflects up to eighty-five percent of incoming sunlight and clean bare glacier ice reflects roughly fifty percent, yet a scattered veneer of dark cryoconite granules and purple-brown glacial ice algae can slash surface reflectance to between fifteen and twenty percent. Along the southwestern margin of the Greenland Ice Sheet, orbital satellites now track a sprawling Dark Zone extending hundreds of kilometres each summer, where biological darkening drives a major proportion of seasonal meltwater production. This interaction generates a potent self-reinforcing feedback loop: milder summers strip away reflective winter snowpacks earlier, exposing bare ice and thin liquid films that stimulate explosive microbial blooms; those blooms further depress surface albedo, accelerating meltwater runoff that drains into moulins and feeds directly into global sea-level rise."
+        },
+        {
+          "label": "D",
+          "text": "Field observations reveal, however, that cryoconite does not intensify ablation uniformly across every glacial terrain. Inside deep vertical cryoconite holes, dark sediment rests beneath an insulating water column shaded from low-angle sunlight by steep surrounding ice walls; once a pit reaches an equilibrium depth—typically twenty to forty centimetres—its downward melt rate slows to match the lowering of the neighbouring bare ice. When heavy summer rainstorms or steep glacial gradients generate swift surface meltwater channels, flushing currents can wash granules out of sheltered holes and spread them as an exposed dark sheet across open ice, abruptly amplifying solar absorption across wide expanses. Conversely, early autumn blizzards, heavy windblown mineral dust, or sudden refreezing events bury microbial mats beneath bright snow or thick ice lids, suspending biological darkening until seasonal warmth returns."
+        },
+        {
+          "label": "E",
+          "text": "Beyond modifying glacial optics, cryoconite granules function as active biogeochemical reactors inside landscapes once presumed to be sterile frozen deserts. Nitrogen-fixing cyanobacteria convert atmospheric nitrogen into bioavailable compounds, while heterotrophic decomposers recycle carbon and phosphorus within the meltwater film, exporting pulses of dissolved nutrients to proglacial rivers, alpine lakes, and coastal fjords. Paradoxically, the same adhesive biofilms that capture airborne nutrients also scavenge human-made contaminants—including black carbon, persistent organic pollutants, heavy metals, and legacy radioactive fallout from mid-twentieth-century atmospheric nuclear tests—concentrating them to levels orders of magnitude higher than in adjacent snow. As warming glaciers retreat rapidly and long-accumulated cryoconite flushes downstream into estuaries, ecotoxicologists are assessing whether these concentrated pollutant loads pose emerging hazards to Arctic marine food webs."
+        },
+        {
+          "label": "F",
+          "text": "Until recently, most global climate and ice-sheet projections treated glacial albedo as a purely physical variable determined by snow grain size, ambient temperature, and inorganic dust deposition. Integrating living biological darkening into coupled Earth-system models remains challenging because microbial proliferation responds nonlinearly to cloud cover, liquid-water availability, mineral phosphorus supply, and shifting wind trajectories across vast polar catchments. Even so, excluding biological albedo feedbacks risks underestimating twenty-first-century Greenland melt contributions by a meaningful margin. While several speculative geoengineering proposals have suggested spraying reflective mineral powders or chemical algicides across darkening ice margins, polar ecologists overwhelmingly reject direct chemical treatment as logistically unworkable and ecologically hazardous, arguing instead that curbing global greenhouse-gas emissions and black-carbon soot offers the only durable brake on glacial bio-albedo acceleration."
+        }
+      ],
+      "questions": [
+        {
+          "number": 14,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the best heading for Paragraph A (Cryoconite Microbial Communities):",
+          "options": [
+            "i. A self-reinforcing cycle linking microbial blooms, dark ice, and rising seas",
+            "ii. Modelling biological darkening and evaluating proposed interventions",
+            "iii. How sticky microbial matrices bind airborne dust into heat-absorbing pellets",
+            "iv. Reinterpreting dark glacier pits from inert dust to living systems",
+            "v. Why meltwater flushing and hole depth regulate local melting rates",
+            "vi. Nutrient export alongside the unexpected accumulation of human-made contaminants"
+          ],
+          "accepted_answers": [
+            "iv",
+            "iv. Reinterpreting dark glacier pits from inert dust to living systems"
+          ],
+          "explanation": "Paragraph A recounts Nordenskiöld's 1870 naming of cryoconite and explains how modern science overturned the view that it was inert mineral silt, revealing a living consortium that deepens ice pits."
+        },
+        {
+          "number": 15,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the best heading for Paragraph C (Cryoconite Microbial Communities):",
+          "options": [
+            "i. A self-reinforcing cycle linking microbial blooms, dark ice, and rising seas",
+            "ii. Modelling biological darkening and evaluating proposed interventions",
+            "iii. How sticky microbial matrices bind airborne dust into heat-absorbing pellets",
+            "iv. Reinterpreting dark glacier pits from inert dust to living systems",
+            "v. Why meltwater flushing and hole depth regulate local melting rates",
+            "vi. Nutrient export alongside the unexpected accumulation of human-made contaminants"
+          ],
+          "accepted_answers": [
+            "i",
+            "i. A self-reinforcing cycle linking microbial blooms, dark ice, and rising seas"
+          ],
+          "explanation": "Paragraph C details how microbial blooms slash ice albedo across Greenland's Dark Zone, creating a self-reinforcing feedback loop that accelerates meltwater runoff and sea-level rise."
+        },
+        {
+          "number": 16,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the best heading for Paragraph E (Cryoconite Microbial Communities):",
+          "options": [
+            "i. A self-reinforcing cycle linking microbial blooms, dark ice, and rising seas",
+            "ii. Modelling biological darkening and evaluating proposed interventions",
+            "iii. How sticky microbial matrices bind airborne dust into heat-absorbing pellets",
+            "iv. Reinterpreting dark glacier pits from inert dust to living systems",
+            "v. Why meltwater flushing and hole depth regulate local melting rates",
+            "vi. Nutrient export alongside the unexpected accumulation of human-made contaminants"
+          ],
+          "accepted_answers": [
+            "vi",
+            "vi. Nutrient export alongside the unexpected accumulation of human-made contaminants"
+          ],
+          "explanation": "Paragraph E contrasts cryoconite's export of recycled nutrients to downstream waters with its paradoxical scavenging and concentration of anthropogenic pollutants and radioactive fallout."
+        },
+        {
+          "number": 17,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the best heading for Paragraph F (Cryoconite Microbial Communities):",
+          "options": [
+            "i. A self-reinforcing cycle linking microbial blooms, dark ice, and rising seas",
+            "ii. Modelling biological darkening and evaluating proposed interventions",
+            "iii. How sticky microbial matrices bind airborne dust into heat-absorbing pellets",
+            "iv. Reinterpreting dark glacier pits from inert dust to living systems",
+            "v. Why meltwater flushing and hole depth regulate local melting rates",
+            "vi. Nutrient export alongside the unexpected accumulation of human-made contaminants"
+          ],
+          "accepted_answers": [
+            "ii",
+            "ii. Modelling biological darkening and evaluating proposed interventions"
+          ],
+          "explanation": "Paragraph F examines the difficulties of representing living albedo feedbacks in climate models and explains why polar ecologists reject chemical geoengineering in favour of emissions cuts."
+        },
+        {
+          "number": 18,
+          "type": "FILL_BLANK",
+          "prompt": "Year of the Greenland expedition during which Adolf Erik Nordenskiöld first named cryoconite: ______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "1870"
+          ],
+          "explanation": "Paragraph A states that Adolf Erik Nordenskiöld first named cryoconite during his 1870 Greenland expedition."
+        },
+        {
+          "number": 19,
+          "type": "FILL_BLANK",
+          "prompt": "Upper diameter typical of spherical cryoconite granules woven by filamentous cyanobacteria: ______ millimetres (ONE WORD OR A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "three",
+            "3"
+          ],
+          "explanation": "Paragraph B notes that cryoconite assembles into spherical dark granules typically one to three millimetres wide."
+        },
+        {
+          "number": 20,
+          "type": "FILL_BLANK",
+          "prompt": "Name used for the vast biologically darkened stretch monitored by satellites along southwestern Greenland: the ______ (NO MORE THAN TWO WORDS)",
+          "options": [],
+          "accepted_answers": [
+            "Dark Zone"
+          ],
+          "explanation": "Paragraph C reports that satellites track a sprawling Dark Zone along the southwestern margin of the Greenland Ice Sheet."
+        },
+        {
+          "number": 21,
+          "type": "FILL_BLANK",
+          "prompt": "Historical residue from mid-twentieth-century atmospheric nuclear tests concentrated inside cryoconite biofilms: radioactive ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "fallout"
+          ],
+          "explanation": "Paragraph E lists legacy radioactive fallout from mid-twentieth-century atmospheric nuclear tests among the contaminants concentrated in cryoconite biofilms."
+        },
+        {
+          "number": 22,
+          "type": "TFNG",
+          "prompt": "Bare quartz and feldspar particles darken glacial ice more strongly than organic pigments produced by cryoconite microbes.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "FALSE"
+          ],
+          "explanation": "Paragraph B states that dark humic residues and melanin-like pigments manufactured by cryoconite organisms darken the sediment far more intensely than bare quartz or feldspar dust alone."
+        },
+        {
+          "number": 23,
+          "type": "TFNG",
+          "prompt": "Intense summer rainfall can flush dark granules out of deep holes and scatter them across open glacial surfaces.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "TRUE"
+          ],
+          "explanation": "Paragraph D explains that heavy summer rainstorms or steep gradients generate swift meltwater channels that wash granules out of sheltered holes and spread them as an exposed dark sheet."
+        },
+        {
+          "number": 24,
+          "type": "TFNG",
+          "prompt": "Experimental algicide spraying carried out on Swiss glaciers eradicated dark microbial mats within two weeks.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "NOT GIVEN"
+          ],
+          "explanation": "Paragraph A through Paragraph F never report any experimental algicide spraying trial on Swiss glaciers; Paragraph F only notes that ecologists reject speculative chemical proposals."
+        },
+        {
+          "number": 25,
+          "type": "MCQ",
+          "prompt": "Why does downward melting inside a deep cryoconite hole eventually slow down to match the surrounding bare ice?",
+          "options": [
+            "A. Steep surrounding ice walls and an overlying water layer shade the sediment from low-angle sunlight",
+            "B. Cyanobacteria stop photosynthesizing permanently once water temperature nears zero",
+            "C. Atmospheric nitrogen cannot dissolve into meltwater deeper than twenty centimetres",
+            "D. Katabatic winds lift all trapped volcanic ash out of deep pits during summer afternoons"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Steep surrounding ice walls and an overlying water layer shade the sediment from low-angle sunlight"
+          ],
+          "explanation": "Paragraph D explains that inside deep vertical holes, dark sediment sits beneath an insulating water column shaded from low-angle sunlight by steep surrounding ice walls until reaching equilibrium depth."
+        },
+        {
+          "number": 26,
+          "type": "MCQ",
+          "prompt": "What stance do polar ecologists take toward geoengineering proposals that spray reflective powders or algicides over darkening ice?",
+          "options": [
+            "A. They endorse algicide treatments as an affordable interim shield for southwestern Greenland",
+            "B. They recommend deploying mineral powders whenever summer snowpacks melt early",
+            "C. They reject chemical intervention as impractical and harmful compared with cutting emissions and soot",
+            "D. They argue that geoengineering works reliably only across Antarctic dry-valley icefields"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. They reject chemical intervention as impractical and harmful compared with cutting emissions and soot"
+          ],
+          "explanation": "Paragraph F states that polar ecologists overwhelmingly reject direct chemical treatment as logistically unworkable and ecologically hazardous, advocating greenhouse-gas and black-carbon reductions instead."
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "title": "Passage 3: Jevons Paradox and Energy-Efficiency Rebound in Industry (Q27–40)",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "In 1865, the English economist William Stanley Jevons published The Coal Question, overturning a comforting assumption shared by Victorian engineers and parliamentarians alike. Anxious that Britain's finite coalfields might soon be exhausted, statesmen hoped that more fuel-efficient steam engines—notably James Watt's separate-condenser designs—would steadily curb national coal extraction and extend domestic reserves for centuries. Jevons demonstrated the exact opposite. By slashing the coal required to produce each unit of mechanical work, technical efficiency rendered steam power vastly cheaper and more profitable, prompting iron foundries, textile mills, and railway companies to expand industrial output on an unprecedented scale. Total British coal demand did not decline as engines improved; it multiplied tenfold across the nineteenth century. Jevons issued a warning that still unsettles modern climate strategists: it is wholly a confusion of ideas to suppose that economical fuel use automatically produces diminished consumption."
+        },
+        {
+          "label": "B",
+          "text": "Modern energy economists classify Jevons's insight under the umbrella of the rebound effect, distinguishing three interacting pathways. Direct rebound arises when cheaper energy services encourage users to consume more of that same service—for example, when haulage firms adopt aerodynamic, fuel-saving trucks, lower freight rates, and consequently attract longer-distance shipping contracts. Indirect rebound occurs when financial savings from reduced utility bills are redirected toward other energy-consuming purchases or capital expansions, such as enlarging factory floor area or acquiring extra delivery vans. At a broader scale, macroeconomic rebound unfolds as lower energy costs ripple across interconnected supply chains, cheapening raw inputs, stimulating capital investment, and accelerating aggregate industrial growth. Only when combined rebound exceeds one hundred percent—driving total resource consumption above its pre-efficiency baseline—does true backfire, or Jevons Paradox, materialize."
+        },
+        {
+          "label": "C",
+          "text": "Quantifying rebound magnitudes empirically has provoked vigorous methodological debate, because real economies never freeze wages, trade volumes, or population while an innovation diffuses across regional markets. Nevertheless, multi-country meta-analyses compiled over recent decades highlight a consistent divide between household and industrial settings. In mature domestic end-uses approaching satiation—such as residential refrigeration or home heating in affluent nations—direct rebound remains comparatively modest, averaging between ten and thirty percent: a household whose efficient heat pump halves winter power bills rarely raises indoor temperatures to tropical levels. Across energy-intensive industries and general-purpose technologies, however, rebound climbs substantially higher. Three centuries of artificial lighting illustrate this dynamic vividly: luminous efficacy surged several-thousand-fold from tallow candles to modern light-emitting diodes, yet per-capita illumination expanded so dramatically across homes, highways, and commercial districts that the share of national income spent on lighting barely fell."
+        },
+        {
+          "label": "D",
+          "text": "Twenty-first-century industrial supply chains confirm how swiftly volume growth can overtake engineering gains. Between 1970 and 2020, electric-arc furnaces and waste-heat recovery cut the energy needed per tonne of crude steel substantially; simultaneously, cheaper structural steel fuelled rapid urban infrastructure booms across Asia, pushing absolute global steelmaking emissions upward. An even sharper contemporary illustration appears in cloud computing and artificial intelligence. Over the past decade, semiconductor designers improved the computational efficiency of server processors and hyperscale data-centre cooling remarkably; yet rather than flattening electricity use, plunging compute costs unleashed explosive growth in streaming video, real-time analytics, and massive neural-network training clusters, straining regional power grids to historic peaks. Within such price-sensitive, growth-oriented markets, hardware efficiency behaves less like a conservation brake than like an engine of commercial scale."
+        },
+        {
+          "label": "E",
+          "text": "Awareness of rebound dynamics has occasionally inspired cynical claims that energy-efficiency regulations are pointless—an argument most environmental economists firmly dismiss. Even if a fifty-percent rebound erodes half of anticipated fuel savings, the remaining fifty percent still delivers genuine emission reductions alongside stronger economic welfare and industrial competitiveness. Furthermore, scholars contesting extreme Jevons fatalism stress that full backfire depends heavily on large pools of unsatisfied demand and falling marginal energy costs; once an application approaches saturation, or where policy keeps fuel prices firm, technical upgrades yield durable absolute savings. The true weakness, researchers maintain, lies not in designing superior motors, furnaces, or algorithms, but in simplistic policy forecasts that multiply engineering efficiency ratios by static historical output while ignoring behavioural adaptation and market expansion."
+        },
+        {
+          "label": "F",
+          "text": "Leading industrial-ecology frameworks therefore contend that efficiency mandates must be embedded within binding structural limits on aggregate energy or carbon supply. Carbon pricing, progressive energy levies, and tightening cap-and-trade ceilings stop efficiency breakthroughs from depressing fossil-fuel prices, curbing both direct and economy-wide rebound while steering capital decisively toward clean electrification. Alongside fiscal guardrails, planners increasingly advocate sufficiency measures—including compact freight rail networks, circular material reuse, and repairable modular machinery—that moderate raw material throughput directly rather than relying solely on incremental hardware savings. Viewed through this systemic lens, William Stanley Jevons did not supply an excuse to abandon engineering ingenuity; instead, he proved that technical efficiency alone can never substitute for deliberate macroeconomic governance when finite planetary resource boundaries are at stake."
+        }
+      ],
+      "questions": [
+        {
+          "number": 27,
+          "type": "YNNG",
+          "prompt": "Nineteenth-century British legislators anticipated that James Watt's improved steam engines would trigger a sharp surge in national coal mining.",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "NO"
+          ],
+          "explanation": "Paragraph A states that Victorian statesmen hoped more fuel-efficient steam engines like James Watt's would steadily curb national coal extraction, the exact opposite of a surge."
+        },
+        {
+          "number": 28,
+          "type": "YNNG",
+          "prompt": "Genuine Jevons Paradox happens only when overall rebound surpasses one hundred percent and raises total resource use beyond its original level.",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "YES"
+          ],
+          "explanation": "Paragraph B confirms that true backfire, or Jevons Paradox, materializes only when combined rebound exceeds one hundred percent, driving total consumption above its pre-efficiency baseline."
+        },
+        {
+          "number": 29,
+          "type": "YNNG",
+          "prompt": "Saturated domestic appliances in wealthy countries typically generate smaller direct rebound effects than fast-growing industrial sectors.",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "YES"
+          ],
+          "explanation": "Paragraph C contrasts modest direct rebound of ten to thirty percent in mature domestic end-uses in affluent nations with substantially higher rebound across energy-intensive industries."
+        },
+        {
+          "number": 30,
+          "type": "YNNG",
+          "prompt": "European Union border carbon tariffs have already removed macroeconomic rebound from German steel production.",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "NOT GIVEN"
+          ],
+          "explanation": "Paragraph A through Paragraph F never mention European Union border carbon tariffs or German steel production."
+        },
+        {
+          "number": 31,
+          "type": "YNNG",
+          "prompt": "The author concludes that rebound effects render engineering efficiency standards worthless and argues against pursuing them.",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "NO"
+          ],
+          "explanation": "Paragraph E notes that environmental economists firmly dismiss claims that efficiency regulations are pointless, and Paragraph F stresses that Jevons did not supply an excuse to abandon engineering ingenuity."
+        },
+        {
+          "number": 32,
+          "type": "FILL_BLANK",
+          "prompt": "Publication year of William Stanley Jevons's influential book The Coal Question: ______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "1865"
+          ],
+          "explanation": "Paragraph A states that William Stanley Jevons published The Coal Question in 1865."
+        },
+        {
+          "number": 33,
+          "type": "FILL_BLANK",
+          "prompt": "Term used by economists when total rebound exceeds one hundred percent and resource consumption rises above baseline: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "backfire"
+          ],
+          "explanation": "Paragraph B identifies combined rebound exceeding one hundred percent as true backfire, or Jevons Paradox."
+        },
+        {
+          "number": 34,
+          "type": "FILL_BLANK",
+          "prompt": "Upper bound of the average direct rebound range in mature wealthy-nation household appliances: ______ percent (ONE WORD OR A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "thirty",
+            "30"
+          ],
+          "explanation": "Paragraph C notes that direct rebound in mature domestic end-uses averages between ten and thirty percent."
+        },
+        {
+          "number": 35,
+          "type": "FILL_BLANK",
+          "prompt": "Digital industry sector paired with artificial intelligence where falling compute costs drove regional electricity peaks: ______ computing (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "cloud"
+          ],
+          "explanation": "Paragraph D cites cloud computing and artificial intelligence as a contemporary illustration where plunging compute costs strained regional power grids."
+        },
+        {
+          "number": 36,
+          "type": "FILL_BLANK",
+          "prompt": "Complementary policy approach promoting freight rail, material reuse, and repairable machinery to limit raw throughput: ______ measures (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "sufficiency"
+          ],
+          "explanation": "Paragraph F states that planners increasingly advocate sufficiency measures such as compact freight rail, circular material reuse, and repairable modular machinery."
+        },
+        {
+          "number": 37,
+          "type": "MCQ",
+          "prompt": "Which example in Paragraph B illustrates an indirect rebound effect?",
+          "options": [
+            "A. Retaining an older, less efficient boiler to avoid upfront installation costs",
+            "B. Using utility-bill savings to enlarge factory floor area or purchase extra delivery vans",
+            "C. Legislating lower speed limits for long-haul freight trucks across national highways",
+            "D. Subsidizing household electricity tariffs regardless of seasonal grid demand"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Using utility-bill savings to enlarge factory floor area or purchase extra delivery vans"
+          ],
+          "explanation": "Paragraph B defines indirect rebound as redirecting financial savings from reduced utility bills toward other energy-consuming expansions, such as enlarging factory floor area or acquiring extra delivery vans."
+        },
+        {
+          "number": 38,
+          "type": "MCQ",
+          "prompt": "Why does Paragraph C examine three centuries of artificial lighting history?",
+          "options": [
+            "A. To prove that tallow candles required more financial investment than modern LEDs",
+            "B. To argue that residential electricity demand has stopped responding to price shifts",
+            "C. To show that luminous efficacy improved only slightly before the twentieth century",
+            "D. To demonstrate how enormous efficiency gains in a general-purpose technology can be offset by surging usage"
+          ],
+          "accepted_answers": [
+            "D",
+            "D. To demonstrate how enormous efficiency gains in a general-purpose technology can be offset by surging usage"
+          ],
+          "explanation": "Paragraph C uses artificial lighting—whose efficacy surged several-thousand-fold while per-capita illumination expanded dramatically—to illustrate high rebound in general-purpose technologies."
+        },
+        {
+          "number": 39,
+          "type": "MCQ",
+          "prompt": "According to Paragraph E, what is the principal flaw in overly optimistic energy-conservation forecasts?",
+          "options": [
+            "A. They assume historical output remains fixed rather than modelling behavioural and market growth",
+            "B. They exaggerate the engineering cost of waste-heat recovery in steel mills",
+            "C. They disregard regional differences in residential heating preferences",
+            "D. They assume that carbon pricing immediately halts industrial innovation"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. They assume historical output remains fixed rather than modelling behavioural and market growth"
+          ],
+          "explanation": "Paragraph E locates the weakness in simplistic policy forecasts that multiply engineering efficiency ratios by static historical output while ignoring behavioural adaptation and market expansion."
+        },
+        {
+          "number": 40,
+          "type": "MCQ",
+          "prompt": "What central recommendation does the author advance in Paragraph F?",
+          "options": [
+            "A. Governments should halt hardware efficiency research until industrial growth stabilizes",
+            "B. Unregulated competitive markets prevent energy backfire without fiscal oversight",
+            "C. Efficiency mandates must be combined with carbon pricing, supply caps, and sufficiency policies",
+            "D. Expanding cloud data centres automatically lowers emissions from traditional steelmaking"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Efficiency mandates must be combined with carbon pricing, supply caps, and sufficiency policies"
+          ],
+          "explanation": "Paragraph F argues that efficiency mandates must be paired with binding structural limits—carbon pricing, energy levies, cap-and-trade ceilings, and sufficiency measures—because engineering efficiency alone cannot substitute for macroeconomic governance."
+        }
+      ]
+    }
+  ]
+}

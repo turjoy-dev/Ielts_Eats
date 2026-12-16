@@ -1,0 +1,96 @@
+{
+  "mock_number": 12,
+  "slug": "writing-hard-practice-12",
+  "title": "Hard Practice Writing 12: Alpine Glacier Resort Map & Mountain Economies",
+  "exam_track": "Academic",
+  "pool_type": "practice_bank",
+  "difficulty_tier": "hard_band9",
+  "duration_minutes": 60,
+  "task1": {
+    "slug": "t1-p12-valcrest-alpine-basin-redevelopment",
+    "task_type": "TASK_1",
+    "exam_track": "Academic",
+    "pool_type": "practice_bank",
+    "difficulty_tier": "hard_band9",
+    "category": "Map Comparison",
+    "title": "Spatial Conversion of Valcrest High-Altitude Ski Basin into a Four-Season Ecological Resort (1988 vs 2026)",
+    "prompt_text": "The two maps compare the spatial layout and land use of the Valcrest high-altitude alpine basin in 1988, when it operated primarily as a winter glacier ski resort, and in 2026 following a comprehensive climate-adaptation and four-season ecological redevelopment.\n\nSummarize the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.",
+    "chart_data_json": {
+      "type": "map_comparison",
+      "caption": "Spatial Redevelopment of Valcrest High-Altitude Alpine Basin (1988 vs 2026)",
+      "before_year": "1988",
+      "after_year": "2026",
+      "zones": [
+        {
+          "position": "Northern Upper Ridge",
+          "before": "Permanent glacier T-bar ski lifts and diesel snow-grooming depot",
+          "after": "Glaciology monitoring observatory and elevated alpine ridge footbridge",
+          "x": 50,
+          "y": 18,
+          "category_before": "industrial",
+          "category_after": "academic"
+        },
+        {
+          "position": "Western Lower Piste",
+          "before": "Cleared downhill racing runs with high-pressure snowmaking pipelines",
+          "after": "Reforested native larch watershed and downhill mountain-biking trails",
+          "x": 20,
+          "y": 48,
+          "category_before": "commercial",
+          "category_after": "green"
+        },
+        {
+          "position": "Central Basin Village",
+          "before": "Seasonal concrete ski chalets and open-air coach parking apron",
+          "after": "Pedestrianized timber eco-lodges with year-round geothermal district heating",
+          "x": 50,
+          "y": 50,
+          "category_before": "residential",
+          "category_after": "residential"
+        },
+        {
+          "position": "Eastern Cliff Spur",
+          "before": "Unpaved quarry pit supplying aggregate for lift foundations",
+          "after": "Via ferrata climbing park and panoramic solar-powered restaurant",
+          "x": 80,
+          "y": 46,
+          "category_before": "industrial",
+          "category_after": "commercial"
+        },
+        {
+          "position": "South-West Valley Entrance",
+          "before": "Two-lane mountain toll road and petrol service station",
+          "after": "Electric cog-railway terminus and park-and-ride mobility hub",
+          "x": 24,
+          "y": 80,
+          "category_before": "transport",
+          "category_after": "transport"
+        },
+        {
+          "position": "South-East Meltwater Hollow",
+          "before": "Unlined artificial retention pond feeding winter snow cannons",
+          "after": "Naturalized alpine biodiversity lake with non-motorized paddle dock",
+          "x": 76,
+          "y": 78,
+          "category_before": "water",
+          "category_after": "water"
+        }
+      ]
+    },
+    "min_words": 150,
+    "recommended_minutes": 20
+  },
+  "task2": {
+    "slug": "t2-p12-artificial-snowmaking-subsidies-vs-transition",
+    "task_type": "TASK_2",
+    "exam_track": "Academic",
+    "pool_type": "practice_bank",
+    "difficulty_tier": "hard_band9",
+    "category": "Discussion (Both Views)",
+    "title": "Public Subsidies for Artificial Snowmaking vs Transitioning to Non-Winter Mountain Tourism",
+    "prompt_text": "As warming winter temperatures shorten reliable snow seasons across mid-altitude mountain regions, regional governments face sharp fiscal choices. Some policymakers argue that public subsidies for energy-efficient artificial snowmaking and high-altitude water reservoirs are essential to preserve winter tourism jobs and prevent rural depopulation. Others maintain that public funds should instead finance an immediate structural transition toward year-round non-winter tourism, remote-work infrastructure, and ecological restoration.\n\nDiscuss both these views and give your own opinion.\n\nWrite at least 250 words.",
+    "chart_data_json": null,
+    "min_words": 250,
+    "recommended_minutes": 40
+  }
+}

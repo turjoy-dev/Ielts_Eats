@@ -1,0 +1,501 @@
+{
+  "mock_number": 17,
+  "exam_standard": "2026 CD-IELTS",
+  "pool_type": "practice_bank",
+  "difficulty_tier": "hard_band9",
+  "slug": "academic-hard-practice-17",
+  "title": "Hard Practice 17 — Prehistoric Fish Weirs, Piezochromic Polymers & Intertemporal Discounting",
+  "exam_track": "Academic",
+  "duration_minutes": 60,
+  "passages_json": [
+    {
+      "id": "p1",
+      "title": "Passage 1: Intertidal Woven Hazel Fish Traps Preserved in Estuarine Peat Beds (Q1–13)",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Across the muddy foreshores of northwest Europe—from Britain's Severn Estuary and Ireland's Shannon Basin to the shallow fjords of Denmark's Storebælt—shifting tidal currents periodically strip away layers of Holocene silt to reveal hauntingly intact wooden architecture from seven millennia ago. In ordinary terrestrial archaeology, organic materials such as timber, wickerwork, and plant cordage decay within a few decades inside aerated soils, leaving prehistorians with a skewed record dominated almost exclusively by flint blades and fired pottery. Along rapidly submerging coastal estuaries, however, rising post-glacial sea levels swiftly sealed woven wooden fishing structures beneath fine alluvial clay and waterlogged anaerobic peat beds. Deprived of dissolved oxygen and shielded from wood-boring marine invertebrates such as shipworms, fragile hazel hurdles, vertical oak stakes, and lime-bast lashings survived with crisp stone-axe facets and silver-brown bark still clinging to their stems. During brief low-tide spring windows, these exposed intertidal platforms afford rare glimpses into prehistoric timber craftsmanship."
+        },
+        {
+          "label": "B",
+          "text": "These intertidal complexes—known historically as stationary fish weirs or kiddles—demonstrate a nuanced empirical command of estuarine hydrodynamics rather than crude trial-and-error trapping. Mesolithic and Neolithic builders anchored converging V-shaped wattle fences, occasionally spanning forty to eighty metres across gently sloping mudflats, directly across the path of ebbing spring tides. Incoming floodwaters submerged the low woven walls, permitting migratory eels, flounders, sea trout, and grey mullet to spread out and feed across upper saltmarshes; as the tide turned and retreated, the angled leader panels quietly corralled descending shoals toward a narrow central funnel fitted with a detachable conical creel. Crucially, weavers maintained calibrated gaps between horizontal hazel rods, converting each panel into a selective biological sieve through which tiny juvenile fry escaped unharmed while mature, harvest-sized fish remained concentrated for collection at dead low water. Reconstructed flow models confirm that angled stakes deflected heavy driftwood away from delicate basketry chambers."
+        },
+        {
+          "label": "C",
+          "text": "Microscopic wood-anatomy examinations of thousands of excavated rods from sites including Clowanstown, the Fergus Estuary, and Danish Oleslyst overturn any assumption that prehistoric fishers simply scavenged twisted scrub branches. Growth-ring counts on preserved hazel stems reveal striking dimensional standardisation—straight, knot-free poles measuring between twelve and twenty-two millimetres across, harvested consistently on disciplined six-to-eight-year rotations indicative of systematic woodland coppicing. Even more revealing is the cellular structure along each stem's outermost annual ring: inspecting whether wide spring earlywood vessels or compact autumn latewood fibres had finished developing enables paleobotanists to pinpoint the exact felling season. Across the vast majority of surveyed estuarine structures, rods were cut during late winter or early spring, when dormant sap minimised radial splitting and pliable young shoots could be bent tightly around vertical uprights without snapping. Supplying hundreds of uniform poles per installation implied multi-year tenure over carefully tended coastal groves."
+        },
+        {
+          "label": "D",
+          "text": "Such multi-year timber planning has forced archaeologists to revise twentieth-century models depicting Mesolithic coastal foragers as endlessly nomadic bands with minimal territorial attachment. Erecting and maintaining a multi-panel intertidal weir demanded substantial upfront labour, regular silt clearance, and prompt repair after autumn gales—investments rational only when communities anticipated returning reliably to the same foreshore stretch season after season. Excavated estuarine sequences routinely display superimposed weir generations rebuilt along identical tidal creeks over several centuries as channels gradually meandered. Coastal archaeologists including Aidan O'Sullivan and Martin Bell contend that permanent estuarine fisheries anchored kin groups to recognised maritime territories, generating storable protein surpluses through air-drying or cold-smoking and fostering customary stewardship rules and inter-community exchange long before Neolithic cereal farming crossed the English Channel. Collective upkeep of these fixed coastal assets also suggests coordinated task specialisation across extended seasonal households."
+        },
+        {
+          "label": "E",
+          "text": "Beyond illuminating prehistoric social organisation, woven fish weirs operate as unplanned high-resolution archives of ancient coastal ecology and sea-level change. Because closely woven wattle fences act as hydraulic baffles that slow retreating water velocities, laminated bands of silt, shell fragments, and discarded fish bones accumulate swiftly along their leeward flanks. Fine-mesh sieving of these stratified deposits recovers intact fish otoliths—layered calcified ear stones whose oxygen-isotope ratios and incremental growth bands reconstruct ancient estuarine water temperatures, salinity swings, and population age structures millennia before industrial trawling depleted coastal stocks. Furthermore, tracking the elevation of successive prehistoric and early medieval weir foundations across subsiding basins reveals builders relocating trap lines steadily upslope over generations, effectively turning wooden fishing fences into empirical tide gauges charting long-term coastal submergence. Marine ecologists increasingly reference these baseline species profiles when designing modern estuarine habitat-restoration targets."
+        },
+        {
+          "label": "F",
+          "text": "Yet the very tidal erosion that brings these submerged timber landscapes to light simultaneously threatens their imminent obliteration. Once scouring currents strip away protective peat overburden, waterlogged prehistoric wood deteriorates at alarming speed: summer exposure to air desiccates swollen cellulose walls within days, warping delicate weave patterns, while winter storm surges shear entire wattle sheets off the mudflats before formal excavation teams can mobilise. Lifting and stabilising even a modest five-metre section in a conservation laboratory—through years of immersion in polyethylene glycol followed by controlled freeze-drying—absorbs tens of thousands of pounds and scarce tank capacity. Heritage agencies have therefore pivoted toward rapid low-tide photogrammetry, sub-millimetre laser scanning, and trained coastal citizen-science volunteers to capture permanent digital twins in situ before re-burying surviving timbers beneath geotextile matting and sandbags, recognising that full physical recovery of every eroding estuarine weir is neither financially nor logistically feasible."
+        }
+      ],
+      "questions": [
+        {
+          "number": 1,
+          "type": "TFNG",
+          "prompt": "Oxygen-deprived estuarine peat layers protected ancient wooden fish traps from both bacterial decomposition and wood-eating marine organisms.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["TRUE"],
+          "explanation": "Paragraph A states that waterlogged anaerobic peat beds deprived buried structures of oxygen and shielded them from wood-boring marine invertebrates such as shipworms."
+        },
+        {
+          "number": 2,
+          "type": "TFNG",
+          "prompt": "Prehistoric tidal wattle fences were woven tightly enough to retain the smallest young fish alongside mature adults.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["FALSE"],
+          "explanation": "Paragraph B explains that weavers left calibrated gaps between horizontal hazel rods so tiny juvenile fry escaped unharmed while mature fish remained trapped."
+        },
+        {
+          "number": 3,
+          "type": "TFNG",
+          "prompt": "Cellular analysis of excavated hazel poles indicates that builders gathered most of their weaving timber at the height of summer.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["FALSE"],
+          "explanation": "Paragraph C notes that outermost annual growth-ring anatomy shows the vast majority of rods were felled during late winter or early spring when sap was dormant."
+        },
+        {
+          "number": 4,
+          "type": "TFNG",
+          "prompt": "Mesolithic communities in the Severn Estuary exchanged smoked estuarine eels for polished stone axes from inland uplands.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["NOT GIVEN"],
+          "explanation": "Paragraph D mentions air-drying or cold-smoking surpluses and inter-community exchange, but never claims Severn Estuary groups traded smoked eels for polished stone axes."
+        },
+        {
+          "number": 5,
+          "type": "TFNG",
+          "prompt": "Conservation officials now accept that excavating and preserving every exposed tidal fish trap inside laboratories cannot realistically be achieved.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["TRUE"],
+          "explanation": "Paragraph F notes that heritage agencies rely on digital recording and re-burial because full physical recovery of every eroding estuarine weir is neither financially nor logistically feasible."
+        },
+        {
+          "number": 6,
+          "type": "FILL_BLANK",
+          "prompt": "Oxygen-free environmental property of waterlogged estuarine peat beds that preserves submerged wooden hurdles for millennia: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["anaerobic"],
+          "explanation": "Paragraph A attributes the long-term survival of woven timber structures to fine alluvial clay and waterlogged anaerobic peat beds."
+        },
+        {
+          "number": 7,
+          "type": "FILL_BLANK",
+          "prompt": "Removable woven basketry container fitted at the narrow funnel apex of a V-shaped weir to collect retreating shoals: a conical ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["creel"],
+          "explanation": "Paragraph B describes angled leader panels corralling descending fish toward a narrow central funnel fitted with a detachable conical creel."
+        },
+        {
+          "number": 8,
+          "type": "FILL_BLANK",
+          "prompt": "Deliberate woodland-management system evidenced by straight, standardised hazel poles cut on six-to-eight-year cycles: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["coppicing"],
+          "explanation": "Paragraph C states that uniform knot-free hazel poles harvested on disciplined six-to-eight-year rotations are indicative of systematic woodland coppicing."
+        },
+        {
+          "number": 9,
+          "type": "FILL_BLANK",
+          "prompt": "Calcified fish ear structures sieved from weir sediments that record past estuarine water temperatures and salinity: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["otoliths"],
+          "explanation": "Paragraph E explains that fine-mesh sieving recovers intact fish otoliths whose oxygen-isotope ratios and growth bands reconstruct ancient water temperatures and salinity."
+        },
+        {
+          "number": 10,
+          "type": "FILL_BLANK",
+          "prompt": "Stabilising immersion chemical paired with controlled freeze-drying during costly laboratory conservation of ancient timber panels: ______ glycol (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["polyethylene"],
+          "explanation": "Paragraph F reports that stabilising a five-metre wattle section requires years of immersion in polyethylene glycol followed by controlled freeze-drying."
+        },
+        {
+          "number": 11,
+          "type": "MCQ",
+          "prompt": "What wood-anatomy evidence in Paragraph C refutes the idea that prehistoric weir builders relied on random fallen scrub?",
+          "options": [
+            "A. Vertical stakes were exclusively carved from imported coastal oak trunks",
+            "B. Paleobotanists found heat-charred bark covering every excavated horizontal rod",
+            "C. Hazel poles exhibit consistent narrow diameters and regular multi-year cutting rotations",
+            "D. Stone-axe marks appear only on conical basketry containers rather than fence wings"
+          ],
+          "accepted_answers": ["C", "C. Hazel poles exhibit consistent narrow diameters and regular multi-year cutting rotations"],
+          "explanation": "Paragraph C notes that thousands of excavated hazel stems display standardised diameters (12–22 mm) and regular six-to-eight-year rotations indicative of deliberate coppicing."
+        },
+        {
+          "number": 12,
+          "type": "MCQ",
+          "prompt": "How do multi-generation estuarine weir complexes challenge older twentieth-century assumptions about Mesolithic coastal groups in Paragraph D?",
+          "options": [
+            "A. Their repeated rebuilding along fixed creeks suggests sustained territorial stability and communal maintenance",
+            "B. They demonstrate that cereal cultivation preceded coastal fishing across Ireland and Britain",
+            "C. They prove that winter storms forced coastal communities to abandon estuaries permanently",
+            "D. They show that individual households operated traps independently without customary access rules"
+          ],
+          "accepted_answers": ["A", "A. Their repeated rebuilding along fixed creeks suggests sustained territorial stability and communal maintenance"],
+          "explanation": "Paragraph D argues that repeated weir rebuilding over centuries required upfront labour and maintenance, anchoring kin groups to fixed coastal territories rather than endless nomadism."
+        },
+        {
+          "number": 13,
+          "type": "MCQ",
+          "prompt": "Why does Paragraph E characterise prehistoric and early medieval tidal weirs as 'empirical tide gauges'?",
+          "options": [
+            "A. Fishers carved seasonal high-water depth markings directly onto vertical oak guide stakes",
+            "B. Calcified fish bones inside silt layers measure the exact speed of individual storm surges",
+            "C. Decay rates of lime-bast lashings correlate mathematically with tidal channel width",
+            "D. Successive generations shifted weir bases gradually higher upslope as coastal sea levels rose"
+          ],
+          "accepted_answers": ["D", "D. Successive generations shifted weir bases gradually higher upslope as coastal sea levels rose"],
+          "explanation": "Paragraph E explains that tracking successive weir foundation elevations shows builders relocating trap lines steadily upslope over generations, charting long-term coastal submergence."
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "title": "Passage 2: Mechanophore Color-Shifting Coatings Detecting Micro-Fractures in Bridges (Q14–26)",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Across North America, Europe, and East Asia, hundreds of thousands of ageing steel-truss and prestressed-concrete highway bridges endure millions of heavy-freight loading cycles, seasonal thermal swings, and corrosive de-icing brine. Conventional biennial inspections still rely largely on engineers suspended from boom lifts examining beams visually or applying liquid dye penetrants—an arduous procedure that routinely overlooks microscopic fatigue fissures incubating beneath opaque protective paint until fracture becomes critically imminent. Conversely, wired electrical strain gauges and fibre-optic Bragg sensors deliver continuous numerical telemetry yet monitor only tiny, isolated point locations, leaving vast expanses of riveted gusset plates, box-girder flanges, and welded joints effectively blind. Civil infrastructure engineers have therefore long pursued a passive, full-surface sensing skin capable of flagging nascent mechanical damage visually long before a load-bearing bridge member fails catastrophically. Ideally, such self-reporting coatings would integrate directly into existing repainting cycles without requiring power cabling or onboard telemetry transmitters."
+        },
+        {
+          "label": "B",
+          "text": "One promising solution emerges from polymer mechanochemistry—pioneered by research groups led by Jeffrey Moore, Nancy Sottos, and Stephen Craig—which embeds stress-responsive molecular units termed mechanophores directly into the covalent backbone of structural coatings. Among the most extensively studied switches is spiropyran, an organic compound that normally rests in a compact, closed-ring geometry appearing pale yellow or nearly colourless because its central spiro carbon-oxygen junction interrupts electronic conjugation across the molecule. When tensile force concentrating across a microscopic crack pulls on polymer chains anchored to opposite sides of the unit, that deliberately engineered weak link cleaves cleanly—preferentially ahead of stronger surrounding carbon-carbon bonds. Ring opening instantaneously converts spiropyran into a planar, highly conjugated merocyanine isomer that radiates intense purple-magenta coloration alongside bright red fluorescence, turning invisible sub-surface stress into an unmistakable optical warning. Importantly, because activation scales with local bond force, colour intensity tracks peak crack-tip stress gradients quantitatively."
+        },
+        {
+          "label": "C",
+          "text": "Translating laboratory elastomer strips into practical coatings for rigid steel bridges nonetheless required overcoming two stubborn materials-engineering obstacles: severe strain mismatch and environmental false alarms. Structural bridge steel yields at tiny elastic strains well below 0.2 percent, whereas early rubbery spiropyran films demanded stretching by over 100 percent before shifting hue—meaning an underlying steel girder would snap completely before the paint ever reacted. Chemists bridged this mechanical chasm by grafting mechanophores into stiff, glassy polyurethane and epoxy-amine thermosets engineered with microscopic phase-separated domains that channel local crack-opening displacement straight onto sensitive covalent bonds. Equally vital was eliminating spurious colour changes triggered by ambient solar ultraviolet radiation, which opens spiropyran rings photochromically without any mechanical load; formulators consequently shield active primers beneath an optically transparent topcoat saturated with ultraviolet-absorbing benzotriazole blockers. Accelerated weathering chambers confirm that dual-layer shielding suppresses solar false triggering across thousands of simulated daylight hours."
+        },
+        {
+          "label": "D",
+          "text": "To remove human subjectivity under glare, overcast shadows, or dim box-girder interiors, recent civil-engineering field trials pair mechanochromic bridge primers with autonomous quadcopters equipped with multispectral cameras and narrow-band green excitation lasers. Because opened merocyanine rings emit sharp red fluorescence centred near 620 nanometres even along hair-thin fissures barely ten micrometres wide—far narrower than conventional high-resolution RGB bridge photography can resolve—shaded or dusk drone sweeps generate quantitative stress-intensity maps across sprawling truss assemblies in under twenty minutes. Automated computer-vision pipelines register consecutive seasonal flights onto baseline three-dimensional structural models, filtering out inert historical surface scrapes and pinpointing newly glowing crack tips so maintenance crews can dispatch ultrasonic verification teams strictly to actively propagating weld fatigue zones. Eliminating lane closures and under-bridge snooper cranes simultaneously slashes routine highway inspection costs and commuter traffic disruption."
+        },
+        {
+          "label": "E",
+          "text": "A nuanced chemical design trade-off also divides bridge-monitoring researchers over whether colour transitions should remain reversible or lock permanently into place. Standard spiropyran switches relax back toward their colourless closed state under visible daylight or elevated summer deck temperatures—an asset for reusable live monitoring during passing heavy-haul freight convoys, yet a serious liability if an illicit midnight overweight truck or brief seismic tremor triggers transient yielding whose colour signature fades before inspectors arrive weeks later. To preserve an indelible forensic ledger of fleeting peak overloads, newer coating architectures incorporate irreversible dioxetane or radical-stabilised mechanophores, or deploy secondary cross-linking catalysts that freeze merocyanine rings permanently open. Hybrid bilayer primers increasingly combine both behaviours: a reversible upper stratum visualises active cyclical traffic loads while an irreversible base layer functions as a molecular black box confirming whether critical joints ever exceeded design safety thresholds."
+        },
+        {
+          "label": "F",
+          "text": "Despite encouraging pilot trials on railway viaducts in Japan and highway overpasses in Illinois, widespread municipal adoption of mechanophore paints remains constrained by synthesis economics and harsh outdoor durability requirements. Multi-step specialty monomer synthesis currently keeps active mechanophore resins far pricier per kilogram than commodity zinc-rich epoxy primers, while decades of coastal salt spray, freeze-thaw moisture ingress, and alkaline concrete leachates can gradually hydrolyse sensitive organic switches long before a bridge's twenty-year repainting schedule expires. Rather than advocating wholesale recoating of entire steel spans, infrastructure asset managers therefore foresee targeted hot-spot stencilling—applying high-sensitivity mechanochromic strips exclusively across fracture-critical weld toes, suspension-cable anchorages, and orthotropic deck ribs where early micro-crack detection yields disproportionate safety gains for each maintenance dollar spent. Standardising third-party calibration protocols across regional transport agencies will likewise prove essential before insurers discount structural-liability premiums for coated spans."
+        }
+      ],
+      "questions": [
+        {
+          "number": 14,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the best heading for Paragraph C (Mechanophore Bridge Coatings):",
+          "options": [
+            "i. Balancing temporary live strain alerts against permanent overload records",
+            "ii. Economic constraints and selective application across high-risk structural joints",
+            "iii. Why conventional bridge inspections and fixed wired sensors leave dangerous blind spots",
+            "iv. Overcoming stiffness mismatches and sunlight-triggered false colour signals",
+            "v. Replacing metallic steel bridge girders entirely with self-healing polymer composites",
+            "vi. Using unmanned aerial laser imaging to detect microscopic glowing fissures"
+          ],
+          "accepted_answers": ["iv", "iv. Overcoming stiffness mismatches and sunlight-triggered false colour signals"],
+          "explanation": "Paragraph C details solving the strain mismatch between rigid steel and rubbery films using glassy thermosets and preventing UV sunlight false positives via benzotriazole topcoats."
+        },
+        {
+          "number": 15,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the best heading for Paragraph D (Mechanophore Bridge Coatings):",
+          "options": [
+            "i. Balancing temporary live strain alerts against permanent overload records",
+            "ii. Economic constraints and selective application across high-risk structural joints",
+            "iii. Why conventional bridge inspections and fixed wired sensors leave dangerous blind spots",
+            "iv. Overcoming stiffness mismatches and sunlight-triggered false colour signals",
+            "v. Replacing metallic steel bridge girders entirely with self-healing polymer composites",
+            "vi. Using unmanned aerial laser imaging to detect microscopic glowing fissures"
+          ],
+          "accepted_answers": ["vi", "vi. Using unmanned aerial laser imaging to detect microscopic glowing fissures"],
+          "explanation": "Paragraph D describes autonomous quadcopters using green excitation lasers, 620-nm fluorescence mapping, and computer-vision pipelines to locate ten-micrometre fissures."
+        },
+        {
+          "number": 16,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the best heading for Paragraph E (Mechanophore Bridge Coatings):",
+          "options": [
+            "i. Balancing temporary live strain alerts against permanent overload records",
+            "ii. Economic constraints and selective application across high-risk structural joints",
+            "iii. Why conventional bridge inspections and fixed wired sensors leave dangerous blind spots",
+            "iv. Overcoming stiffness mismatches and sunlight-triggered false colour signals",
+            "v. Replacing metallic steel bridge girders entirely with self-healing polymer composites",
+            "vi. Using unmanned aerial laser imaging to detect microscopic glowing fissures"
+          ],
+          "accepted_answers": ["i", "i. Balancing temporary live strain alerts against permanent overload records"],
+          "explanation": "Paragraph E weighs reversible spiropyran live-load monitoring against irreversible mechanophores and hybrid bilayers acting as permanent molecular black boxes."
+        },
+        {
+          "number": 17,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the best heading for Paragraph F (Mechanophore Bridge Coatings):",
+          "options": [
+            "i. Balancing temporary live strain alerts against permanent overload records",
+            "ii. Economic constraints and selective application across high-risk structural joints",
+            "iii. Why conventional bridge inspections and fixed wired sensors leave dangerous blind spots",
+            "iv. Overcoming stiffness mismatches and sunlight-triggered false colour signals",
+            "v. Replacing metallic steel bridge girders entirely with self-healing polymer composites",
+            "vi. Using unmanned aerial laser imaging to detect microscopic glowing fissures"
+          ],
+          "accepted_answers": ["ii", "ii. Economic constraints and selective application across high-risk structural joints"],
+          "explanation": "Paragraph F discusses high monomer synthesis costs, environmental hydrolysis, and targeted hot-spot stencilling across fracture-critical welds and cable anchorages."
+        },
+        {
+          "number": 18,
+          "type": "TFNG",
+          "prompt": "Fixed fibre-optic Bragg sensors provide full-surface fatigue surveillance across entire steel box-girder bridges.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["FALSE"],
+          "explanation": "Paragraph A states that wired strain gauges and fibre-optic Bragg sensors monitor only tiny, isolated point locations, leaving vast expanses of gusset plates and flanges blind."
+        },
+        {
+          "number": 19,
+          "type": "TFNG",
+          "prompt": "Coating spiropyran primers with a clear ultraviolet-absorbing barrier stops natural daylight from generating misleading fracture colours.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["TRUE"],
+          "explanation": "Paragraph C explains that solar UV opens spiropyran rings photochromically without mechanical load, so formulators apply a transparent topcoat containing UV-absorbing benzotriazole blockers."
+        },
+        {
+          "number": 20,
+          "type": "TFNG",
+          "prompt": "Japanese transport regulators have already legally required mechanophore coatings on every new railway viaduct constructed since 2022.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["NOT GIVEN"],
+          "explanation": "Paragraph F notes encouraging pilot trials on railway viaducts in Japan, without mentioning any legal regulatory mandate on new viaducts."
+        },
+        {
+          "number": 21,
+          "type": "FILL_BLANK",
+          "prompt": "Stress-responsive chemical switches woven covalently into coating polymer chains to detect microscopic tension: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["mechanophores"],
+          "explanation": "Paragraph B defines stress-responsive molecular units embedded into the covalent backbone of structural coatings as mechanophores."
+        },
+        {
+          "number": 22,
+          "type": "FILL_BLANK",
+          "prompt": "Planar, vividly coloured molecular state generated when tensile stress snaps open a closed-ring spiropyran junction: a ______ isomer (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["merocyanine"],
+          "explanation": "Paragraph B notes that ring opening instantaneously converts spiropyran into a planar, highly conjugated merocyanine isomer."
+        },
+        {
+          "number": 23,
+          "type": "FILL_BLANK",
+          "prompt": "Stiff glassy polymer material paired with epoxy-amine thermosets to match coating activation to tiny steel strains: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["polyurethane"],
+          "explanation": "Paragraph C reports that chemists resolved strain mismatch by grafting mechanophores into stiff, glassy polyurethane and epoxy-amine thermosets."
+        },
+        {
+          "number": 24,
+          "type": "FILL_BLANK",
+          "prompt": "Example of an irreversible mechanophore chemistry used in newer primers to retain permanent forensic records of brief overloads: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["dioxetane"],
+          "explanation": "Paragraph E mentions newer coating architectures incorporating irreversible dioxetane or radical-stabilised mechanophores to preserve an indelible ledger of peak overloads."
+        },
+        {
+          "number": 25,
+          "type": "MCQ",
+          "prompt": "Why were early rubbery spiropyran films unsuitable for detecting incipient micro-cracks on steel highway bridges in Paragraph C?",
+          "options": [
+            "A. Soft elastomers peeled off steel surfaces immediately after exposure to winter de-icing brine",
+            "B. They needed vastly more stretching to change shade than rigid steel girders could sustain before breaking",
+            "C. Their pale yellow resting shade concealed surface rust during routine boom-lift inspections",
+            "D. Benzotriazole blockers chemically prevented covalent carbon-oxygen bonds from opening under tension"
+          ],
+          "accepted_answers": ["B", "B. They needed vastly more stretching to change shade than rigid steel girders could sustain before breaking"],
+          "explanation": "Paragraph C contrasts structural steel yielding below 0.2 percent elastic strain with early rubbery spiropyran films requiring over 100 percent stretching before shifting hue."
+        },
+        {
+          "number": 26,
+          "type": "MCQ",
+          "prompt": "What operational weakness of reversible spiropyran primers does Paragraph E identify?",
+          "options": [
+            "A. They emit red fluorescence only when scanned by overhead satellites rather than quadcopters",
+            "B. They remain permanently purple after routine legal traffic crosses a suspension span",
+            "C. Visible light or warm temperatures can erase colour evidence of a brief overload prior to inspection",
+            "D. They require wired electrical pulses to return to their pale closed-ring resting state"
+          ],
+          "accepted_answers": ["C", "C. Visible light or warm temperatures can erase colour evidence of a brief overload prior to inspection"],
+          "explanation": "Paragraph E explains that standard spiropyran switches relax back to colourless under daylight or warm deck temperatures, risking fading before inspectors inspect a midnight overload or tremor."
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "title": "Passage 3: Hyperbolic Present Bias vs Exponential Discounting in Retirement Saving (Q27–40)",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "For more than half a century after Paul Samuelson formalised the discounted-utility framework in 1937, neoclassical pension economics rested firmly upon exponential discounting: the mathematical assumption that rational agents devalue future consumption at an unvarying percentage rate per year regardless of when choices are evaluated. Under exponential preferences, an employee who decides today to begin saving ten percent of gross earnings starting next month will execute that identical plan faithfully once next month arrives, ensuring smooth, time-consistent wealth accumulation across a forty-year career. Yet national household surveys across industrialised economies expose a stubborn gulf between declared intentions and actual retirement readiness. Millions of salaried adults affirm the urgency of old-age financial independence, repeatedly resolve to raise payroll contributions after their upcoming annual bonus, and nonetheless approach age sixty-five with precariously thin liquid savings. Reconciling these persistent shortfalls with standard life-cycle models forced economists to re-examine how human willpower falters across time."
+        },
+        {
+          "label": "B",
+          "text": "Behavioural economists—drawing upon psychologist George Ainslie's intertemporal choice experiments and adapted into macroeconomic life-cycle models by David Laibson—attribute this chronic saving delay to hyperbolic present bias. Rather than applying an even discount factor across every successive calendar period, human decision-makers impose an abrupt, disproportionately steep discount between immediate gratification today and any postponed payoff, while judging trade-offs between two distant dates far more patiently. Consequently, a worker serenely prefers 120 dollars in thirteen months over 100 dollars in twelve months, yet reverses that exact preference a year later when choosing between 100 dollars immediately and 120 dollars next month. Theorists distinguish crucially between sophisticated hyperbolic savers, who recognise their future self-control vulnerability and deliberately adopt external constraints, and naive savers, who optimistically expect tomorrow's self to behave with exponential willpower and therefore postpone enrolment indefinitely. Because immediate effort feels disproportionately painful relative to distant benefits, even minor paperwork triggers perpetual deferral."
+        },
+        {
+          "label": "C",
+          "text": "This distinction overturns a cornerstone theorem of standard finance: the value of illiquid commitment devices. Under traditional exponential theory, locking funds away behind withdrawal penalties strictly lowers household welfare because a time-consistent optimiser never gains by forfeiting flexibility against unforeseen expenses. Inside Laibson's quasi-hyperbolic framework, however, sophisticated households willingly channel savings into illiquid assets—including early-withdrawal-penalised pension accounts, amortising residential mortgages, and zero-interest holiday savings clubs—specifically because transaction friction guards accumulated capital against impulsive raids by future present-biased selves. Empirical balance-sheet audits uncover a remarkably large cohort of 'wealthy hand-to-mouth' households: middle-income families holding substantial illiquid housing and retirement equity while maintaining minimal chequing buffers and carrying costly revolving credit-card debt. Rather than indicating crude arithmetic incompetence, simultaneously holding illiquid wealth alongside expensive short-term credit often represents a pragmatic behavioural compromise between long-horizon commitment protection and sudden cash-flow emergencies."
+        },
+        {
+          "label": "D",
+          "text": "Recognising that hyperbolic inertia magnifies even trivial administrative friction—such as completing a two-page payroll enrolment form—into a multi-year procrastination barrier, economists Richard Thaler, Shlomo Benartzi, and Brigitte Madrian pioneered opt-out retirement choice architecture. In landmark empirical evaluations of corporate workplace plans, switching new hires from active opt-in signup to automatic payroll enrolment vaulted participation from roughly forty-nine percent to above eighty-five percent almost instantaneously, even though employer matching rules and tax advantages remained completely unchanged. Complementary 'Save More Tomorrow' schemes exploited the patient horizon of hyperbolic preferences directly: workers pre-committed in advance to directing fractions of future annual salary raises into retirement accounts, sidestepping both immediate reductions in disposable take-home pay and acute loss aversion, and lifting average contribution rates dramatically across multi-year corporate field trials. Policymakers across Britain, New Zealand, and several American states swiftly translated these insights into statutory workplace pension reforms."
+        },
+        {
+          "label": "E",
+          "text": "Notwithstanding those celebrated participation leaps, recent longitudinal studies by John Beshears, James Choi, and co-authors warn that automatic defaults neither guarantee adequate retirement wealth nor operate without subtle financial side effects. First, conservative starter default tiers—frequently set at three percent of salary—exert powerful psychological anchoring: many passive enrollees who would previously have selected six or eight percent under active decision-making remain frozen indefinitely at the minimal introductory rate. Second, high labour-market turnover triggers severe early cash-out leakage, with employees frequently liquidating modest automatically accrued balances upon switching employers—eroding up to forty percent of pre-retirement accumulations before age fifty-five. Moreover, granular credit-bureau tracking across United Kingdom and United States auto-enrolment cohorts reveals that liquidity-strained lower-income workers partially offset compulsory payroll deductions by expanding unsecured personal loans or costly bank overdrafts. Measuring gross pension balances without auditing concurrent household debt therefore risks overstating true net wealth accumulation."
+        },
+        {
+          "label": "F",
+          "text": "These sobering empirical caveats have revitalised a deeper normative debate over paternalism in retirement design. Strict libertarian economists contend that diagnosing low pension saving as irrational present bias risks overriding valid household priorities—such as financing immediate childcare, extinguishing high-interest debt, or capitalising small family enterprises—whenever pressing liquidity returns genuinely eclipse illiquid pension yields. Defenders of asymmetric paternalism counter that because retirement preparation involves irreversible decades-long compounding errors that individuals cannot master through repeated trial and error, thoughtfully engineered institutional guardrails remain ethically justified. The emerging policy consensus favours hybrid choice architectures—notably pairing automatic pension escalation with accessible sidecar emergency-savings accounts—that harness inertia to build durable retirement wealth without stripping cash-strapped workers of liquid precautionary reserves. Designing default contribution schedules around realistic household cash-flow volatility ultimately bridges behavioural science with equitable social protection."
+        }
+      ],
+      "questions": [
+        {
+          "number": 27,
+          "type": "YNNG",
+          "prompt": "Paul Samuelson's classical discounting model assumes that a worker's planned saving rate stays unchanged when future dates arrive.",
+          "options": ["YES", "NO", "NOT GIVEN"],
+          "accepted_answers": ["YES"],
+          "explanation": "Paragraph A explains that under Samuelson's exponential discounting model, an employee who plans to save ten percent starting next month executes that identical plan faithfully once next month arrives."
+        },
+        {
+          "number": 28,
+          "type": "YNNG",
+          "prompt": "Naive hyperbolic savers actively seek out penalty-bearing financial contracts because they foresee their own future lapses in discipline.",
+          "options": ["YES", "NO", "NOT GIVEN"],
+          "accepted_answers": ["NO"],
+          "explanation": "Paragraph B states that sophisticated hyperbolic savers recognise their vulnerability and adopt external constraints, whereas naive savers expect exponential willpower and postpone enrolment indefinitely."
+        },
+        {
+          "number": 29,
+          "type": "YNNG",
+          "prompt": "Conventional exponential finance predicts that penalising early access to personal savings harms rational households.",
+          "options": ["YES", "NO", "NOT GIVEN"],
+          "accepted_answers": ["YES"],
+          "explanation": "Paragraph C notes that under traditional exponential theory, locking funds away behind withdrawal penalties strictly lowers household welfare by forfeiting flexibility."
+        },
+        {
+          "number": 30,
+          "type": "YNNG",
+          "prompt": "Participants in 'Save More Tomorrow' workplace schemes earned higher annual stock-market returns than workers who opted into pensions actively.",
+          "options": ["YES", "NO", "NOT GIVEN"],
+          "accepted_answers": ["NOT GIVEN"],
+          "explanation": "Paragraph D reports that 'Save More Tomorrow' lifted average contribution rates across multi-year trials, without comparing annual stock-market investment returns."
+        },
+        {
+          "number": 31,
+          "type": "YNNG",
+          "prompt": "Longitudinal audits confirm that automatic workplace enrolment has successfully halted pre-retirement cash-outs during job changes.",
+          "options": ["YES", "NO", "NOT GIVEN"],
+          "accepted_answers": ["NO"],
+          "explanation": "Paragraph E warns that high labour-market turnover triggers severe early cash-out leakage when employees switch employers, eroding up to forty percent of accumulations before age fifty-five."
+        },
+        {
+          "number": 32,
+          "type": "FILL_BLANK",
+          "prompt": "Neoclassical economic framework assuming rational agents devalue future consumption at a constant yearly percentage rate: ______ discounting (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["exponential"],
+          "explanation": "Paragraph A defines neoclassical pension economics as resting upon exponential discounting at an unvarying percentage rate per year."
+        },
+        {
+          "number": 33,
+          "type": "FILL_BLANK",
+          "prompt": "Behavioural term describing the steep preference drop between immediate rewards today and any delayed payoff: ______ present bias (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["hyperbolic"],
+          "explanation": "Paragraph B attributes chronic saving delay to hyperbolic present bias."
+        },
+        {
+          "number": 34,
+          "type": "FILL_BLANK",
+          "prompt": "Category of commitment-rich holdings such as amortising mortgages and penalty-protected pensions favoured by sophisticated savers: ______ assets (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["illiquid"],
+          "explanation": "Paragraph C explains that sophisticated households willingly channel savings into illiquid assets whose transaction friction guards against impulsive raids."
+        },
+        {
+          "number": 35,
+          "type": "FILL_BLANK",
+          "prompt": "Cognitive tendency by which conservative starter default contribution rates lock passive enrollees at minimal saving tiers: psychological ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["anchoring"],
+          "explanation": "Paragraph E notes that conservative starter default tiers exert powerful psychological anchoring, leaving passive enrollees frozen at introductory rates."
+        },
+        {
+          "number": 36,
+          "type": "FILL_BLANK",
+          "prompt": "Accessible precautionary reserve mechanism recommended alongside automatic pension escalation in hybrid designs: ______ emergency-savings accounts (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["sidecar"],
+          "explanation": "Paragraph F highlights hybrid choice architectures pairing automatic pension escalation with accessible sidecar emergency-savings accounts."
+        },
+        {
+          "number": 37,
+          "type": "MCQ",
+          "prompt": "How does Paragraph C explain the paradox of 'wealthy hand-to-mouth' families who hold large pension balances alongside credit-card debt?",
+          "options": [
+            "A. Mortgage lenders prohibit middle-income borrowers from maintaining positive chequing balances",
+            "B. Zero-interest holiday savings clubs generate higher returns than employer pension plans",
+            "C. Neoclassical economists encourage revolving credit-card balances to minimise payroll taxes",
+            "D. Households trade off long-term commitment protection in illiquid wealth against sudden cash shortfalls"
+          ],
+          "accepted_answers": ["D", "D. Households trade off long-term commitment protection in illiquid wealth against sudden cash shortfalls"],
+          "explanation": "Paragraph C explains that co-holding illiquid wealth alongside short-term credit reflects a pragmatic behavioural compromise between long-horizon commitment protection and sudden cash-flow emergencies."
+        },
+        {
+          "number": 38,
+          "type": "MCQ",
+          "prompt": "Why were 'Save More Tomorrow' programmes in Paragraph D effective at overcoming hyperbolic procrastination?",
+          "options": [
+            "A. They let workers pre-commit shares of future pay rises without cutting current take-home earnings",
+            "B. They doubled employer matching subsidies exclusively for newly hired salaried employees",
+            "C. They imposed heavy early-withdrawal fines on workers who skipped payroll forms",
+            "D. They replaced long-term pension accounts with immediately accessible chequing buffers"
+          ],
+          "accepted_answers": ["A", "A. They let workers pre-commit shares of future pay rises without cutting current take-home earnings"],
+          "explanation": "Paragraph D notes that workers pre-committed fractions of future annual salary raises, harnessing the patient side of hyperbolic preferences while sidestepping immediate pay cuts and loss aversion."
+        },
+        {
+          "number": 39,
+          "type": "MCQ",
+          "prompt": "What unintended financial reaction among cash-constrained lower-income workers under auto-enrolment is reported in Paragraph E?",
+          "options": [
+            "A. They voluntarily raise their default contribution rate from three percent to eight percent",
+            "B. They opt out of workplace plans immediately whenever employers modify tax incentives",
+            "C. They partly counterbalance payroll pension deductions by increasing unsecured loans or overdrafts",
+            "D. They transfer small balances automatically into amortising residential mortgages"
+          ],
+          "accepted_answers": ["C", "C. They partly counterbalance payroll pension deductions by increasing unsecured loans or overdrafts"],
+          "explanation": "Paragraph E cites credit-bureau tracking showing that liquidity-strained lower-income workers partially offset compulsory payroll deductions by expanding unsecured personal loans or overdrafts."
+        },
+        {
+          "number": 40,
+          "type": "MCQ",
+          "prompt": "Which retirement policy direction reflects the emerging consensus outlined in Paragraph F?",
+          "options": [
+            "A. Eliminating all workplace default rules so households learn saving purely through trial and error",
+            "B. Pairing automatic long-term pension escalation with accessible emergency liquidity reserves",
+            "C. Prohibiting workers from using personal income for childcare or high-interest debt repayment",
+            "D. Restricting opt-out pension enrolment strictly to high-earning salaried executives"
+          ],
+          "accepted_answers": ["B", "B. Pairing automatic long-term pension escalation with accessible emergency liquidity reserves"],
+          "explanation": "Paragraph F concludes that the emerging consensus favours hybrid architectures pairing automatic pension escalation with accessible sidecar emergency-savings accounts."
+        }
+      ]
+    }
+  ]
+}

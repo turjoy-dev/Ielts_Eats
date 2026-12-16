@@ -1,0 +1,501 @@
+{
+  "mock_number": 15,
+  "exam_standard": "2026 CD-IELTS",
+  "pool_type": "practice_bank",
+  "difficulty_tier": "hard_band9",
+  "slug": "academic-hard-practice-15",
+  "title": "Hard Practice 15 — Mesopotamian Cuneiform Envelopes, Electroactive Biofilms & Trade Diversion",
+  "exam_track": "Academic",
+  "duration_minutes": 60,
+  "passages_json": [
+    {
+      "id": "p1",
+      "title": "Passage 1: Tamper-Evident Hollow Clay Bullae Securing Old Assyrian Caravan Loans (Q1–13)",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Between roughly 1950 and 1750 BCE, enterprising merchant families based in the northern Mesopotamian city-state of Assur sustained one of antiquity's most sophisticated overland commercial networks. Each spring, heavily laden donkey caravans departed the Tigris valley carrying smelted tin sourced from Central Asia and fine woollen textiles woven in Mesopotamian workshops, trekking more than a thousand kilometres across rugged Taurus mountain passes toward the Anatolian commercial colony, or karum, at Kanesh—modern Kültepe in central Turkey. There, resident Assyrian agents exchanged tin and cloth for Anatolian silver and gold before dispatching capital back home. Because this long-distance enterprise operated through extended kinship houses and independent commission intermediaries across two distinct political jurisdictions without any imperial postal police, written promissory notes, debt settlements, and consignment manifests remained acutely vulnerable to illicit erasure, digit manipulation, or opportunistic post-hoc alteration. Surviving private correspondence excavated from Kanesh merchant quarters frequently complains of delayed silver remittances, disputed transit taxes levied by Anatolian palaces, and agents who allegedly altered consignment tallies while crossing winter mountain passes."
+        },
+        {
+          "label": "B",
+          "text": "To neutralise such contractual hazards across months of remote travel, Old Assyrian scribes refined an extraordinary physical security architecture: the sealed clay envelope, known in Akkadian as a hermum. Conceptually descended from earlier fourth-millennium hollow clay bullae—spherical mud pouches that originally enclosed small geometric clay accounting tokens to prevent shepherds or couriers from skimming livestock deliveries—the Old Assyrian casing adapted hollow encapsulation to cuneiform literacy. After impressing the binding terms of a caravan loan or credit partnership onto a damp, pillow-shaped inner clay tablet and leaving it to leather-harden in the shade, the scribe wrapped a thin, malleable outer jacket of fresh clay seamlessly around the core. Crucially, the craftsman first dusted the hardened interior tablet with fine mineral silt or ash as a parting medium, preventing the wet exterior envelope from fusing permanently to the hidden contract while both layers dried in the sun."
+        },
+        {
+          "label": "C",
+          "text": "Before the outer jacket stiffened, the scribe inscribed a complete duplicate—or legally condensed summary—of the enclosed agreement directly across the exterior face, leaving generous rectangular bands along the edges and reverse for authentication. Across those margins and directly over the structural clay seams, the debtor, the creditor's representative, and several named witnesses rolled intricately carved cylindrical stone seals, embossing miniature mythological scenes and cuneiform owner legends in continuous bas-relief. Because the rolled impressions bridged the junctions of the outer shell, the hardened casing functioned as an irreversible tamper-evident lattice. Any unscrupulous borrower or courier attempting to prise open the envelope, moisten and rewrite a silver sum on the interior tablet, or substitute a forged replacement core would inevitably fracture the brittle sun-baked jacket, rendering covert interference immediately visible to magistrates at the karum judicial assembly."
+        },
+        {
+          "label": "D",
+          "text": "Throughout routine commercial transactions, intact clay envelopes served as convenient archival references, allowing family accountants in Assur and Kanesh to verify principal balances, maturity dates, and default interest clauses—commonly fixed at 30 percent per annum on overdue merchant credit—without disturbing the inner record. Only when a debtor disputed the claimed sum, alleged unauthorized interpolation, or refused repayment did judicial authorities order ceremonial opening, termed patarum: breaking the exterior shell before sworn witnesses to inspect the untouched interior tablet. Assyriologists including Klaas Veenhof and Cécile Michel have systematically catalogued dozens of paired tablets and shattered casings recovered from excavated Kanesh merchant archives. Their comparative readings establish a clear evidentiary hierarchy in Old Assyrian commercial law: whenever a minor wording discrepancy emerged between the exterior summary and the concealed core, the unexposed inner tablet automatically superseded the outer jacket as binding proof."
+        },
+        {
+          "label": "E",
+          "text": "Closer epigraphic comparison of intact and broken pairs has nonetheless ignited lively debate over why textual divergences between inner and outer inscriptions occurred so frequently. Early twentieth-century pioneers tended to interpret virtually every omission or variant figure as presumptive evidence of attempted scribal fraud or coercive renegotiation. By contrast, Michel and contemporary economic historians argue that harried Kanesh scribes routinely abbreviated lengthy witness lists, compressed formulaic repayment clauses, or rounded incidental administrative fees on the outer envelope simply to conserve cramped writing space beside broad cylinder-seal impressions. Legal historian Jan Gerrit Dercksen cautions against swinging too far toward benign explanations, however, pointing to rare courtroom verdicts in which debtors were fined double the disputed silver weight after judges uncovered mismatched sealing impressions and clumsy exterior patches suggestive of illicit recasing."
+        },
+        {
+          "label": "F",
+          "text": "In recent decades, advances in non-destructive forensic imaging—above all high-resolution micro-computed tomography (micro-CT)—have enabled museum conservators in Ankara, Paris, and London to decipher hundreds of unopened Old Assyrian envelopes without sacrificing their four-thousand-year-old jackets. Because the ancient parting layer of silt or ash left microscopic air gaps between the inner tablet and its surrounding casing, reconstruction software can digitally strip away the exterior crust and render concealed wedge-shaped signs in crisp three-dimensional relief. Beyond expanding historians' dataset of Bronze Age caravan finance, these clay casings overturn the complacent assumption that tamper-evident auditing, dual-copy redundancy, and witness-verified authentication are inventions of modern cryptography. Nearly two millennia before classical Rome, Mesopotamian traders engineered institutional trust across mountain frontiers using little more than river mud, parting dust, and engraved stone. For economic historians studying pre-modern credit, the envelope archive offers rare quantitative proof that private mercantile guilds could construct robust, low-cost enforcement mechanisms even across politically fragmented frontiers."
+        }
+      ],
+      "questions": [
+        {
+          "number": 1,
+          "type": "TFNG",
+          "prompt": "Merchants operating between Assur and Anatolia lacked a state courier police force capable of safeguarding commercial credit records during transit.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["TRUE"],
+          "explanation": "Paragraph A states that the long-distance enterprise operated across two political jurisdictions without any imperial postal police, leaving credit records vulnerable to alteration."
+        },
+        {
+          "number": 2,
+          "type": "TFNG",
+          "prompt": "Old Assyrian craftsmen deliberately kiln-fired both clay layers together so the interior contract would bond irreversibly to its protective shell.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["FALSE"],
+          "explanation": "Paragraph B explains that scribes dusted the hardened core with mineral silt or ash specifically to stop the wet exterior envelope from fusing permanently to the inner tablet while sun-drying."
+        },
+        {
+          "number": 3,
+          "type": "TFNG",
+          "prompt": "During contested debt hearings in Kanesh, magistrates treated the concealed core document as legally superior to the wording inscribed on the outer casing.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["TRUE"],
+          "explanation": "Paragraph D notes that whenever a discrepancy appeared between the exterior summary and the concealed core, the unexposed inner tablet automatically superseded the outer jacket as binding proof."
+        },
+        {
+          "number": 4,
+          "type": "TFNG",
+          "prompt": "The cylindrical seals rolled across loan envelopes in Kanesh were legally required to be carved from imported Afghan lapis lazuli.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["NOT GIVEN"],
+          "explanation": "Paragraph C mentions intricately carved cylindrical stone seals embossed with mythological scenes and owner legends, without specifying lapis lazuli or any legal material requirement."
+        },
+        {
+          "number": 5,
+          "type": "TFNG",
+          "prompt": "Contemporary museum conservators must drill a narrow viewing aperture into intact envelopes before micro-CT software can reconstruct the hidden cuneiform text.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["FALSE"],
+          "explanation": "Paragraph F emphasizes that non-destructive micro-CT imaging deciphers unopened envelopes digitally by exploiting existing microscopic air gaps without sacrificing their ancient jackets."
+        },
+        {
+          "number": 6,
+          "type": "FILL_BLANK",
+          "prompt": "Anatolian trading settlement where Old Assyrian caravan agents exchanged tin and woollen cloth for precious metals: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["Kanesh"],
+          "explanation": "Paragraph A identifies the Anatolian commercial colony, or karum, at Kanesh as the destination where resident Assyrian agents exchanged tin and cloth for silver and gold."
+        },
+        {
+          "number": 7,
+          "type": "FILL_BLANK",
+          "prompt": "Powdery separating substance dusted alongside mineral silt onto dried inner tablets to stop the moist outer casing from sticking: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["ash"],
+          "explanation": "Paragraph B notes that craftsmen dusted the hardened interior tablet with fine mineral silt or ash as a parting medium."
+        },
+        {
+          "number": 8,
+          "type": "FILL_BLANK",
+          "prompt": "Standard annual penalty interest rate frequently stipulated on overdue Old Assyrian commercial credit: ______ percent (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": ["30"],
+          "explanation": "Paragraph D specifies that default interest clauses were commonly fixed at 30 percent per annum on overdue merchant credit."
+        },
+        {
+          "number": 9,
+          "type": "FILL_BLANK",
+          "prompt": "According to verdicts cited by Jan Gerrit Dercksen, debtors caught attempting unauthorised recasing were fined double the disputed ______ weight (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["silver"],
+          "explanation": "Paragraph E cites courtroom verdicts in which debtors were fined double the disputed silver weight after judges found evidence of illicit recasing."
+        },
+        {
+          "number": 10,
+          "type": "FILL_BLANK",
+          "prompt": "Physical feature left between the inner tablet and exterior jacket by the parting layer that enables 3D digital imaging: microscopic ______ (NO MORE THAN TWO WORDS)",
+          "options": [],
+          "accepted_answers": ["air gaps"],
+          "explanation": "Paragraph F explains that the parting layer left microscopic air gaps between the inner tablet and surrounding casing, allowing micro-CT software to peel away the crust digitally."
+        },
+        {
+          "number": 11,
+          "type": "MCQ",
+          "prompt": "Why were cylinder seals deliberately rolled across the seams of the outer clay casing?",
+          "options": [
+            "A. To form an unbroken raised pattern that would fracture visibly if anyone tampered with the hidden tablet",
+            "B. To compress the wet exterior clay until it fused chemically with the leather-hardened interior",
+            "C. To conceal the names of caravan witnesses from rival Anatolian tax collectors",
+            "D. To certify that the clay had been excavated from officially approved riverbanks near Assur"
+          ],
+          "accepted_answers": ["A", "A. To form an unbroken raised pattern that would fracture visibly if anyone tampered with the hidden tablet"],
+          "explanation": "Paragraph C explains that rolling seals across structural seams created an irreversible tamper-evident lattice that fractured visibly upon any attempt to prise open the shell."
+        },
+        {
+          "number": 12,
+          "type": "MCQ",
+          "prompt": "How does Cécile Michel's interpretation of discrepancies between inner and outer texts differ from that of early twentieth-century scholars?",
+          "options": [
+            "A. She contends that exterior casings were drafted exclusively by novice apprentices prone to mathematical error",
+            "B. She argues that virtually every shortened outer text proves deliberate collusion between scribes and debtors",
+            "C. She attributes many exterior omissions to limited writing space left around wide cylinder-seal impressions",
+            "D. She concludes that Kanesh judges ignored inner tablets whenever exterior summaries appeared complete"
+          ],
+          "accepted_answers": ["C", "C. She attributes many exterior omissions to limited writing space left around wide cylinder-seal impressions"],
+          "explanation": "Paragraph E contrasts early assumptions of fraud with Michel's view that busy scribes abbreviated clauses and witness lists on the outer shell simply to conserve cramped space beside broad seal impressions."
+        },
+        {
+          "number": 13,
+          "type": "MCQ",
+          "prompt": "What broader conclusion does the author reach in Paragraph F regarding Old Assyrian clay envelopes?",
+          "options": [
+            "A. Micro-CT scanning has eliminated the need to excavate additional Bronze Age merchant archives",
+            "B. Clay accounting packets outperformed Roman parchment solely because Anatolia had lower winter rainfall",
+            "C. Caravan merchants avoided dual-copy contracts whenever interest rates exceeded thirty percent",
+            "D. Fundamental practices of tamper-evident auditing and dual-copy verification emerged millennia before digital cryptography"
+          ],
+          "accepted_answers": ["D", "D. Fundamental practices of tamper-evident auditing and dual-copy verification emerged millennia before digital cryptography"],
+          "explanation": "Paragraph F concludes that clay envelopes overturn the assumption that tamper-evident auditing, dual-copy redundancy, and witness-verified authentication are inventions of modern cryptography."
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "title": "Passage 2: Extracellular Nanowire Electron Transfer in Geobacter Sediment Biofilms (Q14–26)",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Just millimetres beneath the surface of freshwater riverbeds and anoxic estuarine mudflats, dissolved oxygen vanishes completely, confronting subsurface microbes with a formidable bioenergetic constraint. Whereas aerobic organisms transfer respiratory electrons directly onto soluble oxygen molecules diffusing freely across cell membranes, anaerobic dissimilatory metal-reducing bacteria—most famously Geobacter sulfurreducens—must discharge electrons onto solid, insoluble ferric iron or manganese oxides locked inside extracellular mineral grains. Because crystalline mineral particles cannot cross bacterial cell walls, Geobacter evolved extracellular electron transfer, extending electrically conductive protein filaments across micrometres of saturated sediment to respire onto solid rock as though it were breathable air. Understanding how living cells sustain metallic-scale charge flow across insulating organic environments has reshaped both microbial ecology and bioelectrochemistry. Indeed, geochemical flux estimates indicate that iron-reducing consortia mediate a substantial fraction of organic-carbon mineralisation in freshwater wetlands and coastal marine sediments worldwide."
+        },
+        {
+          "label": "B",
+          "text": "When Geobacter colonises solid graphite anodes inside laboratory microbial fuel cells, it self-assembles into stratified biofilms exceeding 50 micrometres in thickness—roughly fifty stacked cell layers. Strikingly, confocal fluorescence imaging and microelectrode profiling show that bacteria positioned at the outermost rim of such biofilms remain metabolically vigorous even though dozens of intervening microbes separate them from the underlying electrode. In competing electroactive genera such as Shewanella, soluble electron-shuttling molecules called flavins diffuse back and forth through interstitial water to bridge shorter gaps. Yet washed Geobacter biofilms continue generating steep electrical current densities even after researchers flush away all surrounding supernatant liquid. Rather than relying on dissolved chemical shuttles, the entire biofilm matrix operates like a coherent solid-state organic conductor routing respiratory electrons across distances exceeding ten thousand times a single cell's diameter."
+        },
+        {
+          "label": "C",
+          "text": "For more than a decade after Derek Lovley's research group first reported conductive Geobacter appendages in 2005, microbiologists largely attributed this remarkable long-range conductivity to modified Type IV pili—hair-like protein polymers assembled from PilA subunits unusually enriched in aromatic amino acids such as phenylalanine and tyrosine. Under this influential 'e-pili' model, closely stacked aromatic side chains along the filament core formed overlapping pi-electron orbitals, enabling delocalised metallic-like charge transport along the entire pilus axis. Experimental genetics appeared to corroborate the hypothesis decisively: when researchers mutated key aromatic residues in the PilA gene, engineered strains exhibited dramatic declines in biofilm conductivity, electrical current output, and solid iron-oxide reduction capacity, cementing aromatic pili as the textbook mechanism of microbial nanowires. Supporters further cited atomic force microscopy scans suggesting metallic-like temperature dependence in dried biofilm films, although critics worried that dehydration artefacts might distort measurements taken outside natural aqueous sediment conditions."
+        },
+        {
+          "label": "D",
+          "text": "That prevailing consensus suffered a dramatic upheaval in 2019 when high-resolution cryo-electron microscopy (cryo-EM) led by Nikhil Malvankar, Edward Egelman, and collaborators resolved the atomic structure of native conductive filaments harvested directly from living Geobacter cells. To the astonishment of the field, the electrically active nanowires proved not to be PilA polymers at all, but seamless chains of polymerised multi-heme c-type cytochromes—specifically OmcS and, under stronger applied electrical fields, the vastly more conductive OmcZ. Within each protein chain, iron-centred porphyrin rings stack within 4 angstroms of one another like closely spaced molecular stepping stones, allowing electrons to hop rapidly across micrometres without requiring delocalised metallic bands. Follow-up structural studies further showed that PilA instead assembles into distinct, non-conductive filaments confined near the periplasm, suggesting that earlier PilA mutations had curtailed conductivity indirectly by disabling the secretion machinery required to export cytochrome nanowires beyond the outer membrane."
+        },
+        {
+          "label": "E",
+          "text": "The ensuing controversy between PilA-focused and cytochrome-focused laboratories illustrates how experimental conditions can yield divergent mechanistic inferences. Lovley and colleagues maintain that synthetic aromatic e-pili expressed in heterologous bacterial hosts still demonstrate measurable conductance completely independent of OmcS or OmcZ, proposing that Geobacter may deploy both aromatic pili and cytochrome chains flexibly in response to shifting redox potentials or mineral availability. Malvankar and structural biophysicists counter that under native electrode conditions, OmcZ nanowires achieve conductivities up to a thousand times greater than OmcS and account quantitatively for virtually all observed biofilm current, rendering putative PilA conduction negligible in vivo. Most independent electrochemists now describe the mature biofilm as a hybrid percolating network in which outer-membrane cytochrome filaments perform the bulk of electron conduction while structural pili assist primarily with surface attachment, cell spacing, and mechanical biofilm cohesion. Resolving how these complementary structures co-evolve under fluctuating sediment redox gradients remains an active frontier uniting cryo-EM structural biology with real-time electrochemical spectroscopy."
+        },
+        {
+          "label": "F",
+          "text": "Beyond revising microbiology textbooks, Geobacter cytochrome nanowires have sparked growing enthusiasm among sustainable bioelectronics engineers seeking renewable protein conductors to replace scarce rare-earth materials. Because purified OmcZ filaments retain stable electrical conductance across wide humidity fluctuations and withstand harsh acidic or alkaline conditions that rapidly denature conventional enzymes, researchers have fabricated ultra-sensitive nanowire humidity sensors alongside experimental 'Air-gen' films capable of harvesting continuous micro-voltages from ambient atmospheric moisture gradients. In parallel, environmental biotechnologists are optimising Geobacter electron-transfer pathways to accelerate the bioremediation of soluble uranium plumes in contaminated groundwater, converting mobile dissolved species into immobile solid mineral precipitates. Nevertheless, translating laboratory nanowire prototypes into commercial devices still faces formidable hurdles in bioreactor protein yield, batch-to-batch uniformity, and long-term stability at solid electrode interfaces. Even if microbial nanowires never displace silicon in mainstream microprocessors, their self-assembling, biodegradable chemistry points toward specialised low-power environmental monitors capable of operating unattended inside damp soils or wastewater reactors."
+        }
+      ],
+      "questions": [
+        {
+          "number": 14,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the best heading for Paragraph B (Geobacter Sediment Biofilms):",
+          "options": [
+            "i. Emerging bioelectronic applications and persistent scale-up obstacles",
+            "ii. Atomic-resolution microscopy overturns the pilus-conduction consensus",
+            "iii. Sustaining current across thick biofilms without soluble chemical shuttles",
+            "iv. Ongoing debate over hybrid networks versus cytochrome-dominated conduction",
+            "v. Aromatic amino-acid stacking as the initial model of microbial wires",
+            "vi. Oxygen depletion forces subsurface bacteria to respire onto solid minerals"
+          ],
+          "accepted_answers": ["iii", "iii. Sustaining current across thick biofilms without soluble chemical shuttles"],
+          "explanation": "Paragraph B describes how thick Geobacter biofilms keep outer cells active and generate steep current densities even after supernatant fluids containing soluble shuttles are washed away."
+        },
+        {
+          "number": 15,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the best heading for Paragraph C (Geobacter Sediment Biofilms):",
+          "options": [
+            "i. Emerging bioelectronic applications and persistent scale-up obstacles",
+            "ii. Atomic-resolution microscopy overturns the pilus-conduction consensus",
+            "iii. Sustaining current across thick biofilms without soluble chemical shuttles",
+            "iv. Ongoing debate over hybrid networks versus cytochrome-dominated conduction",
+            "v. Aromatic amino-acid stacking as the initial model of microbial wires",
+            "vi. Oxygen depletion forces subsurface bacteria to respire onto solid minerals"
+          ],
+          "accepted_answers": ["v", "v. Aromatic amino-acid stacking as the initial model of microbial wires"],
+          "explanation": "Paragraph C outlines the decade-long e-pili consensus attributing conductivity to stacked aromatic amino acids in PilA subunits and mutation experiments supporting that view."
+        },
+        {
+          "number": 16,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the best heading for Paragraph D (Geobacter Sediment Biofilms):",
+          "options": [
+            "i. Emerging bioelectronic applications and persistent scale-up obstacles",
+            "ii. Atomic-resolution microscopy overturns the pilus-conduction consensus",
+            "iii. Sustaining current across thick biofilms without soluble chemical shuttles",
+            "iv. Ongoing debate over hybrid networks versus cytochrome-dominated conduction",
+            "v. Aromatic amino-acid stacking as the initial model of microbial wires",
+            "vi. Oxygen depletion forces subsurface bacteria to respire onto solid minerals"
+          ],
+          "accepted_answers": ["ii", "ii. Atomic-resolution microscopy overturns the pilus-conduction consensus"],
+          "explanation": "Paragraph D details the 2019 cryo-EM breakthrough revealing that native conductive nanowires are polymerised OmcS and OmcZ cytochromes rather than PilA polymers."
+        },
+        {
+          "number": 17,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the best heading for Paragraph F (Geobacter Sediment Biofilms):",
+          "options": [
+            "i. Emerging bioelectronic applications and persistent scale-up obstacles",
+            "ii. Atomic-resolution microscopy overturns the pilus-conduction consensus",
+            "iii. Sustaining current across thick biofilms without soluble chemical shuttles",
+            "iv. Ongoing debate over hybrid networks versus cytochrome-dominated conduction",
+            "v. Aromatic amino-acid stacking as the initial model of microbial wires",
+            "vi. Oxygen depletion forces subsurface bacteria to respire onto solid minerals"
+          ],
+          "accepted_answers": ["i", "i. Emerging bioelectronic applications and persistent scale-up obstacles"],
+          "explanation": "Paragraph F surveys nanowire humidity sensors, Air-gen films, and groundwater bioremediation alongside remaining bottlenecks in yield, uniformity, and interface stability."
+        },
+        {
+          "number": 18,
+          "type": "TFNG",
+          "prompt": "Flushing out the surrounding liquid medium immediately stops electrical current flow in established Geobacter anode biofilms.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["FALSE"],
+          "explanation": "Paragraph B states that washed Geobacter biofilms continue generating steep electrical current densities even after researchers flush away all surrounding supernatant liquid."
+        },
+        {
+          "number": 19,
+          "type": "TFNG",
+          "prompt": "High-resolution imaging showed that iron-bearing porphyrin rings inside native cytochrome filaments sit close enough to let electrons jump rapidly along the wire.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["TRUE"],
+          "explanation": "Paragraph D reports that cryo-EM revealed iron-centred porphyrin rings stacked within 4 angstroms of one another like stepping stones, enabling electrons to hop rapidly across micrometres."
+        },
+        {
+          "number": 20,
+          "type": "TFNG",
+          "prompt": "Atmospheric moisture-harvesting films made from OmcZ nanowires have already surpassed commercial silicon solar panels during outdoor rooftop tests.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["NOT GIVEN"],
+          "explanation": "Paragraph F describes experimental Air-gen films harvesting continuous micro-voltages from atmospheric moisture gradients, with no mention of solar panels or rooftop comparisons."
+        },
+        {
+          "number": 21,
+          "type": "FILL_BLANK",
+          "prompt": "Dissolved electron-shuttling compounds employed by competing electroactive bacteria such as Shewanella to bridge shorter distances: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["flavins"],
+          "explanation": "Paragraph B notes that competing electroactive genera such as Shewanella use soluble electron-shuttling molecules called flavins."
+        },
+        {
+          "number": 22,
+          "type": "FILL_BLANK",
+          "prompt": "Maximum spacing in angstroms separating neighbouring iron-centred porphyrin rings along native OmcS and OmcZ cytochrome nanowires: ______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": ["4"],
+          "explanation": "Paragraph D states that within each cytochrome chain, iron-centred porphyrin rings stack within 4 angstroms of one another."
+        },
+        {
+          "number": 23,
+          "type": "FILL_BLANK",
+          "prompt": "Cellular apparatus that structural biologists think PilA mutations impaired, indirectly blocking cytochrome export to the cell surface: ______ machinery (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["secretion"],
+          "explanation": "Paragraph D suggests earlier PilA mutations curtailed conductivity indirectly by disabling the secretion machinery required to export cytochrome nanowires."
+        },
+        {
+          "number": 24,
+          "type": "FILL_BLANK",
+          "prompt": "Contaminant in polluted groundwater that optimised Geobacter electron transfer can convert into immobile solid minerals: soluble ______ plumes (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["uranium"],
+          "explanation": "Paragraph F explains that biotechnologists are optimising Geobacter pathways to accelerate bioremediation of soluble uranium plumes in contaminated groundwater."
+        },
+        {
+          "number": 25,
+          "type": "MCQ",
+          "prompt": "What laboratory result originally persuaded microbiologists that aromatic rings in PilA carried electrons along Geobacter filaments?",
+          "options": [
+            "A. Direct cryo-EM visualisation of overlapping pi-electron orbitals on graphite anodes",
+            "B. Steep drops in conductivity, electrical output, and iron reduction after mutating aromatic PilA residues",
+            "C. Complete absence of multi-heme cytochromes whenever biofilms grew thicker than 50 micrometres",
+            "D. Rapid secretion of soluble flavin shuttles inside flushed microbial fuel cells"
+          ],
+          "accepted_answers": ["B", "B. Steep drops in conductivity, electrical output, and iron reduction after mutating aromatic PilA residues"],
+          "explanation": "Paragraph C notes that mutating key aromatic residues in PilA caused dramatic declines in biofilm conductivity, current output, and iron-oxide reduction, appearing to confirm the e-pili model."
+        },
+        {
+          "number": 26,
+          "type": "MCQ",
+          "prompt": "How do most independent electrochemists currently view the respective functions of cytochromes and pili in mature Geobacter biofilms?",
+          "options": [
+            "A. Cytochrome chains carry most of the electrical current while pili mainly support attachment, spacing, and cohesion",
+            "B. Aromatic pili handle nearly all charge transport whereas cytochromes act strictly as mechanical anchors",
+            "C. Neither filament conducts charge unless dissolved flavins remain continuously present in interstitial water",
+            "D. OmcS polymers dominate under strong electric fields while OmcZ operates solely inside the periplasm"
+          ],
+          "accepted_answers": ["A", "A. Cytochrome chains carry most of the electrical current while pili mainly support attachment, spacing, and cohesion"],
+          "explanation": "Paragraph E summarises the prevailing independent view of a hybrid percolating network where outer-membrane cytochromes perform the bulk of conduction while structural pili aid attachment, spacing, and cohesion."
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "title": "Passage 3: Rules-of-Origin Compliance Costs and Regional Trade-Bloc Diversion (Q27–40)",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Regional free-trade agreements (FTAs) are routinely heralded by political leaders as decisive steps toward frictionless global commerce, yet international trade economists have regarded preferential tariff blocs with disciplined scepticism ever since Jacob Viner's seminal 1950 distinction between trade creation and trade diversion. When signatory nations eliminate bilateral customs duties while keeping external tariffs intact against outsiders, an FTA enhances aggregate welfare only if lower-cost partner producers displace inefficient domestic suppliers. If, however, preferential zero-tariff access induces importers to abandon the world's most efficient non-member producer in favour of a higher-cost regional partner, the treaty generates trade diversion—distorting global resource allocation and depriving the importing government of customs revenue without achieving genuine productivity gains. Consequently, preferential liberalisation can paradoxically leave global efficiency worse off than non-discriminatory multilateral tariffs. Distinguishing whether a regional pact expands genuine specialisation or merely redirects existing commerce has therefore remained one of empirical trade economics' central diagnostic challenges."
+        },
+        {
+          "label": "B",
+          "text": "Preventing non-member exporters from simply routing merchandise through the FTA partner with the lowest external tariff and re-exporting it duty-free across the bloc—a commercial loophole termed trade deflection—requires an intricate legal apparatus known as rules of origin (RoO). Unlike customs unions such as the European Union, which maintain a harmonised common external tariff against outside countries, free-trade areas depend on product-specific origin criteria dictating how much regional value content, tariff-classification transformation, or specialised manufacturing must occur within member borders before a finished item qualifies for zero duty. In textiles, strict 'yarn-forward' rules require spinning, weaving, and garment assembly all to take place inside the bloc, while automotive chapters of the United States-Mexico-Canada Agreement (USMCA) mandate that at least 75 percent of vehicle value originate regionally alongside minimum North American steel, aluminium, and high-wage labour thresholds."
+        },
+        {
+          "label": "C",
+          "text": "Although formally justified as neutral anti-transshipment safeguards, demanding rules of origin frequently operate as disguised protectionism that actively engineers trade diversion deep inside upstream supply chains. Empirical studies by Olivier Cadot, Antoni Estevadeordal, and Paola Conconi show that tightening origin thresholds on finished goods compels regional assembly plants to sever links with cheaper East Asian or European parts suppliers and purchase pricier intermediate components internally merely to preserve preferential export status. Conconi's influential econometric investigation of North American trade under NAFTA estimated that origin-driven input switching lowered imports of intermediate parts from non-member economies by roughly 45 percent relative to unconstrained benchmarks—effectively extending hidden tariff barriers upstream to domestic component producers who lacked overt customs protection of their own. Subsequent cross-country tariff analyses confirm that this upstream diversion intensifies sharply in intermediate-intensive sectors such as electronics, chemicals, and precision machinery, where globalised production networks routinely span half a dozen national jurisdictions."
+        },
+        {
+          "label": "D",
+          "text": "Equally burdensome is the administrative compliance overhead generated by overlapping 'spaghetti-bowl' origin regimes—a vivid metaphor coined by trade theorist Jagdish Bhagwati for tangled bilateral pacts enforcing mutually incompatible accounting standards. Demonstrating origin obliges exporters to maintain granular bill-of-materials ledgers, collect sworn supplier declarations across multi-tier subcontractors, and endure retroactive customs audits capable of reclaiming years of unpaid duties over minor documentation errors. Econometric estimates place RoO compliance expenses between 3 and 8 percent of shipment value—a fixed overhead that large multinational corporations amortise through automated trade-compliance software, yet one that routinely overwhelms small and medium-sized enterprises. As a result, whenever the preference margin separating an FTA rate from the standard World Trade Organisation Most-Favoured-Nation (MFN) tariff drops below 4 percent, a substantial proportion of eligible exporters deliberately decline preferential access and simply pay the ordinary MFN duty. Survey evidence from East Asian and Latin American customs registries shows that preference utilisation rates frequently sag below fifty percent among smaller exporters, nullifying much of the market access negotiators spent years bargaining to secure."
+        },
+        {
+          "label": "E",
+          "text": "Not every economist condemns strict regional-origin requirements as pure economic deadweight, however. Proponents of strategic industrial policy contend that rigorous regional-content formulas—especially across semiconductors, electric-vehicle batteries, and critical mineral refining—provide vital geopolitical insurance rather than mere parochial protectionism. By rewarding regional clustering of tier-one and tier-two component suppliers, elevated origin thresholds can shorten fragile transoceanic supply lines and buffer domestic industry against sudden maritime choke points or hostile export embargoes. Critics counter that repurposing opaque customs-origin rules to pursue supply-chain resilience is a blunt, regressive strategy whose hidden expenses fall disproportionately on downstream households and developing-country assemblers shut out of regional cumulation networks, arguing instead for transparent domestic production subsidies targeted directly at strategic vulnerabilities."
+        },
+        {
+          "label": "F",
+          "text": "Reconciling regional commercial integration with global allocative efficiency therefore depends less on abandoning FTAs than on modernising origin governance itself. Trade-policy reformers increasingly advocate 'diagonal cumulation' across pan-regional accords—allowing intermediate inputs sourced from any signatory within a broader treaty umbrella, such as the Regional Comprehensive Economic Partnership (RCEP), to count jointly toward origin thresholds—paired with simplified exporter self-certification and automatic origin waivers wherever MFN duties sit below trivial nuisance levels. Without such multilateral streamlining, proliferating preferential deals risk partitioning modern value chains into brittle, compliance-heavy enclaves where nominal tariff elimination conceals mounting bureaucratic trade diversion. Ultimately, the authentic liberalisation test of any twenty-first-century trade pact lies not in the zero-percent headline duty celebrated at ministerial signings, but in how cheaply and transparently ordinary enterprises can prove their products qualify. Until customs governance catches up with fragmented global production, nominal free-trade zones will continue imposing invisible administrative tariffs on the very firms they purport to liberate."
+        }
+      ],
+      "questions": [
+        {
+          "number": 27,
+          "type": "YNNG",
+          "prompt": "Under Viner's classic analysis, a preferential trade pact can erode worldwide economic efficiency when duty cuts divert purchasing away from a more competitive outside producer.",
+          "options": ["YES", "NO", "NOT GIVEN"],
+          "accepted_answers": ["YES"],
+          "explanation": "Paragraph A explains Viner's concept of trade diversion, whereby abandoning the world's most efficient non-member producer for a higher-cost regional partner distorts global resource allocation and can leave global efficiency worse off."
+        },
+        {
+          "number": 28,
+          "type": "YNNG",
+          "prompt": "Customs unions like the European Union rely more heavily on internal rules of origin than free-trade areas because their members apply differing external tariff schedules.",
+          "options": ["YES", "NO", "NOT GIVEN"],
+          "accepted_answers": ["NO"],
+          "explanation": "Paragraph B states the exact opposite: customs unions such as the European Union maintain a harmonised common external tariff, whereas free-trade areas depend on product-specific rules of origin."
+        },
+        {
+          "number": 29,
+          "type": "YNNG",
+          "prompt": "Econometric evidence demonstrates that demanding origin requirements on final products can substantially depress imports of intermediate components from outside the bloc.",
+          "options": ["YES", "NO", "NOT GIVEN"],
+          "accepted_answers": ["YES"],
+          "explanation": "Paragraph C reports Conconi's NAFTA study estimating that origin-driven input switching lowered imports of intermediate parts from non-member economies by roughly 45 percent."
+        },
+        {
+          "number": 30,
+          "type": "YNNG",
+          "prompt": "Signatories to the Regional Comprehensive Economic Partnership have formally abolished retroactive customs audits for electric-vehicle battery exporters.",
+          "options": ["YES", "NO", "NOT GIVEN"],
+          "accepted_answers": ["NOT GIVEN"],
+          "explanation": "Paragraph E discusses electric-vehicle batteries and Paragraph F mentions diagonal cumulation under RCEP, but neither states that RCEP abolished retroactive audits for battery exporters."
+        },
+        {
+          "number": 31,
+          "type": "YNNG",
+          "prompt": "The author maintains that advertised duty-free headlines mean little unless ordinary firms can demonstrate regional origin without prohibitive red tape.",
+          "options": ["YES", "NO", "NOT GIVEN"],
+          "accepted_answers": ["YES"],
+          "explanation": "Paragraph F concludes that the authentic liberalisation test lies not in the zero-percent headline duty, but in how cheaply and transparently ordinary enterprises can prove their products qualify."
+        },
+        {
+          "number": 32,
+          "type": "FILL_BLANK",
+          "prompt": "Practice whereby outside exporters route goods through the lowest-tariff bloc member to access neighbouring partners duty-free: trade ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["deflection"],
+          "explanation": "Paragraph B defines routing merchandise through the FTA partner with the lowest external tariff as a loophole termed trade deflection."
+        },
+        {
+          "number": 33,
+          "type": "FILL_BLANK",
+          "prompt": "Minimum regional share of finished vehicle value mandated by USMCA automotive origin provisions: ______ percent (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": ["75"],
+          "explanation": "Paragraph B specifies that USMCA automotive chapters mandate at least 75 percent of vehicle value originate regionally."
+        },
+        {
+          "number": 34,
+          "type": "FILL_BLANK",
+          "prompt": "Estimated percentage contraction in non-member intermediate component imports attributed to NAFTA origin rules in Paola Conconi's research: roughly ______ percent (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": ["45"],
+          "explanation": "Paragraph C cites Conconi's estimate that origin-driven input switching lowered intermediate part imports from non-member economies by roughly 45 percent."
+        },
+        {
+          "number": 35,
+          "type": "FILL_BLANK",
+          "prompt": "Metaphor introduced by Jagdish Bhagwati to characterise overlapping bilateral trade deals enforcing incompatible origin accounting standards: ______ origin regimes (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["spaghetti-bowl"],
+          "explanation": "Paragraph D cites Jagdish Bhagwati's metaphor of overlapping 'spaghetti-bowl' origin regimes."
+        },
+        {
+          "number": 36,
+          "type": "FILL_BLANK",
+          "prompt": "Governance reform enabling intermediate inputs from any partner across a wider pan-regional treaty network to count jointly toward origin status: ______ (NO MORE THAN TWO WORDS)",
+          "options": [],
+          "accepted_answers": ["diagonal cumulation"],
+          "explanation": "Paragraph F highlights 'diagonal cumulation' across pan-regional accords such as RCEP so inputs from any signatory count jointly toward origin thresholds."
+        },
+        {
+          "number": 37,
+          "type": "MCQ",
+          "prompt": "Why do numerous eligible exporters intentionally forfeit preferential FTA rates in Paragraph D and pay standard MFN duties instead?",
+          "options": [
+            "A. Customs officers refuse to process digital bill-of-materials ledgers submitted by smaller exporters",
+            "B. Multinational firms hold exclusive legal rights to claim zero-duty preferences under regional pacts",
+            "C. Documenting origin compliance can cost more than the tariff savings when the preference margin is narrow",
+            "D. World Trade Organisation agreements penalise exporters who claim duty reductions smaller than four percent"
+          ],
+          "accepted_answers": ["C", "C. Documenting origin compliance can cost more than the tariff savings when the preference margin is narrow"],
+          "explanation": "Paragraph D notes RoO compliance costs 3 to 8 percent of shipment value, so when the preference margin drops below 4 percent, many exporters decline preference and pay the ordinary MFN duty."
+        },
+        {
+          "number": 38,
+          "type": "MCQ",
+          "prompt": "On what grounds do advocates of strategic industrial policy defend demanding regional-content rules in Paragraph E?",
+          "options": [
+            "A. They ensure that developing-country assemblers receive automatic entry into regional cumulation networks",
+            "B. They eliminate the administrative audit costs normally faced by tier-two component subcontractors",
+            "C. They convert free-trade areas automatically into customs unions with unified external tariffs",
+            "D. They promote regional supplier clustering that buffers critical industries against maritime choke points and embargoes"
+          ],
+          "accepted_answers": ["D", "D. They promote regional supplier clustering that buffers critical industries against maritime choke points and embargoes"],
+          "explanation": "Paragraph E explains that strategic industrial-policy proponents see strict regional-content formulas as geopolitical insurance that shortens fragile supply lines against maritime choke points or embargoes."
+        },
+        {
+          "number": 39,
+          "type": "MCQ",
+          "prompt": "What policy alternative do critics in Paragraph E favour over opaque customs-origin formulas for strengthening supply-chain resilience?",
+          "options": [
+            "A. Imposing uniform external tariff surcharges on all non-member intermediate parts",
+            "B. Deploying transparent domestic production subsidies aimed directly at strategic vulnerabilities",
+            "C. Exempting multinational manufacturers from retroactive customs clawback audits",
+            "D. Restricting yarn-forward rules exclusively to semiconductor and mineral-refining sectors"
+          ],
+          "accepted_answers": ["B", "B. Deploying transparent domestic production subsidies aimed directly at strategic vulnerabilities"],
+          "explanation": "Paragraph E reports that critics argue for transparent domestic production subsidies targeted directly at strategic vulnerabilities instead of regressive, opaque customs-origin rules."
+        },
+        {
+          "number": 40,
+          "type": "MCQ",
+          "prompt": "Which reform package does the author recommend in Paragraph F to limit bureaucratic trade diversion?",
+          "options": [
+            "A. Replacing pan-regional accords with stricter bilateral agreements focused on single-country value content",
+            "B. Requiring all free-trade agreements to adopt a European-style common external tariff immediately",
+            "C. Combining diagonal cumulation with simplified self-certification and automatic waivers where MFN duties are minimal",
+            "D. Limiting automated compliance software subsidies strictly to large multinational exporters"
+          ],
+          "accepted_answers": ["C", "C. Combining diagonal cumulation with simplified self-certification and automatic waivers where MFN duties are minimal"],
+          "explanation": "Paragraph F advocates diagonal cumulation across pan-regional accords paired with simplified exporter self-certification and automatic origin waivers wherever MFN duties sit below trivial nuisance levels."
+        }
+      ]
+    }
+  ]
+}

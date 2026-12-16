@@ -1,0 +1,64 @@
+{
+  "mock_number": 20,
+  "slug": "writing-hard-practice-20",
+  "title": "Hard Practice Writing 20: Clinical Trial Diversity & Global Bioethics",
+  "exam_track": "Academic",
+  "pool_type": "practice_bank",
+  "difficulty_tier": "hard_band9",
+  "duration_minutes": 60,
+  "task1": {
+    "slug": "t1-p20-phase3-clinical-trial-cohort-diversity-bar",
+    "task_type": "TASK_1",
+    "exam_track": "Academic",
+    "pool_type": "practice_bank",
+    "difficulty_tier": "hard_band9",
+    "category": "Bar Chart",
+    "title": "Representation of Four Demographic Cohorts Across Phase III Clinical Trials by Disease Area (2025)",
+    "prompt_text": "The grouped bar chart compares the percentage of total enrolled patients belonging to four tracked demographic cohorts—female participants, adults aged 65 and over, participants of non-European ancestry, and enrollees recruited through rural or community clinics—across global Phase III clinical trials in five major disease areas in 2025 (cohorts overlap and therefore do not sum to 100%).\n\nSummarize the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.",
+    "chart_data_json": {
+      "type": "bar_chart",
+      "caption": "Enrollee Representation of Four Demographic Cohorts in Global Phase III Clinical Trials by Disease Area (%, 2025)",
+      "unit": "% of trial enrollees",
+      "categories": [
+        "Oncology",
+        "Cardiovascular",
+        "Neurodegenerative",
+        "Autoimmune",
+        "Infectious Disease"
+      ],
+      "series": [
+        {
+          "name": "Female Participants",
+          "values": [47.2, 34.8, 53.6, 68.4, 49.1]
+        },
+        {
+          "name": "Adults Aged 65+",
+          "values": [31.5, 42.1, 61.8, 16.4, 14.2]
+        },
+        {
+          "name": "Non-European Ancestry",
+          "values": [22.8, 28.4, 17.5, 24.9, 58.6]
+        },
+        {
+          "name": "Rural & Community Clinics",
+          "values": [11.4, 18.6, 9.2, 13.5, 36.4]
+        }
+      ]
+    },
+    "min_words": 150,
+    "recommended_minutes": 20
+  },
+  "task2": {
+    "slug": "t2-p20-clinical-trial-diversity-bioethical-regulation",
+    "task_type": "TASK_2",
+    "exam_track": "Academic",
+    "pool_type": "practice_bank",
+    "difficulty_tier": "hard_band9",
+    "category": "Two-Part Question",
+    "title": "Structural Under-Representation in Clinical Trials & Regulatory Bioethics",
+    "prompt_text": "Although older adults, women in several clinical specialties, and patients from ethnically diverse or rural populations represent a substantial share of the global disease burden, they have persistently been under-represented in pivotal Phase III drug trials, raising concerns that approved dosages and safety profiles are skewed toward younger urban cohorts.\n\nWhy have clinical trial designs historically under-represented older and demographically diverse populations, and how should drug regulatory agencies enforce representative enrollment without excessively delaying access to urgent therapies?\n\nWrite at least 250 words.",
+    "chart_data_json": null,
+    "min_words": 250,
+    "recommended_minutes": 40
+  }
+}

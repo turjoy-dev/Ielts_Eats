@@ -1,0 +1,96 @@
+{
+  "mock_number": 18,
+  "slug": "writing-hard-practice-18",
+  "title": "Hard Practice Writing 18: Floodplain Rewilding Basin Map & Insurance Risk",
+  "exam_track": "Academic",
+  "pool_type": "practice_bank",
+  "difficulty_tier": "hard_band9",
+  "duration_minutes": 60,
+  "task1": {
+    "slug": "t1-p18-ashvale-floodplain-rewilding-map",
+    "task_type": "TASK_1",
+    "exam_track": "Academic",
+    "pool_type": "practice_bank",
+    "difficulty_tier": "hard_band9",
+    "category": "Map Comparison",
+    "title": "Controlled River-Meander Restoration of the Ashvale Agricultural Floodplain (1995 vs 2026)",
+    "prompt_text": "The two maps illustrate the spatial layout and land-use transformation of the Ashvale agricultural floodplain in 1995 and following a watershed-scale river-meander rewilding and managed-retreat initiative completed in 2026.\n\nSummarize the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.",
+    "chart_data_json": {
+      "type": "map_comparison",
+      "caption": "Controlled River-Meander Restoration and Managed Retreat in the Ashvale Floodplain (1995 vs 2026)",
+      "before_year": "1995",
+      "after_year": "2026",
+      "zones": [
+        {
+          "position": "Northern Uplands Ridge",
+          "before": "Elevated dairy pasture and timber hay barns",
+          "after": "Relocated flood-proof housing terrace and community solar microgrid",
+          "x": 50,
+          "y": 18,
+          "category_before": "green",
+          "category_after": "residential"
+        },
+        {
+          "position": "Western River Corridor",
+          "before": "Concrete-lined straightened channel with steep earthen levees",
+          "after": "Restored braided river meanders and seasonal oxbow retention ponds",
+          "x": 20,
+          "y": 48,
+          "category_before": "water",
+          "category_after": "water"
+        },
+        {
+          "position": "Central Lowland Basin",
+          "before": "Mechanically drained wheat fields and diesel pumping station",
+          "after": "Unfenced wet-woodland flood marsh and beaver-dammed reed meadows",
+          "x": 50,
+          "y": 50,
+          "category_before": "industrial",
+          "category_after": "green"
+        },
+        {
+          "position": "Eastern Valley Crossing",
+          "before": "Low-lying single-track farm road prone to winter washouts",
+          "after": "Elevated concrete viaduct carrying regional busway and cycle track",
+          "x": 82,
+          "y": 48,
+          "category_before": "transport",
+          "category_after": "transport"
+        },
+        {
+          "position": "South-West Riverbank",
+          "before": "Low-elevation cottage estate subject to recurrent flash flooding",
+          "after": "Hydrology monitoring observatory and university wetland field station",
+          "x": 24,
+          "y": 80,
+          "category_before": "residential",
+          "category_after": "academic"
+        },
+        {
+          "position": "South-East Valley Rim",
+          "before": "Agricultural machinery depot and bulk fertilizer warehouse",
+          "after": "Eco-tourism visitor trailhead and regional farmers' market hall",
+          "x": 76,
+          "y": 80,
+          "category_before": "industrial",
+          "category_after": "commercial"
+        }
+      ]
+    },
+    "min_words": 150,
+    "recommended_minutes": 20
+  },
+  "task2": {
+    "slug": "t2-p18-ending-state-subsidized-flood-insurance",
+    "task_type": "TASK_2",
+    "exam_track": "Academic",
+    "pool_type": "practice_bank",
+    "difficulty_tier": "hard_band9",
+    "category": "Advantages & Disadvantages",
+    "title": "Phasing Out State-Subsidized Flood Insurance on Recurrent River Floodplains",
+    "prompt_text": "With extreme precipitation events growing more frequent, several governments are moving to phase out state-subsidized flood insurance for homes and businesses located on recurrent river floodplains, forcing policyholders to pay full actuarially priced private premiums or accept managed-retreat buyouts.\n\nDo the long-term fiscal and ecological advantages of ending state-subsidized floodplain insurance outweigh the social and economic disadvantages for affected communities?\n\nWrite at least 250 words.",
+    "chart_data_json": null,
+    "min_words": 250,
+    "recommended_minutes": 40
+  }
+}

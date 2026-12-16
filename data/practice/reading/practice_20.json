@@ -1,0 +1,501 @@
+{
+  "mock_number": 20,
+  "exam_standard": "2026 CD-IELTS",
+  "pool_type": "practice_bank",
+  "difficulty_tier": "hard_band9",
+  "slug": "academic-hard-practice-20",
+  "title": "Hard Practice 20 — Celtic Enamel Metallurgy, Supercritical Fluid Extraction & Sleep Spindles",
+  "exam_track": "Academic",
+  "duration_minutes": 60,
+  "passages_json": [
+    {
+      "id": "p1",
+      "title": "Passage 1: Cuprite Red Glass Enamelling Techniques on Iron Age Bronze Horse Gear (Q1–13)",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "During the British Late Iron Age, spanning roughly 200 BCE to 75 CE, Insular Celtic metalworkers adorned cast copper-alloy chariot fittings—particularly rein-rings known as terrets, bridle bits, and ornamental strap unions—with an intense opaque sealing-wax red enamel. Far from serving as modest utilitarian fasteners, such vivid crimson harness trappings projected martial prestige across regional polities stretching from East Yorkshire to East Anglia. Nineteenth-century antiquarians frequently assumed that these bright inlays consisted of ground Mediterranean red coral cemented into grooved bronze panels, an understandable assumption given that imported Corallium rubrum had genuinely decorated earlier La Tene weaponry and jewellery. Yet microscopic and chemical investigations of celebrated hoards from Polden Hill in Somerset and Stanwick in North Yorkshire established that by the first century BCE British artisans had largely superseded pinned organic coral with thermally fused opaque red glass capable of withstanding rough equestrian vibration."
+        },
+        {
+          "label": "B",
+          "text": "Producing a stable, saturated opaque red glass posed formidable pyrotechnical hurdles long before thermocouples or sealed electric kilns existed. Whereas translucent cobalt-blue or copper-green glasses tolerate broad furnace fluctuations, Iron Age sealing-wax red derives its brilliance from dense colloidal suspensions of microscopic cuprite—cuprous oxide—crystals precipitated uniformly inside a soda-lime-silica glass heavily enriched with lead oxide, often reaching twenty to forty percent lead by weight. Lead served a dual physicochemical purpose: it depressed the glass softening temperature safely below the melting threshold of cast bronze, and it elevated copper solubility at peak furnace heat before encouraging fine dendritic cuprite crystal growth during controlled cooling. Crucially, workshop hearths had to maintain a delicately reducing atmosphere; excess ambient oxygen oxidised cuprous ions into cupric oxide, abruptly spoiling a prized crimson melt into dull translucent green or lifeless brownish-black slag."
+        },
+        {
+          "label": "C",
+          "text": "Archaeometallurgists have long debated whether Iron Age British smiths fused raw red enamel from primary coastal sand and mineral natron or simply imported finished red glass cakes from eastern Mediterranean production centres. Trace-element profiling using laser-ablation inductively coupled plasma mass spectrometry, pioneered by researchers including Julian Henderson and Helen Davis, has revealed a sophisticated two-tier supply network. Base soda-lime compositions closely match Levantine and Egyptian natron-fluxed glass signatures, confirming robust maritime exchange routes reaching north-western Europe. Nevertheless, elevated antimony, tin, and iron traces—corroborated by glass-stained crucible sherds excavated at Culver Hole in Wales and Hengistbury Head in Dorset—indicate that Insular craftspeople routinely remelted imported colourless or pale copper-tinted glass cullet, deliberately mixing in recycled leaded bronze filings and pulverised charcoal to strike opaque red locally on demand."
+        },
+        {
+          "label": "D",
+          "text": "Bonding molten glass cleanly onto curved cast-bronze horse trappings required exacting mechanical preparation of the underlying metal recess. Earlier Middle Iron Age artisans had fastened preformed red glass studs with domed copper rivets or pressed heat-softened glass rods into shallow scored channels. By the first century CE, Insular workshops mastered true champleve enamelling: casting or chiselling deep recessed compartments directly into the bronze surface and cross-hatching cell floors with sharp iron punches to create microscopic mechanical keying. Experimental reconstructions of Polden Hill terrets demonstrate that pouring loose dry glass powder into open cavities over a bellows hearth produces severe foaming and green surface oxidation. Instead, smiths evidently packed dampened glass powder densely into each compartment, shielded the fitting inside a temporary clay jacket or glowing charcoal bed, heated it briefly to around 750 degrees Celsius, and finally abraded away any thin oxidised crust using fine sandstone."
+        },
+        {
+          "label": "E",
+          "text": "Even after a faultless firing cycle, mismatched thermal contraction threatened to fracture newly fused enamel as the bronze cooled. Because copper-tin alloys shrink at slightly different rates from soda-lime glass, rigid wide inlays readily crazed or spalled out unless substrate alloy chemistry was carefully tailored. Metallurgical surveys of surviving British chariot gear show that enamellers progressively migrated away from high-lead tin bronzes toward controlled zinc-bearing brasses and low-lead gunmetals during the first century CE—alloys offering crisp mould fluidity and minimal surface blistering during reheating. Strikingly, this created a sharp technical paradox around lead: although high lead levels inside the glass matrix were indispensable for cuprite precipitation and low-temperature flow, pockets of metallic lead within the bronze casting itself volatilised during firing and triggered gas bubbles along the metal-glass interface, compelling smiths to reserve cleaner low-lead alloys specifically for enamelled horse gear."
+        },
+        {
+          "label": "F",
+          "text": "Following the Roman military conquest of southern Britain in 43 CE, continental polychrome millefiori patterns and contrasting blue, yellow, and white inlays spread across frontier forts and civilian brooches, yet indigenous enamelling traditions did not vanish overnight. Romano-British harness fittings recovered across northern Britain continued to showcase sweeping curvilinear zones of opaque cuprite red well into the second century CE, testifying to persistent regional identity expressed through high-temperature craft. Modern conservation scientists examining excavated terrets must also navigate a deceptive post-depositional illusion: prolonged burial in damp acidic soils leaches surface cuprite into pale greenish-white copper corrosion films, disguising originally dazzling scarlet inlays as faded turquoise or chalky ochre. Only non-destructive synchrotron tomography and cross-sectional microscopy expose the intact crimson cuprite core beneath, confirming how Iron Age artisans governed complex redox equilibria solely through empirical mastery of charcoal draught, flame hue, and cooling pace."
+        }
+      ],
+      "questions": [
+        {
+          "number": 1,
+          "type": "TFNG",
+          "prompt": "Nineteenth-century scholars who mistook Iron Age red harness inlays for Mediterranean coral lacked any historical precedent for coral being used on Celtic metalwork.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["FALSE"],
+          "explanation": "Paragraph A states the assumption was understandable because imported Corallium rubrum had genuinely decorated earlier La Tene weaponry and jewellery."
+        },
+        {
+          "number": 2,
+          "type": "TFNG",
+          "prompt": "Incorporating substantial quantities of lead oxide enabled red glass enamel to soften at temperatures safely underneath the melting point of bronze fittings.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["TRUE"],
+          "explanation": "Paragraph B notes lead oxide depressed the glass softening temperature safely below the melting threshold of cast bronze."
+        },
+        {
+          "number": 3,
+          "type": "TFNG",
+          "prompt": "Chemical analysis proves that British craftspeople depended solely on pre-coloured red glass blocks shipped from Egypt without altering their chemistry locally.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["FALSE"],
+          "explanation": "Paragraph C shows that while base natron glass came from the Levant and Egypt, trace elements and crucible sherds prove Insular artisans remelted cullet with leaded bronze filings and charcoal to create opaque red locally."
+        },
+        {
+          "number": 4,
+          "type": "TFNG",
+          "prompt": "Iron Age guilds prohibited junior metalworkers from grinding fired enamel until they had mastered bronze casting.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["NOT GIVEN"],
+          "explanation": "Paragraph D describes recess preparation, firing temperatures, and sandstone grinding, without mentioning craft guilds or apprenticeship rules."
+        },
+        {
+          "number": 5,
+          "type": "TFNG",
+          "prompt": "Centuries underground in acidic damp earth can transform the outer layer of Iron Age red enamel so that uncleaned objects appear greenish or dull yellow.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["TRUE"],
+          "explanation": "Paragraph F explains prolonged burial in damp acidic soils leaches surface cuprite into pale greenish-white crusts, disguising scarlet inlays as faded turquoise or chalky ochre."
+        },
+        {
+          "number": 6,
+          "type": "FILL_BLANK",
+          "prompt": "Cast bronze rein-rings on Iron Age chariots frequently ornamented with opaque red enamel: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["terrets"],
+          "explanation": "Paragraph A identifies cast copper-alloy chariot rein-rings decorated with red enamel as terrets."
+        },
+        {
+          "number": 7,
+          "type": "FILL_BLANK",
+          "prompt": "Microscopic cuprous oxide mineral crystals suspended inside leaded glass that create its vivid sealing-wax red appearance: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["cuprite"],
+          "explanation": "Paragraph B attributes sealing-wax red colour to dense colloidal suspensions of microscopic cuprite crystals."
+        },
+        {
+          "number": 8,
+          "type": "FILL_BLANK",
+          "prompt": "Glass-stained workshop fragments discovered at Culver Hole and Hengistbury Head confirming local remelting of imported glass: ______ sherds (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["crucible"],
+          "explanation": "Paragraph C cites glass-stained crucible sherds excavated at Culver Hole and Hengistbury Head as evidence of local remelting."
+        },
+        {
+          "number": 9,
+          "type": "FILL_BLANK",
+          "prompt": "Approximate firing temperature indicated by experimental reconstructions for fusing packed red enamel powder onto bronze fittings: around ______ degrees Celsius (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": ["750"],
+          "explanation": "Paragraph D reports smiths heated the shielded workpiece briefly to around 750 degrees Celsius."
+        },
+        {
+          "number": 10,
+          "type": "FILL_BLANK",
+          "prompt": "Natural abrasive rock used to polish away thin oxidised surface films once enamelled bronze gear had cooled: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["sandstone"],
+          "explanation": "Paragraph D states artisans abraded away any thin oxidised crust using fine sandstone."
+        },
+        {
+          "number": 11,
+          "type": "MCQ",
+          "prompt": "Why was maintaining a reducing furnace atmosphere critical when firing Iron Age sealing-wax red enamel?",
+          "options": [
+            "A. Excess oxygen prevented soda and lime from binding into a stable silica matrix",
+            "B. High oxygen levels lowered the melting threshold of bronze below that of leaded glass",
+            "C. Excess oxygen oxidised cuprous ions into cupric oxide, turning crimson glass dull green or dark slag",
+            "D. Reducing gases automatically smoothed recessed metal cells without needing iron punches"
+          ],
+          "accepted_answers": ["C", "C. Excess oxygen oxidised cuprous ions into cupric oxide, turning crimson glass dull green or dark slag"],
+          "explanation": "Paragraph B explains excess ambient oxygen oxidised cuprous ions into cupric oxide, spoiling the crimson melt into dull translucent green or brownish-black slag."
+        },
+        {
+          "number": 12,
+          "type": "MCQ",
+          "prompt": "What metallurgical paradox involving lead is highlighted in Paragraph E?",
+          "options": [
+            "A. Abundant lead was essential inside the glass recipe yet caused disruptive gas blistering when concentrated in the bronze base",
+            "B. High-lead bronze fittings resisted thermal contraction better than brasses yet dulled red cuprite colour",
+            "C. Removing lead entirely from glass batches eliminated crazing while keeping firing temperatures low",
+            "D. Zinc-bearing brasses required far higher metallic lead additions to achieve clean mould fluidity"
+          ],
+          "accepted_answers": ["A", "A. Abundant lead was essential inside the glass recipe yet caused disruptive gas blistering when concentrated in the bronze base"],
+          "explanation": "Paragraph E highlights that while high lead inside the glass enabled cuprite precipitation and low-temperature flow, metallic lead pockets in the bronze volatilised and caused gas bubbles along the interface."
+        },
+        {
+          "number": 13,
+          "type": "MCQ",
+          "prompt": "What broader conclusion does Paragraph F draw regarding Iron Age red enamelling after the Roman conquest?",
+          "options": [
+            "A. Continental polychrome millefiori fashions immediately extinguished native British red glass workshops",
+            "B. Damp soil corrosion has permanently destroyed the original red cores of almost every surviving terret",
+            "C. Roman engineers introduced thermocouples that allowed British artisans to replicate northern red hues",
+            "D. Indigenous red cuprite craft endured well into the second century CE, reflecting lasting regional identity"
+          ],
+          "accepted_answers": ["D", "D. Indigenous red cuprite craft endured well into the second century CE, reflecting lasting regional identity"],
+          "explanation": "Paragraph F notes Romano-British harness fittings across northern Britain retained sweeping cuprite red designs into the second century CE, testifying to persistent regional identity."
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "title": "Passage 2: Tunable Supercritical Carbon Dioxide Solvents in Decaffeination and Pharma (Q14–26)",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Above its critical temperature of 31.1 degrees Celsius and critical pressure of 73.8 bar, carbon dioxide transitions into a supercritical fluid state that dissolves the conventional textbook division between liquids and gases. Within this single dense phase, supercritical carbon dioxide merges gas-like low viscosity and swift diffusivity—enabling effortless penetration through microscopic pores inside botanical tissues or synthetic polymers—with liquid-like density capable of solvating organic molecules. What renders supercritical carbon dioxide uniquely prized among chemical engineers is its continuous physical tunability: modest tweaks to vessel pressure or temperature near the critical threshold trigger dramatic shifts in fluid density and dielectric constant, dialling solvent strength up or down without swapping chemical reagents. Downstream recovery is equally elegant; merely depressurising the separator tank returns carbon dioxide to an ambient gas that vents cleanly away, yielding residue-free extracts without energy-hungry thermal evaporation. Because carbon dioxide is non-flammable, chemically inert, and widely captured as an industrial fermentation by-product, it simultaneously lowers workplace explosion hazards compared with volatile petroleum distillates."
+        },
+        {
+          "label": "B",
+          "text": "The landmark industrial debut of supercritical fluid extraction unfolded during the 1970s through Kurt Zosel's patented process at the Max Planck Institute for Coal Research, transforming commercial coffee decaffeination. Conventional decaffeination plants had long steeped green coffee beans in dichloromethane or ethyl acetate—volatile organic solvents shadowed by consumer discomfort over residual traces and stringent occupational emission limits. Passing pressurised supercritical carbon dioxide at roughly 250 bar through pre-moistened green beans removes over ninety-seven percent of caffeine while sparing delicate chlorogenic acids, lipids, and volatile aroma precursors. Pre-soaking the raw beans in water performs a vital physicochemical step: hydrating cellular walls swells diffusive micro-channels and hydrolyses bound caffeine-potassium-chlorogenate complexes so nonpolar carbon dioxide can transport liberated alkaloid molecules into a secondary water-wash column or activated-carbon scrubber, where pure recovered caffeine is sold onward to beverage and pharmaceutical buyers."
+        },
+        {
+          "label": "C",
+          "text": "Notwithstanding its clean environmental profile, pure supercritical carbon dioxide labours under a fundamental molecular constraint: because carbon dioxide lacks a permanent dipole moment, it behaves chemically like a light nonpolar hydrocarbon such as pentane or hexane, readily dissolving waxes, essential oils, and terpenes while displaying feeble affinity for strongly polar biomolecules. Across pharmaceutical purification and botanical nutraceutical recovery—where target compounds abound in hydroxyl, carboxyl, or amine functional groups—neat carbon dioxide delivers commercially sluggish extraction yields even at extreme pressures surpassing 400 bar. To bridge this polarity gap, process chemists blend small fractions—typically two to ten percent by weight—of polar entrainers or co-solvents, most often food-grade ethanol or water. These modifiers assemble localised hydrogen-bonding clusters around polar solutes, multiplying solubility by orders of magnitude while retaining mild operating temperatures that safeguard thermally fragile active molecules."
+        },
+        {
+          "label": "D",
+          "text": "Beyond natural-product extraction, supercritical carbon dioxide has matured into a precision particle-engineering medium for advanced pharmaceutical formulation. Roughly half of promising small-molecule drug candidates stumble during clinical development because poor water solubility restricts absorption across the gastrointestinal lining. Conventional mechanical jet-milling pulverises crystalline drugs into fine powders to accelerate dissolution, yet violent particle collisions trigger localised heating, electrostatic clumping, and disordered amorphous surface zones that shorten shelf stability. Supercritical antisolvent precipitation sidesteps mechanical trauma altogether: an active pharmaceutical ingredient dissolved in a standard liquid solvent is atomised through a coaxial nozzle into dense carbon dioxide, which strips away the liquid carrier within milliseconds and induces uniform supersaturation. By calibrating nozzle geometry, temperature, and pressure, formulation scientists steer both sub-micron particle dimensions and exact crystal polymorph architecture, guaranteeing reproducible bioavailability without thermal scorching."
+        },
+        {
+          "label": "E",
+          "text": "More recently, biomedical engineers have deployed supercritical carbon dioxide near ambient temperatures for terminal medical sterilisation and porous scaffold fabrication—niches where high-heat steam autoclaves warp biodegradable polymers and ethylene oxide leaves toxic residues. Operated between 100 and 150 bar alongside trace peracetic acid additives, supercritical carbon dioxide permeates dense collagen hydrogels and polylactic-acid implants, acidifying microbial interiors and inactivating hardy bacterial spores without denaturing delicate structural proteins. Simultaneously, controlled depressurisation of carbon-dioxide-saturated polymers nucleates interconnected foam pores whose diameters can be tailored to host bone or cartilage ingrowth, eliminating chlorinated foaming agents completely. Furthermore, adjusting the depressurisation ramp rate lets materials scientists tune pore-wall thickness and mechanical stiffness across adjacent scaffold zones, mimicking the natural gradient from dense cortical bone to spongy trabecular tissue. Nonetheless, extending supercritical processing to sensitive monoclonal antibody therapies remains demanding because rapid interfacial shear and transient acidity can still unravel complex three-dimensional protein folds unless stabilising sugar excipients are incorporated."
+        },
+        {
+          "label": "F",
+          "text": "Enthusiastic green-chemistry commentators occasionally herald supercritical carbon dioxide as a universal drop-in substitute poised to retire every petrochemical solvent overnight. Rigorous techno-economic assessments deliver a markedly more sobering verdict. Fabricating thick-walled stainless-steel pressure vessels rated for 200 to 350 bar demands substantial capital investment—commonly three to five times that of atmospheric solvent extractors—compounded by stringent safety certification and multistage gas recompression electricity loads. Unless a facility recycles upwards of ninety-five percent of its carbon dioxide inventory within closed loops and targets premium-margin outputs—such as specialty decaffeinated coffee, hop alpha-acids, botanical nutraceuticals, or high-value active pharmaceutical ingredients—amortising high-pressure hardware cannot compete economically with inexpensive ethanol or hexane plants. Supercritical fluid extraction therefore thrives not as an indiscriminate ecological panacea, but as a surgically chosen technology wherever strict purity, thermolabile protection, and selective tuning justify steep upfront equipment costs."
+        }
+      ],
+      "questions": [
+        {
+          "number": 14,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the best heading for Paragraph B (Supercritical Carbon Dioxide Solvents):",
+          "options": [
+            "i. Overcoming nonpolar solubility barriers with hydrogen-bonding additives",
+            "ii. High-pressure capital costs and commercial limits to universal replacement",
+            "iii. Why European food regulators banned ethyl acetate across all coffee roasteries",
+            "iv. Non-mechanical particle sizing and crystal architecture for poorly soluble drugs",
+            "v. Pressurised alkaloid extraction from hydrated green coffee beans",
+            "vi. Substituting supercritical nitrogen for carbon dioxide in hospital sterilisation"
+          ],
+          "accepted_answers": ["v", "v. Pressurised alkaloid extraction from hydrated green coffee beans"],
+          "explanation": "Paragraph B details Zosel's 1970s breakthrough extracting over 97% of caffeine from pre-moistened green coffee beans using pressurised supercritical CO2."
+        },
+        {
+          "number": 15,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the best heading for Paragraph C (Supercritical Carbon Dioxide Solvents):",
+          "options": [
+            "i. Overcoming nonpolar solubility barriers with hydrogen-bonding additives",
+            "ii. High-pressure capital costs and commercial limits to universal replacement",
+            "iii. Why European food regulators banned ethyl acetate across all coffee roasteries",
+            "iv. Non-mechanical particle sizing and crystal architecture for poorly soluble drugs",
+            "v. Pressurised alkaloid extraction from hydrated green coffee beans",
+            "vi. Substituting supercritical nitrogen for carbon dioxide in hospital sterilisation"
+          ],
+          "accepted_answers": ["i", "i. Overcoming nonpolar solubility barriers with hydrogen-bonding additives"],
+          "explanation": "Paragraph C explains pure CO2's nonpolar limitation and how adding small amounts of polar co-solvents such as ethanol or water creates hydrogen-bonding clusters to boost solubility."
+        },
+        {
+          "number": 16,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the best heading for Paragraph D (Supercritical Carbon Dioxide Solvents):",
+          "options": [
+            "i. Overcoming nonpolar solubility barriers with hydrogen-bonding additives",
+            "ii. High-pressure capital costs and commercial limits to universal replacement",
+            "iii. Why European food regulators banned ethyl acetate across all coffee roasteries",
+            "iv. Non-mechanical particle sizing and crystal architecture for poorly soluble drugs",
+            "v. Pressurised alkaloid extraction from hydrated green coffee beans",
+            "vi. Substituting supercritical nitrogen for carbon dioxide in hospital sterilisation"
+          ],
+          "accepted_answers": ["iv", "iv. Non-mechanical particle sizing and crystal architecture for poorly soluble drugs"],
+          "explanation": "Paragraph D describes supercritical antisolvent precipitation as a gentler alternative to jet-milling for controlling drug particle size and crystal polymorphs."
+        },
+        {
+          "number": 17,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the best heading for Paragraph F (Supercritical Carbon Dioxide Solvents):",
+          "options": [
+            "i. Overcoming nonpolar solubility barriers with hydrogen-bonding additives",
+            "ii. High-pressure capital costs and commercial limits to universal replacement",
+            "iii. Why European food regulators banned ethyl acetate across all coffee roasteries",
+            "iv. Non-mechanical particle sizing and crystal architecture for poorly soluble drugs",
+            "v. Pressurised alkaloid extraction from hydrated green coffee beans",
+            "vi. Substituting supercritical nitrogen for carbon dioxide in hospital sterilisation"
+          ],
+          "accepted_answers": ["ii", "ii. High-pressure capital costs and commercial limits to universal replacement"],
+          "explanation": "Paragraph F evaluates steep stainless-steel pressure-vessel capital costs, recompression energy, and why supercritical CO2 is viable only for selective high-margin applications."
+        },
+        {
+          "number": 18,
+          "type": "TFNG",
+          "prompt": "Relatively minor adjustments in chamber pressure or temperature near the critical threshold let engineers vary supercritical carbon dioxide's dissolving power without changing its chemical makeup.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["TRUE"],
+          "explanation": "Paragraph A states modest tweaks to vessel pressure or temperature near the critical threshold dramatically shift density and dielectric constant, adjusting solvent strength without swapping reagents."
+        },
+        {
+          "number": 19,
+          "type": "TFNG",
+          "prompt": "Unmodified supercritical carbon dioxide readily dissolves strongly polar drug molecules at low pressures without needing secondary additives.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["FALSE"],
+          "explanation": "Paragraph C notes pure CO2 lacks a permanent dipole moment, shows feeble affinity for strongly polar biomolecules even above 400 bar, and requires polar co-solvents."
+        },
+        {
+          "number": 20,
+          "type": "TFNG",
+          "prompt": "Health authorities in Japan and Germany now require all newly licensed oral medicines to undergo supercritical antisolvent precipitation.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["NOT GIVEN"],
+          "explanation": "Paragraph D outlines the technical advantages of supercritical antisolvent precipitation over jet-milling, with no mention of regulatory mandates in Japan or Germany."
+        },
+        {
+          "number": 21,
+          "type": "FILL_BLANK",
+          "prompt": "Minimum critical pressure needed for carbon dioxide to enter its supercritical fluid phase: ______ bar (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": ["73.8"],
+          "explanation": "Paragraph A specifies carbon dioxide's critical pressure as 73.8 bar alongside its critical temperature of 31.1 degrees Celsius."
+        },
+        {
+          "number": 22,
+          "type": "FILL_BLANK",
+          "prompt": "Delicate natural coffee compounds preserved alongside lipids and aroma precursors during supercritical caffeine removal: ______ acids (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["chlorogenic"],
+          "explanation": "Paragraph B notes pressurised supercritical CO2 removes caffeine while sparing delicate chlorogenic acids, lipids, and aroma precursors."
+        },
+        {
+          "number": 23,
+          "type": "FILL_BLANK",
+          "prompt": "Specific solid crystalline structural arrangement controlled alongside particle dimensions during supercritical antisolvent precipitation: crystal ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["polymorph"],
+          "explanation": "Paragraph D explains formulation scientists steer both sub-micron particle dimensions and exact crystal polymorph architecture."
+        },
+        {
+          "number": 24,
+          "type": "FILL_BLANK",
+          "prompt": "Trace chemical additive paired with supercritical carbon dioxide to neutralise bacterial spores inside biodegradable medical implants: ______ acid (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["peracetic"],
+          "explanation": "Paragraph E notes supercritical CO2 operated with trace peracetic acid additives inactivates hardy bacterial spores inside collagen hydrogels and polylactic-acid implants."
+        },
+        {
+          "number": 25,
+          "type": "MCQ",
+          "prompt": "Why is pre-soaking raw green coffee beans in water indispensable prior to supercritical carbon dioxide extraction in Paragraph B?",
+          "options": [
+            "A. Water cools the extraction vessel so operating pressures never exceed 250 bar",
+            "B. Hydration swells cellular diffusion channels and frees bound caffeine complexes for removal",
+            "C. Water strips away bitter lipids and chlorogenic acids before carbon dioxide enters",
+            "D. Moisture permanently adds a dipole moment to every carbon dioxide molecule"
+          ],
+          "accepted_answers": ["B", "B. Hydration swells cellular diffusion channels and frees bound caffeine complexes for removal"],
+          "explanation": "Paragraph B explains pre-soaking swells diffusive micro-channels in cell walls and hydrolyses bound caffeine-potassium-chlorogenate complexes so CO2 can carry liberated caffeine away."
+        },
+        {
+          "number": 26,
+          "type": "MCQ",
+          "prompt": "According to Paragraph F, under what operational conditions does a supercritical carbon dioxide facility make economic sense?",
+          "options": [
+            "A. When plants substitute inexpensive atmospheric glassware for certified steel autoclaves",
+            "B. When spent carbon dioxide is vented continuously into the air to avoid recompression power",
+            "C. When closed-loop gas recycling exceeds ninety-five percent on premium-margin products",
+            "D. When manufacturers process bulk commodity oils that can equally be extracted with hexane"
+          ],
+          "accepted_answers": ["C", "C. When closed-loop gas recycling exceeds ninety-five percent on premium-margin products"],
+          "explanation": "Paragraph F states high-pressure hardware can only be amortised commercially when a plant recycles upwards of 95% of its CO2 in closed loops and targets premium-margin outputs."
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "title": "Passage 3: Thalamocortical Sleep Spindles Protecting Motor Skill Consolidation (Q27–40)",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Anyone who has struggled haltingly through an unfamiliar piano arpeggio or badminton footwork drill at dusk, only to execute the movement with striking fluidity after waking, has experienced offline motor consolidation. For decades, cognitive neuroscientists documented that a full night of slumber—or even a structured ninety-minute daytime nap—regularly produces measurable leaps in movement speed and accuracy without a single extra minute of physical rehearsal. Early theoretical accounts credited these overnight gains primarily to rapid eye movement dreaming, presuming that vivid nocturnal imagery rehearsed muscular routines mentally. Over the past twenty years, however, high-density polysomnography has redirected scientific focus firmly onto Stage 2 non-rapid eye movement sleep, specifically onto fleeting waxing-and-waning bursts of electrical brain activity oscillating between 11 and 16 hertz termed sleep spindles. Remarkably, individual variation in baseline spindle density across healthy volunteers often predicts how robustly a newly trained motor sequence resists interference from competing tasks learned the following afternoon."
+        },
+        {
+          "label": "B",
+          "text": "Far from firing haphazardly across the cerebral surface, sleep spindles arise from a tightly synchronised pacemaker loop linking deep thalamic relay circuits with cortical pyramidal neurons. Surrounding the brain's primary sensory gateway lies a thin inhibitory shell of GABAergic cells known as the thalamic reticular nucleus, whose rhythmic bursts momentarily silence neighbouring thalamocortical relay neurons. As that inhibition subsides, specialised low-threshold T-type calcium channels generate rebound electrical volleys sweeping upward into sensorimotor cortex, which promptly transmits excitatory feedback downward to sustain each spindle burst for half a second to two seconds. Crucially, electrophysiologists distinguish two functionally separate rhythms: slower frontal spindles between 11 and 13 hertz and faster centroparietal spindles between 13 and 16 hertz, with the faster centroparietal band exhibiting the strongest statistical association with overnight refinement of newly practised fine finger sequences."
+        },
+        {
+          "label": "C",
+          "text": "Why should a transient 14-hertz waveform inside an unconscious brain sharpen waking dexterity? Converging animal and human findings reveal a dual architectural role combining sensory shielding with precise synaptic plasticity. First, because the thalamic reticular nucleus simultaneously polices incoming auditory and tactile streams, spindle bursting temporarily throttles external sensory relays—buffering vulnerable sleeping cortical assemblies from hallway footsteps or mattress shifts that might otherwise trigger disruptive micro-arousals. Second, within primary motor cortex itself, fast sleep spindles arrive tightly nested inside the depolarising up-states of slow cortical oscillations below 1 hertz. Two-photon calcium imaging in sleeping rodents demonstrates that this phase-locked triple dialogue—aligning cortical slow waves, thalamic spindles, and hippocampal sharp-wave ripples—delivers concentrated calcium influxes directly into active dendritic spines, selectively fortifying freshly wired motor synapses while pruning redundant connections. Without this strict temporal nesting, scattered thalamic spikes would reach cortical dendrites during refractory down-states, dissipating harmlessly instead of triggering intracellular biochemical cascades required for durable structural remodelling."
+        },
+        {
+          "label": "D",
+          "text": "Observational brainwave recordings alone could never settle whether sleep spindles actively drive motor learning or merely accompany healthy, restorative sleep as passive bystanders. To probe causality directly, cognitive neuroscientists pioneered targeted memory reactivation, associating distinct finger-tapping patterns with subtle musical tones during daytime training and replaying one quiet cue selectively during Stage 2 non-rapid eye movement sleep. Cued sequences reliably triggered localised rises in fast spindle density over the contralateral motor hemisphere—yielding markedly larger morning speed improvements than un-cued sequences—provided sound levels remained soft enough to avoid awakening sleepers. Parallel pharmacological experiments employing zolpidem, a GABA-A agonist that raises spindle density, enhanced overnight motor and verbal memory retention in healthy adults, whereas compounds suppressing spindling blunted overnight stabilisation, strengthening the case for a genuinely causal mechanism."
+        },
+        {
+          "label": "E",
+          "text": "Nevertheless, sceptical memory researchers warn against casting sleep spindles as an effortless shortcut to athletic virtuosity or guaranteed clinical recovery. Several well-powered replication studies have demonstrated that apparent morning improvements on repetitive finger-tapping benchmarks frequently stem partly from accumulated muscular and attentional exhaustion during evening testing, which naturally clears during quiet wakeful rest—a methodological confound termed fatigue release rather than genuine sleep-generated skill growth. Moreover, meta-analyses expose pronounced age-related divergence: older adults naturally generate fewer, shallower fast spindles as prefrontal-thalamic white-matter pathways thin over time, and pharmacologically inflating spindle counts with sedative hypnotics in elderly participants has repeatedly failed to deliver better morning coordination. Indeed, drug-induced spindles that fire out of phase with underlying slow-wave up-states may actually perturb synaptic homeostasis instead of consolidating crisp motor traces."
+        },
+        {
+          "label": "F",
+          "text": "Recognising that temporal precision matters just as heavily as raw spindle abundance has catalysed an innovative wave of closed-loop neuromodulation aimed at stroke rehabilitation and neurological care. Rather than prescribing systemic hypnotic medications that blanket the entire brain indiscriminately, biomedical engineers are evaluating wearable electroencephalography headbands that detect emerging slow-wave troughs in real time and emit faint, phase-locked pink-noise pulses to evoke natural endogenous spindles inside optimal cortical excitability windows. Early clinical pilot trials in subacute stroke recovery report modest yet encouraging gains in impaired hand dexterity when nocturnal closed-loop acoustic stimulation follows structured daytime physiotherapy. Ongoing multi-centre trials are now testing whether combining daytime transcranial magnetic priming with personalised overnight acoustic phase-locking can sustain these functional hand gains across six-month follow-ups. Still, investigators stress that sleep engineering can merely stabilise neural networks already inscribed through disciplined waking effort; targeted spindle stimulation serves as a delicate biological amplifier for motor recovery, never a substitute for active sensorimotor training."
+        }
+      ],
+      "questions": [
+        {
+          "number": 27,
+          "type": "YNNG",
+          "prompt": "Early neuroscientific frameworks accurately identified rapid eye movement dreaming as the main sleep stage governing overnight motor skill refinement.",
+          "options": ["YES", "NO", "NOT GIVEN"],
+          "accepted_answers": ["NO"],
+          "explanation": "Paragraph A notes early theories credited REM dreaming, but two decades of high-density polysomnography have shifted focus firmly onto Stage 2 NREM sleep spindles."
+        },
+        {
+          "number": 28,
+          "type": "YNNG",
+          "prompt": "Faster centroparietal spindles correlate more closely with overnight improvement on newly learned finger sequences than slower frontal spindles do.",
+          "options": ["YES", "NO", "NOT GIVEN"],
+          "accepted_answers": ["YES"],
+          "explanation": "Paragraph B contrasts slower frontal spindles (11–13 Hz) with faster centroparietal spindles (13–16 Hz), noting the latter show the strongest statistical association with overnight fine finger-sequence refinement."
+        },
+        {
+          "number": 29,
+          "type": "YNNG",
+          "prompt": "During daytime targeted memory reactivation training, acoustic cues must exceed conversational volume so motor neurons encode them durably.",
+          "options": ["YES", "NO", "NOT GIVEN"],
+          "accepted_answers": ["NOT GIVEN"],
+          "explanation": "Paragraph D mentions pairing subtle musical tones during daytime training and keeping nocturnal replay soft enough not to wake sleepers, without stating daytime cues must exceed conversational volume."
+        },
+        {
+          "number": 30,
+          "type": "YNNG",
+          "prompt": "The writer assumes that faster morning performance on finger-tapping tasks always proves that sleep actively generated new motor competence.",
+          "options": ["YES", "NO", "NOT GIVEN"],
+          "accepted_answers": ["NO"],
+          "explanation": "Paragraph E highlights replication studies showing apparent morning gains on finger-tapping benchmarks often partly reflect fatigue release after evening exhaustion rather than genuine sleep-generated skill growth."
+        },
+        {
+          "number": 31,
+          "type": "YNNG",
+          "prompt": "The writer regards closed-loop nocturnal acoustic stimulation as a complement to waking physiotherapy rather than a standalone replacement for physical practice.",
+          "options": ["YES", "NO", "NOT GIVEN"],
+          "accepted_answers": ["YES"],
+          "explanation": "Paragraph F stresses sleep engineering merely stabilises networks inscribed through disciplined waking effort, acting as a biological amplifier and never a substitute for active sensorimotor training."
+        },
+        {
+          "number": 32,
+          "type": "FILL_BLANK",
+          "prompt": "Upper oscillation boundary of the Stage 2 non-rapid eye movement brainwave bursts classified as sleep spindles: ______ hertz (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": ["16"],
+          "explanation": "Paragraph A and Paragraph B define sleep spindles as oscillating between 11 and 16 hertz."
+        },
+        {
+          "number": 33,
+          "type": "FILL_BLANK",
+          "prompt": "Thin inhibitory layer of GABAergic neurons surrounding the sensory relay hub that paces rhythmic spindle firing: the thalamic ______ nucleus (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["reticular"],
+          "explanation": "Paragraph B identifies this thin inhibitory shell of GABAergic cells as the thalamic reticular nucleus."
+        },
+        {
+          "number": 34,
+          "type": "FILL_BLANK",
+          "prompt": "Microscopic receiving structures on motor-cortex neurons flooded with timed calcium influxes during coupled slow-wave and spindle activity: ______ spines (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["dendritic"],
+          "explanation": "Paragraph C reports two-photon imaging showing concentrated calcium influxes delivered directly into active dendritic spines."
+        },
+        {
+          "number": 35,
+          "type": "FILL_BLANK",
+          "prompt": "GABA-A agonist drug used in healthy-adult experiments to elevate spindle density and strengthen overnight memory retention: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["zolpidem"],
+          "explanation": "Paragraph D names zolpidem as the GABA-A agonist that raised spindle density and enhanced overnight motor and verbal memory retention."
+        },
+        {
+          "number": 36,
+          "type": "FILL_BLANK",
+          "prompt": "Experimental confound in which quiet rest clears evening muscular and attentional weariness, mimicking sleep-driven motor gains: ______ release (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["fatigue"],
+          "explanation": "Paragraph E defines this methodological confound as fatigue release."
+        },
+        {
+          "number": 37,
+          "type": "MCQ",
+          "prompt": "How do sleep spindles simultaneously guard sleep continuity and reinforce newly learned motor circuits in Paragraph C?",
+          "options": [
+            "A. By converting ambient hallway sounds directly into hippocampal sharp-wave ripples",
+            "B. By blocking all calcium ions from entering cortical pyramidal neurons overnight",
+            "C. By accelerating slow cortical waves above 16 hertz whenever tactile stimuli occur",
+            "D. By throttling external sensory signals at the thalamus while coordinating timed synaptic calcium influxes"
+          ],
+          "accepted_answers": ["D", "D. By throttling external sensory signals at the thalamus while coordinating timed synaptic calcium influxes"],
+          "explanation": "Paragraph C outlines a dual mechanism: throttling external sensory relays to prevent micro-arousals while coupling with slow-wave up-states to deliver timed calcium influxes to dendritic spines."
+        },
+        {
+          "number": 38,
+          "type": "MCQ",
+          "prompt": "Why did cognitive neuroscientists introduce targeted memory reactivation experiments in Paragraph D?",
+          "options": [
+            "A. To determine whether sleep spindles actively drive motor consolidation rather than merely coinciding with healthy sleep",
+            "B. To compare whether rapid eye movement dreaming enhances musical memory faster than Stage 2 naps",
+            "C. To identify the loudest acoustic pulse a sleeping adult can tolerate without waking",
+            "D. To verify whether zolpidem works identically across both hemispheres during waking practice"
+          ],
+          "accepted_answers": ["A", "A. To determine whether sleep spindles actively drive motor consolidation rather than merely coinciding with healthy sleep"],
+          "explanation": "Paragraph D explains observational EEG could not prove causality, so scientists pioneered targeted memory reactivation to test whether spindles actively drive motor learning."
+        },
+        {
+          "number": 39,
+          "type": "MCQ",
+          "prompt": "What explanation does Paragraph E offer for why sedative sleep drugs often fail to boost morning coordination in older adults?",
+          "options": [
+            "A. Ageing permanently eliminates GABAergic cells inside the primary motor cortex",
+            "B. Pharmacologically triggered spindles can decouple from slow-wave up-states and disrupt synaptic homeostasis",
+            "C. Sedative hypnotics increase evening muscular fatigue during daytime finger-tapping benchmarks",
+            "D. Thickening prefrontal white-matter pathways blocks sedatives from altering spindle density"
+          ],
+          "accepted_answers": ["B", "B. Pharmacologically triggered spindles can decouple from slow-wave up-states and disrupt synaptic homeostasis"],
+          "explanation": "Paragraph E notes drug-induced spindles firing out of phase with underlying slow-wave up-states may perturb synaptic homeostasis rather than consolidating crisp motor traces."
+        },
+        {
+          "number": 40,
+          "type": "MCQ",
+          "prompt": "What key advantage do wearable closed-loop EEG headbands hold over systemic hypnotic medications in Paragraph F?",
+          "options": [
+            "A. They rebuild degenerated thalamic white-matter fibres after a single night of stimulation",
+            "B. They allow stroke survivors to regain hand dexterity without undertaking daytime physiotherapy",
+            "C. They deliver faint phase-locked acoustic pulses that trigger natural spindles at optimal cortical excitability windows",
+            "D. They continuously raise spindle amplitude across both waking rehearsal and nocturnal dreaming"
+          ],
+          "accepted_answers": ["C", "C. They deliver faint phase-locked acoustic pulses that trigger natural spindles at optimal cortical excitability windows"],
+          "explanation": "Paragraph F contrasts indiscriminate systemic drugs with wearable EEG headbands that detect slow-wave troughs in real time and emit faint phase-locked pink-noise pulses to evoke endogenous spindles in optimal windows."
+        }
+      ]
+    }
+  ]
+}

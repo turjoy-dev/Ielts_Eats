@@ -1,0 +1,654 @@
+{
+  "mock_number": 13,
+  "exam_standard": "2026 CD-IELTS",
+  "pool_type": "full_mock",
+  "difficulty_tier": "standard",
+  "slug": "academic-full-mock-13",
+  "title": "Reading Mock 13 — Venetian Glassmaking, Urban Heat Islands & Microfinance Evidence",
+  "exam_track": "Academic",
+  "duration_minutes": 60,
+  "passages_json": [
+    {
+      "id": "p1",
+      "title": "Passage 1: Murano Soda-Lime Cristallo Glassmaking in Renaissance Venice (Q1–13)",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "In November 1291, the Great Council of Venice enacted an extraordinary industrial decree ordering every glass furnace operating within the densely packed timber city to be dismantled and relocated across the lagoon to the island of Murano. Official preambles justified the expulsion on grounds of urban fire prevention, since molten glass workshops running day and night repeatedly ignited neighbouring wooden warehouses, ropewalks, and canalside dwellings. Yet economic historians note a second, equally calculated motive: concentrating the republic's glassmakers on a closely policed island allowed Venetian magistrates to safeguard proprietary batch recipes, monitor export shipments, and regulate quality through codified guild statutes known as mariegole. Over the ensuing three centuries, Murano evolved from a precautionary firebreak into Europe's pre-eminent luxury glassmaking enclave, supplying royal banquets, apothecaries, and cathedral treasuries from Lisbon to Constantinople."
+        },
+        {
+          "label": "B",
+          "text": "Venice's commercial ascendancy rested first on long-distance raw-material logistics rather than local geological luck. Across northern Europe, rural workshops produced forest glass—termed Waldglas—by fusing local quartz sand with potassium-rich beechwood ash, yielding sturdy vessels marred by murky olive-green tints caused by iron oxide impurities. Venetian furnaces took a radically different chemical route grounded in Levantine maritime trade networks. Instead of woodland potash, Murano masters imported alkaline soda ash, called allume catino, obtained by burning salt-tolerant coastal shrubs harvested along arid shores of Syria and Egypt and shipped westward in sealed bales as profitable ship ballast. As their silica source, glassmakers rejected iron-laden Adriatic beach sands in favour of pure white quartz pebbles—known as cogoli—gathered from northern Italian riverbeds such as the Ticino, then heated, quenched in cold water, and milled into fine crystalline flour."
+        },
+        {
+          "label": "C",
+          "text": "The decisive metallurgical breakthrough arrived around 1450 inside the Murano workshop of master craftsman Angelo Barovier, who perfected a revolutionary transparent glass christened cristallo for its uncanny resemblance to carved Alpine rock crystal. Rather than smelting raw Levantine ash directly, Barovier subjected allume catino to aqueous purification: dissolving the ash in boiling water, decanting insoluble calcareous and clay residues, and evaporating the clarified brine in copper pans to isolate refined sodium carbonate salts. Even with purified silica and soda, minute iron traces still cast a faint greenish veil across thick vessels. To counter this optical flaw, Murano batch-mixers added measured pinches of manganese dioxide—nicknamed glassmaker's soap—which oxidized green ferrous ions into paler ferric states while contributing a subtle complementary purple hue that rendered the finished pane virtually colourless to aristocratic patrons."
+        },
+        {
+          "label": "D",
+          "text": "Ironically, Barovier's relentless purification introduced an unexpected chemical vulnerability alongside unparalleled artistic freedom. Because boiling and filtering removed much of the calcium oxide that naturally stabilizes silicate networks against atmospheric humidity, early cristallo vessels proved susceptible to crizzling—a slow surface degradation producing spiderweb networks of microscopic fissures and cloudy weeping droplets in damp northern European palaces. Yet in the furnace itself, purified soda-lime melts offered a decisive physical advantage over potash glass: they remained ductile across a substantially broader working temperature interval before stiffening on the blowpipe. Exploiting this extended plastic window, Renaissance virtuosos free-blew goblets with walls thinner than eggshells, twisted opaque white canes into swirling filigrana lace patterns, and plunged hot parisons into cold water to create deliberately crackled ice glass called ghiaccio."
+        },
+        {
+          "label": "E",
+          "text": "Recognizing cristallo as a strategic pillar of maritime revenue, the Venetian state wrapped Murano artisans in a striking blend of draconian surveillance and aristocratic prestige. Decrees issued by the Council of Ten strictly barred master blowers from carrying their trade beyond the lagoon; defectors risked immediate asset confiscation, the detention of relatives left behind, and in notorious cases covert pursuit by state-commissioned assassins. Simultaneously, the Senate granted elite glassmasters civic honours withheld from ordinary craftsmen, including immunity from certain municipal taxes, permission to bear ceremonial swords, and the rare privilege of inscribing marriages between their daughters and Venetian patricians inside the republic's official register of nobility, the Libro d'Oro. Despite these coercive barriers, generous royal stipends from Antwerp, Innsbruck, and London steadily enticed ambitious masters abroad during the sixteenth century, seeding rival workshops working in the Venetian manner across northern Europe."
+        },
+        {
+          "label": "F",
+          "text": "Murano's unchallenged dominance eventually waned during the late seventeenth century as rival glassmaking traditions solved cristallo's structural fragility. Bohemian forest workshops developed a thicker, crystal-clear potash-chalk glass resilient enough for deep baroque wheel-engraving, while in 1676 the English merchant George Ravenscroft patented flint glass stabilized with lead oxide, achieving superior brilliance and optical dispersion without crizzling. Venetian workshops survived by pivoting toward ornate chandeliers, gilded mirrors, and coloured decorative trade beads rather than clear tableware. Today, non-destructive X-ray fluorescence spectroscopy conducted on Renaissance museum holdings has reshaped historians' appraisal of Murano artisans: far from relying on accidental trial and error, Barovier and his successors exercised disciplined, reproducible stoichiometry over trace oxides centuries before modern inorganic chemistry formally described amorphous silicate structures."
+        }
+      ],
+      "questions": [
+        {
+          "number": 1,
+          "type": "TFNG",
+          "prompt": "Protecting Venice's wooden architecture from accidental fires was the sole reason authorities shifted glass workshops onto Murano.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "FALSE"
+          ],
+          "explanation": "Paragraph A states that alongside urban fire prevention, Venetian magistrates had a second calculated motive: safeguarding proprietary batch recipes and regulating guild quality."
+        },
+        {
+          "number": 2,
+          "type": "TFNG",
+          "prompt": "Murano glassmakers deliberately avoided coastal sand from the Adriatic because its iron content compromised clarity.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "TRUE"
+          ],
+          "explanation": "Paragraph B explains that Murano masters rejected iron-laden Adriatic beach sands and used pure white quartz pebbles from northern Italian riverbeds instead."
+        },
+        {
+          "number": 3,
+          "type": "TFNG",
+          "prompt": "Purifying Levantine plant ash by boiling made early cristallo vessels permanently immune to damp-air surface cracking.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "FALSE"
+          ],
+          "explanation": "Paragraph D explains the opposite: boiling and filtering stripped away stabilizing calcium oxide, making early cristallo susceptible to moisture-induced crizzling."
+        },
+        {
+          "number": 4,
+          "type": "TFNG",
+          "prompt": "Venetian lawmakers combined harsh penalties against emigrating glassblowers with uncommon social distinctions for loyal masters.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "TRUE"
+          ],
+          "explanation": "Paragraph E details both severe punishments from the Council of Ten for defectors and rare Senate privileges such as tax immunities and patrician marriage registration."
+        },
+        {
+          "number": 5,
+          "type": "TFNG",
+          "prompt": "Angelo Barovier published a printed Venetian manual detailing exact weights of manganese oxide before his death.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "NOT GIVEN"
+          ],
+          "explanation": "Paragraph A through Paragraph F never state whether Angelo Barovier published a printed manual on manganese oxide weights."
+        },
+        {
+          "number": 6,
+          "type": "FILL_BLANK",
+          "prompt": "Venetian term for the codified guild statutes used to regulate Murano glassmaking standards: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "mariegole"
+          ],
+          "explanation": "Paragraph A identifies the codified guild statutes governing Murano glassmakers as mariegole."
+        },
+        {
+          "number": 7,
+          "type": "FILL_BLANK",
+          "prompt": "Italian word for the white riverbed quartz pebbles crushed to supply pure silica: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "cogoli"
+          ],
+          "explanation": "Paragraph B states that pure white quartz pebbles gathered from northern Italian riverbeds were known as cogoli."
+        },
+        {
+          "number": 8,
+          "type": "FILL_BLANK",
+          "prompt": "Chemical compound nicknamed glassmaker's soap that neutralized residual green iron tints: ______ (TWO WORDS ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "manganese dioxide"
+          ],
+          "explanation": "Paragraph C notes that batch-mixers added measured pinches of manganese dioxide, nicknamed glassmaker's soap, to neutralize greenish iron tints."
+        },
+        {
+          "number": 9,
+          "type": "FILL_BLANK",
+          "prompt": "Year in which George Ravenscroft received an English patent for lead-stabilized flint glass: ______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "1676"
+          ],
+          "explanation": "Paragraph F reports that the English merchant George Ravenscroft patented lead-oxide flint glass in 1676."
+        },
+        {
+          "number": 10,
+          "type": "MCQ",
+          "prompt": "Why did northern European Waldglas typically display a muddy olive-green colour?",
+          "options": [
+            "A. Furnaces north of the Alps lacked sufficient heat to melt river pebbles",
+            "B. Iron oxide impurities were present in local sand and woodland potash materials",
+            "C. Northern guilds intentionally dyed drinking vessels with copper salts",
+            "D. Coastal Levantine shrubs grew poorly in temperate forest soils"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Iron oxide impurities were present in local sand and woodland potash materials"
+          ],
+          "explanation": "Paragraph B attributes Waldglas's murky olive-green tints to iron oxide impurities in local quartz sand fused with beechwood ash."
+        },
+        {
+          "number": 11,
+          "type": "MCQ",
+          "prompt": "What physical property of molten cristallo allowed Murano artisans to create ultra-thin goblets and intricate lace patterns?",
+          "options": [
+            "A. It solidified almost instantly upon leaving the glory hole",
+            "B. It contained heavy lead additives that increased surface tension",
+            "C. It resisted thermal shock even when hammered cold on stone anvils",
+            "D. It stayed pliable across a wider working temperature range than potash melts"
+          ],
+          "accepted_answers": [
+            "D",
+            "D. It stayed pliable across a wider working temperature range than potash melts"
+          ],
+          "explanation": "Paragraph D explains that purified soda-lime melts remained ductile across a substantially broader working temperature interval, enabling eggshell-thin walls and filigrana."
+        },
+        {
+          "number": 12,
+          "type": "MCQ",
+          "prompt": "What did the Venetian Senate allow elite Murano glassmasters to record in the Libro d'Oro?",
+          "options": [
+            "A. Marriages linking their daughters with noble patrician families",
+            "B. Exclusive export tariffs levied on Syrian ash shipments",
+            "C. Secret chemical formulas for manganese decolorizing agents",
+            "D. Contracts permitting temporary apprenticeships in Antwerp workshops"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Marriages linking their daughters with noble patrician families"
+          ],
+          "explanation": "Paragraph E notes the rare privilege of inscribing marriages between glassmasters' daughters and Venetian patricians inside the Libro d'Oro."
+        },
+        {
+          "number": 13,
+          "type": "MCQ",
+          "prompt": "According to Paragraph F, what has modern X-ray fluorescence analysis of surviving Renaissance goblets demonstrated?",
+          "options": [
+            "A. Venetian masters secretly imported Bohemian potash-chalk cullet",
+            "B. Most museum pieces attributed to Murano were nineteenth-century replicas",
+            "C. Renaissance craftsmen achieved systematic control over batch chemistry before formal theory existed",
+            "D. Crizzling occurred primarily because workshops used unwashed manganese ore"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Renaissance craftsmen achieved systematic control over batch chemistry before formal theory existed"
+          ],
+          "explanation": "Paragraph F states that non-destructive X-ray fluorescence spectroscopy shows Barovier and his successors exercised disciplined, reproducible stoichiometry centuries before modern inorganic chemistry."
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "title": "Passage 2: Reflective Cool Roofs and Urban Canopy Mitigation Physics (Q14–26)",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "As metropolitan populations swell and severe heatwaves intensify under global climate change, urban climatologists have focused growing attention on the thermal behaviour of building roofs. Conventional dark bituminous membranes and charcoal asphalt shingles typically exhibit a solar reflectance—or albedo—between 0.05 and 0.15, meaning they absorb eighty-five to ninety-five percent of incoming solar radiation. On cloudless summer afternoons, dark roof surfaces routinely climb above seventy degrees Celsius, radiating intense sensible heat into the overlying urban boundary layer while conducting thermal loads downward into poorly insulated top storeys. Because rooftops constitute roughly twenty to twenty-five percent of total horizontal plan area in dense cities, darkening urban skylines acts as a major physical driver of the Urban Heat Island effect, amplifying night-time heat stress, accelerating roofing membrane decay, and straining regional electricity grids during peak air-conditioning hours."
+        },
+        {
+          "label": "B",
+          "text": "Reflective cool roofs counter this radiative imbalance by pairing high solar reflectance with strong thermal emittance. Bright white elastomeric coatings, thermoplastic polyolefin membranes, and titanium-dioxide-rich paints reflect sixty-five to eighty-five percent of incident sunlight while efficiently shedding absorbed heat as longwave infrared radiation—typically maintaining thermal emittance above 0.85 within the atmospheric transparency window between eight and thirteen micrometres. Yet homeowners, commercial developers, and heritage preservation boards frequently resist stark white rooftops on pitched residences. Materials engineers have therefore formulated spectrally selective cool-coloured pigments that appear terracotta, slate, or forest green to the human eye while aggressively reflecting near-infrared wavelengths. Because near-infrared light accounts for nearly half of total solar energy, these engineered ceramic granules and tiles slash roof temperatures markedly without imposing uniform white aesthetics across historic neighbourhoods."
+        },
+        {
+          "label": "C",
+          "text": "At the individual building scale, monitored retrofits across warm subtropical cities consistently trim peak summer cooling electricity demand by fifteen to thirty percent while extending mechanical chiller lifespans. Assessing annual energy performance, however, requires accounting for an asymmetric seasonal trade-off known as the winter heating penalty. By reflecting scarce solar warmth during cold months, high-albedo roofs can slightly increase natural-gas or electric heating consumption in high-latitude continental cities. Even so, building-physics simulations reveal that this winter penalty is far smaller than intuitive estimates suggest: low winter sun angles, shortened daylight hours, persistent cloud cover, and insulating blankets of seasonal snow naturally minimize rooftop solar gains regardless of membrane colour. Consequently, net annual energy expenditures and carbon balances remain firmly favourable across most cooling-influenced temperate regions situated below roughly forty degrees latitude."
+        },
+        {
+          "label": "D",
+          "text": "Scaling from single buildings to entire metropolitan airsheds introduces complex mesoscale atmospheric dynamics that temper simplistic claims about universal street-level relief. Coupled Weather Research and Forecasting simulations with Urban Canopy Models demonstrate that widespread roof brightening sharply lowers upward sensible heat flux from roof planes, cooling rooftop air by up to two degrees Celsius during peak afternoon insolation. Yet reduced thermal buoyancy simultaneously compresses the daytime vertical depth of the planetary boundary layer. In sprawling low-rise industrial districts, cooled rooftop air mixes readily downward toward pavements; inside deep high-rise office canyons, by contrast, pedestrian-level air temperatures fall far more modestly. Worse still, shallower daytime mixing depths during stagnant high-pressure weather episodes can temporarily concentrate ground-level tailpipe pollutants, such as nitrogen oxides, closer to crowded street sidewalks."
+        },
+        {
+          "label": "E",
+          "text": "Real-world engineering durability further complicates optimistic laboratory specifications published by coating manufacturers. Standard cool-roof rating certificates measure freshly manufactured membranes under clean indoor conditions, yet urban roofs face continuous assault from diesel soot, airborne mineral dust, industrial particulates, and dark fungal biofilms. Field exposure racks across North American and Asian cities show that unwashed white membranes can lose 0.15 to 0.25 points of solar reflectance within three to five years, substantially eroding projected cooling savings unless building managers budget for periodic pressure washing or self-cleaning photocatalytic topcoats. Additionally, urban microclimate planners must guard against radiative spillover: installing highly reflective roofs on low podium buildings directly beside taller glass-curtain towers can bounce intense shortwave glare onto neighbouring windows, elevating indoor cooling loads on adjacent facades unless designers verify sun-path geometry with ray-tracing models."
+        },
+        {
+          "label": "F",
+          "text": "Rather than treating albedo modification as a standalone climate panacea, contemporary urban-physics frameworks position cool roofs within an integrated portfolio of heat-mitigation infrastructure. Emerging daytime passive radiative cooling metamaterials—engineered photonic films and porous polymer coatings that bounce virtually all sunlight while beaming mid-infrared heat directly through the atmosphere into outer space—can even sustain roof temperatures several degrees below ambient air under direct noon sun. Still, rooftops alone cannot shade sunlit sidewalks or replace evaporative cooling from mature street-tree canopies and permeable green corridors. Because reflective coatings require minimal structural reinforcement and can be applied swiftly during routine roof maintenance cycles, planners increasingly deploy them as an immediate, low-capital thermal shield protecting lower-income unairconditioned flats while slower-growing urban forests take decades to mature."
+        }
+      ],
+      "questions": [
+        {
+          "number": 14,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the correct heading for Paragraph B:",
+          "options": [
+            "i. Why municipal building codes are replacing urban street trees with reflective membranes",
+            "ii. Seasonal energy trade-offs between summer cooling gains and winter heating demands",
+            "iii. Field reflectance losses from urban soiling and reflected glare onto adjacent towers",
+            "iv. Optical properties enabling high solar reflection across visible and near-infrared spectra",
+            "v. How snow accumulation damages elastomeric coatings in subarctic regions",
+            "vi. Boundary-layer atmospheric circulation limits and unintended street-level air-quality effects"
+          ],
+          "accepted_answers": [
+            "iv",
+            "iv. Optical properties enabling high solar reflection across visible and near-infrared spectra"
+          ],
+          "explanation": "Paragraph B explains how cool roofs combine solar reflectance with thermal emittance and use spectrally selective pigments to reflect near-infrared light."
+        },
+        {
+          "number": 15,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the correct heading for Paragraph C:",
+          "options": [
+            "i. Why municipal building codes are replacing urban street trees with reflective membranes",
+            "ii. Seasonal energy trade-offs between summer cooling gains and winter heating demands",
+            "iii. Field reflectance losses from urban soiling and reflected glare onto adjacent towers",
+            "iv. Optical properties enabling high solar reflection across visible and near-infrared spectra",
+            "v. How snow accumulation damages elastomeric coatings in subarctic regions",
+            "vi. Boundary-layer atmospheric circulation limits and unintended street-level air-quality effects"
+          ],
+          "accepted_answers": [
+            "ii",
+            "ii. Seasonal energy trade-offs between summer cooling gains and winter heating demands"
+          ],
+          "explanation": "Paragraph C weighs summer air-conditioning electricity reductions against the smaller winter heating penalty across different latitudes."
+        },
+        {
+          "number": 16,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the correct heading for Paragraph D:",
+          "options": [
+            "i. Why municipal building codes are replacing urban street trees with reflective membranes",
+            "ii. Seasonal energy trade-offs between summer cooling gains and winter heating demands",
+            "iii. Field reflectance losses from urban soiling and reflected glare onto adjacent towers",
+            "iv. Optical properties enabling high solar reflection across visible and near-infrared spectra",
+            "v. How snow accumulation damages elastomeric coatings in subarctic regions",
+            "vi. Boundary-layer atmospheric circulation limits and unintended street-level air-quality effects"
+          ],
+          "accepted_answers": [
+            "vi",
+            "vi. Boundary-layer atmospheric circulation limits and unintended street-level air-quality effects"
+          ],
+          "explanation": "Paragraph D examines how roof brightening compresses the daytime planetary boundary layer, limiting high-rise street cooling and occasionally concentrating traffic pollutants."
+        },
+        {
+          "number": 17,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the correct heading for Paragraph E:",
+          "options": [
+            "i. Why municipal building codes are replacing urban street trees with reflective membranes",
+            "ii. Seasonal energy trade-offs between summer cooling gains and winter heating demands",
+            "iii. Field reflectance losses from urban soiling and reflected glare onto adjacent towers",
+            "iv. Optical properties enabling high solar reflection across visible and near-infrared spectra",
+            "v. How snow accumulation damages elastomeric coatings in subarctic regions",
+            "vi. Boundary-layer atmospheric circulation limits and unintended street-level air-quality effects"
+          ],
+          "accepted_answers": [
+            "iii",
+            "iii. Field reflectance losses from urban soiling and reflected glare onto adjacent towers"
+          ],
+          "explanation": "Paragraph E discusses reflectance degradation from soot, dust, and biofilms as well as radiative glare onto neighbouring glazed towers."
+        },
+        {
+          "number": 18,
+          "type": "TFNG",
+          "prompt": "Near-infrared wavelengths carry roughly fifty percent of incoming solar radiant energy.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "TRUE"
+          ],
+          "explanation": "Paragraph B states that near-infrared light accounts for nearly half of total solar energy."
+        },
+        {
+          "number": 19,
+          "type": "TFNG",
+          "prompt": "Cool roofs deliver identical sidewalk temperature drops in tall downtown office corridors and low-rise industrial zones.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "FALSE"
+          ],
+          "explanation": "Paragraph D contrasts sprawling low-rise industrial districts, where cooled air mixes readily downward, with deep high-rise office canyons where pedestrian-level cooling is far more modest."
+        },
+        {
+          "number": 20,
+          "type": "TFNG",
+          "prompt": "Most European capital cities now mandate passive photonic metamaterial films on newly constructed public hospitals.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "NOT GIVEN"
+          ],
+          "explanation": "Paragraph A through Paragraph F never mention European capital mandates for photonic metamaterial films on public hospitals."
+        },
+        {
+          "number": 21,
+          "type": "FILL_BLANK",
+          "prompt": "Upper surface temperature often exceeded by dark roofs during cloudless summer afternoons: ______ degrees Celsius (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "70",
+            "seventy"
+          ],
+          "explanation": "Paragraph A states that dark roof surfaces routinely climb above seventy degrees Celsius on cloudless summer afternoons."
+        },
+        {
+          "number": 22,
+          "type": "FILL_BLANK",
+          "prompt": "Atmospheric transparency wavelength band in which cool roofs shed longwave heat: between eight and ______ micrometres (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "13",
+            "thirteen"
+          ],
+          "explanation": "Paragraph B specifies the atmospheric transparency window between eight and thirteen micrometres."
+        },
+        {
+          "number": 23,
+          "type": "FILL_BLANK",
+          "prompt": "Ground-level traffic pollutants that shallower boundary layers can concentrate near sidewalks during stagnant weather: ______ (TWO WORDS ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "nitrogen oxides"
+          ],
+          "explanation": "Paragraph D notes that shallower daytime mixing depths can concentrate ground-level tailpipe pollutants such as nitrogen oxides closer to sidewalks."
+        },
+        {
+          "number": 24,
+          "type": "FILL_BLANK",
+          "prompt": "Microbial growths that accumulate alongside diesel soot and dust to darken unwashed white roofs: fungal ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "biofilms"
+          ],
+          "explanation": "Paragraph E lists diesel soot, airborne mineral dust, and dark fungal biofilms as causes of rooftop darkening."
+        },
+        {
+          "number": 25,
+          "type": "MCQ",
+          "prompt": "Why is the winter heating penalty of reflective roofs usually smaller than casual observers expect?",
+          "options": [
+            "A. Elastomeric membranes automatically turn dark grey below freezing temperatures",
+            "B. Building heating ducts recapture all shortwave sunlight bounced off snow",
+            "C. High-latitude buildings operate air conditioners throughout winter months",
+            "D. Low solar angles, brief daylight, cloudiness, and snow cover already limit winter roof heat gain"
+          ],
+          "accepted_answers": [
+            "D",
+            "D. Low solar angles, brief daylight, cloudiness, and snow cover already limit winter roof heat gain"
+          ],
+          "explanation": "Paragraph C explains that low winter sun angles, shortened daylight hours, persistent cloud cover, and snow naturally minimize rooftop solar gains."
+        },
+        {
+          "number": 26,
+          "type": "MCQ",
+          "prompt": "How do urban planners in Paragraph F view cool roofs relative to urban tree planting?",
+          "options": [
+            "A. As a permanent substitute that removes any need for green corridors",
+            "B. As a fast, affordable protective measure that complements slower-maturing tree canopies",
+            "C. As an experimental technology too heavy for older low-income apartment buildings",
+            "D. As an ineffective strategy unless every rooftop is covered with photonic films"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. As a fast, affordable protective measure that complements slower-maturing tree canopies"
+          ],
+          "explanation": "Paragraph F describes reflective coatings as an immediate, low-capital shield protecting unairconditioned flats while slower-growing urban forests take decades to mature."
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "title": "Passage 3: Randomized Field Evaluations of Microcredit in Rural Economies (Q27–40)",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Few anti-poverty interventions of the past half-century have inspired greater optimism—or sharper empirical re-evaluation—than microcredit. Pioneered in rural Bangladesh during the late 1970s through joint-liability solidarity groups that replaced conventional land collateral with peer monitoring, small uncollateralized loans expanded into a multibillion-dollar global industry championed by multilateral lenders, commercial investors, and philanthropic foundations alike. For nearly three decades, glowing advocacy reports celebrated microcredit as a self-sustaining engine capable of lifting entire villages out of destitution through grassroots female entrepreneurship. Yet development economists increasingly questioned the evidentiary base behind these claims. Early programme assessments relied overwhelmingly on non-experimental comparisons between borrowers and non-borrowers, introducing acute selection bias because households that voluntarily seek credit typically possess higher baseline ambition, stronger commercial networks, or superior tolerance for financial risk than non-borrowing neighbours."
+        },
+        {
+          "label": "B",
+          "text": "To separate genuine causal impacts from pre-existing borrower traits, independent research teams mounted a landmark wave of randomized controlled trials across six diverse countries: Bosnia and Herzegovina, Ethiopia, India, Mexico, Mongolia, and Morocco. Rather than comparing self-selected clients with outsiders, evaluators randomly assigned entire rural villages or urban branch catchment zones to receive accelerated microcredit entry while maintaining statistically identical control areas for baseline and follow-up surveys. Synthesized in a seminal 2015 issue of the American Economic Journal: Applied Economics, all six evaluations converged on a sobering empirical verdict. Although expanded credit availability increased business creation, inventory investment, and asset purchases modestly, none of the six trials documented transformative gains in average household income, aggregate per-capita consumption, child schooling, or women's intra-household bargaining power over one- to three-year evaluation horizons."
+        },
+        {
+          "label": "C",
+          "text": "Dismissing microcredit as wholly inert, however, overlooks critical distributional heterogeneity masked by population averages. Re-examining the six datasets through quantile regressions, econometricians discovered starkly divergent trajectories between two distinct borrower profiles across contrasting local markets. Households lacking any prior commercial enterprise who entered microcredit largely used funds to smooth irregular agricultural cash flows, cover unexpected medical bills, or acquire durable household appliances—generating valuable day-to-day stability yet negligible long-term profit expansion. Conversely, a smaller upper decile of seasoned micro-entrepreneurs who already operated viable workshops, market stalls, or dairy herds leveraged new loans to expand inventory and productive equipment, achieving substantial gains in business revenue and net worth. Intriguingly, across several sites, borrowers financed part of this productive capital accumulation not from higher wages, but by curtailing discretionary temptation goods such as tobacco, festival outlays, and restaurant tea."
+        },
+        {
+          "label": "D",
+          "text": "Why did standard microcredit produce such muted mean returns despite well-documented capital scarcity and steep informal moneylender rates in low-income rural markets? Mounting behavioural and institutional evidence points toward rigid contract architecture rather than borrower incapacity. Traditional microfinance institutions—anxious to preserve repayment rates exceeding ninety-five percent and satisfy external donors—enforce standardized loan schedules requiring frequent weekly or biweekly instalments starting almost immediately after disbursement, with no grace period whatsoever. While tight repayment discipline curbs default risk, it structurally penalizes lumpy, higher-yielding investments whose cash returns materialize only after seasonal harvests, livestock maturation, or multi-month artisanal production. Forced to generate immediate cash liquidity within days of receiving funds, cautious rural borrowers steer loans toward low-margin, fast-turnover petty vending rather than higher-return productive transformations."
+        },
+        {
+          "label": "E",
+          "text": "Subsequent field experiments testing flexible contract innovations have powerfully corroborated this structural diagnosis across diverse agrarian settings. In a randomized study in Kolkata, offering micro-entrepreneurs a two-month grace period before initial instalments raised long-run business profits by more than forty percent three years later—even though default rates rose modestly alongside greater entrepreneurial risk-taking and inventory specialization. Similarly, in rural Zambia, timing small agricultural credit repayments to coincide with post-harvest crop sales significantly boosted farm output, improved local labour allocation, and reduced hunger during the pre-harvest lean season. Meanwhile, for ultra-poor rural families lacking basic skills or reliable safety nets, multi-faceted graduation programmes—combining direct productive asset transfers such as goats, weekly livelihood coaching, savings accounts, and temporary food stipends—consistently produced durable earnings gains where standalone commercial microcredit had repeatedly stalled."
+        },
+        {
+          "label": "F",
+          "text": "Taken together, two decades of rigorous field trials have matured development economics beyond both evangelical enthusiasm and cynical dismissal. Microcredit is neither a universal cure for structural rural poverty nor a pointless illusion; rather, it functions much like consumer and small-business credit in wealthier economies—a practical liquidity instrument expanding household autonomy in managing risk and seizing localized commercial opportunities. Unlocking higher productivity requires redesigning repayment schedules, digital disbursement tools, and crop-linked insurance to match biological and seasonal rural income rhythms rather than enforcing one-size-fits-all urban templates. Ultimately, however, credit markets cannot substitute for foundational public investments: durable rural prosperity still rests on all-weather feeder roads, reliable agricultural extension services, digital payment infrastructure, and broad-based formal job creation that small loans alone can never conjure."
+        }
+      ],
+      "questions": [
+        {
+          "number": 27,
+          "type": "YNNG",
+          "prompt": "Early favourable evaluations of microcredit were methodologically weakened because borrowers differed systematically from non-borrowers before taking loans.",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "YES"
+          ],
+          "explanation": "Paragraph A states that early non-experimental comparisons suffered from acute selection bias because credit seekers differed in baseline ambition, networks, and risk tolerance."
+        },
+        {
+          "number": 28,
+          "type": "YNNG",
+          "prompt": "The six-country randomized studies confirmed that expanding conventional microcredit sharply raised average household consumption within three years.",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "NO"
+          ],
+          "explanation": "Paragraph B explicitly reports that none of the six trials documented transformative gains in aggregate per-capita consumption or average household income over one- to three-year horizons."
+        },
+        {
+          "number": 29,
+          "type": "YNNG",
+          "prompt": "Immediate repayment rules discourage rural clients from funding slow-maturing agricultural or craft investments.",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "YES"
+          ],
+          "explanation": "Paragraph D argues that immediate weekly or biweekly instalments with zero grace period structurally penalize lumpy, higher-yielding investments whose returns arrive after harvests or multi-month production."
+        },
+        {
+          "number": 30,
+          "type": "YNNG",
+          "prompt": "Microfinance banks in Morocco charge significantly lower annual interest rates than commercial lenders in Mexico.",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "NOT GIVEN"
+          ],
+          "explanation": "Paragraph A through Paragraph F mention Morocco and Mexico among the six trial sites but never compare their annual interest rates."
+        },
+        {
+          "number": 31,
+          "type": "YNNG",
+          "prompt": "The author believes flexible microcredit contracts alone can eliminate the need for public rural roads and formal employment policies.",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "NO"
+          ],
+          "explanation": "Paragraph F concludes that credit markets cannot substitute for foundational public investments such as all-weather feeder roads, agricultural extension, and formal job creation."
+        },
+        {
+          "number": 32,
+          "type": "FILL_BLANK",
+          "prompt": "Mechanism used by 1970s Bangladeshi solidarity groups in place of physical land collateral: ______ (TWO WORDS ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "peer monitoring"
+          ],
+          "explanation": "Paragraph A notes that joint-liability solidarity groups replaced conventional land collateral with peer monitoring."
+        },
+        {
+          "number": 33,
+          "type": "FILL_BLANK",
+          "prompt": "Statistical technique used by econometricians to uncover contrasting impacts across different borrower tiers: ______ regressions (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "quantile"
+          ],
+          "explanation": "Paragraph C reports that econometricians re-examined the six datasets through quantile regressions."
+        },
+        {
+          "number": 34,
+          "type": "FILL_BLANK",
+          "prompt": "Category of discretionary household outlays—such as tobacco and festival spending—cut back to help fund business investments: ______ goods (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "temptation"
+          ],
+          "explanation": "Paragraph C explains that borrowers curtailed discretionary temptation goods such as tobacco, festival outlays, and restaurant tea."
+        },
+        {
+          "number": 35,
+          "type": "FILL_BLANK",
+          "prompt": "Indian city where introducing a two-month repayment grace period raised long-term business profits by over forty percent: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "Kolkata"
+          ],
+          "explanation": "Paragraph E cites a randomized study in Kolkata where a two-month grace period raised long-run business profits by more than forty percent."
+        },
+        {
+          "number": 36,
+          "type": "FILL_BLANK",
+          "prompt": "Name for multi-faceted anti-poverty initiatives pairing asset transfers, coaching, savings, and stipends for ultra-poor households: ______ programmes (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "graduation"
+          ],
+          "explanation": "Paragraph E describes multi-faceted graduation programmes that consistently produced durable earnings gains among ultra-poor families."
+        },
+        {
+          "number": 37,
+          "type": "MCQ",
+          "prompt": "According to Paragraph C, which borrowers achieved the strongest revenue expansion from standard microcredit?",
+          "options": [
+            "A. Newly married households borrowing for the first time without prior commercial activity",
+            "B. Salaried urban civil servants shifting savings into rural livestock",
+            "C. Experienced micro-entrepreneurs who already ran established enterprises",
+            "D. Subsistence farmers borrowing exclusively to finance festival celebrations"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Experienced micro-entrepreneurs who already ran established enterprises"
+          ],
+          "explanation": "Paragraph C identifies a smaller upper decile of seasoned micro-entrepreneurs with existing workshops, stalls, or herds as achieving substantial revenue gains."
+        },
+        {
+          "number": 38,
+          "type": "MCQ",
+          "prompt": "What secondary consequence accompanied the two-month repayment grace period tested in Kolkata?",
+          "options": [
+            "A. A moderate increase in loan defaults alongside greater business risk-taking",
+            "B. A sharp collapse in women's participation in solidarity borrowing groups",
+            "C. Complete elimination of pre-harvest food shortages across rural Bengal",
+            "D. Mandatory replacement of cash loans with direct livestock transfers"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. A moderate increase in loan defaults alongside greater business risk-taking"
+          ],
+          "explanation": "Paragraph E notes that although long-run business profits rose by over forty percent, default rates rose modestly alongside greater entrepreneurial risk-taking."
+        },
+        {
+          "number": 39,
+          "type": "MCQ",
+          "prompt": "How did the Zambian agricultural credit trial differ from traditional microfinance lending?",
+          "options": [
+            "A. It prohibited borrowers from selling crops outside state grain boards",
+            "B. It aligned repayment dates with post-harvest revenue cycles",
+            "C. It required weekly cash instalments starting seven days after disbursement",
+            "D. It restricted loan eligibility strictly to urban retail traders"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. It aligned repayment dates with post-harvest revenue cycles"
+          ],
+          "explanation": "Paragraph E states that in rural Zambia, timing small agricultural credit repayments to coincide with post-harvest crop sales boosted farm output and reduced lean-season hunger."
+        },
+        {
+          "number": 40,
+          "type": "MCQ",
+          "prompt": "Which statement best captures the author's overall conclusion in Paragraph F?",
+          "options": [
+            "A. Microcredit should be discontinued because randomized trials proved it harms rural borrowers",
+            "B. Observational surveys provide more trustworthy evidence than randomized field experiments",
+            "C. Uniform weekly repayment contracts remain the optimal template for agricultural economies",
+            "D. Microcredit is a useful liquidity tool whose impact improves with flexible design and public infrastructure"
+          ],
+          "accepted_answers": [
+            "D",
+            "D. Microcredit is a useful liquidity tool whose impact improves with flexible design and public infrastructure"
+          ],
+          "explanation": "Paragraph F reframes microcredit as a practical liquidity instrument that works better with flexible repayment schedules and must be complemented by foundational public investments."
+        }
+      ]
+    }
+  ]
+}

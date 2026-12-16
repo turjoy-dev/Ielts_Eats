@@ -1,0 +1,38 @@
+{
+  "mock_number": 20,
+  "slug": "speaking-hard-practice-20-forensic-evidence-eyewitness",
+  "title": "Forensic Evidence & Eyewitness Fallibility",
+  "category": "Law & Psychology",
+  "difficulty": "Band 8.5-9.0",
+  "pool_type": "practice_bank",
+  "difficulty_tier": "hard_band9",
+  "part1_questions_json": [
+    "Would you say you have a reliable memory for faces, exact dates, and small background details after a busy event?",
+    "Do you enjoy detective fiction, courtroom dramas, or documentaries that unpack real-life investigative mysteries?",
+    "Have you ever been completely certain about how an incident happened, only to discover a photograph proved you wrong?",
+    "When friends argue over who said what years ago, do you tend to trust your own recollection or keep an open mind?",
+    "Why do you think dramatic details stick in memory so vividly while ordinary sequence of events blurs together?"
+  ],
+  "part2_cue_card_json": {
+    "prompt": "Describe a time when you and someone else remembered the exact same shared event in strikingly different ways.",
+    "bullets": [
+      "what the shared event was and how long afterward you compared memories",
+      "which specific details or interpretations clashed between your two accounts",
+      "how you discovered—or failed to resolve—what had actually taken place",
+      "and explain what that discrepancy revealed to you about how human memory reconstructs the past"
+    ],
+    "prep_seconds": 60,
+    "speak_seconds": 120,
+    "rounding_off_questions": [
+      "Did that disagreement make you more cautious about speaking with absolute certainty about past events?",
+      "Do you think written journals or photos help preserve truth, or can they also distort what we remember?"
+    ]
+  },
+  "part3_questions_json": [
+    "Why do juries and ordinary observers consistently equate a witness's emotional confidence with factual accuracy, even when psychological research shows the two correlate poorly?",
+    "How have retrospective DNA exonerations forced criminal justice systems to re-evaluate traditional forensic disciplines such as bite-mark or hair-comparison analysis?",
+    "In what ways can suggestive police interviewing techniques or sensationalized pre-trial media coverage inadvertently contaminate a witness's genuine memory?",
+    "Should criminal courts rely more heavily on probabilistic statistical evidence and expert panels rather than lay juries when complex forensic science is contested?",
+    "As synthetic audio and deepfake video become harder to detect, how might legal standards of proof need to evolve to preserve public faith in courtroom evidence?"
+  ]
+}

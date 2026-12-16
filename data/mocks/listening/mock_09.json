@@ -1,0 +1,806 @@
+{
+  "mock_number": 9,
+  "exam_standard": "2026 CD-IELTS",
+  "pool_type": "full_mock",
+  "difficulty_tier": "standard",
+  "slug": "listening-full-mock-09",
+  "title": "Listening Mock 09 — Music Studio Hire, Alpine Ski Resort & Circadian Lighting",
+  "duration_minutes": 30,
+  "sections_json": [
+    {
+      "part": 1,
+      "title": "Part 1: Booking a Rehearsal Room at a Community Music Studio (Q1–10)",
+      "context": "You will hear a telephone conversation between a community music studio receptionist and a local musician enquiring about hiring a rehearsal room.",
+      "script_turns": [
+        {
+          "speaker": "Receptionist",
+          "text": "Good afternoon, Millrace Community Music Studios, Hannah speaking. How can I help you today?"
+        },
+        {
+          "speaker": "Caller",
+          "text": "Hi Hannah, I'm calling to enquire about booking a rehearsal room for my band next weekend. We've never used your studios before, so I hope it's alright to set up an account over the phone."
+        },
+        {
+          "speaker": "Receptionist",
+          "text": "Of course, that's no problem at all — we love welcoming new local groups. Let's get a few details down first. Could I take your full name, please?"
+        },
+        {
+          "speaker": "Caller",
+          "text": "Sure, it's Toby Aldridge — that's spelled A-L-D-R-I-D-G-E."
+        },
+        {
+          "speaker": "Receptionist",
+          "text": "Lovely, Toby Aldridge. And what's the name of your band for our booking board?"
+        },
+        {
+          "speaker": "Caller",
+          "text": "Well, we used to perform under the name Harbourline, actually we changed it last month because another outfit in Bristol already had that title. We're now called Kestrel — K-E-S-T-R-E-L."
+        },
+        {
+          "speaker": "Receptionist",
+          "text": "Kestrel — great name. Now, how many musicians are in the line-up, and what sort of instruments are you bringing? I want to make sure we put you in the right space."
+        },
+        {
+          "speaker": "Caller",
+          "text": "There are five of us: lead vocals, acoustic guitar, electric bass, keyboard, and a full acoustic drum kit. I looked at your website earlier and originally thought about booking Studio 2 since it looked reasonably priced."
+        },
+        {
+          "speaker": "Receptionist",
+          "text": "Ah, I'd steer clear of Studio 2 for a five-piece with drums, honestly. It's only eighteen square metres, so once you set up a drum riser and a keyboard stand there's barely room to stand, let alone adjust your monitors. Instead, I'd strongly recommend Studio 4 — it's thirty-four square metres with floating acoustic floors and full drum baffling."
+        },
+        {
+          "speaker": "Caller",
+          "text": "That sounds much more sensible. What's the hourly hire rate for Studio 4? I saw £32 an hour listed on the website."
+        },
+        {
+          "speaker": "Receptionist",
+          "text": "Yes, £32 an hour is our peak rate for weekday evenings and Saturdays. However, weekday mornings drop to £19, and we run a special subsidised community rate of £26 per hour on Sunday afternoons."
+        },
+        {
+          "speaker": "Caller",
+          "text": "Oh, £26 is brilliant! We'd originally planned to rehearse on Saturday 18 October at 2:00 p.m., sorry, wait — I just remembered our drummer doesn't finish his hospital shift until 3:00 on Sunday, not Saturday, and he's completely tied up on Saturday anyway. So Sunday 19 October would actually suit us far better. Could we take a three-hour slot starting at 4:30 p.m.?"
+        },
+        {
+          "speaker": "Receptionist",
+          "text": "Let me check the diary for Sunday 19 October. Studio 4 is completely clear from 4:30 until 7:30 p.m., so I'll pencil that straight in for you. Now, do you need to hire any extra backline gear? Every room includes our PA desk, three vocal microphones, and basic drum shells at no extra cost."
+        },
+        {
+          "speaker": "Caller",
+          "text": "I'd originally thought we'd need to rent your stage keyboard, no, wait — our keyboardist confirmed she's bringing her own Nord. Our bass player has his own combo too. What we do need, though, is a decent set of cymbals because ours are packed away in storage — I think you hire those out for £6 a session?"
+        },
+        {
+          "speaker": "Receptionist",
+          "text": "Spot on, £6 for the full cymbal pack, added to your invoice. Next, just a quick word about parking and unloading, because our courtyard behind the old textile mill gets tricky. Vehicles aren't allowed to stay parked in the courtyard during rehearsals, so you're welcome to pull into the marked loading bay for ten minutes to wheel your amplifiers straight into the goods lift, and then move your cars round to the free riverside car park two minutes away."
+        },
+        {
+          "speaker": "Caller",
+          "text": "Good to know — we'll warn everyone beforehand. Do we need to pay a deposit on arrival?"
+        },
+        {
+          "speaker": "Receptionist",
+          "text": "There's a refundable £15 deposit for the electronic room key fob — not £25, which only applies to our overnight recording suite — and we return that in cash or straight to your card once you hand the fob back. Oh, and please remind the band that sealed water bottles are absolutely fine inside the rehearsal rooms, but mugs of tea, coffee, or snacks must stay out in the reception lounge so nothing gets spilled over the mixing desk."
+        },
+        {
+          "speaker": "Caller",
+          "text": "Fair enough, we'll stick to bottled water inside. Do I need a booking reference when we check in?"
+        },
+        {
+          "speaker": "Receptionist",
+          "text": "Yes, your reference code is MS-482. Just quote MS-482 at the front desk ten minutes before 4:30 and we'll get you loaded straight in."
+        }
+      ],
+      "questions": [
+        {
+          "number": 1,
+          "type": "FILL_BLANK",
+          "prompt": "Caller's surname for the new studio account: Toby ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "Aldridge"
+          ],
+          "explanation": "Toby spells his surname A-L-D-R-I-D-G-E."
+        },
+        {
+          "number": 2,
+          "type": "FILL_BLANK",
+          "prompt": "Band's current name for the rehearsal booking board: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "Kestrel"
+          ],
+          "explanation": "The band used to be called Harbourline, but changed their name last month to Kestrel."
+        },
+        {
+          "number": 3,
+          "type": "MCQ",
+          "prompt": "Why does Hannah advise Toby against booking Studio 2?",
+          "options": [
+            "A. It lacks sufficient floor space for a five-piece band with a full drum kit",
+            "B. Its PA mixing desk is currently awaiting technical repair",
+            "C. It is reserved exclusively for solo acoustic guitar tuition on weekends"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. It lacks sufficient floor space for a five-piece band with a full drum kit"
+          ],
+          "explanation": "Hannah explains Studio 2 is only 18 square metres, leaving barely any space once a drum riser and keyboard stand are set up."
+        },
+        {
+          "number": 4,
+          "type": "FILL_BLANK",
+          "prompt": "Hourly community rate for hiring Studio 4 on Sunday afternoons: £______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "26"
+          ],
+          "explanation": "Peak evenings/Saturdays are £32 and weekday mornings are £19, while Sunday afternoons have a subsidised community rate of £26."
+        },
+        {
+          "number": 5,
+          "type": "FILL_BLANK",
+          "prompt": "Confirmed start time for the three-hour rehearsal on Sunday 19 October: ______ p.m. (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "4:30"
+          ],
+          "explanation": "After ruling out Saturday at 2:00 p.m. and noting the drummer finishes at 3:00 on Sunday, Toby books 4:30 p.m. to 7:30 p.m."
+        },
+        {
+          "number": 6,
+          "type": "FILL_BLANK",
+          "prompt": "Extra backline item Toby adds to the booking for £6 per session: a set of ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "cymbals"
+          ],
+          "explanation": "They do not need a keyboard or bass amp, so Toby hires a set of cymbals for £6."
+        },
+        {
+          "number": 7,
+          "type": "MCQ",
+          "prompt": "What arrangement must bands follow when bringing heavy amplifiers by car?",
+          "options": [
+            "A. Leave vehicles parked inside the textile mill courtyard for the entire session",
+            "B. Carry equipment on foot directly from the main high street bus stop",
+            "C. Unload briefly in the loading bay, then relocate cars to the riverside car park"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Unload briefly in the loading bay, then relocate cars to the riverside car park"
+          ],
+          "explanation": "Hannah states cars may use the loading bay for ten minutes to reach the goods lift before moving to the free riverside car park."
+        },
+        {
+          "number": 8,
+          "type": "FILL_BLANK",
+          "prompt": "Refundable deposit charged on arrival for the Studio 4 key fob: £______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "15"
+          ],
+          "explanation": "The key-fob deposit is £15; £25 only applies to the overnight recording suite."
+        },
+        {
+          "number": 9,
+          "type": "MCQ",
+          "prompt": "What studio rule applies to refreshments during rehearsals?",
+          "options": [
+            "A. Sealed water bottles are allowed in studios, while hot drinks and snacks remain in the lounge",
+            "B. All food and drinks are banned throughout the studio building",
+            "C. Complimentary mugs of tea are permitted beside the mixing desk if lidded"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Sealed water bottles are allowed in studios, while hot drinks and snacks remain in the lounge"
+          ],
+          "explanation": "Hannah reminds Toby that sealed water bottles are fine inside, whereas tea, coffee, and snacks must stay in the reception lounge."
+        },
+        {
+          "number": 10,
+          "type": "FILL_BLANK",
+          "prompt": "Booking reference code Toby must quote at reception check-in: ______ (WRITE LETTERS AND NUMBERS)",
+          "options": [],
+          "accepted_answers": [
+            "MS-482"
+          ],
+          "explanation": "Hannah gives Toby the booking reference code MS-482."
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "title": "Part 2: Alpine Ski Resort Safety Briefing and Village Map (Q11–20)",
+      "context": "You will hear a senior ski patroller delivering a morning safety briefing and village map orientation to newly arrived visitors at Valcrest Alpine Resort.",
+      "script_turns": [
+        {
+          "speaker": "Ski Patroller",
+          "text": "Good morning everyone, and welcome to Valcrest Alpine Resort. I'm Liam, one of the senior ski patrollers on duty this week, and I've got a quick ten-minute briefing to make sure you stay safe on the slopes and know your way around the village."
+        },
+        {
+          "speaker": "Ski Patroller",
+          "text": "Let's start with snow conditions and avalanche safety. Yesterday's regional bulletin sat comfortably at level 2, moderate. However, fierce south-westerly gusts swept across the upper ridge overnight and deposited thick wind-slabs along our north-facing bowls. Consequently, our patrol team has revised this morning's hazard rating up to level 3, considerable, and we've roped off the upper ridge chutes while we carry out controlled snow clearance."
+        },
+        {
+          "speaker": "Ski Patroller",
+          "text": "Please respect every rope line and amber closure flag you see up there. Don't be tempted to duck underneath a barrier just because you spot an untouched track — those wind-slabs can fracture cleanly under the weight of a single skier, triggering a slide onto the groomed blue runs directly below."
+        },
+        {
+          "speaker": "Ski Patroller",
+          "text": "Next, a quick timetable correction for anyone using the Summit Gondola. If you picked up one of the glossy pocket brochures in your chalet last night, you'll see the final downward cabin printed as 4:45 p.m. — sorry about that, those booklets were left over from March last winter. Because mid-January dusk drops so much earlier, the last upload closes at 3:45 and the final downward gondola now departs at 4:15 p.m. sharp. Anyone left at the summit café after 4:15 faces a long, chilly ski down the valley trail in fading light."
+        },
+        {
+          "speaker": "Ski Patroller",
+          "text": "If you're booked onto one of our guided off-piste excursions later this week, remember that wearing a helmet isn't enough on its own. Every participant must carry a shovel, a folding probe, and a tested digital transceiver strapped beneath their outer jacket — we won't let anyone leave the summit gate without a working transceiver signal."
+        },
+        {
+          "speaker": "Ski Patroller",
+          "text": "Before we look at the village map, one reassuring note about your electronic lift passes. Guests often panic if a pass slips out of a glove pocket on a chairlift. You definitely don't need to buy a brand-new multi-day ticket, nor are you restricted to the beginner lifts — just bring your purchase receipt or photo ID to our ticket window, and staff will instantly deactivate the lost barcode and print a replacement card for a modest £5 printing fee."
+        },
+        {
+          "speaker": "Ski Patroller",
+          "text": "Right, let's unfold the Valcrest Village map in your welcome pack. We're currently standing right in the middle of Pine Square, facing north up towards the mountain slopes. Your map shows six lettered sites, Zones A through F, arranged around the village."
+        },
+        {
+          "speaker": "Ski Patroller",
+          "text": "First, look straight to the east along the main village high street directly opposite the sourdough bakery. That glass-fronted timber chalet marked Zone D is our Ski and Snowboard Waxing Workshop — drop your boards off before 6:00 p.m. and the technicians will sharpen edges and hot-wax them overnight."
+        },
+        {
+          "speaker": "Ski Patroller",
+          "text": "Just above the high street on the north-east terrace overlooking the beginner nursery slope, you'll notice Zone C. There's no resort service desk up there — it's simply our historic carved clocktower and sunny viewing bench, though it makes an unmistakable landmark if your group splits up and needs a meeting point."
+        },
+        {
+          "speaker": "Ski Patroller",
+          "text": "Moving directly north from where we're standing in Pine Square, right at the base of the Summit Gondola terminal, sits Zone B — that's our Lift-Pass and Avalanche Briefing Desk, where you can collect replacement cards and check live piste opening boards each morning."
+        },
+        {
+          "speaker": "Ski Patroller",
+          "text": "Now follow the perimeter road over to the far north-west corner beside the frozen millpond to locate Zone A, our First-Aid and Ski Patrol Clinic. Regular visitors may remember the clinic used to sit squeezed behind the gondola terminal, actually we relocated it beside the millpond last autumn so mountain ambulances have unobstructed road access in heavy snow."
+        },
+        {
+          "speaker": "Ski Patroller",
+          "text": "If you fancy an indoor afternoon when visibility drops, wander down the quiet cobbled lane running south-west behind the stone chapel. Tucked in there at Zone F is the Alpine Weather and Snow-Lab Exhibition, featuring interactive ice-crystal microscopes and historical storm logs."
+        },
+        {
+          "speaker": "Ski Patroller",
+          "text": "Finally, walk across to the south-east edge of the village right next to the heated coach shelter. That long cedar building marked Zone E is our Heated Boot and Locker Depot — ideal if you'd rather stroll back to your hotel in dry snow boots instead of clomping uphill in ski boots."
+        }
+      ],
+      "questions": [
+        {
+          "number": 11,
+          "type": "FILL_BLANK",
+          "prompt": "Revised avalanche hazard rating issued for north-facing slopes this morning: level ______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "3"
+          ],
+          "explanation": "Yesterday stood at level 2, but overnight wind-slabs prompted patrol to revise today's rating up to level 3."
+        },
+        {
+          "number": 12,
+          "type": "MCQ",
+          "prompt": "Why does Liam warn skiers not to duck beneath rope barriers along the upper ridge?",
+          "options": [
+            "A. Winch-assisted grooming tractors are operating steel cables across those runs",
+            "B. Unstable wind-slabs can fracture under one skier and slide onto lower blue pistes",
+            "C. Protected alpine wildlife herds shelter along the upper chutes in January"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Unstable wind-slabs can fracture under one skier and slide onto lower blue pistes"
+          ],
+          "explanation": "Liam explains that overnight wind-slabs can fracture under the weight of a single skier and trigger slides onto groomed blue runs below."
+        },
+        {
+          "number": 13,
+          "type": "FILL_BLANK",
+          "prompt": "Actual departure time of the final downward Summit Gondola cabin in January: ______ p.m. (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "4:15"
+          ],
+          "explanation": "4:45 p.m. was last winter's March timetable and 3:45 is last upload; the final downward cabin leaves at 4:15 p.m."
+        },
+        {
+          "number": 14,
+          "type": "FILL_BLANK",
+          "prompt": "Electronic safety device every off-piste participant must wear beneath an outer jacket: a digital ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "transceiver"
+          ],
+          "explanation": "Participants on guided off-piste excursions must carry a shovel, folding probe, and tested digital transceiver."
+        },
+        {
+          "number": 15,
+          "type": "MCQ",
+          "prompt": "What should a visitor do if their electronic lift pass gets lost on the slopes?",
+          "options": [
+            "A. Purchase a brand-new multi-day pass at the hotel reception desk",
+            "B. Request a temporary paper wristband limited to the nursery lifts",
+            "C. Present their receipt or photo ID so staff can cancel the old barcode and reprint a card"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Present their receipt or photo ID so staff can cancel the old barcode and reprint a card"
+          ],
+          "explanation": "Staff deactivate the lost barcode and issue a replacement card for a £5 printing fee upon seeing a receipt or photo ID."
+        },
+        {
+          "number": 16,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Which zone on the Valcrest Village map is the Ski and Snowboard Waxing Workshop?",
+          "options": [
+            "A. Zone A (North-west corner beside the frozen millpond)",
+            "B. Zone B (Directly north of Pine Square at the gondola base)",
+            "C. Zone C (North-east terrace overlooking the nursery slope)",
+            "D. Zone D (East along the main high street opposite the bakery)",
+            "E. Zone E (South-east edge next to the heated coach shelter)",
+            "F. Zone F (South-west cobbled lane behind the stone chapel)"
+          ],
+          "accepted_answers": [
+            "D",
+            "D. Zone D (East along the main high street opposite the bakery)"
+          ],
+          "explanation": "Liam points east along the high street opposite the sourdough bakery to Zone D, the Ski and Snowboard Waxing Workshop."
+        },
+        {
+          "number": 17,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Where is the Lift-Pass and Avalanche Briefing Desk located?",
+          "options": [
+            "A. Zone A (North-west corner beside the frozen millpond)",
+            "B. Zone B (Directly north of Pine Square at the gondola base)",
+            "C. Zone C (North-east terrace overlooking the nursery slope)",
+            "D. Zone D (East along the main high street opposite the bakery)",
+            "E. Zone E (South-east edge next to the heated coach shelter)",
+            "F. Zone F (South-west cobbled lane behind the stone chapel)"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Zone B (Directly north of Pine Square at the gondola base)"
+          ],
+          "explanation": "Directly north of Pine Square at the base of the Summit Gondola terminal sits Zone B, the Lift-Pass and Avalanche Briefing Desk."
+        },
+        {
+          "number": 18,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: To which zone was the First-Aid and Ski Patrol Clinic relocated?",
+          "options": [
+            "A. Zone A (North-west corner beside the frozen millpond)",
+            "B. Zone B (Directly north of Pine Square at the gondola base)",
+            "C. Zone C (North-east terrace overlooking the nursery slope)",
+            "D. Zone D (East along the main high street opposite the bakery)",
+            "E. Zone E (South-east edge next to the heated coach shelter)",
+            "F. Zone F (South-west cobbled lane behind the stone chapel)"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Zone A (North-west corner beside the frozen millpond)"
+          ],
+          "explanation": "Moved away from behind the gondola terminal for ambulance access, the clinic now sits in Zone A beside the frozen millpond."
+        },
+        {
+          "number": 19,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Which zone houses the Alpine Weather and Snow-Lab Exhibition?",
+          "options": [
+            "A. Zone A (North-west corner beside the frozen millpond)",
+            "B. Zone B (Directly north of Pine Square at the gondola base)",
+            "C. Zone C (North-east terrace overlooking the nursery slope)",
+            "D. Zone D (East along the main high street opposite the bakery)",
+            "E. Zone E (South-east edge next to the heated coach shelter)",
+            "F. Zone F (South-west cobbled lane behind the stone chapel)"
+          ],
+          "accepted_answers": [
+            "F",
+            "F. Zone F (South-west cobbled lane behind the stone chapel)"
+          ],
+          "explanation": "Down the cobbled lane running south-west behind the stone chapel lies Zone F, the Alpine Weather and Snow-Lab Exhibition."
+        },
+        {
+          "number": 20,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Where is the Heated Boot and Locker Depot situated?",
+          "options": [
+            "A. Zone A (North-west corner beside the frozen millpond)",
+            "B. Zone B (Directly north of Pine Square at the gondola base)",
+            "C. Zone C (North-east terrace overlooking the nursery slope)",
+            "D. Zone D (East along the main high street opposite the bakery)",
+            "E. Zone E (South-east edge next to the heated coach shelter)",
+            "F. Zone F (South-west cobbled lane behind the stone chapel)"
+          ],
+          "accepted_answers": [
+            "E",
+            "E. Zone E (South-east edge next to the heated coach shelter)"
+          ],
+          "explanation": "On the south-east edge next to the heated coach shelter stands Zone E, the Heated Boot and Locker Depot."
+        }
+      ]
+    },
+    {
+      "part": 3,
+      "title": "Part 3: Research Seminar on Bilingual Children's Vocabulary Acquisition (Q21–30)",
+      "context": "You will hear two linguistics undergraduates, Sophie and Callum, discussing their joint dissertation proposal on early bilingual vocabulary acquisition with their supervisor, Dr. Patel.",
+      "script_turns": [
+        {
+          "speaker": "Dr. Patel",
+          "text": "Come in, both of you. I've read your literature review draft on early bilingual vocabulary acquisition — it's come along nicely since last Tuesday. Sophie, you mentioned in your cover note that one finding really turned your own assumptions upside down. What caught you off guard?"
+        },
+        {
+          "speaker": "Sophie",
+          "text": "Honestly, I'd always assumed bilingual toddlers simply knew fewer words overall than monolingual children until primary school. What amazed me in the recent psycholinguistics papers is that the apparent deficit is largely a measurement illusion. When researchers test a bilingual child in only one language, their single-language score looks smaller, yet the moment you calculate total conceptual vocabulary — counting every distinct concept a child can name across both languages combined — bilinguals match or even edge ahead of monolingual peers."
+        },
+        {
+          "speaker": "Dr. Patel",
+          "text": "That's a cornerstone distinction, and far too many health visitors still misinterpret single-language screening scores as genuine speech delay. Callum, what about the debate on parental code-switching — switching back and forth between two languages within the same conversation?"
+        },
+        {
+          "speaker": "Callum",
+          "text": "Well, older parenting manuals insisted on a rigid one-parent-one-language rule, warning that mixing languages confuses toddlers. Actually, the newer corpus evidence suggests that natural intra-sentential mixing doesn't harm lexical growth at all, provided overall conversational input remains responsive and rich."
+        },
+        {
+          "speaker": "Dr. Patel",
+          "text": "I completely agree — it's the quality and sheer volume of interactive talk that drives word learning, rather than keeping both languages hermetically sealed. Forcing parents into unnatural rules often just makes them speak less at home."
+        },
+        {
+          "speaker": "Sophie",
+          "text": "Right, that's why we included a critique section comparing four major published datasets. Shall we run through our evaluation of each study so you can check our reasoning?"
+        },
+        {
+          "speaker": "Dr. Patel",
+          "text": "Please do. Start with the Montreal Nursery Study — what was your main reservation there?"
+        },
+        {
+          "speaker": "Sophie",
+          "text": "Their sample size was impressive, over two hundred children, yet the assessment battery only scored English picture-naming cards and completely ignored French heritage equivalents. So a toddler who knew 'pomme' instead of 'apple' was marked wrong, artificially depressing bilingual averages."
+        },
+        {
+          "speaker": "Callum",
+          "text": "Next we examined the Cardiff Toddler Cohort. They avoided that single-language trap by scoring both Welsh and English concepts properly. However, nearly eighty-five percent of their volunteers came from university faculty households, so they failed to separate affluent academic families from lower-income homes — making it impossible to tease apart bilingualism from parental education."
+        },
+        {
+          "speaker": "Dr. Patel",
+          "text": "Very sharp catch on socioeconomic confounding. What did you make of the Utrecht Home-Input Project?"
+        },
+        {
+          "speaker": "Sophie",
+          "text": "Originally I admired Utrecht because they tracked Dutch-Turkish families right across eighteen months. On closer inspection, though, they gathered zero direct speech recordings — everything relied solely on retrospective parent memory questionnaires, and validation papers show caregivers routinely over-report words their child merely recognises rather than actively produces."
+        },
+        {
+          "speaker": "Callum",
+          "text": "And finally, the Singapore Preschool Trial used direct elicitation tasks, which looked stronger on paper. Unfortunately, they brought two-year-olds into an unfamiliar hospital clinic with harsh lighting and loud corridor traffic right outside the door, so shy toddlers simply froze and stayed silent — hardly a fair reflection of how they chatter at home."
+        },
+        {
+          "speaker": "Dr. Patel",
+          "text": "Spot-on critiques across all four studies. Now let's pin down your own pilot design. In your earlier outline you'd proposed testing five-year-olds in reception classes. I'd strongly urge you to drop down to thirty-month-old toddlers instead."
+        },
+        {
+          "speaker": "Callum",
+          "text": "Wait — why thirty-month-olds rather than five-year-olds? Wouldn't five-year-olds sit still more easily for picture tasks?"
+        },
+        {
+          "speaker": "Dr. Patel",
+          "text": "They sit still better, yes, but by age five children in England are already receiving daily structured phonics instruction at school, which heavily skews English vocabulary independently of family language practices. Studying thirty-month-olds lets you isolate home input before formal schooling intervenes."
+        },
+        {
+          "speaker": "Sophie",
+          "text": "That makes total sense. In terms of sample size, we'd originally aimed for 40 families, then worried we'd only manage 24 in one term, actually the local Sure Start centres have already offered to circulate our flyer, so we've settled on recruiting 36 bilingual families."
+        },
+        {
+          "speaker": "Dr. Patel",
+          "text": "36 families is realistic and gives you solid statistical power. And how are you avoiding the Utrecht parent-questionnaire bias?"
+        },
+        {
+          "speaker": "Callum",
+          "text": "Originally we thought about asking parents to keep handwritten weekly diaries, instead we've reserved the department's lightweight audio recorders that slip neatly into a toddler's cotton vest pocket for a full Saturday morning. That captures spontaneous home speech without strangers hovering in the living room."
+        },
+        {
+          "speaker": "Dr. Patel",
+          "text": "Brilliant solution — just make sure both parents sign the acoustic-privacy consent form so any third-party visitors can request deletions. One final admin check: our faculty ethics panel originally scheduled its autumn cut-off for 19 November, sorry — the chair just moved it forward by a week because of the external audit. You must upload your complete ethics dossier by 12 November without fail."
+        }
+      ],
+      "questions": [
+        {
+          "number": 21,
+          "type": "MCQ",
+          "prompt": "What surprised Sophie most while reviewing recent studies on bilingual toddlers?",
+          "options": [
+            "A. Bilingual toddlers consistently master abstract verbs earlier than everyday nouns",
+            "B. Most bilingual children experience persistent speech delays until primary school",
+            "C. Apparent vocabulary gaps disappear when unique concepts across both languages are combined"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Apparent vocabulary gaps disappear when unique concepts across both languages are combined"
+          ],
+          "explanation": "Sophie notes that single-language scores look smaller, yet total conceptual vocabulary across both languages matches or exceeds monolinguals."
+        },
+        {
+          "number": 22,
+          "type": "MCQ",
+          "prompt": "On which point do Callum and Dr. Patel agree regarding parental code-switching?",
+          "options": [
+            "A. Strict one-parent-one-language boundaries are necessary to prevent lexical confusion",
+            "B. Natural mixing between languages does not impede vocabulary growth when interaction is rich",
+            "C. Code-switching should be avoided only during structured bedtime reading"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Natural mixing between languages does not impede vocabulary growth when interaction is rich"
+          ],
+          "explanation": "Callum cites corpus evidence that natural mixing does not harm growth given responsive input, and Dr. Patel agrees quality and volume of talk matter most."
+        },
+        {
+          "number": 23,
+          "type": "MATCHING",
+          "prompt": "Match the Montreal Nursery Study to the main methodological limitation identified by the students:",
+          "options": [
+            "A. Relied entirely on retrospective parent questionnaires prone to over-reporting",
+            "B. Failed to separate affluent academic households from lower-income families",
+            "C. Tested shy toddlers inside an unfamiliar, noisy clinic rather than at home",
+            "D. Tracked participants for too brief a period to measure vocabulary retention",
+            "E. Scored only English naming cards while ignoring words known in the second language"
+          ],
+          "accepted_answers": [
+            "E",
+            "E. Scored only English naming cards while ignoring words known in the second language"
+          ],
+          "explanation": "Sophie explains the Montreal study only scored English picture cards and ignored French equivalents, artificially depressing scores."
+        },
+        {
+          "number": 24,
+          "type": "MATCHING",
+          "prompt": "Match the Cardiff Toddler Cohort to the main methodological limitation identified by the students:",
+          "options": [
+            "A. Relied entirely on retrospective parent questionnaires prone to over-reporting",
+            "B. Failed to separate affluent academic households from lower-income families",
+            "C. Tested shy toddlers inside an unfamiliar, noisy clinic rather than at home",
+            "D. Tracked participants for too brief a period to measure vocabulary retention",
+            "E. Scored only English naming cards while ignoring words known in the second language"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Failed to separate affluent academic households from lower-income families"
+          ],
+          "explanation": "Callum notes 85% of Cardiff volunteers came from university faculty households, confounding bilingualism with parental education and income."
+        },
+        {
+          "number": 25,
+          "type": "MATCHING",
+          "prompt": "Match the Utrecht Home-Input Project to the main methodological limitation identified by the students:",
+          "options": [
+            "A. Relied entirely on retrospective parent questionnaires prone to over-reporting",
+            "B. Failed to separate affluent academic households from lower-income families",
+            "C. Tested shy toddlers inside an unfamiliar, noisy clinic rather than at home",
+            "D. Tracked participants for too brief a period to measure vocabulary retention",
+            "E. Scored only English naming cards while ignoring words known in the second language"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Relied entirely on retrospective parent questionnaires prone to over-reporting"
+          ],
+          "explanation": "Sophie points out Utrecht collected zero recordings and depended solely on retrospective parent memory questionnaires prone to over-reporting."
+        },
+        {
+          "number": 26,
+          "type": "MATCHING",
+          "prompt": "Match the Singapore Preschool Trial to the main methodological limitation identified by the students:",
+          "options": [
+            "A. Relied entirely on retrospective parent questionnaires prone to over-reporting",
+            "B. Failed to separate affluent academic households from lower-income families",
+            "C. Tested shy toddlers inside an unfamiliar, noisy clinic rather than at home",
+            "D. Tracked participants for too brief a period to measure vocabulary retention",
+            "E. Scored only English naming cards while ignoring words known in the second language"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Tested shy toddlers inside an unfamiliar, noisy clinic rather than at home"
+          ],
+          "explanation": "Callum notes Singapore brought toddlers into an unfamiliar hospital clinic with harsh lights and corridor noise, causing shy children to freeze."
+        },
+        {
+          "number": 27,
+          "type": "MCQ",
+          "prompt": "Why does Dr. Patel advise studying thirty-month-old toddlers instead of five-year-olds?",
+          "options": [
+            "A. Five-year-olds are already shaped by daily structured school phonics lessons",
+            "B. Primary schools declined to grant classroom access during autumn term",
+            "C. Thirty-month-olds sit still more reliably during picture-naming tasks"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Five-year-olds are already shaped by daily structured school phonics lessons"
+          ],
+          "explanation": "Dr. Patel explains that five-year-olds already receive structured phonics instruction at school, skewing English vocabulary independently of home input."
+        },
+        {
+          "number": 28,
+          "type": "FILL_BLANK",
+          "prompt": "Agreed target number of bilingual families for the students' pilot cohort: ______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "36"
+          ],
+          "explanation": "After initially aiming for 40 and fearing only 24, they settle on recruiting 36 bilingual families with Sure Start support."
+        },
+        {
+          "number": 29,
+          "type": "FILL_BLANK",
+          "prompt": "Devices tucked into toddlers' cotton vest pockets to capture spontaneous home speech: lightweight audio ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "recorders"
+          ],
+          "explanation": "Instead of handwritten diaries, Callum reserves lightweight audio recorders that slip into a toddler's vest pocket."
+        },
+        {
+          "number": 30,
+          "type": "FILL_BLANK",
+          "prompt": "Revised cut-off date for uploading the complete faculty ethics dossier: ______ November (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "12"
+          ],
+          "explanation": "The ethics panel moved the cut-off forward by a week from 19 November to 12 November due to an external audit."
+        }
+      ]
+    },
+    {
+      "part": 4,
+      "title": "Part 4: Human Circadian Rhythms and Architectural Daylighting (Q31–40)",
+      "context": "You will hear part of a university lecture on chronobiology and architecture explaining how natural daylighting design influences human circadian rhythms and indoor health.",
+      "script_turns": [
+        {
+          "speaker": "Prof. Eleanor Vance",
+          "text": "Good morning, everyone. For the vast majority of human evolutionary history, our sleep-wake cycles, hormone secretion, and metabolic efficiency were tightly synchronised to the rise and fall of the sun. Today, however, urban surveys across Europe and North America reveal that modern city residents spend roughly 90 percent of their waking hours indoors, sheltered beneath static electrical fixtures that scarcely vary between nine in the morning and nine at night. Today I want to examine the neurobiology of circadian entrainment and explore how architects are rethinking daylighting from the ground up."
+        },
+        {
+          "speaker": "Prof. Eleanor Vance",
+          "text": "Firstly, let's clarify what actually changed in visual science at the turn of the twenty-first century. For more than a century, textbooks taught that the human retina contained just two families of light sensors: rods for dim twilight vision and cones for sharp daytime colour perception. In the early 2000s, neuroscientists confirmed a third, entirely non-visual class of photoreceptors — intrinsically photosensitive retinal ganglion cells — embedded across the inner retina. Crucially, these cells manufacture a specialised light-sensitive photopigment called melanopsin, which persists even in certain blind individuals whose rods and cones have ceased functioning."
+        },
+        {
+          "speaker": "Prof. Eleanor Vance",
+          "text": "Unlike cones tuned to yellow-green wavelengths for crisp reading contrast, melanopsin receptors respond overwhelmingly to short-wavelength blue-cyan sky light peaking near 480 nanometres. When bright morning sky light strikes those receptors, neural signals travel directly along the retinohypothalamic tract to the brain's master circadian pacemaker, the suprachiasmatic nucleus. That signal immediately halts pineal secretion of melatonin — the sleep-promoting hormone — while triggering a brisk morning surge in cortisol that sharpens cognitive vigilance and steadies mood throughout the working day."
+        },
+        {
+          "speaker": "Prof. Eleanor Vance",
+          "text": "However, twentieth-century architectural lighting codes were drafted decades before melanopsin was even discovered. Traditional engineering guidelines evaluate indoor illumination almost exclusively in horizontal lux measured flat across a desk surface, calibrated purely for visual acuity when reading printed spreadsheets. They ignore vertical light entering a seated occupant's eyes, spectral composition, and biological timing. As a result, deep-plan commercial offices bathed in uniform overhead fluorescent light trap workers in what chronobiologists call biological twilight — far too dim during the morning to anchor circadian phase, yet overly bright and blue-heavy after dusk, delaying nocturnal sleep onset."
+        },
+        {
+          "speaker": "Prof. Eleanor Vance",
+          "text": "Turning now to architectural remedies, passive building geometry consistently delivers higher-quality circadian stimulus than costly tunable LED arrays alone. By placing elevated clerestory windows high along exterior walls and pairing them with angled exterior light shelves, designers bounce diffuse zenithal sky light deep across matt white ceilings, illuminating desks ten metres inward without creating harsh glare on computer monitors. In contrast, iconic floor-to-ceiling glass curtain walls frequently backfire in practice: intense low-angle glare and runaway solar overheating compel occupants to pull down opaque roller blinds by mid-morning, leaving the interior darker than a modest brick building with well-proportioned apertures."
+        },
+        {
+          "speaker": "Prof. Eleanor Vance",
+          "text": "Furthermore, clinical field studies underscore that daylighting is far more than an aesthetic luxury. Controlled trials across hospital surgical wings in Denmark and South Korea demonstrated that post-operative patients recovering in sunlit south-facing wards experienced measurably shorter stays and required significantly smaller doses of sedatives compared with matched patients in shaded north-facing rooms. Parallel interventions in Scandinavian dementia care residences found that aligning bright morning corridor lighting with warm, dim evening transitions curbed nocturnal agitation and consolidated deep slow-wave sleep."
+        },
+        {
+          "speaker": "Prof. Eleanor Vance",
+          "text": "Notably, international building-performance standards are now racing to catch up with chronobiology. Rather than relying solely on horizontal desktop lux, frameworks such as the WELL Building Standard evaluate melanopic illuminance directly at eye height, encouraging morning exposure above two hundred and fifty melanopic lux for at least four consecutive hours. Consequently, contemporary facade engineers run annual climate-based daylight simulations before finalising window-to-wall ratios, favouring a balanced thirty-five to forty percent glazing ratio shielded by external perforated baffles that admit diffuse blue sky light while rejecting scorching summer afternoon sun."
+        },
+        {
+          "speaker": "Prof. Eleanor Vance",
+          "text": "In conclusion, designing healthy twenty-first-century buildings requires abandoning the old modernist ideal of uniform, shadowless illumination. True circadian architecture relies on temporal contrast: flooding living and working interiors with crisp, blue-enriched morning daylight while deliberately safeguarding warm, low-intensity darkness after sunset. Ultimately, protecting genuine darkness at night is every bit as vital to human physiology as welcoming natural daylight at dawn."
+        }
+      ],
+      "questions": [
+        {
+          "number": 31,
+          "type": "FILL_BLANK",
+          "prompt": "Approximate proportion of waking hours modern urban residents spend inside buildings: ______ percent (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "90"
+          ],
+          "explanation": "Prof. Vance cites European and North American surveys showing modern city residents spend roughly 90 percent of waking hours indoors."
+        },
+        {
+          "number": 32,
+          "type": "FILL_BLANK",
+          "prompt": "Specialised photopigment produced by non-visual retinal ganglion cells: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "melanopsin"
+          ],
+          "explanation": "Intrinsically photosensitive retinal ganglion cells manufacture a light-sensitive photopigment called melanopsin."
+        },
+        {
+          "number": 33,
+          "type": "FILL_BLANK",
+          "prompt": "Peak wavelength of short-wave blue-cyan light that most strongly stimulates circadian receptors: ______ nanometres (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "480"
+          ],
+          "explanation": "Melanopsin receptors respond overwhelmingly to blue-cyan sky light peaking near 480 nanometres."
+        },
+        {
+          "number": 34,
+          "type": "FILL_BLANK",
+          "prompt": "Sleep-promoting hormone whose pineal secretion is halted by bright morning sky light: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "melatonin"
+          ],
+          "explanation": "Signals to the suprachiasmatic nucleus immediately halt pineal secretion of melatonin."
+        },
+        {
+          "number": 35,
+          "type": "MCQ",
+          "prompt": "Why does Prof. Vance criticise twentieth-century architectural lighting codes?",
+          "options": [
+            "A. They overestimate the electricity saved by automated desktop dimming switches",
+            "B. They measure flat desk-level visibility while ignoring eye-level spectrum and timing",
+            "C. They prohibit architects from installing fluorescent tubes in open-plan offices"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. They measure flat desk-level visibility while ignoring eye-level spectrum and timing"
+          ],
+          "explanation": "She explains that traditional horizontal lux codes target reading acuity on desks while ignoring vertical eye-level light, spectrum, and timing."
+        },
+        {
+          "number": 36,
+          "type": "FILL_BLANK",
+          "prompt": "High-mounted exterior glazing used alongside light shelves to bounce diffuse daylight across ceilings: ______ windows (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "clerestory"
+          ],
+          "explanation": "Elevated clerestory windows paired with exterior light shelves bounce diffuse zenithal sky light deep across ceilings without monitor glare."
+        },
+        {
+          "number": 37,
+          "type": "MCQ",
+          "prompt": "Why do floor-to-ceiling glass curtain walls frequently underperform in real office buildings?",
+          "options": [
+            "A. Heavy window mullions block diffuse sky light from reaching ceiling surfaces",
+            "B. Acoustic echoes off triple-glazed walls force managers to partition work zones",
+            "C. Severe glare and solar overheating cause occupants to lower opaque blinds"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Severe glare and solar overheating cause occupants to lower opaque blinds"
+          ],
+          "explanation": "Intense low-angle glare and overheating prompt workers to pull down opaque blinds by mid-morning, leaving interiors darker than expected."
+        },
+        {
+          "number": 38,
+          "type": "FILL_BLANK",
+          "prompt": "Medication class needed in smaller doses by post-operative patients recovering in sunlit wards: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "sedatives"
+          ],
+          "explanation": "Hospital studies in Denmark and South Korea showed patients in sunlit wards had shorter stays and needed smaller doses of sedatives."
+        },
+        {
+          "number": 39,
+          "type": "FILL_BLANK",
+          "prompt": "External shading fixtures paired with moderate glazing ratios to reject summer afternoon sun: perforated ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "baffles"
+          ],
+          "explanation": "Facade engineers favour 35–40% glazing shielded by external perforated baffles that admit diffuse sky light while blocking summer sun."
+        },
+        {
+          "number": 40,
+          "type": "MCQ",
+          "prompt": "What core design principle does Prof. Vance highlight in her closing remarks?",
+          "options": [
+            "A. Safeguarding genuine evening darkness is just as crucial as providing morning daylight",
+            "B. Tunable ceiling LEDs will soon eliminate the need for exterior windows in workplaces",
+            "C. Uniform shadowless illumination remains ideal for high-latitude winter climates"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Safeguarding genuine evening darkness is just as crucial as providing morning daylight"
+          ],
+          "explanation": "Prof. Vance concludes that circadian architecture relies on temporal contrast, making night-time darkness as vital as morning daylight."
+        }
+      ]
+    }
+  ]
+}

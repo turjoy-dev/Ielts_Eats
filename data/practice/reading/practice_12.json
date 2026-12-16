@@ -1,0 +1,540 @@
+{
+  "mock_number": 12,
+  "exam_standard": "2026 CD-IELTS",
+  "pool_type": "practice_bank",
+  "difficulty_tier": "hard_band9",
+  "slug": "academic-hard-practice-12",
+  "title": "Hard Practice 12 — Khmer Hydraulic Barays, Magnetocaloric Alloys & Spatial Metaphors of Time",
+  "exam_track": "Academic",
+  "duration_minutes": 60,
+  "passages_json": [
+    {
+      "id": "p1",
+      "title": "Passage 1: Monsoon Flood-Pulse Regulation in Angkor's Monumental Earthen Reservoirs (Q1–13)",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Between the ninth and fifteenth centuries, the Khmer Empire sustained what airborne lidar surveys have revealed to be the most spatially extensive low-density urban complex of the pre-industrial world across the Siem Reap plain of northern Cambodia. Rather than clustering inside compact walled citadels, Greater Angkor sprawled across roughly 1,000 square kilometres of gently sloping alluvial lowland wedged between the Kulen sandstone plateau and the seasonally reversing Tonle Sap lake. Because southwest monsoons dump more than eighty percent of annual rainfall between May and October while leaving the remaining six months parched, municipal survival hinged on buffering violent hydraulic extremes. At the centre of this metropolitan plumbing sat monumental rectangular earthen reservoirs—known as barays—the largest of which, the eleventh-century West Baray, stretched eight kilometres in length and held an estimated 53 million cubic metres of water above the surrounding paddy fields."
+        },
+        {
+          "label": "B",
+          "text": "Unlike conventional excavated tanks dug downward into bedrock, Angkor's royal engineers constructed barays primarily above ground level by heaping compacted clay-sand dykes up to twelve metres high around vast flat basins. Sourcing alluvial sediment from adjacent borrow pits simultaneously created peripheral moats and elevated embankments capable of storing water under positive hydraulic head. Inlets cut into the northern corners intercepted diverted floodwater from the Siem Reap and Puok rivers as monsoon runoff cascaded southward from the Kulen hills, while sluice structures along the southern and eastern walls metered gravity-fed releases into branching irrigation canals. Crucially, modern geotechnical coring demonstrates that builders lined inner embankment slopes with fine lateritic silt that swelled when saturated, reducing basal seepage without requiring mortar or fired brick masonry. By staging intake channels perpendicular to incoming river currents, engineers also encouraged heavier sand grains to settle inside forebay traps before entering main storage basins, extending operational depth across successive wet seasons without constant reconstruction."
+        },
+        {
+          "label": "C",
+          "text": "For decades, the exact purpose of these colossal impoundments divided Southeast Asian archaeologists into starkly opposed camps. Beginning in the 1950s, French archaeologist Bernard-Philippe Groslier championed a 'hydraulic city' thesis, contending that barays functioned as centralised agricultural engines capable of irrigating multiple annual rice harvests and underwriting Khmer imperial expansion. Conversely, during the late 1970s and 1980s, historian W. J. van Liere and anthropologist Philip Stott challenged Groslier's functionalist model, arguing that many barays lacked obvious masonry outlet sluices and that their water surfaces lay too low during peak dry seasons to irrigate distant fields effectively. In their view, barays served principally as cosmological mirrors of the mythical Ocean of Milk—monumental expressions of royal merit and sacred geometry—while peasant cultivators relied overwhelmingly on rain-fed bunded paddies and shallow village ponds called trapeang."
+        },
+        {
+          "label": "D",
+          "text": "That binary impasse dissolved after the Greater Angkor Project—led by Roland Fletcher, Damian Evans, and hydrologist Matti Kummu—deployed high-resolution airborne laser scanning and stratigraphic trenching across obscured jungle terrain between 2007 and 2015. Sub-canopy lidar uncovered massive, previously unmapped masonry spillways, stepped intake baffles, and interconnected distributary channels radiating downslope from both the East and West Barays. Yet hydrological modelling revealed a subtler operational reality than Groslier's simple multi-cropping narrative: while baray releases could indeed stabilise late-season rice nurseries when monsoon rains faltered, their equally vital role was dynamic flood-pulse attenuation. By shaving peak wet-season discharges into off-channel storage basins and recharging shallow groundwater aquifers beneath the urban core, the reservoir network shielded sandstone temple foundations and suburban house mounds from catastrophic scour. Rather than separating sacred spectacle from hydraulic utility, Khmer statecraft evidently fused cosmological prestige with pragmatic watershed risk management across an entire lowland plain."
+        },
+        {
+          "label": "E",
+          "text": "Yet the very interconnectedness that lent Angkor's water grid resilience during moderate climate fluctuations gradually introduced brittle structural vulnerabilities. Sediment cores extracted from the East Baray and southern feeder canals document steady silting triggered by upland deforestation across the Kulen foothills, forcing royal corvée crews to dredge channels repeatedly and erect ever-more elaborate diversion weirs. When dendrochronological records from highland Fokienia cypress trees—analysed by Brendan Buckley and colleagues—revealed two prolonged megadroughts in the mid-fourteenth and early fifteenth centuries punctuated by ferocious, unseasonal monsoon deluges, the rigid network reached a tipping point. Paleohydraulic simulations led by Dan Penny indicate that extreme storm surges breached northern earthen embankments in cascading sequence, starving downstream canals of controlled flow while eroding deep gullies that severed northern intakes from the main reservoirs."
+        },
+        {
+          "label": "F",
+          "text": "Today, hydrologists caution against framing Angkor's fifteenth-century urban contraction as an abrupt ecological apocalypse caused solely by hydraulic collapse; maritime trade shifts toward the Mekong Delta and regional geopolitical pressures from Ayutthaya clearly accelerated royal relocation southward. Nevertheless, the surviving West Baray—still partially operational and irrigating dry-season paddies nine centuries after its completion—offers sobering design lessons for twenty-first-century monsoon megacities confronting erratic rainfall regimes. Contemporary flood planners increasingly recognise that rigid concrete levees often displace risk downstream, whereas Angkor's hybrid strategy of sacrificial earthen detention basins, groundwater recharge, and distributary spillways anticipated modern 'sponge-city' hydrology. At the same time, its late-medieval failure underscores a perennial engineering maxim: large-scale water infrastructure can buffer familiar climate variability remarkably well, yet becomes hazardous whenever maintenance budgets shrink or rainfall extremes outstrip historical design envelopes."
+        }
+      ],
+      "questions": [
+        {
+          "number": 1,
+          "type": "TFNG",
+          "prompt": "Airborne laser mapping showed that Greater Angkor's settlement footprint was unusually dispersed rather than densely confined within defensive walls.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["TRUE"],
+          "explanation": "Paragraph A states airborne lidar surveys revealed Greater Angkor as the most spatially extensive low-density pre-industrial urban complex, sprawling across 1,000 square kilometres instead of clustering inside compact walled citadels."
+        },
+        {
+          "number": 2,
+          "type": "TFNG",
+          "prompt": "Khmer reservoir builders relied extensively on mortared fired-brick linings to prevent stored water from leaking through the reservoir walls.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["FALSE"],
+          "explanation": "Paragraph B notes geotechnical coring shows builders lined inner slopes with swelling fine lateritic silt to curb seepage without requiring mortar or fired brick masonry."
+        },
+        {
+          "number": 3,
+          "type": "TFNG",
+          "prompt": "Bernard-Philippe Groslier later retracted his agricultural thesis after inspecting dry-season canal trenches alongside W. J. van Liere.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["NOT GIVEN"],
+          "explanation": "Paragraph C outlines the disagreement between Groslier's hydraulic city thesis and van Liere and Stott's critique, without stating that Groslier ever retracted his view or inspected trenches with van Liere."
+        },
+        {
+          "number": 4,
+          "type": "TFNG",
+          "prompt": "Tree-ring evidence from upland conifers indicates that severe multi-year droughts alternated with intense rainy episodes during Angkor's late medieval era.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["TRUE"],
+          "explanation": "Paragraph E reports dendrochronological records from highland Fokienia cypress trees showing two prolonged fourteenth- and fifteenth-century megadroughts punctuated by ferocious monsoon deluges."
+        },
+        {
+          "number": 5,
+          "type": "TFNG",
+          "prompt": "Most present-day hydrologists attribute Angkor's fifteenth-century decline exclusively to the physical breakdown of its canal network.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["FALSE"],
+          "explanation": "Paragraph F explicitly notes hydrologists caution against attributing Angkor's contraction solely to hydraulic collapse, citing Mekong Delta maritime trade shifts and geopolitical pressures from Ayutthaya."
+        },
+        {
+          "number": 6,
+          "type": "FILL_BLANK",
+          "prompt": "Estimated storage capacity of the eleventh-century West Baray raised above neighbouring rice fields: ______ million cubic metres (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": ["53"],
+          "explanation": "Paragraph A states that the eleventh-century West Baray held an estimated 53 million cubic metres of water above the surrounding paddy fields."
+        },
+        {
+          "number": 7,
+          "type": "FILL_BLANK",
+          "prompt": "Local soil material placed along inner embankment slopes that expanded upon wetting to curb basal seepage: fine ______ silt (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["lateritic"],
+          "explanation": "Paragraph B explains builders lined inner embankment slopes with fine lateritic silt that swelled when saturated to reduce seepage."
+        },
+        {
+          "number": 8,
+          "type": "FILL_BLANK",
+          "prompt": "Khmer term for the modest village water basins that sceptical scholars believed supplied most ordinary rice growers: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["trapeang"],
+          "explanation": "Paragraph C notes van Liere and Stott argued peasant cultivators relied mainly on rain-fed paddies and shallow village ponds called trapeang."
+        },
+        {
+          "number": 9,
+          "type": "FILL_BLANK",
+          "prompt": "Subsurface water reserves replenished beneath the urban core by off-channel baray storage: shallow ______ (NO MORE THAN TWO WORDS)",
+          "options": [],
+          "accepted_answers": ["groundwater aquifers"],
+          "explanation": "Paragraph D explains the reservoir network shaved peak wet-season discharges while recharging shallow groundwater aquifers beneath the urban core."
+        },
+        {
+          "number": 10,
+          "type": "FILL_BLANK",
+          "prompt": "Environmental disturbance across the Kulen foothills that accelerated sediment accumulation inside Angkor's canals: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["deforestation"],
+          "explanation": "Paragraph E notes sediment cores document steady silting triggered by upland deforestation across the Kulen foothills."
+        },
+        {
+          "number": 11,
+          "type": "MCQ",
+          "prompt": "Why did W. J. van Liere and Philip Stott dispute Groslier's 'hydraulic city' interpretation in Paragraph C?",
+          "options": [
+            "A. Stratigraphic trenches showed that the East Baray had never been filled with monsoon runoff.",
+            "B. Royal inscriptions explicitly prohibited peasants from drawing baray water for domestic farming.",
+            "C. They noted an apparent lack of masonry outlets and low dry-season water levels for distant irrigation.",
+            "D. Lidar mapping revealed that village ponds held greater combined volume than all royal reservoirs."
+          ],
+          "accepted_answers": [
+            "C",
+            "C. They noted an apparent lack of masonry outlets and low dry-season water levels for distant irrigation."
+          ],
+          "explanation": "Paragraph C states van Liere and Stott argued many barays lacked obvious masonry outlet sluices and had water surfaces too low during peak dry seasons to irrigate distant fields effectively."
+        },
+        {
+          "number": 12,
+          "type": "MCQ",
+          "prompt": "According to Paragraph D, how did the Greater Angkor Project modify earlier views of how barays operated?",
+          "options": [
+            "A. It confirmed that barays served purely ceremonial functions unrelated to downslope canals.",
+            "B. It demonstrated that baray irrigation reliably doubled rice output every single dry season.",
+            "C. It proved that underground stone aqueducts pumped Tonle Sap lake water northward into the basins.",
+            "D. It uncovered hidden masonry spillways and showed flood-peak buffering was as vital as supplemental irrigation."
+          ],
+          "accepted_answers": [
+            "D",
+            "D. It uncovered hidden masonry spillways and showed flood-peak buffering was as vital as supplemental irrigation."
+          ],
+          "explanation": "Paragraph D details how lidar revealed unmapped masonry spillways and channels while modelling showed dynamic flood-pulse attenuation was equally vital alongside stabilising late-season rice nurseries."
+        },
+        {
+          "number": 13,
+          "type": "MCQ",
+          "prompt": "What dual lesson does the writer draw in Paragraph F from comparing Angkor's reservoirs with modern urban flood engineering?",
+          "options": [
+            "A. Distributed detention basins offer valuable adaptive principles, yet rigid systems fail when extremes outstrip design limits or upkeep falters.",
+            "B. Concrete river levees consistently outperform earthen detention basins whenever tropical storms intensify unexpectedly.",
+            "C. Historic earthen embankments should completely replace modern urban drainage grids across Southeast Asian deltas.",
+            "D. Maritime trade expansion reliably shields complex hydraulic cities from multi-decade climate variability."
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Distributed detention basins offer valuable adaptive principles, yet rigid systems fail when extremes outstrip design limits or upkeep falters."
+          ],
+          "explanation": "Paragraph F praises Angkor's sponge-city strategy of detention basins and recharge while stressing that large water infrastructure becomes hazardous when maintenance shrinks or rainfall extremes exceed design envelopes."
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "title": "Passage 2: Rare-Earth-Free Heusler Alloys for Solid-State Magnetic Refrigeration (Q14–26)",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Vapour-compression refrigeration has underpinned global food preservation, vaccine cold chains, and urban air-conditioning for over a century, yet its environmental footprint has grown increasingly untenable. Cooling equipment already consumes roughly twenty percent of global building electricity, and even next-generation hydrofluoroolefin refrigerants face tightening regulatory scrutiny over persistent atmospheric breakdown products such as trifluoroacetic acid, while older hydrofluorocarbons possess global-warming potentials thousands of times higher than carbon dioxide. Seeking a zero-emission solid-state alternative, condensed-matter physicists have long investigated magnetic refrigeration—a technique harnessing the magnetocaloric effect, whereby certain crystalline alloys warm rapidly when exposed to an external magnetic field and cool below ambient temperature once that field is withdrawn. Because solid metallic refrigerants cannot leak into the stratosphere and theoretical Carnot efficiency approaches sixty percent rather than the forty percent typical of household compressors, the promise has appeared tantalisingly close for decades."
+        },
+        {
+          "label": "B",
+          "text": "Historically, room-temperature magnetic cooling prototypes have relied almost exclusively on elemental gadolinium, a soft silvery lanthanide whose Curie transition sits conveniently near 293 kelvin—close to standard living-room temperatures. When magnetised, gadolinium's disordered electron spins align along the applied field, slashing magnetic entropy and releasing thermal energy into a circulating heat-transfer fluid; removing the field lets the spins randomise again, absorbing heat from the refrigerated cabin. However, relying on gadolinium imposes formidable commercial barriers. As a heavy rare-earth element mined and refined overwhelmingly within a concentrated East Asian supply chain, high-purity gadolinium commands volatile commodity prices exceeding eighty dollars per kilogram and carries severe hydrometallurgical extraction impacts. Worse still, elemental gadolinium exhibits a relatively modest second-order transition, demanding bulky, expensive neodymium permanent-magnet assemblies exceeding 1.5 tesla just to generate a usable temperature span of a few degrees. Even substituting gadolinium-silicon-germanium compounds—celebrated after Karl Gschneidner and Vitalij Pecharsky reported a giant magnetocaloric effect in 1997—still left manufacturers tethered to scarce lanthanide feedstocks."
+        },
+        {
+          "label": "C",
+          "text": "To break this rare-earth dependency, metallurgists led by groups in Darmstadt, Barcelona, and Beijing have pivoted aggressively toward off-stoichiometric nickel-manganese-based Heusler alloys—intermetallic compounds assembled from earth-abundant elements such as nickel, manganese, indium, tin, or titanium. Unlike gadolinium's smooth magnetic alignment, carefully tuned Ni-Mn-In and Ni-Mn-Sn Heusler alloys undergo a coupled magnetostructural first-order phase transformation: applying a magnetic field simultaneously shifts spin ordering and snaps the crystal lattice from a low-symmetry martensite phase into a cubic austenite structure. Because the structural lattice transition and magnetic entropy shift reinforce one another, these alloys exhibit a 'giant' inverse magnetocaloric effect—absorbing heat upon magnetisation rather than releasing it—producing isothermal entropy changes more than twice as large as pure gadolinium under comparable laboratory magnetic fields. Moreover, fine-tuning valence-electron concentration by adjusting alloy stoichiometry allows engineers to shift the working transition temperature smoothly across sub-zero freezer bands or tropical ambient ceilings without altering the underlying crystal family."
+        },
+        {
+          "label": "D",
+          "text": "Yet exploiting a first-order structural phase change introduces a notorious thermodynamic penalty known as thermal and magnetic hysteresis. As crystalline domains shear back and forth between martensite and austenite thousands of times per hour inside an operating refrigerator, friction along moving phase boundaries dissipates mechanical energy as wasted heat, drastically shrinking the reversible adiabatic temperature change available on the second and subsequent cooling cycles. Furthermore, because the two crystal phases occupy slightly different unit-cell volumes—often differing by one to two percent—repeated magnetic cycling induces microscopic intergranular cracking that can pulverise brittle bulk ingots within a few thousand cycles. As materials physicist Oliver Gutfleisch has repeatedly cautioned, an alloy boasting headline single-cycle entropy figures in a laboratory magnetometer is commercially useless if its working temperature swing collapses after five minutes of continuous cycling."
+        },
+        {
+          "label": "E",
+          "text": "Over the past decade, crystal-engineering strategies have dramatically narrowed this hysteresis bottleneck without reintroducing scarce lanthanides. By substituting trace quantities of cobalt or copper onto nickel lattice sites, researchers tune the geometric compatibility—specifically the middle eigenvalue of the transformation stretch tensor—between austenite and martensite crystal planes so that phase boundaries glide with minimal interfacial strain. Simultaneously, replacing brittle cast blocks with porous sintered micro-wires or additively manufactured thin-walled fin arrays lets individual grains expand into microscopic voids rather than fracturing neighbouring crystallites, extending mechanical fatigue lifetimes beyond one million transformation cycles. Complementing alloy design, thermal engineers have adopted active magnetic regenerator beds—layered matrices of slightly varied alloy compositions whose transition temperatures cascade smoothly across a thirty-kelvin operating window—multiplying modest single-stage cooling swings into full domestic refrigerator gradients."
+        },
+        {
+          "label": "F",
+          "text": "Despite these metallurgical breakthroughs, commercial deployment remains constrained less by alloy physics than by magnetic-circuit economics and system integration. Even low-hysteresis Heusler regenerators still require strong rotating or reciprocating permanent-magnet Halbach arrays, whose neodymium-iron-boron magnets ironically reintroduce rare-earth cost into the hardware shell even after the working refrigerant itself becomes rare-earth-free. Consequently, industry analysts doubt magnetic cooling will displace mass-market domestic compressors built at rock-bottom scale before the mid-2030s. Instead, early commercial traction is emerging in specialised niches—quiet wine-cellar chillers, vibration-free cryogenic pre-coolers for superconducting quantum sensors, and off-grid medical vaccine cabinets where elimination of noisy mechanical pistons and regulated chemical refrigerants outweighs higher upfront capital expenditure. Whether Heusler-based coolers ultimately scale into mainstream residential air-conditioning will depend on pairing ultra-low-field multicaloric alloys with leaner magnet topologies that halve permanent-magnet mass, alongside standardised recyclability protocols verifying that nickel and indium fractions can be reclaimed economically at end of life."
+        }
+      ],
+      "questions": [
+        {
+          "number": 14,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the best heading for Paragraph B (Magnetocaloric Alloys):",
+          "options": [
+            "i. Exploiting coupled lattice-and-spin transitions in earth-abundant intermetallics",
+            "ii. Atomic-scale lattice tuning and porous geometries to curb cyclic degradation",
+            "iii. Why permanent-magnet hardware still complicates mass-market adoption",
+            "iv. Supply-chain, cost, and field-strength constraints of a conventional lanthanide",
+            "v. Why global warming regulations have banned all hydrofluoroolefin refrigerants",
+            "vi. Boundary friction and volumetric cracking during repeated phase switching"
+          ],
+          "accepted_answers": [
+            "iv",
+            "iv. Supply-chain, cost, and field-strength constraints of a conventional lanthanide"
+          ],
+          "explanation": "Paragraph B examines elemental gadolinium's supply-chain concentration, volatile prices, extraction impacts, and need for bulky 1.5-tesla permanent-magnet assemblies."
+        },
+        {
+          "number": 15,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the best heading for Paragraph C (Magnetocaloric Alloys):",
+          "options": [
+            "i. Exploiting coupled lattice-and-spin transitions in earth-abundant intermetallics",
+            "ii. Atomic-scale lattice tuning and porous geometries to curb cyclic degradation",
+            "iii. Why permanent-magnet hardware still complicates mass-market adoption",
+            "iv. Supply-chain, cost, and field-strength constraints of a conventional lanthanide",
+            "v. Why global warming regulations have banned all hydrofluoroolefin refrigerants",
+            "vi. Boundary friction and volumetric cracking during repeated phase switching"
+          ],
+          "accepted_answers": [
+            "i",
+            "i. Exploiting coupled lattice-and-spin transitions in earth-abundant intermetallics"
+          ],
+          "explanation": "Paragraph C explains how earth-abundant nickel-manganese Heusler intermetallics couple spin ordering with a martensite-to-austenite lattice snap to yield a giant inverse magnetocaloric effect."
+        },
+        {
+          "number": 16,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the best heading for Paragraph D (Magnetocaloric Alloys):",
+          "options": [
+            "i. Exploiting coupled lattice-and-spin transitions in earth-abundant intermetallics",
+            "ii. Atomic-scale lattice tuning and porous geometries to curb cyclic degradation",
+            "iii. Why permanent-magnet hardware still complicates mass-market adoption",
+            "iv. Supply-chain, cost, and field-strength constraints of a conventional lanthanide",
+            "v. Why global warming regulations have banned all hydrofluoroolefin refrigerants",
+            "vi. Boundary friction and volumetric cracking during repeated phase switching"
+          ],
+          "accepted_answers": [
+            "vi",
+            "vi. Boundary friction and volumetric cracking during repeated phase switching"
+          ],
+          "explanation": "Paragraph D details how moving phase-boundary friction (hysteresis) and unit-cell volume mismatches cause wasted heat and intergranular cracking during repeated cycling."
+        },
+        {
+          "number": 17,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the best heading for Paragraph E (Magnetocaloric Alloys):",
+          "options": [
+            "i. Exploiting coupled lattice-and-spin transitions in earth-abundant intermetallics",
+            "ii. Atomic-scale lattice tuning and porous geometries to curb cyclic degradation",
+            "iii. Why permanent-magnet hardware still complicates mass-market adoption",
+            "iv. Supply-chain, cost, and field-strength constraints of a conventional lanthanide",
+            "v. Why global warming regulations have banned all hydrofluoroolefin refrigerants",
+            "vi. Boundary friction and volumetric cracking during repeated phase switching"
+          ],
+          "accepted_answers": [
+            "ii",
+            "ii. Atomic-scale lattice tuning and porous geometries to curb cyclic degradation"
+          ],
+          "explanation": "Paragraph E describes trace cobalt/copper atomic substitution for lattice compatibility, porous sintered micro-wires to prevent cracking, and layered regenerator beds."
+        },
+        {
+          "number": 18,
+          "type": "TFNG",
+          "prompt": "Solid magnetic refrigerants eliminate stratospheric gas leakage while offering greater theoretical efficiency than household vapour-compression systems.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["TRUE"],
+          "explanation": "Paragraph A states solid metallic refrigerants cannot leak into the stratosphere and offer theoretical Carnot efficiency near sixty percent versus forty percent for household compressors."
+        },
+        {
+          "number": 19,
+          "type": "TFNG",
+          "prompt": "In an inverse magnetocaloric Heusler compound, applying an external magnetic field causes the alloy to release heat rather than absorb it.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["FALSE"],
+          "explanation": "Paragraph C explicitly defines the giant inverse magnetocaloric effect in Heusler alloys as absorbing heat upon magnetisation rather than releasing it."
+        },
+        {
+          "number": 20,
+          "type": "TFNG",
+          "prompt": "European appliance manufacturers have already pledged to replace all residential vapour-compression air-conditioners with Heusler units by 2032.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["NOT GIVEN"],
+          "explanation": "Paragraph F reports analysts doubt magnetic cooling will displace mass-market compressors before the mid-2030s, without mentioning any European manufacturer pledge for 2032."
+        },
+        {
+          "number": 21,
+          "type": "FILL_BLANK",
+          "prompt": "Near-ambient Curie transition temperature of elemental gadolinium that long made it the benchmark solid-state refrigerant: ______ kelvin (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": ["293"],
+          "explanation": "Paragraph B notes elemental gadolinium's Curie transition sits conveniently near 293 kelvin, close to standard living-room temperatures."
+        },
+        {
+          "number": 22,
+          "type": "FILL_BLANK",
+          "prompt": "High-symmetry cubic crystal state into which tuned Ni-Mn Heusler alloys snap under an applied magnetic field: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["austenite"],
+          "explanation": "Paragraph C states applying a magnetic field snaps the crystal lattice from low-symmetry martensite into a cubic austenite structure."
+        },
+        {
+          "number": 23,
+          "type": "FILL_BLANK",
+          "prompt": "Thermodynamic energy-loss penalty produced by phase-boundary friction that shrinks reversible cooling after the initial cycle: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["hysteresis"],
+          "explanation": "Paragraph D identifies thermal and magnetic hysteresis as the thermodynamic penalty whereby phase-boundary friction wastes energy as heat."
+        },
+        {
+          "number": 24,
+          "type": "FILL_BLANK",
+          "prompt": "Layered matrices of graded alloy compositions used to expand modest single-stage swings across a thirty-kelvin window: active magnetic ______ beds (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["regenerator"],
+          "explanation": "Paragraph E explains thermal engineers adopted active magnetic regenerator beds with cascading transition temperatures across a thirty-kelvin window."
+        },
+        {
+          "number": 25,
+          "type": "MCQ",
+          "prompt": "Why does Oliver Gutfleisch warn against judging magnetocaloric Heusler alloys solely by single-cycle laboratory figures in Paragraph D?",
+          "options": [
+            "A. Laboratory magnetometers exaggerate Curie temperatures whenever cobalt or copper dopants are added.",
+            "B. Trace lanthanide impurities in commercial nickel supplies distort isothermal entropy measurements.",
+            "C. Boundary friction and volume-mismatch cracking can rapidly erase usable cooling under continuous cycling.",
+            "D. Inverse magnetocaloric compounds stop responding to external magnetic fields above 1.5 tesla."
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Boundary friction and volume-mismatch cracking can rapidly erase usable cooling under continuous cycling."
+          ],
+          "explanation": "Paragraph D quotes Gutfleisch's warning after explaining how boundary-friction hysteresis and intergranular cracking collapse working temperature swings during continuous cycling."
+        },
+        {
+          "number": 26,
+          "type": "MCQ",
+          "prompt": "What ironic engineering hurdle still slows the residential adoption of rare-earth-free Heusler coolers in Paragraph F?",
+          "options": [
+            "A. Porous sintered micro-wires corrode rapidly when exposed to household water-based transfer fluids.",
+            "B. Generating the required external magnetic fields still depends on costly neodymium-based permanent magnets.",
+            "C. Layered regenerator beds cannot achieve temperature spans wider than ten kelvin in domestic units.",
+            "D. Cryogenic quantum sensor makers currently buy up the entire global output of Heusler alloys."
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Generating the required external magnetic fields still depends on costly neodymium-based permanent magnets."
+          ],
+          "explanation": "Paragraph F notes that even when the refrigerant is rare-earth-free, rotating or reciprocating Halbach arrays still rely on neodymium-iron-boron magnets, reintroducing rare-earth cost into the hardware shell."
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "title": "Passage 3: Cross-Linguistic Spatial Frames Shaping Mental Timelines and Recall (Q27–40)",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Human beings cannot touch, smell, or inspect duration directly, yet every culture talks and reasons about time effortlessly by borrowing the conceptual scaffolding of physical space. English speakers habitually place the future ahead and the past behind—'looking forward' to graduation while 'leaving regrets behind'—and arrange historical sequences horizontally from left to right across calendars, comic strips, and timeline charts. For much of the late twentieth century, mainstream cognitive science treated such spatial metaphors as mere stylistic embroidery layered atop a universal, language-independent mental clock. Over the past twenty-five years, however, cross-cultural psycholinguistic experiments have forced a nuanced reconsideration of neo-Whorfian relativity, revealing that the spatial coordinate frames embedded in everyday grammar, gesture, and orthography measurably reshape how people organise temporal sequences in working memory and reconstruct episodic events."
+        },
+        {
+          "label": "B",
+          "text": "Some of the earliest laboratory evidence emerged from studies comparing readers of distinct orthographic scripts. In landmark card-arrangement experiments led by Barbara Tversky and later extended by Lera Boroditsky and Orly Fuhrman, participants given shuffled photographs depicting stages of an aging person or a banana being eaten consistently laid out sequences in the direction of their native script: English and Spanish readers arranged earlier events to the left and later events to the right, whereas Arabic and Hebrew readers—whose alphabets run right-to-left—spontaneously constructed mirrored right-to-left timelines. Equally telling were vertical contrasts observed among Mandarin speakers, who routinely describe earlier months as 'up' (shàng) and later months as 'down' (xià). When asked to judge temporal order using vertically arranged response keys or to point in three-dimensional space around their bodies, Mandarin-English bilinguals deployed top-to-bottom spatial layouts significantly more often than monolingual English controls, particularly when tested in Mandarin rather than English."
+        },
+        {
+          "label": "C",
+          "text": "Even more striking departures from Western egocentric timelines appear outside urban literate societies. Among speakers of Kuuk Thaayorre, an Australian Aboriginal language spoken in Pormpuraaw on Cape York Peninsula, everyday speech eschews relative terms like 'left' and 'right' in favour of absolute cardinal directions—north, south, east, and west. When Boroditsky and Alice Gaby asked Kuuk Thaayorre speakers to sequence temporal cards while seated facing different compass bearings, participants arranged time invariably from east to west—matching the apparent solar arc—meaning that a sequence running left-to-right when facing south flipped right-to-left when facing north and flowed toward the body when facing east. Similarly, Rafael Núñez and Eve Sweetser documented that speakers of Aymara in the Andean highlands pair the word for 'eye' or 'front' (nayra) with the known, already-witnessed past while placing the unseen future behind (qhipa), gesturing forward when recounting ancestral history and backward over their shoulders when speculating about tomorrow."
+        },
+        {
+          "label": "D",
+          "text": "Yet cognitive sceptics caution sharply against inflating these spatial asymmetries into claims of rigid linguistic determinism. Psychologists such as Daniel Casasanto, Roberto Bottini, and David Kemmerer point out that many card-sorting and key-press paradigms inadvertently prime verbal strategies, measuring how participants translate instructions on the fly rather than exposing deep non-linguistic temporal perception. Indeed, when bilingual Hebrew-English or Mandarin-English speakers are briefly trained to read mirror-reversed text for mere minutes—or asked to perform non-verbal spatial interference tasks—their preferred mental timeline axis shifts remarkably rapidly. Critics further emphasise that bodily habits and cultural artefacts, such as watching clocks, reading left-to-right graphs, or gesturing along steep valley slopes among Yupno speakers in Papua New Guinea, confound purely lexical explanations: it is frequently multimodal cultural practice, rather than grammar in isolation, that anchors where time sits in space."
+        },
+        {
+          "label": "E",
+          "text": "Where researchers increasingly converge, however, is on the measurable downstream consequences of spatial-temporal framing for cognitive efficiency and episodic recall. Experiments measuring millisecond reaction times confirm robust 'space-time congruency effects': English readers classify past-tense verbs faster with a left-hand key press and future-tense verbs faster with a right-hand press, whereas bilinguals tested in Arabic show the exact reversal—unless spatial cues are conflicted, which measurably slows comprehension. Intriguingly, studies examining autobiographical memory and attentional bias—such as Juanma de la Fuente's comparisons between Spanish and Moroccan Arabic participants—suggest that individuals whose cultural practices foreground ancestral heritage tend to map the past in front of the body ('past-in-front'), whereas strongly future-oriented industrial cohorts project the future ahead. Even within a single language community, subtle shifts in temporal focus—inducing older adults or younger volunteers to reflect on tradition versus innovation—can recalibrate front-back spatial mappings without altering a single grammatical rule."
+        },
+        {
+          "label": "F",
+          "text": "Taken together, contemporary evidence replaces both extremes of the classic language-and-thought debate—neither a monolithic universal timeline immune to culture nor an inescapable linguistic prison—with a dynamic 'cognitive toolkit' model. Human brains appear evolutionarily predisposed to co-opt parietal spatial-navigation circuits to track abstract temporal order, yet the specific coordinate axis activated at any moment remains strikingly plastic, recruited online from writing habits, environmental topography, co-speech gesture, and momentary attentional goals. Understanding this plasticity holds practical weight far beyond theoretical linguistics: museum timeline designers, cross-cultural user-interface architects, and forensic interviewers increasingly recognise that visual layouts or spatial prompts natural to left-to-right Western designers can silently elevate cognitive load or distort sequence recall among users accustomed to right-to-left scripts or absolute compass frames. Studying how cultures spatialise time therefore illuminates not only human diversity, but the deeply embodied scaffolding through which the mind renders invisible duration legible."
+        }
+      ],
+      "questions": [
+        {
+          "number": 27,
+          "type": "YNNG",
+          "prompt": "Late twentieth-century cognitive researchers largely agreed that spatial language fundamentally reorganises how humans mentally track duration.",
+          "options": ["YES", "NO", "NOT GIVEN"],
+          "accepted_answers": ["NO"],
+          "explanation": "Paragraph A states mainstream late twentieth-century cognitive science treated spatial metaphors merely as stylistic embroidery atop a universal, language-independent mental clock."
+        },
+        {
+          "number": 28,
+          "type": "YNNG",
+          "prompt": "Kuuk Thaayorre speakers oriented temporal picture sequences relative to fixed compass bearings rather than to their own left or right hands.",
+          "options": ["YES", "NO", "NOT GIVEN"],
+          "accepted_answers": ["YES"],
+          "explanation": "Paragraph C reports Kuuk Thaayorre speakers arranged temporal cards invariably from east to west regardless of which compass bearing they faced, flipping left-to-right or right-to-left relative to their bodies."
+        },
+        {
+          "number": 29,
+          "type": "YNNG",
+          "prompt": "Aymara elders achieve higher episodic memory accuracy for childhood events than English-speaking adults of the same age.",
+          "options": ["YES", "NO", "NOT GIVEN"],
+          "accepted_answers": ["NOT GIVEN"],
+          "explanation": "Paragraph C notes Aymara speakers link the known past with 'eye' or 'front' and gesture forward when recounting history, without comparing their childhood memory accuracy against English-speaking adults."
+        },
+        {
+          "number": 30,
+          "type": "YNNG",
+          "prompt": "Rapid reversals in preferred mental timelines after brief mirror-reading exercises weaken claims that native grammar permanently locks spatial-temporal thought.",
+          "options": ["YES", "NO", "NOT GIVEN"],
+          "accepted_answers": ["YES"],
+          "explanation": "Paragraph D presents brief mirror-reversed text training rapidly shifting bilinguals' timeline axes as key evidence cited by sceptics against rigid linguistic determinism."
+        },
+        {
+          "number": 31,
+          "type": "YNNG",
+          "prompt": "In de la Fuente's cross-cultural research, front-back temporal mappings remained fixed unless speakers acquired a second language with different tense grammar.",
+          "options": ["YES", "NO", "NOT GIVEN"],
+          "accepted_answers": ["NO"],
+          "explanation": "Paragraph E explains that even within a single language community, prompting volunteers to reflect on tradition versus innovation recalibrates front-back spatial mappings without altering any grammatical rule."
+        },
+        {
+          "number": 32,
+          "type": "FILL_BLANK",
+          "prompt": "Everyday food item shown being consumed across sequential photographs in Tversky and Boroditsky's script-direction experiments: a ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["banana"],
+          "explanation": "Paragraph B notes participants received shuffled photographs depicting stages of an aging person or a banana being eaten."
+        },
+        {
+          "number": 33,
+          "type": "FILL_BLANK",
+          "prompt": "Natural astronomical path mirrored by Kuuk Thaayorre speakers' unwavering east-to-west layout of temporal cards: the apparent ______ (NO MORE THAN TWO WORDS)",
+          "options": [],
+          "accepted_answers": ["solar arc"],
+          "explanation": "Paragraph C states Kuuk Thaayorre speakers arranged time invariably from east to west, matching the apparent solar arc."
+        },
+        {
+          "number": 34,
+          "type": "FILL_BLANK",
+          "prompt": "Body part linked to the already-witnessed past in the Aymara term nayra: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["eye"],
+          "explanation": "Paragraph C explains Aymara speakers pair the word for 'eye' or 'front' (nayra) with the known, already-witnessed past."
+        },
+        {
+          "number": 35,
+          "type": "FILL_BLANK",
+          "prompt": "Geographic terrain features along which Yupno speakers in Papua New Guinea anchor spatial gestures about time: steep ______ (NO MORE THAN TWO WORDS)",
+          "options": [],
+          "accepted_answers": ["valley slopes"],
+          "explanation": "Paragraph D cites gesturing along steep valley slopes among Yupno speakers in Papua New Guinea as an example of multimodal cultural practice."
+        },
+        {
+          "number": 36,
+          "type": "FILL_BLANK",
+          "prompt": "Brain region whose spatial-navigation circuits humans evolutionarily co-opt to track abstract chronological order: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["parietal"],
+          "explanation": "Paragraph F notes human brains appear evolutionarily predisposed to co-opt parietal spatial-navigation circuits to track abstract temporal order."
+        },
+        {
+          "number": 37,
+          "type": "MCQ",
+          "prompt": "What explains why Aymara speakers gesture forward when discussing historical events in Paragraph C?",
+          "options": [
+            "A. Their conceptual framework links the past to visual knowledge already witnessed in front of the eyes.",
+            "B. Andean mountain topography forces all horizontal speech gestures to point uphill toward the east.",
+            "C. Traditional Aymara writing systems run vertically from the bottom of the page upward.",
+            "D. The language lacks distinct vocabulary separating yesterday from tomorrow."
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Their conceptual framework links the past to visual knowledge already witnessed in front of the eyes."
+          ],
+          "explanation": "Paragraph C notes Aymara pairs 'eye' or 'front' (nayra) with the known, already-witnessed past while placing the unseen future behind, prompting forward gestures for history."
+        },
+        {
+          "number": 38,
+          "type": "MCQ",
+          "prompt": "What core methodological reservation do sceptics like Casasanto and Bottini raise in Paragraph D?",
+          "options": [
+            "A. Cross-cultural timeline studies have tested exclusively monolingual university undergraduates.",
+            "B. Bilingual speakers cannot comprehend temporal prompts presented in non-native alphabets.",
+            "C. Experimental card-sorting tasks may trigger transient verbal strategies rather than exposing fixed non-linguistic perception.",
+            "D. Millisecond key-press equipment introduces systematic latency errors for left-handed respondents."
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Experimental card-sorting tasks may trigger transient verbal strategies rather than exposing fixed non-linguistic perception."
+          ],
+          "explanation": "Paragraph D reports Casasanto, Bottini, and Kemmerer argue many card-sorting and key-press paradigms inadvertently prime verbal strategies on the fly rather than revealing deep non-linguistic temporal perception."
+        },
+        {
+          "number": 39,
+          "type": "MCQ",
+          "prompt": "According to Paragraph E, what did de la Fuente's comparisons between Spanish and Moroccan Arabic cohorts reveal about front-back temporal metaphors?",
+          "options": [
+            "A. Only Arabic speakers are neurologically capable of imagining the past ahead of the body.",
+            "B. Grammatical verb tenses permanently prevent older adults from adopting future-in-front mappings.",
+            "C. Space-time congruency effects disappear completely whenever bilinguals switch between two languages.",
+            "D. Cultural orientation toward heritage versus future innovation can shift front-back mappings even within one language community."
+          ],
+          "accepted_answers": [
+            "D",
+            "D. Cultural orientation toward heritage versus future innovation can shift front-back mappings even within one language community."
+          ],
+          "explanation": "Paragraph E explains cultural emphasis on heritage versus future orientation drives past-in-front vs future-in-front mappings, and subtle shifts in focus recalibrate these mappings even within a single language community."
+        },
+        {
+          "number": 40,
+          "type": "MCQ",
+          "prompt": "Which applied implication does the author highlight in Paragraph F regarding the brain's plastic spatial-temporal toolkit?",
+          "options": [
+            "A. Digital interfaces should abolish visual timelines altogether in favour of purely auditory timestamps.",
+            "B. Visual layouts and spatial prompts built around Western left-to-right norms can silently hinder recall for other user groups.",
+            "C. Teaching schoolchildren cardinal compass directions eliminates space-time congruency delays in adulthood.",
+            "D. Forensic witnesses recall chronological details most accurately when seated facing directly east."
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Visual layouts and spatial prompts built around Western left-to-right norms can silently hinder recall for other user groups."
+          ],
+          "explanation": "Paragraph F notes museum designers, cross-cultural UI architects, and forensic interviewers recognise that left-to-right Western layouts or prompts can silently raise cognitive load or distort sequence recall for users with different spatial-temporal habits."
+        }
+      ]
+    }
+  ]
+}

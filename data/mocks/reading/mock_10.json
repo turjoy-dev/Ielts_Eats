@@ -1,0 +1,649 @@
+{
+  "mock_number": 10,
+  "exam_standard": "2026 CD-IELTS",
+  "pool_type": "full_mock",
+  "difficulty_tier": "standard",
+  "slug": "academic-full-mock-10",
+  "title": "Reading Mock 10 — Dutch Polder Drainage, Extremophile Archaea & Open-Plan Offices",
+  "exam_track": "Academic",
+  "duration_minutes": 60,
+  "passages_json": [
+    {
+      "id": "p1",
+      "title": "Passage 1: Wind-Powered Polder Reclamation in the Early Modern Netherlands (Q1–13)",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Much of the western Netherlands—the historic provinces of North and South Holland—occupies a low-lying coastal plain formed from river silt and thick prehistoric peat bogs. During the Middle Ages, expanding towns dug trenches to drain these wetlands for pasture and excavated vast quantities of dried peat as domestic heating fuel. That intensive peat extraction left behind shallow water-filled pits that coalesced over decades under battering winter gales into treacherous inland lakes such as the Beemster, the Schermer, and the expansive Haarlemmermeer. Storm waves steadily chewed away at soft peat shorelines, threatening nearby villages and arable fields. Early medieval communities had relied on gravity-driven tidal sluices to discharge surplus rainwater into rivers at low tide, yet as drained peat compacted and sank below mean sea level, passive drainage ceased to function, demanding an active mechanical source of continuous lifting power."
+        },
+        {
+          "label": "B",
+          "text": "Dutch millwrights answered this hydrological crisis during the fifteenth and sixteenth centuries by adapting grain windmills for relentless water pumping. A decisive mechanical breakthrough arrived with the rotating-cap turret mill, known locally as the bovenkruier. Earlier post mills had required millers to pivot the entire wooden building around a heavy central axle whenever winds shifted, limiting structural size and power output. In contrast, the turret design placed only the compact upper cap and its canvas-draped sails on greased wooden rollers atop a stationary octagonal brick or timber tower. Millers could swiftly turn the sails to face changing North Sea breezes while housing heavy pumping gear firmly inside the fixed lower body. Coupled via wooden crown gears to vertical paddle wheels called scoop wheels, a single large drainage mill could hoist water roughly 1.5 metres upward into elevated perimeter channels, or ring canals, encircling each reclaimed basin."
+        },
+        {
+          "label": "C",
+          "text": "Scoop wheels worked reliably for shallow meadows, yet draining inland lakes deeper than four metres posed an acute physical limit because a single wheel could not bridge such a steep vertical lift without leaking severely. Sixteenth-century hydraulic engineers overcame this ceiling by inventing the molengang—a coordinated stair-stepped series of three or four windmills linked by small intermediate catch basins. The lowest mill pumped lake water up into the first holding pond, from which the second mill lifted it higher still, passing the discharge sequentially until the uppermost unit emptied into the surrounding ring canal. During the mid-seventeenth century, Dutch builders achieved another efficiency gain by introducing the inclined Archimedes' screw inside wooden troughs. Unlike splash-prone paddle wheels, an enclosed screw could raise water up to four metres in a single stage and handle fluctuating water levels with far greater mechanical efficiency."
+        },
+        {
+          "label": "D",
+          "text": "Draining an entire deep lake required not only clever carpentry, but also unprecedented capital mobilization and surveying discipline. The landmark triumph of this era was the reclamation of the 7,200-hectare Beemster lake between 1607 and 1612. Rather than relying on royal treasuries, wealthy Amsterdam merchants formed a private joint-stock consortium, lured by surging urban food prices and generous multi-year tax exemptions granted by the provincial States of Holland. Prominent millwright and hydraulic surveyor Jan Adriaanszoon Leeghwater oversaw the deployment of forty-three windmills arranged in multi-stage batteries around the Beemster dike ring. Once the lakebed dried, surveyors carved the fertile marine clay into an immaculate geometric grid of straight drainage ditches, tree-lined avenues, and uniform rectangular farmsteads that embodied Renaissance ideals of rational landscape geometry while maximizing agricultural yield for urban investors."
+        },
+        {
+          "label": "E",
+          "text": "Sustaining reclaimed land proved even more demanding than emptying a lake in the first place, because a single neglected embankment could submerge an entire district overnight. Long-term survival rested upon the regional water boards, or waterschappen, Europe's oldest surviving democratic administrative institutions, many of which predated the Dutch Republic by centuries. Landowners and rural tenants paid tiered maintenance levies weighted by acreage and flood exposure, electing local dike-reeves who inspected levees, audited millwright accounts, and adjudicated fierce disputes whenever one polder's discharge threatened a neighbour's drainage canal. Historians frequently trace the modern Dutch political habit of negotiated consensus—commonly labelled the poldermodel—directly to these hydraulic assemblies, where shared vulnerability to catastrophic flooding compelled rival towns, merchant guilds, and religious factions to compromise pragmatically."
+        },
+        {
+          "label": "F",
+          "text": "Paradoxically, the very success of wind-powered drainage created an endless ecological treadmill. Once buried organic peat dried and came into contact with atmospheric oxygen, microbial decomposition oxidized the soil and compressed its volume by several centimetres per decade. Subsiding fields sank ever farther below surrounding waterways, forcing water boards to reinforce earthen dikes periodically and insert extra pumping stages into existing mill cascades. By the mid-nineteenth century, wind's intermittency could no longer keep pace with the deepest basins, and coal-fired steam pumping stations—exemplified by the giant Cruquius engine that finally emptied the vast Haarlemmermeer in 1852—gradually replaced timber windmills. Nevertheless, early modern wind reclamation permanently transformed Dutch agrarian wealth, property finance, and civic governance, leaving engineered landscapes such as the Beemster and Kinderdijk as enduring monuments to pre-industrial hydraulic ambition."
+        }
+      ],
+      "questions": [
+        {
+          "number": 1,
+          "type": "TFNG",
+          "prompt": "Gravity-operated tidal sluices remained effective for draining Dutch wetlands even after subsiding peat fell beneath sea level.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "FALSE"
+          ],
+          "explanation": "Paragraph A states that once drained peat compacted and sank below mean sea level, passive gravity-driven tidal drainage ceased to function."
+        },
+        {
+          "number": 2,
+          "type": "TFNG",
+          "prompt": "The bovenkruier design let operators point sails into changing winds without turning the entire mill building.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "TRUE"
+          ],
+          "explanation": "Paragraph B explains that the rotating-cap turret mill placed only the upper cap and sails on rollers atop a stationary tower, unlike earlier post mills."
+        },
+        {
+          "number": 3,
+          "type": "TFNG",
+          "prompt": "Switching from paddle scoop wheels to enclosed inclined screws allowed individual windmills to raise water over a taller vertical span.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "TRUE"
+          ],
+          "explanation": "Paragraph B notes scoop wheels lifted water roughly 1.5 metres per stage, whereas Paragraph C states enclosed Archimedes' screws raised water up to four metres in a single stage."
+        },
+        {
+          "number": 4,
+          "type": "TFNG",
+          "prompt": "The 1607–1612 reclamation of the Beemster basin was funded mainly by direct grants from the Dutch royal treasury.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "FALSE"
+          ],
+          "explanation": "Paragraph D explicitly states that rather than relying on royal treasuries, wealthy Amsterdam merchants formed a private joint-stock consortium."
+        },
+        {
+          "number": 5,
+          "type": "TFNG",
+          "prompt": "Jan Adriaanszoon Leeghwater later travelled to Venice to advise Italian engineers on coastal lagoon barriers.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "NOT GIVEN"
+          ],
+          "explanation": "Paragraph A through Paragraph F never mention Leeghwater travelling to Venice or advising Italian engineers."
+        },
+        {
+          "number": 6,
+          "type": "FILL_BLANK",
+          "prompt": "Vertical paddle mechanisms originally paired with rotating-cap mills to lift water roughly 1.5 metres per stage: ______ (NO MORE THAN TWO WORDS)",
+          "options": [],
+          "accepted_answers": [
+            "scoop wheels"
+          ],
+          "explanation": "Paragraph B states that vertical paddle wheels called scoop wheels hoisted water roughly 1.5 metres upward into perimeter channels."
+        },
+        {
+          "number": 7,
+          "type": "FILL_BLANK",
+          "prompt": "Dutch term for a stair-stepped chain of three or four windmills built to empty lakes deeper than four metres: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "molengang"
+          ],
+          "explanation": "Paragraph C defines the coordinated stair-stepped series of three or four windmills as the molengang."
+        },
+        {
+          "number": 8,
+          "type": "FILL_BLANK",
+          "prompt": "Total number of windmills deployed around the Beemster dike ring during its 1607–1612 drainage project: ______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "43",
+            "forty-three"
+          ],
+          "explanation": "Paragraph D records that Leeghwater oversaw the deployment of forty-three windmills around the Beemster dike ring."
+        },
+        {
+          "number": 9,
+          "type": "FILL_BLANK",
+          "prompt": "Modern Dutch consensus-building political culture linked by historians to regional water board assemblies: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "poldermodel"
+          ],
+          "explanation": "Paragraph E notes that historians trace the negotiated consensus culture commonly labelled the poldermodel directly to the hydraulic assemblies."
+        },
+        {
+          "number": 10,
+          "type": "FILL_BLANK",
+          "prompt": "Vast inland Dutch lake finally drained in 1852 by coal-fired steam stations such as the Cruquius engine: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "Haarlemmermeer"
+          ],
+          "explanation": "Paragraph F names the Haarlemmermeer as the vast lake emptied in 1852 using the Cruquius steam engine."
+        },
+        {
+          "number": 11,
+          "type": "MCQ",
+          "prompt": "According to Paragraph A, how did hazardous inland lakes originally grow across medieval Holland?",
+          "options": [
+            "A. Melting Alpine glaciers raised river levels across coastal pastures.",
+            "B. Peat digging for fuel created pits that winter storms merged and widened.",
+            "C. Rival towns breached river levees deliberately during regional trade disputes.",
+            "D. Underground salt caverns collapsed beneath newly built brick settlements."
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Peat digging for fuel created pits that winter storms merged and widened."
+          ],
+          "explanation": "Paragraph A explains that intensive peat extraction for heating fuel left shallow water-filled pits that coalesced under winter gales into inland lakes."
+        },
+        {
+          "number": 12,
+          "type": "MCQ",
+          "prompt": "What two incentives encouraged Amsterdam merchants to finance the drainage of the Beemster lake?",
+          "options": [
+            "A. Exclusive rights to harvest timber and toll-free passage along river canals",
+            "B. Low-interest royal loans and permanent seats in the provincial parliament",
+            "C. Subsidized iron machinery and guaranteed grain exports to northern Germany",
+            "D. Rising urban food prices combined with multi-year provincial tax exemptions"
+          ],
+          "accepted_answers": [
+            "D",
+            "D. Rising urban food prices combined with multi-year provincial tax exemptions"
+          ],
+          "explanation": "Paragraph D states that Amsterdam merchants were lured by surging urban food prices and generous multi-year tax exemptions granted by the States of Holland."
+        },
+        {
+          "number": 13,
+          "type": "MCQ",
+          "prompt": "Why did Paragraph F describe successful peatland drainage as creating an 'endless ecological treadmill'?",
+          "options": [
+            "A. Air exposure decomposed organic peat and lowered the ground, requiring taller dikes and extra pumping stages.",
+            "B. Saltwater seepage ruined reclaimed clay fields within ten years unless flooded annually.",
+            "C. Wooden windmill sails deteriorated rapidly whenever inland lakes dried out completely.",
+            "D. Merchant investors abandoned maintenance levies once initial farm rents stabilized."
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Air exposure decomposed organic peat and lowered the ground, requiring taller dikes and extra pumping stages."
+          ],
+          "explanation": "Paragraph F explains that exposing peat to oxygen triggered microbial decomposition and ground compaction, forcing communities to raise dikes and add extra pumping tiers."
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "title": "Passage 2: Thermophilic Archaea Enzymes in Industrial Biotechnology (Q14–26)",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Until the late 1960s, biochemists generally assumed that temperatures exceeding 70 degrees Celsius irreversibly destroyed cellular membranes and scrambled vital proteins. Field expeditions to Yellowstone's boiling geothermal pools, volcanic mud pots, and deep-sea hydrothermal vents shattered that assumption by uncovering resilient single-celled microbes belonging to the domain Archaea. Species such as Pyrococcus furiosus and Sulfolobus solfataricus not only survive but divide briskly at temperatures between 80 and 110 degrees Celsius, where ordinary marine bacteria perish within seconds. Unlike conventional bacteria or eukaryotes, hyperthermophilic archaea fortify their outer envelopes with ether-linked lipids that often span the membrane as a rigid monolayer resistant to heat-induced melting and chemical leakage. Equally remarkable are their internal catalysts—dubbed extremozymes—which execute complex biochemical reactions reliably in near-boiling water without losing structural integrity or catalytic speed."
+        },
+        {
+          "label": "B",
+          "text": "High-resolution X-ray crystallography and nuclear magnetic resonance spectroscopy have clarified how archaeal extremozymes withstand thermal punishment that instantly curdles ordinary proteins from temperate microbes. Surprisingly, thermophilic enzymes do not rely on exotic, unfamiliar amino acids; instead, they derive extraordinary stability from disciplined three-dimensional architecture. Compared with heat-sensitive homologues, archaeal proteins pack their water-repelling hydrophobic cores far more tightly, eliminating hollow interior cavities that could expand and rupture under intense thermal agitation. Their exterior surfaces feature shorter, more tightly anchored peptide loops that resist flapping apart, reinforced by dense electrostatic networks of oppositely charged ion pairs known as salt bridges. By stitching neighbouring structural helices and subunits together like molecular rivets while minimizing exposed flexible tails, these architectural refinements keep catalytic active sites precisely aligned even near the boiling point of water."
+        },
+        {
+          "label": "C",
+          "text": "Harnessing heat-tolerant biocatalysts inside commercial chemical reactors brings substantial engineering advantages over conventional low-temperature fermentation. Operating industrial vessels between 75 and 100 degrees Celsius sharply reduces the viscosity of dense slurries such as crushed corn starch or wood pulp, slashing mechanical mixing power while improving heat transfer and uniform substrate contact across large tanks. Elevated temperatures also increase the solubility of poorly dissolving organic feedstocks and accelerate chemical conversion rates without requiring corrosive mineral acids, toxic heavy-metal catalysts, or prolonged cooling cycles between stages. Equally valuable for food, brewing, and pharmaceutical plants is thermal hygiene: extreme operating heat acts as an automatic sterilizing barrier that kills off temperate microbial contaminants, sparing manufacturers costly antibiotic dosing, strict clean-room sealing, or financially damaging scrapped batches."
+        },
+        {
+          "label": "D",
+          "text": "Several archaeal enzymes have already reshaped major laboratory and industrial workflows across continents. Modern molecular diagnostics and forensic genetics took a leap forward after researchers purified heat-stable DNA polymerases from hyperthermophilic archaea such as Pyrococcus furiosus. Unlike earlier bacterial Taq polymerase, archaeal Pfu polymerase incorporates an intrinsic proofreading mechanism that excises mismatched nucleotides during polymerase chain reaction (PCR) cycling, cutting DNA copying errors roughly tenfold and enabling accurate long-fragment sequencing. Outside biomedical laboratories, thermostable alpha-amylases liquefy raw cereal starches into glucose syrups in a single continuous high-temperature step, eliminating energy-wasting cooling loops and boosting daily refinery throughput. Meanwhile, heat- and alkali-tolerant xylanases strip dark lignin residues from raw timber fibres during paper manufacturing, enabling pulp mills to slash environmentally harmful chlorine bleaching chemicals by up to thirty percent."
+        },
+        {
+          "label": "E",
+          "text": "Despite their catalytic appeal, scaling wild extremozymes from academic discovery to bulk factory supply remains fraught with stubborn bioprocessing hurdles. Cultivating native hyperthermophilic archaea directly inside large industrial fermenters is rarely economical: many strains divide sluggishly, require strictly oxygen-free atmospheres, and metabolize volatile sulfur compounds that rapidly pit and corrode standard stainless-steel reactors, forcing expensive titanium vessel upgrades. Moreover, final cell densities are typically a fraction of those achieved by domestic bacteria, driving downstream filtration and purification expenses sky-high. To bypass these barriers, biotechnologists routinely transplant archaeal genes into tame workhorse hosts such as Escherichia coli or baker's yeast. Yet heterologous expression brings its own snags, because archaeal proteins often depend on specialized folding helpers called chaperonins, and mismatches in host genetic coding preferences frequently yield tangled, inactive protein clumps."
+        },
+        {
+          "label": "F",
+          "text": "Rather than treating wild geothermal enzymes as finished industrial tools, contemporary protein engineers increasingly view archaeal scaffolds as versatile starting templates for precision bio-design. Combining laboratory directed evolution with machine-learning structural predictors, research groups introduce targeted amino-acid substitutions that preserve an enzyme's enviable thermal resilience while boosting its reaction speed at gentler temperatures. Such hybrid catalysts solve a long-standing commercial trade-off: native extremozymes can behave sluggishly in cool water, yet consumers expect biological laundry detergents, dairy processors, and delicate pharmaceutical syntheses to operate efficiently below 40 degrees Celsius. As chemical producers face mounting regulatory and climate pressure to retire fossil-fuel solvents and energy-hungry high-pressure kilns, engineered archaea-inspired enzymes are emerging as durable workhorses for cleaner, lower-carbon industrial chemistry across global supply chains."
+        }
+      ],
+      "questions": [
+        {
+          "number": 14,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the most suitable heading for Paragraph B:",
+          "options": [
+            "i. Proven commercial uses from accurate DNA copying to cleaner papermaking",
+            "ii. International treaty disputes over collecting microbes from volcanic parks",
+            "iii. Modifying natural heat-tolerant scaffolds for broader operating temperatures",
+            "iv. How compact protein cores and ionic links resist thermal unfolding",
+            "v. Technical and economic barriers to growing native extremophiles at scale",
+            "vi. Engineering and hygiene gains from running bioreactors at high heat"
+          ],
+          "accepted_answers": [
+            "iv",
+            "iv. How compact protein cores and ionic links resist thermal unfolding"
+          ],
+          "explanation": "Paragraph B details how tightly packed hydrophobic cores, shorter surface loops, and ionic salt bridges prevent heat-induced unfolding."
+        },
+        {
+          "number": 15,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the most suitable heading for Paragraph C:",
+          "options": [
+            "i. Proven commercial uses from accurate DNA copying to cleaner papermaking",
+            "ii. International treaty disputes over collecting microbes from volcanic parks",
+            "iii. Modifying natural heat-tolerant scaffolds for broader operating temperatures",
+            "iv. How compact protein cores and ionic links resist thermal unfolding",
+            "v. Technical and economic barriers to growing native extremophiles at scale",
+            "vi. Engineering and hygiene gains from running bioreactors at high heat"
+          ],
+          "accepted_answers": [
+            "vi",
+            "vi. Engineering and hygiene gains from running bioreactors at high heat"
+          ],
+          "explanation": "Paragraph C outlines lower slurry viscosity, faster substrate solubility, and automatic thermal sterilization in high-temperature reactors."
+        },
+        {
+          "number": 16,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the most suitable heading for Paragraph E:",
+          "options": [
+            "i. Proven commercial uses from accurate DNA copying to cleaner papermaking",
+            "ii. International treaty disputes over collecting microbes from volcanic parks",
+            "iii. Modifying natural heat-tolerant scaffolds for broader operating temperatures",
+            "iv. How compact protein cores and ionic links resist thermal unfolding",
+            "v. Technical and economic barriers to growing native extremophiles at scale",
+            "vi. Engineering and hygiene gains from running bioreactors at high heat"
+          ],
+          "accepted_answers": [
+            "v",
+            "v. Technical and economic barriers to growing native extremophiles at scale"
+          ],
+          "explanation": "Paragraph E explains why slow growth, corrosive sulfur media, low biomass, and recombinant folding issues hinder bulk extremozyme production."
+        },
+        {
+          "number": 17,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the most suitable heading for Paragraph F:",
+          "options": [
+            "i. Proven commercial uses from accurate DNA copying to cleaner papermaking",
+            "ii. International treaty disputes over collecting microbes from volcanic parks",
+            "iii. Modifying natural heat-tolerant scaffolds for broader operating temperatures",
+            "iv. How compact protein cores and ionic links resist thermal unfolding",
+            "v. Technical and economic barriers to growing native extremophiles at scale",
+            "vi. Engineering and hygiene gains from running bioreactors at high heat"
+          ],
+          "accepted_answers": [
+            "iii",
+            "iii. Modifying natural heat-tolerant scaffolds for broader operating temperatures"
+          ],
+          "explanation": "Paragraph F describes using directed evolution and machine learning to adapt archaeal scaffolds for high activity at cooler temperatures while keeping thermal stability."
+        },
+        {
+          "number": 18,
+          "type": "TFNG",
+          "prompt": "Heat-tolerant archaeal catalysts achieve stability mainly by incorporating rare amino acids absent from temperate microbes.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "FALSE"
+          ],
+          "explanation": "Paragraph B states that thermophilic enzymes do not rely on exotic, unfamiliar amino acids, but instead gain stability from three-dimensional architectural refinements."
+        },
+        {
+          "number": 19,
+          "type": "TFNG",
+          "prompt": "Maintaining chemical reactors at extreme heat reduces the need for antimicrobial drugs to control unwanted bacteria.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "TRUE"
+          ],
+          "explanation": "Paragraph C notes that extreme operating heat acts as an automatic sterilizing barrier that kills temperate contaminants and spares factories costly antibiotic dosing."
+        },
+        {
+          "number": 20,
+          "type": "TFNG",
+          "prompt": "Sulfolobus solfataricus was the first extremophile species to have its complete genome sequenced in Europe.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "NOT GIVEN"
+          ],
+          "explanation": "Paragraph A mentions Sulfolobus solfataricus, but Paragraph A through Paragraph F never discuss when or where its genome was sequenced."
+        },
+        {
+          "number": 21,
+          "type": "FILL_BLANK",
+          "prompt": "Collective term for internal archaeal biocatalysts that function reliably in near-boiling water: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "extremozymes"
+          ],
+          "explanation": "Paragraph A refers to these heat-tolerant internal catalysts as extremozymes."
+        },
+        {
+          "number": 22,
+          "type": "FILL_BLANK",
+          "prompt": "Electrostatic pairs of oppositely charged ions that rivet structural helices together inside thermophilic proteins: ______ (NO MORE THAN TWO WORDS)",
+          "options": [],
+          "accepted_answers": [
+            "salt bridges"
+          ],
+          "explanation": "Paragraph B identifies dense electrostatic networks of oppositely charged ion pairs as salt bridges."
+        },
+        {
+          "number": 23,
+          "type": "FILL_BLANK",
+          "prompt": "Built-in error-correction function that allows archaeal Pfu polymerase to copy DNA more accurately than bacterial Taq polymerase: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "proofreading"
+          ],
+          "explanation": "Paragraph D states that archaeal Pfu polymerase incorporates an intrinsic proofreading mechanism that excises mismatched nucleotides."
+        },
+        {
+          "number": 24,
+          "type": "FILL_BLANK",
+          "prompt": "Specialized helper complexes often required for archaeal proteins to fold accurately inside recombinant hosts: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "chaperonins"
+          ],
+          "explanation": "Paragraph E notes that archaeal proteins often depend on specialized folding helpers called chaperonins."
+        },
+        {
+          "number": 25,
+          "type": "MCQ",
+          "prompt": "According to Paragraph D, how do heat- and alkali-tolerant xylanases lower the environmental footprint of paper mills?",
+          "options": [
+            "A. By converting leftover sawdust directly into renewable heating methane",
+            "B. By allowing pulp boilers to run at room temperature without steam",
+            "C. By stripping dark lignin residues so factories need far less chlorine bleach",
+            "D. By substituting raw cereal starches for harvested hardwood fibres"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. By stripping dark lignin residues so factories need far less chlorine bleach"
+          ],
+          "explanation": "Paragraph D explains that xylanases strip dark lignin residues from timber fibres, cutting harmful chlorine bleaching chemicals by up to thirty percent."
+        },
+        {
+          "number": 26,
+          "type": "MCQ",
+          "prompt": "Why do protein engineers apply directed evolution and machine learning to archaeal scaffolds, as explained in Paragraph F?",
+          "options": [
+            "A. To prevent native archaea from metabolizing corrosive sulfur inside steel tanks",
+            "B. To retain thermal durability while accelerating catalytic activity at cooler temperatures",
+            "C. To eliminate the need for folding chaperonins inside Yellowstone hot springs",
+            "D. To convert single-celled archaea into photosynthetic organisms for carbon capture"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. To retain thermal durability while accelerating catalytic activity at cooler temperatures"
+          ],
+          "explanation": "Paragraph F notes that engineers preserve thermal resilience while boosting reaction speed at gentler temperatures below 40 degrees Celsius for detergents and pharmaceuticals."
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "title": "Passage 3: Open-Plan Office Acoustics and Knowledge Worker Collaboration (Q27–40)",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "When German management consultants pioneered the concept of Burolandschaft—literally 'office landscape'—during the late 1950s, their ambition was overtly egalitarian and deeply idealistic. Sweeping away closed corridors, secretarial anterooms, and heavy executive doors, they hoped curved clusters of desks amidst potted greenery would flatten rigid corporate hierarchies and ignite spontaneous problem-solving across departments. Over the ensuing decades, however, the open-plan ideal migrated far from its airy European roots into dense rows of shared benches and low-walled cubicles. Corporate real-estate directors embraced wall-free interiors enthusiastically, motivated not merely by upbeat rhetoric about creative synergy, but also by substantial reductions in floor area per employee, lighting overhead, climate-control complexity, and interior construction costs. Today, roughly seventy percent of North American and European commercial workplaces seat knowledge workers in open layouts, anchored in the intuitive conviction that removing physical barriers automatically multiplies productive human interaction."
+        },
+        {
+          "label": "B",
+          "text": "Empirical workplace research has dealt a striking blow to that intuitive assumption. In a landmark field investigation conducted at two Fortune 500 corporate headquarters transitioning from traditional cubicles to fully open floors, Harvard Business School scholars Ethan Bernstein and Stephen Turban equipped employees with wearable sociometric badges recording physical proximity, posture, and speech while tracking corporate email and instant-messaging logs before and after renovation. Contrary to executives' forecasts, tearing down partitions caused face-to-face interaction time to drop by approximately seventy percent, whereas electronic messaging surged between twenty and fifty percent—even among teammates seated directly across the same long desk. Exposed to constant visual scrutiny and overheard chatter, staff erected defensive digital walls, slipping on noise-cancelling headphones and retreating into silent text threads to safeguard their fragile attention and personal privacy."
+        },
+        {
+          "label": "C",
+          "text": "Cognitive neuroscience illuminates why ambient office conversation degrades analytical performance far more severely than steady mechanical background sounds such as air-conditioning hums or distant street traffic. Through a well-documented mechanism termed the irrelevant speech effect, intelligible human dialogue automatically invades the brain's phonological loop—the working-memory subsystem responsible for processing verbal order during reading comprehension, software coding, and technical writing—even when listeners strive deliberately to tune nearby voices out. Because meaningful speech cannot be switched off at will, fragments of colleagues' telephone calls and hallway banter trigger involuntary attentional switching that quietly drains mental stamina, delays task resumption, and increases error rates. Compounding the disruption, rising room noise prompts speakers to elevate their own vocal volume unconsciously to remain understood, igniting an escalating acoustic spiral known to psychoacousticians as the Lombard effect."
+        },
+        {
+          "label": "D",
+          "text": "Persistent acoustic intrusion carries measurable physiological and equity tolls extending well beyond momentary frustration. Longitudinal occupational health studies across Scandinavia, Britain, and North America associate noisy, visually exposed work floors with elevated salivary cortisol concentrations, steeper afternoon exhaustion, diminished job satisfaction, and significantly higher rates of short-term sickness absence compared with enclosed or two-person offices. Crucially, open-plan friction does not burden every employee equally. Introverted staff, neurodivergent workers experiencing heightened sensory sensitivity, older employees coping with age-related auditory filtering decline, and specialists conducting prolonged analytical synthesis suffer markedly sharper drops in output and well-being than extroverted colleagues whose daily duties centre on rapid sales coordination or brief status updates. Treating uniform open seating as a neutral template therefore penalizes precisely the deep-focus tasks that modern knowledge organizations claim to prize most highly."
+        },
+        {
+          "label": "E",
+          "text": "Acoustic engineers have responded to mounting worker dissatisfaction with an array of architectural retrofits, ranging from suspended felt ceiling baffles and fabric-wrapped wall panels to electronic sound-masking arrays that emit gentle, airflow-like broadband noise designed to blur speech clarity across distances. Field measurements confirm that carefully calibrated sound masking can shrink the radius of distracting overheard speech from fifteen metres down to roughly five metres, restoring a modest pocket of perceived privacy without altering structural partitions. Even so, acousticians caution that hardware treatments alone rarely rescue overcrowded benching layouts where desks sit elbow-to-elbow beneath reflective glass facades. Without explicit behavioural norms—such as relocating lengthy telephone conversations and video meetings into enclosed acoustic booths—even premium absorptive ceilings quickly become saturated during peak mid-morning hours, leaving staff reaching once more for headphones."
+        },
+        {
+          "label": "F",
+          "text": "In light of this converging behavioural and neurological evidence, framing workplace architecture as a binary choice between wall-free warehouses and isolating private corridors misses the fundamental nature of contemporary knowledge work. Analytical professions are inherently rhythmic, alternating across the workday between energetic team brainstorming and solitary concentration that requires genuine acoustic sanctuary. Rather than swinging pendulum-like back to rigid walled silos, the most resilient organizations are embracing activity-based zoning: pairing quiet library-style rooms for uninterrupted focus with glass-fronted call pods, flexible project tables, and lively social lounges reserved for informal exchange. Ultimately, authentic collaboration flourishes not when workers are stripped of walls and privacy, but when employers grant them practical autonomy to choose the acoustic setting that matches each task at hand."
+        }
+      ],
+      "questions": [
+        {
+          "number": 27,
+          "type": "YNNG",
+          "prompt": "Cutting property and fit-out expenses was one reason corporations adopted wall-free office layouts so widely.",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "YES"
+          ],
+          "explanation": "Paragraph A states corporate real-estate directors embraced wall-free interiors partly for substantial reductions in floor area, lighting overhead, and construction costs."
+        },
+        {
+          "number": 28,
+          "type": "YNNG",
+          "prompt": "Bernstein and Turban discovered that removing cubicle walls substantially increased how often colleagues spoke in person.",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "NO"
+          ],
+          "explanation": "Paragraph B reports that tearing down partitions caused face-to-face interaction time to drop by approximately seventy percent."
+        },
+        {
+          "number": 29,
+          "type": "YNNG",
+          "prompt": "Constant ventilation hums impair reading and coding tasks just as heavily as understandable nearby conversations.",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "NO"
+          ],
+          "explanation": "Paragraph C explains that intelligible human dialogue degrades analytical performance far more severely than steady mechanical sounds such as air-conditioning hums."
+        },
+        {
+          "number": 30,
+          "type": "YNNG",
+          "prompt": "Employees who rely on noise-cancelling headphones throughout the workday face an elevated risk of permanent hearing loss.",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "NOT GIVEN"
+          ],
+          "explanation": "Paragraph B and Paragraph E mention headphones, but Paragraph A through Paragraph F never discuss permanent hearing loss."
+        },
+        {
+          "number": 31,
+          "type": "YNNG",
+          "prompt": "The writer argues that genuine teamwork thrives best when staff can choose workspaces suited to the acoustic demands of each activity.",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "YES"
+          ],
+          "explanation": "Paragraph F concludes that authentic collaboration flourishes when employers grant workers practical autonomy to choose the acoustic setting matching each task."
+        },
+        {
+          "number": 32,
+          "type": "FILL_BLANK",
+          "prompt": "Wearable tracking devices worn by Fortune 500 employees to record movement and speech in the Harvard study: ______ (NO MORE THAN TWO WORDS)",
+          "options": [],
+          "accepted_answers": [
+            "sociometric badges"
+          ],
+          "explanation": "Paragraph B notes that Bernstein and Turban equipped employees with wearable sociometric badges."
+        },
+        {
+          "number": 33,
+          "type": "FILL_BLANK",
+          "prompt": "Working-memory component involuntarily disrupted by intelligible background conversation: ______ (NO MORE THAN TWO WORDS)",
+          "options": [],
+          "accepted_answers": [
+            "phonological loop"
+          ],
+          "explanation": "Paragraph C states that intelligible human dialogue automatically invades the brain's phonological loop."
+        },
+        {
+          "number": 34,
+          "type": "FILL_BLANK",
+          "prompt": "Stress-linked hormone detected at elevated salivary concentrations among workers on noisy open floors: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "cortisol"
+          ],
+          "explanation": "Paragraph D associates noisy, visually exposed work floors with elevated salivary cortisol concentrations."
+        },
+        {
+          "number": 35,
+          "type": "FILL_BLANK",
+          "prompt": "Reduced radius, in metres, to which calibrated electronic sound masking can shrink distracting speech intelligibility: ______ metres (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "5",
+            "five"
+          ],
+          "explanation": "Paragraph E notes that calibrated sound masking can shrink the radius of distracting overheard speech from fifteen metres down to roughly five metres."
+        },
+        {
+          "number": 36,
+          "type": "FILL_BLANK",
+          "prompt": "Design framework endorsed by the writer that pairs quiet focus rooms with call pods and social lounges: ______ (NO MORE THAN THREE WORDS)",
+          "options": [],
+          "accepted_answers": [
+            "activity-based zoning",
+            "activity based zoning"
+          ],
+          "explanation": "Paragraph F explains that resilient organizations are embracing activity-based zoning to accommodate varied acoustic needs."
+        },
+        {
+          "number": 37,
+          "type": "MCQ",
+          "prompt": "According to Paragraph B, how did employees adapt after their offices shifted from cubicles to fully open floors?",
+          "options": [
+            "A. They organized more spontaneous standing meetings beside shared benches.",
+            "B. They shifted working hours earlier to avoid peak afternoon noise.",
+            "C. They discontinued email in favour of quick face-to-face check-ins.",
+            "D. They wore headphones and moved communication onto private electronic channels."
+          ],
+          "accepted_answers": [
+            "D",
+            "D. They wore headphones and moved communication onto private electronic channels."
+          ],
+          "explanation": "Paragraph B describes staff donning noise-cancelling headphones and retreating into silent digital text threads, causing electronic messaging to surge."
+        },
+        {
+          "number": 38,
+          "type": "MCQ",
+          "prompt": "What phenomenon is identified as the 'Lombard effect' in Paragraph C?",
+          "options": [
+            "A. Speakers unconsciously raising their voices as ambient noise grows, amplifying room volume further",
+            "B. Listeners gradually adapting to overheard telephone calls after repeated daily exposure",
+            "C. Mechanical ventilation systems cancelling out low-pitched vocal frequencies",
+            "D. Employees recalling overheard speech fragments more vividly than written notes"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Speakers unconsciously raising their voices as ambient noise grows, amplifying room volume further"
+          ],
+          "explanation": "Paragraph C defines the Lombard effect as speakers unconsciously elevating their vocal volume in rising noise, igniting an escalating acoustic spiral."
+        },
+        {
+          "number": 39,
+          "type": "MCQ",
+          "prompt": "Why do acousticians warn in Paragraph E that ceiling baffles and sound-masking systems cannot fix overcrowded floors alone?",
+          "options": [
+            "A. Broadband sound masking causes chronic headaches in neurodivergent employees.",
+            "B. Fabric panels absorb airflow hums while reflecting high-frequency voices.",
+            "C. Absorptive hardware becomes overwhelmed unless supported by clear etiquette on moving calls.",
+            "D. Installing ceiling baffles costs more than building permanent masonry offices."
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Absorptive hardware becomes overwhelmed unless supported by clear etiquette on moving calls."
+          ],
+          "explanation": "Paragraph E warns that without explicit behavioural norms such as moving lengthy calls to enclosed booths, even premium absorptive ceilings quickly become saturated."
+        },
+        {
+          "number": 40,
+          "type": "MCQ",
+          "prompt": "Which title best summarizes the central argument of the entire passage?",
+          "options": [
+            "A. Why German Architectural Movements Abandoned Acoustic Engineering",
+            "B. Beyond Open-Plan Dogma: Matching Office Acoustics to Knowledge Work",
+            "C. How Instant Messaging Replaced Physical Offices Across Fortune 500 Firms",
+            "D. Eliminating Spontaneous Conversation to Lower Corporate Sickness Absence"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Beyond Open-Plan Dogma: Matching Office Acoustics to Knowledge Work"
+          ],
+          "explanation": "Paragraph A through Paragraph F critique rigid wall-free office assumptions via behavioural and acoustic evidence and conclude in favour of flexible activity-based zoning."
+        }
+      ]
+    }
+  ]
+}

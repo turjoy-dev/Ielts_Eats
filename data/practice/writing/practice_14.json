@@ -1,0 +1,52 @@
+{
+  "mock_number": 14,
+  "slug": "writing-hard-practice-14",
+  "title": "Hard Practice Writing 14: Civic Trust Demographics & Deliberative Assemblies",
+  "exam_track": "Academic",
+  "pool_type": "practice_bank",
+  "difficulty_tier": "hard_band9",
+  "duration_minutes": 60,
+  "task1": {
+    "slug": "t1-p14-democratic-institution-trust-cohorts",
+    "task_type": "TASK_1",
+    "exam_track": "Academic",
+    "pool_type": "practice_bank",
+    "difficulty_tier": "hard_band9",
+    "category": "Bar Chart",
+    "title": "Public Confidence in Four Democratic Institutions Across Five Age Cohorts (2025)",
+    "prompt_text": "The grouped bar chart compares the percentage of adult respondents reporting high or moderate confidence in four core democratic institutions across five age cohorts in a cross-national civic governance survey conducted in 2025.\n\nSummarize the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.",
+    "chart_data_json": {
+      "type": "bar_chart",
+      "caption": "Respondents Reporting High or Moderate Institutional Confidence by Age Cohort (%, 2025)",
+      "unit": "% expressing confidence",
+      "categories": [
+        "18–29",
+        "30–44",
+        "45–59",
+        "60–74",
+        "75+"
+      ],
+      "series": [
+        { "name": "Independent Judiciary", "values": [58, 63, 61, 59, 54] },
+        { "name": "Local Municipal Councils", "values": [33, 51, 59, 56, 48] },
+        { "name": "National Legislature", "values": [21, 31, 38, 49, 44] },
+        { "name": "Public Broadcast Media", "values": [28, 39, 47, 58, 69] }
+      ]
+    },
+    "min_words": 150,
+    "recommended_minutes": 20
+  },
+  "task2": {
+    "slug": "t2-p14-legislative-trust-citizens-assemblies",
+    "task_type": "TASK_2",
+    "exam_track": "Academic",
+    "pool_type": "practice_bank",
+    "difficulty_tier": "hard_band9",
+    "category": "Problem & Solution",
+    "title": "Eroding Public Trust in National Legislatures & Deliberative Citizens' Assemblies",
+    "prompt_text": "Public confidence in elected national legislatures has declined steadily across many established democracies, particularly among younger adults who view partisan parliaments as gridlocked and detached from long-term social challenges.\n\nWhat underlying causes account for this erosion of trust in national legislatures, and to what extent can randomly selected deliberative citizens' assemblies offer an effective remedy for restoring democratic legitimacy?\n\nWrite at least 250 words.",
+    "chart_data_json": null,
+    "min_words": 250,
+    "recommended_minutes": 40
+  }
+}

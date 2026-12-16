@@ -1,0 +1,48 @@
+{
+  "mock_number": 17,
+  "slug": "writing-hard-practice-17",
+  "title": "Hard Practice Writing 17: Enzymatic Textile Depolymerization & Fast Fashion",
+  "exam_track": "Academic",
+  "pool_type": "practice_bank",
+  "difficulty_tier": "hard_band9",
+  "duration_minutes": 60,
+  "task1": {
+    "slug": "t1-p17-enzymatic-polyester-cotton-depolymerization-process",
+    "task_type": "TASK_1",
+    "exam_track": "Academic",
+    "pool_type": "practice_bank",
+    "difficulty_tier": "hard_band9",
+    "category": "Process",
+    "title": "Seven-Stage Biological Enzymatic Separation of Blended Polyester-Cotton Waste into Virgin Yarn",
+    "prompt_text": "The process diagram illustrates the seven sequential stages by which post-consumer polyester-cotton blended garments are biologically separated using specialized enzymes, including a cross-flow enzyme recovery and recirculation loop, to yield virgin-grade polyester yarn alongside a secondary glucose stream.\n\nSummarize the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.",
+    "chart_data_json": {
+      "type": "process",
+      "caption": "Closed-Loop Enzymatic Depolymerization of Blended Polyester-Cotton Textiles into Virgin Yarn",
+      "is_cycle": true,
+      "steps": [
+        "1. Near-Infrared Optical Sorting & Shredding: Discarded poly-cotton garments pass under near-infrared scanners that eject elastane, buttons, and zippers before mechanical shredders cut the clean blend into uniform 5 mm fiber flock.",
+        "2. Mild Alkaline Swelling & Dye Stripping: Shredded fiber flock is steeped in a warm dilute alkaline bath to swell crystalline cellulose microfibrils and strip surface dyes prior to enzymatic contact.",
+        "3. Selective Cellulase Hydrolysis: In a 50°C stirred bioreactor, cellulase enzymes selectively cleave cotton cellulose into soluble glucose syrup while leaving intact polyester filaments suspended in the slurry.",
+        "4. Rotary Solid-Liquid Filtration: Pressurized drum filters draw off the clarified glucose liquor for external fermentation into bio-ethanol, while washed polyester solids advance to the second reactor.",
+        "5. Thermostable PETase Depolymerization: Purified polyester fibers are exposed at 65°C to engineered PETase hydrolases that break polymer chains completely into pure terephthalic acid (PTA) and ethylene glycol monomers.",
+        "6. Ultrafiltration Enzyme Recovery Loop: Cross-flow ceramic ultrafiltration membranes capture over 92% of active cellulase and PETase proteins from spent broths, concentrating and recirculating them back to Stages 3 and 5.",
+        "7. Monomer Crystallization & Virgin Melt-Spinning: Recovered PTA and ethylene glycol undergo vacuum crystallization, repolymerization into virgin-grade rPET pellets, and high-speed melt-spinning into continuous filament yarn."
+      ]
+    },
+    "min_words": 150,
+    "recommended_minutes": 20
+  },
+  "task2": {
+    "slug": "t2-p17-fast-fashion-tariffs-vs-textile-recycling",
+    "task_type": "TASK_2",
+    "exam_track": "Academic",
+    "pool_type": "practice_bank",
+    "difficulty_tier": "hard_band9",
+    "category": "Discussion (Both Views)",
+    "title": "Taxing Ultra-Fast-Fashion Imports vs Subsidizing Automated Textile Recycling",
+    "prompt_text": "Rapidly turning online apparel platforms have flooded global markets with inexpensive synthetic-blend garments that are worn only a few times before entering landfills or incinerators. Some environmental policymakers contend that governments should impose heavy environmental tariffs on ultra-fast-fashion imports to suppress disposable clothing demand at the point of sale. Others argue that steep border taxes disproportionately harm lower-income households and that public resources would be far better spent building automated optical sorting and enzymatic textile recycling facilities.\n\nDiscuss both these views and give your own opinion.\n\nWrite at least 250 words.",
+    "chart_data_json": null,
+    "min_words": 250,
+    "recommended_minutes": 40
+  }
+}

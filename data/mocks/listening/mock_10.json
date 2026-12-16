@@ -1,0 +1,794 @@
+{
+  "mock_number": 10,
+  "exam_standard": "2026 CD-IELTS",
+  "pool_type": "full_mock",
+  "difficulty_tier": "standard",
+  "slug": "listening-full-mock-10",
+  "title": "Listening Mock 10 — Wedding Catering Quote, Railway Heritage Park & Coral Cryopreservation",
+  "duration_minutes": 30,
+  "sections_json": [
+    {
+      "part": 1,
+      "title": "Part 1: Vegetarian Wedding Banquet Catering Enquiry (Q1–10)",
+      "context": "You will hear a telephone conversation between an events catering coordinator and a customer enquiring about vegetarian catering for a family wedding banquet.",
+      "script_turns": [
+        {
+          "speaker": "Coordinator",
+          "text": "Good morning, Saffron and Sage Events Catering in Bristol, Harriet speaking. How can I help you today?"
+        },
+        {
+          "speaker": "Caller",
+          "text": "Hello Harriet, I'm calling to get a quote for a vegetarian wedding banquet we're organising for my younger sister later this year. A colleague recommended your seasonal menus after her anniversary dinner."
+        },
+        {
+          "speaker": "Coordinator",
+          "text": "Oh, how lovely — congratulations to your sister! I'd be delighted to put a bespoke quote together for you. First, let's get a name for the enquiry sheet. Shall I put it under your sister's future married name or your family surname?"
+        },
+        {
+          "speaker": "Caller",
+          "text": "Let's put it under my surname since I'm handling the invoices rather than her fiancé, whose surname is Gallagher. Mine is Rohan Deshmukh — that's D-E-S-H-M-U-K-H."
+        },
+        {
+          "speaker": "Coordinator",
+          "text": "Deshmukh, got that. Now, which weekend are you looking at? September is filling up remarkably quickly this year."
+        },
+        {
+          "speaker": "Caller",
+          "text": "We'd originally reserved the venue for Saturday 12 September — wait, sorry, the registrar had a clash, so we shifted everything back by a week. The confirmed banquet date is Saturday 19 September."
+        },
+        {
+          "speaker": "Coordinator",
+          "text": "Saturday 19 September — let me check our kitchen calendar. Brilliant, we still have one senior brigade free that weekend. Where is the reception being held, and do you have the delivery postcode?"
+        },
+        {
+          "speaker": "Caller",
+          "text": "It's at Redland Garden Pavilion. The postcode is BS8 2LT — no, hang on, that's my own flat in Clifton! Let me read the hire contract properly: the pavilion postcode is BS6 5QR."
+        },
+        {
+          "speaker": "Coordinator",
+          "text": "BS6 5QR, I know Redland Pavilion well — easy van access round the back. Roughly how many guests are you expecting?"
+        },
+        {
+          "speaker": "Caller",
+          "text": "Initially we budgeted for 140 people, though my parents invited a few extra relatives from Leicester, taking the total headcount to 165. Actually, 15 of those are young children under eight who'll have a simpler pasta tray, so we need a quote for 150 adult covers."
+        },
+        {
+          "speaker": "Coordinator",
+          "text": "150 adult covers, understood. We offer three vegetarian banquet styles. Our formal three-course plated dinner is £68 per adult, our self-service buffet is £46, and our family-style sharing platters — brought hot to the centre of each table — come in at £54 per adult."
+        },
+        {
+          "speaker": "Caller",
+          "text": "A buffet gets far too hectic when elderly grandparents are queuing up, and formal plated meals can feel a bit stiff for a family celebration. Let's definitely go with the sharing platters at £54 per adult — passing bowls around always sparks relaxed conversation across generations."
+        },
+        {
+          "speaker": "Coordinator",
+          "text": "It really does, and the colours of roasted aubergine, saffron pilaf, and caramelised squash look wonderful on long tables. Are there any severe food allergies we must keep completely out of the prep kitchen?"
+        },
+        {
+          "speaker": "Caller",
+          "text": "One cousin avoids dairy, so a couple of vegan side dishes would be grand. However, the groom's mother has a severe anaphylactic allergy to sesame, so we can't have tahini, toasted seeds, or sesame oil anywhere in the banquet menu at all."
+        },
+        {
+          "speaker": "Coordinator",
+          "text": "No sesame whatsoever — I'll flag that in red for our head chef so the entire menu is completely sesame-free. What about drinks? Many families bring their own spiced mango lassi or botanical soft drinks."
+        },
+        {
+          "speaker": "Caller",
+          "text": "Yes, my uncle wants to bring homemade rose sherbet and spiced elderflower cordial. Do you charge per-bottle corkage on soft drinks?"
+        },
+        {
+          "speaker": "Coordinator",
+          "text": "Not for non-alcoholic drinks, no — there's no corkage fee and no venue bar surcharge. If you'd like us to supply chilled glassware and staff to keep jugs topped up, we just add a flat £180 glassware and chilling fee."
+        },
+        {
+          "speaker": "Caller",
+          "text": "That's really fair — let's include that. How do we secure the date, and when can we arrange a tasting?"
+        },
+        {
+          "speaker": "Coordinator",
+          "text": "We used to ask for a 30 percent advance, though we recently changed to a flat deposit of £450 to lock in the kitchen team, with the balance due four weeks before the wedding. For the tasting, we've got Tuesday 4 August open at 6 p.m. for up to four family members. You don't need to bring tablecloths or final guest lists yet — just bring a copy of the pavilion's kitchen layout plan so our chef can check the electrical sockets for our mobile warming ovens."
+        }
+      ],
+      "questions": [
+        {
+          "number": 1,
+          "type": "FILL_BLANK",
+          "prompt": "Family surname recorded for the wedding catering booking: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "Deshmukh"
+          ],
+          "explanation": "Gallagher is the fiancé's surname; Rohan asks to register the booking under his surname, Deshmukh (D-E-S-H-M-U-K-H)."
+        },
+        {
+          "number": 2,
+          "type": "FILL_BLANK",
+          "prompt": "Confirmed date of the vegetarian wedding banquet: ______ September (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "19"
+          ],
+          "explanation": "They originally reserved 12 September, but a registrar clash shifted the banquet by a week to Saturday 19 September."
+        },
+        {
+          "number": 3,
+          "type": "FILL_BLANK",
+          "prompt": "Delivery postcode for Redland Garden Pavilion: ______ (WRITE LETTERS AND NUMBERS)",
+          "options": [],
+          "accepted_answers": [
+            "BS6 5QR"
+          ],
+          "explanation": "Rohan mistakenly starts with his home postcode BS8 2LT before correcting himself to the pavilion postcode BS6 5QR."
+        },
+        {
+          "number": 4,
+          "type": "FILL_BLANK",
+          "prompt": "Number of adult banquet covers included in the catering quote: ______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "150"
+          ],
+          "explanation": "Total headcount rose from 140 to 165, but subtracting 15 young children leaves 150 adult covers."
+        },
+        {
+          "number": 5,
+          "type": "MCQ",
+          "prompt": "Why does Rohan choose the family-style sharing platters for the wedding banquet?",
+          "options": [
+            "A. It is the lowest-priced menu format available from the caterer",
+            "B. It removes the need for kitchen staff to supply serving bowls",
+            "C. It promotes relaxed conversation among relatives of different ages"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. It promotes relaxed conversation among relatives of different ages"
+          ],
+          "explanation": "Rohan rejects the cheaper buffet as hectic and the plated meal as stiff, choosing sharing platters because passing bowls sparks relaxed conversation across generations."
+        },
+        {
+          "number": 6,
+          "type": "FILL_BLANK",
+          "prompt": "Quoted price per adult guest for the sharing-platter menu: £______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "54"
+          ],
+          "explanation": "Plated service is £68 and the buffet is £46; the chosen sharing-platter service costs £54 per adult."
+        },
+        {
+          "number": 7,
+          "type": "FILL_BLANK",
+          "prompt": "Allergen that must be completely excluded from all banquet dishes: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "sesame"
+          ],
+          "explanation": "While one cousin avoids dairy, the groom's mother has a severe anaphylactic allergy to sesame, requiring a completely sesame-free menu."
+        },
+        {
+          "number": 8,
+          "type": "MCQ",
+          "prompt": "What charge applies if the family brings homemade non-alcoholic drinks and asks the caterer to serve them?",
+          "options": [
+            "A. A single flat fee covering chilled glassware and pouring service",
+            "B. A per-bottle corkage fee matching standard wine service",
+            "C. A mandatory bar-licence surcharge imposed by the pavilion"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. A single flat fee covering chilled glassware and pouring service"
+          ],
+          "explanation": "Harriet explains there is no corkage or bar surcharge on soft drinks, only a flat £180 glassware and chilling fee."
+        },
+        {
+          "number": 9,
+          "type": "FILL_BLANK",
+          "prompt": "Initial booking deposit needed to reserve the catering team: £______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "450"
+          ],
+          "explanation": "The caterer replaced its old 30 percent advance with a flat booking deposit of £450."
+        },
+        {
+          "number": 10,
+          "type": "MCQ",
+          "prompt": "What does Harriet ask Rohan to bring to the tasting appointment on Tuesday 4 August?",
+          "options": [
+            "A. Fabric swatches of the wedding tablecloths for colour matching",
+            "B. A pavilion kitchen layout showing electrical access for warming ovens",
+            "C. A finalised seating chart listing every guest's dietary request"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. A pavilion kitchen layout showing electrical access for warming ovens"
+          ],
+          "explanation": "Harriet states he does not need tablecloths or guest lists yet, only the pavilion's kitchen layout plan so the chef can check sockets for mobile warming ovens."
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "title": "Part 2: Pendle Valley Historic Steam Railway Park Orientation (Q11–20)",
+      "context": "You will hear a heritage park manager welcoming visitors to the Pendle Valley Steam Railway Park and describing the park's facilities and layout map.",
+      "script_turns": [
+        {
+          "speaker": "Park Manager",
+          "text": "Good morning everyone, and welcome aboard here at Pendle Valley Steam Railway Park! I'm Malcolm, the site operations manager, and before you head off to explore the platforms, let me share a bit of history, a few timetable changes for today, and a quick walkthrough of your folded park map."
+        },
+        {
+          "speaker": "Park Manager",
+          "text": "Many guidebooks print the wrong founding date for this valley line, confusing it with 1898, when the first excursion passenger carriages began running up from Manchester. Actually, the track originally opened fifteen years earlier in 1883 as a rugged freight branch hauling crushed limestone out of Pendle Quarry. Commercial traffic eventually ended in 1964, and local railway volunteers spent two decades rebuilding the embankments by hand before reopening the heritage line."
+        },
+        {
+          "speaker": "Park Manager",
+          "text": "Now, a couple of important operational updates for today's visit. If you checked our website last week, you probably saw our flagship green express engine, Iron Duke, rostered to pull the morning train. Don't believe the social-media rumours about a coal shortage or a northern embankment landslide — the tracks are spotless! Instead, our boiler inspectors spotted a tiny hairline leak on a brass pressure valve during yesterday's warm-up check, so mechanics are letting her cool down to replace the gasket. In her place, our sturdy tank locomotive Silver Fern will haul every morning departure."
+        },
+        {
+          "speaker": "Park Manager",
+          "text": "We've also adjusted our morning demonstration schedule slightly. The guided footplate talk — where our fireman explains how coal stoking and water injectors balance steam pressure — has moved from 10:45 to 11:15 so passengers arriving on the valley bus don't miss the opening demonstration. And while you're strolling past the active coal stage, please follow one strict safety rule: photography is completely fine and you don't need a high-visibility jacket on public walkways, however you must wait behind the yellow timber barrier until the duty signalman lowers the green hand-flag rather than stepping across as soon as a whistle fades."
+        },
+        {
+          "speaker": "Park Manager",
+          "text": "Before we look at the map, do pause inside our newly restored Victorian waiting room on Platform One. Its original 1890s corrugated zinc canopy had rusted right through, and we'd originally costed out lightweight fibreglass sheets to replace it. Fortunately, a regional heritage grant allowed our carpenters to finish the canopy last winter using authentic hand-split slate to match the neighbouring booking hall."
+        },
+        {
+          "speaker": "Park Manager",
+          "text": "Right then, unfold your park map showing six lettered zones, A through F, arranged around the Central Turntable Yard just beyond this South Entrance archway. As soon as you step through the ticket archway and look immediately to your right along the eastern edge of the turntable yard, you'll spot Zone D. That timber-framed building used to store spare oak sleepers, though our volunteers recently transformed it into the Victorian Signal-Box Museum, complete with working cast-iron interlocking levers."
+        },
+        {
+          "speaker": "Park Manager",
+          "text": "Walk straight ahead from the entrance past the spinning turntable itself, directly north beside the tall red-brick water tower, and you'll reach Zone A — that's our live Boiler Restoration Workshop, where an overhead gallery lets you watch apprentices riveting smokeboxes safely from above. Glancing to the northeast corner overlooking the stone river viaduct, Zone C is our open-air Picnic Orchard, which is lovely if you've packed sandwiches."
+        },
+        {
+          "speaker": "Park Manager",
+          "text": "Now look directly across the turntable tracks to the western edge, straight opposite Zone D: that long gravel spur is Zone F, our Narrow-Gauge Timber Siding, where miniature quarry wagons demonstrate how Victorian brake-men slowed heavy loads downhill. Just south of there in the southwest corner, tucked right beside the original goods platform, sits Zone E — our Heritage Refreshment Carriage. Rather than the old brick cafe near the coach park, which is closed this month for rewiring, hot tea and fruit scones are now served inside a restored 1930s teak dining car. Finally, head up to the northwest corner behind the stone ash pit to find Zone B, the Model Railway Exhibition Hall, which houses a thirty-metre working scale replica of the entire Pennine valley."
+        }
+      ],
+      "questions": [
+        {
+          "number": 11,
+          "type": "FILL_BLANK",
+          "prompt": "Year the Pendle Valley line originally opened to transport limestone freight: ______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "1883"
+          ],
+          "explanation": "1898 was when passenger carriages began and 1964 was closure; the freight line originally opened in 1883."
+        },
+        {
+          "number": 12,
+          "type": "MCQ",
+          "prompt": "Why is the flagship locomotive Iron Duke not pulling the morning trains today?",
+          "options": [
+            "A. Engineers are fixing a minor brass valve leak detected during inspection",
+            "B. Heavy rain triggered an embankment slip along the northern section",
+            "C. A delayed freight consignment left the coal yard short of fuel"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Engineers are fixing a minor brass valve leak detected during inspection"
+          ],
+          "explanation": "Malcolm dismisses coal-shortage and landslide rumours, explaining inspectors found a hairline leak on a brass pressure valve needing a gasket replacement."
+        },
+        {
+          "number": 13,
+          "type": "FILL_BLANK",
+          "prompt": "Revised start time for the guided footplate demonstration: ______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "11:15"
+          ],
+          "explanation": "The footplate talk was moved from 10:45 to 11:15 to accommodate visitors arriving on the valley bus."
+        },
+        {
+          "number": 14,
+          "type": "MCQ",
+          "prompt": "What safety instruction must visitors follow at the track crossing near the coal stage?",
+          "options": [
+            "A. Collect a high-visibility vest before stepping onto the walkways",
+            "B. Put away cameras while locomotives are refuelling nearby",
+            "C. Wait behind the yellow barrier until the signalman lowers the green flag"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Wait behind the yellow barrier until the signalman lowers the green flag"
+          ],
+          "explanation": "Cameras are permitted and vests are unnecessary, but visitors must wait behind the yellow timber barrier until the signalman lowers the green hand-flag."
+        },
+        {
+          "number": 15,
+          "type": "FILL_BLANK",
+          "prompt": "Roofing material finally used to restore the Platform One waiting-room canopy: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "slate"
+          ],
+          "explanation": "After replacing rusted zinc and passing over fibreglass, carpenters finished the canopy using hand-split slate."
+        },
+        {
+          "number": 16,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Where is the Victorian Signal-Box Museum located?",
+          "options": [
+            "A. Zone A (Directly north of turntable beside the brick water tower)",
+            "B. Zone B (Northwest corner behind the stone ash pit)",
+            "C. Zone C (Northeast corner overlooking the stone river viaduct)",
+            "D. Zone D (East edge of turntable, immediately right of ticket archway)",
+            "E. Zone E (Southwest corner beside the original goods platform)",
+            "F. Zone F (West edge of turntable directly opposite Zone D)"
+          ],
+          "accepted_answers": [
+            "D",
+            "D. Zone D (East edge of turntable, immediately right of ticket archway)"
+          ],
+          "explanation": "Immediately to the right of the ticket archway along the eastern edge of the turntable yard sits Zone D, the Victorian Signal-Box Museum."
+        },
+        {
+          "number": 17,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Which zone houses the Boiler Restoration Workshop?",
+          "options": [
+            "A. Zone A (Directly north of turntable beside the brick water tower)",
+            "B. Zone B (Northwest corner behind the stone ash pit)",
+            "C. Zone C (Northeast corner overlooking the stone river viaduct)",
+            "D. Zone D (East edge of turntable, immediately right of ticket archway)",
+            "E. Zone E (Southwest corner beside the original goods platform)",
+            "F. Zone F (West edge of turntable directly opposite Zone D)"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Zone A (Directly north of turntable beside the brick water tower)"
+          ],
+          "explanation": "Directly north of the turntable beside the red-brick water tower stands Zone A, the Boiler Restoration Workshop."
+        },
+        {
+          "number": 18,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Where is the Narrow-Gauge Timber Siding situated?",
+          "options": [
+            "A. Zone A (Directly north of turntable beside the brick water tower)",
+            "B. Zone B (Northwest corner behind the stone ash pit)",
+            "C. Zone C (Northeast corner overlooking the stone river viaduct)",
+            "D. Zone D (East edge of turntable, immediately right of ticket archway)",
+            "E. Zone E (Southwest corner beside the original goods platform)",
+            "F. Zone F (West edge of turntable directly opposite Zone D)"
+          ],
+          "accepted_answers": [
+            "F",
+            "F. Zone F (West edge of turntable directly opposite Zone D)"
+          ],
+          "explanation": "Across the tracks on the western edge directly opposite Zone D lies Zone F, the Narrow-Gauge Timber Siding."
+        },
+        {
+          "number": 19,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Where can visitors find the Heritage Refreshment Carriage?",
+          "options": [
+            "A. Zone A (Directly north of turntable beside the brick water tower)",
+            "B. Zone B (Northwest corner behind the stone ash pit)",
+            "C. Zone C (Northeast corner overlooking the stone river viaduct)",
+            "D. Zone D (East edge of turntable, immediately right of ticket archway)",
+            "E. Zone E (Southwest corner beside the original goods platform)",
+            "F. Zone F (West edge of turntable directly opposite Zone D)"
+          ],
+          "accepted_answers": [
+            "E",
+            "E. Zone E (Southwest corner beside the original goods platform)"
+          ],
+          "explanation": "In the southwest corner beside the original goods platform sits Zone E, where tea and scones are served inside a restored 1930s dining car."
+        },
+        {
+          "number": 20,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Which zone contains the Model Railway Exhibition Hall?",
+          "options": [
+            "A. Zone A (Directly north of turntable beside the brick water tower)",
+            "B. Zone B (Northwest corner behind the stone ash pit)",
+            "C. Zone C (Northeast corner overlooking the stone river viaduct)",
+            "D. Zone D (East edge of turntable, immediately right of ticket archway)",
+            "E. Zone E (Southwest corner beside the original goods platform)",
+            "F. Zone F (West edge of turntable directly opposite Zone D)"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Zone B (Northwest corner behind the stone ash pit)"
+          ],
+          "explanation": "In the northwest corner behind the stone ash pit sits Zone B, the Model Railway Exhibition Hall."
+        }
+      ]
+    },
+    {
+      "part": 3,
+      "title": "Part 3: Seminar Debate on Drone Thermal Imaging of Roof Heat Loss (Q21–30)",
+      "context": "You will hear two environmental-engineering students, Tariq and Freya, discussing their drone thermal-imaging survey of residential roof heat loss with their seminar tutor, Dr. Patel.",
+      "script_turns": [
+        {
+          "speaker": "Dr. Patel",
+          "text": "Come in, both of you. I've read your draft methods section on the municipal drone thermography pilot. Before we look at the four housing streets you mapped, let's clarify why your entire November test dataset had to be scrapped."
+        },
+        {
+          "speaker": "Tariq",
+          "text": "Well, initially I blamed the gusty autumn winds for blurring the radiometric frames, and our spare battery pack did drop voltage faster than advertised in cold air."
+        },
+        {
+          "speaker": "Freya",
+          "text": "Actually, our gimbal stabilised those frames cleanly enough — the real culprit was solar gain. Because we flew at 7 p.m. after a crisp sunny afternoon, dark clay roof tiles were still radiating stored daytime warmth, which completely disguised genuine heat escaping from heated attics underneath. Once we switched to pre-dawn flights before sunrise, the contrast sharpened immediately."
+        },
+        {
+          "speaker": "Dr. Patel",
+          "text": "A classic thermography trap, and good that you caught it. Now, the borough council's sustainability officer emailed me asking whether we can publish your raw colour-coded roof maps on a public postcode portal next month. Tariq, you seemed keen earlier?"
+        },
+        {
+          "speaker": "Tariq",
+          "text": "I thought letting residents zoom straight into their own bright-red roof would motivate them to apply for insulation grants right away — and our aviation permits already allow street-level aggregation."
+        },
+        {
+          "speaker": "Dr. Patel",
+          "text": "I understand the appeal, yet I'm genuinely uneasy about dumping raw thermal overlays online without expert interpretation. Laypeople regularly misread bright or dark false-colour patches as poor insulation when surface material is to blame — and worse, publishing unverified roof ratings could unfairly single out low-income private tenants who can't even control their landlord's maintenance."
+        },
+        {
+          "speaker": "Freya",
+          "text": "That's a fair point — anonymised street summaries paired with private letters to homeowners make far more sense. Let's walk through what we actually found across the four residential streets in January. First up, the Victorian Terraced Rows along Oak Street."
+        },
+        {
+          "speaker": "Tariq",
+          "text": "Looking purely at the aerial heat plumes along the roof ridges, I originally guessed unsealed dormer-window frames were bleeding warm air. Wait — Freya reminded me Oak Street terraces don't even have front dormers! When we inspected two lofts from inside, we discovered cracked ridge tiles had let winter rain soak the mineral-wool batting, and damp wool loses nearly half its insulating resistance."
+        },
+        {
+          "speaker": "Dr. Patel",
+          "text": "Fascinating — moisture intrusion masquerading as missing insulation. What happened over on Canal Close, with those 1960s flat-roofed maisonettes?"
+        },
+        {
+          "speaker": "Freya",
+          "text": "They looked bizarrely freezing around the roof edges — colder than the ambient night air, which is physically impossible for a heated building. It turned out to be an emissivity artefact: shiny zinc flashing around the parapet was reflecting the clear, freezing night sky like a mirror, creating false cold spots on the infrared sensor."
+        },
+        {
+          "speaker": "Dr. Patel",
+          "text": "Textbook physics. And what about the newer Meadow View timber-frame townhouses?"
+        },
+        {
+          "speaker": "Tariq",
+          "text": "Honestly, I'd predicted the ventilation grilles under the eaves would glow warm because neighbours complained of draughts. However, the calibrated scans showed zero measurable heat escape from those eaves vents — the continuous airtightness membrane was performing exactly as designed, so any indoor chill must stem from ground-floor patio doors instead."
+        },
+        {
+          "speaker": "Freya",
+          "text": "Whereas on Birch Avenue — our 1930s semi-detached houses — the opposite surprised us. Almost every resident assured us they'd laid thick fibreglass loft rolls five years ago, yet their roofs glowed stubbornly warm. Going up into the attics revealed people had screwed chipboard walkways straight onto the joists and stacked heavy boxes on top, squashing the loft insulation flat and eliminating the trapped air pockets."
+        },
+        {
+          "speaker": "Dr. Patel",
+          "text": "Four very distinct mechanisms — no wonder raw colour maps mislead the public! So how are you tightening your ground-verification protocol for the February re-survey?"
+        },
+        {
+          "speaker": "Freya",
+          "text": "I'd originally proposed knocking on every single house along all four streets to leave indoor temperature loggers for a week, though Tariq convinced me we'd never get eighty percent consent before our submission deadline."
+        },
+        {
+          "speaker": "Tariq",
+          "text": "Instead, we've agreed to pair the aerial scans with handheld thermal camera and blower-door checks across a targeted sample of twelve representative homes — three per housing archetype — which gives us statistically solid ground truth without overstretching our hours."
+        },
+        {
+          "speaker": "Dr. Patel",
+          "text": "Much smarter, and definitely don't bother switching to daytime satellite passes — their spatial resolution is far too coarse for individual roofs. Let's lock down your flight parameters before you submit the ethics addendum. You originally specified a minimum indoor-to-outdoor temperature difference of 15 degrees Celsius, right?"
+        },
+        {
+          "speaker": "Freya",
+          "text": "Yes, though our coastal winter mornings rarely drop cold enough to hit a 15-degree gap consistently. Could we revise that threshold down to 10 degrees Celsius so we don't miss half our flight windows?"
+        },
+        {
+          "speaker": "Dr. Patel",
+          "text": "With your cooled microbolometer sensor, 10 degrees Celsius is completely defensible — let's adopt that revised limit. What about operating altitude? Civil aviation allows up to 120 metres, and your first pass ran at 60 metres."
+        },
+        {
+          "speaker": "Tariq",
+          "text": "At 60 metres, narrow timber rafters blurred into the slates. Dropping to 45 metres still stays well clear of tall chimney stacks while sharpening ground pixel resolution enough to pinpoint single damp joists."
+        },
+        {
+          "speaker": "Dr. Patel",
+          "text": "45 metres sounds ideal. One last technical requirement for the university's open-data repository: don't archive compressed JPEG exports, because JPEG compression strips away the underlying radiometric Kelvin values. Export every stitched orthomosaic strictly in GeoTIFF format so future researchers can re-analyse the raw temperature arrays."
+        }
+      ],
+      "questions": [
+        {
+          "number": 21,
+          "type": "MCQ",
+          "prompt": "Why did the students have to discard the thermal data collected during their November test flights?",
+          "options": [
+            "A. Autumn wind gusts blurred the camera frames beyond usable sharpness",
+            "B. Low winter temperatures drained the drone batteries mid-calibration",
+            "C. Residual afternoon solar heat on roof tiles concealed genuine indoor heat loss"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Residual afternoon solar heat on roof tiles concealed genuine indoor heat loss"
+          ],
+          "explanation": "Freya clarifies the gimbal handled the wind fine, but flying at 7 p.m. meant stored daytime warmth in dark tiles masked real attic heat leakage."
+        },
+        {
+          "number": 22,
+          "type": "MCQ",
+          "prompt": "What is Dr. Patel's view on publishing raw house-by-house thermal maps on a public council website?",
+          "options": [
+            "A. Supportive as long as aviation authorities approve street-level mapping",
+            "B. Worried that laypeople may misinterpret images and unfairly single out tenants",
+            "C. Convinced that homeowners will ignore colour maps unless paired with grants"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Worried that laypeople may misinterpret images and unfairly single out tenants"
+          ],
+          "explanation": "Dr. Patel fears raw false-colour overlays will be misread when surface materials vary and could stigmatise low-income private tenants who do not control maintenance."
+        },
+        {
+          "number": 23,
+          "type": "MATCHING",
+          "prompt": "Match the Victorian Terraced Rows (Oak Street) to the main technical finding:",
+          "options": [
+            "A. Loft insulation had been squashed flat by stored household items",
+            "B. Shiny metal flashing reflected the cold night sky, producing false cold readings",
+            "C. Unsealed dormer-window frames caused the heaviest roof heat leaks",
+            "D. Eaves ventilation grilles showed no measurable escape of indoor warmth",
+            "E. Rainwater entering through cracked ridge tiles reduced loft-wool performance"
+          ],
+          "accepted_answers": [
+            "E",
+            "E. Rainwater entering through cracked ridge tiles reduced loft-wool performance"
+          ],
+          "explanation": "Oak Street terraces lacked dormers; loft inspection showed cracked ridge tiles had soaked the mineral-wool batting, cutting its insulating resistance."
+        },
+        {
+          "number": 24,
+          "type": "MATCHING",
+          "prompt": "Match the 1960s Flat-Roofed Maisonettes (Canal Close) to the main technical finding:",
+          "options": [
+            "A. Loft insulation had been squashed flat by stored household items",
+            "B. Shiny metal flashing reflected the cold night sky, producing false cold readings",
+            "C. Unsealed dormer-window frames caused the heaviest roof heat leaks",
+            "D. Eaves ventilation grilles showed no measurable escape of indoor warmth",
+            "E. Rainwater entering through cracked ridge tiles reduced loft-wool performance"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Shiny metal flashing reflected the cold night sky, producing false cold readings"
+          ],
+          "explanation": "Freya explains shiny zinc parapet flashing reflected the freezing night sky like a mirror, creating an impossible cold-spot artefact."
+        },
+        {
+          "number": 25,
+          "type": "MATCHING",
+          "prompt": "Match the Modern Timber-Frame Townhouses (Meadow View) to the main technical finding:",
+          "options": [
+            "A. Loft insulation had been squashed flat by stored household items",
+            "B. Shiny metal flashing reflected the cold night sky, producing false cold readings",
+            "C. Unsealed dormer-window frames caused the heaviest roof heat leaks",
+            "D. Eaves ventilation grilles showed no measurable escape of indoor warmth",
+            "E. Rainwater entering through cracked ridge tiles reduced loft-wool performance"
+          ],
+          "accepted_answers": [
+            "D",
+            "D. Eaves ventilation grilles showed no measurable escape of indoor warmth"
+          ],
+          "explanation": "Contrary to Tariq's expectation, calibrated scans showed zero measurable heat escape from the eaves vents thanks to continuous airtightness membranes."
+        },
+        {
+          "number": 26,
+          "type": "MATCHING",
+          "prompt": "Match the 1930s Semi-Detached Houses (Birch Avenue) to the main technical finding:",
+          "options": [
+            "A. Loft insulation had been squashed flat by stored household items",
+            "B. Shiny metal flashing reflected the cold night sky, producing false cold readings",
+            "C. Unsealed dormer-window frames caused the heaviest roof heat leaks",
+            "D. Eaves ventilation grilles showed no measurable escape of indoor warmth",
+            "E. Rainwater entering through cracked ridge tiles reduced loft-wool performance"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Loft insulation had been squashed flat by stored household items"
+          ],
+          "explanation": "Residents had boarded directly over fibreglass rolls and stacked heavy storage boxes on top, squashing the insulation flat."
+        },
+        {
+          "number": 27,
+          "type": "MCQ",
+          "prompt": "Which ground-verification method do Tariq and Freya agree to use for the February survey?",
+          "options": [
+            "A. Pairing aerial imagery with handheld checks inside a targeted sample of twelve homes",
+            "B. Installing week-long indoor temperature loggers inside every property on all four streets",
+            "C. Supplementing night flights with daytime satellite infrared passes"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Pairing aerial imagery with handheld checks inside a targeted sample of twelve homes"
+          ],
+          "explanation": "They abandon universal logger deployment as too slow and agree on handheld thermal and blower-door checks across a targeted sample of twelve representative homes."
+        },
+        {
+          "number": 28,
+          "type": "FILL_BLANK",
+          "prompt": "Approved revised minimum indoor-to-outdoor temperature difference for flights: ______ degrees Celsius (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "10"
+          ],
+          "explanation": "Because mild coastal mornings rarely reached the original 15-degree gap, Dr. Patel approves lowering the minimum threshold to 10 degrees Celsius."
+        },
+        {
+          "number": 29,
+          "type": "FILL_BLANK",
+          "prompt": "Selected operating altitude for the February drone survey to sharpen rafter detail: ______ metres (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "45"
+          ],
+          "explanation": "They drop from their initial 60-metre flight height to 45 metres (well below the 120-metre aviation limit) to sharpen pixel resolution."
+        },
+        {
+          "number": 30,
+          "type": "FILL_BLANK",
+          "prompt": "Archive file format required by the university repository to retain radiometric temperature data: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "GeoTIFF"
+          ],
+          "explanation": "Dr. Patel rejects JPEG exports because they strip radiometric Kelvin values, instructing the students to archive stitched orthomosaics in GeoTIFF format."
+        }
+      ]
+    },
+    {
+      "part": 4,
+      "title": "Part 4: Coral Reef Larval Cryopreservation & Assisted Evolution (Q31–40)",
+      "context": "You will hear a marine-conservation biology lecture examining coral larval cryopreservation and assisted evolution strategies for safeguarding reef biodiversity under ocean warming.",
+      "script_turns": [
+        {
+          "speaker": "Prof. Eleanor Vance",
+          "text": "Good afternoon, everyone. Today we're examining two interlocking frontiers in marine conservation biology: coral larval cryopreservation — essentially building frozen genetic arks for threatened reef-builders — and assisted evolution, which seeks to accelerate natural thermal resilience. With recurrent marine heatwaves now bleaching tropical reefs faster than historical recovery cycles allow, conservationists can no longer rely solely on passive marine protected areas."
+        },
+        {
+          "speaker": "Prof. Eleanor Vance",
+          "text": "Firstly, let's understand why banking coral reproductive material presents formidable logistical hurdles. Unlike terrestrial seed banks where botanists can harvest wildflower seeds over several weeks, most reef-building stony corals rely on broadcast reproduction, releasing billions of eggs and sperm bundles during a single synchronised annual spawning event triggered by lunar cycles and water temperature. That narrow window often lasts just two or three nights a year, meaning mobile cryobiology teams must race onto remote research vessels with portable field laboratories or wait another twelve months."
+        },
+        {
+          "speaker": "Prof. Eleanor Vance",
+          "text": "Secondly, there's a profound biophysical asymmetry between freezing coral sperm and freezing intact eggs or swimming larvae. Biologists have successfully banked coral sperm for well over a decade because sperm cells are tiny and contain minimal water. However, coral eggs and planula larvae are comparatively huge and packed with dense intracellular lipid droplets that provide buoyancy and energy reserves. Under conventional slow freezing, water inside those lipid-rich cells forms jagged ice crystals that shear delicate membranes apart long before deep storage temperature is reached."
+        },
+        {
+          "speaker": "Prof. Eleanor Vance",
+          "text": "Turning now to the engineering breakthrough that finally unlocked larval survival: researchers adapted an ultra-rapid cooling technique called vitrification, which plunges cryoprotectant-treated larvae into liquid nitrogen so swiftly that cellular water solidifies directly into a harmless, glass-like state without forming ice crystals. Yet vitrifying larvae was only half the battle — when scientists initially thawed them inside a conventional warm water bath, lethal ice crystals recrystallised inside the larval core before surface heat could penetrate. To solve this, biophysicists mixed microscopic gold nanorods into the droplet and fired a millisecond infrared laser pulse. The gold nanoparticles absorbed the laser energy evenly throughout the sample, warming every larva uniformly in milliseconds before destructive ice could reform. Once perfected, vitrified samples can be banked indefinitely in liquid nitrogen tanks held at minus 196 degrees Celsius."
+        },
+        {
+          "speaker": "Prof. Eleanor Vance",
+          "text": "Furthermore, reviving swimming larvae in a laboratory beaker means little unless they successfully settle onto damaged reef substrate and metamorphose into calcifying polyps. Notably, coral larvae don't attach randomly to bare limestone; they actively sniff out chemical settlement cues emitted by the microbial biofilm growing across healthy pink crustose coralline algae. If degraded reefs are smothered in fleshy turf algae rather than coralline crusts, even millions of thawed larvae will drift away and perish without anchoring."
+        },
+        {
+          "speaker": "Prof. Eleanor Vance",
+          "text": "In contrast to pure preservation, assisted evolution actively reshapes coral tolerance to warmer oceans. One widely trialled avenue is assisted gene flow — fertilising eggs from cooler, higher-latitude reefs with cryopreserved sperm collected from naturally heat-hardened populations in the Persian Gulf or the northern Great Barrier Reef. Nevertheless, evolutionary ecologists urge strict caution here: cross-breeding geographically distant lineages can trigger outbreeding depression, inadvertently diluting vital local adaptations such as cold-snap resilience or synchronised reproductive timing, while also risking the inadvertent transfer of unfamiliar marine pathogens between regions."
+        },
+        {
+          "speaker": "Prof. Eleanor Vance",
+          "text": "A parallel branch of assisted evolution targets not the coral animal itself, but its microscopic photosynthetic partners — single-celled algal symbionts housed inside coral tissues. By exposing cultured strains of these algal symbionts to gradually rising incubator temperatures over hundreds of asexual generations, researchers have selected heat-evolved lines that leak far fewer toxic oxygen radicals during thermal stress. Inoculating juvenile coral polyps with these conditioned strains measurably delays bleaching onset in aquarium trials, though sustaining those partnerships in competitive wild reefs remains an active research question."
+        },
+        {
+          "speaker": "Prof. Eleanor Vance",
+          "text": "Consequently, scaling restoration from laboratory tanks to hectares of living reef still confronts steep ecological bottlenecks. Today, hand-reared juvenile corals cemented onto ceramic nursery tiles routinely suffer post-settlement mortality exceeding 80 percent during their first year, driven largely by rapid turf-algae overgrowth and accidental grazing by parrotfish and urchins. Finally, automated protective seeding cradles and micro-textured ceramic shelters are beginning to nudge survival rates upward while slashing diver labour costs. In conclusion, neither frozen biobanks nor assisted evolution offers a magical licence to ignore global carbon budgets; rather, they function as an indispensable ecological bridge — safeguarding irreplaceable genetic diversity and buying precious decades so coral reefs still retain the biological capacity to rebound once global ocean warming finally stabilises."
+        }
+      ],
+      "questions": [
+        {
+          "number": 31,
+          "type": "FILL_BLANK",
+          "prompt": "Brief annual reproductive event during which cryobiologists must harvest coral gametes: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "spawning"
+          ],
+          "explanation": "Most stony corals release gametes during a single synchronised annual spawning event lasting only two or three nights."
+        },
+        {
+          "number": 32,
+          "type": "FILL_BLANK",
+          "prompt": "Energy-storing structures inside coral larvae that hinder conventional slow freezing: ______ droplets (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "lipid"
+          ],
+          "explanation": "Coral eggs and larvae contain dense intracellular lipid droplets; slow freezing causes jagged ice crystals that rupture their membranes."
+        },
+        {
+          "number": 33,
+          "type": "MCQ",
+          "prompt": "How does laser warming with gold nanorods overcome the main obstacle in reviving frozen coral larvae?",
+          "options": [
+            "A. It warms the entire larva evenly in milliseconds before destructive ice crystals can reform",
+            "B. It removes cryoprotectant chemicals automatically without needing saline washes",
+            "C. It permanently reinforces cell membranes against future ocean acidification"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. It warms the entire larva evenly in milliseconds before destructive ice crystals can reform"
+          ],
+          "explanation": "Conventional warm water baths allow ice to recrystallise inside the core, whereas gold nanorods pulsed with an infrared laser thaw the larva uniformly in milliseconds."
+        },
+        {
+          "number": 34,
+          "type": "FILL_BLANK",
+          "prompt": "Ultra-rapid cooling method that converts cellular water into a glass-like state without ice: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "vitrification"
+          ],
+          "explanation": "Prof. Vance defines vitrification as ultra-rapid cooling that turns cellular water directly into a non-crystalline glass-like state."
+        },
+        {
+          "number": 35,
+          "type": "FILL_BLANK",
+          "prompt": "Storage temperature maintained inside liquid-nitrogen coral biobank tanks: minus ______ degrees Celsius (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "196"
+          ],
+          "explanation": "Vitrified coral samples are stored indefinitely in liquid nitrogen tanks held at minus 196 degrees Celsius."
+        },
+        {
+          "number": 36,
+          "type": "FILL_BLANK",
+          "prompt": "Microbial layer on crustose coralline algae that emits settlement cues for thawed larvae: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "biofilm"
+          ],
+          "explanation": "Thawed larvae detect chemical settlement cues released by the microbial biofilm growing across crustose coralline algae."
+        },
+        {
+          "number": 37,
+          "type": "MCQ",
+          "prompt": "What ecological hazard does Prof. Vance warn may arise from assisted gene flow between distant reef regions?",
+          "options": [
+            "A. Hybrid colonies grow aggressively and displace native seagrass meadows",
+            "B. Banked coral sperm loses genetic viability within a single storage year",
+            "C. Cross-breeding can weaken vital local adaptations or introduce unfamiliar pathogens"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Cross-breeding can weaken vital local adaptations or introduce unfamiliar pathogens"
+          ],
+          "explanation": "She warns that crossing distant lineages can cause outbreeding depression (diluting local adaptations) and risk transferring unfamiliar marine pathogens."
+        },
+        {
+          "number": 38,
+          "type": "FILL_BLANK",
+          "prompt": "Heat-conditioned photosynthetic organisms inoculated into juvenile polyps to delay bleaching: algal ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "symbionts"
+          ],
+          "explanation": "Researchers evolve heat-tolerant lines of single-celled algal symbionts in incubators before inoculating juvenile coral polyps."
+        },
+        {
+          "number": 39,
+          "type": "FILL_BLANK",
+          "prompt": "Typical first-year mortality rate among hand-reared coral recruits placed on ceramic nursery tiles: over ______ percent (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "80"
+          ],
+          "explanation": "Outplanted juvenile corals suffer post-settlement mortality exceeding 80 percent in their first year due to turf algae and grazing."
+        },
+        {
+          "number": 40,
+          "type": "MCQ",
+          "prompt": "What overarching role does Prof. Vance assign to coral biobanking and assisted evolution?",
+          "options": [
+            "A. Replacing the need for deep global cuts in greenhouse-gas emissions",
+            "B. Acting as an ecological bridge that preserves genetic diversity until warming stabilises",
+            "C. Focusing strictly on commercial aquaculture of fast-growing branching species"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Acting as an ecological bridge that preserves genetic diversity until warming stabilises"
+          ],
+          "explanation": "She concludes that cryopreservation and assisted evolution cannot replace carbon cuts; instead they serve as an ecological bridge preserving genetic diversity until warming stabilises."
+        }
+      ]
+    }
+  ]
+}

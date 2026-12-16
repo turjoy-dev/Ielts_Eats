@@ -1,0 +1,501 @@
+{
+  "mock_number": 14,
+  "exam_standard": "2026 CD-IELTS",
+  "pool_type": "practice_bank",
+  "difficulty_tier": "hard_band9",
+  "slug": "academic-hard-practice-14",
+  "title": "Hard Practice 14 — Tudor Timber Seasoning, Cryogenic Enzyme Kinetics & Hindsight Distortion",
+  "exam_track": "Academic",
+  "duration_minutes": 60,
+  "passages_json": [
+    {
+      "id": "p1",
+      "title": "Passage 1: Multi-Year Brackish Pond Curing of Oak Hull Timbers in Tudor Shipyards (Q1–13)",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "When Henry VIII and later Elizabeth I expanded England's royal fleet from coastal patrol vessels into heavily gunned ocean-going carracks and race-built galleons, dockyard masters at Deptford, Woolwich, and Portsmouth confronted a formidable botanical bottleneck. Building a single large warship consumed more than two thousand mature English oaks (Quercus robur), prized for their dense heartwood, exceptional lateral shear resistance, and naturally curving limbs suited to hull ribs and stern knees. Yet freshly felled green oak proved notoriously treacherous once bolted into an enclosed ship's frame. Packed with fermentable sap, moisture-laden fibres shrank unevenly across radial and tangential planes, opening catastrophic seam gaps while inviting virulent dry-rot fungi such as Serpula lacrymans to hollow out structural beams within a decade. Conventional air-drying beneath ventilated timber sheds demanded up to five years per inch of thickness, strained royal storage yards, and still left outer sapwood bands nutritionally attractive to wood-boring insects."
+        },
+        {
+          "label": "B",
+          "text": "To overcome these seasoning failures without delaying naval mobilisation, Tudor dockyard engineers relied extensively on tidal brackish timber ponds—broad rectangular basins excavated into estuarine mudflats along the Thames, the Medway at Chatham, and Portsmouth Harbour. Regulated by heavy oak sluice gates, each basin admitted controlled mixtures of riverine freshwater and incoming tidal seawater whose salinity fluctuated between eight and eighteen parts per thousand. Rather than allowing trimmed logs and curved compass timbers to float freely where sun-exposed upper faces might desiccate and crack, yard labourers pinned the baulks completely beneath weighted oak cross-beams and pegged trestles for anywhere from two to five years. Contemporary survey inventories confirm that major royal yards maintained vast submerged reserves simultaneously, turning muddy dockside lagoons into living biochemical warehouses that bridged erratic seasonal felling cycles, woodland transport bottlenecks, and sudden wartime refit orders."
+        },
+        {
+          "label": "C",
+          "text": "Modern wood-anatomy studies spearheaded by maritime dendrologist Dr. Helena Ashcroft have clarified the subtle physical and microbiological transformations unfolding inside those murky Tudor basins. Prolonged brackish immersion drove sustained osmotic diffusion that leached water-soluble sap sugars, starches, and free tannins out of microscopic parenchyma ray cells, effectively starving dry-rot fungi and deathwatch beetle larvae of metabolic nutrients once the hull went to sea. Concurrently, low-oxygen sediment consortia dominated by Pseudomonas and Clostridium bacteria selectively digested fragile bordered pit membranes connecting adjacent water-conducting vessels while leaving the tough, lignified secondary cell walls structurally intact. Electron microscopy of salvaged seventeenth-century comparative samples confirms that this microbial pruning widened inter-vessel pores without appreciably diminishing compression stiffness. By opening microscopic drainage pathways throughout the heartwood without weakening tensile strength, this bacterial conditioning allowed subsequent shore-side air-drying to proceed far more uniformly from core to surface, sharply curtailing the deep radial checks that plagued unsoaked timber."
+        },
+        {
+          "label": "D",
+          "text": "Maintaining a productive curing pond nevertheless required meticulous hydrological calibration, as drifting outside the brackish midpoint exposed expensive royal oak to opposing biological hazards. Basins allowed to turn wholly freshwater encouraged aggressive soft-rot fungi and mucilaginous algal slimes that gradually eroded outer grain surfaces, darkened surface cellulose, and fouled caulking seams. Conversely, if estuarine salinity climbed past twenty-five parts per thousand during prolonged summer droughts, timber stocks became vulnerable to shipworm (Teredo navalis), a marine bivalve mollusc capable of honeycombing stout sternposts with calcareous burrows within two warm seasons while leaving exterior bark deceptively unmarked. Surviving Navy Board ledgers from 1584 record stiff monetary fines levied on master attendants at Chatham who neglected periodic freshwater flushing through upper inland sluices, underscoring how closely Tudor administrators policed estuarine salt balances despite lacking modern hydrometers or chemical salinity gauges."
+        },
+        {
+          "label": "E",
+          "text": "Maritime historians still debate whether sixteenth-century master shipwrights grasped the preservative chemistry of brackish ponding or merely reaped an unintended bonus from shipyard logistics. Economic historian Dr. Martin Clegg contends that excavated basins functioned primarily as buoyancy-assisted staging yards: floating three-tonne curved hull knees by flat-bottomed punt required a fraction of the labour demanded by oxen teams hauling timber across rutted winter tracks, suggesting that superior decay resistance emerged largely as a fortunate by-product of waterborne material handling. Archival conservator Fiona Hargreaves disputes this strictly logistical reading, pointing to Elizabethan Admiralty ordinances that explicitly prescribed longer pond immersion for sap-heavy winter-felled timber than for leaner upland oak cut after bark girdling. Such differentiated soaking schedules, coupled with strict instructions forbidding hasty drying beside shipyard forges, she argues, betray rigorous empirical observation of sap depletion even though cellular microbiology lay three centuries in the future."
+        },
+        {
+          "label": "F",
+          "text": "Archaeological hull timbers recovered from sunken Tudor warships and sealed Thames slipways continue to validate the long-term resilience of pond-cured oak. When excavated and stabilised under modern polyethylene-glycol baths, brackish-seasoned Tudor frames consistently exhibit lower internal collapse and tighter joinery tolerances than nineteenth-century naval timbers rushed through early steam-kiln chambers, where rapid surface dehydration induced brittle case-hardening and hidden honeycombing inside thick beams. Inspired by these conservation findings, several European heritage boatyards restoring historic wooden hulls have reintroduced miniature brackish curing tanks to recover traditional steam-bending elasticity without resorting to toxic synthetic biocides or heavy-metal timber preservatives. Commercial sawmills, however, regard multi-year estuarine soaking as financially unworkable, noting that tying up capital inventories and riverside acreage for half a decade cannot compete with automated vacuum kilns designed for rapid industrial turnover."
+        }
+      ],
+      "questions": [
+        {
+          "number": 1,
+          "type": "TFNG",
+          "prompt": "Stacking freshly cut oak beneath open-sided shelters still left portions of the wood vulnerable to insect attack.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["TRUE"],
+          "explanation": "Paragraph A notes that conventional air-drying beneath ventilated sheds took years and still left outer sapwood bands nutritionally attractive to wood-boring insects."
+        },
+        {
+          "number": 2,
+          "type": "TFNG",
+          "prompt": "Low-oxygen bacteria inside Tudor curing basins weakened hull timbers by breaking down their lignified secondary cell walls.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["FALSE"],
+          "explanation": "Paragraph C explicitly states that Pseudomonas and Clostridium bacteria digested fragile bordered pit membranes while leaving lignified secondary cell walls structurally intact."
+        },
+        {
+          "number": 3,
+          "type": "TFNG",
+          "prompt": "Elizabeth I personally audited Chatham dockyard salinity logs prior to authorising the naval refit against the Spanish Armada.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["NOT GIVEN"],
+          "explanation": "Paragraph D mentions 1584 Navy Board fines on Chatham master attendants for neglecting freshwater flushing, without stating that Elizabeth I personally audited logs or linked them to the Armada refit."
+        },
+        {
+          "number": 4,
+          "type": "TFNG",
+          "prompt": "Keeping curing basins entirely free of salt water protected submerged oak from every type of biological deterioration.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["FALSE"],
+          "explanation": "Paragraph D explains that wholly freshwater basins encouraged aggressive soft-rot fungi and mucilaginous algal slimes that eroded outer grain surfaces."
+        },
+        {
+          "number": 5,
+          "type": "TFNG",
+          "prompt": "Martin Clegg proposes that improved fungal resistance may have been an incidental outcome of using water basins to move massive timbers more easily.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["TRUE"],
+          "explanation": "Paragraph E summarises Clegg's argument that ponds acted mainly as buoyancy-assisted staging yards to float heavy knees by punt rather than hauling by oxen, with decay resistance emerging as a fortunate by-product."
+        },
+        {
+          "number": 6,
+          "type": "FILL_BLANK",
+          "prompt": "Movable timber structures controlling the mixture of river water and tidal seawater entering Tudor dockyard basins: oak ______ gates (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["sluice"],
+          "explanation": "Paragraph B states that each basin was regulated by heavy oak sluice gates admitting controlled mixtures of riverine freshwater and tidal seawater."
+        },
+        {
+          "number": 7,
+          "type": "FILL_BLANK",
+          "prompt": "Microscopic wood structures from which brackish osmotic diffusion removed sap sugars, starches, and free tannins: ______ ray cells (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["parenchyma"],
+          "explanation": "Paragraph C explains osmotic diffusion leached water-soluble sap sugars, starches, and free tannins out of microscopic parenchyma ray cells."
+        },
+        {
+          "number": 8,
+          "type": "FILL_BLANK",
+          "prompt": "Deep internal splitting defect in seasoning wood that was sharply reduced after bacterial conditioning of pit membranes: radial ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["checks"],
+          "explanation": "Paragraph C notes uniform core-to-surface drying sharply curtailed the deep radial checks that plagued unsoaked timber."
+        },
+        {
+          "number": 9,
+          "type": "FILL_BLANK",
+          "prompt": "Year of surviving Navy Board ledgers documenting financial penalties against Chatham attendants who failed to flush ponds with freshwater: ______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": ["1584"],
+          "explanation": "Paragraph D cites surviving Navy Board ledgers from 1584 recording stiff monetary fines levied on master attendants at Chatham."
+        },
+        {
+          "number": 10,
+          "type": "FILL_BLANK",
+          "prompt": "Modern chemical preservatives that heritage boatyards aim to avoid by reviving miniature brackish curing tanks: synthetic ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["biocides"],
+          "explanation": "Paragraph F reports that heritage boatyards reintroduced miniature brackish curing tanks to recover bending elasticity without resorting to toxic synthetic biocides."
+        },
+        {
+          "number": 11,
+          "type": "MCQ",
+          "prompt": "According to Paragraph C, why did selective bacterial degradation of bordered pit membranes improve later air-drying?",
+          "options": [
+            "A. It sealed external vessel pores with insoluble tannin crusts against moisture loss",
+            "B. It increased oak density enough to prevent beams from warping under cannon recoil",
+            "C. It opened internal drainage pathways so moisture evaporated evenly from the core outward",
+            "D. It converted starch reserves into natural resins that repelled marine molluscs"
+          ],
+          "accepted_answers": ["C", "C. It opened internal drainage pathways so moisture evaporated evenly from the core outward"],
+          "explanation": "Paragraph C explains that digesting pit membranes opened microscopic drainage pathways throughout the heartwood, allowing subsequent air-drying to proceed uniformly from core to surface."
+        },
+        {
+          "number": 12,
+          "type": "MCQ",
+          "prompt": "What historical evidence does Fiona Hargreaves cite in Paragraph E to challenge Clegg's logistics-only explanation?",
+          "options": [
+            "A. Admiralty rules requiring longer pond soaking for sap-rich winter-felled logs than leaner upland oak",
+            "B. Dockyard payrolls proving punt crews cost significantly more than teams of draught oxen",
+            "C. Sixteenth-century microscopy sketches depicting bacteria inside estuarine mudflats",
+            "D. Shipyard inventories showing brackish ponds were built strictly inland away from rivers"
+          ],
+          "accepted_answers": ["A", "A. Admiralty rules requiring longer pond soaking for sap-rich winter-felled logs than leaner upland oak"],
+          "explanation": "Paragraph E notes Hargreaves points to Elizabethan Admiralty ordinances explicitly prescribing longer pond immersion for sap-heavy winter-felled timber than for leaner upland oak."
+        },
+        {
+          "number": 13,
+          "type": "MCQ",
+          "prompt": "Why do commercial sawmills reject revived brackish pond curing in Paragraph F?",
+          "options": [
+            "A. Brackish-cured beams shatter unpredictably when shaped inside steam-bending boxes",
+            "B. Estuarine soaking introduces polyethylene-glycol residues prohibited in commercial timber",
+            "C. Automated vacuum kilns produce timber that is inherently more resistant to dry rot",
+            "D. Holding timber inventories underwater for several years conflicts with modern capital-turnover demands"
+          ],
+          "accepted_answers": ["D", "D. Holding timber inventories underwater for several years conflicts with modern capital-turnover demands"],
+          "explanation": "Paragraph F states commercial sawmills view multi-year soaking as financially unworkable because tying up capital inventories for half a decade cannot compete with rapid industrial vacuum kilns."
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "title": "Passage 2: Cold-Adapted Psychrophilic Enzymes Sustaining Arctic Soil Decomposition (Q14–26)",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Under classical Arrhenius chemical kinetics, enzymatic reaction velocities roughly halve with every ten-degree Celsius drop in temperature, implying that sub-zero permafrost soils across the circumpolar north ought to behave as biogeochemically inert vaults throughout the long Arctic winter. Field gas-flux chambers installed across Svalbard, northern Alaska, and eastern Siberia have nevertheless overturned that tidy assumption, recording uninterrupted winter carbon-dioxide respiration and organic nitrogen mineralisation down to minus twelve degrees Celsius even beneath thick insulating snowpacks. Rather than relying on bulk liquid water, cold-adapted tundra fungi and heterotrophic bacteria sustain this cryptic metabolism inside microscopic unfrozen brine films—nanometre-thick liquid layers kept fluid by dissolved salts and capillary surface forces around mineral soil grains. Because northern permafrost stores nearly twice as much organic carbon as Earth's entire atmosphere, understanding how biological catalysts maintain high turnover inside these sub-zero micro-channels has become central to modern climate science."
+        },
+        {
+          "label": "B",
+          "text": "Biochemical dissection of extracellular hydrolases secreted by Arctic decomposers reveals striking architectural departures from temperate, mesophilic counterparts. Whereas warm-climate enzymes maintain stability through densely packed hydrophobic cores, abundant internal salt bridges, and tight proline-rich loops, psychrophilic enzymes deliberately sacrifice structural compactness for kinetic agility. High-resolution X-ray crystallography demonstrates that cold-active cellulases, pectinases, and chitinases feature elongated surface loops, markedly fewer arginine-mediated ionic bonds, and elevated glycine frequencies clustered directly around their catalytic clefts. Because glycine lacks a bulky side chain, it expands local backbone rotational freedom, sharply reducing the activation enthalpy needed to twist stubborn plant polymers into reactive transition states. Comparative kinetic assays across isolated tundra fungal strains confirm that these subtle residue substitutions trim activation energy barriers by several kilojoules per mole. Consequently, psychrophilic catalysts achieve turnover rates at zero degrees Celsius that match or exceed mesophilic homologues operating twenty degrees warmer, compensating effectively for the chronic scarcity of ambient thermal energy in polar soils."
+        },
+        {
+          "label": "C",
+          "text": "Yet cold-adapted catalytic agility carries an unavoidable thermodynamic tax, as biochemist Dr. Henrik Lindqvist and colleagues demonstrated using high-sensitivity differential scanning calorimetry. Because a loosely restrained active site fluctuates across numerous disordered conformations before encountering a substrate molecule, binding incurs a steeper entropic penalty than occurs in rigid temperate proteins, occasionally lowering substrate affinity at low organic-matter concentrations. Even more dramatically, reduced internal cross-linking renders psychrophilic enzymes acutely thermolabile: many Arctic hydrolases lose half their catalytic activity and unfold irreversibly when temperatures climb modestly above twenty-eight degrees Celsius. Early structural biologists assumed this fragility reflected uniform softening across the entire protein scaffold. However, all-atom molecular-dynamics simulations published by Dr. Mei-Ling Zhou overturned that blanket model, proving that extreme flexibility is localised strategically along the catalytic rim while distant interior cores preserve conventional rigidity to prevent spontaneous collapse during seasonal thermal fluctuations."
+        },
+        {
+          "label": "D",
+          "text": "Once secreted into freezing tundra pores, free-floating enzymes face rapid destruction from proteolytic scavenging by rival microbes, chemical oxidation, and severe mechanical shearing during recurrent seasonal freeze-thaw cycles. In natural soils, survival depends heavily on electrostatic adsorption onto reactive mineral surfaces—particularly expandable clay minerals such as smectite and amorphous iron-oxide coatings—which anchor enzyme exteriors inside protective micro-aggregates. Soil enzymologist Dr. Tomas Novak emphasises that this mineral partnership operates as a delicate double-edged sword across active-layer profiles. Moderate surface binding shields fragile psychrophilic catalysts from protease degradation and extends their functional winter half-life by weeks, yet overly tight electrostatic clamping can warp flexible active-site geometry and impede substrate diffusion, establishing a narrow binding-affinity optimum that governs long-term catalytic persistence across contrasting Arctic soil horizons and parent rock chemistries."
+        },
+        {
+          "label": "E",
+          "text": "These enzymatic constraints have forced earth-system modellers to reconsider early projections predicting an unbroken, exponential surge in Arctic carbon release as polar latitudes warm. Multi-year open-top warming experiments across sub-Arctic birch and tundra plots in Swedish Lapland reveal a considerably more intricate seasonal trajectory than simple Q10 temperature equations anticipated. While milder summers allow generalist mesophilic bacteria to gradually expand their biomass, elevated topsoil peaks simultaneously denature cold-specialist winter enzymes and rapidly exhaust easily digestible labile carbon compounds such as simple root exudates. As recalcitrant woody detritus and lignified moss fibres come to dominate the remaining organic pool, mid-summer soil respiration frequently flattens into unexpected plateaus rather than accelerating indefinitely. Extrapolating short-term laboratory temperature sensitivity directly to multi-decade permafrost feedbacks therefore risks miscalculating both the timing and magnitude of northern greenhouse-gas emissions."
+        },
+        {
+          "label": "F",
+          "text": "Beyond polar ecology, the kinetic mastery of psychrophilic proteins has sparked vigorous industrial adoption across cold-chain biotechnology and sustainable manufacturing. Cold-active proteases, lipases, and amylases cloned from permafrost metagenomes now anchor low-temperature laundry detergents, chilled textile bleaching, and refrigerated dairy lactose hydrolysis, enabling processing plants to cut industrial heating energy by up to 40 percent without sacrificing stain removal, microbial hygiene, or product yield. Nonetheless, microbial ecologists warn against equating purified bioreactor performance with natural tundra behaviour. Standard laboratory enzyme assays conducted in dilute, well-mixed aqueous buffers strip away humic-acid complexes, frozen brine salinity gradients, competitive adsorption sites, and fluctuating mineral-surface affinities. Until next-generation climate models incorporate these messy in-situ soil-mineral interactions alongside seasonal enzyme turnover, global carbon-budget forecasts will remain vulnerable to systematic bias whenever polar thaw seasons lengthen."
+        }
+      ],
+      "questions": [
+        {
+          "number": 14,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the best heading for Paragraph B (Psychrophilic Enzymes):",
+          "options": [
+            "i. How mineral attachment both shields and constrains soil catalysts",
+            "ii. Why warmer summers do not guarantee uniform decomposition surges",
+            "iii. Molecular looseness that lowers energy barriers in freezing brine",
+            "iv. Genetic transfer of Arctic enzyme traits into temperate crop roots",
+            "v. Thermal fragility and debates over where structural flexibility sits",
+            "vi. Commercial detergent savings versus unresolved field-modelling gaps"
+          ],
+          "accepted_answers": ["iii", "iii. Molecular looseness that lowers energy barriers in freezing brine"],
+          "explanation": "Paragraph B details how elongated loops, fewer ionic bonds, and elevated glycine frequencies loosen psychrophilic structures to lower activation enthalpy at freezing temperatures."
+        },
+        {
+          "number": 15,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the best heading for Paragraph C (Psychrophilic Enzymes):",
+          "options": [
+            "i. How mineral attachment both shields and constrains soil catalysts",
+            "ii. Why warmer summers do not guarantee uniform decomposition surges",
+            "iii. Molecular looseness that lowers energy barriers in freezing brine",
+            "iv. Genetic transfer of Arctic enzyme traits into temperate crop roots",
+            "v. Thermal fragility and debates over where structural flexibility sits",
+            "vi. Commercial detergent savings versus unresolved field-modelling gaps"
+          ],
+          "accepted_answers": ["v", "v. Thermal fragility and debates over where structural flexibility sits"],
+          "explanation": "Paragraph C examines the entropic penalty, irreversible unfolding above twenty-eight degrees Celsius, and Zhou's refutation of uniform whole-protein softening."
+        },
+        {
+          "number": 16,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the best heading for Paragraph D (Psychrophilic Enzymes):",
+          "options": [
+            "i. How mineral attachment both shields and constrains soil catalysts",
+            "ii. Why warmer summers do not guarantee uniform decomposition surges",
+            "iii. Molecular looseness that lowers energy barriers in freezing brine",
+            "iv. Genetic transfer of Arctic enzyme traits into temperate crop roots",
+            "v. Thermal fragility and debates over where structural flexibility sits",
+            "vi. Commercial detergent savings versus unresolved field-modelling gaps"
+          ],
+          "accepted_answers": ["i", "i. How mineral attachment both shields and constrains soil catalysts"],
+          "explanation": "Paragraph D outlines how smectite clay and iron-oxide adsorption protects enzymes from proteases and freeze-thaw shear while excessive clamping distorts active sites."
+        },
+        {
+          "number": 17,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the best heading for Paragraph E (Psychrophilic Enzymes):",
+          "options": [
+            "i. How mineral attachment both shields and constrains soil catalysts",
+            "ii. Why warmer summers do not guarantee uniform decomposition surges",
+            "iii. Molecular looseness that lowers energy barriers in freezing brine",
+            "iv. Genetic transfer of Arctic enzyme traits into temperate crop roots",
+            "v. Thermal fragility and debates over where structural flexibility sits",
+            "vi. Commercial detergent savings versus unresolved field-modelling gaps"
+          ],
+          "accepted_answers": ["ii", "ii. Why warmer summers do not guarantee uniform decomposition surges"],
+          "explanation": "Paragraph E explains how Swedish Lapland warming plots exhibit seasonal respiration plateaus due to enzyme denaturation and depletion of labile carbon."
+        },
+        {
+          "number": 18,
+          "type": "TFNG",
+          "prompt": "Traditional Arrhenius reaction theory predicts that plunging sub-zero temperatures accelerate biochemical breakdown inside permafrost.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["FALSE"],
+          "explanation": "Paragraph A states that under classical Arrhenius kinetics, reaction velocities roughly halve for every ten-degree drop, implying frozen soils should remain biogeochemically inert."
+        },
+        {
+          "number": 19,
+          "type": "TFNG",
+          "prompt": "European environmental regulators have mandated that all household laundry detergents incorporate permafrost-derived enzymes before the end of the decade.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["NOT GIVEN"],
+          "explanation": "Paragraph F notes that cold-active proteases, lipases, and amylases already anchor low-temperature laundry detergents, with no mention of any European regulatory mandate."
+        },
+        {
+          "number": 20,
+          "type": "TFNG",
+          "prompt": "Mei-Ling Zhou's computational work showed that psychrophilic proteins restrict their extreme flexibility largely to the active rim rather than softening uniformly throughout.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["TRUE"],
+          "explanation": "Paragraph C reports that Zhou's molecular-dynamics simulations overturned the uniform-softening model, proving extreme flexibility is localised along the catalytic rim while interior cores stay rigid."
+        },
+        {
+          "number": 21,
+          "type": "FILL_BLANK",
+          "prompt": "Microscopic liquid coatings around soil particles where Arctic microbes sustain winter metabolism below freezing: unfrozen ______ films (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["brine"],
+          "explanation": "Paragraph A explains that cold-adapted microbes sustain winter metabolism inside microscopic unfrozen brine films coating mineral soil grains."
+        },
+        {
+          "number": 22,
+          "type": "FILL_BLANK",
+          "prompt": "Small amino acid found at elevated levels near psychrophilic catalytic clefts to increase backbone flexibility: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["glycine"],
+          "explanation": "Paragraph B highlights elevated glycine frequencies clustered around catalytic clefts because glycine lacks a bulky side chain."
+        },
+        {
+          "number": 23,
+          "type": "FILL_BLANK",
+          "prompt": "Expandable clay mineral that electrostatically binds extracellular Arctic enzymes inside protective micro-aggregates: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["smectite"],
+          "explanation": "Paragraph D identifies expandable clay minerals such as smectite alongside iron-oxide coatings as key binding surfaces."
+        },
+        {
+          "number": 24,
+          "type": "FILL_BLANK",
+          "prompt": "Maximum percentage reduction in industrial heating energy achieved by factories adopting cold-active permafrost enzymes: up to ______ percent (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": ["40"],
+          "explanation": "Paragraph F reports that cold-active industrial enzymes enable processing plants to cut industrial heating energy by up to 40 percent."
+        },
+        {
+          "number": 25,
+          "type": "MCQ",
+          "prompt": "What double-edged effect of clay-mineral adsorption does Tomas Novak highlight in Paragraph D?",
+          "options": [
+            "A. It lowers soil brine salinity while simultaneously freezing nearby root hairs",
+            "B. It converts mesophilic hydrolases into cold-active cellulases during winter thaws",
+            "C. It accelerates rival microbial scavenging while reinforcing catalytic cleft stability",
+            "D. Moderate binding protects enzymes from degradation, whereas excessive clamping distorts active sites and slows diffusion"
+          ],
+          "accepted_answers": ["D", "D. Moderate binding protects enzymes from degradation, whereas excessive clamping distorts active sites and slows diffusion"],
+          "explanation": "Paragraph D states moderate binding extends winter half-life by shielding enzymes from proteases, while overly tight clamping warps flexible active-site geometry and impedes substrate diffusion."
+        },
+        {
+          "number": 26,
+          "type": "MCQ",
+          "prompt": "Why do warming experiments in Swedish Lapland complicate forecasts of runaway Arctic carbon emissions in Paragraph E?",
+          "options": [
+            "A. Permafrost birch plots absorb twice as much winter carbon dioxide during warmer decades",
+            "B. Summer heat denatures cold-specialist enzymes and depletes labile carbon, causing respiration plateaus",
+            "C. Mesophilic bacteria refuse to colonise thawed tundra soils containing recalcitrant wood",
+            "D. Laboratory bioreactors consistently underestimate how rapidly woody detritus decomposes"
+          ],
+          "accepted_answers": ["B", "B. Summer heat denatures cold-specialist enzymes and depletes labile carbon, causing respiration plateaus"],
+          "explanation": "Paragraph E notes elevated topsoil peaks denature cold-specialist winter enzymes and exhaust labile carbon compounds, leaving recalcitrant detritus and flattening mid-summer respiration into plateaus."
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "title": "Passage 3: Outcome-Knowledge Hindsight Bias in Retrospective Medical Negligence Audits (Q27–40)",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Whenever a missed malignancy, anaesthetic collapse, or post-operative haemorrhage triggers a malpractice lawsuit or hospital morbidity conference, peer-review panels face an exceptionally demanding cognitive assignment. Under tort law and clinical governance standards alike, auditors are instructed to evaluate whether the treating clinician upheld the 'reasonable standard of care' strictly on the basis of diagnostic clues and laboratory signals available before the tragedy unfolded. Yet unlike frontline clinicians navigating messy, overlapping symptoms under acute time pressure and incomplete histories, retrospective reviewers inspect medical charts in full awareness of the catastrophic ending. Cognitive psychologists describe the resulting perceptual distortion as hindsight bias—the pervasive human tendency, once an adverse outcome is known, to overestimate how foreseeable and easily preventable that outcome ought to have appeared in advance, quietly eroding the legal boundary between honest diagnostic uncertainty and culpable professional error."
+        },
+        {
+          "label": "B",
+          "text": "Controlled experimental evidence illustrating how profoundly outcome awareness skews expert clinical judgement dates back to landmark studies inspired by Baruch Fischhoff's 1975 cognitive experiments. In a seminal 1991 investigation, anesthesiologist Robert Caplan and colleagues presented 112 board-certified practitioners with identical perioperative case files while systematically altering only the final patient outcome—describing either temporary recovery or permanent neurological injury. Although every vital-sign trace, medication dosage, consultation request, and time-stamped nursing entry remained completely unchanged, reviewers informed of permanent harm rated the exact same care as 'substandard' roughly 35 percentage points more often than peers told the patient recovered. Subsequent meta-analyses spanning diagnostic radiology, emergency triage, internal medicine, and obstetric litigation confirmed a consistent pattern across diverse health systems: the sheer severity of patient harm—rather than the rarity or obscurity of the underlying disease—exerted the strongest upward pull on retrospective attributions of clinician negligence."
+        },
+        {
+          "label": "C",
+          "text": "Researchers remain divided over whether expert hindsight distortion arises primarily from automatic memory architecture or from social and motivational pressures inside hospital hierarchies. Cognitive theorist Dr. Aris Thorne attributes the bulk of the effect to involuntary associative updating, a mechanism Fischhoff dubbed 'creeping determinism': the moment a specialist's brain integrates a fatal diagnosis into its causal script, discordant non-specific symptoms recede into cognitive noise while previously ambiguous cues acquire vivid retrospective clarity, making it extraordinarily difficult to reconstruct genuine pre-event uncertainty. Socio-legal scholar Professor Miriam Delgado contends that purely cognitive accounts omit a potent defensive motive operative during hospital mortality reviews and disciplinary tribunals. By convincing themselves that a colleague's fatal misstep was glaringly avoidable, peer auditors preserve a comforting professional illusion—that personal vigilance alone shields their own clinical practice from unpredictable biological misfortune and diagnostic bad luck."
+        },
+        {
+          "label": "D",
+          "text": "Given the high stakes for equitable malpractice adjudication, insurance underwriting, and physician morale, courts and hospital boards have routinely relied on formal procedural warnings directing experts to 'disregard subsequent developments and reconstruct the treating clinician's real-time perspective.' Controlled debiasing trials, however, reveal that explicit judicial admonitions perform dismally, trimming hindsight inflation by less than a fifth and occasionally provoking ironic mental rebounding in which conscious efforts to suppress a known fatality only keep that diagnosis more salient in working memory. Experimental surveys further show that senior specialists frequently overestimate their own personal immunity to outcome bias while readily detecting it in peers. Simply exhorting senior consultants to 'try harder to remain impartial' cannot undo rapid subconscious network restructuring: once a ruptured aortic aneurysm or pulmonary embolism has been named at the top of a legal dossier, the diagnostic search space collapses irreversibly around that single explanation, leaving alternative benign hypotheses looking implausibly naive."
+        },
+        {
+          "label": "E",
+          "text": "Seeking structural remedies beyond verbal cautions, several academic medical centres in North America and Europe have piloted 'outcome-blinded chart redaction,' stripping death certificates, autopsy findings, and malpractice pleadings from case dossiers before specialist panels score baseline clinical reasoning. Early evaluations demonstrate that outcome blinding narrows inter-rater disagreement substantially, improves reproducibility across independent review committees, and curtails punitive over-attribution in borderline diagnostic cases. Hospitals testing these anonymised packets also report calmer collegial dialogue during morbidity briefings, encouraging junior trainees to report near-miss ambiguities earlier. Even so, the technique has provoked sharp pushback from opposing stakeholders in the medico-legal arena. Defence counsel occasionally object that heavily redacted timelines strip away downstream physiological context necessary to differentiate benign diagnostic uncertainty from systemic institutional neglect, whereas patient-safety advocates worry that overly antiseptic blinding could insulate genuinely careless practitioners behind artificially lenient professional consensus benchmarks."
+        },
+        {
+          "label": "F",
+          "text": "Rather than treating hindsight contamination as a fatal flaw that discredits clinical accountability altogether, medico-legal scholars increasingly champion calibrated two-stage review architectures. During Stage One, blinded specialists inspect strictly pre-event records to articulate plausible differential diagnoses, weigh competing clinical trade-offs, and define a defensible zone of clinical action; only in Stage Two is the patient's eventual outcome unsealed to examine causal mechanisms and institutional learning opportunities without retroactively rewriting baseline care standards. Combining this sequential firewall with mandatory 'consider-the-opposite' counterfactual checklists and local epidemiological base-rate statistics cannot scrub human clinical intuition entirely free of outcome bias. Nevertheless, it offers a principled institutional pathway to shift retrospective medicine away from scapegoating unlucky individual clinicians toward redesigning the error-prone diagnostic workflows, handoff routines, and alert systems that place patients in jeopardy."
+        }
+      ],
+      "questions": [
+        {
+          "number": 27,
+          "type": "YNNG",
+          "prompt": "Retrospective peer panels examine patient files under very different informational conditions from doctors making real-time bedside decisions.",
+          "options": ["YES", "NO", "NOT GIVEN"],
+          "accepted_answers": ["YES"],
+          "explanation": "Paragraph A contrasts frontline clinicians facing messy, overlapping symptoms under time pressure against retrospective reviewers who inspect charts in full awareness of the tragic ending."
+        },
+        {
+          "number": 28,
+          "type": "YNNG",
+          "prompt": "Follow-up reviews across multiple medical specialties revealed that how unusual a condition was drove harsher negligence judgements more strongly than how severely the patient was harmed.",
+          "options": ["YES", "NO", "NOT GIVEN"],
+          "accepted_answers": ["NO"],
+          "explanation": "Paragraph B states meta-analyses confirmed that the sheer severity of patient harm—rather than the rarity or obscurity of the disease—exerted the strongest upward pull on fault attribution."
+        },
+        {
+          "number": 29,
+          "type": "YNNG",
+          "prompt": "Aris Thorne and Miriam Delgado recently collaborated on a national hospital manual combining cognitive and motivational debiasing protocols.",
+          "options": ["YES", "NO", "NOT GIVEN"],
+          "accepted_answers": ["NOT GIVEN"],
+          "explanation": "Paragraph C presents Thorne's cognitive updating account and Delgado's defensive-motive view, with no mention of any collaboration or national hospital manual."
+        },
+        {
+          "number": 30,
+          "type": "YNNG",
+          "prompt": "Directing medical expert witnesses in court to put later outcomes out of mind succeeds in eliminating almost all hindsight distortion.",
+          "options": ["YES", "NO", "NOT GIVEN"],
+          "accepted_answers": ["NO"],
+          "explanation": "Paragraph D reports explicit judicial admonitions perform dismally, trimming hindsight inflation by less than a fifth and occasionally provoking ironic mental rebounding."
+        },
+        {
+          "number": 31,
+          "type": "YNNG",
+          "prompt": "The writer views structured two-stage audits as a constructive way to redirect clinical review from blaming unlucky doctors toward improving flawed diagnostic systems.",
+          "options": ["YES", "NO", "NOT GIVEN"],
+          "accepted_answers": ["YES"],
+          "explanation": "Paragraph F concludes that pairing two-stage firewalls with counterfactual checklists shifts retrospective medicine away from scapegoating unlucky clinicians toward redesigning error-prone diagnostic workflows."
+        },
+        {
+          "number": 32,
+          "type": "FILL_BLANK",
+          "prompt": "Total number of board-certified specialists who evaluated identical case charts paired with altered patient outcomes in Robert Caplan's 1991 study: ______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": ["112"],
+          "explanation": "Paragraph B notes that Caplan and colleagues presented identical perioperative case files to 112 board-certified practitioners."
+        },
+        {
+          "number": 33,
+          "type": "FILL_BLANK",
+          "prompt": "Approximate percentage-point rise in 'substandard' care judgements when Caplan's reviewers were informed of permanent neurological injury: roughly ______ percentage points (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": ["35"],
+          "explanation": "Paragraph B states reviewers informed of permanent harm rated identical care as substandard roughly 35 percentage points more often."
+        },
+        {
+          "number": 34,
+          "type": "FILL_BLANK",
+          "prompt": "Term coined by Baruch Fischhoff for the involuntary associative updating that makes known clinical tragedies feel inevitable in retrospect: ______ (NO MORE THAN TWO WORDS)",
+          "options": [],
+          "accepted_answers": ["creeping determinism"],
+          "explanation": "Paragraph C explains Thorne links the effect to involuntary associative updating, a mechanism Fischhoff dubbed 'creeping determinism'."
+        },
+        {
+          "number": 35,
+          "type": "FILL_BLANK",
+          "prompt": "Counterproductive cognitive phenomenon in which deliberate attempts to ignore a known fatality make that diagnosis even more prominent in memory: ironic mental ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["rebounding"],
+          "explanation": "Paragraph D notes judicial admonitions occasionally provoke ironic mental rebounding, keeping the suppressed fatality salient in working memory."
+        },
+        {
+          "number": 36,
+          "type": "FILL_BLANK",
+          "prompt": "Post-mortem medical records stripped from patient dossiers alongside death certificates during outcome-blinded pilot reviews: ______ findings (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["autopsy"],
+          "explanation": "Paragraph E explains outcome-blinded chart redaction strips death certificates, autopsy findings, and malpractice pleadings before panels score baseline reasoning."
+        },
+        {
+          "number": 37,
+          "type": "MCQ",
+          "prompt": "How does Miriam Delgado's explanation of hindsight bias in Paragraph C differ from Aris Thorne's account?",
+          "options": [
+            "A. She emphasises reviewers' emotional need to believe personal vigilance protects them from random misfortune",
+            "B. She argues that hindsight distortion affects legal juries but rarely alters experienced hospital specialists",
+            "C. She attributes bias exclusively to missing vital-sign entries inside perioperative nursing charts",
+            "D. She claims non-specific clinical clues become harder to recall only when a patient survives"
+          ],
+          "accepted_answers": ["A", "A. She emphasises reviewers' emotional need to believe personal vigilance protects them from random misfortune"],
+          "explanation": "Paragraph C contrasts Thorne's automatic associative updating with Delgado's defensive motive, wherein auditors preserve a comforting illusion that personal vigilance shields their own practice from biological misfortune."
+        },
+        {
+          "number": 38,
+          "type": "MCQ",
+          "prompt": "Why does naming a final diagnosis at the start of a legal file undermine expert objectivity in Paragraph D?",
+          "options": [
+            "A. It breaches hospital confidentiality rules governing patient mortality conferences",
+            "B. It encourages reviewers to ignore base-rate statistics provided by defence attorneys",
+            "C. It triggers subconscious restructuring that narrows clinical reasoning around that single hypothesis",
+            "D. It prevents consultants from reading time-stamped medication logs accurately"
+          ],
+          "accepted_answers": ["C", "C. It triggers subconscious restructuring that narrows clinical reasoning around that single hypothesis"],
+          "explanation": "Paragraph D states exhorting impartiality cannot undo rapid subconscious network restructuring: once an aneurysm or embolism is named, the diagnostic search space collapses irreversibly around that explanation."
+        },
+        {
+          "number": 39,
+          "type": "MCQ",
+          "prompt": "What reservation do patient-safety advocates express about outcome-blinded chart redaction in Paragraph E?",
+          "options": [
+            "A. Redacting files dramatically widens disagreement between independent medical raters",
+            "B. Excessive blinding might shield genuinely negligent clinicians behind overly forgiving standards",
+            "C. Removing autopsy reports makes it impossible for hospitals to settle malpractice lawsuits",
+            "D. Blinded panels routinely exaggerate how easily rare malignancies should have been spotted"
+          ],
+          "accepted_answers": ["B", "B. Excessive blinding might shield genuinely negligent clinicians behind overly forgiving standards"],
+          "explanation": "Paragraph E notes patient-safety advocates worry that overly antiseptic blinding could insulate genuinely careless practitioners behind artificially lenient consensus benchmarks."
+        },
+        {
+          "number": 40,
+          "type": "MCQ",
+          "prompt": "What distinguishes Stage One from Stage Two in the review architecture outlined in Paragraph F?",
+          "options": [
+            "A. Stage One relies on non-medical jurors, whereas Stage Two convenes board-certified consultants",
+            "B. Stage One calculates legal damages, whereas Stage Two drafts hospital mortality narratives",
+            "C. Stage One defines acceptable baseline care from pre-event files before Stage Two unseals the outcome for causal learning",
+            "D. Stage One eliminates all outcome contamination completely, making Stage Two optional in routine audits"
+          ],
+          "accepted_answers": ["C", "C. Stage One defines acceptable baseline care from pre-event files before Stage Two unseals the outcome for causal learning"],
+          "explanation": "Paragraph F explains Stage One uses blinded pre-event records to define defensible clinical action, while Stage Two unseals the eventual outcome to examine causation and institutional learning without rewriting baseline standards."
+        }
+      ]
+    }
+  ]
+}

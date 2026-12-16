@@ -1,0 +1,46 @@
+{
+  "mock_number": 13,
+  "slug": "writing-hard-practice-13",
+  "title": "Hard Practice Writing 13: Precision Fermentation Costs & Agricultural Heritage",
+  "exam_track": "Academic",
+  "pool_type": "practice_bank",
+  "difficulty_tier": "hard_band9",
+  "duration_minutes": 60,
+  "task1": {
+    "slug": "t1-p13-alternative-protein-cost-trajectories",
+    "task_type": "TASK_1",
+    "exam_track": "Academic",
+    "pool_type": "practice_bank",
+    "difficulty_tier": "hard_band9",
+    "category": "Line Graph",
+    "title": "Unit Production Cost Trajectories of Four Alternative Protein Platforms (2018–2032)",
+    "prompt_text": "The line graph tracks the average commercial unit production cost (in US dollars per kilogram of dry protein equivalent) for four alternative protein manufacturing platforms from 2018 to 2026, together with techno-economic projections extending to 2032.\n\nSummarize the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.",
+    "chart_data_json": {
+      "type": "line_graph",
+      "caption": "Commercial Unit Production Costs of Four Alternative Protein Platforms (USD/kg dry protein, 2018–2032)",
+      "unit": "USD per kg",
+      "x_labels": ["2018", "2020", "2022", "2024", "2026", "2028 (proj.)", "2030 (proj.)", "2032 (proj.)"],
+      "series": [
+        { "name": "Precision-Fermented Whey", "values": [42.5, 33.8, 24.6, 17.4, 12.6, 9.1, 6.8, 5.4] },
+        { "name": "Mycoprotein Biomass", "values": [15.8, 14.1, 12.4, 10.9, 9.5, 8.3, 7.6, 7.1] },
+        { "name": "Plant-Extruded Legume Isolate", "values": [8.2, 8.5, 9.6, 9.9, 9.3, 8.9, 8.7, 8.5] },
+        { "name": "Cultivated Mammalian Cell-Mass", "values": [64.0, 53.2, 43.8, 36.5, 30.2, 25.4, 21.8, 19.2] }
+      ]
+    },
+    "min_words": 150,
+    "recommended_minutes": 20
+  },
+  "task2": {
+    "slug": "t2-p13-bioreactor-proteins-replacing-pasturelands",
+    "task_type": "TASK_2",
+    "exam_track": "Academic",
+    "pool_type": "practice_bank",
+    "difficulty_tier": "hard_band9",
+    "category": "Advantages & Disadvantages",
+    "title": "Replacing Extensive Livestock Pasturelands with Industrial Protein Bioreactors",
+    "prompt_text": "Rapid cost declines in precision fermentation have prompted agricultural economists to envision a food system in which industrial bioreactors produce bio-identical dairy and meat proteins at a fraction of the land and methane footprint of conventional grazing, potentially freeing vast swathes of extensive livestock pastureland for rewilding.\n\nDo the environmental and economic advantages of replacing extensive livestock pasturelands with industrial protein bioreactors outweigh the social, cultural, and ecological disadvantages?\n\nWrite at least 250 words.",
+    "chart_data_json": null,
+    "min_words": 250,
+    "recommended_minutes": 40
+  }
+}

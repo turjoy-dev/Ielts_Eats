@@ -1,0 +1,798 @@
+{
+  "mock_number": 12,
+  "exam_standard": "2026 CD-IELTS",
+  "pool_type": "full_mock",
+  "difficulty_tier": "standard",
+  "slug": "listening-full-mock-12",
+  "title": "Listening Mock 12 — Veterinary Surgery Visit, Sculpture Park & Ancient Navigation",
+  "duration_minutes": 30,
+  "sections_json": [
+    {
+      "part": 1,
+      "title": "Part 1: Booking a Puppy Microchip and Vaccination Visit (Q1–10)",
+      "context": "You will hear a telephone conversation between a veterinary clinic receptionist and a dog owner booking a microchipping and booster vaccination appointment for a rescued puppy.",
+      "script_turns": [
+        {
+          "speaker": "Receptionist",
+          "text": "Good morning, Hawthorn Lane Veterinary Surgery, Claire speaking. How can I help you today?"
+        },
+        {
+          "speaker": "Client",
+          "text": "Hi Claire, I've just adopted a four-month-old rescue puppy and I'm calling to register him with the practice and book his second booster jab plus a microchip."
+        },
+        {
+          "speaker": "Receptionist",
+          "text": "Oh, how lovely! We'd be delighted to register him for you. Let's get your own contact details on our system first. Could I take your full name, please?"
+        },
+        {
+          "speaker": "Client",
+          "text": "Sure, it's Toby Kershaw. That's K-E-R-S-H-A-W."
+        },
+        {
+          "speaker": "Receptionist",
+          "text": "Lovely, Toby Kershaw, got it. And what's your residential postcode? We need that for the microchip registration database as well as your clinic file."
+        },
+        {
+          "speaker": "Client",
+          "text": "It's SW14 8LP — oh, sorry, wait a moment, I'm still giving out my old flat by habit! We moved just across the green last month, so our current postcode is actually SW14 8RT."
+        },
+        {
+          "speaker": "Receptionist",
+          "text": "Good catch — SW14 8RT is entered now. What's the little fellow's name and breed? Just an approximate breed is fine if he's a rescue."
+        },
+        {
+          "speaker": "Client",
+          "text": "The shelter paperwork originally called him Scout, though we've changed his name to Bramble because he dives straight into every hedge. He's a whippet cross, very gentle, just a bit shy around strangers."
+        },
+        {
+          "speaker": "Receptionist",
+          "text": "Bramble is a brilliant name. Now, you mentioned wanting both the second vaccination and the microchip done together. Some owners prefer splitting them across two weeks, yet we actually recommend combining them in a single visit. It doesn't waive any statutory rules — puppies don't need to be chipped before vaccines — and our standard consultation rate still applies to standalone visits, but getting both done at once spares a nervous young dog the unnecessary stress of two separate trips to the surgery."
+        },
+        {
+          "speaker": "Client",
+          "text": "That makes complete sense, especially as he still trembles in the car. How much will the combined visit come to?"
+        },
+        {
+          "speaker": "Receptionist",
+          "text": "Booked separately, the second canine booster is £46 and microchipping with lifetime database entry is £24, which would be £70 in total. However, for newly registered puppies we run a combined starter package at £58, which covers the full physical check-up, the booster injection, and the microchip."
+        },
+        {
+          "speaker": "Client",
+          "text": "£58 is very reasonable — let's definitely book the package. Do you have anything free early next week?"
+        },
+        {
+          "speaker": "Receptionist",
+          "text": "Let me check our diary. We've got an opening on Tuesday afternoon at 2:15 p.m., or there's a morning slot on Thursday at 10:45 a.m."
+        },
+        {
+          "speaker": "Client",
+          "text": "Tuesday at 2:15 p.m. won't work, I'm afraid — I've got a client review until three o'clock. Let's go with Thursday at 10:45 a.m. instead."
+        },
+        {
+          "speaker": "Receptionist",
+          "text": "Thursday at 10:45 a.m. is booked for Bramble. I'll put you down with Dr Patel — oh, wait, sorry, Dr Patel switched to theatre dental sessions on Thursday mornings this term, so you'll be seeing Dr Hargreaves instead. She's wonderful with timid rescues."
+        },
+        {
+          "speaker": "Client",
+          "text": "Dr Hargreaves sounds ideal. Is there anything I ought to bring on the day? Should I print out my pet insurance policy or collect a urine sample beforehand?"
+        },
+        {
+          "speaker": "Receptionist",
+          "text": "No, we don't need a urine sample for a routine vaccination, and you won't need insurance documents unless we're submitting a claim. Just bring the medical card the rescue centre gave you showing his first jab batch number, plus a familiar blanket from home so Bramble has a comforting scent on the metal examination table."
+        },
+        {
+          "speaker": "Client",
+          "text": "I'll pack both. And once he's had this second booster, can I take him straight onto the common? A friend told me you only wait 7 days."
+        },
+        {
+          "speaker": "Receptionist",
+          "text": "Actually, with the vaccine brand we use here, full immunity takes a bit longer, so please keep him off public grass for 14 days rather than 7. He's completely fine in your own enclosed back garden in the meantime."
+        },
+        {
+          "speaker": "Client",
+          "text": "14 days — glad I checked! One last thing: what's the parking situation like outside Hawthorn Lane?"
+        },
+        {
+          "speaker": "Receptionist",
+          "text": "The council painted double yellow lines right outside our front door last spring, and the supermarket opposite now fines non-shoppers after twenty minutes. Instead, drive slowly through the brick archway on the left side of our building — it leads straight into our private rear gravel courtyard, where there are six free client bays."
+        },
+        {
+          "speaker": "Client",
+          "text": "Brilliant, through the side archway to the rear courtyard. Thanks so much for your help, Claire — see you Thursday!"
+        }
+      ],
+      "questions": [
+        {
+          "number": 1,
+          "type": "FILL_BLANK",
+          "prompt": "Pet owner's surname: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "Kershaw"
+          ],
+          "explanation": "The caller gives his name as Toby Kershaw and spells it K-E-R-S-H-A-W."
+        },
+        {
+          "number": 2,
+          "type": "FILL_BLANK",
+          "prompt": "Owner's current residential postcode: ______ (WRITE LETTERS AND NUMBERS)",
+          "options": [],
+          "accepted_answers": [
+            "SW14 8RT"
+          ],
+          "explanation": "Toby initially says SW14 8LP (his old flat) and self-corrects to SW14 8RT."
+        },
+        {
+          "number": 3,
+          "type": "FILL_BLANK",
+          "prompt": "New name chosen for the rescued puppy: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "Bramble"
+          ],
+          "explanation": "The shelter called him Scout, but Toby changed his name to Bramble."
+        },
+        {
+          "number": 4,
+          "type": "MCQ",
+          "prompt": "Why does Claire recommend combining the booster vaccination and microchipping in one appointment?",
+          "options": [
+            "A. The clinic waives the consultation charge when procedures are combined",
+            "B. Puppies are legally required to be microchipped prior to receiving vaccines",
+            "C. It spares an anxious young dog the stress of two separate surgery visits"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. It spares an anxious young dog the stress of two separate surgery visits"
+          ],
+          "explanation": "Claire explains that doing both together avoids causing a nervous puppy unnecessary stress from two separate clinic trips."
+        },
+        {
+          "number": 5,
+          "type": "FILL_BLANK",
+          "prompt": "Total fee for the combined puppy starter package: £______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "58"
+          ],
+          "explanation": "Separately the procedures cost £46 and £24 (£70), but the combined starter package is £58."
+        },
+        {
+          "number": 6,
+          "type": "FILL_BLANK",
+          "prompt": "Confirmed Thursday morning appointment time: ______ a.m. (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "10:45"
+          ],
+          "explanation": "Tuesday at 2:15 p.m. clashes with a client review, so Toby books Thursday at 10:45 a.m."
+        },
+        {
+          "number": 7,
+          "type": "FILL_BLANK",
+          "prompt": "Veterinary surgeon assigned to Thursday's consultation: Dr ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "Hargreaves"
+          ],
+          "explanation": "Dr Patel switched to Thursday morning dental surgery, so Bramble is booked with Dr Hargreaves."
+        },
+        {
+          "number": 8,
+          "type": "MCQ",
+          "prompt": "What does Claire ask Toby to bring with him to the appointment?",
+          "options": [
+            "A. The rescue centre medical card and a familiar blanket from home",
+            "B. A fresh morning urine sample collected in a clean container",
+            "C. Printed pet insurance documents for the reception check-in desk"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. The rescue centre medical card and a familiar blanket from home"
+          ],
+          "explanation": "Claire rules out a urine sample and insurance documents, asking only for the rescue centre medical card and a familiar blanket."
+        },
+        {
+          "number": 9,
+          "type": "FILL_BLANK",
+          "prompt": "Number of days to keep the puppy off public grass after the second booster: ______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "14"
+          ],
+          "explanation": "Claire corrects the friend's figure of 7 days, advising 14 days for full immunity with the clinic's vaccine brand."
+        },
+        {
+          "number": 10,
+          "type": "MCQ",
+          "prompt": "Where should Toby park his car when arriving at the veterinary surgery?",
+          "options": [
+            "A. Along the kerb directly outside the front reception entrance",
+            "B. In the private rear gravel courtyard reached via the side archway",
+            "C. In the supermarket car park situated opposite the clinic"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. In the private rear gravel courtyard reached via the side archway"
+          ],
+          "explanation": "Double yellow lines cover the front road and the supermarket fines non-shoppers; clients use the rear gravel courtyard via the brick side archway."
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "title": "Part 2: Alderbrook Open-Air Sculpture Park Trail Orientation (Q11–20)",
+      "context": "You will hear a senior curator welcoming visitors to Alderbrook Open-Air Sculpture Park, outlining park guidelines and guiding them through the numbered zones on the trail map.",
+      "script_turns": [
+        {
+          "speaker": "Curator",
+          "text": "Good morning everyone, and welcome to Alderbrook Open-Air Sculpture Park. Before you set off into the grounds, let me share a brief background on the estate and walk you through today's trail map. Many first-time visitors assume these dramatic sandstone cliffs were landscaped purely for art, yet for over a century this hillside was a working building-stone quarry. Extraction finally ceased in 1962, and our charitable trust purchased the derelict land in 1978, although it wasn't until 1984 — after six years of woodland replanting and path stabilisation — that Alderbrook actually opened to the public as a sculpture park."
+        },
+        {
+          "speaker": "Curator",
+          "text": "One quick conservation request before you explore: you're very welcome to stroll right around every outdoor piece, and several low granite benches are deliberately carved for sitting. However, please don't climb onto or lean heavily against our large weathered Corten steel sculptures. People often assume the rule is because of sharp bolted edges or hidden electronic sensors inside hollow chambers, yet the real reason is far simpler: natural oils and salts from human skin stain and break down the protective layer of surface rust that shields the underlying metal from rainwater corrosion."
+        },
+        {
+          "speaker": "Curator",
+          "text": "Turning to our walking routes, the full outer ridge circuit stretches for 7 kilometres and includes two steep limestone stairways. If you're visiting with pushchairs, mobility scooters, or simply want a gentler stroll, follow the blue-arrowed lower meadow loop instead — it's a completely step-free path covering 3 kilometres of compacted gravel with resting shelters every few hundred metres."
+        },
+        {
+          "speaker": "Curator",
+          "text": "Please also note a slight revision to today's programme. Our live bronze-casting demonstration was originally scheduled on the open hillside terrace at 3:30 p.m., however gusty crosswinds are forecast for late afternoon, which makes pouring molten metal outdoors unsafe. Rather than cancelling the session, we've shifted it indoors into the covered foundry barn and brought the start time forward to 2:15 p.m. Entry remains completely free, and there's no need to reserve a ticket at the courtyard desk. Also bear in mind that while the main pedestrian gates don't lock until 6:00 p.m., our final electric shuttle minibus back from the far quarry viewpoint departs promptly at 5:15 p.m."
+        },
+        {
+          "speaker": "Curator",
+          "text": "Now, please unfold the folded trail map in your brochure so we can pinpoint five flagship installations across the six lettered zones, A through F, arranged around the central Reflecting Pond and the Visitor Barn at the south entrance."
+        },
+        {
+          "speaker": "Curator",
+          "text": "Let's start with the Kinetic Wind Arch — those towering brushed-aluminium blades you may have spotted on our posters. Originally, the artist installed it high up on the exposed northern ridge in Zone B overlooking the old sandstone quarry, yet fierce winter gales repeatedly bent its central bearings. Last autumn we relocated the Wind Arch down to Zone F, the sheltered southwest courtyard tucked directly behind the Visitor Barn, where gentler breezes keep it turning smoothly. Incidentally, Zone B on the northern ridge is currently cordoned off while concrete foundations cure for a visiting iron tower arriving next month."
+        },
+        {
+          "speaker": "Curator",
+          "text": "Next, stroll out past the Visitor Barn to the western edge of the Reflecting Pond, beside the weeping willow grove. That tranquil shoreline is Zone A, home to the Monolithic Basalt Columns — twelve volcanic pillars arranged so their dark vertical silhouettes mirror cleanly across the still water."
+        },
+        {
+          "speaker": "Curator",
+          "text": "If you continue clockwise past the closed northern ridge into the far northeast corner, you'll pass through a red-brick archway into the old walled orchard — marked Zone C on your map. Inside those protective garden walls hangs the Suspended Glass Canopy, a shimmering mosaic of recycled bottle glass placed there specifically so surrounding masonry shields it from hail and falling woodland branches."
+        },
+        {
+          "speaker": "Curator",
+          "text": "Heading south from the orchard brings you down to the eastern bank where our wooden footbridge crosses the trout stream. That riverside clearing is Zone D, where you'll find the Acoustic Bronze Bell suspended from an oak beam. Visitors are encouraged to tap it gently with the padded mallet and listen to the low hum echo along the stream valley."
+        },
+        {
+          "speaker": "Curator",
+          "text": "Finally, follow the footpath further south into the sunny southeast meadow right beside the sunken limestone amphitheatre — that's Zone E. Across that open grass stretches the Woven Willow Labyrinth, a living sculpture plaited from live willow rods that families and children are welcome to walk right through. Enjoy your day at Alderbrook!"
+        }
+      ],
+      "questions": [
+        {
+          "number": 11,
+          "type": "FILL_BLANK",
+          "prompt": "Year Alderbrook officially opened to the public as a sculpture park: ______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "1984"
+          ],
+          "explanation": "The quarry closed in 1962 and the trust bought the land in 1978, but the park opened to the public in 1984."
+        },
+        {
+          "number": 12,
+          "type": "MCQ",
+          "prompt": "Why are visitors asked not to climb or lean on the weathered steel sculptures?",
+          "options": [
+            "A. Natural skin oils damage the protective rust patina on the metal surface",
+            "B. Sharp bolted seams on the upper panels are hazardous in damp conditions",
+            "C. Delicate acoustic sensors are concealed inside the hollow steel walls"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Natural skin oils damage the protective rust patina on the metal surface"
+          ],
+          "explanation": "The curator clarifies it is not sharp edges or sensors, but natural oils and salts from skin breaking down the protective rust layer."
+        },
+        {
+          "number": 13,
+          "type": "FILL_BLANK",
+          "prompt": "Total distance of the step-free lower meadow loop: ______ kilometres (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "3"
+          ],
+          "explanation": "The full outer ridge circuit is 7 kilometres, whereas the accessible lower meadow loop is 3 kilometres."
+        },
+        {
+          "number": 14,
+          "type": "MCQ",
+          "prompt": "What change has been made to today's bronze-casting demonstration?",
+          "options": [
+            "A. It has been cancelled due to unsafe crosswinds across the hillside",
+            "B. Visitors now need to collect a timed ticket from the courtyard desk",
+            "C. It has been moved indoors and rescheduled to an earlier start time"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. It has been moved indoors and rescheduled to an earlier start time"
+          ],
+          "explanation": "Rather than cancelling, the park moved the session inside the foundry barn and brought it forward from 3:30 p.m. to 2:15 p.m."
+        },
+        {
+          "number": 15,
+          "type": "FILL_BLANK",
+          "prompt": "Departure time of the final electric shuttle minibus from the far quarry: ______ p.m. (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "5:15"
+          ],
+          "explanation": "While pedestrian gates lock at 6:00 p.m., the last electric shuttle leaves the far quarry viewpoint at 5:15 p.m."
+        },
+        {
+          "number": 16,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Which trail zone currently houses the Kinetic Wind Arch?",
+          "options": [
+            "A. Zone A (West edge of Reflecting Pond, beside willow grove)",
+            "B. Zone B (North ridge overlooking the old sandstone quarry)",
+            "C. Zone C (Northeast corner inside the walled orchard)",
+            "D. Zone D (East bank where the wooden footbridge crosses the stream)",
+            "E. Zone E (Southeast meadow next to the limestone amphitheatre)",
+            "F. Zone F (Southwest courtyard directly behind the Visitor Barn)"
+          ],
+          "accepted_answers": [
+            "F",
+            "F. Zone F (Southwest courtyard directly behind the Visitor Barn)"
+          ],
+          "explanation": "Originally in Zone B, the Kinetic Wind Arch was relocated to the sheltered courtyard at Zone F behind the Visitor Barn."
+        },
+        {
+          "number": 17,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Where are the Monolithic Basalt Columns located?",
+          "options": [
+            "A. Zone A (West edge of Reflecting Pond, beside willow grove)",
+            "B. Zone B (North ridge overlooking the old sandstone quarry)",
+            "C. Zone C (Northeast corner inside the walled orchard)",
+            "D. Zone D (East bank where the wooden footbridge crosses the stream)",
+            "E. Zone E (Southeast meadow next to the limestone amphitheatre)",
+            "F. Zone F (Southwest courtyard directly behind the Visitor Barn)"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Zone A (West edge of Reflecting Pond, beside willow grove)"
+          ],
+          "explanation": "The Monolithic Basalt Columns stand at Zone A on the western shore of the Reflecting Pond beside the willows."
+        },
+        {
+          "number": 18,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: In which zone is the Suspended Glass Canopy installed?",
+          "options": [
+            "A. Zone A (West edge of Reflecting Pond, beside willow grove)",
+            "B. Zone B (North ridge overlooking the old sandstone quarry)",
+            "C. Zone C (Northeast corner inside the walled orchard)",
+            "D. Zone D (East bank where the wooden footbridge crosses the stream)",
+            "E. Zone E (Southeast meadow next to the limestone amphitheatre)",
+            "F. Zone F (Southwest courtyard directly behind the Visitor Barn)"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Zone C (Northeast corner inside the walled orchard)"
+          ],
+          "explanation": "The Suspended Glass Canopy hangs inside the sheltered brick walls of the northeast orchard at Zone C."
+        },
+        {
+          "number": 19,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Where can visitors try out the Acoustic Bronze Bell?",
+          "options": [
+            "A. Zone A (West edge of Reflecting Pond, beside willow grove)",
+            "B. Zone B (North ridge overlooking the old sandstone quarry)",
+            "C. Zone C (Northeast corner inside the walled orchard)",
+            "D. Zone D (East bank where the wooden footbridge crosses the stream)",
+            "E. Zone E (Southeast meadow next to the limestone amphitheatre)",
+            "F. Zone F (Southwest courtyard directly behind the Visitor Barn)"
+          ],
+          "accepted_answers": [
+            "D",
+            "D. Zone D (East bank where the wooden footbridge crosses the stream)"
+          ],
+          "explanation": "The Acoustic Bronze Bell hangs on the eastern riverside bank near the wooden footbridge in Zone D."
+        },
+        {
+          "number": 20,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Which zone contains the Woven Willow Labyrinth?",
+          "options": [
+            "A. Zone A (West edge of Reflecting Pond, beside willow grove)",
+            "B. Zone B (North ridge overlooking the old sandstone quarry)",
+            "C. Zone C (Northeast corner inside the walled orchard)",
+            "D. Zone D (East bank where the wooden footbridge crosses the stream)",
+            "E. Zone E (Southeast meadow next to the limestone amphitheatre)",
+            "F. Zone F (Southwest courtyard directly behind the Visitor Barn)"
+          ],
+          "accepted_answers": [
+            "E",
+            "E. Zone E (Southeast meadow next to the limestone amphitheatre)"
+          ],
+          "explanation": "The Woven Willow Labyrinth stretches across the sunny southeast meadow beside the limestone amphitheatre in Zone E."
+        }
+      ]
+    },
+    {
+      "part": 3,
+      "title": "Part 3: Environmental Engineering Tutorial on Micro-Algae Wastewater Nutrient Recovery (Q21–30)",
+      "context": "You will hear two environmental engineering students, Freya and Callum, discussing their pilot research on using micro-algae to recover nutrients from municipal wastewater with their tutor, Dr. Okafor.",
+      "script_turns": [
+        {
+          "speaker": "Dr. Okafor",
+          "text": "Come in, both of you. I've read your draft dataset from the outdoor raceway pond using Chlorella vulgaris to strip nitrogen and phosphorus out of municipal effluent. Freya, before we dive into harvesting methods, how did the biological uptake compare with your initial forecast?"
+        },
+        {
+          "speaker": "Freya",
+          "text": "Honestly, it threw me completely. Callum was convinced native wastewater bacteria would outcompete our algae within days, whereas I'd originally worried that suspended organic solids would make the water so murky that photosynthesis would stall. Actually, what genuinely surprised me was that ammonia and phosphate uptake stayed remarkably high even when water clarity dropped sharply after midweek inflows. The algae seemed to switch smoothly into mixotrophic feeding whenever light penetration fell."
+        },
+        {
+          "speaker": "Callum",
+          "text": "It's encouraging data, especially when you contrast it with how British treatment plants currently strip phosphorus. Most works dose iron or aluminium salts into compact tanks, which works rapidly and needs very little land compared to shallow raceway ponds. However, that chemical precipitation locks the phosphate tightly into heavy-metal-contaminated sludge that normally gets incinerated or sent to landfill rather than returned to agricultural soils."
+        },
+        {
+          "speaker": "Freya",
+          "text": "Exactly — that's the fundamental weakness we're trying to fix. Mined rock phosphate is a finite resource, so trapping it in unusable sludge makes zero long-term sense. Living micro-algae assimilate those dissolved nutrients into protein-rich biomass that could theoretically become slow-release fertiliser or aquaculture feed — assuming we can separate the tiny cells cheaply."
+        },
+        {
+          "speaker": "Dr. Okafor",
+          "text": "Right, harvesting is notoriously where algal wastewater economics break down, because the biomass sits at less than half a percent dry weight in huge volumes of water. Let's review the four dewatering options you benchmarked in Section Three. First, what did you conclude about conventional gravity sedimentation tanks?"
+        },
+        {
+          "speaker": "Freya",
+          "text": "We hoped simple settling basins would be our cheapest baseline, since they barely use any power. Unfortunately, Chlorella cells carry a slight negative surface charge and are almost neutrally buoyant, so they drift in suspension. Whenever heavy storm runoff diluted our pond density and sped up flow rates, gravity settling simply operated far too slowly to capture the cells before washout."
+        },
+        {
+          "speaker": "Dr. Okafor",
+          "text": "Fair enough. Callum, last month you were enthusiastic about high-speed disc-stack centrifugation. Have you changed your mind?"
+        },
+        {
+          "speaker": "Callum",
+          "text": "I have, reluctantly. A disc-stack centrifuge yields a spotless, food-grade algal paste with ninety-five percent recovery, no question. However, once I scaled the kilowatt-hours up to a real town's daily wastewater flow, the sheer electrical energy bill dwarfed the market value of the recovered biomass. It's fine for high-margin health supplements, not municipal sewage."
+        },
+        {
+          "speaker": "Freya",
+          "text": "So I trialled rotary drum micro-screening next, hoping a continuous woven steel mesh would dodge those energy costs. What caught us out was cell geometry: Chlorella cells average barely three to four micrometres across, so they slipped straight through the screening fabric unless they'd already clumped into much larger aggregates beforehand. We also read about ultrafiltration membranes clogging rapidly from sticky extracellular polymers, though we didn't even bother running a bench rig for those."
+        },
+        {
+          "speaker": "Dr. Okafor",
+          "text": "Sensible call skipping membranes for now. That leaves aluminium-salt chemical flocculation — presumably that clumped the cells fast enough?"
+        },
+        {
+          "speaker": "Callum",
+          "text": "Oh, dosing alum cleared the supernatant inside fifteen minutes, yes. The catch is that residual aluminium salts remain bound inside the harvested algal cake, which immediately disqualifies the dried biomass from being sold into lucrative animal-feed markets."
+        },
+        {
+          "speaker": "Dr. Okafor",
+          "text": "So chemical alum reintroduces the exact contamination flaw you criticised in conventional plants! Now let's look at your autumn laboratory redesign. Callum, your protocol specifies running continuous overhead LED arrays around the clock to compensate for shorter October daylight. I'd strongly advise switching to a pulsed light-dark cycle instead."
+        },
+        {
+          "speaker": "Callum",
+          "text": "Won't cutting the light off intermittently slash our biomass growth rate, or is continuous light actually bleaching the chlorophyll?"
+        },
+        {
+          "speaker": "Dr. Okafor",
+          "text": "Neither — moderate LEDs won't bleach Chlorella, and it's nothing to do with grazing zooplankton either. Photosynthetic reaction centres absorb a burst of photons in milliseconds and then require a brief dark fraction to process that chemical energy. By flashing the LEDs in rapid pulses rather than leaving them on continuously, you'll cut electricity consumption by nearly forty percent with virtually zero drop in daily growth."
+        },
+        {
+          "speaker": "Freya",
+          "text": "That'll look brilliant in our life-cycle energy balance! And to solve the harvesting bottleneck without adding metal salts, we've decided to co-culture our algae with pellets of filamentous fungi. Because the fungal strands carry a slight positive charge, negatively charged algal cells cling onto them naturally, forming millimetre-scale spheres we can scoop out through a cheap coarse sieve."
+        },
+        {
+          "speaker": "Dr. Okafor",
+          "text": "Bio-flocculation with filamentous fungi is a genuinely elegant route, provided you sterilise the inoculum carefully. What hydraulic retention time are you setting for the cooler autumn bench trial?"
+        },
+        {
+          "speaker": "Callum",
+          "text": "Our warm summer raceway needed 5 days to hit discharge limits, though cooler autumn water slows metabolic rates noticeably. We're extending the retention time to 8 days instead so nitrogen stripping stays compliant."
+        },
+        {
+          "speaker": "Dr. Okafor",
+          "text": "8 days sounds realistic. Finally, don't forget the mid-project progress report for Severn Valley Water, who funded the pilot pumps. Originally they requested it on 19 November, however after last month's peristaltic pump failure they agreed to push the deadline back to 26 November. Email me a draft forty-eight hours beforehand so we can polish the figures."
+        }
+      ],
+      "questions": [
+        {
+          "number": 21,
+          "type": "MCQ",
+          "prompt": "What surprised Freya most about the preliminary raceway pond results?",
+          "options": [
+            "A. Native wastewater bacteria quickly eliminated the introduced algal strain",
+            "B. Phosphate absorption halted whenever afternoon sunlight intensified",
+            "C. Nutrient removal remained strong even after the water turned unexpectedly murky"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Nutrient removal remained strong even after the water turned unexpectedly murky"
+          ],
+          "explanation": "Freya expected murky water to stall photosynthesis, so she was stunned that ammonia and phosphate uptake stayed high when water clarity dropped."
+        },
+        {
+          "number": 22,
+          "type": "MCQ",
+          "prompt": "What do Freya and Callum agree is the central drawback of conventional chemical phosphorus precipitation?",
+          "options": [
+            "A. It binds finite phosphorus into contaminated sludge unsuitable for agricultural reuse",
+            "B. It occupies significantly more land area than shallow algal raceway ponds",
+            "C. It fails to strip phosphorus fast enough to meet statutory discharge limits"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. It binds finite phosphorus into contaminated sludge unsuitable for agricultural reuse"
+          ],
+          "explanation": "Callum notes chemical salts lock phosphate into heavy-metal sludge sent to landfill or incineration, and Freya agrees trapping a finite nutrient in unusable sludge is the core flaw."
+        },
+        {
+          "number": 23,
+          "type": "MATCHING",
+          "prompt": "Match gravity sedimentation tanks to the operational drawback identified by the students:",
+          "options": [
+            "A. Consumes excessive electrical power for town-scale wastewater volumes",
+            "B. Leaves chemical contamination that bars selling biomass as livestock feed",
+            "C. Suffers rapid pore blockage caused by sticky extracellular polymers",
+            "D. Settles cells far too slowly when storm inflows dilute pond density",
+            "E. Allows tiny un-clumped cells under five micrometres to slip through the mesh"
+          ],
+          "accepted_answers": [
+            "D",
+            "D. Settles cells far too slowly when storm inflows dilute pond density"
+          ],
+          "explanation": "Freya explains neutrally buoyant Chlorella cells settle far too slowly during storm runoff dilution before washout occurs."
+        },
+        {
+          "number": 24,
+          "type": "MATCHING",
+          "prompt": "Match high-speed disc-stack centrifugation to the operational drawback identified by the students:",
+          "options": [
+            "A. Consumes excessive electrical power for town-scale wastewater volumes",
+            "B. Leaves chemical contamination that bars selling biomass as livestock feed",
+            "C. Suffers rapid pore blockage caused by sticky extracellular polymers",
+            "D. Settles cells far too slowly when storm inflows dilute pond density",
+            "E. Allows tiny un-clumped cells under five micrometres to slip through the mesh"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Consumes excessive electrical power for town-scale wastewater volumes"
+          ],
+          "explanation": "Callum calculated that electricity costs for centrifuging municipal wastewater volumes far outweigh the recovered biomass value."
+        },
+        {
+          "number": 25,
+          "type": "MATCHING",
+          "prompt": "Match rotary drum micro-screening to the operational drawback identified by the students:",
+          "options": [
+            "A. Consumes excessive electrical power for town-scale wastewater volumes",
+            "B. Leaves chemical contamination that bars selling biomass as livestock feed",
+            "C. Suffers rapid pore blockage caused by sticky extracellular polymers",
+            "D. Settles cells far too slowly when storm inflows dilute pond density",
+            "E. Allows tiny un-clumped cells under five micrometres to slip through the mesh"
+          ],
+          "accepted_answers": [
+            "E",
+            "E. Allows tiny un-clumped cells under five micrometres to slip through the mesh"
+          ],
+          "explanation": "Freya found 3–4 micrometre Chlorella cells passed straight through the woven steel screen unless clumped first."
+        },
+        {
+          "number": 26,
+          "type": "MATCHING",
+          "prompt": "Match aluminium-salt chemical flocculation to the operational drawback identified by the students:",
+          "options": [
+            "A. Consumes excessive electrical power for town-scale wastewater volumes",
+            "B. Leaves chemical contamination that bars selling biomass as livestock feed",
+            "C. Suffers rapid pore blockage caused by sticky extracellular polymers",
+            "D. Settles cells far too slowly when storm inflows dilute pond density",
+            "E. Allows tiny un-clumped cells under five micrometres to slip through the mesh"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Leaves chemical contamination that bars selling biomass as livestock feed"
+          ],
+          "explanation": "Callum explains residual aluminium stays in the harvested cake, disqualifying it from animal-feed markets."
+        },
+        {
+          "number": 27,
+          "type": "MCQ",
+          "prompt": "Why does Dr. Okafor recommend replacing continuous LED lighting with a pulsed cycle?",
+          "options": [
+            "A. Uninterrupted LED exposure rapidly bleaches algal chlorophyll pigments",
+            "B. Flashing light lowers electricity demand substantially without slowing growth",
+            "C. Alternating dark intervals prevents predatory zooplankton from multiplying"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Flashing light lowers electricity demand substantially without slowing growth"
+          ],
+          "explanation": "Because photosynthetic centres need millisecond dark intervals after photon absorption, pulsed LEDs cut power by ~40% with virtually no growth loss."
+        },
+        {
+          "number": 28,
+          "type": "FILL_BLANK",
+          "prompt": "Biological organism the team will co-culture with micro-algae to trigger natural clumping: filamentous ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "fungi"
+          ],
+          "explanation": "Freya proposes co-culturing positively charged pellets of filamentous fungi so algal cells cling naturally for coarse sieving."
+        },
+        {
+          "number": 29,
+          "type": "FILL_BLANK",
+          "prompt": "Extended hydraulic retention time selected for the cooler autumn bench trial: ______ days (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "8"
+          ],
+          "explanation": "Summer runs took 5 days, but Callum extends the autumn trial to 8 days to offset slower metabolism in cooler water."
+        },
+        {
+          "number": 30,
+          "type": "FILL_BLANK",
+          "prompt": "Revised submission deadline for the Severn Valley Water progress report: ______ November (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "26"
+          ],
+          "explanation": "The deadline was moved back from 19 November to 26 November following last month's peristaltic pump failure."
+        }
+      ]
+    },
+    {
+      "part": 4,
+      "title": "Part 4: Polynesian Celestial Navigation and Wave-Piloting (Q31–40)",
+      "context": "You will hear an anthropology and maritime history lecturer explaining how ancient Polynesian wayfinders crossed vast expanses of the Pacific Ocean without magnetic compasses or paper charts.",
+      "script_turns": [
+        {
+          "speaker": "Dr. Hannah Tui",
+          "text": "Good afternoon, everyone. Today we're examining one of humanity's most remarkable achievements in applied environmental science: traditional Polynesian non-instrument navigation, often called wayfinding. Stretching from Hawaii in the north to Aotearoa New Zealand in the southwest and Rapa Nui in the far east, the Polynesian Triangle covers roughly twenty-five million square kilometres of open ocean — yet Polynesian mariners located and settled virtually every habitable speck of land within it centuries before European ships entered the Pacific. For much of the mid-twentieth century, however, prominent European historians — notably Andrew Sharp in the 1950s — argued that these island settlements were mere one-way accidents caused by fishing canoes blown off course during storms. Subsequent computer drift simulations decisively overturned that assumption, because voyaging eastward from Samoa and Tonga into central Polynesia required sailing persistently against prevailing trade winds — a feat virtually impossible through passive drifting."
+        },
+        {
+          "speaker": "Dr. Hannah Tui",
+          "text": "Firstly, let's unpack the celestial toolkit that anchored deliberate two-way voyaging: the mental star compass. Rather than relying on a magnetic needle or written tables, apprentice wayfinders memorised a circular map dividing the horizon into 32 directional houses, each named after prominent stars or constellations. Near the equator, celestial bodies don't sweep obliquely across the sky as they do at higher European latitudes; instead, they climb almost straight upward from their rising point and plunge vertically toward their setting point. Consequently, a rising star holds a consistent directional bearing along the horizon for roughly two hours before climbing too high to steer by reliably, at which point the navigator seamlessly transfers focus to the next star emerging from the same directional house."
+        },
+        {
+          "speaker": "Dr. Hannah Tui",
+          "text": "Secondly, stars vanish at dawn and disappear completely beneath thick storm cloud, so no Pacific navigator could survive on astronomy alone. When the sky turns opaque, wayfinders rely on ocean swell reading — a tactile discipline known as wave-piloting. Unlike choppy local wind waves, which form rapidly and shift direction whenever squalls pass, deep ocean swells are generated by distant high-pressure weather systems thousands of kilometres away. In contrast to erratic surface chop, these long-period swells maintain a steady compass axis for days on end. By crouching inside the canoe or sensing the rolling pitch beneath their feet, a skilled navigator can distinguish up to four overlapping swell trains simultaneously, holding a straight course through pitch-black rainstorms purely by feeling how the vessel lifts and drops."
+        },
+        {
+          "speaker": "Dr. Hannah Tui",
+          "text": "Turning now to the delicate problem of landfall, consider how hard it is to spot a low-lying coral atoll whose coconut palms barely rise fifteen metres above the sea: from deck height, the island remains invisible below the curvature of the Earth until you're within ten nautical miles. To avoid sailing straight past a target, wayfinders expanded each island into a wide sensory zone using physical and biological clues. Notably, when an open-ocean swell strikes an island, the wave energy refracts around both coasts and bounces backward, creating a distinctive choppy interference pattern miles offshore that an experienced helmsman feels directly through the canoe's hull. Furthermore, intense tropical sunlight reflecting off a shallow sandy lagoon tints the underside of stationary cumulus clouds hanging above the atoll with a faint turquoise glow, visible from over twenty miles away. Added to this are land-roosting seabirds such as fairy terns and brown noddies, which rarely forage more than 25 nautical miles from their nesting islands; watching their purposeful flight paths at dusk points a canoe directly toward unseen land."
+        },
+        {
+          "speaker": "Dr. Hannah Tui",
+          "text": "However, steering accurately is only half the challenge: without chronometers or paper logs, how did navigators track how far they'd travelled? Across Micronesia and ancestral Polynesian voyaging traditions, mariners solved dead reckoning through a dynamic mental model called etak. Rather than picturing the canoe creeping across a flat static chart, the navigator imagines the canoe itself standing motionless while the destination glides closer and a known, unseen reference island off to one side appears to drift backward from one star house to the next along the horizon. By mentally dividing a thousand-kilometre crossing into successive etak segments calibrated against canoe speed and current drift, a wayfinder maintained a continuous, intuitive sense of position even after weeks out of sight of land."
+        },
+        {
+          "speaker": "Dr. Hannah Tui",
+          "text": "Nevertheless, by the late twentieth century, colonial restrictions and imported steel instruments had pushed traditional non-instrument wayfinding to the brink of extinction across Polynesia itself. Determined to prove empirically that ancestral double-hulled canoes could execute deliberate long-distance voyages, the Polynesian Voyaging Society constructed a full-scale replica vessel named Hōkūleʻa and invited master navigator Mau Piailug from the tiny Micronesian atoll of Satawal to teach a new generation. In 1976, carrying zero compasses, sextants, or watches, Hōkūleʻa sailed over four thousand kilometres from Hawaii to Tahiti, arriving to a rapturous welcome and putting accidental-drift theories permanently to rest."
+        },
+        {
+          "speaker": "Dr. Hannah Tui",
+          "text": "In conclusion, the renaissance of Pacific celestial and wave navigation has grown into far more than an academic footnote in maritime archaeology. Because non-instrument wayfinding relies directly on healthy seabird populations, unpolluted coastal lagoons, and legible wind and swell cycles, contemporary voyaging crews view navigation as applied ecological literacy. Across the Pacific today, modern wayfinders serve as marine conservation advocates, using their traditional vessels to monitor plastic debris, coral bleaching, and shifting climate currents — proving that ancient observational knowledge remains vital to safeguarding our oceans."
+        }
+      ],
+      "questions": [
+        {
+          "number": 31,
+          "type": "FILL_BLANK",
+          "prompt": "Prevailing meteorological force that disproved theories of accidental eastward drift: ______ winds (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "trade"
+          ],
+          "explanation": "Eastward settlement required sailing persistently against prevailing trade winds, ruling out passive storm drift."
+        },
+        {
+          "number": 32,
+          "type": "FILL_BLANK",
+          "prompt": "Number of directional houses memorised within the traditional Polynesian star compass: ______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "32"
+          ],
+          "explanation": "Apprentice wayfinders memorised a circular mental map dividing the horizon into 32 directional houses."
+        },
+        {
+          "number": 33,
+          "type": "FILL_BLANK",
+          "prompt": "Region of the sky where rising equatorial stars give reliable steering bearings for about two hours: the ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "horizon"
+          ],
+          "explanation": "Equatorial stars climb almost vertically, holding a steady directional bearing along the horizon for roughly two hours."
+        },
+        {
+          "number": 34,
+          "type": "MCQ",
+          "prompt": "Why are deep ocean swells more dependable for navigation than local surface wind waves?",
+          "options": [
+            "A. They stem from distant weather systems and keep a steady direction for days",
+            "B. They always travel directly toward the nearest volcanic island chain",
+            "C. They intensify predictably whenever equatorial rainstorms obscure the stars"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. They stem from distant weather systems and keep a steady direction for days"
+          ],
+          "explanation": "Unlike short-lived local wind chop, deep swells come from distant weather systems and maintain a consistent compass axis for days."
+        },
+        {
+          "number": 35,
+          "type": "FILL_BLANK",
+          "prompt": "Distinctive colour reflected from shallow sandy lagoons onto the underside of stationary clouds: faint ______ glow (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "turquoise"
+          ],
+          "explanation": "Tropical sunlight bouncing off a shallow lagoon tints stationary cumulus clouds with a faint turquoise glow."
+        },
+        {
+          "number": 36,
+          "type": "FILL_BLANK",
+          "prompt": "Maximum typical foraging distance of land-roosting seabirds such as fairy terns from their nesting islands: ______ nautical miles (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "25"
+          ],
+          "explanation": "Fairy terns and brown noddies rarely forage more than 25 nautical miles from their nesting islands and fly homeward at dusk."
+        },
+        {
+          "number": 37,
+          "type": "MCQ",
+          "prompt": "How does the mental framework known as etak assist wayfinders in tracking distance travelled?",
+          "options": [
+            "A. By measuring canoe hull speed with a knotted line trailed astern",
+            "B. By recording daily midday sun angles on a carved wooden stave",
+            "C. By visualising an unseen reference island drifting past horizon star houses"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. By visualising an unseen reference island drifting past horizon star houses"
+          ],
+          "explanation": "In etak, the navigator pictures the canoe as stationary while an off-course reference island moves backward through star houses along the horizon."
+        },
+        {
+          "number": 38,
+          "type": "FILL_BLANK",
+          "prompt": "Destination reached by the replica double-hulled canoe Hōkūleʻa on its non-instrument voyage from Hawaii: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "Tahiti"
+          ],
+          "explanation": "Guided by Mau Piailug without instruments, Hōkūleʻa sailed over four thousand kilometres from Hawaii to Tahiti."
+        },
+        {
+          "number": 39,
+          "type": "FILL_BLANK",
+          "prompt": "Year in which Hōkūleʻa completed its landmark instrument-free crossing: ______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "1976"
+          ],
+          "explanation": "In 1976, Hōkūleʻa sailed from Hawaii to Tahiti without compasses, sextants, or watches."
+        },
+        {
+          "number": 40,
+          "type": "MCQ",
+          "prompt": "According to the lecturer, what broader contemporary role do modern Pacific wayfinding crews play?",
+          "options": [
+            "A. Teaching commercial ship officers emergency backup navigation without GPS",
+            "B. Serving as marine conservation advocates who monitor pollution and climate shifts",
+            "C. Mapping submerged prehistoric trade settlements across deep coral trenches"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Serving as marine conservation advocates who monitor pollution and climate shifts"
+          ],
+          "explanation": "Dr. Tui concludes that modern wayfinders act as marine conservation advocates monitoring plastic debris, coral bleaching, and shifting climate currents."
+        }
+      ]
+    }
+  ]
+}

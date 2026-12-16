@@ -1,0 +1,501 @@
+{
+  "mock_number": 9,
+  "exam_standard": "2026 CD-IELTS",
+  "pool_type": "practice_bank",
+  "difficulty_tier": "hard_band9",
+  "slug": "academic-hard-practice-09",
+  "title": "Hard Practice 09 — Nubian Sandstone Quarries, Superhydrophobic Cicada Wings & Price Stickiness",
+  "exam_track": "Academic",
+  "duration_minutes": 60,
+  "passages_json": [
+    {
+      "id": "p1",
+      "title": "Passage 1: Wedge-and-Lever Extraction Methods in Kushite Royal Monument Quarries (Q1–13)",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Throughout the Napatan and Meroitic eras of the Kingdom of Kush—spanning roughly 800 BCE to 350 CE along the Middle Nile in modern northern Sudan—royal patrons erected towering temple pylons, avenues of ram sphinxes, and steep-sided funerary pyramids across sacred landscapes such as Jebel Barkal, Meroe, and Musawwarat es-Sufra. Whereas Egyptian monarchs frequently favoured crystalline Aswan granite for colossal statuary, Kushite builders drew overwhelmingly upon the sedimentary quartzose beds of the Nubian Sandstone Formation. Unlike uniform igneous plutons, Nubian sandstone displays conspicuous horizontal bedding planes intersected by natural vertical joints, yet its iron-oxide cementation fluctuates unpredictably across single outcrops—shifting within metres from friable, sandy marl to glass-hard silicified crust. Extracting sound architectural ashlar from such heterogeneous strata demanded acute empirical literacy: master quarrymen sounded rock faces with mallets and read subtle grain dips long before sinking their first perimeter cut."
+        },
+        {
+          "label": "B",
+          "text": "Rather than sawing completely through massive stone beds, Kushite quarry crews detached rectangular monoliths by combining narrow trenching with disciplined wedge splitting. Workers initially isolated three sides of an intended block by carving cramped vertical separation corridors wide enough for a single mason wielding an iron-tipped pick and wooden mallet. Along the planned basal cleavage line or rear face, masons then chiselled a ruler-straight sequence of trapezoidal wedge sockets spaced roughly 12 to 18 centimetres apart. Specialists in Nubian archaeology continue to debate whether Kushite teams relied primarily on kiln-dried hardwood wedges wetted with water to generate expansive swelling pressure, or increasingly favoured forged-iron wedges nestled between thin metal shims known as feathers. Although moistened wood fractures softer porous yellow sandstone reliably, recent metallographic impressions of socket edges at Meroitic quarries near Hamadab and Awlib preserve crisp, flat indentation shoulders diagnostic of cold-forged iron wedges driven sequentially by heavy hammers."
+        },
+        {
+          "label": "C",
+          "text": "Controlled fracture propagation depended far more on rhythmic percussion sequencing than on raw muscular force. Experimental quarrying reconstructions overseen by geoarchaeologist Dietrich Klemm alongside Sudanese heritage specialists demonstrate that hammering one iron wedge deeply ahead of its neighbours triggers jagged, oblique shear breaks that ruin expensive dressed masonry. Instead, skilled crews tapped every wedge down the row in light, graduated passes, accumulating uniform tensile tension across the quartz matrix until a crisp planar fissure zipped smoothly along the target line. Even slight misjudgement of hidden cross-bedded clay lenses could deflect that propagating crack sharply upward and waste several days of painstaking trenching. Quarry surveys encircling Jebel Barkal have catalogued dozens of half-cleaved lintels abandoned intact within their extraction benches—quiet testimony not to sloppy workmanship, archaeologists argue, but to rigorous quality control by overseers who immediately halted quarrying whenever a hairline deviation threatened load-bearing soundness."
+        },
+        {
+          "label": "D",
+          "text": "Once a clean basal fracture freed a sandstone monolith weighing anywhere from 2 to 25 tonnes, extracting the block from a sunken quarry floor posed an intricate mechanical dilemma. Popular reconstructions often imagine vast chains of labourers dragging blocks upward purely by brute rope hauling, yet tool-scar mapping across Musawwarat es-Sufra reveals systematically paired rectangular recesses—designated lever sockets—cut directly beneath detached stone margins and into facing bedrock walls. Quarrymen slotted seasoned acacia beams into these sockets, pivoting them over stacked sandstone fulcrums to heave one edge upward by several centimetres at a stroke. Assistants promptly slid wedge chocks and layered wooden cribbing underneath the raised lip before resetting the fulcrum higher. By alternating incremental pry strokes across opposing sides, a compact crew of six to eight workers could jack a multi-tonne architrave steadily out of a recessed pit and tip it onto greased timber sledges without cranes or metallic pulleys."
+        },
+        {
+          "label": "E",
+          "text": "Extraction benches operated as tightly integrated prefabrication zones rather than mere raw-stone pits. To avoid hauling pointless dead weight across stony desert wadis, Kushite masons executed extensive preliminary dressing directly on the quarry apron—trimming uneven bosses, squaring corner drafts, and roughing out cylindrical column drums until only a thin sacrificial mantle remained to absorb transit knocks. Incised quarry marks, comprising royal cartouches, geometric gang emblems, and numerical tally strokes, enabled administrative scribes to monitor output among competing work crews and assign specific lithological grades to distant temple foundations. Intriguingly, petrographic provenance matching led by Elizabeth Bloxam suggests that although adjacent outcrops supplied bulk pyramid core fill, Kushite rulers occasionally commissioned superior siliceous sandstone quarries located over 40 kilometres upstream for exposed ceremonial reliefs, synchronising heavy overland haulage with seasonal Nile inundation barges during late-summer peak flow."
+        },
+        {
+          "label": "F",
+          "text": "These converging geological and metallurgical discoveries have prompted a thorough reassessment of Kushite stonecraft. Early twentieth-century colonial excavators routinely characterised Nubian quarrying as a provincial, derivative echo of Pharaonic Egyptian masonry, interpreting smaller ashlar gauges or unfamiliar socket profiles as symptoms of technical decline. Modern morphometric analyses of wedge slots, slag residues, and compound-lever geometry decisively refute that diffusionist bias. Because Meroitic centres mastered large-scale bloomery iron smelting centuries before iron tools displaced bronze across Upper Egyptian stoneworks, Kushite quarrymen pioneered narrow-gauge iron wedging and modular, easily portable block dimensions tailored expressly to rapid urban sanctuary construction and dry-terrain sledge transport. Far from passively imitating northern templates, Kushite engineers fused sedimentary fracture mechanics, indigenous iron metallurgy, and multi-stage leverage into an autonomous extraction tradition calibrated precisely to the arid savannahs of the Middle Nile."
+        }
+      ],
+      "questions": [
+        {
+          "number": 1,
+          "type": "TFNG",
+          "prompt": "Kushite monument builders depended chiefly on local sedimentary sandstone despite marked inconsistencies in how tightly iron oxides cemented the rock.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["TRUE"],
+          "explanation": "Paragraph A states Kushite builders drew overwhelmingly upon the sedimentary Nubian Sandstone Formation even though its iron-oxide cementation fluctuates unpredictably from friable marl to glass-hard silicified crust."
+        },
+        {
+          "number": 2,
+          "type": "TFNG",
+          "prompt": "Modern archaeologists unanimously agree that Meroitic masons split quarry blocks solely using moisture-swollen hardwood wedges rather than metal tools.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["FALSE"],
+          "explanation": "Paragraph B explains that specialists still debate wood versus iron wedges and that metallographic tool-mark studies at Hamadab and Awlib reveal shoulders diagnostic of cold-forged iron wedges."
+        },
+        {
+          "number": 3,
+          "type": "TFNG",
+          "prompt": "Field trials around Jebel Barkal established that veteran stonecutters could detach a royal lintel twice as swiftly as newly trained apprentices.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["NOT GIVEN"],
+          "explanation": "Paragraph C discusses experimental quarrying reconstructions and abandoned lintels around Jebel Barkal, but makes no comparison between the extraction speeds of veteran stonecutters and apprentices."
+        },
+        {
+          "number": 4,
+          "type": "TFNG",
+          "prompt": "By combining staged levering with progressive under-packing, a team of fewer than ten workers could lift multi-tonne blocks out of recessed pits without mechanical cranes.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["TRUE"],
+          "explanation": "Paragraph D details how alternating pry strokes with acacia beams, chocks, and wooden cribbing allowed a compact crew of six to eight workers to raise a multi-tonne architrave without cranes or metallic pulleys."
+        },
+        {
+          "number": 5,
+          "type": "TFNG",
+          "prompt": "Kushite quarry crews routinely transported uncut stone monoliths straight to building sites so that every phase of shaping took place beside the temple.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["FALSE"],
+          "explanation": "Paragraph E notes that to avoid hauling dead weight, masons performed extensive preliminary dressing directly on the quarry apron, leaving only a thin sacrificial mantle for transit protection."
+        },
+        {
+          "number": 6,
+          "type": "FILL_BLANK",
+          "prompt": "Natural horizontal layers within Nubian sandstone that Kushite quarrymen factored into their extraction cuts: ______ planes (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["bedding"],
+          "explanation": "Paragraph A notes that Nubian sandstone displays conspicuous horizontal bedding planes intersected by vertical joints."
+        },
+        {
+          "number": 7,
+          "type": "FILL_BLANK",
+          "prompt": "Term for the slender metal shims positioned on either side of forged-iron wedges inside chiselled sockets: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["feathers"],
+          "explanation": "Paragraph B describes forged-iron wedges nestled between thin metal shims known as feathers."
+        },
+        {
+          "number": 8,
+          "type": "FILL_BLANK",
+          "prompt": "Concealed sedimentary inclusions capable of diverting a developing fracture upward and ruining days of trenching work: cross-bedded ______ (NO MORE THAN TWO WORDS)",
+          "options": [],
+          "accepted_answers": ["clay lenses"],
+          "explanation": "Paragraph C warns that misjudging hidden cross-bedded clay lenses could deflect a propagating crack sharply upward."
+        },
+        {
+          "number": 9,
+          "type": "FILL_BLANK",
+          "prompt": "Upper weight range of liberated monoliths elevated from recessed Kushite quarry pits using acacia levers and cribbing: ______ tonnes (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": ["25"],
+          "explanation": "Paragraph D states that a basal fracture freed a sandstone monolith weighing anywhere from 2 to 25 tonnes."
+        },
+        {
+          "number": 10,
+          "type": "FILL_BLANK",
+          "prompt": "Large-scale ironworking method mastered at Meroitic centres centuries before iron displaced bronze in Upper Egyptian quarries: ______ iron smelting (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["bloomery"],
+          "explanation": "Paragraph F explains that Meroitic centres mastered large-scale bloomery iron smelting centuries before iron tools displaced bronze in Upper Egypt."
+        },
+        {
+          "number": 11,
+          "type": "MCQ",
+          "prompt": "According to Paragraph C, why did quarrymen strike every wedge along a socket row in light, repeated rounds instead of driving one wedge deeply first?",
+          "options": [
+            "A. To stop damp hardwood wedges from splitting before swelling pressure peaked",
+            "B. To allow administrative scribes time to carve gang emblems into the freshly cut lip",
+            "C. To build even tensile stress across the rock so a clean planar crack would form without jagged shearing",
+            "D. To keep iron-oxide crusts from chipping the wooden handles of heavy mallets"
+          ],
+          "accepted_answers": ["C", "C. To build even tensile stress across the rock so a clean planar crack would form without jagged shearing"],
+          "explanation": "Paragraph C reports that hammering one wedge ahead of its neighbours causes jagged oblique shear breaks, whereas graduated passes build uniform tensile tension for a crisp planar fissure."
+        },
+        {
+          "number": 12,
+          "type": "MCQ",
+          "prompt": "What conclusion do archaeologists draw in Paragraph C from the abandoned half-cleaved lintels found around Jebel Barkal?",
+          "options": [
+            "A. Overseers deliberately halted extraction when subtle fracture deviations compromised load-bearing integrity",
+            "B. Sudden desert flash floods regularly forced crews to leave unfinished blocks behind",
+            "C. Meroitic crews lacked reliable measuring tools for spacing trapezoidal wedge sockets",
+            "D. Political instability repeatedly interrupted temple construction mid-project"
+          ],
+          "accepted_answers": ["A", "A. Overseers deliberately halted extraction when subtle fracture deviations compromised load-bearing integrity"],
+          "explanation": "Paragraph C interprets the abandoned half-cleaved lintels not as sloppy workmanship, but as rigorous quality control whenever a hairline deviation threatened load-bearing soundness."
+        },
+        {
+          "number": 13,
+          "type": "MCQ",
+          "prompt": "How does Paragraph F challenge early twentieth-century colonial interpretations of Kushite quarrying?",
+          "options": [
+            "A. It shows that Kushite masons imported Aswan granite specialists to oversee royal pyramids",
+            "B. It demonstrates that Nubian quarries stopped using iron tools once bronze grew cheaper",
+            "C. It argues that Egyptian temples copied Meroitic pyramid core rubble techniques",
+            "D. It proves Kushite quarrying was an independent, iron-adapted engineering tradition suited to Middle Nile conditions"
+          ],
+          "accepted_answers": ["D", "D. It proves Kushite quarrying was an independent, iron-adapted engineering tradition suited to Middle Nile conditions"],
+          "explanation": "Paragraph F refutes colonial diffusionist bias by showing Meroitic quarrymen fused bloomery iron metallurgy, sedimentary fracture mechanics, and modular block standards into an autonomous extraction tradition."
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "title": "Passage 2: Nanopillar Bactericidal Mechanics on Natural Cicada Wing Membranes (Q14–26)",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "For decades, biomimetic engineers have drawn inspiration from superhydrophobic natural surfaces—most famously the self-cleaning lotus leaf—where microscopic surface roughness traps cushions of air beneath water droplets so rain beads and rolls away, carrying dust and fungal spores off the tissue. The translucent wings of several cicada species, notably the Australian clanger cicada (Psaltoda claripennis), exhibit an extraordinarily regular hexagonal lattice of blunt conical projections called nanopillars, each standing roughly 200 nanometres tall and spaced about 170 nanometres apart from centre to centre. Until 2012, entomologists largely presumed that these sub-wavelength arrays served purely optical and aerodynamic functions: suppressing specular glare so resting insects remain inconspicuous to predatory birds, while repelling morning condensation that would otherwise weigh down delicate wing membranes, disrupt agile flight dynamics, and encourage opportunistic fungal colonisation across humid woodland habitats."
+        },
+        {
+          "label": "B",
+          "text": "That benign interpretation shattered in 2012 when biophysicist Elena Ivanova and colleagues at Swinburne University of Technology cultured Pseudomonas aeruginosa bacteria directly onto excised Psaltoda claripennis wings. Expecting the microbes simply to wash off the water-repellent cuticle, the team instead captured dramatic scanning electron micrographs showing bacterial rods clinging firmly to the nanopillar tips and rupturing within minutes, evacuating their cytoplasm across the membrane. Crucially, when Ivanova's group sputter-coated natural cicada wings with an ultrathin 10-nanometre film of chemically inert gold—completely masking native epicuticular waxes while preserving exact pillar topography—the rapid bacterial kill rate remained virtually identical. That decisive control experiment, later corroborated by microwave-assisted surface assays, demonstrated that lethality arose neither from secreted antimicrobial peptides nor from toxic surface lipids, but from purely mechanical interactions between rigid nanoscale geometry and compliant microbial envelopes."
+        },
+        {
+          "label": "C",
+          "text": "In 2013, Sergey Pogodin and collaborators formulated an influential biophysical model explaining this mechano-bactericidal effect through elastic membrane stretching. As an approaching bacterium adheres to a dense bed of nanopillars, van der Waals and electrostatic forces pull its outer envelope downward into the troughs separating neighbouring tips. Because the portion of cell wall pinned directly atop each blunt pillar cannot slide freely, the suspended membrane spanning the inter-pillar gap undergoes intense local tensile elongation. Once that areal stretching surpasses the envelope's critical rupture limit, catastrophic lysis ensues—analogous to a taut water balloon tearing between closely packed pegs rather than being impaled by a solitary needle. Significantly, the model accounted for a stark taxonomic divide observed in vitro: Gram-negative bacteria possessing a thin, deformable peptidoglycan layer burst readily on cicada wings, whereas Gram-positive species such as Staphylococcus aureus, fortified by a substantially thicker and stiffer cell wall, largely survived."
+        },
+        {
+          "label": "D",
+          "text": "Subsequent high-resolution cryo-electron tomography and atomic force microscopy have complicated this tidy vertical-stretching account, sparking lively debate over complementary killing pathways. Examining bacteria settled on both cicada wings and sharper dragonfly nanopillars, biophysicist Jason Jenkins and co-workers observed many dying cells exhibiting minimal downward suspension into inter-pillar valleys before failure. They argued instead that lateral shear forces—generated as motile microbes crawl across sticky tips or as dividing cells tug against anchored adhesion points—can rip envelope lipids even while static vertical tension stays below theoretical rupture thresholds. Concurrently, other microbiologists detected sharp spikes of intracellular reactive oxygen species inside Gram-positive bacteria resting on nanostructured titanium, proposing that sub-lethal mechanical deformation triggers lethal oxidative self-damage over several hours, thereby blurring any rigid distinction between instantaneous physical tearing and delayed physiological collapse across diverse microbial genera."
+        },
+        {
+          "label": "E",
+          "text": "Translating cicada-inspired nanotopography into clinical materials has become an urgent priority because antibiotic-eluting coatings on catheters and joint prostheses steadily deplete, lose potency, and select for multidrug-resistant biofilms. Using reactive-ion etching on silicon wafers to produce spiked black silicon, or alkaline hydrothermal processing on titanium alloys, materials scientists now fabricate synthetic pillar forests whose height, spacing, and tip sharpness can be tuned to shred resilient Gram-positive pathogens alongside Gram-negative rods. Yet engineering sharper spikes introduces a delicate biocompatibility trade-off whenever implants contact human tissue. Because mammalian osteoblasts and fibroblasts are orders of magnitude larger than bacteria and possess supple, cytoskeleton-supported membranes, they frequently bridge harmlessly across moderately proportioned pillars—even demonstrating enhanced bone-integration signalling in preliminary culture trials—yet excessively tall, needle-sharp arrays risk skewering host cells directly or fracturing during surgical insertion into inflammatory metallic debris."
+        },
+        {
+          "label": "F",
+          "text": "Even the best-calibrated synthetic nanopillar arrays confront a formidable pragmatic barrier inside living patients: rapid biological fouling. Within seconds of surgical implantation, blood plasma proteins, platelets, and the ruptured corpses of early bacterial victims settle into inter-pillar valleys, assembling an organic conditioning layer that physically blankets the sharp topography and furnishes a hospitable landing pad for subsequent microbial colonisers. To counteract this blunting effect, bioengineers are developing hybrid kill-and-release coatings that pair mechanically lethal titanium nanopillars with stimuli-responsive zwitterionic polymers engineered to shed accumulated debris upon subtle shifts in local temperature or acidity. Whether such dual-mode architectures can survive decades of cyclic abrasion inside load-bearing orthopaedic joints, withstand hospital autoclave sterilisation without losing nanoscale fidelity, and satisfy rigorous regulatory toxicology reviews remains the decisive hurdle separating laboratory proof-of-concept from routine hospital infection control."
+        }
+      ],
+      "questions": [
+        {
+          "number": 14,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the best heading for Paragraph B (Cicada Wing Nanopillars):",
+          "options": [
+            "i. Persistent fouling and durability hurdles facing clinical deployment",
+            "ii. Alternative mechanisms challenging a purely vertical-stretching explanation",
+            "iii. Harvesting antimicrobial wax compounds from tropical cicada cuticles",
+            "iv. Fabricating synthetic spikes while balancing pathogen lethality against host-cell safety",
+            "v. Experimental confirmation that physical topography rather than surface chemistry kills bacteria",
+            "vi. Why morning condensation disables aerodynamic lift on smooth insect wings"
+          ],
+          "accepted_answers": ["v", "v. Experimental confirmation that physical topography rather than surface chemistry kills bacteria"],
+          "explanation": "Paragraph B details Ivanova's 2012 discovery and the 10-nanometre gold-coating control proving nanopillar geometry, rather than epicuticular chemistry, drives bacterial death."
+        },
+        {
+          "number": 15,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the best heading for Paragraph D (Cicada Wing Nanopillars):",
+          "options": [
+            "i. Persistent fouling and durability hurdles facing clinical deployment",
+            "ii. Alternative mechanisms challenging a purely vertical-stretching explanation",
+            "iii. Harvesting antimicrobial wax compounds from tropical cicada cuticles",
+            "iv. Fabricating synthetic spikes while balancing pathogen lethality against host-cell safety",
+            "v. Experimental confirmation that physical topography rather than surface chemistry kills bacteria",
+            "vi. Why morning condensation disables aerodynamic lift on smooth insect wings"
+          ],
+          "accepted_answers": ["ii", "ii. Alternative mechanisms challenging a purely vertical-stretching explanation"],
+          "explanation": "Paragraph D outlines cryo-electron tomography and microbiological studies proposing lateral motility shear and stress-induced reactive oxygen species alongside vertical stretching."
+        },
+        {
+          "number": 16,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the best heading for Paragraph E (Cicada Wing Nanopillars):",
+          "options": [
+            "i. Persistent fouling and durability hurdles facing clinical deployment",
+            "ii. Alternative mechanisms challenging a purely vertical-stretching explanation",
+            "iii. Harvesting antimicrobial wax compounds from tropical cicada cuticles",
+            "iv. Fabricating synthetic spikes while balancing pathogen lethality against host-cell safety",
+            "v. Experimental confirmation that physical topography rather than surface chemistry kills bacteria",
+            "vi. Why morning condensation disables aerodynamic lift on smooth insect wings"
+          ],
+          "accepted_answers": ["iv", "iv. Fabricating synthetic spikes while balancing pathogen lethality against host-cell safety"],
+          "explanation": "Paragraph E covers black silicon and titanium alloy nanofabrication tuned against Gram-positive pathogens while managing the biocompatibility trade-off for mammalian cells."
+        },
+        {
+          "number": 17,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the best heading for Paragraph F (Cicada Wing Nanopillars):",
+          "options": [
+            "i. Persistent fouling and durability hurdles facing clinical deployment",
+            "ii. Alternative mechanisms challenging a purely vertical-stretching explanation",
+            "iii. Harvesting antimicrobial wax compounds from tropical cicada cuticles",
+            "iv. Fabricating synthetic spikes while balancing pathogen lethality against host-cell safety",
+            "v. Experimental confirmation that physical topography rather than surface chemistry kills bacteria",
+            "vi. Why morning condensation disables aerodynamic lift on smooth insect wings"
+          ],
+          "accepted_answers": ["i", "i. Persistent fouling and durability hurdles facing clinical deployment"],
+          "explanation": "Paragraph F examines plasma-protein and debris fouling, hybrid kill-and-release polymer coatings, cyclic abrasion, and regulatory toxicology barriers to clinical use."
+        },
+        {
+          "number": 18,
+          "type": "TFNG",
+          "prompt": "Coating Psaltoda claripennis wings with an ultrathin layer of metallic gold prevented them from destroying Pseudomonas aeruginosa cells.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["FALSE"],
+          "explanation": "Paragraph B states that sputter-coating natural wings with 10 nanometres of chemically inert gold left the rapid bacterial kill rate virtually identical."
+        },
+        {
+          "number": 19,
+          "type": "TFNG",
+          "prompt": "Pogodin's 2013 biophysical study concluded that rainforest cicada species evolve taller nanopillars than species inhabiting dry grasslands.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["NOT GIVEN"],
+          "explanation": "Paragraph C presents Pogodin's elastic-stretching model and the Gram-negative versus Gram-positive divide, with no comparison of nanopillar heights across rainforest and grassland species."
+        },
+        {
+          "number": 20,
+          "type": "TFNG",
+          "prompt": "Human connective-tissue and bone-forming cells generally cope better than bacteria with moderate nanopillar surfaces because of their larger dimensions and flexible membranes.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["TRUE"],
+          "explanation": "Paragraph E notes that mammalian osteoblasts and fibroblasts are far larger than bacteria and possess supple, cytoskeleton-supported membranes that often bridge harmlessly across moderately proportioned pillars."
+        },
+        {
+          "number": 21,
+          "type": "FILL_BLANK",
+          "prompt": "Typical centre-to-centre distance separating adjacent conical nanopillars on Psaltoda claripennis wings: about ______ nanometres (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": ["170"],
+          "explanation": "Paragraph A states the blunt conical nanopillars stand roughly 200 nanometres tall and are spaced about 170 nanometres apart."
+        },
+        {
+          "number": 22,
+          "type": "FILL_BLANK",
+          "prompt": "Bacterial cell-wall polymer whose greater thickness and rigidity help Gram-positive microbes withstand simple stretching on natural cicada wings: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["peptidoglycan"],
+          "explanation": "Paragraph C contrasts Gram-negative bacteria with a thin, deformable peptidoglycan layer against Gram-positive species fortified by a thicker, stiffer cell wall."
+        },
+        {
+          "number": 23,
+          "type": "FILL_BLANK",
+          "prompt": "Synthetic nanostructured material created via reactive-ion etching of silicon wafers to replicate bactericidal wing spikes: ______ (NO MORE THAN TWO WORDS)",
+          "options": [],
+          "accepted_answers": ["black silicon"],
+          "explanation": "Paragraph E describes using reactive-ion etching on silicon wafers to produce spiked black silicon."
+        },
+        {
+          "number": 24,
+          "type": "FILL_BLANK",
+          "prompt": "Deposit of blood plasma proteins, platelets, and dead microbes that quickly buries implant nanostructures inside the body: an organic ______ layer (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["conditioning"],
+          "explanation": "Paragraph F explains that plasma proteins, platelets, and lysed bacterial corpses assemble an organic conditioning layer blanketing the sharp topography."
+        },
+        {
+          "number": 25,
+          "type": "MCQ",
+          "prompt": "In Pogodin's 2013 biophysical model (Paragraph C), what directly causes a Gram-negative cell envelope to rupture on cicada wings?",
+          "options": [
+            "A. A single needle-like pillar pierces straight through the centre of the bacterial wall",
+            "B. Adhesive attraction stretches the suspended membrane across gaps between pillars beyond its elastic limit",
+            "C. Repulsive air cushions beneath water droplets crush the bacterium from above",
+            "D. Antimicrobial peptides dissolve the lipid bilayer before the microbe contacts the cuticle"
+          ],
+          "accepted_answers": ["B", "B. Adhesive attraction stretches the suspended membrane across gaps between pillars beyond its elastic limit"],
+          "explanation": "Paragraph C explains that van der Waals and electrostatic adhesion pulls the envelope into inter-pillar troughs until tensile elongation across the gap surpasses its critical rupture limit."
+        },
+        {
+          "number": 26,
+          "type": "MCQ",
+          "prompt": "How do the findings reviewed in Paragraph D expand upon the original stretching-only hypothesis?",
+          "options": [
+            "A. They prove that reactive oxygen species are restricted to untreated natural insect cuticles",
+            "B. They reveal that Gram-negative rods can crawl safely across dragonfly nanopillars without damage",
+            "C. They suggest that lateral motility shear and mechanically triggered oxidative stress can also prove fatal",
+            "D. They show that atomic force microscopy exaggerates the height of titanium nanostructures"
+          ],
+          "accepted_answers": ["C", "C. They suggest that lateral motility shear and mechanically triggered oxidative stress can also prove fatal"],
+          "explanation": "Paragraph D details Jenkins' lateral shear mechanism during bacterial motility or division alongside evidence of lethal intracellular reactive oxygen species triggered by sub-lethal mechanical stress."
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "title": "Passage 3: Menu Costs and Behavioral Fairness Constraints in Nominal Price Rigidity (Q27–40)",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "In textbook frictionless macroeconomics, shifts in central-bank money supply or aggregate spending should filter seamlessly into nominal prices, leaving real production and employment undisturbed. Real-world retail and wholesale prices, however, often sit motionless for many months despite fluctuating commodity inputs and evolving demand—a phenomenon termed nominal price rigidity, or stickiness. Explaining why profit-seeking enterprises refrain from continuous repricing lies at the heart of New Keynesian macroeconomics, because sticky prices account for how monetary policy temporarily steers recessions and hiring. Early micro-founded models pioneered in the mid-1980s by Gregory Mankiw, alongside George Akerlof and Janet Yellen, centred on literal menu costs: the direct administrative expenses of reprinting restaurant menus, updating printed catalogues, and reprogramming checkout registers. Remarkably, these theorists demonstrated that individually tiny fixed adjustment costs can trigger disproportionately severe economy-wide output contractions whenever firms overlook the aggregate-demand externalities of keeping prices fixed."
+        },
+        {
+          "label": "B",
+          "text": "Testing menu-cost predictions against granular scanner and consumer-price databases has yielded a far more intricate empirical portrait. Analysing millions of monthly US Bureau of Labor Statistics price records, economists Mark Bils and Peter Klenow—and subsequently Emi Nakamura and Jón Steinsson—found that although retail prices changed roughly every four to five months when temporary promotional discounts were counted, stripping out transient sales revealed that regular reference prices stayed flat for approximately 8 to 11 months. Crucially, physical reprinting outlays appeared far too small to justify such prolonged inertia, particularly after digital point-of-sale networks trimmed clerical repricing labour to seconds across multi-branch retailers. Granular case-study audits of major American supermarket chains led by Daniel Levy estimated literal menu costs at less than one percent of total revenue—barely a fraction of annual store margins—prompting macroeconomists to suspect that less tangible managerial or customer-relationship frictions outweighed clerical printing bills."
+        },
+        {
+          "label": "C",
+          "text": "Direct interviews with corporate price-setters sharply reinforced that suspicion. In a landmark survey of two hundred US executives, Alan Blinder and colleagues asked decision-makers why they hesitated to lift prices during demand booms or slash them in slumps. Physical menu costs ranked near the very bottom of executives' stated motives; far more prominent were coordination failure—the dread of moving first while rivals hold steady—and a pervasive reluctance to alienate habitual customers. That executive intuition echoed foundational behavioral experiments by Daniel Kahneman, Jack Knetsch, and Richard Thaler in 1986. Formulating their dual-entitlement principle, they showed that shoppers treat a seller's historical reference price as an implicit moral contract: consumers judge price hikes fair when necessitated by transparent input-cost jumps, such as dearer wholesale grain or fuel, yet angrily condemn identical increases motivated solely by surging demand, such as marking up snow shovels the morning after a blizzard."
+        },
+        {
+          "label": "D",
+          "text": "Translating buyer resentment into formal macroeconomic theory, economist Julio Rotemberg constructed equilibrium models in which consumers punish perceived profiteering by switching permanently to competitors or boycotting future purchases—an asymmetric retaliation risk that renders small, frequent price nudges commercially perilous even when literal adjustment expenses vanish. Enterprises consequently absorb squeezed margins during modest demand expansions, postponing repricing until unmistakable, widely publicised cost shocks—such as energy embargoes or industry-wide wage settlements—supply socially acceptable justification for a discrete price jump. Scholars in the rational inattention tradition, led by Christopher Sims and Bartosz Maćkowiak, nevertheless caution against attributing all price inertia to moral outrage. Because busy managers possess scarce cognitive bandwidth to track hundreds of noisy cost signals across vast product lines, periodically reviewing prices rather than continuously recalibrating every stock-keeping unit can emerge purely from economical information processing."
+        },
+        {
+          "label": "E",
+          "text": "The rapid spread of e-commerce platforms and wireless electronic shelf labels (ESLs) has offered a revealing natural test of physical versus behavioral explanations. Adherents of strict menu-cost theory once forecast that once retailers could revise thousands of digital tags instantaneously from headquarters, nominal stickiness would virtually disappear. Empirical audits of major online marketplaces and European supermarkets operating ESLs paint a subtler picture. While digital sellers indeed reprice more frequently than legacy brick-and-mortar grocers—especially via automated promotional markdowns—regular non-sale baseline prices still display unmistakable inertia and cluster stubbornly around familiar psychological endings like ninety-nine cents. Furthermore, fierce consumer backlashes against dynamic surge pricing trials in quick-service restaurant chains and live-event ticketing reveal that collapsing technical adjustment costs to zero actually sharpens public suspicion of opportunistic exploitation, pushing executives to reinstate self-imposed pricing restraint."
+        },
+        {
+          "label": "F",
+          "text": "Taken together, modern micro-price scholarship suggests that nominal rigidity arises not from archaic paper catalogues, but from the layered interaction of modest fixed adjustment costs, bounded managerial attention, and entrenched social norms safeguarding buyer-seller trust. This behavioral foundation carries sobering implications for inflation governance and central-bank credibility. Under low, tranquil inflation, fairness constraints anchor household expectations and smother isolated price pressures; yet once headline inflation breaches a conspicuous public threshold—roughly 4 to 5 percent—universal awareness of broad cost pressures abruptly legitimises repricing across every sector simultaneously. Nominal price stickiness is therefore never an immutable structural constant: when elevated inflation dissolves customers' fairness veto, previously rigid prices can turn swiftly flexible, narrowing the policy window available to central banks trying to restrain overheated demand without precipitating a painful recession or destabilising long-term wage bargaining."
+        }
+      ],
+      "questions": [
+        {
+          "number": 27,
+          "type": "YNNG",
+          "prompt": "Early New Keynesian theorists argued that minor fixed expenses of altering prices can amplify macroeconomic slumps if companies disregard the broader demand consequences of inaction.",
+          "options": ["YES", "NO", "NOT GIVEN"],
+          "accepted_answers": ["YES"],
+          "explanation": "Paragraph A states Mankiw, Akerlof, and Yellen showed individually tiny fixed adjustment costs can trigger disproportionately severe economy-wide output contractions when firms overlook aggregate-demand externalities."
+        },
+        {
+          "number": 28,
+          "type": "YNNG",
+          "prompt": "Removing short-term promotional markdowns from US micro-price datasets showed that regular retail prices adjusted more frequently than previously estimated.",
+          "options": ["YES", "NO", "NOT GIVEN"],
+          "accepted_answers": ["NO"],
+          "explanation": "Paragraph B reports that counting promotions, prices changed every four to five months, whereas stripping out transient sales revealed regular reference prices stayed flat for 8 to 11 months—changing less frequently."
+        },
+        {
+          "number": 29,
+          "type": "YNNG",
+          "prompt": "Kahneman, Knetsch, and Thaler observed that older respondents condemned post-blizzard snow-shovel markups significantly more harshly than younger participants.",
+          "options": ["YES", "NO", "NOT GIVEN"],
+          "accepted_answers": ["NOT GIVEN"],
+          "explanation": "Paragraph C outlines the 1986 dual-entitlement principle and the snow-shovel example, without mentioning any comparison across age cohorts."
+        },
+        {
+          "number": 30,
+          "type": "YNNG",
+          "prompt": "Lowering the technical expense of updating price tags to almost nothing has still left noticeable sluggishness in baseline non-promotional online prices.",
+          "options": ["YES", "NO", "NOT GIVEN"],
+          "accepted_answers": ["YES"],
+          "explanation": "Paragraph E observes that despite instant digital repricing via e-commerce and ESLs, regular non-sale baseline prices still display unmistakable inertia."
+        },
+        {
+          "number": 31,
+          "type": "YNNG",
+          "prompt": "The writer concludes that nominal price stickiness remains a fixed, unchanging feature of the economy regardless of how rapidly headline inflation rises.",
+          "options": ["YES", "NO", "NOT GIVEN"],
+          "accepted_answers": ["NO"],
+          "explanation": "Paragraph F explicitly states that nominal price stickiness is never an immutable structural constant and turns swiftly flexible once elevated inflation dissolves customers' fairness veto."
+        },
+        {
+          "number": 32,
+          "type": "FILL_BLANK",
+          "prompt": "Term coined for direct administrative expenses such as reprinting price catalogues and reprogramming checkout registers: ______ costs (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["menu"],
+          "explanation": "Paragraph A defines literal menu costs as the direct administrative expenses of reprinting restaurant menus, updating printed catalogues, and reprogramming checkout registers."
+        },
+        {
+          "number": 33,
+          "type": "FILL_BLANK",
+          "prompt": "Maximum share of supermarket revenue absorbed by literal physical price-changing costs in Daniel Levy's empirical audits: less than ______ percent (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["one"],
+          "explanation": "Paragraph B states that Daniel Levy's audits of major American supermarket chains estimated literal menu costs at less than one percent of total revenue."
+        },
+        {
+          "number": 34,
+          "type": "FILL_BLANK",
+          "prompt": "Executive concern in Alan Blinder's survey describing managers' reluctance to raise prices before competitors move: ______ (NO MORE THAN TWO WORDS)",
+          "options": [],
+          "accepted_answers": ["coordination failure"],
+          "explanation": "Paragraph C highlights coordination failure—the dread of moving first while rivals hold steady—as a far more prominent explanation than physical menu costs."
+        },
+        {
+          "number": 35,
+          "type": "FILL_BLANK",
+          "prompt": "Theoretical framework led by Sims and Maćkowiak suggesting that finite managerial processing capacity, rather than buyer anger, drives periodic price reviews: ______ (NO MORE THAN TWO WORDS)",
+          "options": [],
+          "accepted_answers": ["rational inattention"],
+          "explanation": "Paragraph D describes scholars in the rational inattention tradition who attribute periodic price reviews to scarce cognitive bandwidth rather than moral outrage."
+        },
+        {
+          "number": 36,
+          "type": "FILL_BLANK",
+          "prompt": "Lower bound of the salient headline inflation zone at which broad awareness of cost pressures weakens consumers' fairness objections to repricing: roughly ______ percent (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": ["4"],
+          "explanation": "Paragraph F notes that once headline inflation breaches roughly 4 to 5 percent, universal awareness of broad cost pressures abruptly legitimises repricing across sectors."
+        },
+        {
+          "number": 37,
+          "type": "MCQ",
+          "prompt": "What key finding emerged from Alan Blinder and colleagues' interviews with two hundred US corporate executives in Paragraph C?",
+          "options": [
+            "A. Managers changed baseline prices far more frequently than temporary promotional discounts",
+            "B. Executives regarded Bureau of Labor Statistics surveys as unreliable guides to retail costs",
+            "C. Retailers regularly tested storm-related surcharges to gauge brand elasticity",
+            "D. Direct physical repricing costs mattered far less than rival timing and fear of upsetting regular buyers"
+          ],
+          "accepted_answers": ["D", "D. Direct physical repricing costs mattered far less than rival timing and fear of upsetting regular buyers"],
+          "explanation": "Paragraph C states physical menu costs ranked near the bottom of executives' explanations, well behind coordination failure with rivals and reluctance to alienate habitual customers."
+        },
+        {
+          "number": 38,
+          "type": "MCQ",
+          "prompt": "In Julio Rotemberg's equilibrium models (Paragraph D), why do firms delay raising prices until publicly visible cost shocks occur?",
+          "options": [
+            "A. Recognisable economy-wide cost surges make price hikes appear legitimate and curb permanent customer defection",
+            "B. Industry-wide wage settlements legally prohibit individual firms from adjusting prices earlier",
+            "C. Energy embargoes temporarily remove cognitive limits on managerial information tracking",
+            "D. Publicised wholesale shocks reduce the software cost of updating retail checkout scanners"
+          ],
+          "accepted_answers": ["A", "A. Recognisable economy-wide cost surges make price hikes appear legitimate and curb permanent customer defection"],
+          "explanation": "Paragraph D explains that to avoid permanent customer switching or boycotts for perceived profiteering, firms wait until unmistakable, widely publicised cost shocks provide socially acceptable justification."
+        },
+        {
+          "number": 39,
+          "type": "MCQ",
+          "prompt": "What broader lesson does the writer draw from consumer reactions to dynamic surge pricing in Paragraph E?",
+          "options": [
+            "A. Wireless electronic shelf labels have abolished psychological price endings across European groceries",
+            "B. Reducing technical repricing costs to zero can intensify public suspicion of unfairness and force firms to curb price swings",
+            "C. Traditional brick-and-mortar grocers now revise regular prices faster than online marketplaces",
+            "D. Restaurant diners accept demand-based markups more readily when prices update automatically"
+          ],
+          "accepted_answers": ["B", "B. Reducing technical repricing costs to zero can intensify public suspicion of unfairness and force firms to curb price swings"],
+          "explanation": "Paragraph E notes that backlashes against surge pricing show collapsing technical adjustment costs to zero sharpens public suspicion of opportunistic exploitation, pushing executives to reinstate pricing restraint."
+        },
+        {
+          "number": 40,
+          "type": "MCQ",
+          "prompt": "What challenge for central banks does the writer highlight in Paragraph F?",
+          "options": [
+            "A. Low inflation permanently strips monetary policymakers of influence over real employment",
+            "B. Reintroducing printed price catalogues would stabilise economy-wide inflation expectations",
+            "C. Once high inflation breaks buyers' fairness veto, sudden widespread repricing compresses the window to cool demand gently",
+            "D. Household fairness norms ensure nominal retail prices never accelerate beyond five percent annually"
+          ],
+          "accepted_answers": ["C", "C. Once high inflation breaks buyers' fairness veto, sudden widespread repricing compresses the window to cool demand gently"],
+          "explanation": "Paragraph F warns that when high inflation dissolves customers' fairness veto, previously rigid prices turn swiftly flexible, narrowing central banks' window to restrain overheated demand without a painful recession."
+        }
+      ]
+    }
+  ]
+}

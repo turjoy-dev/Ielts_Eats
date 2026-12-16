@@ -1,0 +1,501 @@
+{
+  "mock_number": 8,
+  "exam_standard": "2026 CD-IELTS",
+  "pool_type": "practice_bank",
+  "difficulty_tier": "hard_band9",
+  "slug": "academic-hard-practice-08",
+  "title": "Hard Practice 08 — Medieval Astrolabe Plates, Magnetotactic Bacteria & Supply-Chain Bullwhips",
+  "exam_track": "Academic",
+  "duration_minutes": 60,
+  "passages_json": [
+    {
+      "id": "p1",
+      "title": "Passage 1: Stereographic Latitude Plates in Thirteenth-Century Islamic Astrolabes (Q1–13)",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Across thirteenth-century Cairo, Damascus, and Baghdad, master brass-workers known as asturlabis elevated the Hellenistic planispheric astrolabe into a remarkably versatile portable analogue computer. Its mathematical foundation rested on stereographic projection: rays cast from the South Celestial Pole onto the equatorial plane mapped the three-dimensional vault of the heavens onto a flat metal disc while preserving both circular arcs and local angular relationships, a geometric property termed conformality. Because an observer's local horizon and concentric circles of equal altitude, or almucantars, shift markedly with geographic latitude, a conventional instrument housed a stack of removable hammered brass discs called tympans nested inside its hollowed circular body, the mater. Each tympan was meticulously engraved for a designated city—such as Baghdad, Cairo, or Damascus—so that rotating a pierced star map, the rete, across its face simulated the nightly rotation of fixed stars and solar motion for that exact parallel. A slender tapered locking wedge, styled after a miniature horse, pinned the stacked plates and rotating rete coaxially so delicate sightings remained mechanically true during prolonged astronomical work."
+        },
+        {
+          "label": "B",
+          "text": "While multi-plate instruments excelled inside fixed urban observatories, their latitude specificity posed acute practical headaches for itinerant astronomers, diplomatic envoys, and mosque timekeepers called muwaqqits tasked with computing daily prayer intervals and directional bearings toward Mecca across sprawling overland trade routes. Carrying six or seven double-sided brass plates added appreciable bulk to a traveller's saddlebag while still leaving frustrating latitudinal gaps whenever a caravan halted between engraved parallels. Resourceful metalworkers experimented with ingenious compromises: some engraved composite horizon plates showing oblique horizon arcs for dozens of latitudes simultaneously, whereas others divided a single disc into mismatched northern and southern half-plates tailored for two distinct capitals. Yet both expedients forced users to forfeit the dense interwoven lattice of altitude circles and directional azimuth curves indispensable for precise seasonal-hour reckoning—which partitioned daylight and darkness separately into twelve variable segments—and fine twilight determination."
+        },
+        {
+          "label": "C",
+          "text": "A far bolder mathematical solution emerged through universal latitude-independent plates—chiefly the safiha shakkaziya and the closely related zarqaliyya—pioneered in eleventh-century al-Andalus by the Toledan astronomer Ibrahim ibn Yahya al-Zarqali and subsequently refined across thirteenth-century Ayyubid and Mamluk workshops in Syria and Egypt. Instead of projecting the celestial sphere from a terrestrial pole onto the equator, universal plates cast stereographic rays from the vernal or autumnal equinox onto the solstitial colure, collapsing coordinate conversions onto a single symmetrical meridian grid swept by a pivoted diametral rule. Several ambitious Syrian treatise writers even devised hybrid instruments pairing a universal grid on one face with a conventional local latitude engraving on the reverse. Historian of Islamic astronomy David A. King has observed that despite the dazzling trigonometric elegance of these universal projections, surviving museum catalogues record far fewer universal astrolabes than conventional multi-plate examples—a disparity indicating that theoretical brilliance at royal courts did not automatically guarantee widespread adoption among workaday practitioners."
+        },
+        {
+          "label": "D",
+          "text": "Why traditional tympan stacks maintained numerical dominance throughout the thirteenth century, long after universal projection manuals circulated widely from Seville to Mosul, remains a lively point of scholarly contention. Historian François Charette attributes this conservatism primarily to cognitive ergonomics: reading a star's local altitude or elapsed seasonal hour from an intersecting almucantar on a city-specific tympan required a single rapid glance, whereas translating equatorial coordinates into local horizon values on a shakkaziya demanded multi-step mental tracking with a fragile articulated pointer susceptible to mechanical backlash—a cognitive burden amplified under dim nocturnal oil lamps. Material-culture historian Emilie Savage-Smith cautions against reducing museum survival ratios purely to practical usability, however, arguing that lavishly inlaid multi-plate astrolabes doubled as courtly diplomatic gifts whose engraved rosters of major cities visibly proclaimed a sovereign patron's geographic authority across Islamic lands."
+        },
+        {
+          "label": "E",
+          "text": "Modern non-destructive X-ray fluorescence spectroscopy and optical profilometry applied to surviving thirteenth-century Syrian and Mesopotamian brasses—including signed masterpieces by Abd al-Karim al-Misri and Muhammad ibn Abi Bakr al-Isfahani—have exposed the extraordinary metallurgical discipline underpinning precision plate fabrication. To prevent thin tympans from warping over decades of seasonal temperature swings, workshops cast copper-zinc brasses containing trace lead concentrations held carefully below 3 percent, alternating cold-hammering passes with controlled furnace annealing to relieve internal crystalline strain before producing uniform sheets barely one millimetre thick and incising altitude grids with hardened steel dividers. Microscopic metrology reveals that radial spacing errors across central almucantar zones frequently stayed under one-sixth of a degree—an astonishing tolerance achieved entirely without vernier scales or optical magnifiers—though subtle systematic deviations occasionally appear near the outer Tropic of Capricorn rim where stereographic projection stretches circular radii exponentially."
+        },
+        {
+          "label": "F",
+          "text": "By the late thirteenth century, Andalusi and Levantine plate treatises translated in Toledo and Palermo were circulating briskly among Latin university masters in Paris and Oxford, quietly reshaping medieval European horology and celestial cartography. Yet close metallurgical comparisons refute older Eurocentric narratives of effortless technological transfer: early northern European workshops struggled for generations to replicate the wafer-thin laminated tympans, low-lead brass ductility, and razor-sharp degree graduations perfected by Damascene artisans. Contemporary historians of mathematics consequently reject viewing thirteenth-century tympan engineering as a quaint artisanal stopgap rendered obsolete by written spherical trigonometry. Rather, they recognise stacked stereographic plates as an early triumph of graphical analogue computation—one whose conformal projection geometry still underpins modern polar navigation charts, crystallographic orientation plots, and wide-angle optical imaging systems today."
+        }
+      ],
+      "questions": [
+        {
+          "number": 1,
+          "type": "TFNG",
+          "prompt": "Stereographic projection allowed medieval astrolabes to flatten the sky onto metal while keeping local angles and circular paths intact.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["TRUE"],
+          "explanation": "Paragraph A explains that stereographic projection mapped the three-dimensional heavens onto a flat disc while preserving both circular arcs and local angular relationships (conformality)."
+        },
+        {
+          "number": 2,
+          "type": "TFNG",
+          "prompt": "Composite horizon plates enabled travelling astronomers to calculate twilight accurately without losing altitude or azimuth grids.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["FALSE"],
+          "explanation": "Paragraph B states that both composite horizon plates and split half-plates forced users to forfeit the dense interwoven lattice of altitude circles and azimuth curves needed for fine twilight determination."
+        },
+        {
+          "number": 3,
+          "type": "TFNG",
+          "prompt": "Surviving thirteenth-century guild ledgers document the exact silver prices Damascus brass-workers charged for engraving an extra city plate.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["NOT GIVEN"],
+          "explanation": "Paragraph C and Paragraph E discuss Syrian workshops and surviving museum instruments, but the passage never mentions guild ledgers or silver fees charged for extra plates."
+        },
+        {
+          "number": 4,
+          "type": "TFNG",
+          "prompt": "François Charette and Emilie Savage-Smith emphasise different reasons for the historical abundance of multi-plate astrolabes over universal models.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["TRUE"],
+          "explanation": "Paragraph D contrasts Charette's cognitive-ergonomics explanation (faster single-glance reading) with Savage-Smith's argument that multi-plate instruments served as diplomatic emblems of sovereign geographic authority."
+        },
+        {
+          "number": 5,
+          "type": "TFNG",
+          "prompt": "Optical profilometry confirms that thirteenth-century brass engravers kept angular spacing error equally low right out to the outer Capricorn rim.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["FALSE"],
+          "explanation": "Paragraph E notes that although central almucantar errors stayed under one-sixth of a degree, subtle systematic deviations occasionally appear near the outer Tropic of Capricorn rim due to exponential stereographic stretching."
+        },
+        {
+          "number": 6,
+          "type": "FILL_BLANK",
+          "prompt": "Removable hammered brass latitude discs nested inside an astrolabe's hollowed circular body: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["tympans"],
+          "explanation": "Paragraph A states that a conventional instrument housed a stack of removable hammered brass discs called tympans nested inside the mater."
+        },
+        {
+          "number": 7,
+          "type": "FILL_BLANK",
+          "prompt": "Mosque timekeepers responsible for calculating daily prayer intervals and Mecca bearings across Islamic trade routes: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["muwaqqits"],
+          "explanation": "Paragraph B identifies mosque timekeepers called muwaqqits tasked with computing daily prayer intervals and directional bearings toward Mecca."
+        },
+        {
+          "number": 8,
+          "type": "FILL_BLANK",
+          "prompt": "Geometric reference plane onto which universal astrolabe plates projected the celestial sphere from an equinox point: the ______ (NO MORE THAN TWO WORDS)",
+          "options": [],
+          "accepted_answers": ["solstitial colure"],
+          "explanation": "Paragraph C explains that universal plates cast stereographic rays from the vernal or autumnal equinox onto the solstitial colure."
+        },
+        {
+          "number": 9,
+          "type": "FILL_BLANK",
+          "prompt": "Maximum trace lead fraction maintained in thirteenth-century astrolabe brass alloys to minimise thermal warping: below ______ percent (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": ["3", "three"],
+          "explanation": "Paragraph E reports that workshops cast copper-zinc brasses containing trace lead concentrations held carefully below 3 percent."
+        },
+        {
+          "number": 10,
+          "type": "FILL_BLANK",
+          "prompt": "Hardened steel engraving tool used by medieval brass-workers to incise concentric altitude arcs onto millimetre-thin sheets: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["dividers"],
+          "explanation": "Paragraph E notes that metalworkers incised altitude grids onto cold-hammered sheets with hardened steel dividers."
+        },
+        {
+          "number": 11,
+          "type": "MCQ",
+          "prompt": "What conclusion does David A. King draw from the comparative rarity of universal astrolabes in museum collections?",
+          "options": [
+            "A. Equinoctial brass plates suffered far heavier corrosion than conventional tympan stacks",
+            "B. Ayyubid rulers prohibited mosque timekeepers from importing Andalusi projection manuals",
+            "C. Mathematical sophistication at royal courts did not ensure routine everyday adoption",
+            "D. Syrian artisans lacked the trigonometric tables needed to graduate meridian grids"
+          ],
+          "accepted_answers": ["C", "C. Mathematical sophistication at royal courts did not ensure routine everyday adoption"],
+          "explanation": "Paragraph C quotes David A. King's observation that the scarcity of universal astrolabes indicates theoretical brilliance at royal courts did not automatically guarantee widespread practical adoption."
+        },
+        {
+          "number": 12,
+          "type": "MCQ",
+          "prompt": "According to Emilie Savage-Smith in Paragraph D, what political function did multi-plate astrolabes often fulfil?",
+          "options": [
+            "A. Their engraved lists of major cities visually displayed the geographic scope of a patron's rule",
+            "B. Their heavy brass weights discouraged diplomatic couriers from abandoning caravan escorts",
+            "C. Their interchangeable half-plates concealed classified military latitude coordinates",
+            "D. Their standardised Latin degree marks eased tax collection across Mediterranean ports"
+          ],
+          "accepted_answers": ["A", "A. Their engraved lists of major cities visually displayed the geographic scope of a patron's rule"],
+          "explanation": "Paragraph D explains Savage-Smith's view that inlaid multi-plate astrolabes doubled as diplomatic gifts whose engraved city rosters proclaimed a sovereign patron's geographic authority."
+        },
+        {
+          "number": 13,
+          "type": "MCQ",
+          "prompt": "How do contemporary historians of mathematics assess thirteenth-century tympan engineering in Paragraph F?",
+          "options": [
+            "A. As a decorative pastime that delayed the emergence of written trigonometry",
+            "B. As an inferior mechanical copy of earlier Parisian horological instruments",
+            "C. As a short-lived craft whose geometric principles lost relevance after the Renaissance",
+            "D. As a landmark of graphical analogue computation whose projection mathematics remains active today"
+          ],
+          "accepted_answers": ["D", "D. As a landmark of graphical analogue computation whose projection mathematics remains active today"],
+          "explanation": "Paragraph F states that historians recognise stacked stereographic plates as an early triumph of graphical analogue computation whose conformal geometry still underpins polar charts, crystallography, and wide-angle optics."
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "title": "Passage 2: Intracellular Magnetite Chains Guiding Microaerophilic Aquatic Bacteria (Q14–26)",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Long before neurobiologists began unravelling how homing pigeons or sea turtles integrate geomagnetic cues across complex sensory networks, microbiologists encountered an altogether simpler navigational marvel inside coastal mud. First noticed by Salvatore Bellini in 1963 and independently characterised by Richard Blakemore in 1975 in Woods Hole salt-marsh sediments, magnetotactic bacteria constitute a phylogenetically diverse group of aquatic prokaryotes spanning multiple major bacterial phyla—including Alphaproteobacteria, Deltaproteobacteria, and Nitrospirota—that orient passively along Earth's magnetic field lines. Unlike vertebrate migrants capable of interpreting magnetic maps neurally, these single-celled microbes behave like living compass needles steered by internal chains of membrane-enclosed mineral crystals called magnetosomes. Most cultured strains are microaerophilic or anaerobic flagellates thriving within chemically stratified sediments and brackish water columns, where razor-thin vertical gradients separate oxygenated upper waters from toxic, sulphide-rich anoxic mud just millimetres below."
+        },
+        {
+          "label": "B",
+          "text": "Constructing a functional compass at bacterial dimensions requires exquisite biochemical and physical control. Inside specialised invaginations of the inner cytoplasmic membrane pinched off by dedicated scaffolding proteins, iron-transport and nucleation enzymes tightly regulate local redox chemistry to precipitate chemically pure ferrimagnetic magnetite or, among certain sulphidic strains, iron-sulphide greigite, while acidic crystal-binding polypeptides cap selective mineral facets to sculpt species-specific shapes. Crucially, crystal growth halts strictly between 35 and 120 nanometres—the narrow single-domain magnetic window in which crystals remain permanently magnetised against thermal agitation yet stay too small to fracture into mutually cancelling multi-domain zones. Even so, loose nanoparticles would either clump into tangled rings or tumble randomly under Brownian buffeting. To solve this mechanical problem, an actin-like cytoskeletal filament known as MamK aligns dozens of magnetosome vesicles along a rigid linear axis, summing individual crystal dipoles until magnetic torque cleanly overwhelms thermal noise."
+        },
+        {
+          "label": "C",
+          "text": "The prevailing ecological explanation for this costly mineral machinery—termed magneto-aerotaxis—hinges on dimensionality reduction at micrometre scales, where relentless rotational diffusion would otherwise knock tiny swimmers off course within milliseconds. Because geomagnetic field lines plunge downward at steep inclination angles across mid-latitude regions, swimming parallel to magnetic lines collapses a sluggish three-dimensional random walk for optimal dissolved oxygen into a swift one-dimensional vertical elevator. Paired with intracellular aerotactic chemoreceptors that continuously sample ambient redox conditions, a bacterium glides straight toward the narrow oxic-anoxic transition zone, reversing flagellar spin whenever it overshoots into harmful oxygen excess or nutrient-poor anoxic depths. Hemispheric field surveys lend compelling weight to this hypothesis: Northern Hemisphere isolates are predominantly north-seeking, whereas Southern Hemisphere populations swim predominantly south-seeking—opposite magnetic polarities that both steer cells downward along local field inclination toward buried sediment interfaces."
+        },
+        {
+          "label": "D",
+          "text": "Nevertheless, persistent ecological anomalies near the geomagnetic equator have prompted lively debate over whether directional navigation represents the sole evolutionary payoff of magnetosomes. At equatorial latitudes, where Earth's magnetic field runs virtually horizontal, tracking magnetic vectors no longer delivers cells downward along vertical oxygen gradients; yet vibrant communities of magnetotactic bacteria flourish inside equatorial mangrove lagoons, frequently exhibiting roughly balanced mixes of north-seeking and south-seeking cells alongside axial swimmers that cruise indifferently in either direction along field lines. Microbiologist Dirk Schüler and colleagues have investigated plausible secondary functions, ranging from intracellular iron buffering and enzymatic peroxidase-like neutralisation of reactive oxygen species to gravity-assisted sinking in heavily mineralised cells. Conversely, geophysicist Dennis Bazylinski cautions that while enzymatic side-benefits emerge in test-tube assays, maintaining roughly forty specialised Mam-operon genes imposes an ATP burden far too steep to evolve without guided motility supplying primary selective value."
+        },
+        {
+          "label": "E",
+          "text": "Beyond contemporary microbial ecology, magnetosome chains leave an extraordinary geological archive known as magnetofossils embedded within ancient marine and lake sediments spanning at least two billion years. Because bacterial single-domain magnetite crystals display tightly constrained particle sizes, immaculate crystal purity—excluding titanium impurities characteristic of igneous volcanic minerals—and distinctive morphologies such as elongated hexaoctahedral prisms and tapered bullet shapes rarely mimicked by volcanic ash or eroded continental dust, palaeomagnetists can diagnose biogenic grains inside deep-ocean sediment cores via transmission electron microscopy and ferromagnetic resonance spectroscopy. Shifts in the relative abundance of bullet-shaped anoxic magnetofossils versus cuboctahedral oxic morphotypes across the Palaeocene-Eocene Thermal Maximum, roughly 56 million years ago, have enabled palaeoclimatologists to reconstruct rapid ancient episodes of deep-ocean deoxygenation and altered organic-carbon burial with millimetre-scale stratigraphic fidelity."
+        },
+        {
+          "label": "F",
+          "text": "This unmatched crystallographic perfection has also inspired ambitious biomedical and environmental engineering ventures, though formidable manufacturing bottlenecks remain. Because biogenic magnetosomes carry a native phospholipid coating that prevents clumping and delivers superior magnetic heating efficiency compared with chemically synthesised iron-oxide particles, oncologists are investigating antibody-tagged magnetosomes for magnetic hyperthermia—a targeted therapy heating tumour tissue selectively inside alternating magnetic fields—as well as ultra-high-contrast MRI tracers. Scaling clinical supply, however, proves notoriously stubborn: fastidious microaerophilic strains such as Magnetospirillum gryphiswaldense divide slowly inside tightly regulated low-oxygen bioreactors, generating mere milligram yields at prohibitive cost while demanding rigorous purification to remove bacterial endotoxins before intravenous delivery. Recent synthetic-biology demonstrations transferring the entire magnetosome gene cluster into faster-growing photosynthetic hosts signal an encouraging manufacturing bypass, yet matching the defect-free crystal uniformity of wild sediment strains remains an unresolved bioengineering frontier."
+        }
+      ],
+      "questions": [
+        {
+          "number": 14,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the best heading for Paragraph B (Magnetotactic Bacteria):",
+          "options": [
+            "i. Equatorial anomalies and competing evolutionary hypotheses beyond navigation",
+            "ii. Biomedical promise of biogenic nanoparticles and bioprocessing hurdles",
+            "iii. Cytoskeletal assembly and single-domain physics of intracellular compasses",
+            "iv. Palaeoclimatic archives locked inside distinctive biogenic mineral grains",
+            "v. Why synthetic iron-oxide particles outperform natural bacterial membranes in MRI",
+            "vi. How passive geomagnetic alignment simplifies vertical oxygen foraging"
+          ],
+          "accepted_answers": ["iii", "iii. Cytoskeletal assembly and single-domain physics of intracellular compasses"],
+          "explanation": "Paragraph B details single-domain crystal size constraints (35–120 nm) and how the MamK cytoskeletal filament tethers vesicles into a rigid linear compass chain."
+        },
+        {
+          "number": 15,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the best heading for Paragraph C (Magnetotactic Bacteria):",
+          "options": [
+            "i. Equatorial anomalies and competing evolutionary hypotheses beyond navigation",
+            "ii. Biomedical promise of biogenic nanoparticles and bioprocessing hurdles",
+            "iii. Cytoskeletal assembly and single-domain physics of intracellular compasses",
+            "iv. Palaeoclimatic archives locked inside distinctive biogenic mineral grains",
+            "v. Why synthetic iron-oxide particles outperform natural bacterial membranes in MRI",
+            "vi. How passive geomagnetic alignment simplifies vertical oxygen foraging"
+          ],
+          "accepted_answers": ["vi", "vi. How passive geomagnetic alignment simplifies vertical oxygen foraging"],
+          "explanation": "Paragraph C explains magneto-aerotaxis: geomagnetic field inclination turns a 3D random search for optimal dissolved oxygen into a 1D vertical elevator."
+        },
+        {
+          "number": 16,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the best heading for Paragraph D (Magnetotactic Bacteria):",
+          "options": [
+            "i. Equatorial anomalies and competing evolutionary hypotheses beyond navigation",
+            "ii. Biomedical promise of biogenic nanoparticles and bioprocessing hurdles",
+            "iii. Cytoskeletal assembly and single-domain physics of intracellular compasses",
+            "iv. Palaeoclimatic archives locked inside distinctive biogenic mineral grains",
+            "v. Why synthetic iron-oxide particles outperform natural bacterial membranes in MRI",
+            "vi. How passive geomagnetic alignment simplifies vertical oxygen foraging"
+          ],
+          "accepted_answers": ["i", "i. Equatorial anomalies and competing evolutionary hypotheses beyond navigation"],
+          "explanation": "Paragraph D examines thriving equatorial populations under horizontal field lines alongside Schüler's and Bazylinski's debate over non-navigational functions."
+        },
+        {
+          "number": 17,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the best heading for Paragraph F (Magnetotactic Bacteria):",
+          "options": [
+            "i. Equatorial anomalies and competing evolutionary hypotheses beyond navigation",
+            "ii. Biomedical promise of biogenic nanoparticles and bioprocessing hurdles",
+            "iii. Cytoskeletal assembly and single-domain physics of intracellular compasses",
+            "iv. Palaeoclimatic archives locked inside distinctive biogenic mineral grains",
+            "v. Why synthetic iron-oxide particles outperform natural bacterial membranes in MRI",
+            "vi. How passive geomagnetic alignment simplifies vertical oxygen foraging"
+          ],
+          "accepted_answers": ["ii", "ii. Biomedical promise of biogenic nanoparticles and bioprocessing hurdles"],
+          "explanation": "Paragraph F discusses biomedical applications like magnetic hyperthermia and MRI contrast alongside slow low-oxygen bioreactor yields and synthetic-biology workarounds."
+        },
+        {
+          "number": 18,
+          "type": "TFNG",
+          "prompt": "Magnetotactic prokaryotes rely on rudimentary neural circuits resembling those of migrating birds to decode planetary magnetism.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["FALSE"],
+          "explanation": "Paragraph A contrasts vertebrate migrants that process magnetic maps neurally with single-celled magnetotactic bacteria that orient passively like compass needles."
+        },
+        {
+          "number": 19,
+          "type": "TFNG",
+          "prompt": "Southern Hemisphere bacterial isolates flip permanently to north-seeking behaviour whenever violent monsoon storms mix coastal mud.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["NOT GIVEN"],
+          "explanation": "Paragraph C notes that Southern Hemisphere populations swim predominantly south-seeking and reverse flagellar spin across redox gradients, without mentioning monsoon storms permanently flipping polarity."
+        },
+        {
+          "number": 20,
+          "type": "TFNG",
+          "prompt": "Proportions of different fossilised bacterial crystal shapes help palaeoclimatologists chart prehistoric drops in deep-sea oxygen levels.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["TRUE"],
+          "explanation": "Paragraph E explains that shifts in bullet-shaped anoxic versus cuboctahedral oxic magnetofossils across the Palaeocene-Eocene Thermal Maximum reconstruct rapid deep-ocean deoxygenation."
+        },
+        {
+          "number": 21,
+          "type": "FILL_BLANK",
+          "prompt": "Actin-like cytoskeletal filament responsible for aligning bacterial mineral vesicles into a rigid linear compass chain: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["MamK"],
+          "explanation": "Paragraph B identifies MamK as the actin-like cytoskeletal filament that aligns dozens of magnetosome vesicles along a rigid linear axis."
+        },
+        {
+          "number": 22,
+          "type": "FILL_BLANK",
+          "prompt": "Iron-sulphide mineral alternative to magnetite biomineralised by certain magnetotactic strains in sulphidic waters: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["greigite"],
+          "explanation": "Paragraph B states that certain sulphidic strains precipitate iron-sulphide greigite instead of magnetite."
+        },
+        {
+          "number": 23,
+          "type": "FILL_BLANK",
+          "prompt": "Geological name for ancient biogenic single-domain bacterial crystals preserved inside marine and lacustrine sediment cores: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["magnetofossils"],
+          "explanation": "Paragraph E explains that magnetosome chains leave a geological archive known as magnetofossils inside ancient sediments."
+        },
+        {
+          "number": 24,
+          "type": "FILL_BLANK",
+          "prompt": "Targeted cancer treatment explored by oncologists that warms antibody-linked magnetosomes inside alternating magnetic fields: ______ (NO MORE THAN TWO WORDS)",
+          "options": [],
+          "accepted_answers": ["magnetic hyperthermia"],
+          "explanation": "Paragraph F notes that oncologists are investigating antibody-tagged magnetosomes for magnetic hyperthermia to heat tumour tissue selectively."
+        },
+        {
+          "number": 25,
+          "type": "MCQ",
+          "prompt": "Why is the 35-to-120-nanometre size window vital for bacterial magnetite crystals in Paragraph B?",
+          "options": [
+            "A. Crystals larger than 120 nanometres puncture the outer flagellar sheath during rapid turns",
+            "B. It preserves permanent single-domain magnetisation without thermal scrambling or self-cancelling zones",
+            "C. Smaller nanoparticles oxidise instantaneously into toxic reactive oxygen species",
+            "D. Only crystals inside this range can bind directly to dissolved oxygen chemoreceptors"
+          ],
+          "accepted_answers": ["B", "B. It preserves permanent single-domain magnetisation without thermal scrambling or self-cancelling zones"],
+          "explanation": "Paragraph B defines 35 to 120 nanometres as the single-domain window where crystals stay permanently magnetised against thermal agitation without fracturing into cancelling multi-domain zones."
+        },
+        {
+          "number": 26,
+          "type": "MCQ",
+          "prompt": "Why does Dennis Bazylinski doubt that magnetosome chains evolved solely for biochemical roles unrelated to navigation?",
+          "options": [
+            "A. Test-tube assays have failed to detect any peroxidase-like activity in bacterial iron crystals",
+            "B. Equatorial mangrove sediments contain negligible densities of magnetotactic prokaryotes",
+            "C. Intracellular iron storage impairs flagellar reversal inside anoxic mud layers",
+            "D. Expressing roughly forty dedicated genes carries a metabolic cost unlikely without motility benefits"
+          ],
+          "accepted_answers": ["D", "D. Expressing roughly forty dedicated genes carries a metabolic cost unlikely without motility benefits"],
+          "explanation": "Paragraph D reports Bazylinski's view that maintaining roughly forty specialised Mam-operon genes imposes an ATP burden far too steep to evolve without guided motility providing primary selective value."
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "title": "Passage 3: Information Latency and Inventory Bullwhip Amplification in Global Freight (Q27–40)",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "First described qualitatively by systems theorist Jay Forrester in 1961 and formalised mathematically by Hau Lee, Venkata Padmanabhan, and Seungjin Whang in 1997, the bullwhip effect captures a stubborn pathology of multi-tier supply networks: minor ripples in retail consumer checkout volume amplify dramatically into violent order-quantity swings as replenishment requests propagate upstream through wholesalers, regional hubs, contract factories, and raw-material smelters. Even when grocery shoppers alter weekly detergent purchases by barely 3 percent, upstream chemical processors and ocean container carriers routinely confront 30-to-50-percent swings in quarterly bookings, oscillating abruptly between punitive overtime surcharges and idle warehouse glut. Across intercontinental freight corridors linking Asian industrial clusters to North American and European ports, this variance amplification inflicts far deeper harm than temporary accounting friction—triggering misallocated shipbuilding capital, chronic port drayage bottlenecks, and billions of dollars in markdowns on stranded buffer inventory."
+        },
+        {
+          "label": "B",
+          "text": "Lee and colleagues demonstrated that bullwhip volatility need not stem from incompetent management; four structural mechanisms reliably generate upstream oscillation even when every individual buyer acts with strict local rationality. First, demand signal processing occurs whenever planners update rolling statistical forecasts from distorted distributor orders rather than actual point-of-sale checkout figures, mistaking random noise for a durable market shift. Second, order batching bundles steady daily consumption into infrequent full-container-load dispatches to capture maritime volume rebates, alternating artificial demand droughts with abrupt spikes. Third, promotional price fluctuations induce downstream purchasers to forward-buy discounted cargo far ahead of genuine consumption, subsequently depressing post-promotion replenishment and corrupting baseline elasticity estimates. Fourth, rationing and shortage gaming erupts during freight crunches: anticipating carrier space allocations, anxious importers deliberately double or triple their bookings, only to cancel phantom duplicate orders en masse the moment terminal throughput recovers."
+        },
+        {
+          "label": "C",
+          "text": "Physical transit duration and maritime data fragmentation powerfully compound these four behavioural drivers across long-haul ocean corridors. Whereas domestic road haulage completes replenishment cycles within two or three days, trans-Pacific container freight typically spans 40 to 60 days from factory gate through export customs, maritime transshipment hubs, and inland intermodal rail, with blanked carrier sailings and customs inspections injecting unpredictable variance on top of average passage times. Control-theory analyses pioneered by Denis Towill and Stephen Disney prove that upstream order variance expands nonlinearly alongside replenishment lead time: every additional week cargo sits afloat widens forecast-horizon uncertainty and compels downstream depots to hold exponentially thicker safety stocks. Equally damaging, cross-border visibility remains balkanised across legacy electronic data interchange batch transmissions, paper bills of lading, and incompatible carrier tracking portals—meaning tier-two component suppliers frequently register a Western retail downturn two full months after store shelves have already begun to stagnate."
+        },
+        {
+          "label": "D",
+          "text": "The post-pandemic shipping cycle of 2020 to 2023 furnished a dramatic natural experiment in freight bullwhip amplification, while provoking sharp disagreements among specialists over its decisive catalyst. During 2021, buoyant household-goods expenditure collided with quarantined container terminals, propelling spot rates for forty-foot containers on Shanghai-to-Los Angeles lanes past twenty thousand dollars and prompting major Western retailers to pull holiday apparel orders forward by several months. By late 2022, as household budgets pivoted swiftly toward travel and hospitality, regional warehouses overflowed with unsold seasonal stock while spot container rates plunged by over 80 percent—just as record waves of newly commissioned mega-vessels ordered during the 2021 boom entered service. Industrial economist Willy Shih traces this violent whipsaw principally to hyper-optimised lean single-sourcing networks stripped of domestic shock-absorber capacity. Maritime operations analyst Lars Jensen counters that speculative capacity hoarding by panicked importers—rather than lean production itself—inflated a modest temporary retail surge into a multi-year freight rollercoaster."
+        },
+        {
+          "label": "E",
+          "text": "Confronting these recurrent booms and busts, logistics software vendors have championed digital remedies including vendor-managed inventory, cloud-based checkout visibility, and machine-learning demand sensing—yet empirical evidence indicates that technological connectivity alone rarely extinguishes bullwhip swings. In principle, streaming live retail checkout telemetry straight to overseas Asian mills and container lines should compress informational latency to seconds, enabling synchronised continuous replenishment. Field audits across European apparel and consumer-electronics chains, however, reveal entrenched commercial friction: retailers routinely resist exposing granular item-level sales velocities lest upstream suppliers exploit that transparency for pricing leverage during annual margin negotiations, while smaller tier-two sub-suppliers often lack the capital or standardised middleware to ingest live feeds. Worse still, automated replenishment algorithms calibrated on tranquil pre-crisis histories can inadvertently synchronise panic buying when rare macroeconomic shocks trigger simultaneous safety-stock recalculations across competing importers."
+        },
+        {
+          "label": "F",
+          "text": "Consequently, operations scholars increasingly argue that taming global freight bullwhips requires re-engineering commercial incentives and contract structures rather than merely deploying faster visibility dashboards. Risk-sharing supply agreements—incorporating partial buyback commitments, paid capacity-option reservations, mutually audited rolling volume bands, and index-linked multi-year ocean contracts—penalise speculative shortage-gaming cancellations while rewarding candid forecast sharing across corporate boundaries. Parallel physical redesign offers complementary insulation: shifting volatile product lines toward regional nearshoring or postponement assembly, wherein standardised base components cross oceans in steady volumes while market-specific customisation occurs close to destination ports, dramatically curtails effective response lead times without forfeiting global manufacturing scale. Ultimately, overcoming destructive inventory whiplash is less an engineering problem of insufficient digital bandwidth than a governance challenge of aligning conflicting balance sheets so that operational steadiness becomes the most profitable choice."
+        }
+      ],
+      "questions": [
+        {
+          "number": 27,
+          "type": "YNNG",
+          "prompt": "Upstream manufacturers and shipping lines often face much sharper percentage order swings than the minor shifts occurring at retail checkouts.",
+          "options": ["YES", "NO", "NOT GIVEN"],
+          "accepted_answers": ["YES"],
+          "explanation": "Paragraph A illustrates that a 3 percent change in weekly retail detergent purchases routinely triggers 30-to-50-percent quarterly booking swings at upstream chemical plants and ocean carriers."
+        },
+        {
+          "number": 28,
+          "type": "YNNG",
+          "prompt": "The four structural causes of bullwhip volatility identified by Lee and his co-authors stem mainly from irrational blunders by individual buyers.",
+          "options": ["YES", "NO", "NOT GIVEN"],
+          "accepted_answers": ["NO"],
+          "explanation": "Paragraph B explicitly notes that bullwhip volatility need not stem from incompetent management and that the four mechanisms reliably generate oscillation even when every individual buyer acts with strict local rationality."
+        },
+        {
+          "number": 29,
+          "type": "YNNG",
+          "prompt": "International maritime treaties now legally compel all ocean carriers to abolish paper bills of lading in favour of open digital feeds by 2027.",
+          "options": ["YES", "NO", "NOT GIVEN"],
+          "accepted_answers": ["NOT GIVEN"],
+          "explanation": "Paragraph C notes that cross-border visibility remains balkanised across legacy batch messages and paper bills of lading, but makes no mention of international treaties or a 2027 deadline."
+        },
+        {
+          "number": 30,
+          "type": "YNNG",
+          "prompt": "Empirical audits in Europe show that live sales-data platforms eliminate retailers' fears of losing negotiating leverage against suppliers.",
+          "options": ["YES", "NO", "NOT GIVEN"],
+          "accepted_answers": ["NO"],
+          "explanation": "Paragraph E reports that European field audits reveal entrenched commercial friction because retailers resist sharing granular item-level sales velocities lest suppliers exploit them for pricing leverage."
+        },
+        {
+          "number": 31,
+          "type": "YNNG",
+          "prompt": "The writer believes mitigating inventory whiplash depends more on realigning business incentives than on upgrading digital monitoring speed alone.",
+          "options": ["YES", "NO", "NOT GIVEN"],
+          "accepted_answers": ["YES"],
+          "explanation": "Paragraph F concludes that taming bullwhips requires re-engineering commercial incentives and contract structures rather than merely deploying faster dashboards, framing it as a governance challenge rather than insufficient bandwidth."
+        },
+        {
+          "number": 32,
+          "type": "FILL_BLANK",
+          "prompt": "Procurement practice of grouping steady daily consumption into infrequent full-container shipments to qualify for maritime volume rebates: ______ (NO MORE THAN TWO WORDS)",
+          "options": [],
+          "accepted_answers": ["order batching"],
+          "explanation": "Paragraph B defines order batching as bundling steady daily consumption into infrequent full-container-load dispatches to capture maritime volume rebates."
+        },
+        {
+          "number": 33,
+          "type": "FILL_BLANK",
+          "prompt": "Upper end of the typical door-to-door transit duration along trans-Pacific container freight routes: ______ days (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": ["60", "sixty"],
+          "explanation": "Paragraph C states that trans-Pacific container freight typically spans 40 to 60 days from factory gate through customs, transshipment, and inland rail."
+        },
+        {
+          "number": 34,
+          "type": "FILL_BLANK",
+          "prompt": "Magnitude of the late-2022 collapse in spot container freight rates after consumer spending pivoted toward services: over ______ percent (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": ["80", "eighty"],
+          "explanation": "Paragraph D records that spot container rates plunged by over 80 percent by late 2022 as household budgets shifted toward travel and hospitality."
+        },
+        {
+          "number": 35,
+          "type": "FILL_BLANK",
+          "prompt": "Live retail checkout data stream that, in principle, could reduce upstream informational delay to seconds: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["telemetry"],
+          "explanation": "Paragraph E states that streaming live retail checkout telemetry straight to Asian mills and container lines should compress informational latency to seconds."
+        },
+        {
+          "number": 36,
+          "type": "FILL_BLANK",
+          "prompt": "Production strategy in which generic base components cross oceans steadily and market-specific customisation occurs near destination ports: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["postponement"],
+          "explanation": "Paragraph F describes postponement assembly as shipping standardised base components steadily across oceans while performing market-specific customisation close to destination ports."
+        },
+        {
+          "number": 37,
+          "type": "MCQ",
+          "prompt": "How does 'rationing and shortage gaming' amplify upstream freight turbulence in Paragraph B?",
+          "options": [
+            "A. Importers inflate order quantities to guard against allocation cuts, then cancel excess bookings once ports clear",
+            "B. Ocean carriers withhold container capacity permanently until wholesalers accept multi-year fixed rates",
+            "C. Retail chains cut shelf prices during terminal congestion to prevent warehouse inventory from ageing",
+            "D. Distributors discard electronic forecasting software in favour of informal weekly phone orders"
+          ],
+          "accepted_answers": ["A", "A. Importers inflate order quantities to guard against allocation cuts, then cancel excess bookings once ports clear"],
+          "explanation": "Paragraph B explains that during freight crunches, importers anticipating allocations double or triple bookings and then cancel phantom duplicate orders en masse once terminal throughput recovers."
+        },
+        {
+          "number": 38,
+          "type": "MCQ",
+          "prompt": "On what core issue do Willy Shih and Lars Jensen disagree in Paragraph D?",
+          "options": [
+            "A. Whether spot prices for Shanghai-to-Los Angeles forty-foot containers surpassed twenty thousand dollars",
+            "B. Whether consumer spending shifted away from physical goods toward travel in late 2022",
+            "C. Whether lean single-sourcing fragility or speculative shipper hoarding was the principal driver of the whipsaw",
+            "D. Whether quarantined maritime terminals contributed to initial unloading backlogs in 2021"
+          ],
+          "accepted_answers": ["C", "C. Whether lean single-sourcing fragility or speculative shipper hoarding was the principal driver of the whipsaw"],
+          "explanation": "Paragraph D contrasts Shih's attribution of the whipsaw to hyper-optimised lean single-sourcing networks with Jensen's contention that speculative capacity hoarding by panicked importers drove the rollercoaster."
+        },
+        {
+          "number": 39,
+          "type": "MCQ",
+          "prompt": "What unintended risk can emerge when competing firms deploy machine-learning replenishment algorithms trained on calm pre-crisis periods?",
+          "options": [
+            "A. Upstream mills refuse to honour index-linked multi-year ocean freight contracts",
+            "B. Legacy electronic data interchange portals automatically reject standard API payloads",
+            "C. Safety-stock buffers shrink to zero whenever port transit times exceed forty days",
+            "D. Rare macroeconomic shocks can trigger synchronised panic-ordering waves across rival importers"
+          ],
+          "accepted_answers": ["D", "D. Rare macroeconomic shocks can trigger synchronised panic-ordering waves across rival importers"],
+          "explanation": "Paragraph E warns that automated replenishment algorithms calibrated on tranquil pre-crisis histories can inadvertently synchronise panic buying when rare shocks trigger simultaneous safety-stock recalculations across competitors."
+        },
+        {
+          "number": 40,
+          "type": "MCQ",
+          "prompt": "Why does Paragraph F advocate combining risk-sharing contracts with regional nearshoring or postponement assembly?",
+          "options": [
+            "A. It abolishes trans-oceanic container shipping completely for global consumer electronics",
+            "B. It curbs speculative cancellations while shortening response lead times without losing global scale",
+            "C. It enables retailers to conceal item-level checkout data from contract factories permanently",
+            "D. It guarantees uniform spot container rates regardless of port quarantine disruptions"
+          ],
+          "accepted_answers": ["B", "B. It curbs speculative cancellations while shortening response lead times without losing global scale"],
+          "explanation": "Paragraph F explains that risk-sharing contracts penalise shortage-gaming cancellations while postponement assembly slashes effective lead times without forfeiting global manufacturing scale."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "mock_number": 19,
+  "slug": "speaking-hard-practice-19-boredom-solitude-thought",
+  "title": "Boredom, Solitude & Unstructured Thought",
+  "category": "Psychology",
+  "difficulty": "Band 8.5-9.0",
+  "pool_type": "practice_bank",
+  "difficulty_tier": "hard_band9",
+  "part1_questions_json": [
+    "When you are standing in a slow queue or riding public transport, how long can you go before reaching for your phone?",
+    "Do you view an empty, unscheduled Sunday afternoon as a welcome luxury or as something mildly unsettling?",
+    "Where do your clearest ideas tend to arrive—while concentrating at a desk, or during mundane routines like walking or showering?",
+    "Did you experience much unstructured, self-directed boredom during your childhood compared with children growing up today?",
+    "What is the difference, in your own life, between restorative solitude and uncomfortable loneliness?"
+  ],
+  "part2_cue_card_json": {
+    "prompt": "Describe a period of unexpected solitude, waiting, or quiet stillness that unexpectedly sparked an original idea or personal clarity.",
+    "bullets": [
+      "when and why you found yourself with uninterrupted, unstimulated time",
+      "how you felt during the first few minutes when there was nothing to occupy your attention",
+      "what thought, creative breakthrough, or decision emerged from letting your mind wander",
+      "and explain why constant low-grade entertainment often crowds out that kind of reflection"
+    ],
+    "prep_seconds": 60,
+    "speak_seconds": 120,
+    "rounding_off_questions": [
+      "Have you deliberately tried to recreate similar pockets of stillness since that occasion?",
+      "Do you think most people around you underestimate the usefulness of occasional boredom?"
+    ]
+  },
+  "part3_questions_json": [
+    "Why do contemporary societies treat idle, unmonetized time almost as a moral failure rather than an essential phase of cognitive recovery?",
+    "How might eliminating childhood boredom through hyper-scheduled enrichment classes and pocket screens affect adolescents' intrinsic curiosity and emotional self-regulation?",
+    "From a neurological and creative standpoint, what kinds of problem-solving require mind-wandering rather than intense, linear focus?",
+    "Are modern workplaces capable of valuing slow, contemplative thinking when productivity is increasingly measured through instant messaging responsiveness and visible activity?",
+    "Could deliberate 'friction' or distraction-free civic spaces ever gain widespread popularity, or has on-demand algorithmic stimulation permanently lowered human tolerance for stillness?"
+  ]
+}

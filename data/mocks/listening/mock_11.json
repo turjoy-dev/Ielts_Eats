@@ -1,0 +1,814 @@
+{
+  "mock_number": 11,
+  "exam_standard": "2026 CD-IELTS",
+  "pool_type": "full_mock",
+  "difficulty_tier": "standard",
+  "slug": "listening-full-mock-11",
+  "title": "Listening Mock 11 — Co-Working Desk Pass, Science Discovery Centre & Saltwater Batteries",
+  "duration_minutes": 30,
+  "sections_json": [
+    {
+      "part": 1,
+      "title": "Part 1: Flexible Co-Working Hub Desk Pass Application (Q1–10)",
+      "context": "You will hear a telephone conversation between a community coordinator at a city co-working hub and a freelancer applying for a flexible desk pass.",
+      "script_turns": [
+        {
+          "speaker": "Coordinator",
+          "text": "Good morning, Alder and Loom Co-Working Hub in Bristol, Sophie speaking. How can I help you today?"
+        },
+        {
+          "speaker": "Applicant",
+          "text": "Hi Sophie, I'm calling to apply for one of your flexible hot-desk passes. I've been working from my spare bedroom for two years and I really need a change of scenery a couple of days a week."
+        },
+        {
+          "speaker": "Coordinator",
+          "text": "We hear that all the time, and you're very welcome here. Let's open a quick member profile so we can get you booked in. Can I take your full name first?"
+        },
+        {
+          "speaker": "Applicant",
+          "text": "Sure, it's Owen Bramwell."
+        },
+        {
+          "speaker": "Coordinator",
+          "text": "Was that Owen Bramhall, with an H?"
+        },
+        {
+          "speaker": "Applicant",
+          "text": "No, sorry, people mishear it constantly — it's Bramwell, spelled B-R-A-M-W-E-L-L."
+        },
+        {
+          "speaker": "Coordinator",
+          "text": "Got it, Bramwell with double L. And could I take your home postcode for our billing records?"
+        },
+        {
+          "speaker": "Applicant",
+          "text": "Yes, it's BS8 2LP — wait, sorry, that's my old flat in Clifton! I moved across the river to Bedminster last month, so my current postcode is BS3 4RT."
+        },
+        {
+          "speaker": "Coordinator",
+          "text": "BS3 4RT — glad we caught that! We also note each member's line of work for our optional community directory. What do you do, Owen?"
+        },
+        {
+          "speaker": "Applicant",
+          "text": "I'm a freelance UX researcher. Mostly I run remote usability interviews and write up product findings for healthcare startups."
+        },
+        {
+          "speaker": "Coordinator",
+          "text": "Lovely — we've got several digital designers and developers on the first floor, so you'll fit right in. Now, let's look at our flexible pass tiers. We offer a five-day pass at £85 a month, a ten-day pass at £155 a month, and a fifteen-day pass at £215 a month."
+        },
+        {
+          "speaker": "Applicant",
+          "text": "I'd originally thought about the fifteen-day pass, actually, because some months get hectic. Still, if I'm travelling to client sites, I'd hate to waste paid days."
+        },
+        {
+          "speaker": "Coordinator",
+          "text": "Well, here's something useful to bear in mind: on the five-day pass, unused days expire at the end of each billing cycle. However, on our ten-day pass, any unused days roll over automatically into the following month, up to a cap of four days. On the fifteen-day tier, they don't roll over because the daily rate is already heavily discounted."
+        },
+        {
+          "speaker": "Applicant",
+          "text": "Oh, that rollover feature makes a huge difference. Let's go with the ten-day pass at £155 a month instead."
+        },
+        {
+          "speaker": "Coordinator",
+          "text": "Smart choice — you can always upgrade later with seven days' notice. When would you like your membership to start?"
+        },
+        {
+          "speaker": "Applicant",
+          "text": "Could we start on Monday 4 May?"
+        },
+        {
+          "speaker": "Coordinator",
+          "text": "Ah, Monday 4 May is the early bank holiday, and we're actually closed all day while electricians upgrade the lighting on the ground floor. Shall we set your start date to Tuesday 5 May instead?"
+        },
+        {
+          "speaker": "Applicant",
+          "text": "Tuesday 5 May works fine. Are there any upfront setup charges or deposits?"
+        },
+        {
+          "speaker": "Coordinator",
+          "text": "We don't charge a joining fee, no. There's just a refundable £25 deposit covering your electronic access keycard and an overnight locker — not the £40 deposit listed on our older brochure, which is strictly for members renting a permanent lockable pedestal cabinet."
+        },
+        {
+          "speaker": "Applicant",
+          "text": "That's really reasonable. Since I conduct a lot of live video calls with research participants, how do your acoustic phone booths work? Do I need to book them a day ahead?"
+        },
+        {
+          "speaker": "Coordinator",
+          "text": "No need to reserve them in advance at all. We've got six soundproof booths on the second floor that run strictly on a first-come basis, with a thirty-minute limit during peak hours between ten and three so nobody hogs them all afternoon. For longer interviews, you can book a four-person meeting room using your included monthly credits."
+        },
+        {
+          "speaker": "Applicant",
+          "text": "Brilliant, that'll cover my short check-in calls easily. One last practical question: I plan to commute on two wheels from Bedminster. Do you have somewhere safe to lock my bike?"
+        },
+        {
+          "speaker": "Coordinator",
+          "text": "We certainly do — there's secure bicycle storage in our gated basement courtyard, plus two showers and a drying rack right beside the rear lift. I'll activate courtyard gate access on your keycard."
+        },
+        {
+          "speaker": "Applicant",
+          "text": "Fantastic. What time should I turn up on Tuesday for my induction, and what should I bring along?"
+        },
+        {
+          "speaker": "Coordinator",
+          "text": "Pop in at 9:30 a.m. and ask for me at reception. You don't need any utility bills or bank statements — just bring photo identification and the signed building safety agreement I'm about to email you. Everything else, including extension leads and monitor stands, is already waiting at the desks."
+        }
+      ],
+      "questions": [
+        {
+          "number": 1,
+          "type": "FILL_BLANK",
+          "prompt": "Co-working hub applicant's surname: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "Bramwell"
+          ],
+          "explanation": "Sophie mishears it as Bramhall, and Owen corrects her, spelling B-R-A-M-W-E-L-L."
+        },
+        {
+          "number": 2,
+          "type": "FILL_BLANK",
+          "prompt": "Applicant's current residential postcode: ______ (WRITE LETTERS AND NUMBERS)",
+          "options": [],
+          "accepted_answers": [
+            "BS3 4RT"
+          ],
+          "explanation": "Owen first mentions his old Clifton postcode (BS8 2LP) before correcting it to his current Bedminster postcode, BS3 4RT."
+        },
+        {
+          "number": 3,
+          "type": "FILL_BLANK",
+          "prompt": "Applicant's profession: freelance UX ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "researcher"
+          ],
+          "explanation": "Owen states that he works as a freelance UX researcher running remote usability interviews."
+        },
+        {
+          "number": 4,
+          "type": "FILL_BLANK",
+          "prompt": "Monthly cost of the ten-day flexible pass selected by Owen: £______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "155"
+          ],
+          "explanation": "After initially considering the £215 fifteen-day pass, Owen switches to the ten-day pass at £155 per month."
+        },
+        {
+          "number": 5,
+          "type": "FILL_BLANK",
+          "prompt": "Confirmed start date for Owen's flexible desk pass: ______ May (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "5"
+          ],
+          "explanation": "Monday 4 May is closed for bank-holiday lighting upgrades, so they agree on Tuesday 5 May."
+        },
+        {
+          "number": 6,
+          "type": "MCQ",
+          "prompt": "Why does Owen choose the ten-day pass rather than the five-day or fifteen-day pass?",
+          "options": [
+            "A. Only the ten-day pass allows members to upgrade with seven days' notice",
+            "B. The fifteen-day pass is currently unavailable due to ground-floor renovations",
+            "C. Unused days on the ten-day pass can roll over into the following month"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Unused days on the ten-day pass can roll over into the following month"
+          ],
+          "explanation": "Sophie explains that unused days on the ten-day pass roll over automatically (up to four days), which convinces Owen."
+        },
+        {
+          "number": 7,
+          "type": "FILL_BLANK",
+          "prompt": "Refundable deposit for Owen's keycard and overnight locker: £______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "25"
+          ],
+          "explanation": "The £40 deposit applies only to permanent pedestal cabinets; Owen pays the £25 keycard and overnight locker deposit."
+        },
+        {
+          "number": 8,
+          "type": "MCQ",
+          "prompt": "What does Sophie tell Owen about the second-floor acoustic phone booths?",
+          "options": [
+            "A. They are used on a first-come basis with a thirty-minute cap at busy times",
+            "B. Members must book them twenty-four hours in advance using monthly credits",
+            "C. They are reserved exclusively for video interviews between ten and three"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. They are used on a first-come basis with a thirty-minute cap at busy times"
+          ],
+          "explanation": "Sophie clarifies there is no advance booking; the six booths operate first-come with a 30-minute limit during peak hours (10:00–15:00)."
+        },
+        {
+          "number": 9,
+          "type": "FILL_BLANK",
+          "prompt": "Basement courtyard facility added to Owen's access card: secure ______ storage (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "bicycle"
+          ],
+          "explanation": "Sophie confirms there is secure bicycle storage in the gated basement courtyard and enables gate access on his card."
+        },
+        {
+          "number": 10,
+          "type": "MCQ",
+          "prompt": "What must Owen bring with him to his Tuesday morning induction?",
+          "options": [
+            "A. A recent bank statement and his own extension lead",
+            "B. Photo identification and his signed building safety agreement",
+            "C. A printed invoice showing his refundable keycard deposit"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Photo identification and his signed building safety agreement"
+          ],
+          "explanation": "Sophie says no bank statements or extension leads are needed — just photo ID and the signed building safety agreement."
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "title": "Part 2: Quayside Science Discovery Centre Floor Map Briefing (Q11–20)",
+      "context": "You will hear a visitor host welcoming an adult learning group to the Quayside Science Discovery Centre and explaining the layout of its main exhibition floor.",
+      "script_turns": [
+        {
+          "speaker": "Visitor Host",
+          "text": "Good morning everyone, and a very warm welcome to the Quayside Science Discovery Centre. My name's Martin, and before you head off to explore the interactive exhibits, I'll spend a few minutes sharing some practical updates and walking you through the floor map in your welcome folder."
+        },
+        {
+          "speaker": "Visitor Host",
+          "text": "First, a tiny bit of background about this brick building we're standing in. It was originally constructed back in 1898 as a dockside grain warehouse, and later converted into a maritime foundry in 1912. Our trust actually planned to open the science centre in 2015, however unexpected timber decay in the roof trusses delayed the launch by twelve months, so we officially opened our doors to the public in 2016. Since then, over two million curious minds have tested our rigs."
+        },
+        {
+          "speaker": "Visitor Host",
+          "text": "Before we look at the map, please note one change to today's live demonstration schedule. If you picked up one of our older printed leaflets in the lobby, you'll see the High-Voltage Tesla Demonstration listed at 2:00 p.m. That's actually moved from 2:00 p.m. to 2:30 p.m. this week. It's not a technical fault with the coils — we've simply shifted it half an hour later so three large visiting school coach groups can clear the central atrium safely beforehand."
+        },
+        {
+          "speaker": "Visitor Host",
+          "text": "Another quick house rule applies to our tactile chemistry workbench, where visitors can test harmless colour-changing polymers with pipettes. We used to allow eighteen people around the bench simultaneously, yet after our recent ventilation refit we cap each session at 12 visitors so every participant gets clean fume-hood clearance and proper supervision."
+        },
+        {
+          "speaker": "Visitor Host",
+          "text": "You've all been handed a silicone digital wristband at reception. Don't worry, there's no deposit to reclaim at the end of the day, and it's yours to recycle or keep as a souvenir. Whenever you tap it against a glowing sensor plate beside an exhibit, it logs your reaction times and puzzle scores automatically, allowing you to download a personalised experiment summary once you get home. Also, if any member of your group finds the echo inside the atrium overwhelming, free noise-cancelling ear defenders are available to borrow at any time from the main welcome desk."
+        },
+        {
+          "speaker": "Visitor Host",
+          "text": "Now, let's unfold the colour floor map showing the six lettered galleries — Zones A through F — arranged around this Central Pendulum Atrium. We'll sweep clockwise and then across the south wing so you can match each exhibition hall cleanly."
+        },
+        {
+          "speaker": "Visitor Host",
+          "text": "Start by looking up at the north-east corner overlooking the harbour promenade — that's Zone C. Inside Zone C you'll find our spectacular Climate and Ocean Currents Tank, a twelve-metre wave flume demonstrating how warm surface currents transfer heat across hemispheres. Now trace directly west past the suspended Foucault pendulum to the north-west gallery beside the spiral staircase, marked Zone A. Zone A houses the Robotics and Tactile Engineering Lab, where you can programme articulated gripper arms and test bridge girders under real hydraulic pressure."
+        },
+        {
+          "speaker": "Visitor Host",
+          "text": "From Zone A, follow the west corridor directly behind the silver planetarium dome to reach Zone E. Visitors who came here two years ago might remember that the Optics and Laser Maze used to sit on the mezzanine; we've since relocated it down here into Zone E, where blackout curtains make the fibre-optic mirrors far sharper. Just across the centre on the opposite side, by the way, Zone D in the east wing just south of the lifts is our Quayside Discovery Café and Lunchroom — ideal when you're ready for hot soup or coffee."
+        },
+        {
+          "speaker": "Visitor Host",
+          "text": "Finally, cast your eyes along the bottom edge of your map. Directly opposite the ticket desk along the south wall sits Zone B, our Sound Waves and Acoustics Studio — step inside the parabolic whisper dishes and you'll hear a colleague speaking softly from fifteen metres away. Just west of there, tucked into the south-west bay adjacent to the cloakroom lockers, is Zone F, which contains the Human Perception and Illusions Gallery, packed with tilted Ames rooms and colour-constancy booths. Have a brilliant morning, and grab any blue-shirted explainer if you'd like a closer look behind the scenes."
+        }
+      ],
+      "questions": [
+        {
+          "number": 11,
+          "type": "FILL_BLANK",
+          "prompt": "Year the Quayside Science Discovery Centre officially opened to the public: ______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "2016"
+          ],
+          "explanation": "The launch planned for 2015 was delayed twelve months by roof-truss repairs, so the centre opened in 2016."
+        },
+        {
+          "number": 12,
+          "type": "MCQ",
+          "prompt": "Why has the High-Voltage Tesla Demonstration been moved to 2:30 p.m. this week?",
+          "options": [
+            "A. Engineers are replacing damaged copper windings on the main coils",
+            "B. A private dockside heritage tour is using the central atrium until two",
+            "C. Shifting the start lets visiting school coach groups exit the atrium safely"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Shifting the start lets visiting school coach groups exit the atrium safely"
+          ],
+          "explanation": "Martin clarifies there is no technical fault; the move from 2:00 p.m. to 2:30 p.m. lets three school coach groups clear the atrium safely."
+        },
+        {
+          "number": 13,
+          "type": "FILL_BLANK",
+          "prompt": "Current maximum number of visitors allowed at the tactile chemistry workbench per session: ______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "12"
+          ],
+          "explanation": "It previously held eighteen visitors, but following the ventilation refit it is capped at 12 visitors."
+        },
+        {
+          "number": 14,
+          "type": "MCQ",
+          "prompt": "What is the main function of the silicone digital wristband given to visitors?",
+          "options": [
+            "A. It logs individual exhibit results so visitors can download a summary at home",
+            "B. It unlocks complimentary seating inside the silver planetarium dome",
+            "C. It acts as a refundable token redeemed at the café counter"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. It logs individual exhibit results so visitors can download a summary at home"
+          ],
+          "explanation": "Tapping the wristband on sensor plates logs reaction times and puzzle scores for a downloadable home summary."
+        },
+        {
+          "number": 15,
+          "type": "FILL_BLANK",
+          "prompt": "Place where visitors can borrow free noise-cancelling ear defenders: the main ______ desk (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "welcome"
+          ],
+          "explanation": "Martin explains that free noise-cancelling ear defenders can be borrowed at any time from the main welcome desk."
+        },
+        {
+          "number": 16,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Where is the Climate and Ocean Currents Tank situated?",
+          "options": [
+            "A. Zone A (North-west gallery beside the spiral staircase)",
+            "B. Zone B (South wall directly opposite the ticket desk)",
+            "C. Zone C (North-east corner overlooking the harbour promenade)",
+            "D. Zone D (East wing just south of the lifts)",
+            "E. Zone E (West corridor behind the planetarium dome)",
+            "F. Zone F (South-west bay adjacent to the cloakroom lockers)"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Zone C (North-east corner overlooking the harbour promenade)"
+          ],
+          "explanation": "Martin identifies Zone C in the north-east corner overlooking the harbour promenade as the Climate and Ocean Currents Tank."
+        },
+        {
+          "number": 17,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Which zone houses the Robotics and Tactile Engineering Lab?",
+          "options": [
+            "A. Zone A (North-west gallery beside the spiral staircase)",
+            "B. Zone B (South wall directly opposite the ticket desk)",
+            "C. Zone C (North-east corner overlooking the harbour promenade)",
+            "D. Zone D (East wing just south of the lifts)",
+            "E. Zone E (West corridor behind the planetarium dome)",
+            "F. Zone F (South-west bay adjacent to the cloakroom lockers)"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Zone A (North-west gallery beside the spiral staircase)"
+          ],
+          "explanation": "West past the Foucault pendulum beside the spiral staircase, Zone A houses the Robotics and Tactile Engineering Lab."
+        },
+        {
+          "number": 18,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Where has the Optics and Laser Maze been relocated?",
+          "options": [
+            "A. Zone A (North-west gallery beside the spiral staircase)",
+            "B. Zone B (South wall directly opposite the ticket desk)",
+            "C. Zone C (North-east corner overlooking the harbour promenade)",
+            "D. Zone D (East wing just south of the lifts)",
+            "E. Zone E (West corridor behind the planetarium dome)",
+            "F. Zone F (South-west bay adjacent to the cloakroom lockers)"
+          ],
+          "accepted_answers": [
+            "E",
+            "E. Zone E (West corridor behind the planetarium dome)"
+          ],
+          "explanation": "Relocated from the mezzanine, the Optics and Laser Maze now sits in Zone E along the west corridor behind the planetarium dome."
+        },
+        {
+          "number": 19,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Where will visitors find the Sound Waves and Acoustics Studio?",
+          "options": [
+            "A. Zone A (North-west gallery beside the spiral staircase)",
+            "B. Zone B (South wall directly opposite the ticket desk)",
+            "C. Zone C (North-east corner overlooking the harbour promenade)",
+            "D. Zone D (East wing just south of the lifts)",
+            "E. Zone E (West corridor behind the planetarium dome)",
+            "F. Zone F (South-west bay adjacent to the cloakroom lockers)"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Zone B (South wall directly opposite the ticket desk)"
+          ],
+          "explanation": "Along the south wall directly opposite the ticket desk sits Zone B, the Sound Waves and Acoustics Studio."
+        },
+        {
+          "number": 20,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Which zone contains the Human Perception and Illusions Gallery?",
+          "options": [
+            "A. Zone A (North-west gallery beside the spiral staircase)",
+            "B. Zone B (South wall directly opposite the ticket desk)",
+            "C. Zone C (North-east corner overlooking the harbour promenade)",
+            "D. Zone D (East wing just south of the lifts)",
+            "E. Zone E (West corridor behind the planetarium dome)",
+            "F. Zone F (South-west bay adjacent to the cloakroom lockers)"
+          ],
+          "accepted_answers": [
+            "F",
+            "F. Zone F (South-west bay adjacent to the cloakroom lockers)"
+          ],
+          "explanation": "Tucked into the south-west bay adjacent to the cloakroom lockers is Zone F, housing the Human Perception and Illusions Gallery."
+        }
+      ]
+    },
+    {
+      "part": 3,
+      "title": "Part 3: Seminar Review of a Social Media Misinformation Framing Experiment (Q21–30)",
+      "context": "You will hear two media-psychology postgraduate students, Callum and Tessa, discussing the pilot results of their social media misinformation framing experiment with their supervisor, Dr. Patel.",
+      "script_turns": [
+        {
+          "speaker": "Dr. Patel",
+          "text": "Come on in, both of you. I read your draft analysis of the simulated newsfeed pilot last night, and there are some genuinely intriguing patterns here. Callum, before we dissect the individual interventions, what struck you most in the raw behavioural logs?"
+        },
+        {
+          "speaker": "Callum",
+          "text": "Honestly, I'd originally assumed that people only amplify bogus stories when they genuinely fall for them. What completely threw me was the sheer gap between private belief and public clicking: nearly a third of participants hit the repost button on headlines they had explicitly marked as doubtful just minutes later in the exit debrief."
+        },
+        {
+          "speaker": "Tessa",
+          "text": "Right — they weren't necessarily convinced the claim was true, they just found it emotionally gripping or funny enough to spark a reaction from their followers. Which actually brings up a design flaw I wanted to flag about our mid-feed questionnaire."
+        },
+        {
+          "speaker": "Dr. Patel",
+          "text": "You mean the seven-point credibility slider that popped up beneath every fourth post?"
+        },
+        {
+          "speaker": "Tessa",
+          "text": "Exactly. Watching the session replays, I realised that forcing volunteers to score truthfulness halfway through scrolling broke the illusion of casual browsing. Once that slider appeared, they switched into exam mode and stopped sharing almost everything, even legitimate science news."
+        },
+        {
+          "speaker": "Dr. Patel",
+          "text": "I'm completely with you there, Tessa. That observer effect muddies the ecological validity of the entire trial. Let's cut the mid-feed seven-point slider altogether for the main experiment and keep only the unobtrusive share or skip buttons during scrolling."
+        },
+        {
+          "speaker": "Callum",
+          "text": "Agreed — we can still collect truthfulness ratings right at the end once the feed closes. Now, shall we run through how the four experimental framing interventions actually performed?"
+        },
+        {
+          "speaker": "Dr. Patel",
+          "text": "Yes, please. Start with the Red Warning Banner displayed directly under disputed thumbnails."
+        },
+        {
+          "speaker": "Callum",
+          "text": "On paper it looked promising because dwell times rose by roughly two seconds per card. However, when we checked the debrief ratings, those warning labels barely dented perceived accuracy at all. People paused momentarily out of visual reflex, then still rated the underlying headline just as plausible as the unlabelled control group."
+        },
+        {
+          "speaker": "Tessa",
+          "text": "Next we tested the Sarcastic Humour Rebuttal — short witty replies mocking the logic of a viral rumour. That one did pull impulsive sharing down noticeably, yet the open-ended feedback revealed an awkward catch: a large chunk of older community volunteers said the snarky tone felt patronising and actually made them less inclined to trust our newsfeed platform."
+        },
+        {
+          "speaker": "Dr. Patel",
+          "text": "Classic tone backfire — humour travels fast, though mockery rarely persuades sceptical audiences. How did the third condition fare, the forty-five-second Pre-Bunking Inoculation Video shown before browsing began?"
+        },
+        {
+          "speaker": "Tessa",
+          "text": "That was our clear standout. Instead of lecturing people about specific stories, the clip simply demonstrated common manipulation tricks like cherry-picked graphs and false urgency. Crucially, it raised active source-checking across both our student cohort and the community volunteers without causing resentment."
+        },
+        {
+          "speaker": "Callum",
+          "text": "Our fourth condition, the Inline Fact-Check Citation Box linking to primary journals, showed a sharp split. On unfamiliar consumer or health myths, readers welcomed the evidence and adjusted their views quickly. Yet whenever a headline touched deeply held political beliefs, people either skipped the citation link completely or dismissed the journal as biased."
+        },
+        {
+          "speaker": "Dr. Patel",
+          "text": "That contrast between pre-bunking and reactive fact-checking is publication-worthy. Now, looking ahead to phase two, Callum, I saw a note in your appendix proposing mobile eye-tracking glasses for every participant. Are you still keen on that?"
+        },
+        {
+          "speaker": "Callum",
+          "text": "I thought gaze heatmaps might show whether people read the publisher name before the headline. Still, maybe it's overkill?"
+        },
+        {
+          "speaker": "Dr. Patel",
+          "text": "Frankly, yes — not because of equipment costs, since the lab already owns four pairs, rather because strapping wearable cameras onto community volunteers feels intrusive and would deter less tech-confident adults, skewing your sample straight back towards psychology undergraduates."
+        },
+        {
+          "speaker": "Tessa",
+          "text": "That's a fair warning — we worked hard enough cleaning the pilot sample as it was. We originally recruited 420 participants online, however once we stripped out automated bots and rushed entries finished in under ninety seconds, we were left with 340 valid responses."
+        },
+        {
+          "speaker": "Callum",
+          "text": "Rather than eye-tracking glasses, we can log browser tab-switching automatically inside our web simulator. That gives us a clean behavioural measure of lateral reading — whether someone actually opens a separate search tab to verify an unfamiliar outlet."
+        },
+        {
+          "speaker": "Dr. Patel",
+          "text": "Logging lateral reading unobtrusively is far smarter and keeps your sample diverse. Just remember the ethics committee changed its summer cut-off: you need to submit the amended protocol by 12 June — not 19 June as listed on last term's calendar — otherwise your approval sits in limbo until September."
+        }
+      ],
+      "questions": [
+        {
+          "number": 21,
+          "type": "MCQ",
+          "prompt": "What surprised Callum most when examining the raw pilot results?",
+          "options": [
+            "A. Student volunteers spent far longer reading headlines than older adults",
+            "B. Many participants reposted claims they privately considered doubtful",
+            "C. Legitimate science stories generated fewer comments than health myths"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Many participants reposted claims they privately considered doubtful"
+          ],
+          "explanation": "Callum notes he was thrown by the gap between belief and clicking: nearly a third reposted headlines they later marked as doubtful."
+        },
+        {
+          "number": 22,
+          "type": "MCQ",
+          "prompt": "Why do Tessa and Dr. Patel agree to remove the mid-feed seven-point credibility slider?",
+          "options": [
+            "A. The simulator failed to record slider scores alongside repost clicks",
+            "B. Participants complained that the slider took too long to load on phones",
+            "C. Rating posts mid-feed made volunteers behave artificially cautiously"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Rating posts mid-feed made volunteers behave artificially cautiously"
+          ],
+          "explanation": "Tessa observes that the slider pushed volunteers into 'exam mode', breaking casual browsing, and Dr. Patel agrees it harms ecological validity."
+        },
+        {
+          "number": 23,
+          "type": "MATCHING",
+          "prompt": "Match the Red Warning Banner condition to its primary pilot outcome:",
+          "options": [
+            "A. Reduced impulsive sharing but alienated users who felt patronised",
+            "B. Eliminated repeat forwarding completely across every age cohort",
+            "C. Worked effectively on unfamiliar topics yet failed on deeply held political beliefs",
+            "D. Slowed scrolling briefly without lowering overall belief in the headline",
+            "E. Improved source-checking behaviour consistently across both cohorts"
+          ],
+          "accepted_answers": [
+            "D",
+            "D. Slowed scrolling briefly without lowering overall belief in the headline"
+          ],
+          "explanation": "Callum explains dwell times rose by two seconds out of reflex, yet perceived accuracy was barely dented compared with the control group."
+        },
+        {
+          "number": 24,
+          "type": "MATCHING",
+          "prompt": "Match the Sarcastic Humour Rebuttal condition to its primary pilot outcome:",
+          "options": [
+            "A. Reduced impulsive sharing but alienated users who felt patronised",
+            "B. Eliminated repeat forwarding completely across every age cohort",
+            "C. Worked effectively on unfamiliar topics yet failed on deeply held political beliefs",
+            "D. Slowed scrolling briefly without lowering overall belief in the headline",
+            "E. Improved source-checking behaviour consistently across both cohorts"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Reduced impulsive sharing but alienated users who felt patronised"
+          ],
+          "explanation": "Tessa reports that sarcastic rebuttals lowered impulsive sharing, but older volunteers found the tone patronising and lost trust in the platform."
+        },
+        {
+          "number": 25,
+          "type": "MATCHING",
+          "prompt": "Match the Pre-Bunking Inoculation Video condition to its primary pilot outcome:",
+          "options": [
+            "A. Reduced impulsive sharing but alienated users who felt patronised",
+            "B. Eliminated repeat forwarding completely across every age cohort",
+            "C. Worked effectively on unfamiliar topics yet failed on deeply held political beliefs",
+            "D. Slowed scrolling briefly without lowering overall belief in the headline",
+            "E. Improved source-checking behaviour consistently across both cohorts"
+          ],
+          "accepted_answers": [
+            "E",
+            "E. Improved source-checking behaviour consistently across both cohorts"
+          ],
+          "explanation": "Tessa notes the 45-second pre-bunking clip lifted active source-checking across both students and community volunteers without resentment."
+        },
+        {
+          "number": 26,
+          "type": "MATCHING",
+          "prompt": "Match the Inline Fact-Check Citation Box condition to its primary pilot outcome:",
+          "options": [
+            "A. Reduced impulsive sharing but alienated users who felt patronised",
+            "B. Eliminated repeat forwarding completely across every age cohort",
+            "C. Worked effectively on unfamiliar topics yet failed on deeply held political beliefs",
+            "D. Slowed scrolling briefly without lowering overall belief in the headline",
+            "E. Improved source-checking behaviour consistently across both cohorts"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Worked effectively on unfamiliar topics yet failed on deeply held political beliefs"
+          ],
+          "explanation": "Callum states readers adjusted views on unfamiliar health or consumer myths, yet skipped or dismissed citations on polarised political headlines."
+        },
+        {
+          "number": 27,
+          "type": "MCQ",
+          "prompt": "Why does Dr. Patel advise against adding wearable eye-tracking glasses in phase two?",
+          "options": [
+            "A. Intrusive hardware could deter community adults and skew the sample",
+            "B. The department lacks enough calibrated headsets for large trials",
+            "C. Eye-tracking software cannot measure how long users view headlines"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Intrusive hardware could deter community adults and skew the sample"
+          ],
+          "explanation": "Dr. Patel points out the lab already owns four pairs, but wearable cameras feel intrusive and would skew recruitment back towards undergraduates."
+        },
+        {
+          "number": 28,
+          "type": "FILL_BLANK",
+          "prompt": "Number of valid pilot responses retained after removing automated bots and rushed entries: ______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "340"
+          ],
+          "explanation": "Of 420 originally recruited online, removing bots and entries under ninety seconds left 340 valid responses."
+        },
+        {
+          "number": 29,
+          "type": "FILL_BLANK",
+          "prompt": "Verification behaviour the team will track via automatic tab-switching logs: ______ reading (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "lateral"
+          ],
+          "explanation": "Callum proposes logging browser tab-switching to measure lateral reading when users open a new search tab to check an outlet."
+        },
+        {
+          "number": 30,
+          "type": "FILL_BLANK",
+          "prompt": "Revised deadline for submitting the amended ethics protocol: ______ June (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "12"
+          ],
+          "explanation": "Dr. Patel warns the cut-off moved from 19 June to 12 June so approval does not stall until September."
+        }
+      ]
+    },
+    {
+      "part": 4,
+      "title": "Part 4: Sodium-Ion and Saltwater Grid Storage Batteries (Q31–40)",
+      "context": "You will hear an energy-systems engineering lecture examining the chemistry, safety profile, and grid-scale role of sodium-ion and aqueous saltwater batteries.",
+      "script_turns": [
+        {
+          "speaker": "Prof. Alistair Kerr",
+          "text": "Good afternoon, everyone. Over the past decade, lithium-ion batteries have dominated conversations around decarbonisation, powering everything from hand-held laptops to motorway electric coaches. Yet as electricity grids absorb ever larger shares of intermittent wind and solar generation, energy engineers are confronting an awkward supply bottleneck: lithium, cobalt, and high-purity nickel are geographically concentrated, volatile in price, and environmentally taxing to extract. Today, we'll examine two rapidly maturing alternatives engineered specifically to relieve that pressure — sodium-ion cells and aqueous saltwater batteries."
+        },
+        {
+          "speaker": "Prof. Alistair Kerr",
+          "text": "Firstly, let's consider why sodium sits so attractively right beneath lithium on the periodic table. Chemically, sodium operates on an almost identical rocking-chair principle, shuttling positively charged ions back and forth between cathode and anode during charging and discharging. Crucially, however, sodium is extraordinarily abundant across every continent; manufacturers refine battery-grade sodium carbonate cheaply from soda ash and industrial brine deposits, eliminating the geopolitical chokepoints that periodically rattle lithium supply chains."
+        },
+        {
+          "speaker": "Prof. Alistair Kerr",
+          "text": "Secondly, building a practical sodium-ion cell requires clever material substitutions because a sodium ion is physically larger and heavier than a lithium ion. If you attempt to force sodium ions into the neatly stacked graphite anodes used inside conventional lithium batteries, the crystal lattice simply fails to accommodate them cleanly. Consequently, electrochemists rely instead on disordered hard carbon anodes, whose microscopic pores and curved graphene sheets welcome bulky sodium ions without rapid structural collapse. At the cathode, meanwhile, engineers can avoid scarce cobalt altogether by adopting Prussian white compounds or layered iron-manganese oxides."
+        },
+        {
+          "speaker": "Prof. Alistair Kerr",
+          "text": "Furthermore, sodium's metallurgy unlocks an unexpected manufacturing and logistics dividend. In a standard lithium-ion cell, the negative electrode must use expensive copper foil as its current collector because lithium reacts destructively with lighter metals at low voltages. Sodium, by contrast, doesn't form an alloy with aluminium at the anode. Replacing copper with aluminium on both electrodes slashes raw metal costs and cuts cell weight. Notably, it also enables a major transport safety breakthrough: sodium-ion packs can be completely discharged down to zero volts before shipping without dissolving the current collector, removing the electrical energy needed to spark cargo fires during maritime or rail transit."
+        },
+        {
+          "speaker": "Prof. Alistair Kerr",
+          "text": "Turning now to operational performance, it's fair to acknowledge sodium-ion's main trade-off: lower gravimetric energy density, typically sitting thirty to forty percent below top-tier lithium packs. That means a sodium-powered saloon car travels fewer kilometres per kilogram of battery. However, sodium-ion compensates dramatically in cold climates. Commercial cells routinely retain over eighty percent of their rated capacity at minus 20 degrees Celsius, outperforming many lithium-iron-phosphate packs that require energy-hungry cabin heaters simply to accept fast charging during northern winters."
+        },
+        {
+          "speaker": "Prof. Alistair Kerr",
+          "text": "In contrast to non-aqueous sodium-ion cells — which still rely on flammable organic carbonate liquids — aqueous saltwater batteries take safety a step further by dissolving benign sodium sulphate or sodium chloride salts directly in plain water. Because the electrolyte is water-based, saltwater stacks are inherently non-flammable; even if a steel forklift punctured a fully charged module inside a crowded building basement, it couldn't ignite or trigger runaway thermal cascades. Moreover, because the materials are non-toxic, spent modules avoid hazardous-waste surcharges at end of life."
+        },
+        {
+          "speaker": "Prof. Alistair Kerr",
+          "text": "Naturally, aqueous chemistry brings its own thermodynamic ceiling. Once an operator pushes cell voltage much past 1.23 volts — or roughly two volts in highly concentrated water-in-salt formulations — the electrical potential begins breaking water molecules into hydrogen and oxygen gas, a process known as water electrolysis. That narrow voltage window keeps energy density modest and makes aqueous batteries far too bulky for cars or aircraft. Yet inside stationary utility yards or isolated island microgrid facilities, footprint weight rarely matters. Modern manganese-oxide saltwater units withstand daily solar shifting reliably for up to 15 years with minimal capacity fade, and require no costly fire-suppression sprinklers or air-conditioned server rooms."
+        },
+        {
+          "speaker": "Prof. Alistair Kerr",
+          "text": "Finally, let's put both technologies into strategic perspective. In conclusion, neither sodium-ion nor aqueous saltwater storage is poised to render lithium-ion obsolete inside long-range passenger vehicles or aviation prototypes, where every gram counts. Rather, their decisive contribution lies in complementing lithium by absorbing bulk, lower-cost stationary grid balancing — soaking up midday solar surpluses and releasing steady evening power cheaply, safely, and sustainably for decades."
+        }
+      ],
+      "questions": [
+        {
+          "number": 31,
+          "type": "FILL_BLANK",
+          "prompt": "Natural source mentioned alongside soda ash for refining battery-grade sodium carbonate cheaply: industrial ______ deposits (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "brine"
+          ],
+          "explanation": "Prof. Kerr states manufacturers refine battery-grade sodium carbonate cheaply from soda ash and industrial brine deposits."
+        },
+        {
+          "number": 32,
+          "type": "FILL_BLANK",
+          "prompt": "Disordered anode material adopted because standard graphite cannot accommodate bulky sodium ions: ______ carbon (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "hard"
+          ],
+          "explanation": "Electrochemists use disordered hard carbon anodes whose microscopic pores accommodate larger sodium ions."
+        },
+        {
+          "number": 33,
+          "type": "FILL_BLANK",
+          "prompt": "Lower-cost metal that replaces copper as the anode current collector in sodium-ion cells: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "aluminium"
+          ],
+          "explanation": "Because sodium does not alloy with aluminium at low voltages, aluminium replaces costly copper on both electrodes."
+        },
+        {
+          "number": 34,
+          "type": "MCQ",
+          "prompt": "Why can sodium-ion battery packs be shipped safely at zero volts?",
+          "options": [
+            "A. Their Prussian white cathodes solidify into an inert ceramic shell during transit",
+            "B. Maritime safety regulations require chilled containers that halt ion movement",
+            "C. Full discharge removes stored fire risk without dissolving the metal current collector"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Full discharge removes stored fire risk without dissolving the metal current collector"
+          ],
+          "explanation": "Because aluminium does not dissolve at zero volts, cells can be fully discharged for transit, removing the electrical energy that sparks cargo fires."
+        },
+        {
+          "number": 35,
+          "type": "FILL_BLANK",
+          "prompt": "Low temperature at which commercial sodium-ion cells still retain over eighty percent capacity: minus ______ degrees Celsius (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "20"
+          ],
+          "explanation": "Prof. Kerr notes commercial sodium-ion cells routinely retain over 80% capacity at minus 20 degrees Celsius."
+        },
+        {
+          "number": 36,
+          "type": "MCQ",
+          "prompt": "What key safety advantage do aqueous saltwater batteries hold over organic-solvent cells?",
+          "options": [
+            "A. Their water-based electrolyte is non-flammable and prevents thermal runaway",
+            "B. Their steel casings automatically vent excess pressure during earthquakes",
+            "C. They operate without metallic electrodes or chemical salts inside the module"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Their water-based electrolyte is non-flammable and prevents thermal runaway"
+          ],
+          "explanation": "Because the electrolyte is water-based, saltwater stacks cannot ignite or trigger runaway thermal cascades even if punctured."
+        },
+        {
+          "number": 37,
+          "type": "FILL_BLANK",
+          "prompt": "Electrochemical reaction that restricts the maximum operating voltage of aqueous saltwater cells: water ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "electrolysis"
+          ],
+          "explanation": "Pushing cell voltage past the thermodynamic threshold breaks water into hydrogen and oxygen via water electrolysis."
+        },
+        {
+          "number": 38,
+          "type": "FILL_BLANK",
+          "prompt": "Remote stationary setting mentioned alongside utility yards where saltwater battery weight is unimportant: isolated island ______ facilities (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "microgrid"
+          ],
+          "explanation": "Prof. Kerr explains footprint weight rarely matters inside stationary utility yards or isolated island microgrid facilities."
+        },
+        {
+          "number": 39,
+          "type": "FILL_BLANK",
+          "prompt": "Typical service lifespan of modern manganese-oxide saltwater stacks handling daily solar shifting: up to ______ years (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "15"
+          ],
+          "explanation": "Modern manganese-oxide saltwater units withstand daily solar shifting reliably for up to 15 years."
+        },
+        {
+          "number": 40,
+          "type": "MCQ",
+          "prompt": "What strategic role does Prof. Kerr expect sodium-ion and saltwater batteries to play overall?",
+          "options": [
+            "A. Replacing lithium-ion packs in long-range passenger cars and prototype aircraft",
+            "B. Complementing lithium-ion by providing cheaper stationary grid balancing",
+            "C. Serving purely as temporary backup power until cobalt mining expands"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Complementing lithium-ion by providing cheaper stationary grid balancing"
+          ],
+          "explanation": "Prof. Kerr concludes neither will displace lithium in weight-sensitive transport; instead they complement lithium via lower-cost stationary grid balancing."
+        }
+      ]
+    }
+  ]
+}

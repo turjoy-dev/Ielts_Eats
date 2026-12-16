@@ -1,0 +1,67 @@
+{
+  "mock_number": 19,
+  "slug": "writing-hard-practice-19",
+  "title": "Hard Practice Writing 19: Autonomous Port Cranes & Dockworker Retraining",
+  "exam_track": "Academic",
+  "pool_type": "practice_bank",
+  "difficulty_tier": "hard_band9",
+  "duration_minutes": 60,
+  "task1": {
+    "slug": "t1-p19-autonomous-port-crane-throughput-graph",
+    "task_type": "TASK_1",
+    "exam_track": "Academic",
+    "pool_type": "practice_bank",
+    "difficulty_tier": "hard_band9",
+    "category": "Line Graph",
+    "title": "Container Throughput per Crane-Hour Across Four Automated and Conventional Ports (2015–2029)",
+    "prompt_text": "The line graph tracks average container handling productivity—measured in gross container moves per crane-hour—across four major maritime container terminals employing different degrees of crane and yard automation between 2015 and 2025, together with operational projections for 2027 and 2029.\n\nSummarize the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.",
+    "chart_data_json": {
+      "type": "line_graph",
+      "caption": "Average Container Throughput per Crane-Hour by Terminal Automation Model (2015–2029)",
+      "unit": "moves per crane-hour",
+      "x_labels": [
+        "2015",
+        "2017",
+        "2019",
+        "2021",
+        "2023",
+        "2025",
+        "2027 (proj.)",
+        "2029 (proj.)"
+      ],
+      "series": [
+        {
+          "name": "Rotterdam Maasvlakte II (Full Auto)",
+          "values": [24.5, 26.8, 30.2, 34.6, 39.4, 43.2, 46.5, 49.0]
+        },
+        {
+          "name": "Qingdao Qianwan (AI-Retrofitted)",
+          "values": [26.0, 27.9, 29.8, 33.9, 38.7, 41.9, 44.8, 47.4]
+        },
+        {
+          "name": "Busan New Port (Semi-Auto)",
+          "values": [31.2, 32.8, 34.1, 35.0, 36.8, 38.5, 40.1, 41.6]
+        },
+        {
+          "name": "Felixstowe South (Conventional)",
+          "values": [29.4, 29.8, 28.9, 26.4, 27.5, 28.2, 28.8, 29.1]
+        }
+      ]
+    },
+    "min_words": 150,
+    "recommended_minutes": 20
+  },
+  "task2": {
+    "slug": "t2-p19-autonomous-port-logistics-workforce-retraining",
+    "task_type": "TASK_2",
+    "exam_track": "Academic",
+    "pool_type": "practice_bank",
+    "difficulty_tier": "hard_band9",
+    "category": "Problem & Solution",
+    "title": "Workforce Displacement in Fully Autonomous Ports and Logistics Hubs",
+    "prompt_text": "Leading maritime ports and intermodal distribution hubs are rapidly replacing manually operated gantry cranes, straddle carriers, and warehouse forklifts with fully autonomous robotics capable of operating around the clock. While automation lowers turnaround times and accident rates, it threatens to displace thousands of unionized dockworkers and logistics technicians whose skills do not easily map onto software maintenance or remote fleet supervision.\n\nWhat are the primary economic and community problems arising from workforce displacement in automated logistics hubs, and what concrete retraining or governance solutions should port authorities and governments adopt?\n\nWrite at least 250 words.",
+    "chart_data_json": null,
+    "min_words": 250,
+    "recommended_minutes": 40
+  }
+}

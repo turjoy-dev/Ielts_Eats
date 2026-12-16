@@ -1,0 +1,48 @@
+{
+  "mock_number": 11,
+  "slug": "writing-hard-practice-11",
+  "title": "Hard Practice Writing 11: Direct Lithium Brine Refining & Mining Ethics",
+  "exam_track": "Academic",
+  "pool_type": "practice_bank",
+  "difficulty_tier": "hard_band9",
+  "duration_minutes": 60,
+  "task1": {
+    "slug": "t1-p11-geothermal-lithium-brine-extraction",
+    "task_type": "TASK_1",
+    "exam_track": "Academic",
+    "pool_type": "practice_bank",
+    "difficulty_tier": "hard_band9",
+    "category": "Process",
+    "title": "Seven-Stage Closed-Loop Geothermal Brine Ion-Sieve Extraction and Lithium Carbonate Crystallization",
+    "prompt_text": "The process diagram illustrates the seven sequential stages involved in extracting battery-grade lithium carbonate from deep subterranean geothermal brine using selective ion-sieve columns, including a closed-loop thermal and depleted-brine re-injection cycle.\n\nSummarize the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.",
+    "chart_data_json": {
+      "type": "process",
+      "caption": "Closed-Loop Geothermal Brine Direct Lithium Extraction (DLE) & Refining Cycle",
+      "is_cycle": true,
+      "steps": [
+        "1. Deep Geothermal Well Pumping & Heat Recovery: Pressurized lithium-bearing brine is pumped from 2,800 meters underground at 165°C and routed through binary heat exchangers that generate baseload electricity while cooling the fluid to 75°C.",
+        "2. Silica Precipitation & Suspended-Solids Filtration: Cooled brine enters settling clarifiers where colloidal silica, iron, and manganese impurities are flocculated and removed by fine ceramic microfilters to prevent downstream fouling.",
+        "3. Selective Ion-Sieve Adsorption Columns: Pre-treated brine flows through packed titanium-oxide ion-sieve vessels that selectively bind lithium ions while allowing sodium, potassium, and magnesium salts to pass untouched.",
+        "4. Depleted Brine Re-Injection Loop: Lithium-depleted brine leaving the adsorption columns is pressurized and pumped back into peripheral injection wells, replenishing reservoir pressure and sustaining the closed-loop cycle back to Stage 1.",
+        "5. Weak-Acid Desorption & Eluate Concentration: Dilute hydrochloric acid flushes the loaded ion-sieve beds to release captured lithium as a purified lithium chloride eluate, which is then concentrated via nanofiltration and reverse osmosis.",
+        "6. Soda Ash Precipitation & Impurity Polishing: Concentrated eluate reacts with sodium carbonate (soda ash) at 90°C in agitated crystallizers to precipitate crude lithium carbonate while bicarbonation polishers strip residual divalent ions.",
+        "7. Micronizing Drying & Battery-Grade Packaging: Precipitated solids are dewatered in vacuum centrifuges, dried in low-humidity rotary kilns, and jet-milled to 99.6% purity battery-grade lithium carbonate powder for cathode manufacturing."
+      ]
+    },
+    "min_words": 150,
+    "recommended_minutes": 20
+  },
+  "task2": {
+    "slug": "t2-p11-mandatory-battery-mineral-passports",
+    "task_type": "TASK_2",
+    "exam_track": "Academic",
+    "pool_type": "practice_bank",
+    "difficulty_tier": "hard_band9",
+    "category": "Opinion (Agree/Disagree)",
+    "title": "Mandatory Mineral-Origin Passports for Internationally Traded Consumer Batteries",
+    "prompt_text": "Several major trading blocs have proposed requiring a verifiable digital mineral-origin passport for every electric-vehicle and consumer-electronics battery sold internationally, documenting extraction water footprints, labor standards, and refining carbon intensity from mine to assembly line. Critics contend that such compliance regimes penalize small-scale mines in developing nations and raise clean-technology prices during a critical climate transition.\n\nTo what extent do you agree or disagree that mandatory mineral-origin passports should be required for all consumer batteries traded internationally?\n\nWrite at least 250 words.",
+    "chart_data_json": null,
+    "min_words": 250,
+    "recommended_minutes": 40
+  }
+}

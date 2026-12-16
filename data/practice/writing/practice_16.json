@@ -1,0 +1,52 @@
+{
+  "mock_number": 16,
+  "slug": "writing-hard-practice-16",
+  "title": "Hard Practice Writing 16: Desalination Brine Economics & Coastal Salinity",
+  "exam_track": "Academic",
+  "pool_type": "practice_bank",
+  "difficulty_tier": "hard_band9",
+  "duration_minutes": 60,
+  "task1": {
+    "slug": "t1-p16-desalination-brine-economics-table",
+    "task_type": "TASK_1",
+    "exam_track": "Academic",
+    "pool_type": "practice_bank",
+    "difficulty_tier": "hard_band9",
+    "category": "Table",
+    "title": "Energy Intensity, Unit Cost, Brine Salinity, and Recovery Ratio Across Five Desalination Technologies (2025)",
+    "prompt_text": "The table compares five commercial and emerging seawater desalination technologies operating at utility scale in 2025 (assuming a uniform seawater intake salinity of 35.0 g/L) across four operational indicators: total energy intensity, levelized potable water cost, discharged brine salinity, and freshwater recovery ratio.\n\nSummarize the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.",
+    "chart_data_json": {
+      "type": "table",
+      "caption": "Operational Performance and Brine Discharge Profiles of Five Seawater Desalination Technologies (2025)",
+      "columns": [
+        "Desalination Technology",
+        "Energy Intensity (kWh/m³)",
+        "Potable Cost (USD/m³)",
+        "Brine Salinity (g/L)",
+        "Recovery Ratio (%)"
+      ],
+      "rows": [
+        ["Seawater Reverse Osmosis (SWRO)", "3.1", "$0.62", "67.3", "48%"],
+        ["Multi-Stage Flash (MSF)", "14.6", "$1.42", "44.9", "22%"],
+        ["Multi-Effect Distillation (MED)", "10.4", "$1.15", "50.0", "30%"],
+        ["Osmotically Assisted RO (OARO)", "5.8", "$0.94", "125.0", "72%"],
+        ["Solar-Membrane Distillation (SMD)", "7.9", "$1.68", "97.2", "64%"]
+      ]
+    },
+    "min_words": 150,
+    "recommended_minutes": 20
+  },
+  "task2": {
+    "slug": "t2-p16-progressive-tiered-municipal-water-pricing",
+    "task_type": "TASK_2",
+    "exam_track": "Academic",
+    "pool_type": "practice_bank",
+    "difficulty_tier": "hard_band9",
+    "category": "Opinion (Agree/Disagree)",
+    "title": "Steep Progressive Tiered Tariffs vs Flat Universal Municipal Water Pricing",
+    "prompt_text": "Facing severe drought cycles and rising desalination expenses, several municipal water utilities have proposed replacing flat volumetric household rates with steep progressive pricing tiers. Under this model, an essential baseline volume per residence remains heavily subsidized, while discretionary consumption—such as ornamental landscaping and private swimming pools—is billed at exponentially higher rates. Critics argue that steep tiers unfairly penalize large multi-generational households sharing a single meter and render utility revenues too volatile to finance pipe upgrades.\n\nTo what extent do you agree or disagree that municipal water should be priced on steep progressive tiers rather than flat universal household rates?\n\nWrite at least 250 words.",
+    "chart_data_json": null,
+    "min_words": 250,
+    "recommended_minutes": 40
+  }
+}

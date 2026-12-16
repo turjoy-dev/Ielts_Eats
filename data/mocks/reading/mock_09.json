@@ -1,0 +1,646 @@
+{
+  "mock_number": 9,
+  "exam_standard": "2026 CD-IELTS",
+  "pool_type": "full_mock",
+  "difficulty_tier": "standard",
+  "slug": "academic-full-mock-09",
+  "title": "Reading Mock 09 — Roman Aqueduct Engineering, Octopus Camouflage & Moral Licensing",
+  "exam_track": "Academic",
+  "duration_minutes": 60,
+  "passages_json": [
+    {
+      "id": "p1",
+      "title": "Passage 1: Hydraulic Gradients and Lime Mortar in Roman Aqueducts (Q1–13)",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Monumental stone arcades striding across Mediterranean valleys have become the defining visual emblem of Roman civil engineering, yet they represent only a small fraction of the Empire's hydraulic network. Archaeological surveys reveal that more than eighty percent of the eleven major aqueducts supplying imperial Rome ran out of sight inside rock-cut tunnels or buried masonry channels. Subterranean routing was neither accidental nor merely economical: concealing conduits beneath the soil shielded freshwater from summer evaporation, agricultural theft, seismic collapse, and enemy sabotage during sieges. Relying exclusively on natural gravity rather than mechanical pumps, this integrated network delivered hundreds of millions of litres daily to fountains, granaries, and bathhouses. When Emperor Nerva appointed the senator Sextus Julius Frontinus as water commissioner in 97 CE, Frontinus launched a forensic audit exposing widespread illegal tapping by private landowners and compiling an administrative treatise that remains our richest technical witness to Roman water governance."
+        },
+        {
+          "label": "B",
+          "text": "Guiding spring water across dozens of kilometres of undulating countryside demanded surveying precision that still impresses modern hydrologists. Roman military and civil surveyors known as libratores worked primarily with the chorobates—a six-metre timber bench fitted with plumb lines and a shallow water trough that functioned as a giant spirit level—supplemented on steeper slopes by the bronze dioptra. Their objective was to preserve a remarkably gentle, continuous downward gradient. If a channel tilted too sharply, turbulent currents scoured away waterproof linings and battered masonry curves; if it lay too flat, stagnant flow allowed suspended sediment to choke the conduit. Along the fifty-kilometre Nîmes aqueduct, which crosses the Gardon River over the famous Pont du Gard, engineers achieved an average drop of roughly twenty-five centimetres per kilometre, corresponding to a slope shallower than one part in four thousand across limestone hills."
+        },
+        {
+          "label": "C",
+          "text": "When deep gorges made lofty stone bridges structurally impractical, Roman builders did not abandon a route; instead, they turned to pressurized inverted siphons. At the rim of a valley, open-channel water entered a header tank and plunged down the hillside through parallel heavy lead or thick-walled terracotta pipes, crossed the valley floor atop a low masonry support known as a venter bridge, and climbed the opposite ridge to a slightly lower receiving tank by hydrostatic pressure alone. The Gier aqueduct serving Lugdunum, modern Lyon, successfully operated four such siphons across valleys exceeding one hundred metres in depth. Along ordinary gravity sections, engineers also constructed vaulted settling basins called piscinae limariae, where decelerating water dropped heavy grit before entering urban distribution lines, while vertical inspection shafts spaced at regular intervals enabled maintenance crews to climb inside and chisel off crusty calcium carbonate sinter."
+        },
+        {
+          "label": "D",
+          "text": "Equally vital to aqueduct longevity was the chemistry of Roman hydraulic linings and structural concrete. Inside water channels, masons applied layers of opus signinum—a dense mortar combining slaked lime with crushed fired terracotta tiles—whose fine clay particles reacted chemically to form an impermeable pink barrier against leakage. For submerged piers and massive bridge foundations, builders substituted volcanic ash known as pulvis puteolanus, quarried near Pozzuoli along the Bay of Naples, producing a pozzolanic concrete capable of hardening reliably underwater. In 2023, materials scientists examining ancient mortar specimens overturned the long-standing assumption that millimetre-scale white lime fragments inside Roman concrete reflected careless mixing. Chemical spectroscopy showed those fragments originated from hot mixing with reactive quicklime at elevated temperatures; whenever tiny cracks later admitted moisture, dissolved calcium migrated into the fissures and recrystallized as solid calcite, autonomously sealing leaks before erosion could widen them."
+        },
+        {
+          "label": "E",
+          "text": "Upon reaching a city's highest ridge, an aqueduct discharged into a central distribution reservoir termed a castellum divisorium, whose internal architecture embedded civic priorities directly into stone. At Pompeii's surviving circular reservoir, stepped bronze weir plates divided incoming water into three separate outflow conduits positioned at staggered elevations. The lowest channel fed public neighbourhood street fountains, the middle channel supplied municipal bathhouses and theatres, and the highest pipe served fee-paying aristocratic villas—guaranteeing that whenever summer droughts reduced supply, private luxury gardens ran dry long before ordinary citizens lost drinking water. Although urban branches frequently employed soldered lead pipes called fistulae, geochemical analyses of Roman harbour sediments and human bone samples suggest that rapid deposition of hard mineral scale along pipe interiors largely insulated flowing water from catastrophic acute lead poisoning, even though chronic low-level exposure remained measurably above natural pre-industrial baselines."
+        },
+        {
+          "label": "F",
+          "text": "The durability of these hydraulic systems stands in humbling contrast to many twentieth-century concrete infrastructures designed for service lives of only fifty to eighty years. Remarkably, Rome's Aqua Virgo—inaugurated by Marcus Agrippa in 19 BCE and restored during the Renaissance as the Acqua Vergine—still conveys spring water under gravity to feed the Trevi Fountain more than two millennia after its construction. Contemporary civil engineers confronting the enormous carbon footprint of modern Portland cement kilns, which generate roughly eight percent of global carbon dioxide emissions, are actively adapting Roman pozzolanic recipes and hot-mixed self-healing lime formulations. By pairing volcanic or calcined-clay substitutes with lower firing temperatures and extended maintenance intervals, researchers hope ancient aqueduct chemistry can guide the design of resilient coastal seawalls, municipal tunnels, and low-emission water corridors built to endure for centuries rather than decades."
+        }
+      ],
+      "questions": [
+        {
+          "number": 1,
+          "type": "TFNG",
+          "prompt": "Most of the aqueduct mileage supplying ancient Rome was carried high above ground on monumental stone arches.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "FALSE"
+          ],
+          "explanation": "Paragraph A states that over eighty percent of Rome's eleven major aqueducts ran underground inside tunnels or buried channels rather than on stone arcades."
+        },
+        {
+          "number": 2,
+          "type": "TFNG",
+          "prompt": "Excessively steep aqueduct slopes could damage interior waterproof coatings through fast-moving water.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "TRUE"
+          ],
+          "explanation": "Paragraph B notes that if a channel tilted too sharply, turbulent currents scoured away waterproof linings and battered masonry curves."
+        },
+        {
+          "number": 3,
+          "type": "TFNG",
+          "prompt": "Builders of the Gier aqueduct avoided inverted siphons whenever valley depths surpassed fifty metres.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "FALSE"
+          ],
+          "explanation": "Paragraph C explicitly reports that the Gier aqueduct serving Lugdunum operated four inverted siphons across valleys exceeding one hundred metres in depth."
+        },
+        {
+          "number": 4,
+          "type": "TFNG",
+          "prompt": "At Pompeii, wealthy residential estates were the first users to lose piped supply during seasonal water shortages.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "TRUE"
+          ],
+          "explanation": "Paragraph E explains that Pompeii's reservoir placed villa outflow pipes highest so private luxury gardens ran dry during droughts before public baths or street fountains."
+        },
+        {
+          "number": 5,
+          "type": "TFNG",
+          "prompt": "Roman builders were prohibited by imperial law from using lead siphon pipes in provinces outside Italy.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "NOT GIVEN"
+          ],
+          "explanation": "Paragraph C mentions heavy lead and terracotta pipes in inverted siphons and Paragraph E discusses urban lead pipes, while Paragraph A through Paragraph F never mention any imperial ban on provincial lead conduits."
+        },
+        {
+          "number": 6,
+          "type": "FILL_BLANK",
+          "prompt": "Roman water commissioner appointed in 97 CE who audited unauthorized private diversions: Sextus Julius ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "Frontinus"
+          ],
+          "explanation": "Paragraph A identifies Sextus Julius Frontinus as the water commissioner appointed in 97 CE who exposed illegal tapping."
+        },
+        {
+          "number": 7,
+          "type": "FILL_BLANK",
+          "prompt": "Six-metre wooden surveying bench equipped with a water trough and plumb lines: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "chorobates"
+          ],
+          "explanation": "Paragraph B describes the chorobates as a six-metre timber bench fitted with plumb lines and a shallow water trough."
+        },
+        {
+          "number": 8,
+          "type": "FILL_BLANK",
+          "prompt": "Low masonry structure supporting pressurized siphon pipes across a valley bottom: ______ bridge (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "venter"
+          ],
+          "explanation": "Paragraph C explains that siphon pipes crossed the valley floor atop a low masonry support known as a venter bridge."
+        },
+        {
+          "number": 9,
+          "type": "FILL_BLANK",
+          "prompt": "Waterproof pink channel lining blended from slaked lime and crushed fired terracotta: ______ (TWO WORDS ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "opus signinum"
+          ],
+          "explanation": "Paragraph D identifies opus signinum as the dense mortar combining slaked lime with crushed fired terracotta tiles."
+        },
+        {
+          "number": 10,
+          "type": "FILL_BLANK",
+          "prompt": "Mineral that recrystallizes inside damp hairline cracks to self-seal hot-mixed Roman mortar: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "calcite"
+          ],
+          "explanation": "Paragraph D reports that dissolved calcium migrated into cracks and recrystallized as solid calcite to seal leaks autonomously."
+        },
+        {
+          "number": 11,
+          "type": "MCQ",
+          "prompt": "What did the 2023 materials-science study conclude about the tiny white lime fragments found inside Roman concrete?",
+          "options": [
+            "A. They were accidental impurities caused by poorly trained quarry labourers",
+            "B. They resulted from hot mixing with quicklime and enabled cracks to heal upon contact with water",
+            "C. They weakened bridge piers whenever submerged in brackish coastal harbours",
+            "D. They were crushed seashells added exclusively during Renaissance aqueduct repairs"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. They resulted from hot mixing with quicklime and enabled cracks to heal upon contact with water"
+          ],
+          "explanation": "Paragraph D details the 2023 spectroscopy study showing white lime fragments came from hot mixing with quicklime and recrystallized as calcite to seal fissures."
+        },
+        {
+          "number": 12,
+          "type": "MCQ",
+          "prompt": "According to Paragraph E, why did soldered lead distribution pipes fail to cause catastrophic acute poisoning across Roman cities?",
+          "options": [
+            "A. Lead pipes were legally restricted to bathhouse drains rather than drinking lines",
+            "B. Frontinus ordered all urban conduits replaced with bronze before 97 CE",
+            "C. Rapidly boiling spring water stripped metallic ions out inside settling basins",
+            "D. Accumulated mineral deposits coated interior pipe walls and shielded flowing water"
+          ],
+          "accepted_answers": [
+            "D",
+            "D. Accumulated mineral deposits coated interior pipe walls and shielded flowing water"
+          ],
+          "explanation": "Paragraph E explains that rapid deposition of hard mineral scale along pipe interiors largely insulated drinking water from acute lead poisoning."
+        },
+        {
+          "number": 13,
+          "type": "MCQ",
+          "prompt": "Why are modern civil engineers investigating Roman pozzolanic and hot-mixed mortar formulations?",
+          "options": [
+            "A. To lower cement-manufacturing emissions and lengthen the durability of coastal and water structures",
+            "B. To eliminate gravity-fed reservoirs in favour of high-pressure electric pumping stations",
+            "C. To replace reinforced steel suspension cables on long-span highway bridges",
+            "D. To standardize fifty-year demolition cycles across urban municipal utilities"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. To lower cement-manufacturing emissions and lengthen the durability of coastal and water structures"
+          ],
+          "explanation": "Paragraph F states modern engineers study Roman recipes to cut Portland cement kiln emissions and extend the service life of coastal seawalls and municipal tunnels."
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "title": "Passage 2: Cephalopod Chromatophores and Neural Camouflage Control (Q14–26)",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Few evolutionary innovations rival the split-second visual transformations achieved by coleoid cephalopods—octopuses, cuttlefish, and squids. Whereas terrestrial colour-changers such as chameleons rely primarily on hormonal signals that take several seconds or even minutes to shift hue, a reef octopus gliding from sunlit sand onto a sponge-encrusted outcrop can rewrite its coloration, brightness contrast, and three-dimensional skin texture in fewer than two hundred milliseconds. Having discarded the heavy protective shells borne by their ancient nautiloid ancestors, modern soft-bodied cephalopods inhabit oceans teeming with sharp-eyed sharks, moray eels, and toothed whales. Instantaneous crypsis is therefore not a decorative curiosity but a primary survival imperative, allowing vulnerable boneless hunters to vanish mid-stride across habitats whose lighting fluctuates constantly beneath surface waves and shifting tidal currents."
+        },
+        {
+          "label": "B",
+          "text": "This optical agility emerges from a precision-engineered, three-tier dermal stack operating like a biological display screen. Directly beneath the transparent outer epidermis lie millions of microscopic elastic pigment sacs termed chromatophores, containing yellow, orange-red, or dark brown granules. Unlike vertebrate pigment cells, each chromatophore is ringed by radially arranged muscle fibres wired directly to motor neurons in the brain; when those muscles contract, a tiny pinpoint sac stretches within milliseconds into a broad, vivid disc. Beneath this pigmented array sit iridophores—layered stacks of reflective proteins called reflectins that generate shimmering blues and greens through thin-film optical interference—resting above a basal layer of leucophores. By scattering incoming ambient wavelengths equally in all directions, leucophores act as passive white mirrors that ensure the animal's skin automatically harmonizes with the local underwater colour cast."
+        },
+        {
+          "label": "C",
+          "text": "For decades, this dazzling performance presented sensory biologists with a stubborn paradox: anatomical surveys and behavioural discrimination trials indicate that nearly all octopuses and cuttlefish possess only a single visual opsin pigment in their retinas. Under classical optics, a single photoreceptor class should render an animal functionally colour-blind, capable of registering luminance contrasts but incapable of distinguishing hues. Yet wild cuttlefish routinely match green seagrass and golden algae with eerie accuracy. In 2016, biophysicists Christopher Stubbs and Alexander Stubbs proposed an ingenious optical workaround centred on cephalopods' bizarre U-shaped and W-shaped off-axis pupils. Rather than minimizing chromatic aberration—the physical tendency of blue, green, and red wavelengths to focus at slightly different planes behind a lens—those wide, asymmetrical apertures deliberately amplify it, allowing a cephalopod to infer an object's spectral colour simply by shifting its lens focus and gauging which distance yields the sharpest image."
+        },
+        {
+          "label": "D",
+          "text": "Complementing central visual processing is a remarkably decentralized nervous architecture that delegates substantial autonomy to the body periphery. Molecular studies have detected light-sensitive opsin proteins embedded directly within the skin of both octopuses and cuttlefish, enabling isolated strips of dermal tissue to expand chromatophores modestly under blue illumination—a phenomenon termed distributed dermal photoreception. Equally consequential is neural geography: approximately two-thirds of an octopus's five hundred million neurons reside outside its central brain inside the eight arms and peripheral nerve rings. This distributed hierarchy relieves the central optic lobes from micromanaging millions of individual muscle fibres, allowing localized neural circuits to synchronize fine colour mottling alongside muscular skin projections called papillae, which inflate rapidly into branching spikes or rounded pebbles to match rough kelp and coral rubble."
+        },
+        {
+          "label": "E",
+          "text": "Controlled laboratory trials spearheaded by marine biologist Roger Hanlon revealed that cephalopods also overcome computational bottlenecks through perceptual categorization rather than literal pixel-by-pixel copying. When cuttlefish are placed atop artificial black-and-white checkerboards or gravel substrates, their visual system extracts a handful of diagnostic statistical cues—principally edge contrast, background brightness, and the size of prominent light patches relative to the animal's own body—and selects among three broad camouflage templates: uniform, mottled, or disruptive. Disruptive patterns deploy bold, high-contrast white bars and dark bands crossing the animal's flanks to fracture its recognizable body contour, defeating predatory fish whose brains scan reefs for continuous oval silhouettes. By compressing infinitely varied underwater scenes into three flexible rulesets, cephalopods achieve near-instantaneous concealment with modest neural overhead."
+        },
+        {
+          "label": "F",
+          "text": "Deciphering cephalopod skin control is now reshaping both materials engineering and comparative neuroscience. Bio-inspired engineers are assembling synthetic reflectin films and voltage-driven elastomeric sacs to fabricate adaptive thermal blankets, soft robotic sleeves, and glare-free reflective electronic displays that maintain static patterns while drawing virtually no standby electrical power. Unlike conventional backlit screens that drain batteries continuously, such biomimetic surfaces modulate ambient sunlight directly through nanoscale structural rearrangement. Simultaneously, high-resolution automated tracking of tens of thousands of individual chromatophores on sleeping octopuses has uncovered recurring brief episodes—lasting roughly one minute—during which pale, quiescent skin erupts into rapid, pulsing waves of vibrant reef-matching patterns. Several neuroscientists hypothesize that these active-sleep chromatic displays resemble mammalian REM sleep and may reflect neural memory consolidation, though determining whether an octopus genuinely dreams remains an open experimental frontier."
+        }
+      ],
+      "questions": [
+        {
+          "number": 14,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the best heading for Paragraph B (Cephalopod Camouflage):",
+          "options": [
+            "i. How artificial intelligence mimics squid ink dispersal in deep trenches",
+            "ii. A multi-layered skin architecture combining muscular pigments and structural reflectors",
+            "iii. Perceptual shortcuts that classify complex reefs into three adaptive pattern templates",
+            "iv. Solving a colour-vision puzzle through deliberate lens focusing effects",
+            "v. Decentralized nerve networks and skin-level light sensing supporting rapid texture shifts",
+            "vi. Why ancient shelled nautiloids outcompeted reef sharks during the Jurassic"
+          ],
+          "accepted_answers": [
+            "ii",
+            "ii. A multi-layered skin architecture combining muscular pigments and structural reflectors"
+          ],
+          "explanation": "Paragraph B explains the three-tier dermal stack of muscular chromatophores, reflectin-based iridophores, and light-scattering leucophores."
+        },
+        {
+          "number": 15,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the best heading for Paragraph C (Cephalopod Camouflage):",
+          "options": [
+            "i. How artificial intelligence mimics squid ink dispersal in deep trenches",
+            "ii. A multi-layered skin architecture combining muscular pigments and structural reflectors",
+            "iii. Perceptual shortcuts that classify complex reefs into three adaptive pattern templates",
+            "iv. Solving a colour-vision puzzle through deliberate lens focusing effects",
+            "v. Decentralized nerve networks and skin-level light sensing supporting rapid texture shifts",
+            "vi. Why ancient shelled nautiloids outcompeted reef sharks during the Jurassic"
+          ],
+          "accepted_answers": [
+            "iv",
+            "iv. Solving a colour-vision puzzle through deliberate lens focusing effects"
+          ],
+          "explanation": "Paragraph C presents the paradox of single-opsin monochromatic retinas and the 2016 chromatic-aberration focusing hypothesis."
+        },
+        {
+          "number": 16,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the best heading for Paragraph D (Cephalopod Camouflage):",
+          "options": [
+            "i. How artificial intelligence mimics squid ink dispersal in deep trenches",
+            "ii. A multi-layered skin architecture combining muscular pigments and structural reflectors",
+            "iii. Perceptual shortcuts that classify complex reefs into three adaptive pattern templates",
+            "iv. Solving a colour-vision puzzle through deliberate lens focusing effects",
+            "v. Decentralized nerve networks and skin-level light sensing supporting rapid texture shifts",
+            "vi. Why ancient shelled nautiloids outcompeted reef sharks during the Jurassic"
+          ],
+          "accepted_answers": [
+            "v",
+            "v. Decentralized nerve networks and skin-level light sensing supporting rapid texture shifts"
+          ],
+          "explanation": "Paragraph D details skin-embedded opsins (distributed dermal photoreception), arm-localized neurons, and papillae texture control."
+        },
+        {
+          "number": 17,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the best heading for Paragraph E (Cephalopod Camouflage):",
+          "options": [
+            "i. How artificial intelligence mimics squid ink dispersal in deep trenches",
+            "ii. A multi-layered skin architecture combining muscular pigments and structural reflectors",
+            "iii. Perceptual shortcuts that classify complex reefs into three adaptive pattern templates",
+            "iv. Solving a colour-vision puzzle through deliberate lens focusing effects",
+            "v. Decentralized nerve networks and skin-level light sensing supporting rapid texture shifts",
+            "vi. Why ancient shelled nautiloids outcompeted reef sharks during the Jurassic"
+          ],
+          "accepted_answers": [
+            "iii",
+            "iii. Perceptual shortcuts that classify complex reefs into three adaptive pattern templates"
+          ],
+          "explanation": "Paragraph E summarizes Roger Hanlon's trials showing cuttlefish classify visual statistics into uniform, mottled, and disruptive templates."
+        },
+        {
+          "number": 18,
+          "type": "TFNG",
+          "prompt": "Chameleons adjust their skin colour more rapidly than reef octopuses because hormonal pathways bypass muscular lag.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "FALSE"
+          ],
+          "explanation": "Paragraph A states the opposite: chameleons take seconds or minutes via hormones, whereas reef octopuses shift colour and texture in under two hundred milliseconds."
+        },
+        {
+          "number": 19,
+          "type": "TFNG",
+          "prompt": "The majority of an octopus's nerve cells are distributed outside its central brain.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "TRUE"
+          ],
+          "explanation": "Paragraph D reports that roughly two-thirds of an octopus's five hundred million neurons reside outside its central brain in its arms and peripheral nerve rings."
+        },
+        {
+          "number": 20,
+          "type": "TFNG",
+          "prompt": "Deep-sea giant squids display pulsing colour waves during active sleep for longer durations than shallow-water reef octopuses.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "NOT GIVEN"
+          ],
+          "explanation": "Paragraph F discusses active-sleep pulsing colour episodes in sleeping octopuses, and Paragraph A through Paragraph F never compare sleep durations with deep-sea giant squids."
+        },
+        {
+          "number": 21,
+          "type": "FILL_BLANK",
+          "prompt": "Reflective proteins inside iridophores that generate shimmering blues and greens via thin-film interference: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "reflectins"
+          ],
+          "explanation": "Paragraph B names the layered stacks of reflective proteins inside iridophores as reflectins."
+        },
+        {
+          "number": 22,
+          "type": "FILL_BLANK",
+          "prompt": "Basal skin cells acting as passive white mirrors by scattering ambient underwater light equally: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "leucophores"
+          ],
+          "explanation": "Paragraph B explains that basal leucophores scatter incoming ambient wavelengths equally in all directions as passive white mirrors."
+        },
+        {
+          "number": 23,
+          "type": "FILL_BLANK",
+          "prompt": "Retractable muscular projections on cephalopod skin that mimic jagged kelp or pebbles: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "papillae"
+          ],
+          "explanation": "Paragraph D identifies muscular skin projections called papillae that inflate into spikes or rounded pebbles."
+        },
+        {
+          "number": 24,
+          "type": "FILL_BLANK",
+          "prompt": "Approximate duration of active-sleep pulsing colour episodes observed in quiescent octopuses: ______ minute (ONE WORD OR A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "one",
+            "1"
+          ],
+          "explanation": "Paragraph F states these recurring brief episodes in sleeping octopuses last roughly one minute."
+        },
+        {
+          "number": 25,
+          "type": "MCQ",
+          "prompt": "How do disruptive camouflage patterns protect cuttlefish from visual fish predators?",
+          "options": [
+            "A. By emitting ultrasonic clicks that confuse predatory lateral-line organs",
+            "B. By replicating every individual grain of surrounding sand at microscopic resolution",
+            "C. By using bold contrasting bars and bands to break up the animal's recognizable body outline",
+            "D. By darkening the entire epidermis uniformly so the cuttlefish resembles an underwater shadow"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. By using bold contrasting bars and bands to break up the animal's recognizable body outline"
+          ],
+          "explanation": "Paragraph E explains that disruptive patterns deploy high-contrast white bars and dark bands to fracture the animal's recognizable silhouette."
+        },
+        {
+          "number": 26,
+          "type": "MCQ",
+          "prompt": "What key advantage do engineers aim to achieve by copying cephalopod reflectin films and elastomeric sacs for electronic displays?",
+          "options": [
+            "A. Emitting bright neon fluorescence visible across murky deep-ocean trenches",
+            "B. Holding static visual patterns cleanly while consuming almost zero standby electricity",
+            "C. Eliminating all rigid glass lenses inside submarine periscopes",
+            "D. Replacing lithium batteries with biologically harvested marine enzymes"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Holding static visual patterns cleanly while consuming almost zero standby electricity"
+          ],
+          "explanation": "Paragraph F notes bio-inspired reflective displays aim to maintain static patterns while drawing virtually no standby electrical power."
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "title": "Passage 3: Moral Licensing and Behavioral Rebound in Green Consumption (Q27–40)",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "For more than two decades, mainstream sustainability campaigns have rested on a reassuring additive premise: encourage citizens to buy energy-efficient appliances, select organic groceries, and tick carbon-offset boxes, and individual eco-friendly habits will steadily sum into meaningful ecological relief. Governments and multinational retailers alike have invested billions in green labelling schemes predicated on this straightforward behavioural logic. Yet behavioural economists and social psychologists increasingly warn of a subtle psychological counter-current termed moral licensing. This phenomenon occurs when performing an initial virtuous act generates an unconscious sense of ethical credit, emboldening the same person to relax self-restraint in a subsequent decision. Far from reliably catalysing deeper environmental commitment, a conspicuous green gesture—such as purchasing a hybrid car or carrying a reusable tote—can inadvertently serve as an internal permission slip for higher energy consumption, wasteful indulgence, or reduced charitable generosity later the same week."
+        },
+        {
+          "label": "B",
+          "text": "Controlled laboratory evidence first sharpened attention to this paradox in a widely cited 2010 study by Nina Mazar and Chen-Bo Zhong at the University of Toronto. Participants randomly assigned to browse an online eco-friendly retail catalogue subsequently shared less cash with anonymous partners—and even cheated and stole more money during a follow-up math exercise—than peers who had browsed an otherwise identical conventional store. Remarkably, merely exposing shoppers to green products without requiring an actual purchase proved sufficient to nudge ethical restraint downward. Psychologists interpret this pattern through a self-concept balancing model: most people aim to sustain a comfortable baseline identity as reasonably conscientious citizens rather than pursuing exhausting moral perfection. Once an eco-purchase elevates an individual's perceived ethical standing above that comfort threshold, surplus psychological credit blunts the guilt normally triggered by an attractive convenience, whether turning up a winter thermostat or booking an impulsive weekend flight."
+        },
+        {
+          "label": "C",
+          "text": "Psychological licensing rarely operates in isolation; in real-world household budgets, it frequently collides with material rebound effects first theorized by the nineteenth-century British economist William Stanley Jevons. Studying industrial steam engines, Jevons observed that engineering improvements lowering the effective unit cost of coal power actually expanded aggregate coal demand by making fuel cheaper to burn across new uses. Modern utility-metering studies document an analogous direct rebound of ten to thirty percent when families heat newly insulated homes to noticeably warmer indoor temperatures. Compounding this is indirect rebound: money spared on lower electric-vehicle charging bills or LED lighting frequently migrates toward carbon-intensive discretionary purchases such as long-haul holidays or imported consumer electronics. Where financial windfalls and moral self-congratulation reinforce one another, combined behavioural leakage can erase upwards of forty percent of projected engineering emission cuts."
+        },
+        {
+          "label": "D",
+          "text": "Nevertheless, responsible scholarship cautions against treating moral licensing as an iron law of human selfishness. Over the past decade, several large pre-registered replication trials have reported noticeably weaker or more context-sensitive licensing effects than early laboratory papers implied, prompting researchers to ask why green actions sometimes produce the opposite outcome—positive spillover, also known as moral consistency. Field interventions reveal that framing plays a decisive role. When a household's initial conservation act is interpreted as evidence of an enduring personal identity—such as viewing oneself as a committed urban cyclist rather than merely completing a one-off eco-branded purchase—the desire to avoid cognitive dissonance encourages consistent follow-through across unrelated domains. Similarly, public pledges witnessed by neighbours tend to anchor pro-environmental habits more durably than private, transactional gestures."
+        },
+        {
+          "label": "E",
+          "text": "Where licensing poses its sharpest systemic threat, policy analysts contend, is inside consumer markets saturated with effortless symbolic virtues. Consider optional airline carbon-offset checkboxes priced at a few euros alongside high-emission flights, or prominently stamped recycling badges adorning short-lived fast-fashion garments. Critics argue that marketing sustainability as a menu of inexpensive retail indulgences shifts public scrutiny away from heavy industrial decarbonization while supplying cheap psychological absolution that normalizes overconsumption. Historical analogies to medieval indulgences are frequently invoked by sociologists studying affluent green consumers who purchase peace of mind without curbing material throughput. Worse still, independent audits of voluntary forestry offset registries have repeatedly revealed inflated baseline calculations and impermanent tree survival, meaning that a traveller's licensed splurge releases guaranteed immediate greenhouse gases in exchange for speculative, unverified atmospheric compensation."
+        },
+        {
+          "label": "F",
+          "text": "Recognizing these behavioural vulnerabilities does not mean dismissing citizen engagement or abandoning conservation campaigns altogether; rather, it argues for redesigning policy architectures so climate progress relies far less on fragile mental tallies of virtue. Economy-wide carbon pricing, strict vehicle-efficiency mandates, updated building codes, and reliable electrified public transit quietly lower baseline emissions across entire populations without inviting individuals to trade ethical credits against indulgent exceptions. Crucially, automated smart-grid tariffs and default renewable electricity contracts remove the daily friction of moral accounting altogether. When communication campaigns do engage households directly, researchers advise anchoring energy conservation in collective civic norms, practical cost resilience, and durable environmental identity instead of isolated retail good deeds. Only by pairing structural guardrails with psychologically literate framing can societies convert green intentions into lasting planetary reductions."
+        }
+      ],
+      "questions": [
+        {
+          "number": 27,
+          "type": "YNNG",
+          "prompt": "Performing a visible eco-friendly action reliably guarantees that a consumer will make greener choices afterwards.",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "NO"
+          ],
+          "explanation": "Paragraph A states that far from reliably catalysing deeper commitment, a conspicuous green gesture can act as an internal permission slip for wasteful indulgence or higher consumption."
+        },
+        {
+          "number": 28,
+          "type": "YNNG",
+          "prompt": "Most individuals strive to preserve an adequate sense of personal decency rather than chasing flawless ethical behaviour.",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "YES"
+          ],
+          "explanation": "Paragraph B explains via the self-concept balancing model that most people aim to maintain a comfortable baseline identity as reasonably conscientious rather than pursuing exhausting moral perfection."
+        },
+        {
+          "number": 29,
+          "type": "YNNG",
+          "prompt": "Recent large-scale replication trials have universally confirmed that moral licensing effects are even larger than the 2010 Toronto study reported.",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "NO"
+          ],
+          "explanation": "Paragraph D reports that several large pre-registered replication trials found noticeably weaker or more context-sensitive licensing effects than early laboratory studies implied."
+        },
+        {
+          "number": 30,
+          "type": "YNNG",
+          "prompt": "Linking an initial green habit to a person's core self-identity makes consistent pro-environmental conduct more likely later on.",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "YES"
+          ],
+          "explanation": "Paragraph D states that when a conservation act is interpreted as reflecting an enduring personal identity, avoiding cognitive dissonance encourages consistent follow-through."
+        },
+        {
+          "number": 31,
+          "type": "YNNG",
+          "prompt": "European aviation regulators plan to outlaw optional carbon-offset checkboxes on commercial booking websites by 2030.",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "NOT GIVEN"
+          ],
+          "explanation": "Paragraph E critiques optional airline carbon-offset checkboxes, and Paragraph A through Paragraph F never mention a 2030 European regulatory ban."
+        },
+        {
+          "number": 32,
+          "type": "YNNG",
+          "prompt": "Older homeowners exhibit significantly weaker indirect rebound effects than young urban renters after installing LED bulbs.",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "NOT GIVEN"
+          ],
+          "explanation": "Paragraph C discusses indirect rebound from LED savings, but Paragraph A through Paragraph F never compare rebound magnitudes across age groups or housing tenure."
+        },
+        {
+          "number": 33,
+          "type": "FILL_BLANK",
+          "prompt": "Nineteenth-century British economist who first noted that coal efficiency gains could raise overall coal consumption: William Stanley ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "Jevons"
+          ],
+          "explanation": "Paragraph C credits nineteenth-century British economist William Stanley Jevons with observing this rebound dynamic in industrial steam engines."
+        },
+        {
+          "number": 34,
+          "type": "FILL_BLANK",
+          "prompt": "Minimum share of projected engineering emission cuts that combined behavioural leakage can erase: ______ percent (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "40",
+            "forty"
+          ],
+          "explanation": "Paragraph C notes combined behavioural leakage can erase upwards of forty percent of projected engineering emission cuts."
+        },
+        {
+          "number": 35,
+          "type": "FILL_BLANK",
+          "prompt": "Term for the mirror-image phenomenon where an initial green action promotes further eco-friendly habits: positive ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "spillover"
+          ],
+          "explanation": "Paragraph D identifies the opposite outcome to moral licensing as positive spillover (also known as moral consistency)."
+        },
+        {
+          "number": 36,
+          "type": "FILL_BLANK",
+          "prompt": "Psychological discomfort that motivates people with a strong green identity to maintain consistent future behaviour: cognitive ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "dissonance"
+          ],
+          "explanation": "Paragraph D explains that the desire to avoid cognitive dissonance encourages consistent follow-through across unrelated domains."
+        },
+        {
+          "number": 37,
+          "type": "FILL_BLANK",
+          "prompt": "Type of voluntary offset registries found by independent audits to suffer from inflated baselines and impermanent tree survival: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "forestry"
+          ],
+          "explanation": "Paragraph E cites independent audits of voluntary forestry offset registries revealing inflated baselines and impermanent tree survival."
+        },
+        {
+          "number": 38,
+          "type": "MCQ",
+          "prompt": "What happened in the 2010 University of Toronto experiment after participants browsed an online eco-friendly catalogue?",
+          "options": [
+            "A. They donated substantially larger sums to anonymous strangers in a follow-up game",
+            "B. They abandoned online shopping entirely in favour of local neighbourhood cooperatives",
+            "C. They reported heightened anxiety about rising household electricity tariffs",
+            "D. They behaved less generously and cheated more often than peers shown a conventional store"
+          ],
+          "accepted_answers": [
+            "D",
+            "D. They behaved less generously and cheated more often than peers shown a conventional store"
+          ],
+          "explanation": "Paragraph B reports that participants browsing the eco-friendly store shared less cash and cheated and stole more during a follow-up math exercise than conventional-store peers."
+        },
+        {
+          "number": 39,
+          "type": "MCQ",
+          "prompt": "According to Paragraph E, why do critics view inexpensive voluntary retail offsets as doubly problematic?",
+          "options": [
+            "A. They ease consumer guilt for high-emission choices while relying on questionable compensation claims",
+            "B. They divert municipal tax revenue away from electrified urban bus corridors",
+            "C. They require shoppers to submit intrusive annual audits of household heating bills",
+            "D. They raise airline ticket prices steeply enough to halt international business travel"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. They ease consumer guilt for high-emission choices while relying on questionable compensation claims"
+          ],
+          "explanation": "Paragraph E argues symbolic retail offsets supply cheap psychological absolution while voluntary forestry registries often fail to deliver verified sequestration."
+        },
+        {
+          "number": 40,
+          "type": "MCQ",
+          "prompt": "Which policy strategy does the writer recommend in Paragraph F to minimize psychological leakage?",
+          "options": [
+            "A. Replacing all environmental regulations with voluntary eco-badges on luxury retail packaging",
+            "B. Eliminating public communication campaigns so citizens ignore household energy usage",
+            "C. Combining systemic defaults such as carbon pricing and building codes with identity-based framing",
+            "D. Offering cash rebates specifically tied to short-haul weekend flights on hybrid aircraft"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Combining systemic defaults such as carbon pricing and building codes with identity-based framing"
+          ],
+          "explanation": "Paragraph F advocates pairing structural guardrails like carbon pricing and building codes with communication anchored in civic norms and durable environmental identity."
+        }
+      ]
+    }
+  ]
+}

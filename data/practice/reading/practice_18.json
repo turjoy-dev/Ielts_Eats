@@ -1,0 +1,501 @@
+{
+  "mock_number": 18,
+  "exam_standard": "2026 CD-IELTS",
+  "pool_type": "practice_bank",
+  "difficulty_tier": "hard_band9",
+  "slug": "academic-hard-practice-18",
+  "title": "Hard Practice 18 — Florentine Wool Guilds, Martian Dust Devils & False Consensus Effects",
+  "exam_track": "Academic",
+  "duration_minutes": 60,
+  "passages_json": [
+    {
+      "id": "p1",
+      "title": "Passage 1: Vertical Subcontracting and Quality Seals in Renaissance Arte della Lana (Q1–13)",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "During the fourteenth and early fifteenth centuries, no civic institution shaped the economic pulse of Renaissance Florence more profoundly than the Arte della Lana, the great guild governing woollen cloth manufacture. At its zenith prior to the Black Death, the guild's network of workshops and rural outworkers supported roughly one-third of the city's urban population, generating export revenues that financed banking dynasties and monumental cathedral construction alike. Whereas Florentine merchants had initially prospered through the rival Arte di Calimala by importing half-finished northern European fabrics for dyeing and shearing, the Arte della Lana mastered end-to-end production of heavy luxury broadcloths—known as panni di San Martino and panni di garbo—crafted from prized English Cotswold and Spanish Merino fleeces. Capturing the pinnacle of Mediterranean and Levantine luxury demand required not merely superior wool, however, but an intricate organisational architecture capable of coordinating thousands of semi-independent hands."
+        },
+        {
+          "label": "B",
+          "text": "Rather than housing workers beneath a single factory roof, Florentine woollen production operated through a vertically disaggregated putting-out system orchestrated by merchant-entrepreneurs called lanaioli. A single consignment of raw fleece traversed approximately 26 distinct processing stages before emerging as finished broadcloth. Initial sorting, washing, and beating occurred inside the merchant's central warehouse, or bottega, under salaried overseers. From there, lanaioli dispatched weighed bundles of combed wool into the surrounding rural contado, where peasant women spun yarn on drop spindles between agricultural chores. Spun warp and weft then returned to urban master weavers working on looms frequently mortgaged to the merchant, before circulating out again to independent fulling mills along the Arno river, specialist dyers known as tintori, and skilled cloth shearers. Crucially, the lanaiolo retained continuous legal title to the raw material across every handoff, transforming nominally autonomous artisans into tightly coordinated subcontractors."
+        },
+        {
+          "label": "C",
+          "text": "Maintaining uniform luxury standards across dozens of scattered workshops posed acute monitoring dilemmas. Subtle shortcuts during early stages—such as uneven carding, weak spinning twist, or adulterated woad and kermes dye baths—often remained invisible until finished bolts were stretched on wooden tenter frames or worn in distant markets from Bruges to Constantinople. To prevent individual fraud from tarnishing Florence's collective commercial brand, the Arte della Lana erected an elaborate regime of statutory quality certification. Roving guild inspectors, or ufficiali, audited workshop scales, enforced strict bans against blending coarse domestic wool into premium English clips, and inspected registered dye-house vats without warning. Verified bolts received stamped lead seals called bolli alongside distinctive colour-coded woven selvedge stripes—known as vivagni—whose thread patterns signalled exact fibre provenance and weight class to foreign buyers before a single yard was unrolled."
+        },
+        {
+          "label": "D",
+          "text": "This celebrated quality apparatus rested upon an unapologetically asymmetric legal hierarchy that concentrated judicial authority in the hands of wealthy merchant clothiers. Unlike modern commercial contracting between equal corporate parties, Florentine wool artisans operated under an internal guild tribunal where senior lanaioli presided as magistrates over labour infractions, yarn shortages, and wage disputes. Lower-tier wage workers—especially wool carders and combers collectively labelled the ciompi—were statutorily barred from forming independent guilds or bargaining fraternities, remunerated in chronically debased silver piccioli rather than stable gold florins, and frequently tethered to specific merchants through debt advances on raw wool and loom leases. When prolonged trade contractions and civic taxation pushed subsistence margins to breaking point, this structural subordination ignited the violent Ciompi Revolt of 1378, during which disenfranchised wool workers briefly seized municipal governance before oligarchic guilds reasserted merchant supremacy."
+        },
+        {
+          "label": "E",
+          "text": "Economic historians have long debated why Renaissance clothiers clung to dispersed subcontracting despite obvious logistical friction, transport delays, and chronic pilfering of raw wool—an illicit practice termed taccolino that spawned endless guild court prosecutions. Revisionist scholarship by Richard Goldthwaite and Franco Franceschi demonstrates that vertical fragmentation was not a pre-modern failure to invent the centralised mill, but a calculated liquidity hedge in an era of volatile maritime commerce. Because long-distance woollen exports swung wildly during papal interdicts, Alpine road closures, and Mediterranean galley wars, avoiding heavy fixed investments in factory buildings and permanent salaried payrolls allowed lanaioli to contract output overnight whenever orders stalled. Merchants rationally internalised only the highest-theft, highest-precision bottlenecks—sorting, quality inspection, and final mending inside the locked bottega—while externalising capital depreciation and seasonal underemployment onto rural spinners and indebted urban weavers."
+        },
+        {
+          "label": "F",
+          "text": "By the sixteenth century, however, the very statutory machinery that had secured Florence's medieval dominance began constraining its commercial agility. Across northwestern Europe, English kersey producers and Dutch manufacturers in Leiden captured rapidly expanding middle-tier markets with lighter, more affordable fabrics known as the 'new draperies', woven from long-staple combed worsteds rather than heavily fulled carded broadcloths. Confronted with shifting consumer tastes, the Arte della Lana's meticulous ordinances—dictating rigid minimum warp densities, banned dye shortcuts, and traditional loom dimensions—functioned less as a market moat than as an institutional straitjacket. Because relaxing official seal requirements risked undermining the prestige premiums of surviving luxury lines, guild magistrates resisted structural deregulation until market share had irreversibly migrated northward. Florence's wool guild thus endures in economic history as a cautionary illustration of how rigorous quality-certification regimes can simultaneously build global reputational capital and entrench fatal strategic inertia."
+        }
+      ],
+      "questions": [
+        {
+          "number": 1,
+          "type": "TFNG",
+          "prompt": "Florentine clothiers moved beyond finishing imported foreign fabrics to manufacturing luxury heavy woollens using premium English and Spanish fleeces.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["TRUE"],
+          "explanation": "Paragraph A contrasts the earlier Arte di Calimala finishing of northern fabrics with the Arte della Lana's end-to-end production of heavy luxury broadcloths from English Cotswold and Spanish Merino fleeces."
+        },
+        {
+          "number": 2,
+          "type": "TFNG",
+          "prompt": "To streamline logistics, Renaissance lanaioli consolidated every wool-processing task inside large single-site urban factories.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["FALSE"],
+          "explanation": "Paragraph B explicitly states that rather than housing workers under one factory roof, lanaioli ran a vertically disaggregated putting-out system spanning rural spinners, urban weavers, fulling mills, and dyers."
+        },
+        {
+          "number": 3,
+          "type": "TFNG",
+          "prompt": "Because early production flaws could go undetected until final finishing or overseas sale, the guild used surprise checks and woven border markers to guarantee provenance.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["TRUE"],
+          "explanation": "Paragraph C notes subtle upstream shortcuts stayed invisible until tenter stretching or distant sale, prompting surprise inspector audits, lead seals, and woven selvedge stripes certifying exact fibre provenance."
+        },
+        {
+          "number": 4,
+          "type": "TFNG",
+          "prompt": "News of the 1378 Ciompi uprising immediately prompted Venetian silk weavers to mount a coordinated wage strike later that same year.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["NOT GIVEN"],
+          "explanation": "Paragraph D describes the 1378 Ciompi Revolt in Florence and its subsequent suppression, without mentioning any reaction or strike by Venetian silk weavers."
+        },
+        {
+          "number": 5,
+          "type": "TFNG",
+          "prompt": "Modern economic historians agree that rampant fleece theft forced Florentine merchants to abandon rural subcontracting altogether.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["FALSE"],
+          "explanation": "Paragraph E explains that despite chronic pilfering (taccolino), merchants clung to dispersed subcontracting as a rational liquidity hedge, internalising only sorting, inspection, and final mending."
+        },
+        {
+          "number": 6,
+          "type": "FILL_BLANK",
+          "prompt": "Central merchant facility where salaried supervisors oversaw initial wool sorting, washing, and beating: the ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["bottega"],
+          "explanation": "Paragraph B states that initial sorting, washing, and beating occurred inside the merchant's central warehouse, or bottega."
+        },
+        {
+          "number": 7,
+          "type": "FILL_BLANK",
+          "prompt": "Approximate count of separate operational stages through which raw fleece travelled along the Florentine cloth chain: ______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": ["26"],
+          "explanation": "Paragraph B notes that a single consignment of raw fleece traversed approximately 26 distinct processing stages before becoming finished broadcloth."
+        },
+        {
+          "number": 8,
+          "type": "FILL_BLANK",
+          "prompt": "Woven colour-coded border patterns indicating exact fibre origin and weight class alongside stamped lead seals: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["vivagni"],
+          "explanation": "Paragraph C identifies distinctive colour-coded woven selvedge stripes signalling fibre provenance and weight class as vivagni."
+        },
+        {
+          "number": 9,
+          "type": "FILL_BLANK",
+          "prompt": "Depreciated silver currency paid to lower-tier Florentine wool workers in place of stable gold florins: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["piccioli"],
+          "explanation": "Paragraph D states lower-tier wage workers were remunerated in chronically debased silver piccioli rather than stable gold florins."
+        },
+        {
+          "number": 10,
+          "type": "FILL_BLANK",
+          "prompt": "Historical term for the recurring embezzlement of raw wool along dispersed subcontracting networks: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["taccolino"],
+          "explanation": "Paragraph E notes that chronic pilfering of raw wool was an illicit practice termed taccolino."
+        },
+        {
+          "number": 11,
+          "type": "MCQ",
+          "prompt": "According to Paragraph E, what primary economic advantage did dispersed subcontracting offer Florentine wool merchants?",
+          "options": [
+            "A. It completely prevented rural workers from pilfering high-grade English wool",
+            "B. It eliminated transport delays between Arno fulling mills and central urban warehouses",
+            "C. It minimised fixed capital commitments so output could be scaled down rapidly during trade slumps",
+            "D. It qualified merchant warehouses for tax exemptions during papal interdicts"
+          ],
+          "accepted_answers": ["C", "C. It minimised fixed capital commitments so output could be scaled down rapidly during trade slumps"],
+          "explanation": "Paragraph E explains that avoiding heavy fixed investments in factory buildings and permanent payrolls acted as a liquidity hedge, letting lanaioli contract output overnight during trade disruptions."
+        },
+        {
+          "number": 12,
+          "type": "MCQ",
+          "prompt": "Which institutional feature in Paragraph D most directly strengthened merchant authority over wool artisans?",
+          "options": [
+            "A. Senior merchant clothiers themselves served as judges in the guild court handling labour disputes",
+            "B. Foreign buyers in Bruges set maximum daily wage ceilings for Florentine combers",
+            "C. Rural spinners were legally required to purchase their own fulling mills along the Arno",
+            "D. Civic tax collectors paid wool workers exclusively in gold florins during downturns"
+          ],
+          "accepted_answers": ["A", "A. Senior merchant clothiers themselves served as judges in the guild court handling labour disputes"],
+          "explanation": "Paragraph D notes that artisans operated under an internal guild tribunal where senior lanaioli presided as magistrates over labour infractions, yarn shortages, and wage disputes."
+        },
+        {
+          "number": 13,
+          "type": "MCQ",
+          "prompt": "Why did Florence's statutory quality seals ultimately hamper the Arte della Lana in the sixteenth century?",
+          "options": [
+            "A. English and Spanish monarchs prohibited all exports of raw Merino fleece to Italy",
+            "B. Lead seals corroded rapidly during long maritime shipments to Constantinople",
+            "C. Guild inspectors refused to verify fabrics dyed with imported woad or kermes",
+            "D. Rigid ordinances protecting traditional heavy broadcloth slowed adaptation to lighter northern worsteds"
+          ],
+          "accepted_answers": ["D", "D. Rigid ordinances protecting traditional heavy broadcloth slowed adaptation to lighter northern worsteds"],
+          "explanation": "Paragraph F explains that meticulous ordinances dictating warp densities and loom dimensions became an institutional straitjacket, slowing adaptation against cheaper, lighter English and Dutch new draperies."
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "title": "Passage 2: Electrostatic Charge Separation Inside Convective Martian Dust Vortices (Q14–26)",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Across the arid plains of Mars, intense midday heating of dark basaltic soil beneath a frigid carbon-dioxide sky generates towering convective whirlwinds known as dust devils. Rising up to eight kilometres—several times taller than their terrestrial desert counterparts—these spinning thermal plumes hoist vast tonnages of fine iron-oxide dust into the tenuous lower atmosphere, where winds circulate micron-scale haze across entire hemispheres. Beyond etching dark albedo tracks across crater floors and fortuitously sweeping accumulated grit off solar arrays on rovers such as Spirit, planetary physicists suspect that Martian dust vortices function as colossal natural electrostatic generators. As billions of dry mineral grains collide violently inside swirling updrafts, triboelectric charge accumulation may alter local atmospheric chemistry, influence global dust-lifting thresholds, and inject erratic electromagnetic interference into surface communications."
+        },
+        {
+          "label": "B",
+          "text": "The underlying charging mechanism—triboelectric contact electrification—posed a longstanding physical paradox when applied to chemically uniform planetary dust. Standard textbook models assume that electrical charge transfers reliably only when two dissimilar materials rub together, yet Martian dust clouds consist predominantly of chemically comparable silicate and basaltic fragments weathered from volcanic plains. Over the past two decades, however, controlled laboratory cascade experiments and numerical models by physicists such as Troy Shinbrot and Jasper Kok uncovered a robust size-dependent polarity rule: during repeated collisions among identical mineral grains, smaller particles below roughly ten micrometres consistently acquire a net negative charge, while larger sand-sized grains accumulate a net positive charge. Researchers attribute this asymmetry to unequal densities of trapped high-energy surface electrons or fleeting asymmetric temperature spikes during grazing impacts, wherein tiny fragments equilibrate thermally faster than heavier neighbours and retain transferred charge far more readily."
+        },
+        {
+          "label": "C",
+          "text": "Generating opposing charges on colliding grains cannot by itself sustain a strong macroscopic electric field unless the vortex physically separates those populations before neutralisation occurs. Convective dust devils solve this problem through aerodynamic size sorting driven by steep vertical pressure gradients. Ascending thermal updrafts effortlessly loft fine, negatively charged micron-scale dust several kilometres aloft, whereas heavier, positively charged coarse grains remain confined to the bouncing saltation layer hugging the Martian surface. This vertical stratification transforms the entire spinning column into a towering electric dipole capable of inducing secondary mirror charges in the dry regolith beneath. Field campaigns deploying portable electrometers across sun-baked desert playas in Arizona and Nevada have measured vertical electric fields exceeding four kilovolts per metre inside terrestrial dust devils, confirming that convective grain sorting efficiently amplifies microscopic contact transfers into substantial macroscopic voltage gradients."
+        },
+        {
+          "label": "D",
+          "text": "Translating Earth-based desert measurements to Mars requires accounting for dramatic differences in gas density described by Paschen's Law. Because Mars's surface atmospheric pressure averages scarcely six millibars—under one percent of terrestrial sea-level pressure—the electrical breakdown threshold of Martian carbon dioxide falls to roughly twenty to twenty-five kilovolts per metre, nearly two orders of magnitude lower than in dry Earth air. Early planetary models consequently envisioned crackling, terrestrial-style lightning bolts arcing across Martian dust storms and illuminating dust-laden horizons. Subsequent experiments inside low-pressure Mars simulation chambers, however, revised that dramatic picture: rarefied carbon dioxide readily initiates diffuse, low-current glow discharges and brief millimetre-scale filamentary sparks that silently bleed away excess electric charge long before sufficient voltage builds to launch kilometre-long thunderbolts. High-speed optical imaging inside tumbling basalt drums confirms that these muted discharges cap local field strength almost continuously."
+        },
+        {
+          "label": "E",
+          "text": "Obtaining indisputable observational proof of electrical discharges on Mars itself has remained remarkably challenging despite decades of orbital and landed reconnaissance. In 2009, planetary scientist Christopher Ruf and colleagues reported detecting anomalous non-thermal microwave bursts originating from a regional Martian dust storm via a large radio dish in California, interpreting the signal as remote evidence of lightning-scale electrical arcs. Yet targeted follow-up campaigns using the Mars Express orbiter and the Allen Telescope Array failed to reproduce those intense microwave signatures across dozens of comparable Martian storms, prompting scepticism over whether terrestrial radio interference or calibration artefacts had contaminated the earlier claim. More recently, acoustic sensors on the SuperCam microphone aboard NASA's Perseverance rover recorded faint electrostatic snaps during a direct vortex encounter in Jezero Crater, reinforcing laboratory predictions of subtle, grain-scale discharges too weak to detect from Earth but ubiquitous close to active regolith transport."
+        },
+        {
+          "label": "F",
+          "text": "Even without theatrical lightning bolts, persistent low-voltage glow and corona discharges inside Martian dust devils hold major implications for planetary geochemistry and human exploration. Free electrons accelerated by modest vortex electric fields possess enough energy to split ambient carbon dioxide and trace water molecules, catalysing reactive oxidants including hydrogen peroxide and surface perchlorates that steadily break down complex organic molecules prized by astrobiologists. Several atmospheric chemists have even argued that electrostatic dissociation inside passing vortices could explain the anomalously rapid disappearance of seasonal methane plumes measured in Gale Crater, which conventional photochemical lifetimes struggle to reconcile. Meanwhile, spacecraft engineers preparing future crewed outposts must integrate conductive anti-static fabrics and grounded hardware chassis, because electrostatically charged dust clings stubbornly to spacesuit joints, accelerates seal abrasion, and risks damaging sensitive avionics during prolonged seasonal dust storms across exposed polar and equatorial landing zones."
+        }
+      ],
+      "questions": [
+        {
+          "number": 14,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the best heading for Paragraph B (Martian Dust Vortices):",
+          "options": [
+            "i. How low atmospheric pressure alters electrical discharge behaviour on Mars",
+            "ii. Geochemical oxidation and engineering hazards triggered by weak discharges",
+            "iii. Why orbital dust storms permanently shut down solar power across Mars",
+            "iv. Disputed remote detections alongside subtle in-situ rover evidence",
+            "v. Size-dependent polarity splitting during collisions among chemically similar grains",
+            "vi. Aerodynamic particle sorting that builds large-scale vertical electric fields"
+          ],
+          "accepted_answers": ["v", "v. Size-dependent polarity splitting during collisions among chemically similar grains"],
+          "explanation": "Paragraph B resolves the paradox of charging chemically uniform mineral dust by detailing the size-dependent polarity rule where smaller grains charge negatively and larger grains positively."
+        },
+        {
+          "number": 15,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the best heading for Paragraph C (Martian Dust Vortices):",
+          "options": [
+            "i. How low atmospheric pressure alters electrical discharge behaviour on Mars",
+            "ii. Geochemical oxidation and engineering hazards triggered by weak discharges",
+            "iii. Why orbital dust storms permanently shut down solar power across Mars",
+            "iv. Disputed remote detections alongside subtle in-situ rover evidence",
+            "v. Size-dependent polarity splitting during collisions among chemically similar grains",
+            "vi. Aerodynamic particle sorting that builds large-scale vertical electric fields"
+          ],
+          "accepted_answers": ["vi", "vi. Aerodynamic particle sorting that builds large-scale vertical electric fields"],
+          "explanation": "Paragraph C explains how convective updrafts lift fine negative dust high above heavy positive saltating sand, creating a vertical dipole corroborated by terrestrial desert electrometer measurements."
+        },
+        {
+          "number": 16,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the best heading for Paragraph D (Martian Dust Vortices):",
+          "options": [
+            "i. How low atmospheric pressure alters electrical discharge behaviour on Mars",
+            "ii. Geochemical oxidation and engineering hazards triggered by weak discharges",
+            "iii. Why orbital dust storms permanently shut down solar power across Mars",
+            "iv. Disputed remote detections alongside subtle in-situ rover evidence",
+            "v. Size-dependent polarity splitting during collisions among chemically similar grains",
+            "vi. Aerodynamic particle sorting that builds large-scale vertical electric fields"
+          ],
+          "accepted_answers": ["i", "i. How low atmospheric pressure alters electrical discharge behaviour on Mars"],
+          "explanation": "Paragraph D applies Paschen's Law to Mars's six-millibar carbon-dioxide atmosphere, showing why low pressure lowers the breakdown threshold and favours silent glow discharges over massive lightning bolts."
+        },
+        {
+          "number": 17,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the best heading for Paragraph E (Martian Dust Vortices):",
+          "options": [
+            "i. How low atmospheric pressure alters electrical discharge behaviour on Mars",
+            "ii. Geochemical oxidation and engineering hazards triggered by weak discharges",
+            "iii. Why orbital dust storms permanently shut down solar power across Mars",
+            "iv. Disputed remote detections alongside subtle in-situ rover evidence",
+            "v. Size-dependent polarity splitting during collisions among chemically similar grains",
+            "vi. Aerodynamic particle sorting that builds large-scale vertical electric fields"
+          ],
+          "accepted_answers": ["iv", "iv. Disputed remote detections alongside subtle in-situ rover evidence"],
+          "explanation": "Paragraph E contrasts Ruf's unconfirmed 2009 microwave claims and null orbital follow-ups with faint electrostatic snaps recorded directly by Perseverance's SuperCam microphone."
+        },
+        {
+          "number": 18,
+          "type": "TFNG",
+          "prompt": "Controlled experiments showed that colliding mineral grains can exchange electrical charge only when they differ chemically.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["FALSE"],
+          "explanation": "Paragraph B notes that while textbook models assumed dissimilar materials were required, laboratory experiments proved chemically identical mineral grains charge systematically by particle size."
+        },
+        {
+          "number": 19,
+          "type": "TFNG",
+          "prompt": "Mars's sparse carbon-dioxide atmosphere lowers electrical breakdown thresholds, encouraging gradual charge bleed-off rather than giant lightning bolts.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["TRUE"],
+          "explanation": "Paragraph D states that Mars's six-millibar pressure drops breakdown voltage nearly two orders of magnitude below Earth's, favouring diffuse glow discharges and tiny sparks that bleed charge before kilometre-long thunderbolts form."
+        },
+        {
+          "number": 20,
+          "type": "TFNG",
+          "prompt": "NASA selected Jezero Crater as the landing site for Perseverance mainly to verify Ruf's 2009 microwave lightning observations.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["NOT GIVEN"],
+          "explanation": "Paragraph E mentions that Perseverance's microphone captured electrostatic snaps during a vortex encounter in Jezero Crater, without stating why NASA chose Jezero Crater as its landing site."
+        },
+        {
+          "number": 21,
+          "type": "FILL_BLANK",
+          "prompt": "Martian rover whose dust-coated solar panels were unexpectedly cleaned by passing convective vortices: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["Spirit"],
+          "explanation": "Paragraph A notes that Martian dust devils fortuitously swept accumulated grit off solar arrays on rovers such as Spirit."
+        },
+        {
+          "number": 22,
+          "type": "FILL_BLANK",
+          "prompt": "Near-surface bouncing zone where heavier positively charged particles remain concentrated below ascending dust: the ______ layer (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["saltation"],
+          "explanation": "Paragraph C explains that heavier, positively charged coarse grains remain confined to the bouncing saltation layer hugging the Martian surface."
+        },
+        {
+          "number": 23,
+          "type": "FILL_BLANK",
+          "prompt": "Portable instruments deployed across dry desert basins in Arizona and Nevada to record dust-devil voltage gradients: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["electrometers"],
+          "explanation": "Paragraph C notes that field campaigns deploying portable electrometers across Arizona and Nevada playas measured vertical electric fields exceeding four kilovolts per metre."
+        },
+        {
+          "number": 24,
+          "type": "FILL_BLANK",
+          "prompt": "Oxidising surface compounds formed via electrostatic dissociation that steadily degrade organic astrobiological molecules: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["perchlorates"],
+          "explanation": "Paragraph F reports that free electrons catalyse reactive oxidants including hydrogen peroxide and surface perchlorates that break down complex organic molecules."
+        },
+        {
+          "number": 25,
+          "type": "MCQ",
+          "prompt": "According to Paragraph C, what physical mechanism builds a large-scale vertical dipole inside a convective dust vortex?",
+          "options": [
+            "A. Rapid collision recombination between iron-oxide dust and frozen carbon dioxide",
+            "B. Updrafts hoisting light negative dust high aloft while heavier positive sand stays near the ground",
+            "C. Solar ultraviolet radiation stripping electrons exclusively from basaltic boulders along crater rims",
+            "D. Magnetic alignment of polarised grains along Mars's residual crustal field lines"
+          ],
+          "accepted_answers": ["B", "B. Updrafts hoisting light negative dust high aloft while heavier positive sand stays near the ground"],
+          "explanation": "Paragraph C explains that aerodynamic size sorting lifts fine negatively charged micron-scale dust kilometres aloft while heavier positively charged grains remain in the surface saltation layer."
+        },
+        {
+          "number": 26,
+          "type": "MCQ",
+          "prompt": "What conclusion emerges from the observational studies reviewed in Paragraph E?",
+          "options": [
+            "A. Follow-up orbiter observations definitively verified that regional storms generate kilometre-long lightning arcs",
+            "B. Ground-based radio dishes proved more sensitive to faint grain-scale snaps than surface microphones",
+            "C. Orbital and array searches did not replicate earlier microwave claims, whereas rover audio points to weak local discharges",
+            "D. SuperCam acoustic sensors failed to register electrical noise because Martian air cannot transmit sound"
+          ],
+          "accepted_answers": ["C", "C. Orbital and array searches did not replicate earlier microwave claims, whereas rover audio points to weak local discharges"],
+          "explanation": "Paragraph E notes that Mars Express and the Allen Telescope Array failed to reproduce Ruf's 2009 microwave bursts, while Perseverance's SuperCam microphone captured faint local electrostatic snaps."
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "title": "Passage 3: Egocentric Projection and False Consensus in Polarised Online Forums (Q27–40)",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "In a landmark 1977 series of social-psychology experiments at Stanford University, Lee Ross, David Greene, and Pamela House asked undergraduates whether they would walk around campus wearing a large sandwich board emblazoned with the slogan 'Eat at Joe's'. Regardless of whether volunteers agreed or declined, both camps predicted that a comfortable majority of their classmates would make the exact same decision they had just made, while casting hypothetical dissenters as unusually rigid or socially eccentric. Ross and his colleagues named this pervasive cognitive distortion the 'false consensus effect': the ingrained human habit of treating one's own behavioural choices, moral intuitions, and political judgements as statistically representative while dismissing dissenting stances as atypical. Subsequent decades of cross-cultural meta-analyses have confirmed that egocentric projection endures across age brackets, educational backgrounds, and even experimental trials offering direct cash bonuses for accurate social forecasting."
+        },
+        {
+          "label": "B",
+          "text": "Early theoretical accounts portrayed false consensus chiefly as a motivational defence mechanism—an unconscious effort to safeguard self-esteem and validate personal choices by conjuring up an approving majority. Later cognitive research, however, established that largely non-motivational information-processing mechanisms explain a substantial share of the bias. People naturally inhabit socially homophilous circles of friends, relatives, and coworkers who share similar backgrounds, ensuring that agreeing perspectives spring effortlessly to mind via the availability heuristic whenever someone estimates wider public sentiment. Equally incisively, judgement theorist Robyn Dawes demonstrated that extrapolating from one's own attitude is not completely irrational under informational scarcity: absent external polling data, treating oneself as a random sample of one constitutes a defensible Bayesian starting point. The genuine cognitive error lies in failing to discount that egocentric anchor adequately once broader, contradictory population evidence becomes available, leaving initial projections stubbornly unrevised."
+        },
+        {
+          "label": "C",
+          "text": "Whereas physical neighbourhoods once confined egocentric projection within modest offline networks, contemporary online forums and algorithmically curated social feeds function as industrial-scale amplifiers of false consensus. Engagement-maximising ranking engines systematically cluster ideologically compatible accounts while burying hesitant or cross-cutting perspectives, presenting users with a skewed slice of discourse that masquerades as the civic mainstream. Crucially, text-based forums strip away the subtle facial discomfort, awkward pauses, and polite hedging that register quiet disagreement in face-to-face conversation, substituting visible popularity tokens—likes, upvotes, and repost tallies—that fabricate a potent illusion of unanimity. Empirical studies of partisan discussion boards consistently show that regular participants mistake dense applause inside niche subforums for broad national agreement, dramatically inflating their estimates of public backing for uncompromising policy positions and underestimating how swiftly unfamiliar audiences might recoil from the same arguments."
+        },
+        {
+          "label": "D",
+          "text": "Digital distortion is further compounded by a steep participation imbalance that computational sociologists term the vocal-minority skew. Large-scale audits across major political discussion platforms reveal that roughly ten percent of active accounts produce more than seventy percent of ideologically charged posts, leaving moderate, busy, or ambivalent citizens predominantly as silent readers—colloquially known as lurkers. Because everyday users infer community norms almost exclusively from visible comment threads rather than invisible readership totals, both zealous partisans and undecided onlookers systematically overestimate how widespread extreme attitudes truly are—a dynamic that quietly discourages centrist voices from speaking up at all. Paradoxically, inflated false consensus inside an ideological enclave routinely coexists with 'false polarisation' across group boundaries: members assume their own faction is overwhelmingly united behind maximalist demands while picturing opposing camps as far more monolithic and hostile than confidential population surveys actually confirm."
+        },
+        {
+          "label": "E",
+          "text": "Attempts by platform researchers to counteract online false consensus simply by injecting raw counter-ideological content into users' feeds have delivered sobering lessons. In a prominent 2018 field experiment led by Christopher Bail, American partisans were paid to follow automated accounts retweeting opposing political viewpoints for one month; rather than tempering their social perceptions, many participants exhibited a backfire effect, entrenching their initial convictions when confronted with abrasive rival rhetoric devoid of interpersonal rapport. Unfiltered adversarial exposure fails to recalibrate distorted norm estimates because defensive group-identity reflexes override dispassionate statistical updating, prompting readers to treat opposing messages as further proof of rival fanaticism. By contrast, targeted 'social-norm calibration' interventions—which present audited, representative survey data revealing substantial hidden common ground among ordinary citizens—have reliably narrowed misperceived consensus gaps and softened intergroup animosity across replicated multi-national trials."
+        },
+        {
+          "label": "F",
+          "text": "Taken together, these psychological and computational findings undermine the comforting early internet assumption that open digital forums serve as neutral mirrors of collective public sentiment. Platform architectures do not passively transmit pre-existing egocentric habits; their engagement-weighted ranking formulas, conspicuous approval counters, and incentives for moral outrage actively construct warped social realities. Expecting individual citizens to debias their statistical intuitions purely through personal vigilance or media-literacy reminders is demonstrably unrealistic when interface defaults continually reward tribal certainty. Durable remediation instead demands structural interface redesign: replacing outrage-driven sorting with bridging algorithms that elevate contributions endorsed across distinct ideological clusters, surfacing transparent participation ratios so readers appreciate the presence of silent majorities, and introducing gentle friction to slow reflexive repost cascades. Until digital platforms recalibrate the distorted mirrors through which citizens read one another, democratic debate risks confusing amplified subforum unanimity with genuine societal mandate."
+        }
+      ],
+      "questions": [
+        {
+          "number": 27,
+          "type": "YNNG",
+          "prompt": "Offering financial rewards for accurate estimates has failed to eliminate people's tendency to exaggerate peer agreement with their own decisions.",
+          "options": ["YES", "NO", "NOT GIVEN"],
+          "accepted_answers": ["YES"],
+          "explanation": "Paragraph A states that cross-cultural meta-analyses confirmed egocentric projection endures even in experimental trials offering direct cash bonuses for accurate social forecasting."
+        },
+        {
+          "number": 28,
+          "type": "YNNG",
+          "prompt": "Robyn Dawes contended that projecting population beliefs from one's personal opinion violates sound Bayesian reasoning even when no outside survey data exist.",
+          "options": ["YES", "NO", "NOT GIVEN"],
+          "accepted_answers": ["NO"],
+          "explanation": "Paragraph B notes that Dawes demonstrated extrapolating from one's own stance is a defensible Bayesian starting point under informational scarcity, with the real error being failure to update once broader evidence arrives."
+        },
+        {
+          "number": 29,
+          "type": "YNNG",
+          "prompt": "Visible digital endorsement metrics such as upvotes and reposts foster a deceptive impression of widespread unanimity inside niche forums.",
+          "options": ["YES", "NO", "NOT GIVEN"],
+          "accepted_answers": ["YES"],
+          "explanation": "Paragraph C explains that likes, upvotes, and repost tallies fabricate a potent illusion of unanimity, leading participants to mistake niche subforum applause for broad national agreement."
+        },
+        {
+          "number": 30,
+          "type": "YNNG",
+          "prompt": "Moderate forum readers remain silent primarily because automated moderation tools routinely remove centrist commentary.",
+          "options": ["YES", "NO", "NOT GIVEN"],
+          "accepted_answers": ["NOT GIVEN"],
+          "explanation": "Paragraph D describes moderate or ambivalent citizens as silent lurkers amid the vocal-minority skew, without mentioning automated moderation tools deleting centrist commentary."
+        },
+        {
+          "number": 31,
+          "type": "YNNG",
+          "prompt": "The author believes reminding individual users to question their own statistical intuitions is sufficient to overcome online false consensus.",
+          "options": ["YES", "NO", "NOT GIVEN"],
+          "accepted_answers": ["NO"],
+          "explanation": "Paragraph F explicitly states that expecting individual citizens to debias their statistical intuitions through personal vigilance or media-literacy reminders is demonstrably unrealistic, calling instead for structural interface redesign."
+        },
+        {
+          "number": 32,
+          "type": "FILL_BLANK",
+          "prompt": "Institution where Ross, Greene, and House conducted the classic 1977 sandwich-board experiments: ______ University (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["Stanford"],
+          "explanation": "Paragraph A opens by noting that Ross, Greene, and House conducted their landmark 1977 experiments at Stanford University."
+        },
+        {
+          "number": 33,
+          "type": "FILL_BLANK",
+          "prompt": "Mental shortcut through which socially similar friend networks make agreeing viewpoints disproportionately easy to recall: the ______ heuristic (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["availability"],
+          "explanation": "Paragraph B states that homophilous circles ensure agreeing perspectives spring effortlessly to mind via the availability heuristic."
+        },
+        {
+          "number": 34,
+          "type": "FILL_BLANK",
+          "prompt": "Informal term for moderate or ambivalent forum visitors who read threads without contributing visible posts: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["lurkers"],
+          "explanation": "Paragraph D notes that moderate, busy, or ambivalent citizens remain predominantly silent readers colloquially known as lurkers."
+        },
+        {
+          "number": 35,
+          "type": "FILL_BLANK",
+          "prompt": "Counterproductive shift observed in Bail's 2018 field study when partisans entrenched their initial views after reading opposing automated feeds: a ______ effect (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["backfire"],
+          "explanation": "Paragraph E reports that many participants in Bail's 2018 study exhibited a backfire effect, entrenching their initial convictions."
+        },
+        {
+          "number": 36,
+          "type": "FILL_BLANK",
+          "prompt": "Proposed class of ranking software that elevates posts endorsed across separate ideological clusters rather than maximising outrage: ______ algorithms (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["bridging"],
+          "explanation": "Paragraph F recommends replacing outrage-driven sorting with bridging algorithms that elevate contributions endorsed across distinct ideological clusters."
+        },
+        {
+          "number": 37,
+          "type": "MCQ",
+          "prompt": "How did later cognitive studies revise earlier motivational explanations of the false consensus effect in Paragraph B?",
+          "options": [
+            "A. By showing that homophilous social sampling and sluggish Bayesian updating generate much of the bias without requiring ego defence",
+            "B. By proving that self-esteem protection occurs exclusively among university students in laboratory settings",
+            "C. By demonstrating that monetary incentives completely remove egocentric bias when external surveys are unavailable",
+            "D. By revealing that people project their own preferences only onto close relatives rather than broader populations"
+          ],
+          "accepted_answers": ["A", "A. By showing that homophilous social sampling and sluggish Bayesian updating generate much of the bias without requiring ego defence"],
+          "explanation": "Paragraph B explains that non-motivational mechanisms—socially homophilous networks driving the availability heuristic plus failure to update a Bayesian sample-of-one anchor—account for a substantial share of false consensus."
+        },
+        {
+          "number": 38,
+          "type": "MCQ",
+          "prompt": "What combined perceptual distortion arises from the vocal-minority skew described in Paragraph D?",
+          "options": [
+            "A. Silent lurkers gradually abandon moderate positions and produce over seventy percent of partisan replies",
+            "B. Committed partisans systematically underestimate how strongly members of their own group share their views",
+            "C. Confidential population surveys exaggerate political hostility by excluding active forum posters",
+            "D. Users assume exaggerated unity within their own enclave while viewing rival camps as overly extreme and monolithic"
+          ],
+          "accepted_answers": ["D", "D. Users assume exaggerated unity within their own enclave while viewing rival camps as overly extreme and monolithic"],
+          "explanation": "Paragraph D notes that inflated false consensus inside an ideological enclave coexists with false polarisation, where users assume their own camp is unified behind maximalist demands while picturing rival camps as overly monolithic and hostile."
+        },
+        {
+          "number": 39,
+          "type": "MCQ",
+          "prompt": "Why did social-norm calibration interventions outperform unfiltered opposing feeds in Paragraph E?",
+          "options": [
+            "A. They required opposing partisans to meet face to face before viewing representative survey data",
+            "B. Presenting audited polling on hidden common ground corrected norm estimates without provoking defensive identity backlash",
+            "C. They banned automated accounts from retweeting political rhetoric during election cycles",
+            "D. Participants received higher cash bonuses when they adopted opposing policy opinions"
+          ],
+          "accepted_answers": ["B", "B. Presenting audited polling on hidden common ground corrected norm estimates without provoking defensive identity backlash"],
+          "explanation": "Paragraph E contrasts adversarial feeds—which trigger defensive group-identity reflexes—with social-norm calibration using audited representative survey data showing hidden common ground to narrow consensus gaps and soften animosity."
+        },
+        {
+          "number": 40,
+          "type": "MCQ",
+          "prompt": "What is the author's overarching proposal for correcting online false consensus in Paragraph F?",
+          "options": [
+            "A. Launching personal media-literacy campaigns so individual users manually recalculate comment statistics",
+            "B. Abolishing all niche subforums in favour of chronologically ordered national message boards",
+            "C. Redesigning platform interfaces with cross-cluster ranking, visible participation ratios, and repost friction",
+            "D. Replacing user-generated comment threads entirely with official institutional survey summaries"
+          ],
+          "accepted_answers": ["C", "C. Redesigning platform interfaces with cross-cluster ranking, visible participation ratios, and repost friction"],
+          "explanation": "Paragraph F argues for structural interface redesign: bridging algorithms elevating cross-cluster endorsements, transparent participation ratios showing silent majorities, and gentle friction slowing reflexive repost cascades."
+        }
+      ]
+    }
+  ]
+}

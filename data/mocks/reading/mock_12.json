@@ -1,0 +1,656 @@
+{
+  "mock_number": 12,
+  "exam_standard": "2026 CD-IELTS",
+  "pool_type": "full_mock",
+  "difficulty_tier": "standard",
+  "slug": "academic-full-mock-12",
+  "title": "Reading Mock 12 — Polynesian Wayfinding, Coral Bleaching Memory & Peer Review Reform",
+  "exam_track": "Academic",
+  "duration_minutes": 60,
+  "passages_json": [
+    {
+      "id": "p1",
+      "title": "Passage 1: Star Compasses and Ocean Swell Reading in Polynesian Navigation (Q1–13)",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "For nearly two centuries, European maritime historians routinely assumed that the human settlement of the vast Polynesian Triangle—stretching from Hawaiʻi to Aotearoa and Rapa Nui—had arisen through accidental windward drifts rather than calculated seamanship. Yet linguistic reconstructions, geochemical sourcing of traded volcanic obsidian, and modern experimental voyaging have overturned that dismissive narrative. Centuries before European caravels crossed the Atlantic, master Polynesian navigators orchestrated deliberate two-way expeditions across thousands of kilometres of open ocean without magnetic needles, astrolabes, or paper charts. Rather than picturing the Pacific as an empty wilderness punctuated by tiny specks of rock, wayfinders conceptualized the sea as an intelligible lattice of intersecting natural cues. By integrating horizon astronomy, deep-ocean swell dynamics, and biological landfall signs, they transformed seemingly featureless waters into reliably navigable highways."
+        },
+        {
+          "label": "B",
+          "text": "At the core of nocturnal orientation sat the mental star compass, a conceptual horizon ring divided into thirty-two directional houses memorised through years of rigorous oral apprenticeship. Because equatorial stars rise and set at consistent azimuthal coordinates along the horizon throughout the year, they serve as dependable directional anchors near the rim of the sky. Rather than fixating on a single high constellation whose apparent bearing shifts swiftly overhead, wayfinders steered along a star path: a sequential chain of rising or setting stars sharing the same directional house. Once a target star ascended roughly fifteen degrees above the ocean rim, the navigator smoothly transferred alignment to the next emerging star along that azimuth. After daybreak extinguished the night sky, navigators calibrated the canoe's heading against the low morning sun, linking that solar reference to wind pressure felt against the cheeks and sail luff."
+        },
+        {
+          "label": "C",
+          "text": "When thick equatorial cloud decks obscured both sun and stars for several consecutive days, navigators shifted primary reliance to long-period ocean swells. Unlike erratic surface chop whipped up by transient local squalls, deep-water swells originate from distant storms and trade-wind belts, marching along remarkably steady trajectories across entire ocean basins. Master wayfinders could distinguish up to four overlapping swell systems at once, interpreting the composite pitch, roll, and yaw transmitted through the double-hulled canoe's timber planking. To isolate subtle gravitational rhythms from distracting visual clutter at night, seasoned navigators frequently lay flat inside the hull, feeling wave intervals through their spine and ribs. As a steady swell approaches an unseen coral atoll, its wave fronts refract around the island flanks and rebound off submerged reef walls, generating telltale cross-chop interference patterns detectable up to fifty kilometres offshore."
+        },
+        {
+          "label": "D",
+          "text": "Steering a steady course meant little unless the navigator also tracked cumulative distance made good and lateral current set across multi-week passages. Across central Micronesia and parts of Polynesia, wayfinders solved this dead-reckoning challenge through a spatial framework called etak. Under this mental model, the voyager pictured the double-hulled canoe as stationary beneath the celestial vault while a chosen off-course reference island—often invisible beyond the horizon—glided steadily backward from one star house to the next. Dividing the planned passage into sequential angular segments relative to that imagined moving island allowed the navigator to synthesize estimated hull speed, equatorial counter-current drift, and tacking angles against opposing headwinds. Even when storms forced temporary detours, updating the reference island's projected star bearing kept the crew's mental position anchored within the regional seascape."
+        },
+        {
+          "label": "E",
+          "text": "Because low-lying coral atolls seldom rise more than four metres above high water, direct visual sighting from a canoe deck rarely occurs beyond fifteen kilometres. Wayfinders therefore expanded every island's effective target zone by reading an outer halo of ecological and atmospheric indicators. Pelagic seabirds such as brown noddies and white terns routinely forage up to forty kilometres from nesting sanctuaries during daylight before returning directly toward their roosts at twilight, converting dusk flight vectors into living compass pointers. Navigators also scanned the undersides of drifting cumulus clouds for faint greenish-turquoise lagoon glare reflected upward from shallow coral sandbars, a subtle optical signature visible well beyond the horizon. Around taller volcanic islands, stationary lenticular cloud caps hovering persistently above hidden mountain ridges signalled land hours before dark basalt cliffs emerged from the haze."
+        },
+        {
+          "label": "F",
+          "text": "Colonial mission prohibitions, motorised inter-island shipping, and Western classroom curricula pushed traditional open-ocean wayfinding to the brink of extinction across Polynesia by the mid-twentieth century. Its historic revival ignited in 1976 when the Polynesian Voyaging Society's replica double-hulled canoe Hōkūleʻa, guided by Micronesian master navigator Mau Piailug from the island of Satawal, completed a four-thousand-kilometre instrument-free crossing from Hawaiʻi to Tahiti. That landmark voyage sparked an enduring cultural renaissance, inspiring new generations of Pacific navigators to sail across the globe using ancestral techniques. Contemporary cognitive anthropologists studying active wayfinders stress that this craft is neither mysterious instinct nor mechanical memorisation; rather, it exemplifies embodied distributed cognition, uniting multi-sensory environmental pattern recognition with structured oral pedagogy preserved in chants and woven palm-rib teaching diagrams."
+        }
+      ],
+      "questions": [
+        {
+          "number": 1,
+          "type": "TFNG",
+          "prompt": "Early European maritime scholars largely credited intentional two-way exploration for the peopling of the Polynesian Triangle.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "FALSE"
+          ],
+          "explanation": "Paragraph A states that European maritime historians routinely assumed Polynesian settlement resulted from accidental windward drifts rather than calculated seamanship."
+        },
+        {
+          "number": 2,
+          "type": "TFNG",
+          "prompt": "Wayfinders maintained a consistent nocturnal bearing by shifting sequentially from one low-altitude star to the next in the same horizon segment.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "TRUE"
+          ],
+          "explanation": "Paragraph B explains that navigators followed a star path, transferring alignment to the next emerging star in the same directional house once the previous star climbed roughly fifteen degrees."
+        },
+        {
+          "number": 3,
+          "type": "TFNG",
+          "prompt": "Distantly generated ocean swells keep far more dependable directions than surface waves created by passing local storms.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "TRUE"
+          ],
+          "explanation": "Paragraph C contrasts erratic surface chop from transient local squalls with deep-water swells that march along steady trajectories across entire ocean basins."
+        },
+        {
+          "number": 4,
+          "type": "TFNG",
+          "prompt": "Apprentice wayfinders in Tahiti were barred from commanding long-distance canoes until reaching thirty years of age.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "NOT GIVEN"
+          ],
+          "explanation": "Paragraph A through Paragraph F never mention a minimum age requirement of thirty years for Tahitian apprentices."
+        },
+        {
+          "number": 5,
+          "type": "TFNG",
+          "prompt": "During its historic 1976 crossing to Tahiti, the crew of Hōkūleʻa consulted emergency magnetic compasses concealed beneath the deck.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "FALSE"
+          ],
+          "explanation": "Paragraph F explicitly reports that Hōkūleʻa completed a four-thousand-kilometre instrument-free crossing from Hawaiʻi to Tahiti."
+        },
+        {
+          "number": 6,
+          "type": "FILL_BLANK",
+          "prompt": "Total number of directional houses into which the mental star compass was partitioned: ______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "32",
+            "thirty-two",
+            "thirty two"
+          ],
+          "explanation": "Paragraph B states that the mental star compass was divided into thirty-two directional houses."
+        },
+        {
+          "number": 7,
+          "type": "FILL_BLANK",
+          "prompt": "Maximum distance offshore at which cross-chop swell interference can reveal an unseen coral atoll: ______ kilometres (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "50",
+            "fifty"
+          ],
+          "explanation": "Paragraph C notes that refracted and rebounding swell interference patterns are detectable up to fifty kilometres offshore."
+        },
+        {
+          "number": 8,
+          "type": "FILL_BLANK",
+          "prompt": "Dead-reckoning spatial framework in which an off-course reference island is imagined gliding backward past star houses: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "etak"
+          ],
+          "explanation": "Paragraph D identifies this spatial dead-reckoning framework as etak."
+        },
+        {
+          "number": 9,
+          "type": "FILL_BLANK",
+          "prompt": "Foraging pelagic seabirds mentioned alongside white terns whose twilight flights guide canoes toward land: brown ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "noddies"
+          ],
+          "explanation": "Paragraph E names brown noddies and white terns as pelagic seabirds returning directly to their roosts at twilight."
+        },
+        {
+          "number": 10,
+          "type": "FILL_BLANK",
+          "prompt": "Micronesian master navigator from Satawal who guided Hōkūleʻa on its 1976 voyage to Tahiti: Mau ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "Piailug"
+          ],
+          "explanation": "Paragraph F credits Micronesian master navigator Mau Piailug from Satawal with guiding Hōkūleʻa."
+        },
+        {
+          "number": 11,
+          "type": "MCQ",
+          "prompt": "Why did experienced navigators sometimes lie flat inside the canoe hull during overcast nights?",
+          "options": [
+            "A. To shield their night vision from sudden lightning flashes on the horizon",
+            "B. To detect subtle wave rhythms through their bodies without visual distraction",
+            "C. To listen for scraping noises signalling submerged volcanic reefs nearby",
+            "D. To monitor shifts in ocean temperature against the wooden planking"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. To detect subtle wave rhythms through their bodies without visual distraction"
+          ],
+          "explanation": "Paragraph C explains that seasoned navigators lay flat inside the hull to isolate subtle gravitational wave rhythms from distracting visual clutter."
+        },
+        {
+          "number": 12,
+          "type": "MCQ",
+          "prompt": "How did cloud patterns assist Polynesian navigators in locating islands beyond visual range?",
+          "options": [
+            "A. Tropical rain squalls invariably drifted straight away from populated atolls",
+            "B. Dense coastal fog mirrored the precise shoreline outline of distant lagoons",
+            "C. Thunderheads developed exclusively above deep pelagic fishing grounds",
+            "D. Cloud undersides showed turquoise lagoon glare and stationary clouds hovered over volcanic ridges"
+          ],
+          "accepted_answers": [
+            "D",
+            "D. Cloud undersides showed turquoise lagoon glare and stationary clouds hovered over volcanic ridges"
+          ],
+          "explanation": "Paragraph E describes greenish-turquoise lagoon glare reflected onto cumulus undersides and stationary lenticular cloud caps hovering above hidden volcanic mountain ridges."
+        },
+        {
+          "number": 13,
+          "type": "MCQ",
+          "prompt": "How do contemporary cognitive anthropologists characterize traditional Pacific wayfinding?",
+          "options": [
+            "A. As embodied multi-sensory pattern recognition transmitted via structured oral pedagogy",
+            "B. As an inherited biological instinct unique to central Micronesian lineages",
+            "C. As a simplified adaptation of early European dead-reckoning manuals",
+            "D. As a ceremonial chant tradition largely separate from open-ocean steering"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. As embodied multi-sensory pattern recognition transmitted via structured oral pedagogy"
+          ],
+          "explanation": "Paragraph F states that contemporary cognitive anthropologists view wayfinding as embodied distributed cognition uniting multi-sensory pattern recognition with structured oral pedagogy."
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "title": "Passage 2: Thermal Priming and Epigenetic Resilience in Reef Corals (Q14–26)",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Reef-building stony corals construct immense calcium carbonate architectures through a finely tuned partnership with microscopic photosynthetic dinoflagellates of the family Symbiodiniaceae residing inside coral gastrodermal cells. In healthy tropical waters, these intracellular microalgae supply up to ninety percent of the host polyp's metabolic energy in return for sheltered light exposure and inorganic nutrients. Under prolonged marine heatwaves—often just one to two degrees Celsius above local summer maxima—overheated algal chloroplasts generate toxic reactive oxygen species, prompting coral hosts to expel their colourful partners and turn starkly white. Without timely thermal relief, starved colonies suffer widespread mortality and rapid overgrowth by turf algae. Yet post-bleaching surveys across the Great Barrier Reef and central Pacific repeatedly document a striking ecological puzzle: adjacent colonies belonging to the exact same species, bathed in identical depths and sunlight, often experience starkly opposing outcomes, with one skeletonizing entirely while its immediate neighbour preserves healthy pigmented tissue."
+        },
+        {
+          "label": "B",
+          "text": "Marine physiologists probing this fine-scale variation turned early attention to shallow back-reef pools in American Samoa, where daily low-tide isolation exposes resident Acropora colonies to afternoon water temperatures climbing to thirty-five degrees Celsius before cooler oceanic swells flush the lagoon. Reciprocal transplant experiments swapping clonal fragments between these thermally volatile pools and cooler, steadier fore-reef slopes proved that heat resilience was not dictated solely by permanent genomic sequence. When fore-reef fragments were gradually relocated into fluctuating warm pools over several months, a high proportion elevated production of heat-shock chaperone proteins and antioxidant enzymes. During acute laboratory thermal assays, those acclimatised transplants achieved far greater survival than genetically identical clones left undisturbed on the cooler outer slope, demonstrating remarkable physiological flexibility within a single clonal lifetime."
+        },
+        {
+          "label": "C",
+          "text": "Inspired by those natural back-reef experiments, reef restoration scientists began testing deliberate thermal priming—exposing nursery-reared coral fragments to brief, sub-lethal temperature pulses weeks ahead of seasonal warming peaks. Remarkably, primed colonies frequently retained heightened thermal readiness even after ambient temperatures returned to normal for extended periods, pointing to a somatic form of environmental memory. Rather than keeping energetically expensive defensive genes continuously switched on, primed coral tissues appear to settle into a poised transcriptional state capable of activating cellular repair cascades far faster when a second heatwave strikes. Parallel investigations showed that shifting internal algal assemblages—boosting the share of heat-tolerant Durusdinium relative to sensitive Cladocopium strains—can reinforce host priming, although symbiont shuffling by itself rarely accounts for the entire survival advantage observed in multi-month aquarium trials."
+        },
+        {
+          "label": "D",
+          "text": "Molecular marine biologists increasingly trace this lingering stress memory to epigenetic modifications—reversible chemical tags such as DNA methylation and histone acetylation that regulate how tightly chromatin coils around genes without rewriting the underlying nucleotide sequence. High-resolution sequencing of heat-conditioned Stylophora and Acropora colonies has uncovered targeted shifts in gene-body methylation that dampen transcriptional noise across metabolic and stress-response pathways, conserving cellular precision under acute heat. Even more intriguingly, controlled spawning trials in brooding coral species suggest that select methylation marks triggered inside heat-stressed parent colonies can persist through larval settlement into newly metamorphosed recruits. Although multi-generational stability in broadcast-spawning corals remains actively debated, epigenetic plasticity provides an adaptive bridge operating across weeks and years rather than waiting centuries for conventional natural selection to reshape allele frequencies."
+        },
+        {
+          "label": "E",
+          "text": "Heightened heat tolerance, however, carries substantial physiological trade-offs that conservation brochures seldom emphasize. Hosting heat-tolerant Durusdinium symbionts typically delivers markedly less photosynthetically fixed carbon to the coral animal during cooler months, reducing skeletal calcification rates by up to thirty percent and delaying sexual maturation. Likewise, repeated nursery heat priming diverts cellular energy reserves and stored lipids away from wound repair, protective mucus synthesis, and gamete development, leaving pre-conditioned colonies noticeably more susceptible to white-band bacterial infections and bio-eroding sponges once summer temperatures subside. Field monitoring of thermally hardened outplants further reveals thinner tissue layers and diminished larval output during subsequent spawning seasons. Reef ecologists therefore warn that overly aggressive hardening regimens could unintentionally produce heat-tolerant corals that calcify too slowly to keep pace with rising sea levels or rebuild reef frameworks following destructive cyclones."
+        },
+        {
+          "label": "F",
+          "text": "Scaling laboratory thermal priming into landscape-level reef management confronts steep logistical barriers alongside unforgiving biochemical limits. Pre-conditioning tens of thousands of nursery fragments inside temperature-controlled coastal raceways demands dependable electricity, specialist husbandry, and rigorous quarantine to avoid pathogen outbreaks—investments realistic only for high-priority tourism or biodiversity reefs rather than vast oceanic archipelagos. Even where coastal hatcheries succeed in raising hardened broodstock, unpredictable storm surges and localized nutrient runoff can wipe out newly transplanted gardens within a single season. Above all, coral physiologists caution that epigenetic memory and symbiont flexibility operate beneath hard physiological ceilings: when sustained sea-surface anomalies climb three to four degrees Celsius above historical baselines, even primed back-reef veterans experience catastrophic protein denaturation. Assisted thermal priming must therefore be deployed strictly as an interim tactical bridge buying precious decades for vulnerable ecosystems, never as a replacement for rapid global emissions reductions."
+        }
+      ],
+      "questions": [
+        {
+          "number": 14,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the most suitable heading for Paragraph A (Coral Bleaching):",
+          "options": [
+            "i. Practical barriers and hard thermal ceilings constraining assisted hardening",
+            "ii. How sub-lethal heat exposure trains corals to respond faster to future stress",
+            "iii. Why deep-sea hydrothermal vents cool adjacent tropical lagoons",
+            "iv. Contrasting bleaching fates among neighbouring colonies of the same species",
+            "v. Evidence that coral skeletons dissolve exclusively during winter spring tides",
+            "vi. Growth, reproductive, and immunity sacrifices linked to heat resilience"
+          ],
+          "accepted_answers": [
+            "iv",
+            "iv. Contrasting bleaching fates among neighbouring colonies of the same species"
+          ],
+          "explanation": "Paragraph A explains the mechanics of bleaching and highlights the puzzle of adjacent conspecific colonies displaying sharply opposing survival outcomes."
+        },
+        {
+          "number": 15,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the most suitable heading for Paragraph C (Coral Bleaching):",
+          "options": [
+            "i. Practical barriers and hard thermal ceilings constraining assisted hardening",
+            "ii. How sub-lethal heat exposure trains corals to respond faster to future stress",
+            "iii. Why deep-sea hydrothermal vents cool adjacent tropical lagoons",
+            "iv. Contrasting bleaching fates among neighbouring colonies of the same species",
+            "v. Evidence that coral skeletons dissolve exclusively during winter spring tides",
+            "vi. Growth, reproductive, and immunity sacrifices linked to heat resilience"
+          ],
+          "accepted_answers": [
+            "ii",
+            "ii. How sub-lethal heat exposure trains corals to respond faster to future stress"
+          ],
+          "explanation": "Paragraph C details deliberate thermal priming using brief sub-lethal pulses that poise coral tissues for faster repair during subsequent heatwaves."
+        },
+        {
+          "number": 16,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the most suitable heading for Paragraph E (Coral Bleaching):",
+          "options": [
+            "i. Practical barriers and hard thermal ceilings constraining assisted hardening",
+            "ii. How sub-lethal heat exposure trains corals to respond faster to future stress",
+            "iii. Why deep-sea hydrothermal vents cool adjacent tropical lagoons",
+            "iv. Contrasting bleaching fates among neighbouring colonies of the same species",
+            "v. Evidence that coral skeletons dissolve exclusively during winter spring tides",
+            "vi. Growth, reproductive, and immunity sacrifices linked to heat resilience"
+          ],
+          "accepted_answers": [
+            "vi",
+            "vi. Growth, reproductive, and immunity sacrifices linked to heat resilience"
+          ],
+          "explanation": "Paragraph E outlines trade-offs including slower calcification, delayed sexual maturation, reduced gamete production, and heightened disease vulnerability."
+        },
+        {
+          "number": 17,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the most suitable heading for Paragraph F (Coral Bleaching):",
+          "options": [
+            "i. Practical barriers and hard thermal ceilings constraining assisted hardening",
+            "ii. How sub-lethal heat exposure trains corals to respond faster to future stress",
+            "iii. Why deep-sea hydrothermal vents cool adjacent tropical lagoons",
+            "iv. Contrasting bleaching fates among neighbouring colonies of the same species",
+            "v. Evidence that coral skeletons dissolve exclusively during winter spring tides",
+            "vi. Growth, reproductive, and immunity sacrifices linked to heat resilience"
+          ],
+          "accepted_answers": [
+            "i",
+            "i. Practical barriers and hard thermal ceilings constraining assisted hardening"
+          ],
+          "explanation": "Paragraph F examines operational scaling obstacles, hard temperature ceilings where protein denaturation occurs, and the necessity of global emissions cuts."
+        },
+        {
+          "number": 18,
+          "type": "TFNG",
+          "prompt": "Reciprocal fragment swaps in American Samoa confirmed that a coral's heat resistance is governed exclusively by fixed inherited DNA.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "FALSE"
+          ],
+          "explanation": "Paragraph B states that reciprocal transplant experiments proved heat resilience was not dictated solely by permanent genomic sequence, as relocated fore-reef clones acclimatised successfully."
+        },
+        {
+          "number": 19,
+          "type": "TFNG",
+          "prompt": "Epigenetic modifications can alter how coral genes are regulated without changing the actual nucleotide letters of the genome.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "TRUE"
+          ],
+          "explanation": "Paragraph D describes epigenetic tags such as DNA methylation and histone acetylation as regulating chromatin coiling without rewriting the underlying nucleotide sequence."
+        },
+        {
+          "number": 20,
+          "type": "TFNG",
+          "prompt": "Nursery-primed coral outplants have already restored more than half of the Caribbean's historic elkhorn reefs.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "NOT GIVEN"
+          ],
+          "explanation": "Paragraph A through Paragraph F make no mention of Caribbean elkhorn reef restoration percentages."
+        },
+        {
+          "number": 21,
+          "type": "FILL_BLANK",
+          "prompt": "Afternoon water temperature reached inside isolated shallow back-reef pools in American Samoa: ______ degrees Celsius (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "35",
+            "thirty-five",
+            "thirty five"
+          ],
+          "explanation": "Paragraph B records afternoon water temperatures climbing to thirty-five degrees Celsius in American Samoan back-reef pools."
+        },
+        {
+          "number": 22,
+          "type": "FILL_BLANK",
+          "prompt": "Heat-tolerant algal genus whose higher internal proportion can reinforce coral host priming: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "Durusdinium"
+          ],
+          "explanation": "Paragraph C identifies Durusdinium as the heat-tolerant algal genus that can reinforce host priming."
+        },
+        {
+          "number": 23,
+          "type": "FILL_BLANK",
+          "prompt": "Maximum percentage slowdown in skeletal calcification reported when corals host heat-tolerant symbionts during cooler months: ______ percent (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "30",
+            "thirty"
+          ],
+          "explanation": "Paragraph E states that hosting Durusdinium can reduce skeletal calcification rates by up to thirty percent during cooler months."
+        },
+        {
+          "number": 24,
+          "type": "FILL_BLANK",
+          "prompt": "Severe molecular breakdown suffered even by primed back-reef corals when sustained ocean anomalies reach three to four degrees Celsius: protein ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "denaturation"
+          ],
+          "explanation": "Paragraph F warns that sustained anomalies of three to four degrees Celsius trigger catastrophic protein denaturation even in primed back-reef veterans."
+        },
+        {
+          "number": 25,
+          "type": "MCQ",
+          "prompt": "How do thermally primed coral tissues remain prepared for a later heatwave without continuously draining energy during cool intervals?",
+          "options": [
+            "A. They expel all photosynthetic dinoflagellates permanently after the first warming pulse",
+            "B. They halt calcium carbonate deposition completely until winter currents return",
+            "C. They enter a poised transcriptional state that accelerates repair pathways upon re-heating",
+            "D. They release juvenile larvae that migrate instinctively toward shaded deep-reef walls"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. They enter a poised transcriptional state that accelerates repair pathways upon re-heating"
+          ],
+          "explanation": "Paragraph C notes that rather than keeping costly defensive genes continuously switched on, primed tissues settle into a poised transcriptional state enabling faster activation of repair cascades."
+        },
+        {
+          "number": 26,
+          "type": "MCQ",
+          "prompt": "What ecological drawback do reef scientists associate with aggressive thermal pre-conditioning protocols?",
+          "options": [
+            "A. Hardened colonies stop providing shelter for grazing parrotfish",
+            "B. Reduced calcification and depleted lipid reserves can weaken pathogen defence and cyclone recovery",
+            "C. Nursery heating permanently eliminates epigenetic plasticity in wild brooding populations",
+            "D. Outplanted fragments rapidly displace coastal mangrove seedlings"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Reduced calcification and depleted lipid reserves can weaken pathogen defence and cyclone recovery"
+          ],
+          "explanation": "Paragraph E warns that diverting energy and lipids lowers disease resistance against white-band pathogens and slows calcification needed for post-cyclone rebuilding."
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "title": "Passage 3: Registered Reports and Preprint Critique in Scientific Publishing (Q27–40)",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "For more than three centuries, anonymous pre-publication peer review has functioned as science's primary quality gatekeeper, yet metascientists increasingly contend that its conventional sequence inadvertently rewards distortion over dependability. Because traditional journals assess manuscripts only after experiments conclude and statistical tables are assembled, editors and referees exhibit a well-documented tilt toward dramatic, statistically significant breakthroughs over rigorous null findings. Operating under intense career pressure to land papers in high-status journals, investigators can slide—often unconsciously—into selective outcome reporting, retrofitting hypotheses after inspecting results (known as HARKing), or flexible analytical tweaking until borderline figures cross conventional significance thresholds. Meanwhile, methodologically sound studies generating inconclusive evidence disappear into the proverbial file drawer, systematically inflating published effect sizes across medicine, ecology, and psychology and wasting millions of dollars on unreplicable follow-up research."
+        },
+        {
+          "label": "B",
+          "text": "One of the most structured institutional remedies introduced over the past decade is the Registered Report format, now adopted by over three hundred peer-reviewed journals spanning cognitive neuroscience, conservation biology, and clinical medicine. Rather than awaiting final experimental outcomes, authors submit their theoretical rationale, statistical power calculations, and exact analytical workflow for Stage 1 peer review before gathering a single data point. Crucially, referee critiques arrive early enough to catch subtle confounding variables or underpowered sample sizes before laboratory resources are spent. When independent referees judge that the research question merits investigation and the design is rigorous enough to deliver informative evidence regardless of direction, the journal issues In-Principle Acceptance—a binding commitment to publish the eventual Stage 2 manuscript provided researchers adhere faithfully to their approved protocol. Comparative audits reveal a striking empirical shift: whereas roughly ninety-six percent of conventional psychology articles report confirmation of their primary hypothesis, fewer than forty-five percent of Registered Reports do so."
+        },
+        {
+          "label": "C",
+          "text": "Advancing alongside protocol pre-registration, open preprint repositories such as arXiv, bioRxiv, and medRxiv have separated initial scientific circulation from traditional journal gatekeeping entirely. By uploading full manuscripts publicly as soon as drafting finishes, research teams bypass editorial bottlenecks that routinely delay urgent findings for nine to eighteen months, allowing peers worldwide to inspect raw code, flag statistical bugs, and adapt new techniques within days. Dedicated overlay initiatives—including Peer Community In and PREreview—further strengthen this open infrastructure by attaching signed referee assessments directly alongside versioned preprints, turning previously invisible review labour into citable scholarly contributions. Advocates contend that transparent, community-wide scrutiny uncovers subtle methodological defects far more reliably than two time-pressed anonymous reviewers operating behind confidential editorial doors."
+        },
+        {
+          "label": "D",
+          "text": "Despite demonstrable gains in confirmatory discipline, thoughtful observers warn against turning Registered Reports into a mandatory blueprint for every domain of scholarship. Exploratory disciplines—such as field palaeontology, qualitative ethnography, or early-stage materials discovery—often hinge on unexpected observations that compel scientists to pivot experimental designs mid-course; squeezing genuinely open-ended inquiry into rigid pre-committed pipelines risks dampening serendipity or entangling unforeseen breakthroughs in procedural paperwork. Furthermore, doctoral candidates operating under tight three-year funding ceilings note that waiting several months for Stage 1 referee approval before beginning laboratory measurements can threaten graduation schedules and fellowship renewals. Even ardent supporters concede that Registered Reports excel chiefly in testing mature hypotheses, whereas exploratory investigations require transparent retrospective labelling rather than artificial pre-commitment."
+        },
+        {
+          "label": "E",
+          "text": "Unrestricted preprint circulation introduces equally sobering institutional vulnerabilities. During fast-moving public health emergencies, newsrooms and social-media commentators repeatedly broadcast dramatic preprint assertions—ranging from unverified therapeutic cures to faulty epidemiological projections—long before specialist scrutiny exposed severe sampling flaws. Although repositories now stamp prominent warning banners across unrefereed manuscripts, once sensational errors penetrate public discourse, subsequent withdrawals or versioned corrections seldom spread with matching velocity. Inside academia itself, the exponential surge of uncurated manuscripts also threatens to exhaust an already overburdened volunteer referee pool: senior experts receive dozens of unpaid review requests every month, fuelling legitimate concern that poorly structured open-critique platforms may lavish attention on fashionable controversies while leaving quieter specialist studies unexamined."
+        },
+        {
+          "label": "F",
+          "text": "Rather than casting conventional journals, Registered Reports, and preprint repositories as mutually exclusive camps, leading publishing reformers increasingly champion a modular publish-review-curate architecture. Under this layered approach—pioneered prominently by outlets such as eLife—initial manuscripts appear openly as versioned preprints, confirmatory trials undergo Stage 1 protocol evaluation prior to data collection, and independent scholarly communities append transparent peer critiques and evolving editorial syntheses over time. Readers can therefore inspect both raw findings and structured expert evaluations side by side instead of relying on an opaque journal brand name as a proxy for rigour. Shifting academic prestige away from opaque binary accept-or-reject verdicts toward verifiable methodological craftsmanship will not occur spontaneously: university promotion boards and national grant councils must redesign how they reward open data, peer critique, and replication studies. Aligning professional incentives with transparent verification nevertheless offers modern science its most viable path toward rebuilding enduring public credibility."
+        }
+      ],
+      "questions": [
+        {
+          "number": 27,
+          "type": "YNNG",
+          "prompt": "Judging manuscripts solely after experimental outcomes are visible encourages researchers to prioritise dramatic positive claims over rigorous inconclusive work.",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "YES"
+          ],
+          "explanation": "Paragraph A argues that assessing manuscripts only after data collection fosters preference for dramatic significant breakthroughs over rigorous null findings, driving selective reporting and the file drawer effect."
+        },
+        {
+          "number": 28,
+          "type": "YNNG",
+          "prompt": "Once a journal issues In-Principle Acceptance, editors may still refuse the final Stage 2 paper simply because the gathered data disproved the initial hypothesis.",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "NO"
+          ],
+          "explanation": "Paragraph B defines In-Principle Acceptance as a binding commitment to publish the Stage 2 manuscript regardless of outcome direction, provided researchers follow their approved protocol."
+        },
+        {
+          "number": 29,
+          "type": "YNNG",
+          "prompt": "Imposing strict pre-commitment rules across every field of study could hamper unplanned breakthroughs in exploratory research.",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "YES"
+          ],
+          "explanation": "Paragraph D warns that forcing genuinely open-ended exploratory inquiry into rigid pre-committed pipelines risks dampening serendipity and entangling unforeseen breakthroughs."
+        },
+        {
+          "number": 30,
+          "type": "YNNG",
+          "prompt": "European science ministries now compel every publicly funded doctoral candidate to upload thesis chapters to bioRxiv before graduation.",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "NOT GIVEN"
+          ],
+          "explanation": "Paragraph A through Paragraph F never mention European ministries mandating bioRxiv uploads for doctoral theses."
+        },
+        {
+          "number": 31,
+          "type": "YNNG",
+          "prompt": "Meaningful reform in scholarly publishing depends on tenure committees and grant agencies changing how they evaluate verification and replication work.",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "YES"
+          ],
+          "explanation": "Paragraph F states that shifting prestige will not occur spontaneously and that university promotion boards and national grant councils must redesign how they reward open data, peer critique, and replication."
+        },
+        {
+          "number": 32,
+          "type": "FILL_BLANK",
+          "prompt": "Informal phrase describing where sound studies with inconclusive findings disappear under traditional publishing: the ______ (TWO WORDS)",
+          "options": [],
+          "accepted_answers": [
+            "file drawer"
+          ],
+          "explanation": "Paragraph A states that methodologically sound inconclusive studies disappear into the proverbial file drawer."
+        },
+        {
+          "number": 33,
+          "type": "FILL_BLANK",
+          "prompt": "Approximate share of standard psychology articles reporting support for their primary hypothesis in comparative audits: ______ percent (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "96",
+            "ninety-six",
+            "ninety six"
+          ],
+          "explanation": "Paragraph B notes that roughly ninety-six percent of conventional psychology articles report confirmation of their primary hypothesis."
+        },
+        {
+          "number": 34,
+          "type": "FILL_BLANK",
+          "prompt": "Shortest duration in months by which conventional editorial bottlenecks routinely hold back urgent research findings: ______ months (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "9",
+            "nine"
+          ],
+          "explanation": "Paragraph C notes that editorial bottlenecks routinely delay urgent findings for nine to eighteen months."
+        },
+        {
+          "number": 35,
+          "type": "FILL_BLANK",
+          "prompt": "Typical funding timeframe that makes lengthy Stage 1 protocol review stressful for doctoral candidates: ______-year (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "3",
+            "three"
+          ],
+          "explanation": "Paragraph D mentions doctoral candidates operating under tight three-year funding ceilings."
+        },
+        {
+          "number": 36,
+          "type": "FILL_BLANK",
+          "prompt": "Publishing outlet highlighted for pioneering the modular publish-review-curate model: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "eLife"
+          ],
+          "explanation": "Paragraph F credits eLife with pioneering the layered publish-review-curate approach."
+        },
+        {
+          "number": 37,
+          "type": "MCQ",
+          "prompt": "How does Stage 1 evaluation in a Registered Report differ fundamentally from conventional journal review?",
+          "options": [
+            "A. Referees inspect only bibliographic citations and funding disclosures",
+            "B. Authors must publish raw datasets publicly before drafting a hypothesis",
+            "C. Editors restrict submissions solely to studies previously debated on social media",
+            "D. Referees evaluate the study's rationale and analytical workflow before data collection begins"
+          ],
+          "accepted_answers": [
+            "D",
+            "D. Referees evaluate the study's rationale and analytical workflow before data collection begins"
+          ],
+          "explanation": "Paragraph B explains that in Stage 1 peer review, authors submit their theoretical rationale, power calculations, and analytical workflow before gathering a single data point."
+        },
+        {
+          "number": 38,
+          "type": "MCQ",
+          "prompt": "What benefit do supporters claim for overlay review initiatives linked to preprint repositories?",
+          "options": [
+            "A. Open, signed community critique detects subtle methodological errors more reliably than closed review",
+            "B. Automated software replaces specialist referees completely within forty-eight hours",
+            "C. Journalists are legally barred from quoting preprints until signed reviews appear",
+            "D. Researchers avoid sharing raw analytical code while retaining rapid publication"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Open, signed community critique detects subtle methodological errors more reliably than closed review"
+          ],
+          "explanation": "Paragraph C notes that overlay platforms attach signed referee assessments to preprints, and advocates argue transparent community scrutiny uncovers defects more reliably than two confidential reviewers."
+        },
+        {
+          "number": 39,
+          "type": "MCQ",
+          "prompt": "What hazard of open preprint circulation became especially visible during rapid public health crises?",
+          "options": [
+            "A. Preprint servers suspended uploads whenever daily submissions doubled",
+            "B. Volunteer reviewers refused to assess epidemiological preprints without fees",
+            "C. Newsrooms amplified flawed unvetted claims much faster than later corrections could travel",
+            "D. University libraries blocked clinicians from accessing open-access archives"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Newsrooms amplified flawed unvetted claims much faster than later corrections could travel"
+          ],
+          "explanation": "Paragraph E explains that newsrooms and social-media commentators broadcast flawed preprint assertions during health emergencies, while subsequent withdrawals seldom spread at comparable velocity."
+        },
+        {
+          "number": 40,
+          "type": "MCQ",
+          "prompt": "Which summary best reflects the writer's overall stance across the passage?",
+          "options": [
+            "A. Confidential pre-publication peer review works smoothly and needs no structural change",
+            "B. Blending protocol pre-registration, open preprints, and reformed career incentives offers the soundest path forward",
+            "C. Exploratory disciplines should abandon qualitative fieldwork in favour of pre-registered clinical trials",
+            "D. Open preprint archives should be dismantled to shield the public from preliminary scientific errors"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Blending protocol pre-registration, open preprints, and reformed career incentives offers the soundest path forward"
+          ],
+          "explanation": "Paragraph A through Paragraph F weigh the strengths and drawbacks of each mechanism and conclude in Paragraph F that a layered publish-review-curate model backed by reformed incentives is the most credible path."
+        }
+      ]
+    }
+  ]
+}

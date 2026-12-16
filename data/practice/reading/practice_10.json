@@ -1,0 +1,501 @@
+{
+  "mock_number": 10,
+  "exam_standard": "2026 CD-IELTS",
+  "pool_type": "practice_bank",
+  "difficulty_tier": "hard_band9",
+  "slug": "academic-hard-practice-10",
+  "title": "Hard Practice 10 — Early Modern Seed Catalogues, Abyssal Brine Pools & Aesthetic Fluency",
+  "exam_track": "Academic",
+  "duration_minutes": 60,
+  "passages_json": [
+    {
+      "id": "p1",
+      "title": "Passage 1: Botanical Acclimatisation Networks in Eighteenth-Century Nursery Catalogues (Q1–13)",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "During the eighteenth century, maritime trade and imperial surveying flooded European ports with unfamiliar seeds, bulbs, and woody cuttings collected from North America, the Cape Colony, and East Asia. While royal botanic gardens at Kew, Leiden, and Paris enjoyed aristocratic patronage and lasting scholarly fame, historian of botany Sarah Easterby-Smith argues that commercial plant nurseries functioned as an equally decisive yet frequently overlooked engine of botanical acclimatisation. Their printed sale catalogues—dense octavo pamphlets pairing Latin binomials with vernacular names, hardiness ratings, and soil instructions—converted private curiosity cabinets into distributed horticultural testing networks. Between 1730 and 1795, London's leading nursery firms, notably the Vineyard Nursery in Hammersmith and James Gordon's Mile End establishment, more than tripled their listed inventories of hardy North American shrubs and evergreens, circulating empirical survival observations far more swiftly than sluggish academic monographs could manage. Crucially, these printed lists also anchored commercial reputation, signalling to distant country gentry which speculative introductions had survived real English winters."
+        },
+        {
+          "label": "B",
+          "text": "Commercial growers could not simply scatter continental-climate or subtropical seeds onto damp English clay and expect reliable germination. Printed catalogues therefore doubled as condensed technical manuals encoding geographical provenance, flowering windows, and winter shelter specifications. At Hammersmith, partners James Lee and Lewis Kennedy refined stratified seed-beds—combining washed river sand, decayed oak leaf mould, and gentle bottom warmth from fermenting tanners' bark—to replicate the winter dormancy cycles demanded by Appalachian magnolias and rhododendrons. Surviving nursery ledgers reveal that growers systematically trialled newly arrived taxa across three microclimatic exposure tiers: heated stove-houses, unheated glass frames, and open north-facing borders. Whenever an exotic shrub endured two consecutive winters outdoors without glass shelter, subsequent catalogue editions quietly shifted its classification from 'greenhouse rarity' to 'hardy ornamental,' typically slashing retail prices by up to 60 percent and stimulating vigorous demand among provincial estate owners."
+        },
+        {
+          "label": "C",
+          "text": "Supporting every metropolitan sale list was a fragile transatlantic supply chain linking London dealers to field collectors such as Philadelphia Quaker naturalist John Bartram. Rather than trading exclusively in pressed herbarium sheets, commercial nurseries underwrote annual autumn 'seed boxes'—nailed pine crates layered with damp sphagnum moss, beeswax-dipped acorns, and dormant rootstocks—timed to cross the Atlantic just ahead of British winter sowing. Because maritime crossings routinely stretched across six to ten weeks, salt spray, bilge dampness, and shipboard rodents decimated delicate botanical cargo; surviving consignment accounts indicate that fewer than one-third of fleshy woodland seeds remained viable when unloaded along the Thames at Gravesend. To counter such severe attrition, London merchants supplied collectors with standardised moisture-packing instructions and bartered European printed catalogues, brass pocket lenses, and grafted orchard saplings in exchange for freshly gathered American woodland seed. Correspondence preserved in merchant copybooks further reveals how dealers begged ship captains to stow crates high above foul bilge decks and shield resinous pine seams from blistering deck sunlight."
+        },
+        {
+          "label": "D",
+          "text": "As commercial catalogues grew more authoritative, they elicited an ambivalent reception from university botanists and orthodox Linnaean taxonomists. On one hand, prominent figures including Carl Linnaeus and Joseph Banks routinely consulted nursery lists to monitor newly introduced flora, acknowledging that commercial plantsmen frequently coaxed rare Cape heaths and Australian banksias into bloom years before institutional gardens managed the feat. On the other hand, scholarly purists complained that profit-driven catalogues undermined nomenclatural rigour by coining grandiose Latinised trade epithets for minor garden sports simply to extract higher fees from competitive landowners. Historian Margaret Meredith warns, however, against caricaturing this tension as a stark battle between pure science and mercenary retail: numerous eminent nurserymen corresponded regularly with Royal Society fellows, co-authored illustrated botanical treatises, and donated dried voucher specimens to public herbaria to substantiate their plant names."
+        },
+        {
+          "label": "E",
+          "text": "Despite remarkable practical ingenuity, eighteenth-century acclimatisation rested heavily on a flawed physiological premise—widely termed 'gradual hardening'—which supposed that tender perennials could progressively acquire heritable cold tolerance if raised across successive generations in cooler latitudes. Ambitious nurserymen invested substantial capital moving subtropical camellias and citrus seedlings incrementally northward from mild Cornish valleys toward walled Scottish estates, trusting that induced resilience would stabilise in descendant seed. Brutal weather events such as the severe continental freeze of 1788–1789 shattered this expectation, annihilating decades of purportedly hardened plantings overnight across Britain and northern France. Nineteenth-century plant physiologists eventually recognised that apparent acclimatisation stemmed primarily from selecting naturally frost-tolerant ecotypes harvested at higher elevations, combined with astute microclimatic husbandry—south-facing brick heat-traps, insulated root mulches, and fast-draining gravel—rather than biological adaptation acquired within a single cultivated lineage."
+        },
+        {
+          "label": "F",
+          "text": "In the twenty-first century, digitised eighteenth-century nursery catalogues have emerged as unexpected empirical archives for historical ecologists and urban foresters tracing centuries of human-assisted species redistribution. By cross-referencing earliest commercial sale dates against county floras and preserved herbarium sheets, researchers can differentiate deliberate horticultural escapes—such as dense invasive rhododendron thickets colonising western British woodlands—from accidental introductions arriving in maritime ballast soil. Equally valuable are the pencilled marginal annotations recorded by provincial head gardeners, which chronicle historic blooming schedules and late-spring frost losses decades before standardised national weather networks existed. Comparative analysis of consecutive editions even allows biogeographers to reconstruct how quickly specific woody ornamentals migrated from metropolitan glasshouses into rural hedgerows and parklands. Far from disposable promotional ephemera, these weathered price pamphlets preserve the record of an early, decentralised experimental infrastructure—one whose commercial trial-and-error reshaped temperate landscapes worldwide while exposing the enduring evolutionary boundaries of botanical transplantation."
+        }
+      ],
+      "questions": [
+        {
+          "number": 1,
+          "type": "TFNG",
+          "prompt": "According to Sarah Easterby-Smith, private commercial nurseries played a less prominent role in historical accounts of plant acclimatisation than royal botanic institutions.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["TRUE"],
+          "explanation": "Paragraph A notes that while royal gardens enjoyed lasting scholarly fame, Easterby-Smith argues commercial nurseries were an equally decisive yet frequently overlooked engine of acclimatisation."
+        },
+        {
+          "number": 2,
+          "type": "TFNG",
+          "prompt": "At the Vineyard Nursery, Lee and Kennedy refused to test newly imported woody plants outside heated glass structures.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["FALSE"],
+          "explanation": "Paragraph B states that nursery ledgers show growers trialled newly arrived taxa across heated stove-houses, unheated glass frames, and open north-facing borders."
+        },
+        {
+          "number": 3,
+          "type": "TFNG",
+          "prompt": "John Bartram received higher financial payments from Parisian botanical societies than from his London commercial partners.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["NOT GIVEN"],
+          "explanation": "Paragraph C identifies John Bartram as a Philadelphia collector supplying London nurseries and notes bartered goods, but never compares his earnings from Parisian societies."
+        },
+        {
+          "number": 4,
+          "type": "TFNG",
+          "prompt": "Margaret Meredith contends that treating eighteenth-century commercial horticulture and academic botany as wholly antagonistic spheres is misleading.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["TRUE"],
+          "explanation": "Paragraph D states Meredith warns against caricaturing the tension as a stark battle between pure science and mercenary retail, citing nurserymen's collaborations with Royal Society fellows."
+        },
+        {
+          "number": 5,
+          "type": "TFNG",
+          "prompt": "Later nineteenth-century researchers verified that cultivating subtropical trees in progressively colder British gardens permanently altered the genetic frost resistance of their seeds.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["FALSE"],
+          "explanation": "Paragraph E explains that nineteenth-century physiologists attributed apparent acclimatisation to selecting naturally cold-hardy ecotypes and microclimatic husbandry, rather than biological adaptation acquired within a single lineage."
+        },
+        {
+          "number": 6,
+          "type": "FILL_BLANK",
+          "prompt": "Compact printed book format typically adopted for eighteenth-century nursery sale lists combining botanical names with cultivation advice: ______ pamphlets (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["octavo"],
+          "explanation": "Paragraph A describes commercial sale catalogues as dense octavo pamphlets pairing Latin binomials with vernacular names and soil instructions."
+        },
+        {
+          "number": 7,
+          "type": "FILL_BLANK",
+          "prompt": "Maximum price drop observed when a nursery reclassified an imported specimen from a greenhouse rarity to a hardy outdoor plant: up to ______ percent (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": ["60"],
+          "explanation": "Paragraph B notes that reclassifying a species to hardy ornamental typically slashed retail prices by up to 60 percent."
+        },
+        {
+          "number": 8,
+          "type": "FILL_BLANK",
+          "prompt": "Damp botanical packing substance layered inside transatlantic pine shipping crates alongside wax-coated acorns: ______ moss (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["sphagnum"],
+          "explanation": "Paragraph C reports that autumn seed boxes were pine crates layered with damp sphagnum moss, beeswax-dipped acorns, and dormant rootstocks."
+        },
+        {
+          "number": 9,
+          "type": "FILL_BLANK",
+          "prompt": "Public botanical reference collections to which prominent nurserymen sent dried voucher specimens to validate their taxonomy: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["herbaria"],
+          "explanation": "Paragraph D notes eminent nurserymen donated dried voucher specimens to public herbaria to substantiate their plant names."
+        },
+        {
+          "number": 10,
+          "type": "FILL_BLANK",
+          "prompt": "Mistaken eighteenth-century theory claiming delicate imported plants could transmit progressively acquired cold tolerance to future offspring: ______ (NO MORE THAN TWO WORDS)",
+          "options": [],
+          "accepted_answers": ["gradual hardening"],
+          "explanation": "Paragraph E identifies this flawed physiological premise as 'gradual hardening'."
+        },
+        {
+          "number": 11,
+          "type": "MCQ",
+          "prompt": "Why did fewer than one-third of fleshy North American woodland seeds remain viable after reaching Gravesend?",
+          "options": [
+            "A. Collectors deliberately delayed autumn shipments until British winter soils froze solid",
+            "B. Beeswax coatings suffocated dormant rootstocks before crates left Philadelphia",
+            "C. Prolonged ocean voyages exposed crates to seawater spray, bilge moisture, and rats",
+            "D. Royal customs officials quarantined commercial pine boxes for six to ten weeks"
+          ],
+          "accepted_answers": ["C", "C. Prolonged ocean voyages exposed crates to seawater spray, bilge moisture, and rats"],
+          "explanation": "Paragraph C explains that crossings lasting six to ten weeks exposed fragile seed boxes to salt spray, bilge dampness, and shipboard rodents."
+        },
+        {
+          "number": 12,
+          "type": "MCQ",
+          "prompt": "What specific criticism did Linnaean academic purists level against eighteenth-century nursery catalogues?",
+          "options": [
+            "A. Dealers invented impressive Latinised names for minor varieties to justify inflated prices",
+            "B. Nurserymen refused to let university scholars inspect flowering Cape heaths",
+            "C. Commercial lists omitted vernacular English names needed by estate gardeners",
+            "D. Growers failed to publish catalogues quickly enough to keep pace with monographs"
+          ],
+          "accepted_answers": ["A", "A. Dealers invented impressive Latinised names for minor varieties to justify inflated prices"],
+          "explanation": "Paragraph D states scholarly purists complained profit-driven catalogues coined grandiose Latinised trade epithets for minor garden sports to extract higher fees."
+        },
+        {
+          "number": 13,
+          "type": "MCQ",
+          "prompt": "According to Paragraph F, how do modern historical ecologists utilise pencilled marginal notes in surviving nursery catalogues?",
+          "options": [
+            "A. To reconstruct shipping tariffs paid by Thames customs brokers",
+            "B. To trace the genetic lineage of sterile greenhouse hybrids",
+            "C. To identify which ballast soils originated in East Asian ports",
+            "D. To document early blooming times and frost damage predating official weather records"
+          ],
+          "accepted_answers": ["D", "D. To document early blooming times and frost damage predating official weather records"],
+          "explanation": "Paragraph F notes that pencilled annotations by provincial head gardeners chronicle historic blooming schedules and late-spring frost losses prior to standardised national weather networks."
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "title": "Passage 2: Hypersaline Halocline Ecosystems Surrounding Deep-Sea Methane Seeps (Q14–26)",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Along the continental slopes of the Gulf of Mexico, the Red Sea, and the eastern Mediterranean, buried tectonic salt formations slowly dissolve into overlying bottom currents, pooling inside seabed depressions as submerged lakes of hypersaline brine. Because these dense fluids hold three to eight times the salt load of surrounding ocean water—frequently surpassing 250 grams of dissolved salt per litre—they resist vertical mixing, establishing razor-sharp density interfaces termed haloclines. To submersible pilots hovering just above the boundary, an abyssal brine pool creates a startling optical mirage: gentle ripples shimmer across a distinct liquid shoreline encrusted with pale barite minerals, while buoyant research vehicles literally rebound off the denser layer like a stone skipping across a pond. Acoustic sonar pulses even reflect off the liquid interface as though striking solid bedrock. Beneath that reflective surface, however, complete oxygen depletion, toxic hydrogen sulphide, and crushing osmotic pressure bar virtually all multicellular marine life."
+        },
+        {
+          "label": "B",
+          "text": "Although the interior of an abyssal brine basin functions as a hostile chemical trap, its outer rim and narrow transitional halocline power some of the most metabolically productive habitats in the deep sea. Upward-migrating thermogenic or microbial methane rises steadily through fractured salt domes, dissolving inside the anoxic brine before diffusing across the sharp density boundary into oxygenated bottom water. Precisely within this centimetre-scale redox zone, dense microbial consortia couple the anaerobic oxidation of methane with seawater sulphate reduction. Working in close syntrophic partnership, methanotrophic archaea and sulphate-reducing bacteria extract chemical energy in total darkness, precipitating sprawling pavements of authigenic carbonate rock while releasing abundant hydrogen sulphide that sustains adjacent benthic food webs far removed from surface photosynthesis. Geochemical flux measurements further confirm that this thin microbial biofilter intercepts a substantial fraction of ascending seafloor methane before it can escape into the overlying water column."
+        },
+        {
+          "label": "C",
+          "text": "Encircling the margins of Gulf of Mexico pools such as Brine Pool NR-1, tightly packed beds of golden bathymodiolin mussels crowd right up to the caustic shoreline, anchoring to carbonate crusts merely centimetres above lethal hypersaline fluid. Unlike shallow coastal bivalves dependent on sinking algal detritus, these deep-sea mussels obtain most of their nutrition from intracellular methanotrophic bacteria housed inside specialised gill cells termed bacteriocytes. By drawing methane-laced seawater continuously across enlarged gills, the host delivers dissolved gas and oxygen to its microbial symbionts in exchange for fixed organic carbon. Field transects led by ecologist Erik Cordes reveal remarkably steep micro-zonation across these beds: mussels colonising the lower lip risk osmotic desiccation whenever internal waves slosh brine over the rim, whereas individuals settled a few metres upslope dwindle as dissolved methane plummets steeply with distance. Remarkably, these dense bivalve mats also shelter dozens of tiny endemic polychaete worms, limpets, and amphipods wedged safely between living shells."
+        },
+        {
+          "label": "D",
+          "text": "Because chemosynthetic mussel reefs accumulate biomass densities hundreds of times higher than neighbouring muddy abyssal plains, brine-pool shorelines act as energetic magnets drawing mobile background fauna—including cutthroat eels, king crabs, and deep-sea squat lobsters—that descend to graze on bacterial films or scavenge weakened invertebrates. Yet foraging beside a halocline carries fatal physiological risk. Time-lapse benthic camera arrays stationed along Red Sea brine pools repeatedly capture over-ambitious crustaceans and fish straying below the shimmering density interface, where instantaneous osmotic shock and anoxia trigger toxic narcosis within seconds. Unable to swim back up through the viscous salt layer, paralysed carcasses remain pickled almost indefinitely inside the sterile brine, forming stark 'ring-of-death' margins along the basin floor while slowly feeding halophilic microbial decomposers. Intriguingly, high-definition ROV footage suggests that certain benthic eels learn to hover just above the salt-water meniscus, darting briefly downward to snatch stunned prey before retreating rapidly into oxygenated water."
+        },
+        {
+          "label": "E",
+          "text": "Marine microbiologists remain actively divided over whether the specialised prokaryotes thriving inside brine-pool haloclines constitute isolated evolutionary relicts or cosmopolitan opportunists seeded continuously by deep-ocean circulation. Metagenomic surveys of eastern Mediterranean hypersaline basins—especially the magnesium-chloride-dominated Discovery Basin—have uncovered deeply divergent archaeal clades capable of surviving chaotropic salt ions that ordinarily destabilise cellular proteins. Advocates of an 'island endemism' model contend that extreme ionic chemistry erects near-impenetrable dispersal barriers between basins, fostering independent local speciation. Conversely, deep-sea microbiologist Antje Boetius and collaborators emphasise that intermittent brine-overflow eddies, hydrothermal plumes, and dormant spores transported along abyssal currents preserve detectable gene flow among distant seeps, arguing that strict local environmental filtering—rather than absolute geographic isolation—governs each halocline's distinct microbial composition. Resolving this biogeographical debate now relies on single-cell genome sequencing across unmapped basins in both the Red Sea and South Atlantic."
+        },
+        {
+          "label": "F",
+          "text": "Beyond illuminating the biochemical boundaries of terrestrial habitability, hypersaline seep margins have become prized analogue sites for planetary scientists evaluating life's prospects across ice-covered ocean worlds such as Europa and Enceladus. Because subsurface extraterrestrial oceans are thought to maintain chemically stratified, briny water layers shielded from sunlight, studying how halocline biofilms reconcile severe osmotic stress with chemosynthetic energy capture directly guides sensor design for future plume-sampling spacecraft. At the same time, benthic conservationists warn that expanding ultra-deep hydrocarbon drilling and prospective seabed mineral extraction could disrupt fragile brine-pool rims before their endemic biochemistry is even inventoried. Given that authigenic carbonate formation and slow-growing tubeworm colonisation unfold over centuries, mechanical sediment smothering or altered subsurface fluid conduits could obliterate localised seep communities far faster than natural dispersal can rebuild them. Establishing precautionary buffer zones around documented halocline habitats therefore represents a rare convergence of marine conservation and astrobiological stewardship."
+        }
+      ],
+      "questions": [
+        {
+          "number": 14,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the best heading for Paragraph B (Hypersaline Halocline Ecosystems):",
+          "options": [
+            "i. Symbiotic bivalves balancing toxicity against dwindling gas supply along pool rims",
+            "ii. Astrobiological research value contrasted with industrial seabed threats",
+            "iii. Fatal foraging hazards along nutrient-rich abyssal oases",
+            "iv. Light-free microbial chemistry driving mineral pavements and local food webs",
+            "v. Why surface algal blooms fail to reach Mediterranean salt domes",
+            "vi. Competing explanations for microbial distinctiveness across distant brine basins"
+          ],
+          "accepted_answers": ["iv", "iv. Light-free microbial chemistry driving mineral pavements and local food webs"],
+          "explanation": "Paragraph B describes how syntrophic archaea and bacteria couple anaerobic methane oxidation with sulphate reduction in darkness, precipitating authigenic carbonate pavements and releasing sulphide."
+        },
+        {
+          "number": 15,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the best heading for Paragraph C (Hypersaline Halocline Ecosystems):",
+          "options": [
+            "i. Symbiotic bivalves balancing toxicity against dwindling gas supply along pool rims",
+            "ii. Astrobiological research value contrasted with industrial seabed threats",
+            "iii. Fatal foraging hazards along nutrient-rich abyssal oases",
+            "iv. Light-free microbial chemistry driving mineral pavements and local food webs",
+            "v. Why surface algal blooms fail to reach Mediterranean salt domes",
+            "vi. Competing explanations for microbial distinctiveness across distant brine basins"
+          ],
+          "accepted_answers": ["i", "i. Symbiotic bivalves balancing toxicity against dwindling gas supply along pool rims"],
+          "explanation": "Paragraph C details bathymodiolin mussels hosting methanotrophic bacteria and Erik Cordes's micro-zonation trade-off between brine waves and dropping methane levels."
+        },
+        {
+          "number": 16,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the best heading for Paragraph E (Hypersaline Halocline Ecosystems):",
+          "options": [
+            "i. Symbiotic bivalves balancing toxicity against dwindling gas supply along pool rims",
+            "ii. Astrobiological research value contrasted with industrial seabed threats",
+            "iii. Fatal foraging hazards along nutrient-rich abyssal oases",
+            "iv. Light-free microbial chemistry driving mineral pavements and local food webs",
+            "v. Why surface algal blooms fail to reach Mediterranean salt domes",
+            "vi. Competing explanations for microbial distinctiveness across distant brine basins"
+          ],
+          "accepted_answers": ["vi", "vi. Competing explanations for microbial distinctiveness across distant brine basins"],
+          "explanation": "Paragraph E contrasts the 'island endemism' hypothesis with Antje Boetius's argument for ongoing gene flow plus local environmental filtering."
+        },
+        {
+          "number": 17,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the best heading for Paragraph F (Hypersaline Halocline Ecosystems):",
+          "options": [
+            "i. Symbiotic bivalves balancing toxicity against dwindling gas supply along pool rims",
+            "ii. Astrobiological research value contrasted with industrial seabed threats",
+            "iii. Fatal foraging hazards along nutrient-rich abyssal oases",
+            "iv. Light-free microbial chemistry driving mineral pavements and local food webs",
+            "v. Why surface algal blooms fail to reach Mediterranean salt domes",
+            "vi. Competing explanations for microbial distinctiveness across distant brine basins"
+          ],
+          "accepted_answers": ["ii", "ii. Astrobiological research value contrasted with industrial seabed threats"],
+          "explanation": "Paragraph F links hypersaline seeps to astrobiological missions targeting Europa and Enceladus while warning of threats from deep hydrocarbon drilling and seabed extraction."
+        },
+        {
+          "number": 18,
+          "type": "TFNG",
+          "prompt": "Because dense seabed brines blend rapidly with normal abyssal currents, halocline boundaries tend to blur over several tens of metres.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["FALSE"],
+          "explanation": "Paragraph A states dense brines resist vertical mixing and form razor-sharp density interfaces, and Paragraph B refers to a centimetre-scale redox zone."
+        },
+        {
+          "number": 19,
+          "type": "TFNG",
+          "prompt": "Bathymodiolin mussel populations around Brine Pool NR-1 have been harvested experimentally by pharmaceutical firms seeking salt-resistant enzymes.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["NOT GIVEN"],
+          "explanation": "Paragraph C discusses bathymodiolin mussels at Brine Pool NR-1 and their gill symbionts, with no mention of pharmaceutical harvesting."
+        },
+        {
+          "number": 20,
+          "type": "TFNG",
+          "prompt": "Video recordings from deep-sea vehicles suggest that some bottom-dwelling eels can dip momentarily into the hypersaline layer to seize incapacitated prey before withdrawing.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["TRUE"],
+          "explanation": "Paragraph D notes high-definition ROV footage suggests certain benthic eels hover above the meniscus and dart briefly downward to snatch stunned prey before retreating into oxygenated water."
+        },
+        {
+          "number": 21,
+          "type": "FILL_BLANK",
+          "prompt": "Concentration of dissolved salt routinely exceeded inside dense deep-sea brine pools: over ______ grams per litre (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": ["250"],
+          "explanation": "Paragraph A reports that dense brine fluids frequently surpass 250 grams of dissolved salt per litre."
+        },
+        {
+          "number": 22,
+          "type": "FILL_BLANK",
+          "prompt": "Type of solid rock pavements formed at the halocline as anaerobic microbial partnerships oxidise rising methane: authigenic ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["carbonate"],
+          "explanation": "Paragraph B states methanotrophic archaea and sulphate-reducing bacteria precipitate sprawling pavements of authigenic carbonate rock."
+        },
+        {
+          "number": 23,
+          "type": "FILL_BLANK",
+          "prompt": "Specialised gill cells inside deep-sea seep mussels that harbour internal methane-consuming bacterial partners: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["bacteriocytes"],
+          "explanation": "Paragraph C explains that seep mussels house intracellular methanotrophic bacteria inside specialised gill cells termed bacteriocytes."
+        },
+        {
+          "number": 24,
+          "type": "FILL_BLANK",
+          "prompt": "Acute physiological condition triggered within seconds when foraging fish or crustaceans stray beneath the density interface: toxic ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["narcosis"],
+          "explanation": "Paragraph D states instantaneous osmotic shock and anoxia trigger toxic narcosis within seconds."
+        },
+        {
+          "number": 25,
+          "type": "MCQ",
+          "prompt": "How does Antje Boetius's interpretation of halocline microbial communities differ from the 'island endemism' model in Paragraph E?",
+          "options": [
+            "A. She denies that chaotropic magnesium-chloride salts exist inside Mediterranean basins",
+            "B. She claims hydrothermal plumes destroy dormant microbial spores before they reach new seeps",
+            "C. She attributes archaeal divergence solely to recent contamination by research submersibles",
+            "D. She proposes that ocean currents sustain gene flow while local chemistry filters which lineages thrive"
+          ],
+          "accepted_answers": ["D", "D. She proposes that ocean currents sustain gene flow while local chemistry filters which lineages thrive"],
+          "explanation": "Paragraph E explains Boetius and collaborators emphasise detectable gene flow via overflow eddies, plumes, and spores, with strict local environmental filtering governing community composition."
+        },
+        {
+          "number": 26,
+          "type": "MCQ",
+          "prompt": "Why do benthic conservationists express particular alarm about offshore drilling and seabed mining near brine pools in Paragraph F?",
+          "options": [
+            "A. Industrial vessels routinely puncture the halocline and drain hypersaline salt layers into surface waters",
+            "B. Slow carbonate formation and colonisation mean disturbed seep communities cannot rapidly recover",
+            "C. Subsurface extraction threatens to eliminate sunlight needed by bathymodiolin gill bacteria",
+            "D. Drilling vibrations immediately trigger toxic narcosis across all neighbouring abyssal plains"
+          ],
+          "accepted_answers": ["B", "B. Slow carbonate formation and colonisation mean disturbed seep communities cannot rapidly recover"],
+          "explanation": "Paragraph F notes authigenic carbonate formation and tubeworm colonisation unfold over centuries, so sediment smothering or altered fluid conduits could obliterate communities far faster than natural dispersal can rebuild them."
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "title": "Passage 3: Processing Fluency vs Productive Friction in Contemporary Visual Art (Q27–40)",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Why do certain visual compositions spark an instantaneous rush of pleasure while others provoke initial discomfort that slowly deepens into enduring fascination? Over the past two decades, cognitive psychologists led by Rolf Reber, Norbert Schwarz, and Piotr Winkielman have advanced the 'processing fluency' hypothesis, proposing that aesthetic liking rises directly with the speed and ease with which the brain extracts perceptual and conceptual order from an image. Within this framework, classical markers of beauty—bilateral symmetry, crisp figure-ground contrast, recurring rhythmic motifs, and familiar prototypes—lighten neural computational demands, generating a subtle positive affective cue that viewers unconsciously attribute to the artwork itself. Laboratory studies recording facial electromyography confirm that even brief flashes of symmetrical, high-contrast patterns elicit minute, involuntary twitches of the zygomaticus cheek muscle linked to smiling, offering neat physiological backing for fluency-driven accounts of visual appeal. Commercial designers and advertisers quickly adopted these findings, systematically tuning typography, packaging contours, and colour contrast to maximise effortless visual legibility."
+        },
+        {
+          "label": "B",
+          "text": "Yet art historians and museum curators have repeatedly highlighted an awkward blind spot in strict fluency theories: if effortless perceptual decoding alone determined aesthetic merit, contemporary galleries would showcase little beyond tranquil pastoral scenes and symmetrical ornament rather than fractured cubist portraits, austere monochrome canvases, or unsettling conceptual installations. Indeed, visitor-tracking surveys across major European modern art museums show that audiences routinely describe high-fluency decorative prints as 'pleasant' yet judge them shallow, while lingering far longer before ambiguous, visually discordant pieces that provoke initial bewilderment. Clearly, an explanatory model equating beauty linearly with cognitive ease struggles to account for why viewers voluntarily gravitate toward demanding cinema, dissonant orchestral scores, and optically jarring sculpture—or why precisely those difficult works command sustained critical prestige. Even trained painters frequently testify that breaking expected visual symmetry is essential for rescuing a composition from decorative complacency."
+        },
+        {
+          "label": "C",
+          "text": "Seeking to reconcile effortless liking with deliberate struggle, psychologists Laura Graf and Helmut Landwehr formulated the Pleasure-Interest Model of Aesthetic Liking (PIA), separating automatic, stimulus-driven gut impressions from controlled, perceiver-driven cognitive elaboration. When a bystander glances casually at an image without motivation to reflect, fluent designs triumph immediately, delivering smooth pleasure. By contrast, when gallery visitors arrive primed for active interpretation, encountering 'productive friction'—visual ambiguity, broken symmetry, or conceptual paradox—mobilises focused mental effort aimed at decoding the incongruity. Whenever a viewer succeeds in integrating a concealed visual metaphor, elusive spatial gestalt, or ironic historical reference, the abrupt shift from early disfluency to sudden comprehension triggers an acute reward surge termed aesthetic 'aha,' transforming initial cognitive strain into heightened intellectual interest and durable memory. Crucially, however, when interpretive effort collapses without resolution, the exact same perceptual difficulty curdles swiftly into boredom or dismissive confusion."
+        },
+        {
+          "label": "D",
+          "text": "Neuroaesthetics investigators have attempted to map this perceptual turnaround through functional magnetic resonance imaging and eye-tracking, reporting that resolving ambiguous contemporary art jointly recruits prefrontal executive-control networks and dopaminergic striatal reward circuitry. Nevertheless, sceptical philosophers of art—notably Alva Noë and Jonathan Gilmore—caution against collapsing complex cultural encounters into tidy puzzle-solving mechanics. In their critique, experimental designs flashing cropped digital reproductions on laboratory monitors for 3 seconds inherently favour rapid pattern recognition while stripping away architectural scale, bodily navigation, and curatorial context. Even more fundamentally, these critics point out that many acclaimed contemporary installations deliberately withhold clean conceptual closure: their artistic force stems not from restoring soothing fluency after a clever 'aha' insight, but from sustaining unresolved ethical or existential tension long after the viewer departs. Reducing such works to momentary cognitive riddles therefore risks mischaracterising why unsettling art continues to haunt public debate."
+        },
+        {
+          "label": "E",
+          "text": "This friction between fluency and difficulty has grown sharper in an era when most audiences encounter visual culture through algorithmic social-media streams rather than physical exhibition halls. Because engagement-ranking models optimise relentlessly for instantaneous scroll-stopping reactions and split-second approval taps, digital ecosystems systematically elevate hyper-fluent visuals—saturated colour palettes, centered focal points, and immediately recognisable tropes—while penalising restrained, slow-unfolding works that demand patient scrutiny. Media theorist Lev Manovich and several independent curators identify a resulting 'platform homogenisation' in which emerging artists feel commercial pressure to craft photogenic installations tailored for smartphone photography. Pushing back against this visual flattening, a growing coalition of museum directors has begun introducing phone-free viewing galleries, minimal wall texts, and structured 'slow-looking' sessions aimed at restoring cultural legitimacy to perceptual hesitation and unhurried interpretive labour. Early attendance audits suggest that visitors participating in guided twenty-minute looking exercises report far deeper emotional recall than rapid gallery walkers."
+        },
+        {
+          "label": "F",
+          "text": "Ultimately, framing processing fluency and productive friction as mutually exclusive opposites obscures how accomplished visual artists orchestrate both dynamics together. Even radically experimental artworks seldom abandon fluency altogether; instead, they enlist rhythmic colour harmonies, seductive tactile surfaces, or compositional anchors to draw the eye inward before introducing calculated structural disruptions that jolt habitual perception. Conversely, relentlessly frictionless imagery—however captivating at first glance—rapidly succumbs to hedonic habituation, slipping from awareness once its predictable symmetry has been absorbed. As empirical aesthetics moves beyond brief desktop rating tasks toward ecologically faithful museum investigations, its decisive question is no longer whether ease or struggle pleases more, but where the delicate threshold lies at which manageable perplexity ignites genuine aesthetic discovery rather than alienating frustration. Mapping that dynamic interplay across diverse cultural audiences may finally bridge cognitive psychology's experimental precision with art history's interpretive depth."
+        }
+      ],
+      "questions": [
+        {
+          "number": 27,
+          "type": "YNNG",
+          "prompt": "Processing fluency theorists maintain that viewers consciously calculate neural effort before deciding whether a composition looks attractive.",
+          "options": ["YES", "NO", "NOT GIVEN"],
+          "accepted_answers": ["NO"],
+          "explanation": "Paragraph A states eased computational demands generate a subtle positive affective cue that viewers unconsciously attribute to the artwork itself."
+        },
+        {
+          "number": 28,
+          "type": "YNNG",
+          "prompt": "European museum visitor studies undermine the assumption that immediately pleasing decorative images hold audiences' attention longest.",
+          "options": ["YES", "NO", "NOT GIVEN"],
+          "accepted_answers": ["YES"],
+          "explanation": "Paragraph B reports that visitors rate high-fluency decorative prints as pleasant yet shallow, while lingering far longer before ambiguous, visually discordant works."
+        },
+        {
+          "number": 29,
+          "type": "YNNG",
+          "prompt": "Graf and Landwehr's PIA framework was originally validated through cross-cultural surveys comparing Japanese and German museum audiences.",
+          "options": ["YES", "NO", "NOT GIVEN"],
+          "accepted_answers": ["NOT GIVEN"],
+          "explanation": "Paragraph C outlines Graf and Landwehr's PIA model distinguishing automatic pleasure from deliberate elaboration, without mentioning Japanese or German cross-cultural surveys."
+        },
+        {
+          "number": 30,
+          "type": "YNNG",
+          "prompt": "Alva Noë and Jonathan Gilmore contend that major contemporary art works frequently refuse to deliver the neat interpretive resolution assumed by puzzle-based psychology.",
+          "options": ["YES", "NO", "NOT GIVEN"],
+          "accepted_answers": ["YES"],
+          "explanation": "Paragraph D notes these critics argue many acclaimed installations deliberately withhold clean conceptual closure, sustaining unresolved tension rather than restoring fluency."
+        },
+        {
+          "number": 31,
+          "type": "YNNG",
+          "prompt": "The writer concludes that radical avant-garde artworks achieve maximum impact by purging all traces of perceptual fluency.",
+          "options": ["YES", "NO", "NOT GIVEN"],
+          "accepted_answers": ["NO"],
+          "explanation": "Paragraph F states even radically experimental artworks seldom abandon fluency altogether, instead using rhythmic harmonies or tactile surfaces to draw the eye inward before disrupting perception."
+        },
+        {
+          "number": 32,
+          "type": "FILL_BLANK",
+          "prompt": "Cheek muscle associated with smiling that registers tiny involuntary contractions during brief flashes of symmetrical imagery: the ______ muscle (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["zygomaticus"],
+          "explanation": "Paragraph A cites facial electromyography showing involuntary twitches of the zygomaticus cheek muscle linked to smiling."
+        },
+        {
+          "number": 33,
+          "type": "FILL_BLANK",
+          "prompt": "Label given in the PIA model to the sudden reward spike when focused viewing overcomes initial visual ambiguity: aesthetic ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["aha"],
+          "explanation": "Paragraph C states the abrupt shift from early disfluency to sudden comprehension triggers a reward surge termed aesthetic 'aha'."
+        },
+        {
+          "number": 34,
+          "type": "FILL_BLANK",
+          "prompt": "Brief screen exposure length typical of laboratory monitor studies that philosophers criticise for erasing gallery context: ______ seconds (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": ["3"],
+          "explanation": "Paragraph D mentions experimental designs flashing cropped digital reproductions on laboratory monitors for 3 seconds."
+        },
+        {
+          "number": 35,
+          "type": "FILL_BLANK",
+          "prompt": "Term used by Lev Manovich and curators for the growing stylistic uniformity driven by artists designing photogenic works for social feeds: ______ (NO MORE THAN TWO WORDS)",
+          "options": [],
+          "accepted_answers": ["platform homogenisation"],
+          "explanation": "Paragraph E identifies this trend as 'platform homogenisation'."
+        },
+        {
+          "number": 36,
+          "type": "FILL_BLANK",
+          "prompt": "Psychological adaptation process causing effortlessly predictable imagery to lose emotional punch shortly after first viewing: hedonic ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["habituation"],
+          "explanation": "Paragraph F explains that relentlessly frictionless imagery rapidly succumbs to hedonic habituation."
+        },
+        {
+          "number": 37,
+          "type": "MCQ",
+          "prompt": "Under the Pleasure-Interest Model in Paragraph C, what determines whether an ambiguous artwork yields heightened appreciation rather than quick dismissal?",
+          "options": [
+            "A. Whether the viewer is motivated to invest cognitive effort and succeeds in integrating the incongruity",
+            "B. Whether the exhibition displays symmetrical decorative prints immediately beside the work",
+            "C. Whether facial electromyography detects smiling during the first millisecond of contact",
+            "D. Whether wall labels explain the artist's biography before the visitor sees the piece"
+          ],
+          "accepted_answers": ["A", "A. Whether the viewer is motivated to invest cognitive effort and succeeds in integrating the incongruity"],
+          "explanation": "Paragraph C notes that primed viewers invest focused mental effort into productive friction and experience aesthetic 'aha' when they succeed in integrating a metaphor, gestalt, or reference."
+        },
+        {
+          "number": 38,
+          "type": "MCQ",
+          "prompt": "Why do Alva Noë and Jonathan Gilmore doubt the validity of standard desktop neuroaesthetics experiments in Paragraph D?",
+          "options": [
+            "A. Brain scanners cannot detect activity inside prefrontal executive-control regions",
+            "B. Eye-tracking hardware distorts colour saturation on contemporary monochrome canvases",
+            "C. Brief cropped screen displays omit physical scale, movement, and institutional setting",
+            "D. Museum visitors refuse to participate in studies involving functional imaging"
+          ],
+          "accepted_answers": ["C", "C. Brief cropped screen displays omit physical scale, movement, and institutional setting"],
+          "explanation": "Paragraph D states critics object that flashing cropped digital reproductions on laboratory monitors for 3 seconds strips away architectural scale, bodily navigation, and curatorial context."
+        },
+        {
+          "number": 39,
+          "type": "MCQ",
+          "prompt": "How have some museum directors responded to the visual pressures created by social-media algorithms in Paragraph E?",
+          "options": [
+            "A. By commissioning high-saturation installations exclusively for viral smartphone sharing",
+            "B. By introducing phone-free rooms, sparse wall texts, and slow-looking programmes",
+            "C. By banning contemporary conceptual artists from exhibiting inside European galleries",
+            "D. By replacing physical exhibition halls with interactive recommendation feeds"
+          ],
+          "accepted_answers": ["B", "B. By introducing phone-free rooms, sparse wall texts, and slow-looking programmes"],
+          "explanation": "Paragraph E describes a coalition of museum directors introducing phone-free viewing galleries, minimal wall texts, and structured slow-looking sessions."
+        },
+        {
+          "number": 40,
+          "type": "MCQ",
+          "prompt": "What does the writer identify in Paragraph F as the central task for future empirical aesthetics research?",
+          "options": [
+            "A. Proving definitively that bilateral symmetry outweighs conceptual novelty in all cultures",
+            "B. Eliminating hedonic habituation through longer laboratory monitor exposures",
+            "C. Designing algorithms capable of penalising overly fluent smartphone photography",
+            "D. Pinpointing the boundary where manageable perplexity sparks discovery without causing alienation"
+          ],
+          "accepted_answers": ["D", "D. Pinpointing the boundary where manageable perplexity sparks discovery without causing alienation"],
+          "explanation": "Paragraph F concludes that empirical aesthetics must map the delicate threshold at which manageable perplexity ignites genuine aesthetic discovery rather than alienating frustration."
+        }
+      ]
+    }
+  ]
+}

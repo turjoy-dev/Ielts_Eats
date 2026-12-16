@@ -1,0 +1,501 @@
+{
+  "mock_number": 6,
+  "exam_standard": "2026 CD-IELTS",
+  "pool_type": "practice_bank",
+  "difficulty_tier": "hard_band9",
+  "slug": "academic-hard-practice-06",
+  "title": "Hard Practice 06 — Byzantine Silk Monopolies, Deep-Biosphere Archaea & Nudging Backfire",
+  "exam_track": "Academic",
+  "duration_minutes": 60,
+  "passages_json": [
+    {
+      "id": "p1",
+      "title": "Passage 1: Imperial Guild Quality Controls in Sixth-Century Constantinopolitan Silk (Q1–13)",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "During the reign of Emperor Justinian I in the mid-sixth century, silk occupied a position in Constantinopolitan statecraft closer to strategic bullion than to ordinary couture. Imperial ceremonies, ecclesiastical liturgy, and diplomatic subsidies to northern frontier chieftains all depended on steady deliveries of raw filament, yet Byzantium initially produced none of its own. Unspun thread arrived either overland through Sasanian Persian customs stations or along volatile Red Sea corridors mediated by Aksumite merchants. When renewed Byzantine–Persian hostilities in the 540s severed caravan traffic and drove raw silk prices skyward, imperial administrators intervened aggressively, expanding state-supervised workshops known as gynaecea while imposing rigid purchase ceilings across urban markets. Although chroniclers famously recount that Nestorian monks smuggled silkworm eggs into Constantinople in 552 CE concealed inside hollow walking canes, economic historian David Jacoby cautions that domestic sericulture expanded slowly over subsequent decades rather than displacing imported thread overnight, leaving imperial weavers dependent on foreign supply chains well into the seventh century."
+        },
+        {
+          "label": "B",
+          "text": "Before raw skeins ever reached metropolitan looms, fiscal officials titled commerciarii exercised decisive upstream oversight along the empire's eastern and maritime borders. Stationed at licensed exchange depots such as Nisibis, Callinicum, and Clysma, these treasury agents inspected incoming bales, assessed the standard 10 percent customs levy known as the kommerkion, and affixed struck lead seals certifying both weight and filament purity. Older economic surveys frequently assumed that Justinian's edicts abolished independent silk traders altogether in favour of an absolute crown monopoly. However, sigillographic analysis by Nicolas Oikonomides demonstrates a subtler institutional arrangement: imperial agents secured priority purchasing rights over top-grade filaments at fixed tariff rates before releasing residual commercial lots to vetted urban buyers. By anchoring quality grading directly at frontier customs houses, the treasury curbed speculative hoarding during wartime embargoes while retaining private merchant capital to finance hazardous long-distance transit."
+        },
+        {
+          "label": "C",
+          "text": "Within Constantinople itself, silk manufacture was deliberately segmented across distinct licensed corporations governed by the city's chief administrative magistrate, the eparch. Raw-thread importers, spinners, weavers, specialist dyers, and finished-garment retailers operated within strictly demarcated statutory boundaries that forbade vertical integration across consecutive production stages. Legal historians observe that this enforced compartmentalisation fulfilled intertwined fiscal and technical objectives. Administratively, mandatory handoffs between separate guilds created auditable paper trails at every transfer point, frustrating tax evasion and illicit hoarding. Technically, restricting workshops to a single stage cultivated generational craft mastery while preventing any wealthy mercantile consortium from simultaneously cornering raw filament supply and high-margin luxury tailoring. Guild masters caught secretly weaving unsealed provincial yarn, poaching apprentices from rival workshops, or running clandestine looms outside designated imperial porticoes faced heavy financial penalties, seizure of equipment, and permanent expulsion from recognised trade rolls."
+        },
+        {
+          "label": "D",
+          "text": "Regulatory scrutiny penetrated far beyond commercial licensing into granular material specifications verified by official inspectors. Sumptuary statutes reserved authentic marine-snail purple—extracted painstakingly from Mediterranean murex molluscs—alongside intricate weft-faced twill weaves known as samite exclusively for imperial ceremonial vestments and authorised diplomatic gifts. Wardens examined thread twist, warp density, selvage reinforcement, and colourfastness, penalising dyehouses that covertly substituted cheaper vegetable madder or kermes insect extracts while invoicing purchasers for genuine marine purple. Recent high-performance liquid chromatography analyses performed on surviving sixth- and seventh-century Byzantine silk fragments preserved inside European cathedral treasuries confirm remarkably uniform degumming chemistry and metal-salt mordant ratios across elite metropolitan weaves. Intriguingly, however, the same molecular assays also detect occasional provincial batches blending domestic and imported filaments, revealing subtle localised adaptations occurring beneath the formal surface of metropolitan decrees."
+        },
+        {
+          "label": "E",
+          "text": "Modern Byzantinists remain divided over whether Justinian's silk controls crippled Mediterranean textile commerce or stabilised an exceptionally vulnerable luxury sector. Traditional historiography—drawing heavily on the contemporary historian Procopius of Caesarea's vitriolic Secret History—cast imperial price ceilings and state purchasing agents under treasurer Peter Barsymes as predatory fiscal confiscation that bankrupted independent Syrian and Phoenician weavers, driving skilled artisans into Persian exile. Revisionist scholars, notably textile specialist Anna Muthesius and economic historian Angeliki Laiou, argue that Procopius wrote as a bitterly hostile aristocratic partisan whose polemic exaggerated uniform state coercion. Pointing to hundreds of surviving administrative lead seals and regulatory traditions later codified in the Book of the Eparch, they maintain that guild wardens actively negotiated seasonal output quotas and technical benchmarks alongside imperial bureaucrats, leveraging official state certification to secure premium export prices from Ravenna to Frankish Gaul."
+        },
+        {
+          "label": "F",
+          "text": "By the late sixth century, Constantinopolitan silk functioned simultaneously as a portable diplomatic asset and an early prototype of state-guaranteed industrial branding. Officially sealed imperial fabrics carried authenticated provenance across Mediterranean courts much like stamped silver plate, enabling emperors to reward distant allies without draining scarce gold coinage reserves. Even so, epigraphic records and excavated textile scraps demonstrate that metropolitan supervision never achieved seamless enforcement across every urban quarter. Clandestine looms continued operating inside suburban aristocratic estates, and wealthy private patrons repeatedly tested sumptuary thresholds by commissioning hybrid half-silk garments woven over linen warps to mimic forbidden court weaves at lower cost. Taken as a whole, the sixth-century silk regime reveals how late-antique states navigated an enduring regulatory tension: deploying rigorous quality certification to protect fiscal revenue and prestige while avoiding penalties so draconian that mobile master artisans simply abandoned the capital."
+        }
+      ],
+      "questions": [
+        {
+          "number": 1,
+          "type": "TFNG",
+          "prompt": "The arrival of smuggled silkworm eggs in 552 CE immediately ended Constantinople's reliance on foreign raw silk.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["FALSE"],
+          "explanation": "Paragraph A notes that David Jacoby cautions domestic sericulture grew slowly over subsequent decades rather than displacing imported thread overnight."
+        },
+        {
+          "number": 2,
+          "type": "TFNG",
+          "prompt": "Nicolas Oikonomides questioned an earlier historical view claiming that the imperial government completely eliminated independent silk merchants.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["TRUE"],
+          "explanation": "Paragraph B states that older surveys assumed independent traders were abolished, whereas Oikonomides's sigillographic work shows private buyers still received residual lots after imperial priority purchases."
+        },
+        {
+          "number": 3,
+          "type": "TFNG",
+          "prompt": "Constantinopolitan guild regulations encouraged prosperous merchants to unite spinning, dyeing, and retail tailoring within one enterprise.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["FALSE"],
+          "explanation": "Paragraph C explains that statutory boundaries strictly forbade vertical integration across consecutive production stages."
+        },
+        {
+          "number": 4,
+          "type": "TFNG",
+          "prompt": "Laboratory tests on cathedral-treasury silk fragments proved that fabrics dyed with kermes faded more rapidly than authentic murex purple.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["NOT GIVEN"],
+          "explanation": "Paragraph D reports chromatography findings on degumming chemistry, mordant ratios, and filament blending, and notes penalties for kermes substitution, without comparing fading speeds between dyes."
+        },
+        {
+          "number": 5,
+          "type": "TFNG",
+          "prompt": "Anna Muthesius and Angeliki Laiou contend that guild officials collaborated with state administrators in setting output targets and quality criteria.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["TRUE"],
+          "explanation": "Paragraph E notes that Muthesius and Laiou argue guild wardens actively negotiated seasonal output quotas and technical benchmarks alongside imperial bureaucrats."
+        },
+        {
+          "number": 6,
+          "type": "FILL_BLANK",
+          "prompt": "State-supervised imperial silk workshops expanded during the supply crisis of the 540s: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["gynaecea"],
+          "explanation": "Paragraph A states that imperial administrators expanded state-supervised workshops known as gynaecea."
+        },
+        {
+          "number": 7,
+          "type": "FILL_BLANK",
+          "prompt": "Standard customs tariff percentage assessed on incoming silk bales under the kommerkion levy: ______ percent (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": ["10"],
+          "explanation": "Paragraph B states that treasury agents assessed the standard 10 percent customs levy known as the kommerkion."
+        },
+        {
+          "number": 8,
+          "type": "FILL_BLANK",
+          "prompt": "Chief municipal magistrate responsible for overseeing Constantinople's partitioned silk corporations: the ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["eparch"],
+          "explanation": "Paragraph C identifies Constantinople's chief administrative magistrate governing silk corporations as the eparch."
+        },
+        {
+          "number": 9,
+          "type": "FILL_BLANK",
+          "prompt": "Intricate weft-faced twill fabric restricted alongside authentic marine purple for imperial ceremonial use: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["samite"],
+          "explanation": "Paragraph D specifies that sumptuary statutes reserved weft-faced twill weaves known as samite for imperial ceremonial vestments and diplomatic gifts."
+        },
+        {
+          "number": 10,
+          "type": "FILL_BLANK",
+          "prompt": "Structural element used by private aristocrats in hybrid half-silk garments to imitate restricted palace weaves: ______ (NO MORE THAN TWO WORDS)",
+          "options": [],
+          "accepted_answers": ["linen warps"],
+          "explanation": "Paragraph F notes wealthy patrons commissioned hybrid half-silk garments woven over linen warps to mimic forbidden court weaves."
+        },
+        {
+          "number": 11,
+          "type": "MCQ",
+          "prompt": "According to Paragraph B, how did commerciarii stations manage raw silk imports during periods of geopolitical disruption?",
+          "options": [
+            "A. By outlawing all commercial transport across Red Sea shipping lanes",
+            "B. By subsidising Sasanian frontier customs depots to abolish tariffs",
+            "C. By claiming first purchase of premium thread while stamping inspected bales with lead seals",
+            "D. By distributing ungraded silk skeins directly to suburban aristocratic estates"
+          ],
+          "accepted_answers": ["C", "C. By claiming first purchase of premium thread while stamping inspected bales with lead seals"],
+          "explanation": "Paragraph B explains that commerciarii inspected bales, struck lead seals certifying weight and purity, and secured priority purchasing rights over top-grade filaments before releasing residual lots."
+        },
+        {
+          "number": 12,
+          "type": "MCQ",
+          "prompt": "What did molecular analyses of surviving sixth- and seventh-century Byzantine silk fragments in Paragraph D uncover?",
+          "options": [
+            "A. High consistency in core chemical processing alongside occasional provincial mixing of local and foreign threads",
+            "B. Complete eradication of vegetable madder across all Mediterranean dyehouses",
+            "C. Widespread forgery of imperial lead seals inside Western European cathedrals",
+            "D. Proof that diplomatic vestments were woven solely from domestic Constantinopolitan harvests"
+          ],
+          "accepted_answers": ["A", "A. High consistency in core chemical processing alongside occasional provincial mixing of local and foreign threads"],
+          "explanation": "Paragraph D states chromatography confirmed remarkably uniform degumming and mordant ratios in elite weaves while also detecting provincial batches blending domestic and imported filaments."
+        },
+        {
+          "number": 13,
+          "type": "MCQ",
+          "prompt": "Why do revisionist historians in Paragraph E doubt Procopius's account of Justinian's silk regulations?",
+          "options": [
+            "A. Because Procopius wrote centuries after the Book of the Eparch was compiled",
+            "B. Because archaeological evidence shows Syrian weavers never emigrated to Persia",
+            "C. Because imperial officials refused to certify textiles destined for export to Gaul",
+            "D. Because his hostile partisan agenda likely overstated uniform repression and ignored negotiated quality certification"
+          ],
+          "accepted_answers": ["D", "D. Because his hostile partisan agenda likely overstated uniform repression and ignored negotiated quality certification"],
+          "explanation": "Paragraph E notes Muthesius and Laiou view Procopius as a hostile aristocratic partisan whose polemic exaggerated state coercion, overlooking guild negotiation and export certification."
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "title": "Passage 2: Ultra-Slow Metabolic Survival in Sub-Seafloor Crustal Microbial Communities (Q14–26)",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Far beneath abyssal ocean plains, buried inside hundreds of metres of compacted marine clay and fractured volcanic basalt, thrives one of Earth's most enigmatic ecosystems: the sub-seafloor deep biosphere. Scientific drilling expeditions coordinated by the International Ocean Discovery Program have extracted intact microbial populations—predominantly uncultivated archaea and resilient bacteria—from pelagic sediments laid down more than 100 million years ago beneath the nutrient-starved South Pacific Gyre. Permanently severed from solar photosynthesis and deprived of fresh sinking organic detritus, these subterranean residents upend textbook microbiology, which traditionally equated viable life with rapid exponential multiplication measured in minutes or hours. Global biomass inventories compiled from hundreds of ocean drill cores suggest sub-seafloor formations harbour nearly 30 percent of Earth's total microbial cells, yet their collective energy consumption sits orders of magnitude below that of sunlit surface plankton, forcing biologists and geochemists alike to reconsider the thermodynamic lower threshold capable of sustaining living cellular machinery across geological time."
+        },
+        {
+          "label": "B",
+          "text": "Cut off from sunlight, sub-seafloor communities depend on extraordinarily sparse chemical disequilibria generated by mineral reactions and background nuclear decay. Inside fine-grained abyssal clays, natural radioactive decay of potassium, uranium, and thorium continuously cleaves surrounding pore-water molecules—a geochemical pathway termed radiolysis—yielding trace fluxes of molecular hydrogen alongside oxidants such as hydrogen peroxide. Deeper within fractured oceanic crust along mid-ocean ridge flanks, warm seawater percolating through iron-bearing ultramafic rock drives serpentinization, releasing dissolved hydrogen and abiotic methane that specialised chemolithoautotrophic archaea consume to fix inorganic carbon without organic detritus. Crucially, however, quantitative modelling led by marine geochemist Justine Sauvage indicates that radiolytic hydrogen supplies only a tiny fraction of the maintenance power required by typical laboratory-cultured bacteria, underscoring that crustal microbes must persist under profoundly compressed bioenergetic budgets. Even minor shifts in local mineral porosity or fracture fluid circulation can therefore decide whether a buried micro-habitat remains marginally habitable or falls below viability limits."
+        },
+        {
+          "label": "C",
+          "text": "Geochemical pore-water profiles and amino-acid racemization clocks indicate that metabolic turnover inside deep sediments hovers perilously close to the boundary between active physiology and inert preservation. Whereas well-fed laboratory Escherichia coli divides every twenty minutes, isotopic modelling developed by Bo Barker Jørgensen and Karen Lloyd reveals that biomass replacement cycles in ancient marine muds stretch across decades to several millennia. Rather than expending scarce adenosine triphosphate on reproduction or flagellar locomotion, buried archaea allocate virtually their entire energy intake toward basal cellular maintenance: repairing spontaneous DNA depurination, refolding structurally degraded enzymes, and maintaining proton gradients across tightly sealed ether-linked lipid membranes. By prioritising continuous molecular damage control over population growth, deep communities preserve stable cell densities through millions of years of burial without exhausting surrounding trace electron donors. Indeed, single-cell thermodynamic calculations indicate that many buried microbes survive on less than one zeptowatt of continuous power—roughly a trillionth of the energy consumed by an actively dividing surface bacterium."
+        },
+        {
+          "label": "D",
+          "text": "A vigorous methodological debate has revolved around whether ultra-deep microbes remain genuinely active underground or merely endure in dormant stasis until environmental disturbance revives them. In an influential 2020 investigation led by Yuki Morono, geomicrobiologists incubated organisms isolated from 101.5-million-year-old South Pacific clay with isotope-labelled carbon and nitrogen nutrients; within ten weeks, up to 99 percent of recovered cells resumed measurable metabolic assimilation and even underwent division, dispelling assumptions that ancient sediments contained mostly dead husks or dormant spores. Sceptical researchers counter, however, that laboratory incubations inevitably strip away crushing hydrostatic pressure, microscopic pore confinement, and slow solute diffusion—meaning brisk benchtop awakening cannot be equated directly with vigorous in-situ activity. Resolving this ambiguity increasingly depends on nanoscale secondary ion mass spectrometry assays conducted under native seafloor pressures to separate true slow-burn respiration from post-extraction recovery."
+        },
+        {
+          "label": "E",
+          "text": "Millennial generation intervals reshape evolutionary dynamics in ways that diverge sharply from fast-cycling surface ecosystems. Once microbial lineages sink below the upper bioturbated seafloor zone and cease frequent division, metagenomic surveys across depth gradients conducted by Jens Kallmeyer and collaborators uncover surprisingly scant evidence of classical adaptive mutation or positive Darwinian selection during prolonged burial. Instead, deep community architecture appears governed primarily by an initial ecological bottleneck near the sediment surface—described as selective survival—whereby taxa already possessing robust stress-repair pathways and broad substrate versatility persist while rapid-growing opportunists perish within the top few metres. Although viral particles circulating through interstitial pores may occasionally mediate horizontal gene transfer, the overarching evolutionary tempo resembles slow-motion environmental filtering rather than continuous in-situ genetic innovation. Deep-biosphere lineages consequently preserve ancestral genomic architectures over vast geological spans, offering molecular biologists an unexpected living archive of ancient marine microbial diversity."
+        },
+        {
+          "label": "F",
+          "text": "Clarifying how organisms survive near the basal power limit of biology informs both planetary carbon modelling and astrobiological exploration. Across geological epochs, ultra-slow crustal microbes operate as a sprawling biogeochemical filter, gradually remineralising buried organic compounds and oxidising ascending methane before it can escape into deep bottom waters, thereby regulating Earth's long-term carbon inventory. Beyond our planet, radiolysis-fuelled persistence inside dark, fractured basalt offers the strongest empirical template for hypothetical biospheres sheltered within the subsurface crust of Mars or beneath the frozen shells of Europa and Enceladus. Nevertheless, astrobiologists caution against equating bare endurance with abiogenesis: sustaining pre-existing cells on picowatts of geochemical flux is demonstrably viable once life has been seeded, whereas assembling self-replicating biochemistry from scratch under comparably austere energy constraints remains an unresolved scientific hurdle."
+        }
+      ],
+      "questions": [
+        {
+          "number": 14,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the best heading for Paragraph B (Sub-Seafloor Crustal Microbial Communities):",
+          "options": [
+            "i. Implications for global carbon regulation and extraterrestrial life models",
+            "ii. Prioritising molecular damage repair over reproduction across millennial cycles",
+            "iii. Engineering deep-ocean drilling cores to prevent surface contamination",
+            "iv. Laboratory revival trials and disputes over native underground vitality",
+            "v. Non-solar geochemical pathways supplying scarce energy beneath the seabed",
+            "vi. Why ultra-slow generational turnover curtails evolutionary adaptation after burial"
+          ],
+          "accepted_answers": ["v", "v. Non-solar geochemical pathways supplying scarce energy beneath the seabed"],
+          "explanation": "Paragraph B details radiolysis and serpentinization as non-solar chemical energy sources beneath the seafloor and Sauvage's calculation of their extreme scarcity."
+        },
+        {
+          "number": 15,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the best heading for Paragraph C (Sub-Seafloor Crustal Microbial Communities):",
+          "options": [
+            "i. Implications for global carbon regulation and extraterrestrial life models",
+            "ii. Prioritising molecular damage repair over reproduction across millennial cycles",
+            "iii. Engineering deep-ocean drilling cores to prevent surface contamination",
+            "iv. Laboratory revival trials and disputes over native underground vitality",
+            "v. Non-solar geochemical pathways supplying scarce energy beneath the seabed",
+            "vi. Why ultra-slow generational turnover curtails evolutionary adaptation after burial"
+          ],
+          "accepted_answers": ["ii", "ii. Prioritising molecular damage repair over reproduction across millennial cycles"],
+          "explanation": "Paragraph C explains decade-to-millennia biomass replacement cycles and how archaea direct scarce ATP into basal molecular repair rather than division."
+        },
+        {
+          "number": 16,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the best heading for Paragraph E (Sub-Seafloor Crustal Microbial Communities):",
+          "options": [
+            "i. Implications for global carbon regulation and extraterrestrial life models",
+            "ii. Prioritising molecular damage repair over reproduction across millennial cycles",
+            "iii. Engineering deep-ocean drilling cores to prevent surface contamination",
+            "iv. Laboratory revival trials and disputes over native underground vitality",
+            "v. Non-solar geochemical pathways supplying scarce energy beneath the seabed",
+            "vi. Why ultra-slow generational turnover curtails evolutionary adaptation after burial"
+          ],
+          "accepted_answers": ["vi", "vi. Why ultra-slow generational turnover curtails evolutionary adaptation after burial"],
+          "explanation": "Paragraph E shows that millennial division intervals yield scant positive Darwinian selection during burial, favouring initial selective survival over in-situ innovation."
+        },
+        {
+          "number": 17,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the best heading for Paragraph F (Sub-Seafloor Crustal Microbial Communities):",
+          "options": [
+            "i. Implications for global carbon regulation and extraterrestrial life models",
+            "ii. Prioritising molecular damage repair over reproduction across millennial cycles",
+            "iii. Engineering deep-ocean drilling cores to prevent surface contamination",
+            "iv. Laboratory revival trials and disputes over native underground vitality",
+            "v. Non-solar geochemical pathways supplying scarce energy beneath the seabed",
+            "vi. Why ultra-slow generational turnover curtails evolutionary adaptation after burial"
+          ],
+          "accepted_answers": ["i", "i. Implications for global carbon regulation and extraterrestrial life models"],
+          "explanation": "Paragraph F examines sub-seafloor microbes' role in long-term Earth carbon cycling alongside their relevance and limits as analogues for Mars, Europa, and Enceladus."
+        },
+        {
+          "number": 18,
+          "type": "TFNG",
+          "prompt": "Deep-sediment organisms challenge standard microbiology because they remain viable despite lacking light-powered food chains and swift cell multiplication.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["TRUE"],
+          "explanation": "Paragraph A notes that severed from photosynthesis and fresh organic detritus, sub-seafloor residents upend textbook microbiology equating viable life with rapid exponential multiplication."
+        },
+        {
+          "number": 19,
+          "type": "TFNG",
+          "prompt": "Justine Sauvage's calculations confirmed that radioactive water splitting easily exceeds the baseline power demands of ordinary cultured bacteria.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["FALSE"],
+          "explanation": "Paragraph B states that Sauvage's modelling indicates radiolytic hydrogen supplies only a tiny fraction of the maintenance power required by typical laboratory-cultured bacteria."
+        },
+        {
+          "number": 20,
+          "type": "TFNG",
+          "prompt": "Viral gene exchange happens significantly more often inside fractured volcanic basalt than within overlying pelagic clay.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["NOT GIVEN"],
+          "explanation": "Paragraph E mentions that viral particles may occasionally mediate horizontal gene transfer in pores, without comparing its frequency between basalt and pelagic clay."
+        },
+        {
+          "number": 21,
+          "type": "FILL_BLANK",
+          "prompt": "Geochemical process through which radioactive decay splits interstitial water into trace hydrogen and oxidants: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["radiolysis"],
+          "explanation": "Paragraph B defines the cleavage of pore-water molecules by natural radioactive decay as radiolysis."
+        },
+        {
+          "number": 22,
+          "type": "FILL_BLANK",
+          "prompt": "Type of spontaneous DNA degradation repaired by buried archaea during basal cellular maintenance: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["depurination"],
+          "explanation": "Paragraph C notes buried archaea channel energy into repairing spontaneous DNA depurination."
+        },
+        {
+          "number": 23,
+          "type": "FILL_BLANK",
+          "prompt": "Upper percentage of ancient South Pacific microbes that resumed nutrient assimilation in Yuki Morono's 2020 experiment: ______ percent (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": ["99"],
+          "explanation": "Paragraph D states that within ten weeks, up to 99 percent of recovered cells resumed measurable metabolic assimilation."
+        },
+        {
+          "number": 24,
+          "type": "FILL_BLANK",
+          "prompt": "Ecological filtering mechanism near the sediment surface that favours pre-adapted stress-tolerant lineages over fast growers: ______ (NO MORE THAN TWO WORDS)",
+          "options": [],
+          "accepted_answers": ["selective survival"],
+          "explanation": "Paragraph E describes the initial ecological bottleneck favouring stress-tolerant taxa near the seafloor as selective survival."
+        },
+        {
+          "number": 25,
+          "type": "MCQ",
+          "prompt": "Why do sceptical researchers in Paragraph D hesitate to treat Morono's 2020 revival data as proof of vigorous in-situ metabolism?",
+          "options": [
+            "A. Because the recovered clay cores came from young sediments near hydrothermal vents",
+            "B. Because laboratory enrichment removes native hydrostatic pressure and pore-scale diffusion limits",
+            "C. Because fewer than half of the ancient cells incorporated the isotope-labelled nitrogen",
+            "D. Because nanoscale ion mass spectrometry failed to detect carbon assimilation"
+          ],
+          "accepted_answers": ["B", "B. Because laboratory enrichment removes native hydrostatic pressure and pore-scale diffusion limits"],
+          "explanation": "Paragraph D explains that sceptics caution laboratory incubations strip away crushing hydrostatic pressure, pore confinement, and slow solute diffusion."
+        },
+        {
+          "number": 26,
+          "type": "MCQ",
+          "prompt": "What reservation do astrobiologists express in Paragraph F about extrapolating sub-seafloor persistence to alien worlds?",
+          "options": [
+            "A. Natural radioactive decay does not occur inside the rocky crust of Mars",
+            "B. Crustal archaea consume too much oxygen to survive beneath frozen planetary shells",
+            "C. Enduring on tiny energy fluxes once life exists does not demonstrate that life can originate under equally austere conditions",
+            "D. Methane oxidation prevents radiolysis from generating hydrogen peroxide"
+          ],
+          "accepted_answers": ["C", "C. Enduring on tiny energy fluxes once life exists does not demonstrate that life can originate under equally austere conditions"],
+          "explanation": "Paragraph F notes astrobiologists caution against equating bare endurance with abiogenesis, since assembling biochemistry from scratch under austere energy limits remains unresolved."
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "title": "Passage 3: Psychological Reactance and Backfire Effects in Public-Health Nudges (Q27–40)",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Over the past fifteen years, public-health ministries worldwide have eagerly adopted behavioural 'nudges'—subtle modifications to choice architecture popularised by Richard Thaler and Cass Sunstein that steer citizens toward healthier conduct without enacting formal bans or financial penalties. From pre-enrolled organ-donor registries and front-of-pack nutrition traffic lights to clinic text reminders invoking neighbourhood norms, dedicated behavioural insight units promised substantial preventive gains at negligible administrative expense. Governments prized these interventions in particular because they appeared politically frictionless, preserving nominal individual liberty while quietly aligning everyday habits with epidemiological targets. Yet as large-scale randomised field trials have accumulated outside compliant university classrooms, researchers have uncovered an awkward empirical pattern: thoughtfully crafted health prompts sometimes deliver null impacts or even push target behaviour in the opposite direction. Explaining why light-touch behavioural interventions occasionally backfire has forced policy designers to confront subtle psychological resistance embedded within seemingly innocuous institutional architectures."
+        },
+        {
+          "label": "B",
+          "text": "A central cognitive driver behind nudge reversal is psychological reactance, first formalised by social psychologist Jack Brehm in 1966. Reactance emerges whenever individuals sense an external authority threatening or restricting their freedom of choice, provoking an uncomfortable motivational urge to reassert personal agency—frequently by choosing the very option being discouraged. Crucially, experimental and field evidence confirms that reactance requires no explicit legal coercion; even strictly non-binding nudges can trigger sharp resistance when recipients detect covert paternalism or resent a moralising institutional tone. For instance, heavy drinkers exposed to stark cancer-and-calorie warning labels on alcoholic beverages regularly report heightened annoyance and, across several controlled studies, express stronger immediate drinking intentions than peers shown neutral packaging—a textbook boomerang effect propelled by perceived identity threat rather than ignorance of clinical hazards. Similar defensive reversals have been documented when smokers encounter patronising anti-tobacco posters placed directly beside retail counters."
+        },
+        {
+          "label": "C",
+          "text": "Opt-out defaults—long celebrated as the most potent instrument in choice architecture—reveal how social context and institutional legitimacy dictate whether nudges assist or alienate. Whereas automatic workplace pension enrolment generally enjoys durable acceptance because employees recognise long-term saving as aligned with their personal welfare, defaults applied to intimate bodily domains such as pre-scheduled vaccination appointments or presumed organ-donation consent have sparked organised public pushback across several European jurisdictions. In a comparative evaluation of regional health campaigns between 2021 and 2023, political psychologist Christina Gravert and colleagues observed that residents holding low baseline trust in health ministries construed pre-checked appointment boxes not as helpful convenience, but as presumptuous administrative overreach. Once perceived autonomy is violated, opt-out designs can precipitate waves of active refusals and spill over into broader scepticism toward subsequent transparent medical guidance. Even modest opt-out friction—such as requiring an extra phone call to cancel—can magnify resentment among already distrustful communities."
+        },
+        {
+          "label": "D",
+          "text": "Social-norm messaging—informing citizens how comparable peers behave—carries its own subtle vulnerability known as the magnet or boomerang effect. When university health campaigns publicise descriptive averages, such as reporting that typical undergraduates consume four alcoholic drinks per weekend, heavier drinkers often scale back, yet light or abstinent students sometimes drift upward toward the announced benchmark unless paired with an explicit injunctive signal praising restraint. Parallel field investigations in retail food nudging expose a related distortion termed moral licensing: supermarket shoppers steered toward low-sugar drinks near checkout lanes occasionally reward themselves by adding higher-calorie snacks later in the same trip, leaving aggregate caloric intake unchanged or slightly higher. Systematic re-analyses by Stephanie Mertens and methodological critics including Maximilian Maier contend that publication bias in early behavioural economics routinely buried such null and compensatory results, inflating initial confidence in universal nudge effectiveness."
+        },
+        {
+          "label": "E",
+          "text": "Confronted with rising ethical and empirical objections, behavioural scientists have vigorously debated whether openly disclosing a nudge's persuasive goal defuses reactance or destroys its behavioural leverage. Early choice-architecture theory largely presumed that nudges succeeded by tapping unconscious mental heuristics—implying that alerting citizens to the design would instantly neutralise its effect. Surprisingly, controlled trials led by Hendrik Bruns demonstrate that appending brief transparency notices to healthy default meal menus rarely erodes compliance among receptive diners, and occasionally lowers suspicion by acknowledging consumer intelligence. Sceptical scholars nonetheless argue that disclosure studies conducted in low-stakes university cafeterias reveal little about polarised public-health arenas such as childhood immunisation or tobacco control, where entrenched ideological identity—rather than mere awareness of choice framing—sustains resistance to official steering. Consequently, transparency appears helpful chiefly when baseline trust is intact, rather than serving as a universal antidote to partisan health scepticism."
+        },
+        {
+          "label": "F",
+          "text": "Rather than discarding behavioural science entirely, an expanding group of policy theorists—including Ralph Hertwig and Till Grüne-Yanoff—advocates pairing or replacing covert nudges with 'boosts': transparent interventions that strengthen citizens' own statistical literacy and independent judgement, such as clear visual risk grids comparing absolute rather than relative treatment benefits. Because boosts recruit deliberate reasoning instead of circumventing it, they seldom provoke autonomy-driven reactance and tend to persist once immediate environmental cues vanish. Concurrently, pragmatic public-health agencies are starting to treat behavioural deployment much like clinical pharmacology, pre-testing heterogeneous responses across distinct trust strata before national launch to spot subgroups prone to boomerang effects. Ultimately, lasting public-health persuasion relies less on ingenious environmental manipulation than on nurturing reciprocal institutional legitimacy—recognising that citizens addressed as capable moral agents accept guidance far more readily than those who suspect they are being quietly steered."
+        }
+      ],
+      "questions": [
+        {
+          "number": 27,
+          "type": "YNNG",
+          "prompt": "Early advocates of behavioural health nudges anticipated meaningful preventive outcomes without costly bureaucratic enforcement or legal bans.",
+          "options": ["YES", "NO", "NOT GIVEN"],
+          "accepted_answers": ["YES"],
+          "explanation": "Paragraph A notes nudges steered citizens without formal bans or financial penalties and promised substantial preventive gains at negligible administrative expense."
+        },
+        {
+          "number": 28,
+          "type": "YNNG",
+          "prompt": "Psychological reactance is triggered exclusively when state authorities impose compulsory legal bans on personal habits.",
+          "options": ["YES", "NO", "NOT GIVEN"],
+          "accepted_answers": ["NO"],
+          "explanation": "Paragraph B states that reactance requires no explicit legal coercion and even strictly non-binding nudges can trigger sharp resistance."
+        },
+        {
+          "number": 29,
+          "type": "YNNG",
+          "prompt": "In Christina Gravert's regional study, residents with low trust in health ministries welcomed pre-checked medical appointments as a convenient time-saving feature.",
+          "options": ["YES", "NO", "NOT GIVEN"],
+          "accepted_answers": ["NO"],
+          "explanation": "Paragraph C reports that low-trust residents construed pre-checked appointment boxes not as helpful convenience, but as presumptuous administrative overreach."
+        },
+        {
+          "number": 30,
+          "type": "YNNG",
+          "prompt": "Supermarket chains implementing low-sugar checkout prompts suffered measurable declines in quarterly soft-drink profits.",
+          "options": ["YES", "NO", "NOT GIVEN"],
+          "accepted_answers": ["NOT GIVEN"],
+          "explanation": "Paragraph D discusses shoppers compensating for low-sugar drinks with higher-calorie snacks through moral licensing, without mentioning supermarket profits."
+        },
+        {
+          "number": 31,
+          "type": "YNNG",
+          "prompt": "The writer believes mutual institutional trust is more decisive for enduring health persuasion than clever choice-environment engineering.",
+          "options": ["YES", "NO", "NOT GIVEN"],
+          "accepted_answers": ["YES"],
+          "explanation": "Paragraph F concludes that lasting public-health persuasion relies less on ingenious environmental manipulation than on nurturing reciprocal institutional legitimacy."
+        },
+        {
+          "number": 32,
+          "type": "FILL_BLANK",
+          "prompt": "Year in which social psychologist Jack Brehm originally formalised psychological reactance theory: ______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": ["1966"],
+          "explanation": "Paragraph B notes that psychological reactance was first formalised by Jack Brehm in 1966."
+        },
+        {
+          "number": 33,
+          "type": "FILL_BLANK",
+          "prompt": "Perceived form of hidden institutional control that can spark pushback even in non-binding prompts: covert ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["paternalism"],
+          "explanation": "Paragraph B states that even non-binding nudges trigger sharp resistance when recipients detect covert paternalism."
+        },
+        {
+          "number": 34,
+          "type": "FILL_BLANK",
+          "prompt": "Behavioural distortion in which shoppers who select a healthier prompted item compensate by buying higher-calorie treats later: ______ (NO MORE THAN TWO WORDS)",
+          "options": [],
+          "accepted_answers": ["moral licensing"],
+          "explanation": "Paragraph D identifies this compensatory supermarket behaviour as moral licensing."
+        },
+        {
+          "number": 35,
+          "type": "FILL_BLANK",
+          "prompt": "Unconscious cognitive shortcuts once assumed to underlie the effectiveness of undisclosed choice architecture: mental ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["heuristics"],
+          "explanation": "Paragraph E explains early theory presumed nudges succeeded by tapping unconscious mental heuristics."
+        },
+        {
+          "number": 36,
+          "type": "FILL_BLANK",
+          "prompt": "Transparent competence-building interventions advocated by Ralph Hertwig and Till Grüne-Yanoff to complement or replace covert nudges: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["boosts"],
+          "explanation": "Paragraph F notes Hertwig and Grüne-Yanoff advocate pairing or replacing covert nudges with transparent competence-building interventions called boosts."
+        },
+        {
+          "number": 37,
+          "type": "MCQ",
+          "prompt": "According to Paragraph C, why do automatic retirement enrolments generally encounter less resistance than opt-out medical defaults?",
+          "options": [
+            "A. Employers are legally prohibited from using pre-checked boxes for pension plans",
+            "B. Workers view automatic saving as matching their own interests, whereas bodily defaults provoke autonomy backlash when institutional trust is low",
+            "C. European health ministries banned presumed organ-donation consent before 2021",
+            "D. Financial defaults rely on visual risk grids rather than administrative registration"
+          ],
+          "accepted_answers": ["B", "B. Workers view automatic saving as matching their own interests, whereas bodily defaults provoke autonomy backlash when institutional trust is low"],
+          "explanation": "Paragraph C contrasts employees recognising pension saving as aligned with personal welfare against intimate bodily defaults triggering backlash among low-trust residents."
+        },
+        {
+          "number": 38,
+          "type": "MCQ",
+          "prompt": "What explanation do critics such as Maximilian Maier offer in Paragraph D for overly optimistic early claims about nudge effectiveness?",
+          "options": [
+            "A. University students intentionally falsified self-reported alcohol consumption surveys",
+            "B. Early behavioural units excluded financial penalties from their randomised trials",
+            "C. Supermarket checkout lanes were poorly lit during nutritional labelling audits",
+            "D. Publication bias systematically concealed null findings and compensatory responses"
+          ],
+          "accepted_answers": ["D", "D. Publication bias systematically concealed null findings and compensatory responses"],
+          "explanation": "Paragraph D states Mertens and critics including Maier contend publication bias in early behavioural economics routinely buried null and compensatory results."
+        },
+        {
+          "number": 39,
+          "type": "MCQ",
+          "prompt": "What limitation do sceptical scholars highlight in Paragraph E regarding Hendrik Bruns's transparency experiments?",
+          "options": [
+            "A. Findings from low-stakes dining choices may not generalise to ideologically polarised health debates",
+            "B. Disclosing a default menu's intent consistently reduced healthy meal selection among students",
+            "C. Cafeteria diners lacked the statistical literacy required to read disclosure notices",
+            "D. Transparent meal menus proved more expensive to administer than formal bans"
+          ],
+          "accepted_answers": ["A", "A. Findings from low-stakes dining choices may not generalise to ideologically polarised health debates"],
+          "explanation": "Paragraph E notes sceptics argue low-stakes university cafeteria studies tell little about polarised domains like childhood immunisation or tobacco control."
+        },
+        {
+          "number": 40,
+          "type": "MCQ",
+          "prompt": "Why does Paragraph F draw an analogy between responsible nudge deployment and clinical pharmacology?",
+          "options": [
+            "A. Because public-health prompts should be administered solely inside licensed clinics",
+            "B. Because visual risk grids require the same regulatory patents as prescription medicines",
+            "C. Because agencies should pre-test subgroup reactions across trust levels before nationwide rollout to detect potential backfire",
+            "D. Because behavioural boosts lose effectiveness rapidly unless renewed through daily reminders"
+          ],
+          "accepted_answers": ["C", "C. Because agencies should pre-test subgroup reactions across trust levels before nationwide rollout to detect potential backfire"],
+          "explanation": "Paragraph F explains agencies are pre-testing heterogeneous responses across trust strata before national launch to spot subgroups prone to boomerang effects, much like clinical pharmacology."
+        }
+      ]
+    }
+  ]
+}

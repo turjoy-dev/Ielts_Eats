@@ -181,8 +181,13 @@ export default function ReadingCbtPage() {
       }
     };
     document.addEventListener("mousedown", onDocClick);
+    const onEscape = (ev: KeyboardEvent) => {
+      if (ev.key === "Escape") setSelectorOpen(false);
+    };
+    document.addEventListener("keydown", onEscape);
     return () => {
       document.removeEventListener("mousedown", onDocClick);
+      document.removeEventListener("keydown", onEscape);
       if (scrollTimerRef.current) clearTimeout(scrollTimerRef.current);
     };
   }, []);
@@ -257,6 +262,13 @@ export default function ReadingCbtPage() {
     if (!test || result) return;
     saveAttempt("reading", test.id, { mode, part: activePassageIdx, answers, flagged, secondsLeft });
   }, [test, result, mode, activePassageIdx, answers, flagged, secondsLeft]);
+
+  // When the clock runs out the attempt is submitted, as in the real computer-delivered test.
+  const submitRef = useRef<() => void>(() => {});
+  const timeUp = !!test && !result && secondsLeft === 0;
+  useEffect(() => {
+    if (timeUp) submitRef.current();
+  }, [timeUp]);
 
   const tests = useMemo(
     () => (activePool === "practice_bank" ? practiceTests : fullMockTests),
@@ -411,6 +423,8 @@ export default function ReadingCbtPage() {
       setSubmitting(false);
     }
   };
+
+  submitRef.current = handleSubmit;
 
   const handleReset = () => {
     clearAttempt("reading", test.id);
@@ -789,7 +803,7 @@ export default function ReadingCbtPage() {
       {secondsLeft === 0 && !result && (
         <div className="rounded-xl border border-amber-300 bg-amber-50 px-4 py-3 text-sm text-amber-900 flex flex-wrap items-center justify-between gap-3">
           <span className="font-semibold">
-            Time expired (00:00). Submit your answers now for official IELTS band grading.
+            Time is up. Your answers are submitted automatically; if that failed, submit them again.
           </span>
           <button
             type="button"

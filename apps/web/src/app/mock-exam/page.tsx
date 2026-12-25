@@ -254,6 +254,7 @@ export default function FullMockExamPage() {
 
   const handleDeleteBundle = async (bundleId: number) => {
     if (deletingId !== null) return;
+    if (!window.confirm("Delete this mock bundle? This cannot be undone.")) return;
     setDeletingId(bundleId);
     setError(null);
     try {

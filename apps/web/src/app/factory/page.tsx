@@ -353,6 +353,7 @@ export default function MockFactoryPage() {
   const handleDeleteItem = async (item: QuestionBankItem) => {
     const key = `${item.module}-${item.id}`;
     if (deletingKey !== null) return;
+    if (!window.confirm(`Delete "${item.title}" from the Question Bank? This cannot be undone.`)) return;
     setDeletingKey(key);
     setNotice(null);
     try {

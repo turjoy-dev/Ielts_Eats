@@ -272,7 +272,14 @@ export default function ListeningCbtPage() {
       }
     };
     document.addEventListener("mousedown", onDocClick);
-    return () => document.removeEventListener("mousedown", onDocClick);
+    const onEscape = (ev: KeyboardEvent) => {
+      if (ev.key === "Escape") setSelectorOpen(false);
+    };
+    document.addEventListener("keydown", onEscape);
+    return () => {
+      document.removeEventListener("mousedown", onDocClick);
+      document.removeEventListener("keydown", onEscape);
+    };
   }, []);
 
   useEffect(() => {
@@ -375,6 +382,13 @@ export default function ListeningCbtPage() {
       reviewSecondsLeft,
     });
   }, [test, result, mode, activePart, answers, flagged, secondsLeft, playedParts, inFinalReview, reviewSecondsLeft]);
+
+  // When the clock runs out the attempt is submitted, as in the real computer-delivered test.
+  const submitRef = useRef<() => void>(() => {});
+  const timeUp = !!test && !result && (inFinalReview ? reviewSecondsLeft === 0 : secondsLeft === 0 && !isPlaying);
+  useEffect(() => {
+    if (timeUp) submitRef.current();
+  }, [timeUp]);
 
   const tests = useMemo(
     () => (activePool === "practice_bank" ? practiceTests : fullMockTests),
@@ -746,6 +760,8 @@ export default function ListeningCbtPage() {
       setSubmitting(false);
     }
   };
+
+  submitRef.current = handleSubmit;
 
   const progressPct =
     section.script_turns.length > 0

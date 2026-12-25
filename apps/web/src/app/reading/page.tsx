@@ -27,6 +27,7 @@ import {
   type ReadingTestDetail,
   type ReadingTestSummary,
 } from "@/lib/api";
+import { clearAttempt, lastAttempt, loadAttempt, resumeSeconds, saveAttempt } from "@/lib/attemptDraft";
 
 function extractCitedParagraph(explanation: string): string | null {
   const m = explanation.match(/Paragraph\s+([A-G])\b/i);
@@ -120,16 +121,18 @@ export default function ReadingCbtPage() {
       .then((detail) => {
         if (seq !== loadSeqRef.current) return;
         const clampedPassage = Math.max(0, Math.min(targetPassageIdx, Math.max(0, detail.passages.length - 1)));
+        const draft = loadAttempt("reading", detail.id);
         setTest(detail);
-        setAnswers({});
-        setFlagged({});
+        setAnswers(draft?.answers ?? {});
+        setFlagged(draft?.flagged ?? {});
         setParaHighlights({});
         setPhraseHighlights({});
         setPassageNotes({});
         setEvidenceParaKey(null);
         setResult(null);
         setActivePassageIdx(clampedPassage);
-        setSecondsLeft(targetMode === "full" ? detail.duration_minutes * 60 : 20 * 60);
+        const fullSeconds = targetMode === "full" ? detail.duration_minutes * 60 : 20 * 60;
+        setSecondsLeft(resumeSeconds(draft, targetMode, clampedPassage, fullSeconds));
       })
       .catch((err) => {
         if (seq !== loadSeqRef.current) return;
@@ -208,6 +211,14 @@ export default function ReadingCbtPage() {
       if (Number.isInteger(tid) && tid > 0) requestedId = tid;
       const mnum = Number(params.get("mockNumber"));
       if (Number.isInteger(mnum) && mnum > 0) requestedMockNumber = mnum;
+      // A plain visit (no test asked for in the URL) reopens whatever was last on screen.
+      const asked = ["pool", "testId", "mockNumber", "mode", "passage"].some((k) => params.has(k));
+      const open = asked ? null : lastAttempt("reading");
+      if (open) {
+        requestedId = open.testId;
+        initialMode = open.mode;
+        requestedPassageIdx = open.part;
+      }
       setMode(initialMode);
     }
     refreshPools()
@@ -241,6 +252,11 @@ export default function ReadingCbtPage() {
     const t = setInterval(() => setSecondsLeft((s) => Math.max(0, s - 1)), 1000);
     return () => clearInterval(t);
   }, [test, result, hasTimeLeft]);
+
+  useEffect(() => {
+    if (!test || result) return;
+    saveAttempt("reading", test.id, { mode, part: activePassageIdx, answers, flagged, secondsLeft });
+  }, [test, result, mode, activePassageIdx, answers, flagged, secondsLeft]);
 
   const tests = useMemo(
     () => (activePool === "practice_bank" ? practiceTests : fullMockTests),
@@ -384,6 +400,7 @@ export default function ReadingCbtPage() {
         Math.max(0, spent),
         mode === "part" ? activePassageIdx : null
       );
+      clearAttempt("reading", test.id);
       setResult(res);
       // Immediately refresh both dual-pool selector badges (Best Band + completion checkmark)
       refreshPools().catch(() => {});
@@ -396,6 +413,7 @@ export default function ReadingCbtPage() {
   };
 
   const handleReset = () => {
+    clearAttempt("reading", test.id);
     setAnswers({});
     setFlagged({});
     setEvidenceParaKey(null);

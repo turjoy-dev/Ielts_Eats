@@ -33,6 +33,7 @@ import {
   type ListeningTestSummary,
   type ObjectiveSubmitResult,
 } from "@/lib/api";
+import { clearAttempt, lastAttempt, loadAttempt, resumeSeconds, saveAttempt } from "@/lib/attemptDraft";
 
 const REVIEW_WINDOW_SECONDS = 120; // Official 2026 CD-IELTS 2-minute final answer check
 
@@ -204,17 +205,20 @@ export default function ListeningCbtPage() {
       .then((detail) => {
         if (seq !== loadSeqRef.current) return;
         const clampedPart = Math.max(0, Math.min(targetPartIdx, Math.max(0, detail.sections.length - 1)));
+        const draft = loadAttempt("listening", detail.id);
+        const fullSeconds = targetMode === "full" ? detail.duration_minutes * 60 : 600;
+        const review = targetMode === "full" && draft?.mode === "full" && draft.inFinalReview === true;
         setTest(detail);
         setActivePart(clampedPart);
-        setAnswers({});
-        setFlagged({});
+        setAnswers(draft?.answers ?? {});
+        setFlagged(draft?.flagged ?? {});
         setResult(null);
-        setPlayedParts({});
+        setPlayedParts(draft?.playedParts ?? {});
         setCurrentTurnIdx(0);
         setShowTranscript(false);
-        setInFinalReview(false);
-        setReviewSecondsLeft(REVIEW_WINDOW_SECONDS);
-        setSecondsLeft(targetMode === "full" ? detail.duration_minutes * 60 : 600);
+        setInFinalReview(review);
+        setReviewSecondsLeft(review ? draft?.reviewSecondsLeft ?? REVIEW_WINDOW_SECONDS : REVIEW_WINDOW_SECONDS);
+        setSecondsLeft(resumeSeconds(draft, targetMode, clampedPart, fullSeconds));
       })
       .catch((err) => {
         if (seq !== loadSeqRef.current) return;
@@ -288,12 +292,14 @@ export default function ListeningCbtPage() {
       const params = new URLSearchParams(window.location.search);
       const requestedPoolParam = params.get("pool") === "practice_bank" ? "practice_bank" : "full_mock";
       const partParam = Number(params.get("part"));
-      const requestedPartIdx =
-        Number.isInteger(partParam) && partParam >= 1 && partParam <= 4 ? partParam - 1 : null;
-      const initialMode =
-        params.get("mode") === "part" || requestedPartIdx !== null ? "part" : "full";
+      // A plain visit (no test asked for in the URL) reopens whatever was last on screen.
+      const asked = ["pool", "testId", "mockNumber", "mode", "part"].some((k) => params.has(k));
+      const open = asked ? null : lastAttempt("listening");
+      const urlPartIdx = Number.isInteger(partParam) && partParam >= 1 && partParam <= 4 ? partParam - 1 : null;
+      const requestedPartIdx = open ? open.part : urlPartIdx;
+      const initialMode = open ? open.mode : params.get("mode") === "part" || urlPartIdx !== null ? "part" : "full";
       const tid = Number(params.get("testId"));
-      const requestedId = Number.isInteger(tid) && tid > 0 ? tid : null;
+      const requestedId = open ? open.testId : Number.isInteger(tid) && tid > 0 ? tid : null;
       const mnum = Number(params.get("mockNumber"));
       const requestedMockNumber = Number.isInteger(mnum) && mnum > 0 ? mnum : null;
       setMode(initialMode);
@@ -355,6 +361,20 @@ export default function ListeningCbtPage() {
     const t = setInterval(() => setReviewSecondsLeft((s) => Math.max(0, s - 1)), 1000);
     return () => clearInterval(t);
   }, [test, result, inFinalReview, hasReviewTimeLeft]);
+
+  useEffect(() => {
+    if (!test || result) return;
+    saveAttempt("listening", test.id, {
+      mode,
+      part: activePart,
+      answers,
+      flagged,
+      secondsLeft,
+      playedParts,
+      inFinalReview,
+      reviewSecondsLeft,
+    });
+  }, [test, result, mode, activePart, answers, flagged, secondsLeft, playedParts, inFinalReview, reviewSecondsLeft]);
 
   const tests = useMemo(
     () => (activePool === "practice_bank" ? practiceTests : fullMockTests),
@@ -713,6 +733,7 @@ export default function ListeningCbtPage() {
       const reviewUsed = inFinalReview ? REVIEW_WINDOW_SECONDS - reviewSecondsLeft : 0;
       const elapsed = Math.max(1, baseSec - secondsLeft + reviewUsed);
       const res = await api.submitListeningTest(test.id, answers, elapsed, mode === "part" ? activePart : null);
+      clearAttempt("listening", test.id);
       setResult(res);
       setInFinalReview(false);
       setShowTranscript(true);
@@ -1030,6 +1051,7 @@ export default function ListeningCbtPage() {
                 type="button"
                 onClick={() => {
                   stopAudio();
+                  clearAttempt("listening", test.id);
                   setAnswers({});
                   setFlagged({});
                   setResult(null);

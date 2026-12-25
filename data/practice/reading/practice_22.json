@@ -1,0 +1,540 @@
+{
+  "mock_number": 22,
+  "exam_standard": "2026 CD-IELTS",
+  "pool_type": "practice_bank",
+  "difficulty_tier": "hard_band9",
+  "slug": "academic-hard-practice-22",
+  "title": "Hard Practice 22 — Medieval Stained-Glass Grips, Subsea Permafrost Hydrates & Moral Dumbfounding",
+  "exam_track": "Academic",
+  "duration_minutes": 60,
+  "passages_json": [
+    {
+      "id": "p1",
+      "title": "Passage 1: Forest-Glass Potash Chemistry and Lead-Came Weatherproofing in Cathedrals (Q1–13)",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Throughout late antiquity and the early medieval period, western European glassmakers relied largely on coastal natron—a naturally occurring sodium-carbonate evaporite harvested from Egyptian desert lakes—to lower the melting point of silica sand. That soda-lime chemistry yielded remarkably stable panes resistant to damp climates. Between the eleventh and fourteenth centuries, however, contracting Mediterranean trade corridors coincided with an unprecedented boom in monumental Gothic cathedral construction north of the Alps, forcing monastic and itinerant workshops to turn inward to local woodland resources. By leaching potassium-rich ash from felled beech, oak, and bracken timber, northern furnaces produced Waldglas, or forest glass, fluxed with potash rather than mineral soda. Because wood-fired kilns consumed immense tracts of fuel to reach 1,200 degrees Celsius, glasshouses periodically relocated across timbered estates in Normandy, Lorraine, and the Rhineland. Although potash glass readily absorbed cobalt, copper, and manganese colourants to achieve jewel-like translucency, its elevated potassium-to-silica ratio concealed a serious chemical fragility."
+        },
+        {
+          "label": "B",
+          "text": "The chemical vulnerability of medieval potash glass stems directly from atomic geometry within its disordered silicate lattice. Compared with compact sodium ions in Roman glass, bulky potassium cations expand the amorphous molecular network, opening submicroscopic pathways through which rainwater and dissolved acidic pollutants penetrate. Across decades of nocturnal condensation along unheated cathedral clerestories, hydrogen ions from surface moisture migrate inward while alkali and alkaline-earth cations leach outward in a progressive ion-exchange reaction, leaving behind a depleted, hydrated silica gel prone to micro-cracking and cratered pitting. Once escaped potassium and calcium react with airborne sulphur dioxide and carbon dioxide on exterior panes, they crystallise into opaque white crusts of gypsum and syngenite that scatter daylight and retain dampness. Paradoxically, dense mineral patinas can slow deeper corrosion by sealing microscopic crevices, yet nineteenth-century restorers who scrubbed exterior glass with harsh mineral acids stripped away those buffering crusts and exposed porous leached zones to accelerated dissolution."
+        },
+        {
+          "label": "C",
+          "text": "Transforming delicate coloured sheets into weatherproof cathedral walls demanded equally refined mechanical engineering. Because medieval cylinder-blown muff sheets and spun crown discs rarely spanned more than half a metre, glaziers cut hundreds of small pieces with hot irons and grozing pliers before assembling them into towering lancets via H-profiled extruded lead strips termed cames. Cast originally in grooved stone or iron moulds and later rolled to uniform flanges through toothed steel mills, soft lead struck an indispensable structural compromise: ductile enough to follow intricate painted drapery contours closely, yet sufficiently rigid once soldered at every junction with tin-lead alloy to retain heavy glass without fracturing brittle edges. Crucially, workshops forced a waterproofing paste of linseed oil and powdered chalk—known as glazing putty—into the narrow clearance between each glass rim and lead flange, blocking wind-driven rain while cushioning differential thermal expansion as sunlit southern windows heated and contracted across winter frosts."
+        },
+        {
+          "label": "D",
+          "text": "Even a tightly puttied and soldered lead lattice would sag progressively under its own weight or buckle inward during fierce Atlantic gales if left unsupported across ten-metre stone openings. Master masons and blacksmiths therefore integrated multi-tiered wrought-iron armatures that transferred lateral aerodynamic loads from flexible glass webs into surrounding limestone tracery. Horizontal saddle bars anchored into stone grooves were lashed directly to lead solder joints with twisted copper ties, allowing individual panels to flex slightly without tearing free. In ambitious thirteenth-century French choirs such as Chartres and Bourges, ornate wrought-iron frameworks known as ferramenta served simultaneously as structural skeletons and visual storytelling borders, dividing biblical narratives into geometric medallions. Yet embedded iron harboured a slow architectural hazard: whenever weathered mortar cracked and admitted rainwater into masonry sockets, expanding rust jacked apart slender limestone mullions, obliging later conservation teams to install non-corroding bronze or stainless-steel pins during structural repairs."
+        },
+        {
+          "label": "E",
+          "text": "Metallurgical assays of surviving twelfth-century leadwork from York Minster and Canterbury Cathedral have overturned nineteenth-century assumptions regarding industrial progress in glazing materials. Trace-element spectroscopy shows that medieval smelting left minor impurities of silver, copper, antimony, and bismuth dispersed throughout ancient lead strips. Rather than degrading performance, these metallic traces pinned crystal grain boundaries inside the lead matrix, imparting exceptional creep resistance that prevented tall window panels from slumping under gravity across centuries. Conversely, ultra-pure refined lead championed by Victorian industrial suppliers for its uniform workability suffered rapid cyclic fatigue cracking under seasonal temperature swings, frequently failing within 60 to 80 years of installation. Compounding that metallurgical weakness, Victorian restorers routinely substituted narrow, lightweight extruded profiles for thick broad-flanged medieval cames to maximise visual delicacy, inadvertently halving the mechanical grip width on glass edges and accelerating putty detachment across exposed western facades."
+        },
+        {
+          "label": "F",
+          "text": "Modern architectural conservation has accordingly pivoted away from invasive chemical consolidants and repeated wholesale re-leading, both of which destroy irreplaceable medieval toolmarks and historic solder evidence. Instead, major European cathedral workshops increasingly deploy ventilated isothermal protective glazing. Under this intervention, the historic leaded panel is detached from the exterior stone groove and remounted a few centimetres inward on a bespoke bronze subframe, while a sacrificial outer screen of clear hand-blown glass occupies the original stone rebate to intercept rain, frost, and wind pressure. Ambient interior cathedral air circulates gently through the open interspace cavity, keeping the medieval glass dry and halting the nocturnal condensation cycles that drive potash leaching without visibly disturbing the exterior masonry silhouette. Multi-year microclimate monitoring at Cologne, Erfurt, and York confirms that properly calibrated isothermal cavities reduce exterior glass corrosion rates by an order of magnitude while safeguarding original lead craftsmanship."
+        }
+      ],
+      "questions": [
+        {
+          "number": 1,
+          "type": "TFNG",
+          "prompt": "Northern European glassmakers shifted toward wood-derived fluxes partly because Mediterranean mineral imports dwindled during a surge in major church building.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["TRUE"],
+          "explanation": "Paragraph A explains that contracting Mediterranean trade corridors coincided with a boom in Gothic cathedral building north of the Alps, leading workshops to switch from Egyptian natron to timber-ash potash."
+        },
+        {
+          "number": 2,
+          "type": "TFNG",
+          "prompt": "Nineteenth-century acid washing halted long-term surface decay by clearing moisture-retaining mineral layers off weathered cathedral glass.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["FALSE"],
+          "explanation": "Paragraph B states that harsh acid scrubbing stripped away protective buffering crusts and exposed porous leached zones to accelerated dissolution rather than halting decay."
+        },
+        {
+          "number": 3,
+          "type": "TFNG",
+          "prompt": "Glaziers working at Bourges Cathedral received higher wages than the blacksmiths who forged its iron window frameworks.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["NOT GIVEN"],
+          "explanation": "Paragraph D mentions master masons, blacksmiths, and ornate iron ferramenta at Chartres and Bourges, but gives no information comparing wages between crafts."
+        },
+        {
+          "number": 4,
+          "type": "TFNG",
+          "prompt": "Highly purified Victorian lead strips resisted gravitational slumping more reliably than impure twelfth-century cathedral leadwork.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["FALSE"],
+          "explanation": "Paragraph E reports the reverse: trace metallic impurities gave medieval lead exceptional creep resistance, whereas ultra-pure Victorian lead suffered rapid cyclic fatigue cracking within 60 to 80 years."
+        },
+        {
+          "number": 5,
+          "type": "TFNG",
+          "prompt": "Ventilated protective glass screens allow conservators to slow moisture-driven chemical decay without repeatedly dismantling historic leaded windows.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["TRUE"],
+          "explanation": "Paragraph F explains that isothermal protective glazing moves away from repeated wholesale re-leading while circulating dry interior air to halt condensation-driven potash leaching and cut corrosion rates dramatically."
+        },
+        {
+          "number": 6,
+          "type": "FILL_BLANK",
+          "prompt": "German term for northern European medieval glass produced using wood-ash potash instead of mineral soda: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["Waldglas"],
+          "explanation": "Paragraph A states that northern furnaces leaching potassium-rich timber ash produced Waldglas, or forest glass."
+        },
+        {
+          "number": 7,
+          "type": "FILL_BLANK",
+          "prompt": "H-profiled extruded lead strips used by glaziers to bind separate hand-cut glass fragments into cathedral lancets: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["cames"],
+          "explanation": "Paragraph C notes that glaziers assembled small cut pieces into towering lancets via H-profiled extruded lead strips termed cames."
+        },
+        {
+          "number": 8,
+          "type": "FILL_BLANK",
+          "prompt": "Linseed-oil and powdered-chalk compound pressed between glass rims and lead flanges to exclude rainwater: glazing ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["putty"],
+          "explanation": "Paragraph C identifies the waterproofing paste of linseed oil and powdered chalk forced into the clearance as glazing putty."
+        },
+        {
+          "number": 9,
+          "type": "FILL_BLANK",
+          "prompt": "Ornate wrought-iron skeletons in French cathedral choirs that both braced stained glass and framed biblical episodes: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["ferramenta"],
+          "explanation": "Paragraph D describes ornate wrought-iron frameworks known as ferramenta at Chartres and Bourges that doubled as structural skeletons and narrative borders."
+        },
+        {
+          "number": 10,
+          "type": "FILL_BLANK",
+          "prompt": "Upper end of the typical lifespan in years before ultra-pure Victorian replacement lead frequently failed from cyclic fatigue: ______ years (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": ["80"],
+          "explanation": "Paragraph E notes that ultra-pure refined Victorian lead suffered rapid cyclic fatigue cracking, frequently failing within 60 to 80 years of installation."
+        },
+        {
+          "number": 11,
+          "type": "MCQ",
+          "prompt": "Why does medieval potash glass corrode more readily in damp northern climates than Roman soda-lime glass according to Paragraph B?",
+          "options": [
+            "A. Cobalt and manganese pigments destabilise silica sand whenever furnace heat drops below 1,200 degrees",
+            "B. Limestone dust blowing off cathedral facades reacts spontaneously with dry sodium ions",
+            "C. Larger potassium cations widen the disordered silicate structure, letting water and acids initiate ion exchange",
+            "D. Hand-blown muff glass cools unevenly and cracks across exterior window rebates within a few winters"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Larger potassium cations widen the disordered silicate structure, letting water and acids initiate ion exchange"
+          ],
+          "explanation": "Paragraph B explains that bulky potassium cations expand the amorphous silicate network, creating submicroscopic pathways for rainwater and acidic pollutants to trigger outward alkali leaching."
+        },
+        {
+          "number": 12,
+          "type": "MCQ",
+          "prompt": "What long-term architectural damage did embedded wrought-iron armatures eventually cause in medieval cathedral stonework?",
+          "options": [
+            "A. Rainwater penetrating cracked mortar rusted the iron, causing expansion that fractured slender limestone mullions",
+            "B. Twisted copper ties reacted chemically with iron saddle bars and snapped during winter gales",
+            "C. Heavy iron medallions trapped condensation against interior glass faces and accelerated syngenite crusting",
+            "D. Wrought-iron bars lacked sufficient stiffness to prevent ten-metre panels from sagging inward"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Rainwater penetrating cracked mortar rusted the iron, causing expansion that fractured slender limestone mullions"
+          ],
+          "explanation": "Paragraph D states that when weathered mortar cracked and admitted rainwater into masonry sockets, expanding rust jacked apart slender limestone mullions."
+        },
+        {
+          "number": 13,
+          "type": "MCQ",
+          "prompt": "How does an isothermal protective glazing assembly shield historic stained glass in Paragraph F?",
+          "options": [
+            "A. By sealing medieval panes inside airtight double-glazed units filled with dry inert gas",
+            "B. By coating weathered potash exteriors with synthetic consolidants that lock gypsum patinas in place",
+            "C. By replacing broad medieval cames with slender bronze channels welded directly into stone tracery",
+            "D. By mounting the historic panel slightly inward behind a sacrificial clear outer glass screen ventilated by interior air"
+          ],
+          "accepted_answers": [
+            "D",
+            "D. By mounting the historic panel slightly inward behind a sacrificial clear outer glass screen ventilated by interior air"
+          ],
+          "explanation": "Paragraph F details remounting the historic leaded panel slightly inward behind a sacrificial clear outer screen while ambient interior cathedral air circulates through the interspace cavity."
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "title": "Passage 2: Dissociation Thresholds of Continental-Shelf Methane Clathrate Deposits (Q14–26)",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Locked within frigid marine muds along continental margins lies one of Earth's largest dynamic carbon reservoirs: methane clathrates, often termed gas hydrates. Rather than forming covalent bonds, water molecules crystallise under low temperatures and high hydrostatic pressures into rigid polyhedral cages that physically enclose individual methane molecules, producing a white, ice-like solid that ignites if touched with a match. Global geophysical inventories estimate marine hydrate carbon at between 500 and 2,500 gigatonnes—comparable to or surpassing all conventional fossil-fuel reserves combined—yet thermal sensitivity varies dramatically by depth and regional hydrography. Whereas abyssal hydrates buried beneath several kilometres of frigid ocean water remain well insulated from contemporary surface warming, deposits perched along upper continental slopes and submerged polar shelves hover close to their thermodynamic phase limit, where modest bottom-water heating can push solid cages across the threshold of breakdown."
+        },
+        {
+          "label": "B",
+          "text": "The persistence of any submarine hydrate accumulation is governed by the Gas Hydrate Stability Zone, a vertical sediment band constrained above by seawater pressure and temperature and bounded below by Earth's rising geothermal gradient. When warming ocean currents bathe the seabed, a thermal pulse diffuses downward through fine-grained sediments—taking centuries across thick mud drapes, yet advancing far faster where tectonic fractures or shallow water expose hydrate lenses near the seafloor. Once pore conditions cross the phase curve, clathrate lattices undergo endothermic dissociation: a single cubic metre of solid hydrate expands into roughly 164 cubic metres of free methane gas plus liberated fresh water. Because breaking hydrogen-bonded cages absorbs latent heat while injecting high-pressure gas bubbles into impermeable clay pores, dissociation behaves simultaneously as a thermally self-braking reaction and a potent geomechanical hazard capable of slashing sediment shear strength and triggering submarine slope failures."
+        },
+        {
+          "label": "C",
+          "text": "Early climate-risk assessments—widely dubbed the clathrate gun hypothesis—warned that rapid subsea hydrate destabilisation could vent billions of tonnes of methane directly into the troposphere, triggering abrupt runaway greenhouse warming within decades. Subsequent oceanographic expeditions across Svalbard, the Cascadia Margin, and northern Norway have substantially moderated that catastrophic timeline through direct shipboard flux telemetry. Acoustic sonar surveys confirm active gas seepage along warming upper slopes, yet when bubble plumes detach from sediments deeper than 300 metres, buoyant methane bubbles shrink swiftly during ascent as gas dissolves into undersaturated seawater. Within both surficial seafloor sediments and the overlying pelagic column, specialised consortia of methanotrophic microbes oxidise eighty to ninety percent of dissolved methane into carbon dioxide before it ever crosses the air-sea boundary, functioning as a remarkably resilient biogeochemical filter that buffers atmospheric concentrations against deep-margin venting."
+        },
+        {
+          "label": "D",
+          "text": "That natural marine filter loses considerable effectiveness, however, across unusually shallow Arctic marginal seas—notably the Laptev and East Siberian shelves—where water depths average scarcely fifty metres and relict terrestrial permafrost was submerged only after post-glacial sea-level rise. Here, warming coastal currents and summer river discharge are thawing frozen subseafloor caps from above while upward geothermal heat erodes them from below, opening unfrozen vertical conduits known as talik chimneys through which overpressured gas streams rapidly to the surface before complete dissolution can occur. Even across these vulnerable shelves, atmospheric inverse-modelling studies comparing shipboard plume measurements with pan-Arctic monitoring towers reveal major scale discrepancies: localised ebullition vents generate dramatic sonar flares during autumn storms, yet basin-wide annual submarine emissions currently remain far smaller than methane fluxes released by thawing terrestrial wetlands across Siberia and northern Canada."
+        },
+        {
+          "label": "E",
+          "text": "To gauge whether submarine hydrate collapse has ever turbocharged planetary warming over geological timescales, palaeoceanographers examine marine carbonate cores spanning the Paleocene-Eocene Thermal Maximum around 56 million years ago, when global temperatures surged by five to eight degrees Celsius alongside a sharp negative carbon-isotope excursion. Because microbial methane is heavily depleted in the heavier carbon-13 isotope, sudden clathrate venting long stood as the premier explanation for that geochemical spike across benthic and planktonic microfossils. Yet refined earth-system simulations paired with boron-isotope ocean-pH reconstructions now indicate that massive North Atlantic volcanic degassing initiated the warming and contributed a major share of the light carbon pulse, relegating continental-margin clathrates to a delayed amplifying feedback rather than the solitary initial trigger. Disentangling volcanic forcing from hydrate amplification remains critical for constraining modern climate-sensitivity models and forecasting multi-century oceanic carbon feedbacks."
+        },
+        {
+          "label": "F",
+          "text": "Importantly, even when pelagic microorganisms successfully intercept rising methane before it enters the atmosphere, widespread subsea dissociation is neither ecologically harmless nor climatically inconsequential. Aerobic microbial oxidation consumes dissolved oxygen across already stressed mid-water strata while transforming methane into aqueous carbon dioxide, intensifying localised deep-water acidification that threatens cold-water coral mounds and calcifying benthic organisms. Furthermore, because downward heat diffusion into continental-slope sediments lags atmospheric warming by centuries to millennia, current greenhouse emissions are committing deep hydrate reservoirs to protracted slow-burn destabilisation long after fossil-fuel combustion ends. Narrowing persistent carbon-budget uncertainties therefore requires autonomous benthic observatories equipped with continuous optical and mass-spectrometric sensors engineered to distinguish ancient thermogenic seepage from newly warming hydrate dissociation fronts across seasonal and multi-decadal observing cycles."
+        }
+      ],
+      "questions": [
+        {
+          "number": 14,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the best heading for Paragraph B (Continental-Shelf Methane Clathrates):",
+          "options": [
+            "i. Shallow submerged permafrost zones where vertical gas conduits weaken marine filtering",
+            "ii. Reassessing an ancient hyperthermal spike as volcanic forcing with secondary hydrate feedback",
+            "iii. Commercial drilling protocols for extracting deep-ocean clathrate energy safely",
+            "iv. Stability boundaries, thermal diffusion, and the dual effects of clathrate breakdown",
+            "v. Why post-glacial sea-level rise permanently refroze Arctic shelf sediments",
+            "vi. Deep-water ecological impacts of methane oxidation and delayed multi-century thermal lag"
+          ],
+          "accepted_answers": [
+            "iv",
+            "iv. Stability boundaries, thermal diffusion, and the dual effects of clathrate breakdown"
+          ],
+          "explanation": "Paragraph B defines the Gas Hydrate Stability Zone, explains downward thermal diffusion, and details how endothermic dissociation is both thermally self-braking and mechanically destabilising."
+        },
+        {
+          "number": 15,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the best heading for Paragraph D (Continental-Shelf Methane Clathrates):",
+          "options": [
+            "i. Shallow submerged permafrost zones where vertical gas conduits weaken marine filtering",
+            "ii. Reassessing an ancient hyperthermal spike as volcanic forcing with secondary hydrate feedback",
+            "iii. Commercial drilling protocols for extracting deep-ocean clathrate energy safely",
+            "iv. Stability boundaries, thermal diffusion, and the dual effects of clathrate breakdown",
+            "v. Why post-glacial sea-level rise permanently refroze Arctic shelf sediments",
+            "vi. Deep-water ecological impacts of methane oxidation and delayed multi-century thermal lag"
+          ],
+          "accepted_answers": [
+            "i",
+            "i. Shallow submerged permafrost zones where vertical gas conduits weaken marine filtering"
+          ],
+          "explanation": "Paragraph D examines shallow submerged Arctic permafrost on the Laptev and East Siberian shelves, where talik chimneys bypass much of the water-column filter while still emitting less methane overall than terrestrial wetlands."
+        },
+        {
+          "number": 16,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the best heading for Paragraph E (Continental-Shelf Methane Clathrates):",
+          "options": [
+            "i. Shallow submerged permafrost zones where vertical gas conduits weaken marine filtering",
+            "ii. Reassessing an ancient hyperthermal spike as volcanic forcing with secondary hydrate feedback",
+            "iii. Commercial drilling protocols for extracting deep-ocean clathrate energy safely",
+            "iv. Stability boundaries, thermal diffusion, and the dual effects of clathrate breakdown",
+            "v. Why post-glacial sea-level rise permanently refroze Arctic shelf sediments",
+            "vi. Deep-water ecological impacts of methane oxidation and delayed multi-century thermal lag"
+          ],
+          "accepted_answers": [
+            "ii",
+            "ii. Reassessing an ancient hyperthermal spike as volcanic forcing with secondary hydrate feedback"
+          ],
+          "explanation": "Paragraph E reviews evidence from the Paleocene-Eocene Thermal Maximum, concluding that North Atlantic volcanism initiated warming while clathrates acted as a delayed amplifying feedback."
+        },
+        {
+          "number": 17,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the best heading for Paragraph F (Continental-Shelf Methane Clathrates):",
+          "options": [
+            "i. Shallow submerged permafrost zones where vertical gas conduits weaken marine filtering",
+            "ii. Reassessing an ancient hyperthermal spike as volcanic forcing with secondary hydrate feedback",
+            "iii. Commercial drilling protocols for extracting deep-ocean clathrate energy safely",
+            "iv. Stability boundaries, thermal diffusion, and the dual effects of clathrate breakdown",
+            "v. Why post-glacial sea-level rise permanently refroze Arctic shelf sediments",
+            "vi. Deep-water ecological impacts of methane oxidation and delayed multi-century thermal lag"
+          ],
+          "accepted_answers": [
+            "vi",
+            "vi. Deep-water ecological impacts of methane oxidation and delayed multi-century thermal lag"
+          ],
+          "explanation": "Paragraph F details oxygen depletion and deep-water acidification caused by microbial methane oxidation alongside centuries-long thermal diffusion lag in slope sediments."
+        },
+        {
+          "number": 18,
+          "type": "TFNG",
+          "prompt": "Hydrate layers buried beneath several kilometres of abyssal ocean water are the earliest subsea reserves to destabilise during surface climate warming.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["FALSE"],
+          "explanation": "Paragraph A contrasts abyssal hydrates—which stay well insulated beneath kilometres of frigid water—with upper-slope and polar-shelf deposits that sit close to their thermodynamic phase limit."
+        },
+        {
+          "number": 19,
+          "type": "TFNG",
+          "prompt": "Field observations along multiple continental slopes show that marine microbes consume most methane released from deep bubble plumes before it reaches the air.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["TRUE"],
+          "explanation": "Paragraph C reports that when plumes erupt from depths exceeding 300 metres, methane dissolves and methanotrophic microbes oxidise 80 to 90 percent before it crosses the air-sea boundary."
+        },
+        {
+          "number": 20,
+          "type": "TFNG",
+          "prompt": "Autonomous seafloor stations planned for Arctic continental margins will be financed chiefly through international offshore energy consortia.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["NOT GIVEN"],
+          "explanation": "Paragraph F states that narrowing carbon-budget uncertainties requires autonomous benthic observatories, without mentioning who will finance them."
+        },
+        {
+          "number": 21,
+          "type": "FILL_BLANK",
+          "prompt": "Approximate volume in cubic metres of free methane liberated when one cubic metre of solid marine hydrate dissociates: ______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": ["164"],
+          "explanation": "Paragraph B states that a single cubic metre of solid hydrate expands into roughly 164 cubic metres of free methane gas plus fresh water."
+        },
+        {
+          "number": 22,
+          "type": "FILL_BLANK",
+          "prompt": "Informal label given to early climate-risk scenarios predicting sudden runaway atmospheric warming from collapsing seafloor hydrates: the ______ gun hypothesis (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["clathrate"],
+          "explanation": "Paragraph C refers to early catastrophic scenarios as the clathrate gun hypothesis."
+        },
+        {
+          "number": 23,
+          "type": "FILL_BLANK",
+          "prompt": "Unfrozen vertical passages piercing submerged Arctic permafrost through which pressurised gas rises rapidly toward the sea surface: ______ chimneys (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["talik"],
+          "explanation": "Paragraph D describes unfrozen vertical conduits known as talik chimneys opening through thawing subseafloor permafrost caps."
+        },
+        {
+          "number": 24,
+          "type": "FILL_BLANK",
+          "prompt": "Ancient global warming episode 56 million years ago studied via marine carbonate cores to evaluate past hydrate feedback: the Paleocene-Eocene Thermal ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["Maximum"],
+          "explanation": "Paragraph E examines marine carbonate cores spanning the Paleocene-Eocene Thermal Maximum around 56 million years ago."
+        },
+        {
+          "number": 25,
+          "type": "MCQ",
+          "prompt": "Why does Paragraph B characterise subsea clathrate breakdown as both thermally self-braking and mechanically destabilising?",
+          "options": [
+            "A. Dissociation releases exothermic heat that softens clay while solidifying surrounding seawater",
+            "B. Lattice breakdown absorbs latent heat that slows further melting, yet trapped gas pressure reduces sediment shear strength",
+            "C. Rising geothermal currents freeze liberated fresh water inside fractures while methane dissolves into bedrock",
+            "D. High hydrostatic pressure compresses liberated methane back into rigid polyhedral cages within hours"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Lattice breakdown absorbs latent heat that slows further melting, yet trapped gas pressure reduces sediment shear strength"
+          ],
+          "explanation": "Paragraph B explains that endothermic dissociation absorbs latent heat—making it thermally self-braking—while injecting high-pressure gas bubbles into impermeable clay pores slashes sediment shear strength."
+        },
+        {
+          "number": 26,
+          "type": "MCQ",
+          "prompt": "According to Paragraph F, what harmful oceanic side effect persists even when marine microbes prevent methane from entering the atmosphere?",
+          "options": [
+            "A. Microbial blooms release dense sulphur plumes that suffocate shallow Arctic river deltas",
+            "B. Dissolved methane cools deep currents abruptly and disrupts global thermohaline circulation",
+            "C. Aerobic microbial oxidation depletes dissolved oxygen and generates aqueous carbon dioxide that acidifies deep waters",
+            "D. Rapid carbonate precipitation seals tectonic faults and increases submarine landslide frequency"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Aerobic microbial oxidation depletes dissolved oxygen and generates aqueous carbon dioxide that acidifies deep waters"
+          ],
+          "explanation": "Paragraph F notes that aerobic microbial oxidation consumes dissolved oxygen in mid-water strata and converts methane into aqueous carbon dioxide, intensifying localised deep-water acidification."
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "title": "Passage 3: Intuitive Moral Judgements Resisting Post-Hoc Rational Justification (Q27–40)",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "For much of the twentieth century, developmental moral psychology operated firmly within a rationalist tradition descending from Immanuel Kant through Jean Piaget and Lawrence Kohlberg. Under Kohlberg's influential stage framework, ethical maturity progressed as adolescents mastered abstract canons of justice, impartiality, and universal rights, deriving moral verdicts through deliberate deduction from explicit rules. Within this intellectual orthodoxy, emotional reactions were treated largely as immature impulses that reasoned reflection gradually disciplined. At the dawn of the twenty-first century, however, social psychologist Jonathan Haidt inverted this causal sequence via his social-intuitionist model. Rather than portraying moral conviction as the disciplined output of conscious deliberation, Haidt argued that swift, affect-laden intuitions flash effortlessly into awareness first, whereas conscious reasoning typically arrives afterward—functioning less like an impartial judge weighing evidence than like a partisan defence attorney scrambling to invent plausible justifications for a verdict the gut has already rendered."
+        },
+        {
+          "label": "B",
+          "text": "The sharpest empirical showcase for this intuitive primacy emerged from Haidt, Fredrik Björklund, and Scott Murphy's 2000 interview studies on what they named moral dumbfounding. Volunteers evaluated meticulously scripted vignettes depicting harmless taboo transgressions—most notoriously a brief, consensual, doubly contraceptive romantic encounter between adult siblings, or a woman privately cutting up an obsolete national flag to scrub her bathroom—from which every plausible utilitarian harm had been systematically excised. Although respondents swiftly judged the behaviours morally wrong, polite Socratic questioning uncovered a striking conversational impasse: each time an interviewer refuted a volunteer's stated objection—such as genetic risk, emotional trauma, or public offence—by pointing back to the explicit scenario facts, many participants paused, laughed uneasily, and fell back upon circular protests such as insisting they could not explain why, yet simply knew the act was wrong, even while acknowledging their inability to produce a single defensible argument."
+        },
+        {
+          "label": "C",
+          "text": "Over the past decade, however, the dumbfounding interpretation has drawn vigorous methodological challenges from cognitive scientists who doubt that volunteers genuinely internalise an experimenter's harmlessness assurances. Kurt Gray and Chelsea Schein, architects of dyadic morality theory, contend that human moral cognition evolved around an ingrained harm-detection template pairing an intentional moral agent with a vulnerable suffering patient. Faced with unsettling taboo scenarios, participants quietly distrust artificial laboratory guarantees that zero negative fallout occurred; instead, they covertly infer unspoken psychological distress, frayed family bonds, or lingering reputational damage that no short story can plausibly rule out. Subsequent replication trials led by Cillian McHugh and colleagues demonstrated that although genuine dumbfounded reactions do emerge reliably across diverse cultural and university samples, their frequency drops substantially whenever response formats let interviewees express residual probabilistic worries about hidden harm instead of forcing stark binary condemnation."
+        },
+        {
+          "label": "D",
+          "text": "A complementary critique questions the leap from verbal hesitation to psychological irrationality. Experimental ethicists and moral philosophers—including Fiery Cushman and Edward Royzman—observe that fluent native speakers effortlessly detect subtle grammatical blunders without being able to recite formal syntactic rules; by analogy, moral dumbfounding may expose an articulation bottleneck rather than an absence of coherent underlying heuristics. Conversational pragmatics further complicates laboratory interviews: when an authoritative researcher persistently dismantles a volunteer's consecutive arguments, socially deferential subjects may concede rhetorical defeat even while holding broader virtue-based commitments—concerning personal integrity, symbolic reverence, or character—that fit poorly inside narrow consequentialist cost-benefit calculations. Treating inability to win a rapid cross-examination as proof of blind prejudice therefore risks conflating limited philosophical fluency with unreasoned emotional bias, underestimating the implicit normative sophistication embedded in everyday ethical life."
+        },
+        {
+          "label": "E",
+          "text": "Neurobiological and longitudinal evidence likewise resists any simplistic dichotomy pitting omnipotent emotion against powerless intellect. In classic sacrificial dilemmas where pushing one bystander rescues five endangered workers, functional MRI scans record strong ventromedial prefrontal cortex activation accompanying immediate aversive prohibitions, while utilitarian overrides recruit dorsolateral prefrontal networks associated with cognitive control and abstract calculation. Crucially, although solitary individuals seldom talk themselves out of visceral condemnation during brief laboratory sessions, longitudinal studies of deliberative discussion indicate that interpersonal reasoning exerts genuine transformative leverage over time. When citizens encounter respectful challenge from trusted peers—or grapple with fresh moral analogies that awaken competing intuitions—conscious reflection can progressively recalibrate initial gut revulsion, helping explain well-documented generational shifts in public views toward once-entrenched social taboos and showing that intuition and deliberation operate in sustained reciprocal dialogue."
+        },
+        {
+          "label": "F",
+          "text": "Appreciating the resilient interplay between rapid intuitive verdicts and retrospective reasoning yields sobering lessons for democratic debate and bioethical governance. Across polarised controversies spanning gene editing, cultivated meat, and algorithmic sentencing, technical advocates routinely assume that denser empirical risk tables will effortlessly dissolve public resistance. Yet whenever an innovation triggers visceral unease, safety briefings focused exclusively on measurable physical hazards often leave sceptical audiences feeling dismissed—stoking defensive counter-arguing rather than genuine persuasion. Conversely, writing off intuitive discomfort as mere irrational bigotry risks overlooking tacit ethical values—involving human dignity, fairness, or relational trust—that ordinary citizens struggle to formalise on demand. Constructive public deliberation therefore demands neither surrendering uncritically to gut reactions nor ridiculing them, but fostering patient conversational forums where unspoken moral concerns can be surfaced, cross-examined, and refined collaboratively before institutional policies harden into divisive political stalemates."
+        }
+      ],
+      "questions": [
+        {
+          "number": 27,
+          "type": "YNNG",
+          "prompt": "Lawrence Kohlberg proposed that conscious moral reflection primarily serves to construct retrospective excuses for instantaneous emotional verdicts.",
+          "options": ["YES", "NO", "NOT GIVEN"],
+          "accepted_answers": ["NO"],
+          "explanation": "Paragraph A attributes the post-hoc justification thesis to Jonathan Haidt, whereas Kohlberg belonged to the rationalist tradition viewing verdicts as deliberate deductions from explicit justice rules."
+        },
+        {
+          "number": 28,
+          "type": "YNNG",
+          "prompt": "During Haidt's 2000 interviews, numerous volunteers maintained their condemnation of harmless taboo acts even after questioners invalidated every practical risk they cited.",
+          "options": ["YES", "NO", "NOT GIVEN"],
+          "accepted_answers": ["YES"],
+          "explanation": "Paragraph B reports that after interviewers refuted stated objections like genetic risk or emotional trauma using scenario facts, many participants still insisted they simply knew the act was wrong."
+        },
+        {
+          "number": 29,
+          "type": "YNNG",
+          "prompt": "Replication experiments by Cillian McHugh and colleagues proved that authentic moral dumbfounding disappears entirely once volunteers can report lingering doubts about hidden harm.",
+          "options": ["YES", "NO", "NOT GIVEN"],
+          "accepted_answers": ["NO"],
+          "explanation": "Paragraph C explicitly notes that while dumbfounded frequency drops substantially when residual harm worries are allowed, genuine dumbfounded reactions still emerge reliably across diverse samples."
+        },
+        {
+          "number": 30,
+          "type": "YNNG",
+          "prompt": "Brain-imaging trials show that adults who excel on formal grammar exams exhibit heightened dorsolateral prefrontal activation when solving sacrificial dilemmas.",
+          "options": ["YES", "NO", "NOT GIVEN"],
+          "accepted_answers": ["NOT GIVEN"],
+          "explanation": "Paragraph D uses native-language grammar solely as a philosophical analogy and Paragraph E discusses fMRI scans of dorsolateral prefrontal networks, without linking grammar exam scores to brain imaging."
+        },
+        {
+          "number": 31,
+          "type": "YNNG",
+          "prompt": "The writer argues that presenting purely physical safety statistics frequently fails to persuade audiences experiencing intuitive discomfort toward new technologies.",
+          "options": ["YES", "NO", "NOT GIVEN"],
+          "accepted_answers": ["YES"],
+          "explanation": "Paragraph F states that when innovations trigger visceral unease, safety briefings focused exclusively on measurable physical hazards leave audiences feeling dismissed and stoke defensive counter-arguing rather than persuasion."
+        },
+        {
+          "number": 32,
+          "type": "FILL_BLANK",
+          "prompt": "Legal figure to whom Jonathan Haidt compares retrospective conscious reasoning after an intuitive verdict has formed: a partisan ______ attorney (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["defence"],
+          "explanation": "Paragraph A states that Haidt likened conscious reasoning after intuition to a partisan defence attorney scrambling to invent plausible justifications."
+        },
+        {
+          "number": 33,
+          "type": "FILL_BLANK",
+          "prompt": "Symbolic object cut up in private to clean a bathroom in one of Haidt's harmless-taboo interview scenarios: an obsolete national ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["flag"],
+          "explanation": "Paragraph B describes a vignette in which a woman privately cuts up an obsolete national flag to scrub her bathroom."
+        },
+        {
+          "number": 34,
+          "type": "FILL_BLANK",
+          "prompt": "Cognitive framework proposed by Kurt Gray and Chelsea Schein linking an intentional moral agent with a suffering patient: ______ morality (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["dyadic"],
+          "explanation": "Paragraph C introduces Kurt Gray and Chelsea Schein as architects of dyadic morality theory."
+        },
+        {
+          "number": 35,
+          "type": "FILL_BLANK",
+          "prompt": "Term used in Paragraph D for the difficulty of verbally explaining coherent tacit moral principles during rapid questioning: an ______ bottleneck (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["articulation"],
+          "explanation": "Paragraph D suggests that moral dumbfounding may expose an articulation bottleneck rather than an absence of coherent heuristics."
+        },
+        {
+          "number": 36,
+          "type": "FILL_BLANK",
+          "prompt": "Cortical region displaying heightened activity during immediate aversive reactions to sacrificial harm dilemmas: the ______ prefrontal cortex (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["ventromedial"],
+          "explanation": "Paragraph E notes that functional MRI scans record strong ventromedial prefrontal cortex activation accompanying immediate aversive prohibitions."
+        },
+        {
+          "number": 37,
+          "type": "MCQ",
+          "prompt": "How do Kurt Gray and Chelsea Schein challenge Haidt's explanation of moral dumbfounding in Paragraph C?",
+          "options": [
+            "A. They maintain that respondents distrust artificial harmlessness assurances and silently assume unstated psychological or relational harm",
+            "B. They argue that interviewers inadvertently prompted volunteers to laugh nervously during Socratic probing",
+            "C. They claim that taboo prohibitions against sibling intimacy vary too widely across cultures to reflect evolution",
+            "D. They propose that binary survey formats encourage volunteers to endorse utilitarian cost-benefit trade-offs"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. They maintain that respondents distrust artificial harmlessness assurances and silently assume unstated psychological or relational harm"
+          ],
+          "explanation": "Paragraph C explains that Gray and Schein argue participants quietly distrust artificial guarantees of zero fallout and covertly infer unspoken psychological distress, frayed bonds, or reputational damage."
+        },
+        {
+          "number": 38,
+          "type": "MCQ",
+          "prompt": "Why do Fiery Cushman and Edward Royzman cite native speakers' reactions to grammatical errors in Paragraph D?",
+          "options": [
+            "A. To argue that childhood language acquisition follows Kohlberg's exact developmental stages",
+            "B. To show that volunteers defer politely whenever researchers deploy technical linguistic vocabulary",
+            "C. To demonstrate that verbal fluency predicts whether respondents endorse utilitarian dilemmas",
+            "D. To illustrate that inability to articulate an explicit rule does not prove an underlying judgement lacks coherent principles"
+          ],
+          "accepted_answers": [
+            "D",
+            "D. To illustrate that inability to articulate an explicit rule does not prove an underlying judgement lacks coherent principles"
+          ],
+          "explanation": "Paragraph D uses grammatical competence without formal syntactic recall to argue that moral dumbfounding may reflect an articulation bottleneck rather than an absence of coherent heuristics."
+        },
+        {
+          "number": 39,
+          "type": "MCQ",
+          "prompt": "Under what circumstances does Paragraph E suggest conscious reasoning can genuinely alter intuitive moral condemnation?",
+          "options": [
+            "A. When lone volunteers debate hypothetical vignettes inside brief laboratory interviews",
+            "B. When respectful peer disagreement or novel moral analogies gradually recalibrate initial gut revulsion over time",
+            "C. When ventromedial prefrontal circuits override dorsolateral executive networks during emergencies",
+            "D. When public institutions prohibit emotional language during formal bioethical consultations"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. When respectful peer disagreement or novel moral analogies gradually recalibrate initial gut revulsion over time"
+          ],
+          "explanation": "Paragraph E highlights longitudinal studies showing that respectful challenge from trusted peers or competing moral analogies enables conscious reflection to recalibrate gut revulsion over time."
+        },
+        {
+          "number": 40,
+          "type": "MCQ",
+          "prompt": "What approach to controversial public-policy debates does the writer advocate in Paragraph F?",
+          "options": [
+            "A. Accepting spontaneous public gut reactions without scrutiny whenever emerging technologies spark unease",
+            "B. Replacing public consultations with denser statistical risk assessments to prevent emotional resistance",
+            "C. Creating patient deliberative spaces where unspoken moral concerns can be voiced, examined, and refined together",
+            "D. Restricting bioethical rulemaking to philosophers trained in consequentialist cost-benefit analysis"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Creating patient deliberative spaces where unspoken moral concerns can be voiced, examined, and refined together"
+          ],
+          "explanation": "Paragraph F concludes that constructive deliberation requires fostering patient conversational forums where unspoken moral concerns can be surfaced, cross-examined, and refined collaboratively."
+        }
+      ]
+    }
+  ]
+}

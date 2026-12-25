@@ -1,0 +1,51 @@
+{
+  "mock_number": 25,
+  "slug": "writing-academic-mock-25",
+  "title": "Academic Writing Mock 25: International Tourist Arrivals & Overtourism",
+  "exam_track": "Academic",
+  "pool_type": "full_mock",
+  "difficulty_tier": "standard",
+  "duration_minutes": 60,
+  "task1": {
+    "slug": "t1-m25-heritage-cities-tourists-per-resident",
+    "task_type": "TASK_1",
+    "exam_track": "Academic",
+    "pool_type": "full_mock",
+    "difficulty_tier": "standard",
+    "category": "Bar Chart",
+    "title": "Annual International Overnight Visitors per Local Resident Across Six Heritage Cities (2019 vs 2025)",
+    "prompt_text": "The grouped bar chart compares the ratio of annual international overnight tourists per permanent resident across six historic European and Asian cities in 2019 (pre-pandemic) and 2025.\n\nSummarize the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.",
+    "chart_data_json": {
+      "type": "bar_chart",
+      "caption": "Annual International Overnight Tourists per Local Resident (Ratio, 2019 vs 2025)",
+      "unit": "tourists per resident",
+      "categories": [
+        "Dubrovnik",
+        "Venice",
+        "Bruges",
+        "Florence",
+        "Kyoto",
+        "Barcelona"
+      ],
+      "series": [
+        { "name": "2019", "values": [27.4, 21.3, 18.6, 13.8, 7.9, 6.2] },
+        { "name": "2025", "values": [34.2, 23.1, 20.4, 16.5, 12.6, 7.4] }
+      ]
+    },
+    "min_words": 150,
+    "recommended_minutes": 20
+  },
+  "task2": {
+    "slug": "t2-m25-overtourism-strain-and-visitor-caps",
+    "task_type": "TASK_2",
+    "exam_track": "Academic",
+    "pool_type": "full_mock",
+    "difficulty_tier": "standard",
+    "category": "Two-Part Question",
+    "title": "Root Causes of Historic-City Overtourism & Effectiveness of Visitor Caps",
+    "prompt_text": "Residents of historic cities from Venice and Dubrovnik to Kyoto increasingly protest that unchecked mass tourism is driving up housing rents, crowding public transport, and eroding neighbourhood identity.\n\nWhy has overtourism intensified so sharply in heritage destinations over the past decade, and how effective are daily entry fees and strict visitor caps as long-term solutions?\n\nWrite at least 250 words.",
+    "chart_data_json": null,
+    "min_words": 250,
+    "recommended_minutes": 40
+  }
+}

@@ -1,0 +1,831 @@
+{
+  "mock_number": 18,
+  "exam_standard": "2026 CD-IELTS",
+  "pool_type": "full_mock",
+  "difficulty_tier": "hard_band9",
+  "slug": "listening-full-mock-18",
+  "title": "Listening Mock 18 — Storage Unit Lease, Theatre Backstage Tour & Autonomous Ferries",
+  "duration_minutes": 30,
+  "sections_json": [
+    {
+      "part": 1,
+      "title": "Part 1: Climate-Controlled Self-Storage Locker Lease (Q1–10)",
+      "context": "You will hear a telephone conversation between a depot lettings adviser and a musical-instrument restorer arranging the lease of a climate-controlled self-storage locker.",
+      "script_turns": [
+        {
+          "speaker": "Adviser",
+          "text": "Good morning, Severn Vault Self-Storage in Bristol, Callum speaking. How can I help you today?"
+        },
+        {
+          "speaker": "Client",
+          "text": "Hi Callum, I'm calling to reserve one of your climate-controlled archival lockers for antique cellos and violins while my workshop roof is being retiled. I submitted an online enquiry yesterday under my husband's surname, Bramwell—wait, sorry, I also typed my studio trading name, Arundel Restoration, in the company box. My underwriter just told me the lease actually has to stand in my personal surname: Trelawney, spelled T-R-E-L-A-W-N-E-Y."
+        },
+        {
+          "speaker": "Adviser",
+          "text": "No problem at all, I'll amend the booking to Trelawney right away. Before we look at unit sizes, let's make sure you're booking into the right Bristol depot. Have you checked our site postcode?"
+        },
+        {
+          "speaker": "Client",
+          "text": "I jotted down BS1 6TR from an old leaflet, though the map looked suspiciously central."
+        },
+        {
+          "speaker": "Adviser",
+          "text": "Ah, good catch—BS1 6TR is our administrative head office near the harbour, and BS3 4PL across the canal is our unheated drive-up container yard. The climate-controlled vault depot you'll want is BS3 4QW. Don't follow sat-nav to 4PL or you'll end up among builders' vans."
+        },
+        {
+          "speaker": "Client",
+          "text": "BS3 4QW, got it—glad I checked! Now, regarding floor area, I originally thought a 25 square foot locker would squeeze in six cello flight cases and a rack of varnished violin boxes."
+        },
+        {
+          "speaker": "Adviser",
+          "text": "Honestly, 25 square feet gets cramped fast once you leave air-circulation gaps around archival shelving. Most instrument dealers jump straight to a 50 square foot bay, though that might leave you paying for wasted space."
+        },
+        {
+          "speaker": "Client",
+          "text": "Let me glance at my packing list—actually, 50 is far more than I need for eight weeks, and 25 won't leave room to reach the back shelves safely. Let's reserve a 35 square foot unit instead."
+        },
+        {
+          "speaker": "Adviser",
+          "text": "Smart compromise—35 square feet fits two freestanding racks with an inspection aisle. Now, we do have a ground-floor climate unit vacant near the loading shutters, or an inner-core locker on the third floor. I'd strongly advise steering clear of the ground-floor annex for fine timber."
+        },
+        {
+          "speaker": "Client",
+          "text": "Why's that? Is it vibration from heavy pallet trucks, or weaker alarm sensors?"
+        },
+        {
+          "speaker": "Adviser",
+          "text": "Neither—every single locker has an individual keypad alarm, and powered pallet trucks aren't allowed beyond the outer bay. The snag downstairs is that delivery lorries keep raising the loading-bay roller shutters, so blasts of damp river air sweep into the corridor and trigger sharp humidity swings before the dehumidifiers catch up. Up on the third-floor inner core, conditions barely budge."
+        },
+        {
+          "speaker": "Client",
+          "text": "That settles it—definitely the third floor, please. What relative humidity do you maintain up there? Standard dry rooms drift up to 65 percent in winter, which swells bridge joints, yet if it drops to 42 percent, aged spruce soundboards can split open overnight."
+        },
+        {
+          "speaker": "Adviser",
+          "text": "Our third-floor museum-grade zone is locked at 48 percent relative humidity year-round, plus or minus two points, with continuous digital logging."
+        },
+        {
+          "speaker": "Client",
+          "text": "48 percent is textbook for stringed instruments. What's the monthly rental fee for a 35 square foot third-floor locker?"
+        },
+        {
+          "speaker": "Adviser",
+          "text": "Our flexible rolling rate is £215 per month. If you commit to a six-month term, that drops to £186, or—if you're storing long-term seasonal stock as well—settling twelve months up front lowers the monthly equivalent to £164."
+        },
+        {
+          "speaker": "Client",
+          "text": "Wait—my builder warned the roof timbers might delay things, and I've got estate instruments needing winter storage anyway. Rather than paying £215 or £186, let's lock in the twelve-month advance tariff at £164 a month."
+        },
+        {
+          "speaker": "Adviser",
+          "text": "Lovely, £164 per month noted. Next, we require proof of contents insurance before handing over access credentials. We can't offer complimentary cover—some folks assume depots throw in £50,000 of theft protection automatically—though you're welcome to use your own broker."
+        },
+        {
+          "speaker": "Client",
+          "text": "Oh, I'd assumed my home contents policy covered off-site instruments automatically—wait, no, I checked the small print this morning and it strictly excludes commercial workshop stock owned by clients! Good thing I noticed; I'll email my specialist musical-instrument certificate today, and I'll include the custom wooden transport crates too."
+        },
+        {
+          "speaker": "Adviser",
+          "text": "Yes, definitely send that commercial policy over. One physical requirement before move-in: you must supply your own padlock, and we're quite strict about the model. Don't bring a standard brass shackle padlock or a four-digit combination lock—bolt cutters shear through both in seconds, so our insurers reject them. You'll need a hardened stainless-steel disc padlock with a shrouded shackle."
+        },
+        {
+          "speaker": "Client",
+          "text": "Right, a stainless-steel disc padlock—I'll pick one up from the ironmonger tomorrow. Could we schedule my move-in and humidity-logger induction for Wednesday 12 November?"
+        },
+        {
+          "speaker": "Adviser",
+          "text": "Let me check the depot diary—sorry, 12 November is blocked off for our annual fire-damper audit, so the lifts will be shut down. I could pencil you in for Sunday 16 November, except our climate technician doesn't work weekends to pair your sensor app. How about Wednesday 19 November at 10 a.m.?"
+        },
+        {
+          "speaker": "Client",
+          "text": "Wednesday 19 November works brilliantly. One last thing: I occasionally have concert musicians needing emergency spare instruments late at night. I heard third-floor entry is completely banned after 9 p.m. to protect the climate seals—is that true?"
+        },
+        {
+          "speaker": "Adviser",
+          "text": "Not banned, no—that's an old myth. Your regular foyer PIN switches off at 9 p.m., so you can't just stroll in until midnight unannounced. However, once we register a biometric fob for you, the staffed night gatehouse verifies it and grants third-floor access right through until 6 a.m."
+        },
+        {
+          "speaker": "Client",
+          "text": "That's a huge relief. Thanks so much for walking me through everything, Callum."
+        }
+      ],
+      "questions": [
+        {
+          "number": 1,
+          "type": "FILL_BLANK",
+          "prompt": "Confirmed surname to be entered on the storage lease agreement: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "Trelawney"
+          ],
+          "explanation": "The client rejects her husband's surname (Bramwell) and her trading name (Arundel Restoration) because her underwriter requires the lease in her personal surname, Trelawney."
+        },
+        {
+          "number": 2,
+          "type": "FILL_BLANK",
+          "prompt": "Exact postcode for the climate-controlled Bristol vault depot: ______ (WRITE LETTERS AND NUMBERS)",
+          "options": [],
+          "accepted_answers": [
+            "BS3 4QW"
+          ],
+          "explanation": "BS1 6TR is rejected as the administrative head office and BS3 4PL is the unheated drive-up container yard; the climate-controlled vault depot postcode is BS3 4QW."
+        },
+        {
+          "number": 3,
+          "type": "FILL_BLANK",
+          "prompt": "Floor area of the archival storage locker reserved by the client: ______ square feet (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "35"
+          ],
+          "explanation": "She rejects 25 square feet as too cramped for reaching back shelves and 50 square feet as excessive wasted space, choosing a 35 square foot unit instead."
+        },
+        {
+          "number": 4,
+          "type": "MCQ",
+          "prompt": "Why does the adviser recommend avoiding a ground-floor climate locker for wooden instruments?",
+          "options": [
+            "A. Ground-floor units lack individual keypad security alarms",
+            "B. Powered pallet trucks create persistent floor vibrations",
+            "C. Opening loading-bay shutters lets damp air cause rapid humidity fluctuations"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Opening loading-bay shutters lets damp air cause rapid humidity fluctuations"
+          ],
+          "explanation": "Callum explicitly rejects options A and B (every locker has an individual keypad alarm and pallet trucks stay outside the inner bay), explaining that delivery lorries opening roller shutters let damp river air cause sharp humidity swings."
+        },
+        {
+          "number": 5,
+          "type": "FILL_BLANK",
+          "prompt": "Steady relative humidity maintained inside the third-floor archival core: ______ percent (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "48"
+          ],
+          "explanation": "65 percent is rejected as typical winter drift in standard dry rooms and 42 percent is rejected as dry enough to split spruce soundboards; the third-floor core holds steady at 48 percent."
+        },
+        {
+          "number": 6,
+          "type": "FILL_BLANK",
+          "prompt": "Agreed monthly tariff after selecting the twelve-month advance payment option: £______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "164"
+          ],
+          "explanation": "She bypasses the £215 rolling monthly rate and the £186 six-month rate, locking in the twelve-month advance rate of £164 per month."
+        },
+        {
+          "number": 7,
+          "type": "MCQ",
+          "prompt": "What insurance error did the client catch herself about to make?",
+          "options": [
+            "A. Assuming her domestic home policy covered commercial client instruments off-site",
+            "B. Expecting the storage company to provide £50,000 of complimentary theft cover",
+            "C. Leaving the value of her wooden transport crates off the declaration"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Assuming her domestic home policy covered commercial client instruments off-site"
+          ],
+          "explanation": "Option B is a decoy mentioned by Callum about other customers and option C is rejected because she already plans to declare the crates; her own mistake was assuming her home contents policy covered commercial workshop stock."
+        },
+        {
+          "number": 8,
+          "type": "FILL_BLANK",
+          "prompt": "Insurer-approved lock type the client must bring on move-in day: a stainless-steel ______ padlock (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "disc",
+            "disk"
+          ],
+          "explanation": "Both standard brass shackle padlocks and combination locks are rejected as vulnerable to bolt cutters; insurers require a hardened stainless-steel disc padlock."
+        },
+        {
+          "number": 9,
+          "type": "FILL_BLANK",
+          "prompt": "Confirmed move-in and humidity-sensor induction date: ______ November (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "19"
+          ],
+          "explanation": "12 November is ruled out by the annual fire-damper audit and Sunday 16 November lacks a climate technician on duty, so they confirm Wednesday 19 November."
+        },
+        {
+          "number": 10,
+          "type": "MCQ",
+          "prompt": "What rule governs the client's access to her third-floor locker after 9 p.m.?",
+          "options": [
+            "A. She can use her standard foyer PIN independently until midnight",
+            "B. She may enter once the night gatehouse verifies her registered biometric fob",
+            "C. Third-floor entry is suspended overnight to preserve the climate seals"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. She may enter once the night gatehouse verifies her registered biometric fob"
+          ],
+          "explanation": "Option A is rejected because regular foyer PINs switch off at 9 p.m., and option C is debunked as an old myth; late-night entry works via a biometric fob verified by the staffed gatehouse."
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "title": "Part 2: Civic Repertory Theatre Backstage Tour & Layout (Q11–20)",
+      "context": "You will hear a technical stage manager welcoming architectural-heritage visitors backstage at the Brampton Civic Repertory Theatre and explaining the newly refurbished layout.",
+      "script_turns": [
+        {
+          "speaker": "Stage Manager",
+          "text": "Welcome backstage, everyone! I'm Imogen Fairbairn, Technical Stage Manager here at the Brampton Civic Repertory Theatre. Before we walk behind the safety curtain, let me correct a tiny error printed in the city tourist brochure you might've picked up outside. The brochure claims our auditorium opened in 1938—that was actually the year the gilded Art Deco foyer mural was unveiled, whereas the foundation stone went down back in 1931. In reality, our first repertory company raised the curtain in 1934, and we've staged in-house productions here ever since."
+        },
+        {
+          "speaker": "Stage Manager",
+          "text": "If you glance straight upward into the fly tower, you'll notice gleaming steel winches instead of the traditional hemp-rope rigging many Victorian and interwar playhouses keep. Visitors often assume fire inspectors outlawed natural hemp ropes beside modern LED rigs, or that we installed motors to gain extra height inside the tower. Actually, neither is true—our fly tower height hasn't changed an inch. The real reason we switched last year is that repertory scheduling means rotating three separate productions in a single week, and manually hauling four-hundred-kilo cast-iron counterweights overnight caused a spate of severe back injuries among stagehands. Automated winches eliminated those manual balancing hazards completely."
+        },
+        {
+          "speaker": "Stage Manager",
+          "text": "Watch your footing as we cross the wing apron. You'll spot strips of low-glare amber photoluminescent tape tracing every backstage corridor. Older theatres traditionally laid bright green glow-tape, and our crew briefly trialled crisp white reflective strips last autumn—sorry, that experiment lasted barely two performances because stray spotlight spill bounced off the white tape straight into the front stalls! Switching to amber keeps actors oriented during total blackouts without distracting the audience."
+        },
+        {
+          "speaker": "Stage Manager",
+          "text": "One quick amendment to today's tour itinerary. The printed sheet says our costume dye-room is shut for ventilation repairs, though those engineers finished ahead of schedule on Tuesday, so we'll pop in there after all. And yes, the hydraulic orchestra pit lift will still run its live demonstration at two o'clock. However, we won't be able to gather around the prompt-corner cue desk as originally planned, because our visiting sound engineers moved their directional speaker calibration forward from four o'clock to this afternoon, so we'll have to bypass that corner quietly."
+        },
+        {
+          "speaker": "Stage Manager",
+          "text": "Before we unfold your backstage floorplans, peek through the double acoustic doors behind me at our hydraulic scenery goods lift. The original 1934 hoist struggled with anything over 450 kilograms, and during our refurbishment the architects originally quoted an industrial 1,200-kilogram crane. Unfortunately, an old Victorian brick drainage culvert runs directly beneath the dock floor, capping structural bearing capacity—so the newly installed lift is rated strictly at 850 kilograms."
+        },
+        {
+          "speaker": "Stage Manager",
+          "text": "Right, hold up your backstage layout maps. You'll see the Main Stage dead centre, surrounded by six lettered zones, A through F, along the perimeter corridors. Let's start at the rear loading dock in the far north-west corner, labelled Zone B. Visitors who've toured opera houses often expect our scenic paint frames to sit up under the tall canal-side windows in Zone E—actually, we placed the Scenic Carpentry & Paint Frame Workshop right here in Zone B so full-height timber flats roll straight off articulated lorries without turning tight corners."
+        },
+        {
+          "speaker": "Stage Manager",
+          "text": "Moving east along the north wall takes you to Zone E, overlooking the canal towpath through soundproofed clerestory windows. We originally sketched the Wig, Make-up & Prosthetics Studio down in the windowless basement near Zone A, then revised the blueprint after our head designer insisted on consistent north daylight for colour-matching silicone prosthetics—so Zone E now houses that entire studio."
+        },
+        {
+          "speaker": "Stage Manager",
+          "text": "Now step down toward the two side wing alcoves flanking the Main Stage: Zone C on the western Stage Left side, and Zone D opposite it on Stage Right. Historically, actors dashed into Zone C for frantic wardrobe changes, and some older tour guides still point there by mistake. Wait—under revised fire-safety statutes, Zone C had to be cleared permanently as an unobstructed fire-curtain escape route, so our Quick-Change & Hand-Props Holding Bay was relocated straight across to Zone D on Stage Right."
+        },
+        {
+          "speaker": "Stage Manager",
+          "text": "Follow the southern lower corridor toward the Stage Door reception in the south-west corner, marked Zone F. Don't confuse it with the old ensemble canteen down in Zone A—we built our brand-new Performer Green Room & Acoustic Warm-up Lounge in Zone F right beside Stage Door, meaning arriving understudies sign in and hear the Tannoy cue relay straight away."
+        },
+        {
+          "speaker": "Stage Manager",
+          "text": "Finally, walk east beneath the sweeping dress-circle staircase to Zone A in the south-east corner. As I hinted, actors used to drink tea there before the refurbishment, yet its thick windowless concrete walls made it unbeatable for shielding radio frequencies. Consequently, we converted Zone A into our Sound & Lighting Equipment Maintenance Vault, where technicians bench-test wireless microphones without street-traffic interference."
+        }
+      ],
+      "questions": [
+        {
+          "number": 11,
+          "type": "FILL_BLANK",
+          "prompt": "Actual year the Brampton Civic Repertory Theatre staged its first opening performance: ______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "1934"
+          ],
+          "explanation": "1938 is rejected as the unveiling of the foyer mural (misprinted in the brochure) and 1931 was merely when the foundation stone was laid; the theatre opened in 1934."
+        },
+        {
+          "number": 12,
+          "type": "MCQ",
+          "prompt": "Why did the theatre replace its traditional hemp-rope fly rigging with motorised winches?",
+          "options": [
+            "A. To prevent stagehand injuries caused by manual counterweight balancing during fast changeovers",
+            "B. Because fire safety regulations banned hemp ropes near new LED lighting bars",
+            "C. To create additional vertical storage clearance inside the existing fly tower"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. To prevent stagehand injuries caused by manual counterweight balancing during fast changeovers"
+          ],
+          "explanation": "Imogen explicitly dismisses options B and C (fire inspectors did not ban hemp and tower height did not change), noting that hauling 400-kilo counterweights overnight across three weekly shows caused severe back injuries."
+        },
+        {
+          "number": 13,
+          "type": "FILL_BLANK",
+          "prompt": "Colour of the photoluminescent floor tape currently used to guide staff during complete blackouts: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "amber"
+          ],
+          "explanation": "Traditional green tape is mentioned only as an older convention and white reflective tape was abandoned because it bounced spotlight glare into the stalls; the crew switched to amber."
+        },
+        {
+          "number": 14,
+          "type": "MCQ",
+          "prompt": "What late change affects today's afternoon backstage tour programme?",
+          "options": [
+            "A. The hydraulic orchestra pit demonstration has been postponed",
+            "B. The costume dye-room remains closed for ongoing ventilation work",
+            "C. Visitors must walk past the prompt-corner desk without stopping due to speaker tests"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Visitors must walk past the prompt-corner desk without stopping due to speaker tests"
+          ],
+          "explanation": "Option A is rejected because the 2 p.m. pit demo is going ahead and option B is outdated because ventilation repairs finished on Tuesday; sound engineers brought speaker calibration forward, forcing the tour to bypass the prompt-corner desk."
+        },
+        {
+          "number": 15,
+          "type": "FILL_BLANK",
+          "prompt": "Maximum weight rating of the newly installed hydraulic scenery goods lift: ______ kilograms (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "850"
+          ],
+          "explanation": "450 kilograms was the old 1934 hoist limit and 1,200 kilograms was the rejected crane quote; the brick drainage culvert capped the new hydraulic lift at 850 kilograms."
+        },
+        {
+          "number": 16,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Where is the Scenic Carpentry & Paint Frame Workshop situated?",
+          "options": [
+            "A. Zone A (South-east corner beneath dress-circle staircase)",
+            "B. Zone B (Far north-west corner behind loading dock)",
+            "C. Zone C (West of Main Stage, Stage Left alcove)",
+            "D. Zone D (East of Main Stage, Stage Right alcove)",
+            "E. Zone E (North-east corner overlooking canal towpath)",
+            "F. Zone F (South-west corridor beside Stage Door reception)"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Zone B (Far north-west corner behind loading dock)"
+          ],
+          "explanation": "Visitors often expect paint frames under the tall windows in Zone E (decoy), but Imogen clarifies the Scenic Carpentry & Paint Frame Workshop sits in Zone B right behind the loading dock."
+        },
+        {
+          "number": 17,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Which zone houses the Wig, Make-up & Prosthetics Studio?",
+          "options": [
+            "A. Zone A (South-east corner beneath dress-circle staircase)",
+            "B. Zone B (Far north-west corner behind loading dock)",
+            "C. Zone C (West of Main Stage, Stage Left alcove)",
+            "D. Zone D (East of Main Stage, Stage Right alcove)",
+            "E. Zone E (North-east corner overlooking canal towpath)",
+            "F. Zone F (South-west corridor beside Stage Door reception)"
+          ],
+          "accepted_answers": [
+            "E",
+            "E. Zone E (North-east corner overlooking canal towpath)"
+          ],
+          "explanation": "Although originally drafted for the windowless basement near Zone A (decoy), the studio was moved to Zone E for consistent north daylight through the clerestory windows."
+        },
+        {
+          "number": 18,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Where is the relocated Quick-Change & Hand-Props Holding Bay located?",
+          "options": [
+            "A. Zone A (South-east corner beneath dress-circle staircase)",
+            "B. Zone B (Far north-west corner behind loading dock)",
+            "C. Zone C (West of Main Stage, Stage Left alcove)",
+            "D. Zone D (East of Main Stage, Stage Right alcove)",
+            "E. Zone E (North-east corner overlooking canal towpath)",
+            "F. Zone F (South-west corridor beside Stage Door reception)"
+          ],
+          "accepted_answers": [
+            "D",
+            "D. Zone D (East of Main Stage, Stage Right alcove)"
+          ],
+          "explanation": "Zone C (decoy) historically held quick-change cubicles, but new fire-escape rules cleared Zone C permanently, relocating the Quick-Change & Hand-Props Holding Bay to Zone D on Stage Right."
+        },
+        {
+          "number": 19,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Which zone contains the Performer Green Room & Acoustic Warm-up Lounge?",
+          "options": [
+            "A. Zone A (South-east corner beneath dress-circle staircase)",
+            "B. Zone B (Far north-west corner behind loading dock)",
+            "C. Zone C (West of Main Stage, Stage Left alcove)",
+            "D. Zone D (East of Main Stage, Stage Right alcove)",
+            "E. Zone E (North-east corner overlooking canal towpath)",
+            "F. Zone F (South-west corridor beside Stage Door reception)"
+          ],
+          "accepted_answers": [
+            "F",
+            "F. Zone F (South-west corridor beside Stage Door reception)"
+          ],
+          "explanation": "Imogen warns against confusing it with the old canteen in Zone A (decoy); the new Green Room sits in Zone F beside Stage Door reception."
+        },
+        {
+          "number": 20,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Where has the Sound & Lighting Equipment Maintenance Vault been established?",
+          "options": [
+            "A. Zone A (South-east corner beneath dress-circle staircase)",
+            "B. Zone B (Far north-west corner behind loading dock)",
+            "C. Zone C (West of Main Stage, Stage Left alcove)",
+            "D. Zone D (East of Main Stage, Stage Right alcove)",
+            "E. Zone E (North-east corner overlooking canal towpath)",
+            "F. Zone F (South-west corridor beside Stage Door reception)"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Zone A (South-east corner beneath dress-circle staircase)"
+          ],
+          "explanation": "The former actors' canteen beneath the dress-circle stairs in Zone A was converted into the RF-shielded Maintenance Vault, rather than remaining a tea room or becoming the make-up studio."
+        }
+      ]
+    },
+    {
+      "part": 3,
+      "title": "Part 3: Hydraulic Archaeology Seminar on Historic Mediterranean Rainwater Cisterns (Q21–30)",
+      "context": "You will hear two heritage-engineering postgraduate students, Tariq and Elena, discussing their comparative research on historic urban rainwater cisterns across Mediterranean towns with their supervisor, Dr. Alverez.",
+      "script_turns": [
+        {
+          "speaker": "Dr. Alverez",
+          "text": "Come in, both of you. I've read your literature review on pre-industrial rainwater cisterns across Mediterranean hillside towns. Before we dissect the four regional case studies, how reliable did you find the early twentieth-century municipal water histories?"
+        },
+        {
+          "speaker": "Elena",
+          "text": "Honestly, at first I suspected those colonial-era clerks had wildly inflated the storage volumes of aristocratic courtyards to impress visiting inspectors. Wait—once Tariq cross-checked them against recent LiDAR vault scans, their cubic-metre measurements turned out surprisingly accurate."
+        },
+        {
+          "speaker": "Tariq",
+          "text": "Right, the maths wasn't the flaw—and those colourful tales about wartime mayors hiding cistern maps from occupying troops only panned out in one tiny harbour parish. What really threw me was their dismissive tone: once cast-iron piped mains reached the coast, clerks wrote off household cisterns as primitive emergency puddles."
+        },
+        {
+          "speaker": "Elena",
+          "text": "Precisely—they completely overlooked how linked cellar tanks carried entire neighbourhoods cleanly through three-year droughts when hilltop springs dried up. Treating them as mere backup troughs misses their whole civic resilience."
+        },
+        {
+          "speaker": "Dr. Alverez",
+          "text": "That's a sharp historiographical critique—keep it right at the front of Chapter One. Now, Tariq, I noticed in your methodology draft that you're proposing to drill core samples out of the ancient hydraulic lime-mortar linings to verify aggregate recipes. I'm afraid I'll have to push back strongly on that."
+        },
+        {
+          "speaker": "Tariq",
+          "text": "Oh—is it because the heritage ministry takes more than six months to sign off coring permits? I'd factored a paperwork buffer into our timetable, and surely crushed-terracotta plaster still traps tiny charcoal flecks for radiocarbon dating?"
+        },
+        {
+          "speaker": "Dr. Alverez",
+          "text": "Charcoal inclusions aren't scarce at all, and frankly we could fast-track the ministry paperwork through our partner university. The real objection is physical: even a twelve-millimetre drill bore breaks the continuous waterproof seal of that pozzolanic render, letting capillary groundwater creep behind the skin and dissolve the soft limestone blocks from within. We can't damage intact heritage fabric just for one appendix table."
+        },
+        {
+          "speaker": "Tariq",
+          "text": "Point taken—I hadn't weighed capillary breach. Still, stepping back to modern urban policy, couldn't coastal councils refurbish these networks as their primary drinking-water supply instead of pouring electricity into desalination plants?"
+        },
+        {
+          "speaker": "Elena",
+          "text": "I'm all for cutting back on energy-hungry desalination, and fitting copper mesh screens onto tiled roofs catches leaves well enough. It's tempting on paper, though once you test urban roof runoff today, you're dealing with airborne brake-dust, microplastics, and bird pathogens. Bringing centuries-old shared vaults up to potable health codes would require prohibitive UV and membrane plants. Surely we'd get far better value routing them to street flushing, municipal parks, and non-potable toilet greywater instead."
+        },
+        {
+          "speaker": "Tariq",
+          "text": "Fair enough—non-potable municipal reuse avoids the public-health headache while still easing summer demand. Shall we run through our four comparative towns? Starting with Matera in southern Italy: originally I thought its rock-cut dwellings stood out because every roof fed into suspended settling basins to trap windblown grit."
+        },
+        {
+          "speaker": "Elena",
+          "text": "Actually, Tariq, check the 2021 excavation plan again—suspended settling basins were a classic Roman aqueduct feature, not Matera's terraced quarters. What made Matera extraordinary was its gravity-fed network of interconnected overflow channels, letting a brimming upper-terrace cistern spill surplus winter rain seamlessly into poorer households further down the slope."
+        },
+        {
+          "speaker": "Dr. Alverez",
+          "text": "Spot on—communal hydraulic choreography. Next, what distinguished the citadel cisterns of Mdina in Malta?"
+        },
+        {
+          "speaker": "Tariq",
+          "text": "I initially attributed Mdina's longevity to volcanic-ash mortar, yet Malta lacks volcanic deposits and imported very little of it. What actually preserved water clarity through blistering summers were deliberately darkened, dog-legged intake shafts—blocking every trace of sunlight so algae couldn't bloom, all without a drop of chemical treatment."
+        },
+        {
+          "speaker": "Dr. Alverez",
+          "text": "Elegant passive microbiology. Contrast that with Monemvasia on its limestone sea-rock in Greece—Elena?"
+        },
+        {
+          "speaker": "Elena",
+          "text": "Because Monemvasia sits practically surrounded by the Aegean, Tariq wondered whether saltwater intrusion ruined its vaults, though in fact the fortified town perches far above sea level. Its breakthrough was mixing crushed volcanic ash from Santorini into lime plaster, which cured hydraulically underwater and stopped seepage through heavily fissured bedrock."
+        },
+        {
+          "speaker": "Tariq",
+          "text": "Which brings us to our fourth site, Mahdia on the Tunisian coast. I'd originally assumed locals abandoned Mahdia's vaulted cisterns purely out of convenience when piped water arrived in the 1950s—sorry, looking closely at the coastal hydrologists' borehole logs, that wasn't what killed them. Commercial dredging of the neighbouring harbour channel in the 1960s fractured the clay barrier, triggering irreversible saltwater intrusion that forced permanent abandonment."
+        },
+        {
+          "speaker": "Dr. Alverez",
+          "text": "Four sharply contrasting mechanisms—and notice how none of those four relied on acoustic echo checks or suspended grit basins, so keep your typology clean. Turning to next month's fieldwork: since mortar coring is out, how will you map concealed subterranean vaults beneath paved plazas?"
+        },
+        {
+          "speaker": "Tariq",
+          "text": "I wondered about flying a thermal drone at dawn, or running ultrasonic thickness gauges along cellar walls."
+        },
+        {
+          "speaker": "Dr. Alverez",
+          "text": "Thick basalt street paving completely blurs thermal drone signatures, and ultrasonic gauges only tell you local plaster depth. Book the department's wheeled ground-penetrating radar trolley instead—it resolves buried arch crowns two metres down without lifting a single cobble."
+        },
+        {
+          "speaker": "Elena",
+          "text": "Ground-penetrating radar it is. For our hydraulic runoff simulation, I initially planned to model 5 recent rainfall years, whereas Tariq wanted to feed in 30 years of raw weather-station records, which would stall our workstation for days."
+        },
+        {
+          "speaker": "Dr. Alverez",
+          "text": "Split the difference cleanly: simulate 15 seasonal rainfall cycles. That spans enough wet winters and multi-year droughts to test overflow resilience without choking your solver. Lastly, watch your calendar for the annotated fieldwork risk assessment. The faculty handbook prints 31 March, and I know Elena jotted down 18 March from an earlier email—however, the ethics panel just moved its pre-recess sitting forward, so I need your final signed copy by 24 March."
+        }
+      ],
+      "questions": [
+        {
+          "number": 21,
+          "type": "MCQ",
+          "prompt": "What flaw do Tariq and Elena BOTH identify in early twentieth-century municipal histories of Mediterranean cisterns?",
+          "options": [
+            "A. Clerks systematically exaggerated the storage capacity of wealthy courtyards",
+            "B. Local authorities routinely falsified cistern maps during wartime occupations",
+            "C. Writers underestimated how reliably household cisterns sustained towns through long droughts"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Writers underestimated how reliably household cisterns sustained towns through long droughts"
+          ],
+          "explanation": "Option A is rejected after LiDAR scans proved volumes accurate and option B applied only to one parish; Tariq critiques clerks for calling cisterns primitive puddles and Elena agrees they missed how linked tanks carried quarters through three-year droughts."
+        },
+        {
+          "number": 22,
+          "type": "MCQ",
+          "prompt": "Why does Dr. Alverez reject Tariq's plan to drill core samples from historic cistern linings?",
+          "options": [
+            "A. Coring punctures the continuous waterproof render and exposes underlying limestone to moisture damage",
+            "B. Heritage agencies refuse to process coring applications within a six-month window",
+            "C. Crushed-terracotta plaster lacks sufficient charcoal inclusions for laboratory dating"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Coring punctures the continuous waterproof render and exposes underlying limestone to moisture damage"
+          ],
+          "explanation": "Dr. Alverez dismisses both of Tariq's assumptions (options B and C: permits can be fast-tracked and charcoal is abundant), explaining that even a 12 mm bore breaches the waterproof seal and causes capillary dissolution of limestone."
+        },
+        {
+          "number": 23,
+          "type": "MCQ",
+          "prompt": "What is Elena's stance on Tariq's proposal to revive historic cisterns as a main drinking-water source?",
+          "options": [
+            "A. She supports the plan once copper gutter screens are installed on urban roofs",
+            "B. She considers potable treatment too costly given modern roof pollutants, preferring non-potable civic uses",
+            "C. She believes modern desalination plants are already cheaper and less energy-intensive"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. She considers potable treatment too costly given modern roof pollutants, preferring non-potable civic uses"
+          ],
+          "explanation": "Option A is a trap (copper mesh only catches leaves) and option C reverses her view (she calls desalination energy-hungry); she flags brake-dust, microplastics, and pathogens and recommends non-potable street flushing, parks, and greywater instead."
+        },
+        {
+          "number": 24,
+          "type": "MATCHING",
+          "prompt": "Match Matera (Southern Italy) to the key hydraulic feature or fate confirmed by the group:",
+          "options": [
+            "A. Crushed volcanic ash mixed into lime plaster stopped seepage through fissured rock",
+            "B. Interconnected overflow channels shared surplus winter runoff between neighbouring homes",
+            "C. Deliberately darkened intake shafts prevented algae growth without chemicals",
+            "D. Suspended settling basins trapped windblown grit before water entered the main vault",
+            "E. Saltwater intrusion from coastal dredging caused permanent abandonment in the 1960s"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Interconnected overflow channels shared surplus winter runoff between neighbouring homes"
+          ],
+          "explanation": "Elena corrects Tariq's initial guess about suspended settling basins (decoy D, a Roman aqueduct feature), confirming Matera's defining design was interconnected overflow channels spilling water to lower terraces."
+        },
+        {
+          "number": 25,
+          "type": "MATCHING",
+          "prompt": "Match Mdina (Malta) to the key hydraulic feature or fate confirmed by the group:",
+          "options": [
+            "A. Crushed volcanic ash mixed into lime plaster stopped seepage through fissured rock",
+            "B. Interconnected overflow channels shared surplus winter runoff between neighbouring homes",
+            "C. Deliberately darkened intake shafts prevented algae growth without chemicals",
+            "D. Suspended settling basins trapped windblown grit before water entered the main vault",
+            "E. Saltwater intrusion from coastal dredging caused permanent abandonment in the 1960s"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Deliberately darkened intake shafts prevented algae growth without chemicals"
+          ],
+          "explanation": "Tariq rules out volcanic-ash mortar (decoy A) because Malta lacked volcanic rock, explaining that Mdina used darkened, dog-legged intake shafts to block sunlight and suppress algae naturally."
+        },
+        {
+          "number": 26,
+          "type": "MATCHING",
+          "prompt": "Match Monemvasia (Greece) to the key hydraulic feature or fate confirmed by the group:",
+          "options": [
+            "A. Crushed volcanic ash mixed into lime plaster stopped seepage through fissured rock",
+            "B. Interconnected overflow channels shared surplus winter runoff between neighbouring homes",
+            "C. Deliberately darkened intake shafts prevented algae growth without chemicals",
+            "D. Suspended settling basins trapped windblown grit before water entered the main vault",
+            "E. Saltwater intrusion from coastal dredging caused permanent abandonment in the 1960s"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Crushed volcanic ash mixed into lime plaster stopped seepage through fissured rock"
+          ],
+          "explanation": "Elena dismisses Tariq's assumption of saltwater intrusion (decoy E) because the fortress sits high above sea level, highlighting imported Santorinian volcanic ash mortar that sealed porous limestone."
+        },
+        {
+          "number": 27,
+          "type": "MATCHING",
+          "prompt": "Match Mahdia (Tunisia) to the key hydraulic feature or fate confirmed by the group:",
+          "options": [
+            "A. Crushed volcanic ash mixed into lime plaster stopped seepage through fissured rock",
+            "B. Interconnected overflow channels shared surplus winter runoff between neighbouring homes",
+            "C. Deliberately darkened intake shafts prevented algae growth without chemicals",
+            "D. Suspended settling basins trapped windblown grit before water entered the main vault",
+            "E. Saltwater intrusion from coastal dredging caused permanent abandonment in the 1960s"
+          ],
+          "accepted_answers": [
+            "E",
+            "E. Saltwater intrusion from coastal dredging caused permanent abandonment in the 1960s"
+          ],
+          "explanation": "Tariq corrects his assumption that 1950s piped mains alone caused disuse, citing borehole logs showing 1960s harbour dredging fractured the clay seal and caused irreversible saltwater intrusion."
+        },
+        {
+          "number": 28,
+          "type": "FILL_BLANK",
+          "prompt": "Non-invasive geophysical instrument Dr. Alverez tells the students to borrow for mapping buried vaults: ground-penetrating ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "radar"
+          ],
+          "explanation": "Dr. Alverez rejects thermal drones (blurred by thick basalt paving) and ultrasonic gauges (only measure plaster depth), recommending the department's ground-penetrating radar trolley."
+        },
+        {
+          "number": 29,
+          "type": "FILL_BLANK",
+          "prompt": "Compromise number of seasonal rainfall cycles selected for the hydraulic runoff model: ______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "15"
+          ],
+          "explanation": "Elena's 5-year scope was too narrow and Tariq's 30-year dataset would stall their workstation; Dr. Alverez settles on 15 seasonal cycles."
+        },
+        {
+          "number": 30,
+          "type": "FILL_BLANK",
+          "prompt": "Revised final submission date for the signed fieldwork risk assessment: ______ March (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "24"
+          ],
+          "explanation": "31 March is the outdated handbook date and 18 March came from an earlier email; because the ethics panel meets early, Dr. Alverez sets the deadline at 24 March."
+        }
+      ]
+    },
+    {
+      "part": 4,
+      "title": "Part 4: Autonomous Electric Passenger Ferries in Urban Waterways (Q31–40)",
+      "context": "You will hear a maritime systems engineering lecture examining the design, perception hurdles, human-oversight paradoxes, and urban role of autonomous electric passenger ferries.",
+      "script_turns": [
+        {
+          "speaker": "Prof. Alistair Finch",
+          "text": "Good morning, everyone. Across historic port cities from Stockholm and Trondheim to Amsterdam and London, rivers and canals once served as bustling thoroughfares before twentieth-century road building turned them into physical barriers dividing waterfront districts. Historically, reconnecting opposite quays meant erecting monumental lift bridges or boring submerged vehicular tunnels—civil-engineering ventures that routinely overrun municipal budgets and disrupt commercial shipping for years. Firstly, compact autonomous electric passenger ferries offer an agile alternative. Rather than picturing grand cross-channel liners, urban transport planners increasingly characterise these short-hop zero-emission shuttles as floating horizontal elevators, summoned on demand to carry twelve to thirty commuters across a hundred-metre canal in under two minutes."
+        },
+        {
+          "speaker": "Prof. Alistair Finch",
+          "text": "Secondly, onboard energy storage imposes relentless discipline on naval architecture. Because marine-grade lithium-ion battery packs add formidable mass compared with liquid diesel tanks, vessel designers must strip structural weight wherever feasible. Conventional diesel harbour launches typically rely on welded marine steel for impact durability, while early recreational electric tenders favoured fibreglass composites. In contrast, commercial autonomous ferry prototypes operating across Nordic harbours overwhelmingly adopt recycled aluminium hulls—slashing displacement to extend operating range while ensuring the hull remains cleanly recyclable at end-of-life."
+        },
+        {
+          "speaker": "Prof. Alistair Finch",
+          "text": "Turning now to automated situational awareness, engineers transitioning from driverless cars to urban waterways often underestimate how hostile open water is to machine perception. It's frequently assumed that salt-spray corrosion blinds rooftop LiDAR sensors within a single shift, or that masonry bridge arches permanently sever satellite navigation across entire harbours. In reality, hermetically sealed marine housings shrug off salt spray effortlessly, and inertial dead-reckoning units bridge brief GPS dropouts under stone arches with centimetre accuracy. However, rippling water surfaces create dazzling specular sunlight glare, floating driftwood mimics human swimmers, and intersecting vessel wakes bend radar reflections—deluging optical cameras with phantom obstacles that trigger jarring false emergency stops."
+        },
+        {
+          "speaker": "Prof. Alistair Finch",
+          "text": "Consequently, no single sensing modality can safely govern a crowded urban basin alone. Marine radar excels in driving rain yet frequently misses low-profile wooden kayaks, whereas daytime optical cameras struggle in harbour mist and twilight glare. To close that detection gap, current navigation stacks fuse solid-state LiDAR and radar with infrared imaging, which isolates warm human silhouettes and unlit paddlecraft cleanly through dense fog."
+        },
+        {
+          "speaker": "Prof. Alistair Finch",
+          "text": "Moving on to turnaround power logistics, keeping an electric shuttle running sixteen hours a day without lengthy depot layovers demands ingenious quayside charging. Having dockworkers manually plug heavy megawatt shore cables after every crossing defeats the labour economics of uncrewed operation, while mechanised battery-cassette swapping requires bulky quayside cranes that heritage waterfronts refuse to permit. Instead, pioneering Nordic terminals embed contactless inductive charging pads directly inside floating mooring fenders, transferring a high-current top-up automatically during every ninety-second passenger boarding window."
+        },
+        {
+          "speaker": "Prof. Alistair Finch",
+          "text": "Nevertheless, removing the skipper from the wheelhouse doesn't remove human factors from the safety equation—it relocates them onshore, creating an awkward cognitive paradox. Early critics predicted commuters wouldn't board uncrewed boats without a uniformed steward greeting them at the gangway, or warned that shore controllers would need superior ocean-going licences. In practice, passenger surveys in Stockholm recorded eighty-four percent comfort once two-way audio intercoms were visible, and controllers hold equivalent coastal master endorsements. Yet cognitive-ergonomics trials uncover a subtler hazard: when one shore supervisor monitors monotonous automated crossings hour after hour, human vigilance decays sharply, leaving operators dangerously slow to intervene during a rare rudder fault or an erratic jet-skier encounter."
+        },
+        {
+          "speaker": "Prof. Alistair Finch",
+          "text": "Notably, that vigilance decay directly shapes current staffing limits. Although robotics vendors routinely boast that one control-desk operator could oversee ten autonomous ferries simultaneously—and early simulator trials tested six—European maritime safety regulators currently cap live passenger trials at 4 vessels per shore supervisor until emergency handover latency is proven in gale-force gusts."
+        },
+        {
+          "speaker": "Prof. Alistair Finch",
+          "text": "Furthermore, international maritime statutes lag well behind marine autonomy. Rather than stumbling over hull-thickness codes or radio callsigns, certifiers wrestle with nineteenth-century collision-avoidance treaties that explicitly mandate a continuous visual and auditory lookout—phrasing drafted for human eyes and ears on a steamship bridge, which leaves maritime insurers disputing fault whenever an algorithmic vessel yields differently from a human skipper."
+        },
+        {
+          "speaker": "Prof. Alistair Finch",
+          "text": "Before I conclude, let's examine an underappreciated ecological dividend along urban river corridors. Advocates naturally trumpet the elimination of diesel exhaust particulates, yet submerged hydrophone surveys reveal an equally transformative shift beneath the waterline: replacing geared diesel engines and high-revving propellers with direct-drive electric thrusters drastically curtails underwater noise, allowing acoustic-sensitive migratory fish to recolonise inner-city channels long masked by broadband engine roar."
+        },
+        {
+          "speaker": "Prof. Alistair Finch",
+          "text": "In conclusion, autonomous electric ferries won't render high-capacity commuter rail tunnels or arterial bridges obsolete during peak rush hour, nor will they thrive by eliminating shore-based supervisory centres entirely. To summarise their genuine promise: integrated seamlessly alongside tram stops and cycle lanes, these nimble vessels can stitch divided waterfront neighbourhoods together as zero-emission short-range feeders at a fraction of conventional civil-engineering costs."
+        }
+      ],
+      "questions": [
+        {
+          "number": 31,
+          "type": "FILL_BLANK",
+          "prompt": "Operational metaphor urban planners apply to on-demand autonomous canal shuttles: floating horizontal ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "elevators"
+          ],
+          "explanation": "Prof. Finch contrasts urban shuttles with lift bridges, tunnels, and cross-channel liners (decoys), stating planners characterise them as floating horizontal elevators."
+        },
+        {
+          "number": 32,
+          "type": "FILL_BLANK",
+          "prompt": "Recyclable metal widely chosen for Nordic autonomous ferry hulls to offset heavy battery packs: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "aluminium"
+          ],
+          "explanation": "Welded marine steel (diesel launches) and fibreglass composites (recreational tenders) are contrasted as decoys; commercial Nordic prototypes adopt recycled aluminium hulls."
+        },
+        {
+          "number": 33,
+          "type": "MCQ",
+          "prompt": "Why do urban waterways present a tougher perception challenge for autonomous systems than city roads?",
+          "options": [
+            "A. Salt-spray corrosion rapidly disables optical and LiDAR housings during normal shifts",
+            "B. Sunlight glare on ripples and shifting wakes produce false obstacle readings",
+            "C. Stone bridge arches cause prolonged satellite-navigation blackouts across harbours"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Sunlight glare on ripples and shifting wakes produce false obstacle readings"
+          ],
+          "explanation": "The lecturer explicitly debunks options A and C (hermetic housings resist salt spray and inertial units bridge brief arch GPS dropouts), identifying specular glare, driftwood, and wake-bent reflections as the source of phantom obstacle stops."
+        },
+        {
+          "number": 34,
+          "type": "FILL_BLANK",
+          "prompt": "Sensing technology paired with LiDAR and radar to detect unlit paddlecraft in dense harbour mist: ______ imaging (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "infrared"
+          ],
+          "explanation": "Marine radar alone misses low wooden kayaks and daytime optical cameras fail in fog (decoys); perception stacks fuse LiDAR and radar with infrared imaging."
+        },
+        {
+          "number": 35,
+          "type": "FILL_BLANK",
+          "prompt": "Contactless quayside energy-transfer technology mounted inside mooring fenders for rapid top-ups: ______ charging (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "inductive"
+          ],
+          "explanation": "Manual megawatt cables (labour cost) and crane-based battery swapping (heritage restrictions) are rejected as decoys; terminals embed contactless inductive charging pads inside mooring fenders."
+        },
+        {
+          "number": 36,
+          "type": "MCQ",
+          "prompt": "What human-factors paradox arises when shore controllers supervise uncrewed passenger ferries?",
+          "options": [
+            "A. Controllers must hold higher ocean-going licences than traditional ferry captains",
+            "B. Commuters decline to board vessels lacking a uniformed steward at the gangway",
+            "C. Prolonged passive monitoring erodes alertness needed during sudden anomalies"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Prolonged passive monitoring erodes alertness needed during sudden anomalies"
+          ],
+          "explanation": "Options A and B are dismissed as early misconceptions (controllers hold equivalent coastal endorsements and 84% of Stockholm riders felt comfortable via intercoms); the real paradox is vigilance decay during monotonous passive supervision."
+        },
+        {
+          "number": 37,
+          "type": "FILL_BLANK",
+          "prompt": "Current European regulatory ceiling on live trial ferries monitored simultaneously by one shore operator: ______ vessels (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "4"
+          ],
+          "explanation": "Ten vessels is merely a vendor boast and six was restricted to early simulator tests (decoys); European regulators cap live passenger trials at 4 vessels per supervisor."
+        },
+        {
+          "number": 38,
+          "type": "FILL_BLANK",
+          "prompt": "Traditional human bridge duty required by international collision conventions that complicates uncrewed certification: a continuous ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "lookout"
+          ],
+          "explanation": "Hull-thickness codes and radio callsigns are dismissed as decoys; the legal bottleneck is collision treaties mandating a continuous visual and auditory lookout."
+        },
+        {
+          "number": 39,
+          "type": "FILL_BLANK",
+          "prompt": "Unexpected ecological benefit confirmed by hydrophone monitoring along electric ferry routes: reduced underwater ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "noise"
+          ],
+          "explanation": "Zero diesel exhaust particulates are already expected (decoy); submerged hydrophone surveys revealed lower underwater noise enabling migratory fish to return."
+        },
+        {
+          "number": 40,
+          "type": "MCQ",
+          "prompt": "What overall verdict does Prof. Finch reach regarding the future role of autonomous electric ferries?",
+          "options": [
+            "A. They will serve as agile short-distance feeders integrated with urban transit rather than replacing major crossings",
+            "B. They will replace high-volume commuter rail tunnels beneath metropolitan rivers during peak hours",
+            "C. They will become commercially viable only once shore-based supervisory centres are phased out"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. They will serve as agile short-distance feeders integrated with urban transit rather than replacing major crossings"
+          ],
+          "explanation": "Prof. Finch explicitly rejects options B and C (ferries will not replace rush-hour metro tunnels or eliminate supervisory centres), concluding they work best as short-range feeders linked to tram and cycle networks."
+        }
+      ]
+    }
+  ]
+}

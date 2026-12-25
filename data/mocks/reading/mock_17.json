@@ -1,0 +1,665 @@
+{
+  "mock_number": 17,
+  "exam_standard": "2026 CD-IELTS",
+  "pool_type": "full_mock",
+  "difficulty_tier": "hard_band9",
+  "slug": "academic-full-mock-17",
+  "title": "Reading Mock 17 — Bronze Age Tin Trade, Perovskite Solar Cells & Reading on Paper",
+  "exam_track": "Academic",
+  "duration_minutes": 60,
+  "passages_json": [
+    {
+      "id": "p1",
+      "title": "Passage 1: Isotopic Tracing of Bronze Age Tin Sources Across Eurasia (Q1–13)",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "The geopolitical stability of the Late Bronze Age eastern Mediterranean rested on a stubborn geological paradox known to archaeologists as the tin problem. Standard tin-bronze requires alloying roughly ninety percent copper with ten percent tin, yet while copper deposits abounded across Cyprus, Anatolia, and the Levant, economically viable veins of cassiterite—the primary tin oxide mineral—were virtually absent from the eastern Mediterranean basin. Royal archives excavated at Mari, Ugarit, and Hattusa document vast overland caravans and coastal shipments sustaining chariot workshops, temple foundries, and imperial armouries, alongside diplomatic correspondence in which rival monarchs bargained intensely over bronze weaponry quotas. Nevertheless, these cuneiform ledgers almost never identify the original extraction zones, naming only intermediate commercial hubs such as Elam and Assur. For over a century, prehistorians therefore debated whether Near Eastern bronzesmiths depended chiefly on distant Central Asian mountains, Atlantic European ore belts, or modest exhausted workings inside Anatolia's Taurus range."
+        },
+        {
+          "label": "B",
+          "text": "Conventional trace-element geochemistry long proved unable to resolve this provenance riddle because smelting cassiterite at extreme furnace temperatures volatilizes diagnostic impurities, while Bronze Age foundries routinely remelted damaged weapons and broken vessels from disparate regions. A decisive analytical breakthrough emerged during the 2010s through multi-collector inductively coupled plasma mass spectrometry, enabling laboratories to quantify minute natural variations across ten stable tin isotopes—principally the ratio of tin-124 to tin-120, expressed as delta-124Sn. Because magma crystallization age and hydrothermal cooling temperatures imprint characteristic isotopic signatures upon granite-hosted tin deposits, tin isotopes preserve an intrinsic geological fingerprint that survives furnace smelting far more reliably than trace elements. Even so, specialists seldom rely on tin isotopes in isolation; instead, they combine them with lead isotopes and osmium ratios because geologically comparable European and Asian granite belts can exhibit overlapping tin values."
+        },
+        {
+          "label": "C",
+          "text": "Applying this multi-isotope framework to 27 ingots salvaged from submerged Bronze Age cargoes along Israel's Carmel coast—spanning wreck assemblages off Hishuley Carmel, Kfar Samir, and Haifa—prompted a sweeping reassessment of Eurasian trade corridors. Contrary to longstanding assumptions grounded in Middle Bronze Age cuneiform itineraries pointing eastward toward Afghanistan or Tajikistan, the tin isotopic profiles of numerous thirteenth-century BCE ingots clustered tightly with Palaeozoic granite deposits in Cornwall and Devon in southwestern Britain, supplemented by secondary geological matches in northern Iberia and the Erzgebirge straddling the modern German-Czech frontier. Companion lead isotopic signatures likewise converged upon Atlantic European mining provinces, while incised Cypro-Minoan script marks stamped onto several bars indicated handling by eastern Mediterranean merchants before final transshipment. Taken together, these measurements imply that maritime and riverine relay networks linking northwestern Europe with Levantine ports functioned several centuries before classical Phoenician accounts first chronicled westward Atlantic voyages."
+        },
+        {
+          "label": "D",
+          "text": "Equally revealing heterogeneity surfaced from the celebrated Uluburun shipwreck, which foundered off southern Anatolia around 1320 BCE bearing ten tonnes of Cypriot copper alongside one tonne of metallic tin—an inventory sufficient to arm an entire royal expedition. Modern multi-isotope reanalysis of more than one hundred Uluburun tin ingots demonstrated that the cargo did not originate within a single uniform province. Roughly one-third matched tin-bearing formations in Tajikistan and Uzbekistan, notably the prehistoric mining complex at Mushiston, where ancient galleries and stone hammers attest to intensive Bronze Age extraction. Another substantial fraction aligned instead with geologically older deposits in Anatolia's Bolkardag district or the Central European Erzgebirge. This composite signature indicates that eastern Mediterranean palaces insulated themselves against corridor disruptions by procuring tin through Aegean and Levantine entrepots where eastern overland caravans and western maritime routes converged."
+        },
+        {
+          "label": "E",
+          "text": "Despite these breakthroughs, archaeometallurgists increasingly caution against mistaking isotopic attribution for an infallible geographic compass. Controlled smelting trials performed by experimental teams in Mannheim and Tübingen demonstrated that incomplete reduction of cassiterite inside early charcoal furnaces induces measurable kinetic fractionation, nudging the delta-124Sn signature of smelted metal upward relative to its parent ore by up to 0.15 per mil. Metal recycling introduces an even thornier ambiguity: whenever workshops fused Cornish and Central Asian ingots inside a shared crucible, the resulting bronze acquired an intermediate isotopic mean capable of mimicking an unrelated deposit such as Sardinia or northern Portugal. Furthermore, prehistoric prospectors strongly preferred panning dense alluvial stream-tin pebbles over tunnelling hard-rock veins; because many rich alluvial placers were exhausted in antiquity, modern geological reference catalogues remain disproportionately weighted toward surviving subterranean lodes."
+        },
+        {
+          "label": "F",
+          "text": "Rather than discrediting isotopic archaeometallurgy, such methodological caveats have steered the field toward multi-layered forensic synthesis. Contemporary research integrates tin and lead isotope arrays with copper osmium signatures, microscopic slag mineralogy, and typological studies of cast ingot forms—such as the distinctive oxhide, bun, and plano-convex moulds preferred in regional exchange spheres. Statistical mixing models now allow laboratory teams to quantify the probability that an artefact reflects a single primary lode rather than a recycled blend of competing supply streams. By cross-checking geochemical probabilities against amphorae, stone anchors, and administrative tablets, historians now reconstruct a far more decentralized Eurasia than twentieth-century core-periphery theories envisioned. Far from acting as passive peripheries awaiting Near Eastern civilization, mining communities from Cornish estuaries to the Zeravshan valley in Tajikistan actively sustained and reshaped the political economy of Late Bronze Age empires through interlocking chains of coastal cabotage, inland river barges, and high-altitude mountain pack trains."
+        }
+      ],
+      "questions": [
+        {
+          "number": 1,
+          "type": "TFNG",
+          "prompt": "Royal palace records discovered at Mari and Ugarit explicitly identify the geological mines that originally produced Bronze Age tin.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "FALSE"
+          ],
+          "explanation": "Paragraph A explains that cuneiform ledgers from Mari, Ugarit, and Hattusa almost never identify the original extraction zones, naming only intermediate commercial hubs such as Elam and Assur."
+        },
+        {
+          "number": 2,
+          "type": "TFNG",
+          "prompt": "Tin isotope profiles are less severely altered by furnace smelting than conventional trace-element impurities.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "TRUE"
+          ],
+          "explanation": "Paragraph B states that smelting volatilizes diagnostic trace impurities, whereas tin isotopes preserve an intrinsic geological fingerprint that survives furnace smelting far more reliably."
+        },
+        {
+          "number": 3,
+          "type": "TFNG",
+          "prompt": "Ancient Phoenician mariners compiled technical manuals detailing the exact chemical purity of tin mined in southwestern Britain.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "NOT GIVEN"
+          ],
+          "explanation": "Paragraph C mentions classical Phoenician accounts of westward Atlantic voyages, but neither Paragraph C nor any other section from Paragraph A to Paragraph F mentions technical manuals detailing Cornish tin purity."
+        },
+        {
+          "number": 4,
+          "type": "TFNG",
+          "prompt": "Multi-isotope testing of the Uluburun ship cargo confirmed that all of its tin derived from a single Central Asian mining zone.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "FALSE"
+          ],
+          "explanation": "Paragraph D demonstrates that the Uluburun cargo was composite, with roughly one-third matching Tajikistan and Uzbekistan and another substantial fraction aligning with Bolkardag or the Erzgebirge."
+        },
+        {
+          "number": 5,
+          "type": "TFNG",
+          "prompt": "Contemporary geological reference databases may underrepresent ancient stream-tin sources because early miners depleted easily panned deposits.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "TRUE"
+          ],
+          "explanation": "Paragraph E notes that ancient prospectors preferred alluvial stream-tin placers that were often exhausted in antiquity, leaving modern reference catalogues skewed toward surviving subterranean lodes."
+        },
+        {
+          "number": 6,
+          "type": "FILL_BLANK",
+          "prompt": "Primary tin oxide mineral that was scarce across the eastern Mediterranean basin: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "cassiterite"
+          ],
+          "explanation": "Paragraph A identifies cassiterite as the primary tin oxide mineral absent from the eastern Mediterranean basin."
+        },
+        {
+          "number": 7,
+          "type": "FILL_BLANK",
+          "prompt": "Exact count of shipwreck ingots along Israel's Carmel coast tested via the multi-isotope framework: ______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "27"
+          ],
+          "explanation": "Paragraph C states the multi-isotope framework was applied to 27 ingots salvaged along Israel's Carmel coast."
+        },
+        {
+          "number": 8,
+          "type": "FILL_BLANK",
+          "prompt": "Prehistoric Central Asian mining complex associated with roughly one-third of the Uluburun tin cargo: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "Mushiston"
+          ],
+          "explanation": "Paragraph D links roughly one-third of the Uluburun tin ingots to Tajikistan and Uzbekistan, notably the prehistoric mining complex at Mushiston."
+        },
+        {
+          "number": 9,
+          "type": "FILL_BLANK",
+          "prompt": "Isotopic shift triggered by incomplete ore reduction inside early charcoal furnaces: kinetic ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "fractionation"
+          ],
+          "explanation": "Paragraph E states that incomplete reduction of cassiterite in early charcoal furnaces induces measurable kinetic fractionation."
+        },
+        {
+          "number": 10,
+          "type": "MCQ",
+          "prompt": "Why do archaeometallurgists combine tin isotopes with lead isotopes and osmium ratios?",
+          "options": [
+            "A. Tin isotopes cannot be measured accurately inside alloys containing Cypriot copper",
+            "B. Comparable granite belts in Europe and Asia can share overlapping tin isotopic values",
+            "C. Lead isotopes identify the exact calendar decade when an ancient vessel sank",
+            "D. Osmium ratios eliminate the need to compare samples against geological ore catalogues"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Comparable granite belts in Europe and Asia can share overlapping tin isotopic values"
+          ],
+          "explanation": "Paragraph B explains that specialists pair tin isotopes with lead and osmium ratios because geologically comparable European and Asian granite belts can exhibit overlapping tin values."
+        },
+        {
+          "number": 11,
+          "type": "MCQ",
+          "prompt": "What did the analysis of ingots from the Carmel coast reveal about Late Bronze Age trade?",
+          "options": [
+            "A. Near Eastern palaces had completely abandoned overland Asian trade routes by 1600 BCE",
+            "B. Iberian workshops supplied the majority of copper forged across Levantine armouries",
+            "C. Classical Phoenician histories accurately recorded the opening of Atlantic metal commerce",
+            "D. Exchange relays connecting northwestern Europe to the Levant operated earlier than Phoenician chronicles implied"
+          ],
+          "accepted_answers": [
+            "D",
+            "D. Exchange relays connecting northwestern Europe to the Levant operated earlier than Phoenician chronicles implied"
+          ],
+          "explanation": "Paragraph C concludes that maritime and riverine relay networks linking northwestern Europe with Levantine ports functioned several centuries before classical Phoenician accounts."
+        },
+        {
+          "number": 12,
+          "type": "MCQ",
+          "prompt": "According to Paragraph E, what provenance complication arises when bronzesmiths remelted tin from two distant regions together?",
+          "options": [
+            "A. The blended isotopic average can falsely resemble an unrelated third ore deposit",
+            "B. Crucible temperatures permanently erase all trace lead isotopes from the metal",
+            "C. Mixed alloys prevent mass spectrometers from distinguishing tin-124 from tin-120",
+            "D. Alluvial stream-tin pebbles separate chemically from hard-rock ores during casting"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. The blended isotopic average can falsely resemble an unrelated third ore deposit"
+          ],
+          "explanation": "Paragraph E warns that fusing Cornish and Central Asian ingots yields an intermediate isotopic mean capable of mimicking an unrelated deposit such as Sardinia or northern Portugal."
+        },
+        {
+          "number": 13,
+          "type": "MCQ",
+          "prompt": "Which broader historical conclusion does Paragraph F draw regarding mining regions like Cornwall and the Zeravshan valley?",
+          "options": [
+            "A. They functioned solely as conquered tributaries governed by Levantine kings",
+            "B. They remained cut off from Mediterranean markets until iron superseded bronze",
+            "C. They served as active participants within decentralized Eurasian exchange networks",
+            "D. Their local foundries standardized oxhide ingot moulds under a single imperial decree"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. They served as active participants within decentralized Eurasian exchange networks"
+          ],
+          "explanation": "Paragraph F argues that mining communities from Cornish estuaries to the Zeravshan valley were not passive peripheries but actively sustained and reshaped Late Bronze Age economies through interlocking exchange chains."
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "title": "Passage 2: Tandem Silicon-Perovskite Photovoltaics and Stability Engineering (Q14–26)",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Over the past four decades, crystalline silicon has anchored the global solar expansion, slashing photovoltaic module costs by more than ninety percent and turning utility-scale solar farms into the cheapest source of new electricity across dozens of national grids. Yet single-junction silicon cells are now pressing against a fundamental thermodynamic ceiling known as the Shockley-Queisser limit, which restricts theoretical sunlight-to-electricity conversion to roughly 29.4 percent for silicon under standard terrestrial illumination. The underlying bottleneck stems from spectral mismatch across the solar spectrum. Silicon's relatively narrow electronic bandgap of 1.1 electronvolts permits low-energy infrared photons to pass straight through unabsorbed, whereas energetic blue and ultraviolet photons shed their surplus energy wastefully as crystal lattice heat via rapid thermalization. With mass-produced industrial silicon panels already exceeding 24 percent efficiency, conventional single-layer architectures retain diminishing headroom for further cost-effective performance gains unless engineers harvest high-energy light before it dissipates."
+        },
+        {
+          "label": "B",
+          "text": "Tandem photovoltaic architectures circumvent this thermodynamic barrier by stacking a wide-bandgap metal-halide perovskite top cell directly onto a conventional silicon bottom cell. Because the perovskite crystal structure—typically assembled from organic cations, lead, and mixed halide anions such as iodine and bromine—can be chemically tuned to an optimal bandgap near 1.68 electronvolts, it selectively absorbs energetic blue and green photons at elevated voltage while remaining optically transparent to red and infrared wavelengths transmitted downward into the silicon absorber. Partitioning the spectrum between two complementary absorbers dramatically curtails thermal losses and lifts the theoretical efficiency ceiling of dual-junction stacks above forty-five percent. Across leading research institutes in Europe and Asia, monolithic two-terminal silicon-perovskite tandems have exceeded 33.9 percent certified conversion efficiency, outperforming single-junction silicon by nearly five percentage points. Furthermore, because perovskite precursor inks can be deposited through low-temperature solution coating or vacuum evaporation, the upper subcell adds minimal thermal energy expenditure during factory fabrication."
+        },
+        {
+          "label": "C",
+          "text": "Despite celebrated laboratory efficiency records, commercial deployment has confronted a formidable materials-science obstacle: rapid operational degradation under authentic outdoor conditions. Whereas rigid covalent silicon wafers routinely maintain stable output across thirty years on exposed roofs, soft ionic perovskite lattices deteriorate quickly when subjected to atmospheric humidity, molecular oxygen, thermal cycling, and continuous internal electric fields. Under sustained sunlight, mixed iodide-bromide perovskites experience light-induced phase segregation—widely known as the Hoke effect—wherein mobile halide ions drift through lattice vacancies to cluster into iodide-rich domains that behave as voltage-draining charge recombination traps. Even minute pinholes in protective edge seals allow ambient water vapour to dissolve organic ammonium components, converting dark photoactive perovskite films into pale yellow lead iodide within days. Compounding this chemical vulnerability, daily temperature swings between freezing nights and eighty-degree summer rooftops create differential thermal expansion between fragile perovskite films and underlying textured silicon surfaces, initiating microscopic delamination along buried device interfaces."
+        },
+        {
+          "label": "D",
+          "text": "Taming these degradation pathways has reoriented photovoltaic engineering from bulk crystal formulation toward nanoscale interfacial stabilization. Rather than depending exclusively on thick external glass encapsulation, researchers now passivate vulnerable grain boundaries and contact layers using self-assembled monolayers—ultrathin organic molecular bridges only a single molecule thick that bond chemically to transparent conductive oxides while suppressing non-radiative charge recombination. Parallel advances graft bulky organic ammonium cations onto the three-dimensional perovskite surface, forming a water-repellent quasi-two-dimensional capping layer that impedes halide migration and shields delicate ionic bonds against infiltrating moisture. Atomic layer deposition of ultrathin tin-oxide barrier films further insulates the soft absorber from sputter damage during top-electrode fabrication. Equally critical has been replacing reactive metallic silver back electrodes with chemically inert indium-tin-oxide or carbon buffers, eliminating corrosive halide-metal reactions that previously caused early prototype tandems to blacken and fail within several hundred hours."
+        },
+        {
+          "label": "E",
+          "text": "Scaling laboratory breakthroughs onto industrial production lines introduces equally demanding mechanical and qualification hurdles. Commercial silicon wafers carry micron-scale pyramidal surface textures etched specifically to trap incident sunlight, yet spin-coating liquid perovskite inks directly over jagged pyramids frequently leaves exposed silicon tips that electrically short-circuit the upper subcell. Process engineers have mitigated this defect through hybrid vapour-solution deposition, first evaporating a uniform inorganic lead-halide scaffold conformally across every pyramid facet before converting it via organic halide vapours. Simultaneously, to satisfy utility lenders requiring bankable longevity proof, manufacturers now subject packaged mini-modules to accelerated damp-heat stress at 85 degrees Celsius and 85 percent relative humidity, paired with diurnal light-dark cycling tests designed to uncover reversible ion drift that legacy crystalline silicon standards never captured."
+        },
+        {
+          "label": "F",
+          "text": "Even if factory yields and twenty-year durability targets are achieved, gigawatt-scale tandem manufacturing entails environmental and economic trade-offs that regulators and project financiers evaluate closely. Although each square metre of perovskite absorber incorporates less than half a gram of water-soluble lead—substantially less than the tin-lead solder historically used along conventional solar ribbon interconnects—environmental agencies and insurers remain alert to leaching hazards if severe hailstorms shatter protective glass. Engineering teams are consequently embedding phosphate resins inside polymer encapsulants capable of chemically immobilizing over 99 percent of escaped lead ions upon breakage, alongside closed-loop solvent stripping processes that recover intact silicon bottom wafers at end of life. Should field modules verify sustained multi-decade output without prohibitive packaging premiums, silicon-perovskite tandems could elevate global solar economics while preserving existing silicon manufacturing infrastructure."
+        }
+      ],
+      "questions": [
+        {
+          "number": 14,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the most suitable heading for Paragraph A (Silicon-Perovskite Photovoltaics):",
+          "options": [
+            "i. Nanoscale molecular coatings engineered to block degradation and ion migration",
+            "ii. The physical efficiency ceiling confronting single-layer silicon photovoltaics",
+            "iii. Adapting conformal fabrication and stress testing for textured industrial wafers",
+            "iv. Converting decommissioned silicon factories into grid-scale battery plants",
+            "v. Chemical, environmental, and thermal pathways driving perovskite instability",
+            "vi. Eliminating tempered glass encapsulation from utility rooftop arrays"
+          ],
+          "accepted_answers": [
+            "ii",
+            "ii. The physical efficiency ceiling confronting single-layer silicon photovoltaics"
+          ],
+          "explanation": "Paragraph A explains the Shockley-Queisser thermodynamic limit and spectral mismatch constraining single-junction crystalline silicon cells."
+        },
+        {
+          "number": 15,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the most suitable heading for Paragraph C (Silicon-Perovskite Photovoltaics):",
+          "options": [
+            "i. Nanoscale molecular coatings engineered to block degradation and ion migration",
+            "ii. The physical efficiency ceiling confronting single-layer silicon photovoltaics",
+            "iii. Adapting conformal fabrication and stress testing for textured industrial wafers",
+            "iv. Converting decommissioned silicon factories into grid-scale battery plants",
+            "v. Chemical, environmental, and thermal pathways driving perovskite instability",
+            "vi. Eliminating tempered glass encapsulation from utility rooftop arrays"
+          ],
+          "accepted_answers": [
+            "v",
+            "v. Chemical, environmental, and thermal pathways driving perovskite instability"
+          ],
+          "explanation": "Paragraph C details how moisture, oxygen, the light-induced Hoke effect, and thermal expansion stress degrade perovskite tandems outdoors."
+        },
+        {
+          "number": 16,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the most suitable heading for Paragraph D (Silicon-Perovskite Photovoltaics):",
+          "options": [
+            "i. Nanoscale molecular coatings engineered to block degradation and ion migration",
+            "ii. The physical efficiency ceiling confronting single-layer silicon photovoltaics",
+            "iii. Adapting conformal fabrication and stress testing for textured industrial wafers",
+            "iv. Converting decommissioned silicon factories into grid-scale battery plants",
+            "v. Chemical, environmental, and thermal pathways driving perovskite instability",
+            "vi. Eliminating tempered glass encapsulation from utility rooftop arrays"
+          ],
+          "accepted_answers": [
+            "i",
+            "i. Nanoscale molecular coatings engineered to block degradation and ion migration"
+          ],
+          "explanation": "Paragraph D focuses on self-assembled monolayers, quasi-two-dimensional capping layers, and inert buffer electrodes that suppress degradation."
+        },
+        {
+          "number": 17,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the most suitable heading for Paragraph E (Silicon-Perovskite Photovoltaics):",
+          "options": [
+            "i. Nanoscale molecular coatings engineered to block degradation and ion migration",
+            "ii. The physical efficiency ceiling confronting single-layer silicon photovoltaics",
+            "iii. Adapting conformal fabrication and stress testing for textured industrial wafers",
+            "iv. Converting decommissioned silicon factories into grid-scale battery plants",
+            "v. Chemical, environmental, and thermal pathways driving perovskite instability",
+            "vi. Eliminating tempered glass encapsulation from utility rooftop arrays"
+          ],
+          "accepted_answers": [
+            "iii",
+            "iii. Adapting conformal fabrication and stress testing for textured industrial wafers"
+          ],
+          "explanation": "Paragraph E covers hybrid vapour-solution coating over textured silicon pyramids and specialized diurnal cycling durability tests."
+        },
+        {
+          "number": 18,
+          "type": "TFNG",
+          "prompt": "Within a tandem solar device, the perovskite upper layer prevents infrared wavelengths from reaching the silicon wafer underneath.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "FALSE"
+          ],
+          "explanation": "Paragraph B states that the wide-bandgap perovskite top cell absorbs blue and green photons while remaining optically transparent to red and infrared wavelengths transmitted downward into silicon."
+        },
+        {
+          "number": 19,
+          "type": "TFNG",
+          "prompt": "Qualification standards originally designed for crystalline silicon modules failed to detect reversible halide drift in tandem devices.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "TRUE"
+          ],
+          "explanation": "Paragraph E explains that diurnal light-dark cycling tests were designed specifically to uncover reversible ion drift that legacy crystalline silicon standards never captured."
+        },
+        {
+          "number": 20,
+          "type": "TFNG",
+          "prompt": "European environmental authorities have formally banned lead-containing perovskite solar panels from residential buildings starting in 2029.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "NOT GIVEN"
+          ],
+          "explanation": "Paragraph F notes that environmental agencies scrutinize leaching hazards, but neither Paragraph F nor any passage section from Paragraph A to Paragraph F mentions a 2029 European ban."
+        },
+        {
+          "number": 21,
+          "type": "FILL_BLANK",
+          "prompt": "Rapid energy-loss mechanism through which high-energy photons dissipate surplus energy as lattice heat in silicon: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "thermalization",
+            "thermalisation"
+          ],
+          "explanation": "Paragraph A states energetic blue and ultraviolet photons shed their surplus energy wastefully as crystal lattice heat via rapid thermalization."
+        },
+        {
+          "number": 22,
+          "type": "FILL_BLANK",
+          "prompt": "Common name for light-triggered halide migration that generates iodide-rich recombination domains: the ______ effect (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "Hoke"
+          ],
+          "explanation": "Paragraph C identifies light-induced phase segregation in mixed iodide-bromide perovskites as the Hoke effect."
+        },
+        {
+          "number": 23,
+          "type": "FILL_BLANK",
+          "prompt": "Chemical resin additive placed inside polymer encapsulants to immobilize escaped lead ions if glass shatters: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "phosphate"
+          ],
+          "explanation": "Paragraph F states engineering teams embed phosphate resins inside polymer encapsulants to immobilize over 99 percent of escaped lead ions."
+        },
+        {
+          "number": 24,
+          "type": "MCQ",
+          "prompt": "What primary function do self-assembled monolayers serve inside stabilized tandem cells?",
+          "options": [
+            "A. They reinforce external glass covers against severe summer hail impact",
+            "B. They substitute for crystalline silicon as the infrared-absorbing lower layer",
+            "C. They anchor to conductive oxides while suppressing non-radiative charge recombination",
+            "D. They chemically polish textured silicon pyramids into smooth flat wafers"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. They anchor to conductive oxides while suppressing non-radiative charge recombination"
+          ],
+          "explanation": "Paragraph D describes self-assembled monolayers as single-molecule organic bridges that bond chemically to transparent conductive oxides while suppressing non-radiative charge recombination."
+        },
+        {
+          "number": 25,
+          "type": "MCQ",
+          "prompt": "Why did early prototype perovskite tandem cells suffer blackening within several hundred hours?",
+          "options": [
+            "A. Reactive silver back electrodes underwent corrosive chemical reactions with halides",
+            "B. Carbon buffer layers melted under standard damp-heat chamber temperatures",
+            "C. Organic halide vapours dissolved the underlying crystalline silicon wafer",
+            "D. Indium-tin-oxide coatings blocked visible sunlight from entering the top subcell"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Reactive silver back electrodes underwent corrosive chemical reactions with halides"
+          ],
+          "explanation": "Paragraph D explains that replacing reactive metallic silver back electrodes eliminated corrosive halide-metal reactions that previously caused early prototypes to blacken and fail."
+        },
+        {
+          "number": 26,
+          "type": "MCQ",
+          "prompt": "What does Paragraph F suggest about the lead incorporated in perovskite tandem modules?",
+          "options": [
+            "A. It surpasses the lead mass present in traditional solar ribbon solder interconnects",
+            "B. It prevents manufacturers from recovering intact silicon wafers at end of life",
+            "C. It has prompted utility lenders to abandon all crystalline silicon manufacturing lines",
+            "D. It represents a small quantity per square metre yet still necessitates containment safeguards"
+          ],
+          "accepted_answers": [
+            "D",
+            "D. It represents a small quantity per square metre yet still necessitates containment safeguards"
+          ],
+          "explanation": "Paragraph F notes each square metre contains less than half a gram of lead—less than legacy solder—yet leaching risks after breakage still motivate phosphate resins and solvent recycling."
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "title": "Passage 3: Screen Inferiority Effect in Deep Academic Reading Comprehension (Q27–40)",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Over the past twenty years, universities and secondary schools have migrated textbooks, scholarly monographs, and high-stakes assessments from printed pages to illuminated screens with extraordinary rapidity, propelled by reduced distribution costs, instant keyword searching, and multimedia hyperlinks. Library budgets have shifted decisively toward electronic site licences, while publishers increasingly release revised academic editions exclusively in digital portals before printing bound copies. Early champions of educational technology confidently assumed that so-called digital natives—students socialized amid laptops and tablets—would process dense academic prose on screens with accuracy equal to or exceeding print. Yet an accumulating body of cognitive psychology complicates that reassuring narrative. Comprehensive meta-analyses pooling more than fifty experimental investigations across over 170,000 participants—most prominently the landmark 2018 synthesis directed by Pablo Delgado and colleagues—consistently detect a modest yet remarkably durable comprehension advantage for paper over digital displays, a pattern scholars designate the screen inferiority effect."
+        },
+        {
+          "label": "B",
+          "text": "Importantly, this paper advantage neither applies uniformly across all literary genres nor reduces to simple ocular fatigue. When participants read narrative fiction or brief factual extracts without tight time limits, comprehension scores on paper and screens remain statistically indistinguishable, indicating that character-driven storytelling and linear plotlines readily withstand medium shifts. The disparity widens substantially, however, whenever readers tackle demanding informational or expository texts—precisely the analytical essays, empirical studies, and technical chapters foundational to university scholarship—and expands still further under strict time pressure. Strikingly, directly contradicting the generational-fluency hypothesis, Delgado's chronological regression revealed that the screen disadvantage actually grew slightly larger between 2000 and 2017 rather than diminishing as successive cohorts gained earlier digital exposure. Habitual screen familiarity, it appears, may inadvertently reinforce cognitive shortcuts ill-suited to sustained critical interrogation."
+        },
+        {
+          "label": "C",
+          "text": "To account for this counterintuitive trajectory, cognitive researchers emphasize metacognitive calibration—a learner's capacity to evaluate accurately how thoroughly they have mastered an argument. In controlled university experiments led by Rakefet Ackerman and Morris Goldsmith, undergraduates studying identical academic passages on computer monitors systematically overestimated their anticipated test accuracy compared with peers reading on paper, especially when allowed to regulate their own study duration. When time was externally fixed by experimenters, this confidence gap shrank considerably, suggesting that digital overconfidence primarily undermines strategic pacing and self-monitoring decisions. Because everyday screen interactions predominantly involve rapid skimming, algorithmic feeds, and ephemeral messages, theorists invoke the shallowing hypothesis: digital interfaces cue learners to invest lighter mental effort, mistake effortless visual fluency for conceptual grasp, and advance prematurely before assembling coherent causal representations of complex evidence."
+        },
+        {
+          "label": "D",
+          "text": "A second, complementary explanation centres on spatial and sensorimotor scaffolding. Printed books furnish fixed physical landmarks: readers sense structural progression through the shifting weight of pages held between left and right hands, anchor pivotal definitions to the upper-left corner of a particular verso sheet, and flip backward effortlessly to verify an earlier premise without forfeiting orientation. Memory researchers observe that this embodied topography helps encode an implicit mental map linking abstract claims to tangible page positions across long arguments. Continuous vertical scrolling through an unanchored digital document dissolves these stable two-dimensional coordinates, compelling working memory to expend scarce executive capacity reconstructing where concepts sit within an invisible textual stream. Eye-tracking investigations corroborate this cognitive friction, showing that digital readers display less disciplined regression patterns—revisiting earlier paragraphs far less systematically when resolving apparent textual contradictions—than peers navigating bound printed pages."
+        },
+        {
+          "label": "E",
+          "text": "Methodological sceptics, nevertheless, caution against romanticizing print or condemning digital reading as intrinsically defective. Across meta-analyses, screen inferiority effect sizes average roughly 0.21 standard deviations—consequential across large student populations yet substantially smaller than performance gaps attributable to vocabulary breadth, domain background knowledge, or explicit comprehension instruction. Moreover, empirical outcomes hinge decisively on hardware ergonomics and interface architecture: glare-free electronic ink readers, paginated layouts that disable continuous scrolling, and structured digital annotation panels visibly narrow the gap relative to backlit laptops. Longitudinal trials further note that many older studies evaluated clunky desktop monitors with low pixel density, whereas modern high-resolution tablets paired with stylus note-taking reduce visual strain markedly. For learners experiencing dyslexia or visual impairment, customizable typefaces, adjustable line spacing, and integrated speech synthesis render digital platforms not merely competitive with paper, but indispensable instruments of equitable academic access."
+        },
+        {
+          "label": "F",
+          "text": "Rather than advocating an ideological retreat from electronic scholarship, reading scientists increasingly endorse deliberate alignment between reading medium, cognitive task, and metacognitive training. Scanning abstracts, querying bibliographic databases, and tracing cross-referenced citations remain undeniably faster on networked displays; conversely, when scholars must synthesize competing theoretical frameworks, scrutinize dense experimental methods, or perform under timed constraints, printing core texts—or emulating print's structural affordances via paginated views, offline focus settings, and deliberate margin note-taking—delivers tangible analytical gains. Classroom interventions demonstrate that simply instructing screen readers to compose concise keyword summaries after each section recalibrates overconfidence and eliminates much of the paper advantage. Similarly, university reading clinics that train undergraduates to pause deliberately before advancing screens report stronger retention on inferential questions. Ultimately, deep academic comprehension rests less on the physical substrate itself than on whether our reading environments and disciplined habits cultivate slow, self-critical reflection."
+        }
+      ],
+      "questions": [
+        {
+          "number": 27,
+          "type": "YNNG",
+          "prompt": "Early advocates of educational technology accurately predicted that younger generations raised on tablets would comprehend complex academic texts just as effectively on screens as on paper.",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "NO"
+          ],
+          "explanation": "Paragraph A and Paragraph B show that meta-analyses contradict that prediction and that the screen disadvantage actually grew slightly larger between 2000 and 2017."
+        },
+        {
+          "number": 28,
+          "type": "YNNG",
+          "prompt": "The comprehension gap favouring paper becomes most pronounced when learners study demanding expository prose under strict time limits.",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "YES"
+          ],
+          "explanation": "Paragraph B states the disparity widens substantially with demanding informational or expository texts and expands still further under strict time pressure."
+        },
+        {
+          "number": 29,
+          "type": "YNNG",
+          "prompt": "Pablo Delgado's 2018 meta-analysis excluded all reading experiments conducted outside North American and European universities.",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "NOT GIVEN"
+          ],
+          "explanation": "Paragraph A and Paragraph B discuss Delgado's 2018 synthesis of more than fifty studies, but Paragraph A through Paragraph F never state any regional exclusion criteria."
+        },
+        {
+          "number": 30,
+          "type": "YNNG",
+          "prompt": "Continuous vertical scrolling lowers working memory strain by removing the physical distraction of turning paper pages.",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "NO"
+          ],
+          "explanation": "Paragraph D argues the opposite: continuous vertical scrolling dissolves stable coordinates and compels working memory to expend scarce executive capacity tracking concepts."
+        },
+        {
+          "number": 31,
+          "type": "YNNG",
+          "prompt": "The writer concludes that disciplined reading habits and task-matched interfaces matter more for deep comprehension than viewing paper or screens as universally superior.",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "YES"
+          ],
+          "explanation": "Paragraph F advocates deliberate medium-task alignment and concludes that deep comprehension rests less on the physical substrate than on environments and habits fostering slow reflection."
+        },
+        {
+          "number": 32,
+          "type": "FILL_BLANK",
+          "prompt": "Literary genre in which untimed comprehension performance on paper and digital displays shows no statistical gap: ______ fiction (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "narrative"
+          ],
+          "explanation": "Paragraph B states that comprehension scores on paper and screens remain statistically indistinguishable when reading narrative fiction without tight time limits."
+        },
+        {
+          "number": 33,
+          "type": "FILL_BLANK",
+          "prompt": "Cognitive ability enabling a reader to judge accurately how completely they have understood a passage: metacognitive ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "calibration"
+          ],
+          "explanation": "Paragraph C defines metacognitive calibration as a learner's capacity to evaluate accurately how thoroughly they have mastered an argument."
+        },
+        {
+          "number": 34,
+          "type": "FILL_BLANK",
+          "prompt": "Cognitive system forced to expend extra executive capacity locating ideas during continuous scrolling: ______ memory (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "working"
+          ],
+          "explanation": "Paragraph D notes continuous vertical scrolling compels working memory to expend scarce executive capacity reconstructing where concepts sit."
+        },
+        {
+          "number": 35,
+          "type": "FILL_BLANK",
+          "prompt": "Glare-free display hardware shown to reduce the screen comprehension gap compared with backlit laptops: electronic ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "ink"
+          ],
+          "explanation": "Paragraph E identifies glare-free electronic ink readers as hardware that visibly narrows the comprehension gap relative to backlit laptops."
+        },
+        {
+          "number": 36,
+          "type": "MCQ",
+          "prompt": "What unexpected historical trend emerged from Delgado's chronological review of experiments from 2000 to 2017?",
+          "options": [
+            "A. Comprehension on printed textbooks fell sharply as libraries reduced physical collections",
+            "B. The comprehension disadvantage of screens slightly widened despite greater digital familiarity",
+            "C. Narrative fiction became measurably harder to follow on bound paper than on tablets",
+            "D. Timed academic testing eliminated performance gaps between printed and digital formats"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. The comprehension disadvantage of screens slightly widened despite greater digital familiarity"
+          ],
+          "explanation": "Paragraph B highlights that Delgado's chronological regression found the screen disadvantage actually grew slightly larger between 2000 and 2017 as cohorts gained earlier digital exposure."
+        },
+        {
+          "number": 37,
+          "type": "MCQ",
+          "prompt": "In Ackerman and Goldsmith's controlled experiments (Paragraph C), how did monitor readers differ from paper readers?",
+          "options": [
+            "A. They spent twice as much time verifying footnotes when regulating their own study pace",
+            "B. They routinely underestimated their recall of basic technical vocabulary",
+            "C. They abandoned passages whenever multimedia hyperlinks were removed from the screen",
+            "D. They predicted their test performance more overoptimistically than peers reading on paper"
+          ],
+          "accepted_answers": [
+            "D",
+            "D. They predicted their test performance more overoptimistically than peers reading on paper"
+          ],
+          "explanation": "Paragraph C reports that undergraduates studying on monitors systematically overestimated their anticipated test accuracy compared with paper readers, particularly under self-regulated study."
+        },
+        {
+          "number": 38,
+          "type": "MCQ",
+          "prompt": "What do the eye-tracking findings cited in Paragraph D indicate about digital readers resolving textual contradictions?",
+          "options": [
+            "A. They return to earlier paragraphs less systematically than readers using bound books",
+            "B. They fixate exclusively on upper-left screen margins during vertical scrolling",
+            "C. They suffer acute ocular fatigue within minutes of starting expository chapters",
+            "D. They verify earlier premises more accurately than readers holding heavy folios"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. They return to earlier paragraphs less systematically than readers using bound books"
+          ],
+          "explanation": "Paragraph D states eye-tracking investigations reveal digital readers display less disciplined regression patterns, revisiting earlier paragraphs far less systematically when resolving contradictions."
+        },
+        {
+          "number": 39,
+          "type": "MCQ",
+          "prompt": "Why does Paragraph E highlight that the average screen inferiority effect size is roughly 0.21 standard deviations?",
+          "options": [
+            "A. To argue that illuminated displays make advanced academic comprehension unattainable",
+            "B. To demand that universities immediately ban electronic monographs from curricula",
+            "C. To contextualize the medium effect alongside larger influences such as vocabulary and prior knowledge",
+            "D. To demonstrate that backlit laptops consistently outperform electronic ink readers"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. To contextualize the medium effect alongside larger influences such as vocabulary and prior knowledge"
+          ],
+          "explanation": "Paragraph E puts the 0.21 standard deviation effect in context, noting it is meaningful at scale yet substantially smaller than gaps driven by vocabulary, domain knowledge, or explicit instruction."
+        },
+        {
+          "number": 40,
+          "type": "MCQ",
+          "prompt": "Which classroom intervention mentioned in Paragraph F helps erase much of the paper comprehension advantage?",
+          "options": [
+            "A. Compelling digital readers to finish expository articles under stricter countdown timers",
+            "B. Prompting screen readers to write brief keyword summaries at the end of each section",
+            "C. Replacing paginated interfaces with continuous vertical scrolling across all devices",
+            "D. Prohibiting undergraduates from using networked screens for citation searches"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Prompting screen readers to write brief keyword summaries at the end of each section"
+          ],
+          "explanation": "Paragraph F notes classroom interventions show that instructing screen readers to compose concise keyword summaries after each section recalibrates overconfidence and eliminates much of the paper advantage."
+        }
+      ]
+    }
+  ]
+}

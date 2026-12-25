@@ -1,0 +1,832 @@
+{
+  "mock_number": 20,
+  "exam_standard": "2026 CD-IELTS",
+  "pool_type": "full_mock",
+  "difficulty_tier": "hard_band9",
+  "slug": "listening-full-mock-20",
+  "title": "Listening Mock 20 — Hostel Group Booking, Urban Wetland Park & Quantum Cryptography",
+  "duration_minutes": 30,
+  "sections_json": [
+    {
+      "part": 1,
+      "title": "Part 1: Eco-Hostel Group Dormitory Reservation for a Hiking Club (Q1–10)",
+      "context": "You will hear a telephone conversation between the warden of a rural eco-hostel in the Lake District and the organiser of a regional hiking club arranging a midweek group dormitory booking.",
+      "script_turns": [
+        {
+          "speaker": "Warden",
+          "text": "Good afternoon, Tarnhead Eco-Hostel, Hannah speaking. How can I help you today?"
+        },
+        {
+          "speaker": "Club Organiser",
+          "text": "Hi Hannah, I'm calling on behalf of the Pennine Ridge Walkers to reserve dorm beds for our autumn ridge trip next month — Wednesday the 14th through Friday morning. I've stayed with you individually before, though this is my first time booking a full club party."
+        },
+        {
+          "speaker": "Warden",
+          "text": "Lovely to have the club back! Let's get a lead guest name on the register first. Is this still under your club chair, Martin Bramwell, or Sarah Henderson who organised your spring trip?"
+        },
+        {
+          "speaker": "Club Organiser",
+          "text": "No, actually Sarah stepped down in July, and Martin isn't joining this midweek leg — he's only doing our November coastal trek. Could you put the booking under my name instead? It's David Kerridge — that's K-E-R-R-I-D-G-E."
+        },
+        {
+          "speaker": "Warden",
+          "text": "David Kerridge, brilliant — got that spelled cleanly. Now, how many dormitory beds will your party need? We cap single-club allocations at 24 bunks so solo ramblers still get a look-in."
+        },
+        {
+          "speaker": "Club Organiser",
+          "text": "Right, well we originally polled 22 members who wanted to come, then 16 paid their club deposits last Friday. Actually, wait — two latecomers transferred their share this morning, which took us to 18. However, one of those two is bringing his converted campervan for your meadow pitch rather than sleeping indoors, so we need exactly 17 dorm beds."
+        },
+        {
+          "speaker": "Warden",
+          "text": "17 dorm beds — let me double-check our availability for Wednesday 14th and Thursday 15th. Before we assign a wing, just make sure your hired minibus driver enters the right postcode. Our brochure used to print LA12 8QR, which is the parish council office down in the village, and sat-nav apps love sending coaches to LA12 8PT at the dairy farm next door. Our actual hostel drop-off lane is LA12 8PX."
+        },
+        {
+          "speaker": "Club Organiser",
+          "text": "LA12 8PX — I'll highlight that in bold on the driver's sheet, because last year we got wedged behind a tractor near the farm! Which dormitory wing can fit 17 of us together?"
+        },
+        {
+          "speaker": "Warden",
+          "text": "Well, the North Timber Loft above the drying room sleeps 20, yet I'm afraid a Duke of Edinburgh school party already has that booked solid. That leaves the South Slate Bunkhouse overlooking the beck or the West Straw-Bale Annexe beside the orchard. Initially I'd have recommended the South Slate Bunkhouse since it's slightly quieter, sorry — wait, I've just spotted the maintenance note on my wall chart. Plumbers are flushing the woodchip heating loop in the South Bunkhouse on Wednesday morning, so it'll be chilly until evening. Let's put your group in the West Straw-Bale Annexe instead."
+        },
+        {
+          "speaker": "Club Organiser",
+          "text": "Oh, good catch! Warm rooms beat a stream view after six hours in October drizzle, so the West Straw-Bale Annexe sounds ideal. What's the nightly rate per person coming to?"
+        },
+        {
+          "speaker": "Warden",
+          "text": "In peak summer we charge £36 a bed, and our standard autumn group tariff is £29 per person per night. However, because Pennine Ridge Walkers hold Youth Hostel Federation affiliation and you're arriving midweek rather than Friday, our discounted shoulder-season eco-member tariff kicks in at £24 per night."
+        },
+        {
+          "speaker": "Club Organiser",
+          "text": "£24 a night is a steal! Is there a damage or key deposit on top of the accommodation fee?"
+        },
+        {
+          "speaker": "Warden",
+          "text": "Yes, for solo walkers we take £10 per guest, and last season we used to hold £75 for club bookings. We've revised our group policy this year, though, so it's now a refundable flat deposit of £60 for the whole group covering your electronic key fobs and heated boot lockers."
+        },
+        {
+          "speaker": "Club Organiser",
+          "text": "Fair enough. Now about food — can we pre-order packed-lunch sandwiches for the two ridge walks, or book your zero-mile vegan hot supper for Wednesday night?"
+        },
+        {
+          "speaker": "Warden",
+          "text": "Ah, we actually stopped making packed lunches back in April because most hikers preferred picking up pies from the village bakery, and our hot vegan suppers are only cooked on Fridays and Saturdays now. You'll have full run of the self-catering kitchen instead. That said, because we share the pantry with school groups and keep the counters strictly nut-free and gluten-segregated, I do need you to email a full list of allergy alerts for the self-catering kitchen by Tuesday evening."
+        },
+        {
+          "speaker": "Club Organiser",
+          "text": "Got it — I'll circulate a form tonight and send the allergy alerts over before Tuesday at six. Are there any house rules I ought to warn first-timers about?"
+        },
+        {
+          "speaker": "Warden",
+          "text": "Just two things. First, muddy hiking boots stay on the drying racks in the porch, and ordinary trainers still track fine grit onto our oiled floors, while bare socks get awfully slick on the slate hallway. So please tell everyone to pack lightweight slippers for moving around the indoor communal rooms."
+        },
+        {
+          "speaker": "Club Organiser",
+          "text": "Slippers on the kit list — noted! And the second point?"
+        },
+        {
+          "speaker": "Warden",
+          "text": "Try to have your minibus pull in before 5:30 p.m. on Wednesday. Don't worry about the entrance gate locking at dusk — you'll get a 24-hour keypad code, and the solar bollards in the turning bay stay lit until midnight. The real snag is that returning dairy tankers from the upland creamery crawl across the single-track stone bridge between 5:30 and 6:15, backing traffic up for half a mile."
+        },
+        {
+          "speaker": "Club Organiser",
+          "text": "We'll aim to arrive by five sharp then. Could I grab our booking reference code before we hang up?"
+        },
+        {
+          "speaker": "Warden",
+          "text": "Of course — let me read it off the confirmation screen. It's EH-408 — oh, sorry, no, 408 was your cancelled May inquiry, and EH-419 was the provisional hold before we switched wings. Your confirmed live reference is EH-492."
+        },
+        {
+          "speaker": "Club Organiser",
+          "text": "EH-492. Brilliant, thanks so much for sorting all of that, Hannah."
+        }
+      ],
+      "questions": [
+        {
+          "number": 1,
+          "type": "FILL_BLANK",
+          "prompt": "Surname of the club member registered as lead guest for the booking: David ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "Kerridge"
+          ],
+          "explanation": "Sarah Henderson stepped down in July and club chair Martin Bramwell is only joining the November coastal trek; David registers the booking under his own surname, Kerridge (K-E-R-R-I-D-G-E)."
+        },
+        {
+          "number": 2,
+          "type": "FILL_BLANK",
+          "prompt": "Confirmed number of indoor dormitory beds reserved for the hiking club: ______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "17"
+          ],
+          "explanation": "The club originally polled 22 members, 16 paid initially, and two latecomers brought the party to 18, but one latecomer is sleeping in a campervan on the meadow pitch rather than indoors, leaving exactly 17 dorm beds (24 is merely the hostel's single-club cap)."
+        },
+        {
+          "number": 3,
+          "type": "FILL_BLANK",
+          "prompt": "Correct postcode for the eco-hostel's minibus drop-off lane: ______ (WRITE LETTERS AND NUMBERS)",
+          "options": [],
+          "accepted_answers": [
+            "LA12 8PX"
+          ],
+          "explanation": "LA12 8QR is the parish council office from an outdated brochure and LA12 8PT sends coaches to the neighbouring dairy farm; the hostel's actual drop-off lane is LA12 8PX."
+        },
+        {
+          "number": 4,
+          "type": "MCQ",
+          "prompt": "Which dormitory wing is ultimately assigned to the hiking club?",
+          "options": [
+            "A. The North Timber Loft above the drying room",
+            "B. The South Slate Bunkhouse overlooking the beck",
+            "C. The West Straw-Bale Annexe beside the orchard"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. The West Straw-Bale Annexe beside the orchard"
+          ],
+          "explanation": "Option A (North Timber Loft) is already booked by a school party, and Option B (South Slate Bunkhouse) is rejected after Hannah notices plumbers are flushing its woodchip heating loop on Wednesday morning; they select Option C (West Straw-Bale Annexe)."
+        },
+        {
+          "number": 5,
+          "type": "FILL_BLANK",
+          "prompt": "Discounted midweek eco-member tariff per person per night: £______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "24"
+          ],
+          "explanation": "£36 is the peak summer rate and £29 is the standard autumn group tariff; Youth Hostel Federation affiliation plus midweek arrival qualifies the club for £24 per night."
+        },
+        {
+          "number": 6,
+          "type": "FILL_BLANK",
+          "prompt": "Current refundable flat deposit for the club's key fobs and boot lockers: £______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "60"
+          ],
+          "explanation": "£10 per guest applies only to solo walkers and £75 was last season's group rate; the revised flat group deposit is £60."
+        },
+        {
+          "number": 7,
+          "type": "MCQ",
+          "prompt": "What catering-related information must David email to the hostel by Tuesday evening?",
+          "options": [
+            "A. A comprehensive list of allergy alerts for the self-catering kitchen",
+            "B. Final numbers for the hostel's Wednesday-night vegan hot supper",
+            "C. Sandwich-filling preferences for the club's ridge-walk packed lunches"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. A comprehensive list of allergy alerts for the self-catering kitchen"
+          ],
+          "explanation": "Option C is rejected because the hostel stopped making packed lunches in April, and Option B is rejected because hot vegan suppers are only cooked on Fridays and Saturdays; Hannah requires a full list of allergy alerts for the shared self-catering kitchen (Option A)."
+        },
+        {
+          "number": 8,
+          "type": "FILL_BLANK",
+          "prompt": "Indoor footwear that walkers are specifically instructed to pack for communal rooms: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "slippers"
+          ],
+          "explanation": "Boots stay in the porch, ordinary trainers track grit onto oiled floors, and bare socks are slippery on the slate hallway; Hannah asks guests to pack lightweight slippers."
+        },
+        {
+          "number": 9,
+          "type": "MCQ",
+          "prompt": "Why does Hannah advise the club's minibus to arrive before 5:30 p.m.?",
+          "options": [
+            "A. The main entrance gate locks automatically once dusk falls",
+            "B. Returning dairy tankers obstruct the single-track stone bridge after 5:30",
+            "C. Solar bollards illuminating the turning bay power down early in autumn"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Returning dairy tankers obstruct the single-track stone bridge after 5:30"
+          ],
+          "explanation": "Hannah explicitly rules out Option A (guests receive a 24-hour keypad code) and Option C (solar bollards stay lit until midnight); the actual bottleneck is dairy tankers crossing the single-track stone bridge between 5:30 and 6:15 (Option B)."
+        },
+        {
+          "number": 10,
+          "type": "FILL_BLANK",
+          "prompt": "Confirmed live group booking reference code: ______ (WRITE LETTERS AND NUMBERS)",
+          "options": [],
+          "accepted_answers": [
+            "EH-492"
+          ],
+          "explanation": "EH-408 is the cancelled May inquiry and EH-419 was the provisional hold prior to switching wings; Hannah confirms the live reference as EH-492."
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "title": "Part 2: Fenbridge Reclaimed Urban Wetland Reserve Orientation & Boardwalk Map (Q11–20)",
+      "context": "You will hear a senior reserve ranger welcoming first-time visitors and weekend volunteers to Fenbridge Reclaimed Urban Wetland Reserve and explaining its boardwalk layout map.",
+      "script_turns": [
+        {
+          "speaker": "Reserve Ranger",
+          "text": "Morning everyone, and welcome to Fenbridge Reclaimed Urban Wetland Reserve. I'm Alistair, the senior hydrological ranger here. Looking out over these swaying reedbeds and dragonflies, it's hard to picture what this forty-hectare basin looked like a generation ago. Most visitors assume it's ancient marshland, yet for over a century it was heavy brownfield industry. The Victorian gasworks on the western rim shut back in 1968, and the council finally decommissioned the concrete freight rail depot in 1994 — not 1998, which is merely when the soil-remediation contract was signed — before excavation began and the public boardwalk opened in 2011."
+        },
+        {
+          "speaker": "Reserve Ranger",
+          "text": "As we step onto the eastern loop, you'll notice the boardwalk beneath your boots isn't timber at all, but textured recycled plastic-composite decking. People often ask whether council planning rules banned felled hardwood inside urban reserves, or whether oak tannins might poison juvenile amphibians. Actually, untreated oak was originally approved by planners and poses negligible chemical risk in flowing water. The real engineering headache was seasonal winter storm surges: submerging the low eastern bank repeatedly warped oak planks and turned them into slick, treacherous ridges within three winters, so we switched the entire circuit to grooved composite."
+        },
+        {
+          "speaker": "Reserve Ranger",
+          "text": "Before you grab your binoculars, let me explain how this reserve protects the town centre downstream. Every drop of oily rainwater washing off the northern ring road drains first into our baffled silt-settling basins. The hydraulic engineers initially modelled a 12-hour holding cycle, and during freak cloudbursts old culverts used to flush runoff straight through in under 8 hours. However, our automated weir gates now retain stormwater for a maximum of 36 hours inside those settling basins so heavy road-tyre particulates sink cleanly to the floor before water enters the main reedbed."
+        },
+        {
+          "speaker": "Reserve Ranger",
+          "text": "One strict site rule before we review the map: well-behaved dogs on leads are welcome along the outer perimeter towpath, yet they aren't permitted anywhere on the inner floating pontoon, even on a short lead. Many walkers assume it's because narrow passing bays can't fit pushchairs and dogs together — actually, we widened the pontoon to two full metres last winter — or because barking flushes nesting grebes, though honestly traffic from the ring road is far noisier than any terrier. The genuine ecological threat is chemical: water-soluble insecticides from routine canine flea treatments wash off dogs' paws and coats when they paddle or shake, poisoning dragonfly nymphs and aquatic insects across the calm lagoon."
+        },
+        {
+          "speaker": "Reserve Ranger",
+          "text": "And a quick briefing for today's Saturday conservation volunteers: we're tackling an aggressive invasive floating plant choking the western drainage channel. Don't waste energy pulling up ordinary green duckweed — that's native and feeds our moorhens — and thankfully Japanese knotweed was eradicated along the embankment three years ago. Your target species today is floating pennywort — just write pennywort on your volunteer tally sheets and keep every root fragment sealed inside the blue sacks."
+        },
+        {
+          "speaker": "Reserve Ranger",
+          "text": "Right, unfold your reserve orientation map showing six lettered zones, A through F, encircling the Central Reedbed Lagoon. We'll walk clockwise conceptually so you don't get turned around out on the planks. Let's start with our most popular wildlife spot: the Acoustic Bittern-Listening Hide, fitted with parabolic copper dishes that amplify booming calls across the water. If you've visited using an older leaflet, ignore the pin at Zone B on the northern boardwalk bend overlooking the shingle islands — dense reeds overgrew the sightlines there, and we've permanently closed Zone B behind a predator-exclusion fence to protect ground-nesting terns. Instead, we rebuilt the Acoustic Bittern-Listening Hide right out on the south-east headland jutting into the main lagoon — that's Zone D."
+        },
+        {
+          "speaker": "Reserve Ranger",
+          "text": "Next, school groups and families always ask for the Amphibian Dipping & Micro-Lab Deck, where children sample newts and examine pond invertebrates under waterproof microscopes. We originally budgeted to place that deck in the south-west clearing adjacent to the cycle park at Zone F, yet constant bicycle traffic rattled the pond edges. We switched it to the sheltered backwater in the north-west corner beside the old brick sluice gate — so head straight to Zone A for amphibian dipping."
+        },
+        {
+          "speaker": "Reserve Ranger",
+          "text": "What about our new Solar-Powered Telemetry & Water-Quality Kiosk, showing live dissolved-oxygen graphs and nitrate filtration rates? Visitors routinely wander into the north-east spur inside the willow coppice at Zone C because our old anemometer weather mast still stands there. However, running armoured cables through willow roots proved impractical, so we installed the interactive telemetry kiosk on the southern embankment beside the solar pump house — that's Zone E. Meanwhile, if you do follow that north-east spur into the willow coppice at Zone C, you'll find our Raised Bat-Roost & Owl Tower, built from reclaimed telegraph poles well away from streetlamp glare. Finally, for everyone joining the pennywort clearance — rather than hauling muddy rakes back past the reception café, please exit through the south-west clearing adjacent to the cycle park at Zone F, where our Volunteer Tool-Exchange & Boot-Wash Station sits ready with high-pressure brushes and dry lockers."
+        }
+      ],
+      "questions": [
+        {
+          "number": 11,
+          "type": "FILL_BLANK",
+          "prompt": "Year in which the council decommissioned the concrete freight rail depot on the site: ______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "1994"
+          ],
+          "explanation": "1968 was when the Victorian gasworks closed, 1998 was when the remediation contract was signed, and 2011 was when the boardwalk opened; the rail depot was decommissioned in 1994."
+        },
+        {
+          "number": 12,
+          "type": "MCQ",
+          "prompt": "Why was recycled plastic-composite decking installed along the eastern boardwalk instead of untreated oak?",
+          "options": [
+            "A. Repeated winter flooding warped wooden planks and made the walkway hazardous",
+            "B. Municipal planning laws prohibited the use of felled hardwood in nature reserves",
+            "C. Natural tannins released by submerged oak harmed developing amphibians"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Repeated winter flooding warped wooden planks and made the walkway hazardous"
+          ],
+          "explanation": "Alistair explicitly debunks Option B (oak was initially approved by planners) and Option C (tannins pose negligible risk in flowing water); winter storm surges warped oak into slick, treacherous ridges (Option A)."
+        },
+        {
+          "number": 13,
+          "type": "FILL_BLANK",
+          "prompt": "Maximum duration stormwater is currently held in the silt-settling basins by automated weir gates: ______ hours (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "36"
+          ],
+          "explanation": "12 hours was the initial engineering model and 8 hours was the old culvert flush time during cloudbursts; automated weir gates now hold runoff for a maximum of 36 hours."
+        },
+        {
+          "number": 14,
+          "type": "MCQ",
+          "prompt": "What is the primary reason dogs are prohibited from the inner floating pontoon?",
+          "options": [
+            "A. Narrow passing points cannot safely fit both buggies and pets",
+            "B. Barking echoes across the water and disturbs nesting grebes",
+            "C. Insecticides from canine flea treatments leach into the lagoon and kill aquatic insects"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Insecticides from canine flea treatments leach into the lagoon and kill aquatic insects"
+          ],
+          "explanation": "Alistair rejects Option A (the pontoon was widened to two metres last winter) and Option B (ring-road traffic is noisier than barking); water-soluble canine flea-treatment insecticides poison dragonfly nymphs and aquatic insects (Option C)."
+        },
+        {
+          "number": 15,
+          "type": "FILL_BLANK",
+          "prompt": "Invasive floating plant that Saturday volunteers are removing from the western drainage channel: floating ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "pennywort"
+          ],
+          "explanation": "Duckweed is native and beneficial for moorhens, and Japanese knotweed was eradicated three years ago; volunteers are clearing floating pennywort."
+        },
+        {
+          "number": 16,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Where is the Acoustic Bittern-Listening Hide currently located?",
+          "options": [
+            "A. Zone A (North-west corner beside the old brick sluice gate)",
+            "B. Zone B (Northern boardwalk bend overlooking the shingle islands)",
+            "C. Zone C (North-east spur inside the willow coppice)",
+            "D. Zone D (South-east headland jutting into the main lagoon)",
+            "E. Zone E (Southern embankment beside the solar pump house)",
+            "F. Zone F (South-west clearing adjacent to the cycle park)"
+          ],
+          "accepted_answers": [
+            "D",
+            "D. Zone D (South-east headland jutting into the main lagoon)"
+          ],
+          "explanation": "Older leaflets show Zone B (now closed for nesting terns after reeds overgrew sightlines); the hide was rebuilt on the south-east headland at Zone D."
+        },
+        {
+          "number": 17,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Which zone houses the Amphibian Dipping & Micro-Lab Deck?",
+          "options": [
+            "A. Zone A (North-west corner beside the old brick sluice gate)",
+            "B. Zone B (Northern boardwalk bend overlooking the shingle islands)",
+            "C. Zone C (North-east spur inside the willow coppice)",
+            "D. Zone D (South-east headland jutting into the main lagoon)",
+            "E. Zone E (Southern embankment beside the solar pump house)",
+            "F. Zone F (South-west clearing adjacent to the cycle park)"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Zone A (North-west corner beside the old brick sluice gate)"
+          ],
+          "explanation": "Originally budgeted for Zone F near the cycle park, it was switched to the calm north-west backwater beside the old brick sluice gate at Zone A."
+        },
+        {
+          "number": 18,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Where has the Solar-Powered Telemetry & Water-Quality Kiosk been installed?",
+          "options": [
+            "A. Zone A (North-west corner beside the old brick sluice gate)",
+            "B. Zone B (Northern boardwalk bend overlooking the shingle islands)",
+            "C. Zone C (North-east spur inside the willow coppice)",
+            "D. Zone D (South-east headland jutting into the main lagoon)",
+            "E. Zone E (Southern embankment beside the solar pump house)",
+            "F. Zone F (South-west clearing adjacent to the cycle park)"
+          ],
+          "accepted_answers": [
+            "E",
+            "E. Zone E (Southern embankment beside the solar pump house)"
+          ],
+          "explanation": "Visitors mistakenly look near the old weather mast in Zone C, where willow roots blocked cabling; the kiosk sits on the southern embankment beside the solar pump house at Zone E."
+        },
+        {
+          "number": 19,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Where will visitors find the Raised Bat-Roost & Owl Tower?",
+          "options": [
+            "A. Zone A (North-west corner beside the old brick sluice gate)",
+            "B. Zone B (Northern boardwalk bend overlooking the shingle islands)",
+            "C. Zone C (North-east spur inside the willow coppice)",
+            "D. Zone D (South-east headland jutting into the main lagoon)",
+            "E. Zone E (Southern embankment beside the solar pump house)",
+            "F. Zone F (South-west clearing adjacent to the cycle park)"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Zone C (North-east spur inside the willow coppice)"
+          ],
+          "explanation": "Zone B is closed to visitors, and Zone E holds the telemetry kiosk; following the north-east spur into the willow coppice leads to the Raised Bat-Roost & Owl Tower at Zone C."
+        },
+        {
+          "number": 20,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Which zone contains the Volunteer Tool-Exchange & Boot-Wash Station?",
+          "options": [
+            "A. Zone A (North-west corner beside the old brick sluice gate)",
+            "B. Zone B (Northern boardwalk bend overlooking the shingle islands)",
+            "C. Zone C (North-east spur inside the willow coppice)",
+            "D. Zone D (South-east headland jutting into the main lagoon)",
+            "E. Zone E (Southern embankment beside the solar pump house)",
+            "F. Zone F (South-west clearing adjacent to the cycle park)"
+          ],
+          "accepted_answers": [
+            "F",
+            "F. Zone F (South-west clearing adjacent to the cycle park)"
+          ],
+          "explanation": "Instead of walking muddy tools back to the reception café, volunteers exit via the south-west clearing adjacent to the cycle park at Zone F, where the tool-exchange and boot-wash station is located."
+        }
+      ]
+    },
+    {
+      "part": 3,
+      "title": "Part 3: Urban Transport Seminar on Commuter Attitudes Toward Congestion Pricing (Q21–30)",
+      "context": "You will hear two postgraduate transport-planning students, Priya and Callum, discussing preliminary findings from their commuter attitude survey on urban congestion pricing with their supervisor, Dr. Hollis.",
+      "script_turns": [
+        {
+          "speaker": "Dr. Hollis",
+          "text": "Come in, both of you. I've read your interim draft on commuter attitudes toward the city's proposed weekday congestion cordon. Before we dissect the focus groups, Priya, did anything in the quantitative pilot data genuinely overturn your initial expectations?"
+        },
+        {
+          "speaker": "Priya",
+          "text": "Honestly, yes — quite dramatically. Going in, I assumed outer-ring suburban drivers would reject any peak entry charge out of hand, while inner-city residents would focus on delivery-van rules."
+        },
+        {
+          "speaker": "Callum",
+          "text": "Wait, I thought inner-city wards kicked up a fuss over exemptions for electric delivery vans — or was it suburban motorists underestimating how long they sit idling at arterial junctions?"
+        },
+        {
+          "speaker": "Priya",
+          "text": "Actually, inner-city respondents barely reacted to the electric-van clause, and suburban drivers wildly overestimated their junction delays rather than underestimating them. What genuinely floored me was that outer-ring commuters swung strongly in favour of paying a peak charge once the survey scenario ring-fenced the proceeds to double orbital bus frequency."
+        },
+        {
+          "speaker": "Dr. Hollis",
+          "text": "That mirrors Stockholm's experience — earmarking visible transit gains flips public hostility faster than environmental lectures ever do. Speaking of which, let's scrutinise your Likert-scale instrument. Any design flaws we need to confess in the methodology chapter?"
+        },
+        {
+          "speaker": "Priya",
+          "text": "I'm a bit uneasy that retired residents made up nearly a fifth of our postal returns, and maybe offering a five-point neutral midpoint let ambivalent shift workers sit on the fence."
+        },
+        {
+          "speaker": "Dr. Hollis",
+          "text": "Don't lose sleep over the age skew — your post-stratification weighting corrected for retired households cleanly."
+        },
+        {
+          "speaker": "Callum",
+          "text": "And keeping a neutral midpoint is pretty standard in transport attitudinal work. What actually worries me far more is page one. Originally I argued for putting that stark crimson tailpipe-emissions infographic right above the pricing questions to give context, yet looking back, I suspect it primed people into giving socially desirable pro-toll answers."
+        },
+        {
+          "speaker": "Dr. Hollis",
+          "text": "You've hit the nail on the head, Callum. That visual framing effect almost certainly shifted your baseline willingness-to-pay curve upward — you'll have to run a split-ballot sensitivity check without the graphic."
+        },
+        {
+          "speaker": "Priya",
+          "text": "Right, we'll definitely acknowledge that priming bias. The trickiest policy section to draft next is the row over independent tradespeople's vans. Callum originally wanted to carve commercial vehicles out of the dissertation altogether until the council publishes freight telemetry."
+        },
+        {
+          "speaker": "Dr. Hollis",
+          "text": "Careful — external examiners will penalise you heavily if you sidestep the scheme's single loudest political flashpoint."
+        },
+        {
+          "speaker": "Callum",
+          "text": "Fair point, dodging it isn't an option. Priya, earlier you floated waiving the toll altogether for self-employed plumbers and electricians hauling heavy toolkits — still backing that?"
+        },
+        {
+          "speaker": "Priya",
+          "text": "No, I've actually changed my mind after running the queue simulations. A blanket tradesperson waiver would simply invite white vans onto residential school-run corridors at 8:15 a.m. Instead, why don't we recommend time-banded off-peak discounts paired with a modest daily cap for multi-drop vans?"
+        },
+        {
+          "speaker": "Callum",
+          "text": "That's much sharper — keeps emergency call-outs affordable without wrecking peak flow. Let's lock that in as our core policy recommendation."
+        },
+        {
+          "speaker": "Dr. Hollis",
+          "text": "Very sensible compromise. Now walk me through the four occupational focus groups you transcribed — what stood out as the dominant behavioural reaction in each cohort? Start with the hospital night-shift nurses."
+        },
+        {
+          "speaker": "Callum",
+          "text": "Before reading the transcripts, I thought the nurses would mostly grumble that toll receipts would quietly vanish into unrelated council budget deficits."
+        },
+        {
+          "speaker": "Priya",
+          "text": "Actually, budget cynicism barely came up with them. Their overriding sticking point was modal transfer: they were deeply reluctant to switch to suburban rail because feeder buses become hopelessly unreliable for that final two-kilometre leg after evening and late-night hospital shifts."
+        },
+        {
+          "speaker": "Dr. Hollis",
+          "text": "Classic first-and-last-mile failure. And what about the independent wholesale market suppliers?"
+        },
+        {
+          "speaker": "Callum",
+          "text": "They couldn't alter their dawn delivery windows even if they wanted to because produce auctions open at fixed hours. With them, it was pure fiscal distrust — almost every supplier remained convinced the city treasurer would quietly siphon congestion revenue to plug unrelated council budget deficits."
+        },
+        {
+          "speaker": "Dr. Hollis",
+          "text": "Fascinating contrast. How did the hybrid-schedule financial analysts respond?"
+        },
+        {
+          "speaker": "Priya",
+          "text": "Callum predicted tech-literate analysts would freak out about dynamic GPS distance billing feeling far more intrusive than static cordon cameras. Funny enough, privacy barely registered with them! Almost the entire group said they'd happily shift their morning departure times by thirty minutes to duck below the peak surcharge."
+        },
+        {
+          "speaker": "Callum",
+          "text": "Whereas the fourth cohort — inner-ring terraced-street homeowners — surprised us in a completely different way. Rather than opposing the cordon, they backed the charge enthusiastically on one strict condition: that the council expands resident-permit parking zones simultaneously so suburban commuters don't dump cars along their kerbsides just outside the boundary."
+        },
+        {
+          "speaker": "Dr. Hollis",
+          "text": "Brilliant qualitative differentiation across all four cohorts. Let's wrap up with your final dataset cleaning and submission timetable. How many usable household questionnaires survived deduplication?"
+        },
+        {
+          "speaker": "Priya",
+          "text": "We originally targeted 500 returns and collected 460 raw forms. However, after stripping out 35 duplicate household postcodes and 15 half-blank scripts, we're left with exactly 410 valid responses — still comfortably above our statistical power floor."
+        },
+        {
+          "speaker": "Dr. Hollis",
+          "text": "410 clean records is plenty. Just make sure you don't run ordinary least squares or a crude binary logistic regression on those five-point approval ratings. Because your attitude responses are ranked categories rather than continuous measurements, switch to an ordinal logit specification instead."
+        },
+        {
+          "speaker": "Callum",
+          "text": "Ordinal logit — got it. And for the follow-up telephone interviews, I've pencilled in 19 November to file our ethics-committee amendment."
+        },
+        {
+          "speaker": "Dr. Hollis",
+          "text": "Wait — no, 19 November is when the full ethics board convenes, and 26 November is the dissertation progress review. Fast-track amendments must reach the faculty clerk by 12 November at the very latest."
+        }
+      ],
+      "questions": [
+        {
+          "number": 21,
+          "type": "MCQ",
+          "prompt": "What finding from the pilot survey surprised Priya most?",
+          "options": [
+            "A. Outer-ring motorists accepted a peak fee when revenue funded doubled orbital bus frequency",
+            "B. Inner-city residents strongly objected to exemptions granted to electric delivery vans",
+            "C. Suburban drivers consistently underestimated the time they lost at arterial junctions"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Outer-ring motorists accepted a peak fee when revenue funded doubled orbital bus frequency"
+          ],
+          "explanation": "Priya rejects Callum's guesses: inner-city wards barely reacted to electric vans (Option B) and suburban drivers overestimated rather than underestimated delays (Option C); she was floored that outer-ring commuters backed the fee once proceeds doubled orbital bus frequency (Option A)."
+        },
+        {
+          "number": 22,
+          "type": "MCQ",
+          "prompt": "Which methodological flaw in the questionnaire do Callum and Dr. Hollis implicitly agree is most serious?",
+          "options": [
+            "A. Including too many retired residents skewed the peak-commute sample",
+            "B. Keeping a five-point neutral midpoint concealed hostility among shift workers",
+            "C. Displaying a tailpipe-emissions graphic before pricing items primed respondents' answers"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Displaying a tailpipe-emissions graphic before pricing items primed respondents' answers"
+          ],
+          "explanation": "Dr. Hollis dismisses Option A (weighting corrected age skew) and Callum defends Option B as standard; both concur that placing the crimson emissions infographic on page one created a framing effect that distorted willingness-to-pay responses (Option C)."
+        },
+        {
+          "number": 23,
+          "type": "MCQ",
+          "prompt": "How do Priya and Callum ultimately decide to address tradespeople's vans in their policy recommendations?",
+          "options": [
+            "A. Grant a full toll exemption to self-employed tradespeople transporting heavy tools",
+            "B. Propose off-peak time-banded discounts alongside a modest daily charge cap",
+            "C. Omit commercial vehicles from the study until official council telemetry is published"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Propose off-peak time-banded discounts alongside a modest daily charge cap"
+          ],
+          "explanation": "Option C (Callum's original plan) is rejected after Dr. Hollis warns examiners will penalise dodging a key flashpoint, and Option A (Priya's earlier waiver) is abandoned because it would crowd morning school runs; both settle on off-peak discounts with a modest daily cap (Option B)."
+        },
+        {
+          "number": 24,
+          "type": "MATCHING",
+          "prompt": "Match the hospital night-shift nurses cohort to their dominant response in the focus groups:",
+          "options": [
+            "A. Suspicious that toll proceeds would quietly cover unrelated municipal budget shortfalls",
+            "B. Prepared to alter morning departure times by half an hour to avoid peak charges",
+            "C. Hesitant to switch to trains because late-evening last-mile feeder links are unreliable",
+            "D. Favourable toward the toll provided resident-permit parking streets expand at the same time",
+            "E. Concerned that GPS distance charging would feel more intrusive than static cordon cameras"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Hesitant to switch to trains because late-evening last-mile feeder links are unreliable"
+          ],
+          "explanation": "Callum mistakenly assumed nurses worried about municipal budget deficits (Option A), whereas Priya clarifies their decisive barrier was unreliable feeder buses for the final two kilometres after late shifts (Option C)."
+        },
+        {
+          "number": 25,
+          "type": "MATCHING",
+          "prompt": "Match the independent wholesale market suppliers cohort to their dominant response in the focus groups:",
+          "options": [
+            "A. Suspicious that toll proceeds would quietly cover unrelated municipal budget shortfalls",
+            "B. Prepared to alter morning departure times by half an hour to avoid peak charges",
+            "C. Hesitant to switch to trains because late-evening last-mile feeder links are unreliable",
+            "D. Favourable toward the toll provided resident-permit parking streets expand at the same time",
+            "E. Concerned that GPS distance charging would feel more intrusive than static cordon cameras"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Suspicious that toll proceeds would quietly cover unrelated municipal budget shortfalls"
+          ],
+          "explanation": "Market suppliers cannot shift dawn auction hours (ruling out Option B); their dominant reaction was fiscal distrust that revenue would plug unrelated council budget deficits (Option A)."
+        },
+        {
+          "number": 26,
+          "type": "MATCHING",
+          "prompt": "Match the hybrid-schedule financial analysts cohort to their dominant response in the focus groups:",
+          "options": [
+            "A. Suspicious that toll proceeds would quietly cover unrelated municipal budget shortfalls",
+            "B. Prepared to alter morning departure times by half an hour to avoid peak charges",
+            "C. Hesitant to switch to trains because late-evening last-mile feeder links are unreliable",
+            "D. Favourable toward the toll provided resident-permit parking streets expand at the same time",
+            "E. Concerned that GPS distance charging would feel more intrusive than static cordon cameras"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Prepared to alter morning departure times by half an hour to avoid peak charges"
+          ],
+          "explanation": "Callum expected analysts to object to GPS privacy intrusion (decoy Option E), yet privacy barely registered; they willingly shifted morning departure times by thirty minutes to avoid the peak surcharge (Option B)."
+        },
+        {
+          "number": 27,
+          "type": "MATCHING",
+          "prompt": "Match the inner-ring terraced-street homeowners cohort to their dominant response in the focus groups:",
+          "options": [
+            "A. Suspicious that toll proceeds would quietly cover unrelated municipal budget shortfalls",
+            "B. Prepared to alter morning departure times by half an hour to avoid peak charges",
+            "C. Hesitant to switch to trains because late-evening last-mile feeder links are unreliable",
+            "D. Favourable toward the toll provided resident-permit parking streets expand at the same time",
+            "E. Concerned that GPS distance charging would feel more intrusive than static cordon cameras"
+          ],
+          "accepted_answers": [
+            "D",
+            "D. Favourable toward the toll provided resident-permit parking streets expand at the same time"
+          ],
+          "explanation": "Rather than opposing the cordon, terraced-street homeowners enthusiastically supported it on condition that resident-permit zones expand simultaneously to stop commuter kerbside dumping (Option D)."
+        },
+        {
+          "number": 28,
+          "type": "FILL_BLANK",
+          "prompt": "Final count of clean, valid household questionnaires remaining after deduplication: ______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "410"
+          ],
+          "explanation": "500 was the original target and 460 was the raw return total; removing 35 duplicate postcodes and 15 incomplete forms left exactly 410 valid responses."
+        },
+        {
+          "number": 29,
+          "type": "FILL_BLANK",
+          "prompt": "Statistical model Dr. Hollis instructs the students to adopt for ranked five-point approval scores: ______ logit (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "ordinal"
+          ],
+          "explanation": "Dr. Hollis rejects ordinary least squares and binary logistic regression because the responses are ranked categories, instructing them to switch to an ordinal logit specification."
+        },
+        {
+          "number": 30,
+          "type": "FILL_BLANK",
+          "prompt": "Latest date to file the fast-track ethics-committee amendment with the faculty clerk: ______ November (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "12"
+          ],
+          "explanation": "19 November is the full ethics board meeting and 26 November is the dissertation progress review; Dr. Hollis clarifies fast-track amendments are due by 12 November."
+        }
+      ]
+    },
+    {
+      "part": 4,
+      "title": "Part 4: Quantum Key Distribution and the Transition to Post-Quantum Cryptography (Q31–40)",
+      "context": "You will hear an advanced computer-security lecture examining how fault-tolerant quantum computing threatens modern public-key encryption and comparing quantum key distribution with post-quantum mathematical algorithms.",
+      "script_turns": [
+        {
+          "speaker": "Prof. Julian Mercer",
+          "text": "Good morning, everyone. Every time you authorise a bank transfer, inspect medical records, or update firmware on a connected vehicle, your privacy depends on asymmetric public-key cryptography — most famously RSA and elliptic-curve protocols. Firstly, let's establish precisely why fault-tolerant quantum computers pose an existential hazard to that infrastructure. Classical supercomputers require astronomical timescales to crack a 2048-bit RSA modulus because contemporary public-key security rests on the computational intractability of integer factorisation — decomposing colossal composite integers back into their constituent prime factors. In 1994, however, mathematician Peter Shor proved that a sufficiently large, error-corrected quantum processor could perform integer factorisation exponentially faster, rendering widely deployed public-key handshakes obsolete overnight."
+        },
+        {
+          "speaker": "Prof. Julian Mercer",
+          "text": "Secondly, you might reasonably object that today's noisy quantum prototypes contain far too few stable logical qubits to break live commercial banking keys in real time — and you'd be quite right. Nevertheless, cryptographers warn against complacency because of a strategic threat known as 'harvest now, decrypt later'. Intelligence agencies and hostile actors don't need a working quantum computer this afternoon; they can simply intercept and warehouse encrypted diplomatic dispatches, pharmaceutical intellectual property, and lifelong genomic records today, patiently awaiting the decade when scalable quantum hardware matures enough to unlock those archived vaults retrospectively. Consequently, data requiring twenty-year confidentiality is already effectively exposed."
+        },
+        {
+          "speaker": "Prof. Julian Mercer",
+          "text": "Turning now to the first of two competing countermeasures: Quantum Key Distribution, or QKD. Rather than wagering security on unproven assumptions about mathematical difficulty, QKD anchors key exchange directly in the physical laws of quantum mechanics. Notably, it exploits a foundational principle called the no-cloning theorem, which proves that it's physically impossible for an adversary to create an identical independent copy of an unknown quantum state. In the landmark 1984 BB84 protocol devised by Bennett and Brassard, a transmitter encodes secret key bits onto the orthogonal polarisation of single photons — not their velocity or optical wavelength, which remain uniform — and streams them across a fibre link. If an eavesdropper intercepts a photon to measure its polarisation, the act of measurement inevitably disturbs the fragile quantum state, injecting telltale statistical anomalies that immediately alert both legitimate parties to discard the compromised key."
+        },
+        {
+          "speaker": "Prof. Julian Mercer",
+          "text": "However, translating QKD from pristine optics laboratories into global telecommunications backbones exposes brutal engineering constraints. Chief among these is optical signal attenuation — the unavoidable absorption and microscopic scattering of lone photons travelling through silica glass fibre. Once distance passes roughly a few hundred kilometres, almost no single photons survive intact to reach the receiver."
+        },
+        {
+          "speaker": "Prof. Julian Mercer",
+          "text": "In conventional telecoms networks, engineers solve long-haul fading effortlessly by splicing optical amplifiers every eighty kilometres to boost weakened light pulses. Yet those standard repeaters are completely unusable in a QKD channel. It isn't that amplifiers overheat superconducting detectors or draw prohibitive electrical power in submarine huts; rather, amplifying an ultra-faint pulse inherently measures and duplicates incoming photons, violating the no-cloning boundary and shattering end-to-end quantum confidentiality. Until genuine entanglement-swapping quantum repeaters become practical, terrestrial QKD networks must rely on physically guarded 'trusted nodes' — reintroducing human and perimeter vulnerabilities that quantum physics was meant to abolish."
+        },
+        {
+          "speaker": "Prof. Julian Mercer",
+          "text": "Furthermore, researchers have demonstrated an ingenious way around ground-fibre photon loss by leaving silica glass altogether. In 2017, China's Micius mission relayed entangled photon keys between Vienna and Beijing via a low-Earth-orbit satellite, exploiting the near-vacuum of outer space where optical scattering is virtually absent. Even so, orbital QKD remains vulnerable to dense cloud cover, daylight background glare, and staggering launch costs, confining it largely to sovereign defence links and interbank clearing corridors."
+        },
+        {
+          "speaker": "Prof. Julian Mercer",
+          "text": "In contrast, the second countermeasure — Post-Quantum Cryptography, or PQC — requires zero exotic photonics, running purely as software upgrades over ordinary silicon processors and existing internet routers. After an eight-year open global tournament scrutinised by thousands of cryptanalysts, the United States National Institute of Standards and Technology finalised its inaugural suite of post-quantum standards in 2024. The flagship key-encapsulation and digital-signature schemes draw their hardness from high-dimensional lattices — sprawling geometric grids of points across hundreds of dimensions where locating the shortest non-zero vector defeats both classical algorithms and Shor's quantum routines alike."
+        },
+        {
+          "speaker": "Prof. Julian Mercer",
+          "text": "To summarise the practical migration roadmap now urged by European and British cyber agencies: because novel lattice mathematics hasn't yet survived half a century of adversarial pounding like RSA, organisations shouldn't rip out legacy protocols overnight. Instead, engineering teams are deploying hybrid cryptography — combining battle-tested classical elliptic-curve exchanges alongside newly standardised lattice schemes inside a single handshake so an attacker must break both simultaneously. In conclusion, while software-based post-quantum cryptography is the only viable workhorse for safeguarding billions of consumer devices and cloud endpoints across the public internet, hardware-bound QKD isn't disappearing either; it will likely persist as an ultra-hardened specialist layer for niche national-security backbones."
+        }
+      ],
+      "questions": [
+        {
+          "number": 31,
+          "type": "FILL_BLANK",
+          "prompt": "Mathematical operation rendered exponentially faster by Shor's quantum algorithm, threatening RSA encryption: integer ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "factorisation",
+            "factorization"
+          ],
+          "explanation": "Prof. Mercer explains that contemporary RSA security relies on the intractability of integer factorisation, which Shor's algorithm accelerates exponentially (elliptic-curve handshakes are mentioned separately without naming their discrete-log operation)."
+        },
+        {
+          "number": 32,
+          "type": "MCQ",
+          "prompt": "Why does the 'harvest now, decrypt later' strategy pose an immediate security threat before scalable quantum computers exist?",
+          "options": [
+            "A. Hostile actors can already stockpile encrypted transmissions to unlock once quantum machines mature",
+            "B. Existing noisy quantum prototypes can already crack commercial banking keys in real time",
+            "C. Telecom operators have halted routine key rotation across long-distance diplomatic cables"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Hostile actors can already stockpile encrypted transmissions to unlock once quantum machines mature"
+          ],
+          "explanation": "Prof. Mercer explicitly rejects Option B (today's noisy prototypes have too few logical qubits to break live keys) and never cites halted key rotation (Option C); adversaries intercept and archive sensitive data today to decrypt years later (Option A)."
+        },
+        {
+          "number": 33,
+          "type": "FILL_BLANK",
+          "prompt": "Quantum-mechanical law preventing an interceptor from secretly reproducing an unknown photon state: the no-______ theorem (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "cloning"
+          ],
+          "explanation": "QKD relies on the no-cloning theorem, which forbids creating an identical independent copy of an unknown quantum state."
+        },
+        {
+          "number": 34,
+          "type": "FILL_BLANK",
+          "prompt": "Single-photon characteristic modulated in the 1984 BB84 protocol to encode secret key bits: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "polarisation",
+            "polarization"
+          ],
+          "explanation": "Prof. Mercer explicitly rules out photon velocity and optical wavelength as decoys, stating that BB84 encodes key bits onto the orthogonal polarisation of single photons."
+        },
+        {
+          "number": 35,
+          "type": "FILL_BLANK",
+          "prompt": "Physical phenomenon in silica fibre that restricts ground-based QKD spans to a few hundred kilometres: signal ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "attenuation"
+          ],
+          "explanation": "The lecture identifies optical signal attenuation — absorption and microscopic scattering of single photons in silica glass — as the chief range bottleneck."
+        },
+        {
+          "number": 36,
+          "type": "MCQ",
+          "prompt": "Why cannot conventional telecommunications optical amplifiers extend the range of a QKD fibre channel?",
+          "options": [
+            "A. Amplifier waste heat degrades the calibration of superconducting photon detectors",
+            "B. Operating dense subsea repeater stations demands economically unviable power levels",
+            "C. Strengthening weak pulses measures and copies photons, breaking quantum confidentiality"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Strengthening weak pulses measures and copies photons, breaking quantum confidentiality"
+          ],
+          "explanation": "Prof. Mercer explicitly dismisses Option A (overheating detectors) and Option B (prohibitive power demand), explaining that amplifying a faint pulse measures and duplicates photons in breach of the no-cloning boundary (Option C)."
+        },
+        {
+          "number": 37,
+          "type": "FILL_BLANK",
+          "prompt": "Spaceborne relay used by China's Micius experiment to distribute entangled keys between Vienna and Beijing: a low-Earth-orbit ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "satellite"
+          ],
+          "explanation": "To bypass silica-fibre photon loss, China's 2017 Micius mission relayed keys via a low-Earth-orbit satellite through the near-vacuum of space."
+        },
+        {
+          "number": 38,
+          "type": "FILL_BLANK",
+          "prompt": "Mathematical structures underlying the flagship post-quantum algorithms finalised by NIST in 2024: high-dimensional ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "lattices"
+          ],
+          "explanation": "NIST's 2024 flagship key-encapsulation and signature standards draw their hardness from high-dimensional geometric lattices where finding the shortest vector resists both classical and quantum attacks."
+        },
+        {
+          "number": 39,
+          "type": "FILL_BLANK",
+          "prompt": "Transitional deployment model pairing established classical handshakes with post-quantum schemes: ______ cryptography (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "hybrid"
+          ],
+          "explanation": "Rather than immediately discarding legacy protocols, cyber agencies recommend hybrid cryptography, combining classical elliptic-curve exchanges with newly standardised lattice algorithms."
+        },
+        {
+          "number": 40,
+          "type": "MCQ",
+          "prompt": "What overarching verdict does the lecturer reach when comparing PQC and QKD?",
+          "options": [
+            "A. Hardware-based QKD will eventually replace software encryption across consumer smartphones",
+            "B. Software-based PQC will protect mass internet traffic while QKD fills niche high-security roles",
+            "C. Neither technology will be ready for practical institutional deployment for several decades"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Software-based PQC will protect mass internet traffic while QKD fills niche high-security roles"
+          ],
+          "explanation": "Prof. Mercer rejects Option A (QKD is too constrained by exotic photonics, cloud cover, and cost for consumer devices) and Option C (hybrid PQC migration is already underway); he concludes software PQC is the viable workhorse for the public internet while QKD serves niche national-security backbones (Option B)."
+        }
+      ]
+    }
+  ]
+}

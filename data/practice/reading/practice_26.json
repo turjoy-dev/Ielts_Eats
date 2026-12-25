@@ -1,0 +1,501 @@
+{
+  "mock_number": 26,
+  "exam_standard": "2026 CD-IELTS",
+  "pool_type": "practice_bank",
+  "difficulty_tier": "hard_band9",
+  "slug": "academic-hard-practice-26",
+  "title": "Hard Practice 26 — Dutch Wind-Powered Sawmills, Volcanic Lightning Plumes & Attention Residue",
+  "exam_track": "Academic",
+  "duration_minutes": 60,
+  "passages_json": [
+    {
+      "id": "p1",
+      "title": "Passage 1: Crankshaft Reciprocating Blades Mechanising Seventeenth-Century Timber Yards (Q1–13)",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "During the final decades of the sixteenth century, the expanding merchant fleet and burgeoning canal cities of the Dutch Republic confronted an acute industrial bottleneck: converting imported oak and pine trunks into standardised hull planks and structural joists. Working manually in open sawpits, a pair of seasoned pitsawyers required roughly twelve arduous working days to slice a single heavy oak beam into usable shipboards. That painstaking labour ceiling was shattered in 1594 when Cornelis Corneliszoon van Uitgeest, a resourceful miller and timberwright from North Holland, obtained a patent from the States of Holland for a wind-driven mechanical sawmill. Rather than attempting to harness the spinning motion of a conventional grain windmill directly to circular cutting edges—a metallurgy not yet viable—Corneliszoon resolved a longstanding engineering impasse by coupling the rotating horizontal windshaft to a forged iron crankshaft that transformed circular motion into rhythmic vertical reciprocation."
+        },
+        {
+          "label": "B",
+          "text": "Corneliszoon's pioneering prototype, a small floating raft mill nicknamed 't Juffertje, soon evolved into purpose-built timber-framed paltrok and octagonal bovenkruier sawmills whose upper caps rotated cleanly into shifting coastal breezes. Inside the millhouse, the heavy crankshaft drove up to three vertical wooden saw-frames simultaneously, each tensioned with a battery of parallel iron blades capable of parting an entire trunk into uniform boards in a single pass. Equally vital to uninterrupted cutting was the self-advancing ratchet-and-pawl carriage known as the krabbelrad, which nudged the log sled forward by a calibrated fraction of a centimetre on every upward return stroke so the saw teeth bit cleanly into fresh wood during the downward power stroke without binding. Because dense Baltic oak rapidly blunted iron teeth, mill crews maintained strict blade-swapping intervals and fitted heavy wooden flywheels to dampen sudden gust-induced torque surges across the timber gearing."
+        },
+        {
+          "label": "C",
+          "text": "The rapid proliferation of mechanical timber yards owes as much to urban institutional geography as to mechanical brilliance. Alarmed by the prospect of mass unemployment, Amsterdam's politically influential hand-sawyers' guild swiftly petitioned municipal magistrates to prohibit wind-powered sawmills inside the city's jurisdictional walls. Rather than abandoning mechanisation, entrepreneurial millwrights simply crossed the IJ estuary a few kilometres north into the rural Zaan district—encompassing Zaandam, Koog, and Westzaan—where urban craft charters held no legal force. The flat polder terrain along the Zaan River proved exceptionally well suited to industrial milling: unobstructed North Sea winds powered sails reliably across open meadows, brackish tidal canals provided natural curing ponds where submerged timber rafts resisted splitting, and shallow-draught barges ferried finished boards directly back to Amsterdam's slipways. By 1630, more than fifty wind sawmills lined the Zaan; a century later, over two hundred and fifty mills constituted Europe's earliest concentrated industrial corridor."
+        },
+        {
+          "label": "D",
+          "text": "Archival audits of surviving Zaan mill ledgers quantify just how decisively mechanical sawing reshaped northern European maritime economics. Operated by a lean crew of four workers, a single three-frame wind sawmill routinely processed sixty heavy ship timbers within four to five windy days—an output demanding roughly one hundred and twenty manual sawyers working over the identical span. This thirty-fold labour multiplier dramatically compressed both the build duration and unit capital cost of the iconic Dutch fluyt, a capacious, lightly crewed merchantman whose economies of scale allowed Republic shippers to undercut English and Hanseatic freight tariffs across Baltic grain and timber routes. Beyond raw speed, mechanically guided parallel blades yielded boards of markedly superior dimensional uniformity compared with hand-sawn lumber, allowing shipyard carpenters to erect pre-cut hull planking rapidly without weeks of laborious manual trimming with an adze."
+        },
+        {
+          "label": "E",
+          "text": "Comparing Dutch mechanisation with contemporaneous English experience highlights how institutional politics can stall even well-understood machinery for generations. Whereas the Dutch Republic's decentralised provincial sovereignty enabled rural Zaan villages to outflank urban guild monopolies effortlessly, England's more centralised parliamentary oversight left London's craft fraternities far stronger leverage over rival technologies. When a Dutch-trained entrepreneur erected a wind-powered sawmill at Limehouse along the Thames in 1663, outraged London pitsawyers campaigned fiercely before Parliament and threatened arson until investors dismantled the project. More than a century later, in 1768, an upgraded mechanical sawmill financed by merchant Charles Dingley at the same Limehouse site was stormed and demolished by a mob of 500 displaced hand-sawyers within months of commissioning. Historians of technology emphasise that Britain's prolonged lag stemmed neither from deficient wind regimes nor mechanical ignorance, but from entrenched urban labour resistance aligned with conservative municipal governance."
+        },
+        {
+          "label": "F",
+          "text": "Even at the zenith of Zaan prosperity, wind-powered sawmilling operated within unforgiving ecological and logistical constraints. Because the waterlogged Netherlands possessed scant domestic old-growth timber, Dutch millers depended wholly upon vast maritime and riverine supply chains hauling pine and oak logs from Norway, the eastern Baltic, and Germany's Black Forest. Operators also faced chronic seasonal volatility: prolonged summer wind calms idled saw-frames unpredictably, while severe winter freezes locked timber-storage basins beneath thick ice, compelling merchants to tie up substantial working capital in seasoned plank inventories. Remarkably, even after James Watt's rotative steam engines reached Dutch yards during the mid-nineteenth century, dozens of Zaan wind sawmills remained commercially viable for decades because wind incurred zero fuel outlay in a coal-poor delta. Today, working heritage mills such as Het Jonge Schaap stand as tangible proof that a single forged iron crankshaft catalysed early modern mass production long before fossil-fuelled factories."
+        }
+      ],
+      "questions": [
+        {
+          "number": 1,
+          "type": "TFNG",
+          "prompt": "Prior to mechanical mills, manually converting a single large oak log into hull planks occupied two craftsmen for almost two working weeks.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["TRUE"],
+          "explanation": "Paragraph A states that a pair of seasoned pitsawyers needed roughly twelve arduous working days to slice a single heavy oak beam into shipboards."
+        },
+        {
+          "number": 2,
+          "type": "TFNG",
+          "prompt": "Corneliszoon's 1594 invention sliced timber by fastening spinning circular blades straight onto the horizontal windshaft.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["FALSE"],
+          "explanation": "Paragraph A explains that Corneliszoon avoided circular cutting edges and instead linked the windshaft to a forged iron crankshaft producing vertical reciprocation."
+        },
+        {
+          "number": 3,
+          "type": "TFNG",
+          "prompt": "Municipal restrictions backed by Amsterdam's guild inadvertently accelerated industrial sawmill clustering north of the IJ estuary.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["TRUE"],
+          "explanation": "Paragraph C notes that when Amsterdam's hand-sawyers' guild banned wind sawmills inside city walls, millwrights relocated across the IJ estuary to the rural Zaan district outside guild jurisdiction."
+        },
+        {
+          "number": 4,
+          "type": "TFNG",
+          "prompt": "Crews operating Zaan wind sawmills earned substantially higher daily wages than shipyard carpenters working inside Amsterdam during the 1630s.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["NOT GIVEN"],
+          "explanation": "Paragraph C and Paragraph D discuss four-worker mill crews, 1630 mill counts, and Amsterdam slipways, but provide no comparison of daily wages."
+        },
+        {
+          "number": 5,
+          "type": "TFNG",
+          "prompt": "Dutch wind sawmills immediately collapsed into bankruptcy across the Zaan corridor once rotative steam engines arrived in the mid-nineteenth century.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["FALSE"],
+          "explanation": "Paragraph F reports that dozens of Zaan wind sawmills stayed commercially viable for decades after steam engines arrived because wind carried zero fuel cost in a coal-poor delta."
+        },
+        {
+          "number": 6,
+          "type": "FILL_BLANK",
+          "prompt": "Year in which Cornelis Corneliszoon van Uitgeest secured a patent from the States of Holland for his mechanical sawmill: ______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": ["1594"],
+          "explanation": "Paragraph A states that Corneliszoon obtained his patent from the States of Holland in 1594."
+        },
+        {
+          "number": 7,
+          "type": "FILL_BLANK",
+          "prompt": "Forged iron mechanism that converted horizontal shaft rotation into vertical saw-frame reciprocation: a ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["crankshaft"],
+          "explanation": "Paragraph A identifies the forged iron crankshaft as the device transforming circular windshaft motion into vertical reciprocation."
+        },
+        {
+          "number": 8,
+          "type": "FILL_BLANK",
+          "prompt": "Capacious Dutch cargo ship whose build time and capital cost fell sharply thanks to mechanised timber yards: the ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["fluyt"],
+          "explanation": "Paragraph D explains that the thirty-fold labour multiplier compressed build duration and unit capital cost for the iconic Dutch fluyt."
+        },
+        {
+          "number": 9,
+          "type": "FILL_BLANK",
+          "prompt": "Carpentry hand tool whose time-consuming manual shaping was largely avoided due to uniform wind-sawn lumber: an ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["adze"],
+          "explanation": "Paragraph D notes that uniform mechanically cut boards let shipwrights assemble hull planking without weeks of manual trimming with an adze."
+        },
+        {
+          "number": 10,
+          "type": "FILL_BLANK",
+          "prompt": "Size of the crowd of displaced pitsawyers who destroyed Charles Dingley's mechanical Limehouse sawmill in 1768: ______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": ["500"],
+          "explanation": "Paragraph E records that Charles Dingley's 1768 Limehouse sawmill was demolished by a mob of 500 displaced hand-sawyers."
+        },
+        {
+          "number": 11,
+          "type": "MCQ",
+          "prompt": "How did the krabbelrad carriage mechanism prevent saw blades from jamming inside heavy timber trunks?",
+          "options": [
+            "A. By reversing windshaft rotation whenever sudden North Sea gusts overloaded the gears",
+            "B. By soaking logs continuously in brackish canal water throughout the downward cut",
+            "C. By inching the log sled forward during each upward return stroke rather than on the cutting stroke",
+            "D. By automatically lifting outer saw-frames whenever blades encountered dense oak knots"
+          ],
+          "accepted_answers": ["C", "C. By inching the log sled forward during each upward return stroke rather than on the cutting stroke"],
+          "explanation": "Paragraph B explains that the krabbelrad nudged the log sled forward by a calibrated fraction of a centimetre on every upward return stroke so teeth bit cleanly on the downward stroke without binding."
+        },
+        {
+          "number": 12,
+          "type": "MCQ",
+          "prompt": "According to historians of technology in Paragraph E, why did England adopt wind-powered sawmills far later than the Dutch Republic?",
+          "options": [
+            "A. Entrenched London craft guilds exercised greater political leverage against mechanised competitors",
+            "B. English estuaries lacked reliable coastal winds capable of turning multi-blade mill frames",
+            "C. Dutch provincial authorities banned the export of forged iron crankshafts to British ports",
+            "D. Abundant English oak woodlands kept manual pitsawing cheaper than wind milling"
+          ],
+          "accepted_answers": ["A", "A. Entrenched London craft guilds exercised greater political leverage against mechanised competitors"],
+          "explanation": "Paragraph E argues Britain's lag resulted neither from weak winds nor mechanical ignorance, but from entrenched urban labour resistance aligned with conservative municipal governance and stronger parliamentary leverage."
+        },
+        {
+          "number": 13,
+          "type": "MCQ",
+          "prompt": "What persistent operational vulnerability did Zaan timber millers confront despite relying on free wind power?",
+          "options": [
+            "A. Rapid rusting of forged iron shafts submerged in tidal North Sea water",
+            "B. Severe shortages of skilled crews willing to work outside Amsterdam's guild protections",
+            "C. Unpredictable Hanseatic export blockades targeting finished Dutch ship planking",
+            "D. Weather-driven shutdowns from windless calms and frozen storage ponds demanding costly board reserves"
+          ],
+          "accepted_answers": ["D", "D. Weather-driven shutdowns from windless calms and frozen storage ponds demanding costly board reserves"],
+          "explanation": "Paragraph F details how summer wind calms and winter freezes locking timber basins forced merchants to tie up substantial capital in seasoned plank inventories."
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "title": "Passage 2: Ash-Fracture Tribocharging Generating Electrical Discharges in Eruptions (Q14–26)",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "From Pliny the Younger's eyewitness chronicle of Mount Vesuvius in AD 79 to dramatic nocturnal footage of Iceland's Eyjafjallajökull in 2010 and Tonga's Hunga Tonga–Hunga Haʻapai in 2022, jagged forks of lightning routinely blaze across opaque volcanic ash columns. Unlike conventional meteorological thunderstorms, which depend upon towering moist cumulonimbus updraughts to separate supercooled water droplets from falling hail, volcanic electrical discharges frequently ignite inside scorching, bone-dry pyroclastic plumes within mere seconds of vent rupture—long before ejected debris ascends into sub-zero atmospheric layers. Modern volcanologists classify this electrical activity into two distinct spatial regimes: compact, rapid-fire 'vent discharges' crackling immediately above the crater rim, and sprawling, multi-kilometre 'plume lightning' arcing across the drifting upper umbrella cloud. Explaining how electrically neutral molten rock transforms into a colossal atmospheric generator has emerged as a vital frontier in geophysical hazard science, aided by high-speed videography and multi-band radio interferometers that turn dramatic eruptions into measurable electrical laboratories."
+        },
+        {
+          "label": "B",
+          "text": "Controlled shock-tube experiments pioneered by volcanologist Corrado Cimarelli and international collaborators demonstrate that plume electrification commences the instant pressurised magma shatters into solid tephra. As gas-rich silicate melt decompresses violently inside the volcanic conduit, expanding bubbles tear viscous rock apart into billions of angular micrometre-scale shards. Rupturing covalent silicon-oxygen bonds across freshly created fracture surfaces liberates sudden bursts of free electrons, positively charged ions, and excited neutral atoms—a rapid physical phenomenon termed fractoemission. Because this primary charge release happens directly at the fragmentation front inside the conduit throat, compact electrical sparks can fire even when rising ash grains have travelled scarcely one hundred metres above the vent and long before large-scale aerodynamic sorting has occurred. Replicating these conduit pressure drops inside laboratory vessels confirms that distinct electrostatic pulses register within milliseconds of sudden magma rupture."
+        },
+        {
+          "label": "C",
+          "text": "Once blasted into the violent, turbulent gas-thrust column above the crater, tephra particles undergo relentless collisional rubbing known as tribocharging. Classical electrostatics might suggest that colliding grains sharing an identical silicate composition should exchange zero net electrical charge, yet volcanic ash—even when chemically homogeneous—electrifies vigorously under vigorous agitation. High-speed fluidised-bed experiments resolved this seeming paradox by uncovering a systematic size-dependent charge asymmetry: during glancing collisions, finer ash particles consistently strip electrons away from larger, coarser fragments, leaving microscopic dust negatively charged while heavier lapilli acquire net positive charge. Physicists attribute this polarity division partly to uneven frictional heating across microscopic contact patches and partly to high-energy electrons trapped in surface lattice defects escaping preferentially from larger grains possessing greater thermal inertia. Crucially, this size-dependent polarity separation recurs across basaltic, andesitic, and rhyolitic ash samples spanning a wide spectrum of laboratory humidity conditions."
+        },
+        {
+          "label": "D",
+          "text": "Imparting opposite electrical charges to individual silicate shards cannot by itself spark a lightning bolt; the eruption column must first segregate those opposing polarities across macroscopic distances to surpass the dielectric breakdown threshold of dusty air. Within a buoyant rising plume, energetic turbulence and updraught drag carry lightweight, negatively charged fine dust rapidly toward the upper plume canopy, whereas denser, positively charged coarse grains lag behind or fall out earlier along the lower column flanks. Such gravitational and aerodynamic sorting establishes vast vertical electric fields—regularly exceeding tens of kilovolts per metre—turning the ash cloud into a towering natural capacitor. Once local field intensity breaches atmospheric insulation, conductive stepped leaders surge between oppositely charged layers, emitting both incandescent optical bolts and sharp pulses of very-high-frequency radio radiation. Strong upper-tropospheric wind shear can further tilt these vertical charge dipoles horizontally, producing sprawling intra-cloud discharges tens of kilometres downwind from the active crater."
+        },
+        {
+          "label": "E",
+          "text": "Whenever an explosive column punches upward through the atmospheric freezing level—typically five to eight kilometres above sea level—a second, extraordinarily potent electrification engine augments silicate tribocharging. Vigorous eruptions inject copious magmatic steam alongside entrained humid tropospheric air into sub-zero altitudes, where angular mineral ash grains serve as hyper-efficient ice-nucleating particles. As supercooled droplets freeze onto mineral cores to form ash-encrusted hail pellets called graupel, turbulent collisions between falling graupel and tiny ascending ice crystals replicate classic thunderstorm charging on an extreme scale. During the January 2022 submarine Hunga Tonga eruption, flash vaporisation of ocean water pumped roughly 146 teragrams of water vapour into the stratosphere, fuelling an unprecedented electrical superstorm that generated nearly 400,000 lightning discharges within six hours—eclipsing dry overland silicate eruptions by orders of magnitude. As its buoyant umbrella climbed past fifty kilometres in altitude, sustained freezing turned the ash-laden cloud into a relentless planetary dynamo."
+        },
+        {
+          "label": "F",
+          "text": "Because radio waves broadcast by volcanic lightning pierce dense storm overcast and polar darkness unhindered—whereas optical weather satellites remain blind beneath cloud decks—global radio lightning-location arrays have become indispensable real-time eruption sentinels. Remote volcanoes scattered across Alaska's Aleutian Arc and Indonesia's vast archipelago frequently lack dense local seismometer coverage, yet distant very-high-frequency and very-low-frequency radio receivers can detect explosive ash injection within minutes of vent onset. Moreover, multi-eruption empirical calibrations link rising lightning flash rates closely to plume height and mass eruption rate, helping volcanic ash advisory centres warn commercial jetliners away from turbine-fouling tephra clouds. Geophysicists nonetheless caution that quiet, ash-poor lava eruptions or wet low-altitude steam vents generate minimal electrical noise, confirming that radio arrays must supplement rather than replace seismic and infrasound monitoring networks. Even with that caveat, fusing lightning telemetry with thermal satellite imagery substantially narrows dispersion-model uncertainty along busy transoceanic aviation corridors."
+        }
+      ],
+      "questions": [
+        {
+          "number": 14,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the best heading for Paragraph B (Volcanic Lightning Plumes):",
+          "options": [
+            "i. How particle-size differences generate opposite charges during ash collisions",
+            "ii. Why optical weather satellites have rendered ground seismometers obsolete",
+            "iii. Real-time aviation alerts and operational blind spots of radio lightning arrays",
+            "iv. Bond-breaking charge release during explosive magma fragmentation in the conduit",
+            "v. Why volcanic lightning ignites solely after tephra climbs above freezing altitudes",
+            "vi. Vertical sorting of fine and coarse ash creating breakdown-level electric fields"
+          ],
+          "accepted_answers": ["iv", "iv. Bond-breaking charge release during explosive magma fragmentation in the conduit"],
+          "explanation": "Paragraph B details Cimarelli's shock-tube findings on fractoemission, where breaking silicon-oxygen bonds during explosive magma fragmentation releases electrons and ions inside the conduit."
+        },
+        {
+          "number": 15,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the best heading for Paragraph C (Volcanic Lightning Plumes):",
+          "options": [
+            "i. How particle-size differences generate opposite charges during ash collisions",
+            "ii. Why optical weather satellites have rendered ground seismometers obsolete",
+            "iii. Real-time aviation alerts and operational blind spots of radio lightning arrays",
+            "iv. Bond-breaking charge release during explosive magma fragmentation in the conduit",
+            "v. Why volcanic lightning ignites solely after tephra climbs above freezing altitudes",
+            "vi. Vertical sorting of fine and coarse ash creating breakdown-level electric fields"
+          ],
+          "accepted_answers": ["i", "i. How particle-size differences generate opposite charges during ash collisions"],
+          "explanation": "Paragraph C explains how tribocharging electrifies chemically identical volcanic ash through size-dependent charge asymmetry during oblique particle collisions."
+        },
+        {
+          "number": 16,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the best heading for Paragraph D (Volcanic Lightning Plumes):",
+          "options": [
+            "i. How particle-size differences generate opposite charges during ash collisions",
+            "ii. Why optical weather satellites have rendered ground seismometers obsolete",
+            "iii. Real-time aviation alerts and operational blind spots of radio lightning arrays",
+            "iv. Bond-breaking charge release during explosive magma fragmentation in the conduit",
+            "v. Why volcanic lightning ignites solely after tephra climbs above freezing altitudes",
+            "vi. Vertical sorting of fine and coarse ash creating breakdown-level electric fields"
+          ],
+          "accepted_answers": ["vi", "vi. Vertical sorting of fine and coarse ash creating breakdown-level electric fields"],
+          "explanation": "Paragraph D describes how gravitational and aerodynamic separation of buoyant fine dust and denser coarse grains builds vertical electric fields exceeding air's breakdown threshold."
+        },
+        {
+          "number": 17,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the best heading for Paragraph F (Volcanic Lightning Plumes):",
+          "options": [
+            "i. How particle-size differences generate opposite charges during ash collisions",
+            "ii. Why optical weather satellites have rendered ground seismometers obsolete",
+            "iii. Real-time aviation alerts and operational blind spots of radio lightning arrays",
+            "iv. Bond-breaking charge release during explosive magma fragmentation in the conduit",
+            "v. Why volcanic lightning ignites solely after tephra climbs above freezing altitudes",
+            "vi. Vertical sorting of fine and coarse ash creating breakdown-level electric fields"
+          ],
+          "accepted_answers": ["iii", "iii. Real-time aviation alerts and operational blind spots of radio lightning arrays"],
+          "explanation": "Paragraph F covers how global radio lightning detectors aid real-time aviation warnings while noting their limitations during quiet lava or wet low-altitude steam eruptions."
+        },
+        {
+          "number": 18,
+          "type": "TFNG",
+          "prompt": "Electrical discharges in eruptions cannot commence until hot ash clouds climb into sub-zero regions of the upper atmosphere.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["FALSE"],
+          "explanation": "Paragraph A states volcanic electrical discharges frequently ignite inside scorching, bone-dry plumes within seconds of vent rupture, long before ash reaches sub-zero layers."
+        },
+        {
+          "number": 19,
+          "type": "TFNG",
+          "prompt": "During turbulent collisions among chemically uniform silicate fragments, smaller dust grains typically accumulate a negative charge relative to larger particles.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["TRUE"],
+          "explanation": "Paragraph C reports that even in chemically homogeneous ash, finer ash particles consistently strip electrons from coarser fragments, leaving microscopic dust negatively charged."
+        },
+        {
+          "number": 20,
+          "type": "TFNG",
+          "prompt": "Deploying global radio lightning receivers across Indonesia's volcanic islands costs less than ten percent as much as maintaining ground seismometers.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["NOT GIVEN"],
+          "explanation": "Paragraph F mentions that remote volcanoes in Alaska and Indonesia often lack dense seismometer networks and benefit from radio receivers, without comparing deployment costs."
+        },
+        {
+          "number": 21,
+          "type": "FILL_BLANK",
+          "prompt": "Physical mechanism by which broken silicon-oxygen bonds liberate electrons and ions during magma shattering: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["fractoemission"],
+          "explanation": "Paragraph B defines the liberation of free electrons, ions, and neutral atoms across fresh silicate fracture planes as fractoemission."
+        },
+        {
+          "number": 22,
+          "type": "FILL_BLANK",
+          "prompt": "Coarser, heavier volcanic fragments that lose electrons to microscopic dust and gain a positive charge during collisions: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["lapilli"],
+          "explanation": "Paragraph C states that finer ash strips electrons from coarser fragments, leaving heavier lapilli with a net positive charge."
+        },
+        {
+          "number": 23,
+          "type": "FILL_BLANK",
+          "prompt": "Ash-encrusted ice hail pellets whose upper-plume collisions with tiny rising ice crystals amplify volcanic lightning: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["graupel"],
+          "explanation": "Paragraph E explains that supercooled droplets freezing onto mineral cores form ash-encrusted hail pellets called graupel."
+        },
+        {
+          "number": 24,
+          "type": "FILL_BLANK",
+          "prompt": "Approximate count of lightning discharges detected over six hours during the January 2022 Hunga Tonga eruption: nearly ______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": ["400,000"],
+          "explanation": "Paragraph E records that the 2022 Hunga Tonga superstorm generated nearly 400,000 lightning discharges within six hours."
+        },
+        {
+          "number": 25,
+          "type": "MCQ",
+          "prompt": "Why does charging individual ash fragments fail on its own to trigger visible lightning inside a volcanic column?",
+          "options": [
+            "A. Freshly shattered silicate glass absorbs free electrons back into its lattice unless seawater is present",
+            "B. Oppositely charged fine and coarse particles must first separate vertically to build breakdown-strength fields",
+            "C. Crater-rim vent discharges drain all available electrostatic energy before plumes can rise",
+            "D. Very-high-frequency radio pulses neutralise stepped leaders before luminous bolts can form"
+          ],
+          "accepted_answers": ["B", "B. Oppositely charged fine and coarse particles must first separate vertically to build breakdown-strength fields"],
+          "explanation": "Paragraph D explains that the eruption column must segregate opposite polarities across macroscopic vertical distances via aerodynamic and gravitational sorting to surpass air's dielectric breakdown threshold."
+        },
+        {
+          "number": 26,
+          "type": "MCQ",
+          "prompt": "What drove the extreme lightning output of the 2022 Hunga Tonga eruption compared with dry continental eruptions?",
+          "options": [
+            "A. Massive injections of vaporised seawater supercharged high-altitude graupel and ice-crystal collisions",
+            "B. Submarine magma contained elevated metal concentrations that lowered atmospheric air insulation",
+            "C. Absence of fine silicate dust prevented gravitational mixing from cancelling dipole fields",
+            "D. Stratospheric wind shear stretched the conductive umbrella cloud wider than overland plumes"
+          ],
+          "accepted_answers": ["A", "A. Massive injections of vaporised seawater supercharged high-altitude graupel and ice-crystal collisions"],
+          "explanation": "Paragraph E notes that flash vaporisation of ocean water pumped roughly 146 teragrams of water vapour into the stratosphere, fuelling intense graupel and ice-crystal charging above the freezing level."
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "title": "Passage 3: Task-Switching Attention Residue Degrading Analytical Problem Solving (Q27–40)",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Across corporate offices, engineering studios, and research laboratories, contemporary digital workflows routinely treat human concentration as a frictionless toggle switch—expecting analysts to suspend a complex statistical model, reply to an instant message, triage a calendar invite, and resume high-order reasoning at full acuity seconds later. Experimental psychologists have long documented 'switch costs' in rapid reaction-time trials, showing that alternating between simple sorting rules adds fractions of a second per decision. Yet organisational behaviour scholar Sophie Leroy contended in her landmark 2009 study that brief laboratory reaction delays vastly understate the true cognitive penalty of fragmented knowledge work. When individuals transition away from one cognitively demanding assignment toward another, their thoughts do not pivot instantaneously; instead, a sticky fraction of working memory remains anchored to the abandoned task—a mental drag Leroy termed 'attention residue'. Ubiquitous chat platforms and persistent desktop alert banners have quietly normalised such rapid context switching across nearly every modern white-collar profession."
+        },
+        {
+          "label": "B",
+          "text": "To isolate this persistence empirically, Leroy designed controlled behavioural experiments in which participants tackled demanding word-puzzle and analytical tasks under time constraints before abruptly shifting to a simulated candidate-hiring evaluation. Crucially, she contrasted volunteers permitted to finish Task A cleanly against those interrupted mid-stream—and further compared workers told they would eventually revisit an unfinished problem against those informed the first task was permanently closed. Subsequent lexical-decision probes demonstrated that interrupted participants retained markedly heightened mental activation of Task A concepts while reading applicant résumés, and consequently committed significantly more analytical errors judging candidate suitability. Strikingly, even participants who had nominally completed Task A under tight deadline pressure still carried lingering evaluative thoughts regarding their prior performance, revealing that halting physical work on a problem seldom empties working memory cleanly. The sharpest decision-making deficits consistently appeared when volunteers anticipated returning to an unresolved problem later in the experimental session."
+        },
+        {
+          "label": "C",
+          "text": "Cognitive neuroscientists ground attention residue in the biological limits of prefrontal executive control and finite working memory. Demanding analytical problem solving—whether debugging distributed software, synthesising appellate precedents, or diagnosing subtle clinical syndromes—requires holding multiple interacting variables active simultaneously inside a fragile mental workspace. When an interruption forces an abrupt pivot, neural representations of the suspended objective do not evaporate immediately; rather, prospective memory circuits continue rehearsing unresolved sub-goals in the background so the individual remembers to resume them later. Because human working memory accommodates only a narrow handful of independent relational chunks at once, even modest residual preoccupation silently cannibalises the executive bandwidth available for Task B—degrading deductive accuracy, anomaly detection, and structural synthesis far more severely than it affects repetitive clerical duties. Neuroimaging evidence corroborates this bottleneck, revealing heightened prefrontal metabolic strain whenever competing task schemas vie concurrently for limited attentional control."
+        },
+        {
+          "label": "D",
+          "text": "Subsequent field telemetry led by Leroy, computer scientist Cal Newport, and workplace-analytics teams suggests that the gravest drag on analytical output is rarely an occasional two-hour crisis, but rather habitual, self-initiated micro-interruptions. Activity logs gathered from software engineers and management consultants reveal knowledge workers checking email or messaging channels roughly every 6 minutes on average, locking teams into chronic cognitive fragmentation where residue from one half-digested thread bleeds incessantly into the next. Worse still, merely glimpsing an unread notification badge or an unanswered message sitting visibly in a peripheral browser tab provokes what scholars label 'anticipatory residue': executive circuits divert scarce processing cycles toward gauging social urgency and drafting silent replies long before the user actually opens the window. Organisations that equate rapid chat responsiveness with employee commitment inadvertently cultivate superficial coordination at the direct expense of rigorous analytical depth. Trapped between incessant inbox glances, specialists rarely regain deep conceptual immersion before the next interruption arrives, compounding subtle logical oversights across the workday."
+        },
+        {
+          "label": "E",
+          "text": "Can professionals insulate analytical reasoning from attention residue when unavoidable interruptions intrude? In a 2018 study published in Organizational Behavior and Human Decision Processes, Leroy and Theresa Glomb evaluated a deliberately concise cognitive ritual termed the 'ready-to-resume plan'. Whenever participants had to pause an unfinished analytical assignment before pivoting to an unrelated task, those who spent roughly 90 seconds recording concrete next steps, unresolved questions, and exact stopping coordinates exhibited dramatically lower mental intrusion during the subsequent assignment than peers who switched immediately without closure notes. By offloading suspended goal states onto a trusted external written scaffold, this brief closure protocol signals to prospective memory networks that the paused thread is securely preserved—suppressing involuntary background rehearsal and restoring Task B analytical accuracy nearly to uninterrupted baseline levels. Notably, these cognitive gains required no prolonged transition break, confirming that structured psychological closure matters far more than sheer pause duration."
+        },
+        {
+          "label": "F",
+          "text": "Despite the proven effectiveness of personal closure notes, behavioural economists and management scholars warn against framing attention residue purely as a test of individual willpower. Urging analysts to ignore team chat windows while supervisors implicitly reward five-minute reply speeds sets personal cognitive hygiene on a collision course with institutional incentives. Durable protection of complex problem solving instead demands collective workflow redesign: designated synchronous consultation windows, explicit asynchronous response norms—such as four-hour rather than four-minute reply standards—and protected multi-hour focus blocks honoured across entire departments. Until organisations measure and reward the calibre of uninterrupted analytical synthesis alongside visible online responsiveness, attention residue will continue levying a silent tax across knowledge-intensive industries, steadily reducing highly trained specialists to perpetually fragmented coordinators. Clear team charters distinguishing genuine operational emergencies from routine messages allow analysts to silence non-urgent pings without fearing subtle reputational penalties."
+        }
+      ],
+      "questions": [
+        {
+          "number": 27,
+          "type": "YNNG",
+          "prompt": "Leroy argued that conventional short-trial reaction experiments fail to capture the full mental cost of switching between demanding real-world tasks.",
+          "options": ["YES", "NO", "NOT GIVEN"],
+          "accepted_answers": ["YES"],
+          "explanation": "Paragraph A states Leroy contended that brief laboratory reaction delays vastly understate the true cognitive penalty of fragmented knowledge work."
+        },
+        {
+          "number": 28,
+          "type": "YNNG",
+          "prompt": "In Leroy's hiring-evaluation experiments, volunteers who completed their initial assignment under tight time limits entered the second task with zero lingering thoughts.",
+          "options": ["YES", "NO", "NOT GIVEN"],
+          "accepted_answers": ["NO"],
+          "explanation": "Paragraph B reports that even participants who had nominally completed Task A under tight deadline pressure still carried lingering evaluative thoughts regarding their prior performance."
+        },
+        {
+          "number": 29,
+          "type": "YNNG",
+          "prompt": "Residual preoccupation undermines routine administrative duties just as severely as it impairs complex deductive reasoning.",
+          "options": ["YES", "NO", "NOT GIVEN"],
+          "accepted_answers": ["NO"],
+          "explanation": "Paragraph C notes that residual preoccupation degrades deductive accuracy, anomaly detection, and synthesis far more severely than it affects repetitive clerical duties."
+        },
+        {
+          "number": 30,
+          "type": "YNNG",
+          "prompt": "Software developers who permanently disable desktop messaging alerts receive larger annual bonuses than colleagues who respond within minutes.",
+          "options": ["YES", "NO", "NOT GIVEN"],
+          "accepted_answers": ["NOT GIVEN"],
+          "explanation": "Paragraph D and Paragraph F discuss chat-checking frequency and informal supervisor expectations around rapid replies, but make no claim about annual bonuses."
+        },
+        {
+          "number": 31,
+          "type": "YNNG",
+          "prompt": "The author believes training individual employees in personal focus habits is inadequate unless firms also alter institutional norms around rapid messaging.",
+          "options": ["YES", "NO", "NOT GIVEN"],
+          "accepted_answers": ["YES"],
+          "explanation": "Paragraph F warns against framing attention residue purely as individual willpower and argues that durable protection demands collective workflow redesign and explicit asynchronous norms."
+        },
+        {
+          "number": 32,
+          "type": "FILL_BLANK",
+          "prompt": "Year in which Sophie Leroy published her foundational study introducing the term attention residue: ______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": ["2009"],
+          "explanation": "Paragraph A cites Sophie Leroy's landmark 2009 study introducing the concept of attention residue."
+        },
+        {
+          "number": 33,
+          "type": "FILL_BLANK",
+          "prompt": "Neural system that keeps suspended sub-goals actively rehearsed in the background so an interrupted worker remembers to resume them: ______ memory circuits (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["prospective"],
+          "explanation": "Paragraph C states that prospective memory circuits continue rehearsing unresolved sub-goals in the background after an abrupt switch."
+        },
+        {
+          "number": 34,
+          "type": "FILL_BLANK",
+          "prompt": "Average interval at which monitored engineers and consultants checked email or messaging tools in telemetry studies: roughly every ______ minutes (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": ["6"],
+          "explanation": "Paragraph D reports that activity logs show knowledge workers checking email or messaging channels roughly every 6 minutes on average."
+        },
+        {
+          "number": 35,
+          "type": "FILL_BLANK",
+          "prompt": "Form of cognitive interference triggered merely by spotting an unread notification badge or open browser tab before clicking it: ______ residue (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["anticipatory"],
+          "explanation": "Paragraph D defines this pre-click cognitive drain caused by visible unread badges or open tabs as anticipatory residue."
+        },
+        {
+          "number": 36,
+          "type": "FILL_BLANK",
+          "prompt": "Approximate duration spent noting concrete next steps and stopping coordinates in Leroy and Glomb's closure ritual: roughly ______ seconds (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": ["90"],
+          "explanation": "Paragraph E notes that participants using the ready-to-resume plan spent roughly 90 seconds recording concrete next steps, open questions, and exact stopping coordinates."
+        },
+        {
+          "number": 37,
+          "type": "MCQ",
+          "prompt": "What did lexical-decision probes reveal in Leroy's controlled hiring-evaluation experiments?",
+          "options": [
+            "A. Mid-stream interruption heightened vigilance and improved accuracy when screening résumés",
+            "B. Volunteers told Task A was permanently closed exhibited stronger cognitive intrusion than interrupted peers",
+            "C. Finishing Task A ahead of schedule eliminated all evaluative anxiety during Task B",
+            "D. Interrupted participants retained elevated activation of Task A concepts and made more hiring evaluation errors"
+          ],
+          "accepted_answers": ["D", "D. Interrupted participants retained elevated activation of Task A concepts and made more hiring evaluation errors"],
+          "explanation": "Paragraph B reports that lexical-decision probes showed interrupted participants retained markedly heightened mental activation of Task A concepts and committed significantly more analytical errors judging candidates."
+        },
+        {
+          "number": 38,
+          "type": "MCQ",
+          "prompt": "Why does Paragraph C argue that attention residue damages analytical problem solving more heavily than routine clerical tasks?",
+          "options": [
+            "A. Clerical tasks rely on motor regions completely isolated from prefrontal executive interference",
+            "B. Senior analysts receive significantly more frequent messaging alerts than clerical personnel",
+            "C. Complex analysis requires holding multiple interacting variables simultaneously inside finite working memory",
+            "D. Prospective memory circuits activate exclusively during legal, clinical, or software problems"
+          ],
+          "accepted_answers": ["C", "C. Complex analysis requires holding multiple interacting variables simultaneously inside finite working memory"],
+          "explanation": "Paragraph C explains that analytical problem solving requires maintaining multiple interacting variables active inside finite working memory, so residual preoccupation cannibalises executive bandwidth needed for complex reasoning."
+        },
+        {
+          "number": 39,
+          "type": "MCQ",
+          "prompt": "How does Leroy and Glomb's ready-to-resume plan curtail mental intrusion after an unavoidable task switch?",
+          "options": [
+            "A. It forbids knowledge workers from returning to interrupted assignments once another project begins",
+            "B. Recording exact stopping coordinates and next steps signals memory networks that suspended goals are safely stored",
+            "C. Taking a brief physical walk resets prefrontal reaction speed before starting Task B",
+            "D. Reassigning unfinished sub-goals to teammates eliminates lingering personal accountability"
+          ],
+          "accepted_answers": ["B", "B. Recording exact stopping coordinates and next steps signals memory networks that suspended goals are safely stored"],
+          "explanation": "Paragraph E explains that offloading suspended goal states onto an external written scaffold signals prospective memory networks that the paused thread is securely preserved, suppressing involuntary rehearsal."
+        },
+        {
+          "number": 40,
+          "type": "MCQ",
+          "prompt": "Which organisational reform does the writer endorse in Paragraph F to safeguard analytical output?",
+          "options": [
+            "A. Banning all synchronous meetings and live conversations across research departments",
+            "B. Measuring employees' individual self-discipline scores alongside quarterly output metrics",
+            "C. Shortening expected team chat reply windows from four hours to five minutes during core hours",
+            "D. Adopting shared asynchronous response standards and department-wide uninterrupted focus blocks"
+          ],
+          "accepted_answers": ["D", "D. Adopting shared asynchronous response standards and department-wide uninterrupted focus blocks"],
+          "explanation": "Paragraph F calls for collective workflow redesign including designated synchronous windows, explicit asynchronous response norms such as four-hour standards, and protected multi-hour focus blocks."
+        }
+      ]
+    }
+  ]
+}

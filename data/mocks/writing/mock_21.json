@@ -1,0 +1,52 @@
+{
+  "mock_number": 21,
+  "slug": "writing-academic-mock-21",
+  "title": "Academic Writing Mock 21: Life Expectancy & Healthcare Investment",
+  "exam_track": "Academic",
+  "pool_type": "full_mock",
+  "difficulty_tier": "standard",
+  "duration_minutes": 60,
+  "task1": {
+    "slug": "t1-m21-life-expectancy-health-investment",
+    "task_type": "TASK_1",
+    "exam_track": "Academic",
+    "pool_type": "full_mock",
+    "difficulty_tier": "standard",
+    "category": "Table",
+    "title": "Life Expectancy, Physician Density, and Healthcare Expenditure Across Five Nations (2024)",
+    "prompt_text": "The table compares five countries across four national health indicators in 2024: average life expectancy at birth, annual per-capita healthcare spending, practising physicians per 1,000 residents, and the share of health budgets allocated to preventive public health.\n\nSummarize the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.",
+    "chart_data_json": {
+      "type": "table",
+      "caption": "National Health Outcomes, Spending, Physician Density & Preventive Share (2024)",
+      "columns": [
+        "Country",
+        "Life Expectancy (yrs)",
+        "Spending per Capita (USD)",
+        "Physicians per 1,000",
+        "Preventive Budget Share (%)"
+      ],
+      "rows": [
+        ["Japan", "84.6", "$4,820", "2.6", "6.4%"],
+        ["United States", "78.4", "$12,910", "2.7", "2.9%"],
+        ["Spain", "83.8", "$3,940", "4.5", "5.8%"],
+        ["South Korea", "83.5", "$4,190", "2.5", "7.1%"],
+        ["Germany", "81.2", "$7,650", "4.6", "4.2%"]
+      ]
+    },
+    "min_words": 150,
+    "recommended_minutes": 20
+  },
+  "task2": {
+    "slug": "t2-m21-preventive-campaigns-vs-hospital-tech",
+    "task_type": "TASK_2",
+    "exam_track": "Academic",
+    "pool_type": "full_mock",
+    "difficulty_tier": "standard",
+    "category": "Opinion (Agree/Disagree)",
+    "title": "Preventive Public Health Campaigns vs High-Tech Hospital Treatments",
+    "prompt_text": "Many national health budgets devote the overwhelming majority of their funding to advanced surgical technologies and acute hospital care, while devoting only a small fraction to preventive nutrition, vaccination, and community screening programs. Some public health economists argue that governments should shift a substantial share of future health spending away from high-tech hospitals toward preventive campaigns.\n\nTo what extent do you agree or disagree with this view?\n\nWrite at least 250 words.",
+    "chart_data_json": null,
+    "min_words": 250,
+    "recommended_minutes": 40
+  }
+}

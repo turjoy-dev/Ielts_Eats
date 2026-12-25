@@ -1,0 +1,96 @@
+{
+  "mock_number": 23,
+  "slug": "writing-academic-mock-23",
+  "title": "Academic Writing Mock 23: Airport Expansion Map & Short-Haul Flights",
+  "exam_track": "Academic",
+  "pool_type": "full_mock",
+  "difficulty_tier": "standard",
+  "duration_minutes": 60,
+  "task1": {
+    "slug": "t1-m23-meridian-airport-terminal-redevelopment",
+    "task_type": "TASK_1",
+    "exam_track": "Academic",
+    "pool_type": "full_mock",
+    "difficulty_tier": "standard",
+    "category": "Map Comparison",
+    "title": "Spatial Layout Changes at Meridian International Airport Complex (2000 vs 2026)",
+    "prompt_text": "The two maps compare the ground layout and surrounding infrastructure of Meridian International Airport in 2000 and after a major intermodal modernization completed in 2026.\n\nSummarize the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.",
+    "chart_data_json": {
+      "type": "map_comparison",
+      "caption": "Meridian International Airport Terminal & Ground-Access Redevelopment (2000 vs 2026)",
+      "before_year": "2000",
+      "after_year": "2026",
+      "zones": [
+        {
+          "position": "Northern Airfield Perimeter",
+          "before": "Single east-west runway bordered by open grassland",
+          "after": "Dual parallel runways with acoustic earth-berm noise barriers",
+          "x": 50,
+          "y": 18,
+          "category_before": "green",
+          "category_after": "transport"
+        },
+        {
+          "position": "Central Terminal Core",
+          "before": "Compact two-storey brick terminal with 12 bus-transfer gates",
+          "after": "Expanded glass concourse with 28 jet-bridge gates and solar skylight roof",
+          "x": 50,
+          "y": 48,
+          "category_before": "transport",
+          "category_after": "commercial"
+        },
+        {
+          "position": "Western Apron Sector",
+          "before": "Legacy aviation fuel depot and small prop-plane hangars",
+          "after": "Automated air-cargo logistics hub and sustainable aviation fuel blending plant",
+          "x": 20,
+          "y": 48,
+          "category_before": "industrial",
+          "category_after": "industrial"
+        },
+        {
+          "position": "Eastern Access Forecourt",
+          "before": "Expansive open-air long-stay surface car parks",
+          "after": "Underground high-speed rail interchange and electric shuttle plaza",
+          "x": 80,
+          "y": 50,
+          "category_before": "commercial",
+          "category_after": "transport"
+        },
+        {
+          "position": "South-West Buffer Zone",
+          "before": "Low-density suburban bungalows near approach path",
+          "after": "Replanted native woodland noise-buffer park and stormwater retention ponds",
+          "x": 25,
+          "y": 80,
+          "category_before": "residential",
+          "category_after": "green"
+        },
+        {
+          "position": "South-East Airport Boulevard",
+          "before": "Two-lane regional highway with roadside petrol station",
+          "after": "Business conference hotel complex and aviation engineering training campus",
+          "x": 75,
+          "y": 80,
+          "category_before": "transport",
+          "category_after": "academic"
+        }
+      ]
+    },
+    "min_words": 150,
+    "recommended_minutes": 20
+  },
+  "task2": {
+    "slug": "t2-m23-banning-short-haul-flights-rail-alternatives",
+    "task_type": "TASK_2",
+    "exam_track": "Academic",
+    "pool_type": "full_mock",
+    "difficulty_tier": "standard",
+    "category": "Advantages & Disadvantages",
+    "title": "Banning Domestic Short-Haul Flights Where High-Speed Rail Exists",
+    "prompt_text": "Several European governments have begun prohibiting commercial domestic flights on routes that can be completed by direct high-speed train in under three hours, aiming to curb aviation emissions.\n\nDo the environmental and transport advantages of banning short-haul domestic flights outweigh the economic and practical disadvantages for travellers and regional businesses?\n\nWrite at least 250 words.",
+    "chart_data_json": null,
+    "min_words": 250,
+    "recommended_minutes": 40
+  }
+}

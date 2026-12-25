@@ -1,0 +1,845 @@
+{
+  "mock_number": 23,
+  "exam_standard": "2026 CD-IELTS",
+  "pool_type": "full_mock",
+  "difficulty_tier": "hard_band9",
+  "slug": "listening-full-mock-23",
+  "title": "Listening Mock 23 — Car Breakdown Cover, Archaeology Dig & Dark-Sky Tourism",
+  "duration_minutes": 30,
+  "sections_json": [
+    {
+      "part": 1,
+      "title": "Part 1: Roadside Breakdown Recovery Membership Tier Comparison (Q1–10)",
+      "context": "You will hear a telephone conversation between a roadside assistance advisor and a motorist comparing breakdown recovery membership tiers ahead of a long-distance driving holiday.",
+      "script_turns": [
+        {
+          "speaker": "Advisor",
+          "text": "Good afternoon, Albion Motor Rescue membership desk, Callum speaking. How can I help you today?"
+        },
+        {
+          "speaker": "Caller",
+          "text": "Hi Callum, I'm calling to compare your roadside breakdown tiers before we drive up to the Scottish Highlands next month. I held a basic policy with you years ago, though I've changed cars and moved house since then."
+        },
+        {
+          "speaker": "Advisor",
+          "text": "No problem at all — let's open a fresh quote and verify your registration details first. What's the policyholder's full legal name as printed on your vehicle's V5C logbook?"
+        },
+        {
+          "speaker": "Caller",
+          "text": "It's Tessa. My old policy was originally under my husband's surname, Aldridge — sorry, actually the car's logbook is in my maiden name, Hargreaves — wait, no, Hargreaves is my sister's married name! Mine is Hartridge, spelled H-A-R-T-R-I-D-G-E."
+        },
+        {
+          "speaker": "Advisor",
+          "text": "Tessa Hartridge, got that straight. And could you read me the registration plate of the vehicle you want covered?"
+        },
+        {
+          "speaker": "Caller",
+          "text": "Right, bear with me while I check my key fob. We've got two vehicles on the drive: the commercial van is KV68 TPL — wait, no, don't log that one. Our previous hatchback was KN69 TPL, which we traded in last autumn; the petrol-hybrid estate we're taking north is KN71 MVR."
+        },
+        {
+          "speaker": "Advisor",
+          "text": "KN71 MVR — a 2021 hybrid estate, lovely. Let me update your home address too, since home-start eligibility depends on your registered postcode. I can still see BS8 3LQ on your archived record from three years ago."
+        },
+        {
+          "speaker": "Caller",
+          "text": "That's well out of date! We rented a flat at BS6 5TR for eight months while builders finished our loft, and we're now permanently settled at BS9 4HP."
+        },
+        {
+          "speaker": "Advisor",
+          "text": "BS9 4HP, saved. Now, let's walk through our three UK membership tiers so you don't pay for extras you won't use. First is Roadside Essential, which includes up to four call-outs a year — people sometimes confuse that with our pay-as-you-go bolt-on, which caps you at two. Every single tier covers full hybrid high-voltage diagnostics at the kerbside."
+        },
+        {
+          "speaker": "Caller",
+          "text": "Oh, that's reassuring — I'd worried hybrid battery-management faults might be excluded on the cheapest tier. What's the catch with Roadside Essential, then?"
+        },
+        {
+          "speaker": "Advisor",
+          "text": "The main restriction is recovery distance: if our patrol can't fix the car by the roadside, we'll only tow you up to 10 miles to the nearest open garage. Above that, our mid-tier Regional Plus originally gave 35 miles last year — actually, let me check the revised 2026 tariff chart. Motorcycles went up to 45 miles in January, whereas for passenger cars Regional Plus now covers up to 60 miles free before any per-mile surcharge kicks in."
+        },
+        {
+          "speaker": "Caller",
+          "text": "Hmm. My trusted independent hybrid specialist is 24 miles away in Bath, so Roadside Essential's 10-mile tow won't get me anywhere near them — that rules Essential out straight away. And if the car gives up near Inverness, even Regional Plus's 60-mile limit won't bring us home. Tell me about your top UK tier, National Relay."
+        },
+        {
+          "speaker": "Advisor",
+          "text": "National Relay recovers your vehicle, passengers, and luggage to any single UK destination of your choice with zero mileage cap. It also includes up to £150 per person towards an overnight hotel if you're stranded."
+        },
+        {
+          "speaker": "Caller",
+          "text": "Does that hotel benefit require the European touring add-on, or only apply to purely mechanical engine breakdowns?"
+        },
+        {
+          "speaker": "Advisor",
+          "text": "Neither — European cover is a completely separate bolt-on, and electrical or inverter failures qualify just the same as mechanical faults. The sole requirement for overnight accommodation is that the breakdown occurs more than a quarter-mile from your registered home address and our attending patrol certifies the car can't be made roadworthy the same day."
+        },
+        {
+          "speaker": "Caller",
+          "text": "That sounds sensible. Let's go with National Relay and bolt on Home Start so we're covered on the driveway as well. What's the annual price?"
+        },
+        {
+          "speaker": "Advisor",
+          "text": "Let's calculate it carefully. The standard brochure rate for National Relay with Home Start is £168 a year. Because you're a returning former member, our loyalty rebate brings that down to £142. Wait — if you pay in one lump sum by annual Direct Debit rather than monthly instalments, I can knock off a further £14, making your final total £128 for the year."
+        },
+        {
+          "speaker": "Caller",
+          "text": "£128 by annual Direct Debit is much better than £168 — let's lock that in. How soon does Home Start kick in once we activate?"
+        },
+        {
+          "speaker": "Advisor",
+          "text": "Standard roadside assistance activates after 24 hours. Many callers still think Home Start carries a 72-hour moratorium, because that used to be our rule before 2025. However, under our current policy wording, Home Start comes into force after 48 hours."
+        },
+        {
+          "speaker": "Caller",
+          "text": "Good to know! And just so there aren't any nasty surprises, are misfuelling, flat batteries at dawn, or cracked windscreens covered under this package?"
+        },
+        {
+          "speaker": "Advisor",
+          "text": "With Home Start included, a flat-battery jump-start on your own driveway at 6 a.m. is fully covered, and National Relay also covers one misfuelling drain-and-flush per membership year if someone accidentally puts diesel in a petrol tank. However, we don't cover labour or replacement glass for a cracked windscreen at the roadside — you'd need to claim that through your main motor insurer's glass helpline instead."
+        },
+        {
+          "speaker": "Caller",
+          "text": "Fair enough, my motor insurance already has low-excess windscreen cover. Let's pick the start date. My existing insurer's breakdown add-on expires on 11 July, and we leave for Inverness on 16 July, so I'd originally pencilled in 14 July — wait, no, factoring in that 48-hour Home Start waiting window, let's switch the start date to 9 July so it's fully live the moment my old policy lapses on the 11th."
+        },
+        {
+          "speaker": "Advisor",
+          "text": "9 July is a smart call — zero gap in protection. I'll email your schedule to your BS9 4HP account right away."
+        }
+      ],
+      "questions": [
+        {
+          "number": 1,
+          "type": "FILL_BLANK",
+          "prompt": "Policyholder's legal surname as printed on the vehicle logbook: Tessa ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "Hartridge"
+          ],
+          "explanation": "Aldridge is her husband's surname from an old policy and Hargreaves is her sister's married name; she self-corrects and spells her legal surname H-A-R-T-R-I-D-G-E."
+        },
+        {
+          "number": 2,
+          "type": "FILL_BLANK",
+          "prompt": "Registration plate of the hybrid estate being insured: ______ (WRITE LETTERS AND NUMBERS)",
+          "options": [],
+          "accepted_answers": [
+            "KN71 MVR"
+          ],
+          "explanation": "KV68 TPL is the commercial van and KN69 TPL was their traded-in hatchback; she confirms the current hybrid estate is KN71 MVR."
+        },
+        {
+          "number": 3,
+          "type": "FILL_BLANK",
+          "prompt": "Current permanent residential postcode for Home Start cover: ______ (WRITE LETTERS AND NUMBERS)",
+          "options": [],
+          "accepted_answers": [
+            "BS9 4HP"
+          ],
+          "explanation": "BS8 3LQ is her outdated archived address and BS6 5TR was a temporary rental during loft works; her permanent home postcode is BS9 4HP."
+        },
+        {
+          "number": 4,
+          "type": "MCQ",
+          "prompt": "Why does Tessa immediately rule out the basic Roadside Essential tier?",
+          "options": [
+            "A. It excludes high-voltage diagnostic checks for hybrid cars",
+            "B. It restricts policyholders to only two call-outs per year",
+            "C. Its towing distance cannot reach her preferred hybrid specialist"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Its towing distance cannot reach her preferred hybrid specialist"
+          ],
+          "explanation": "Option A is rejected because Callum confirms every tier covers hybrid diagnostics, and Option B is a decoy from the pay-as-you-go bolt-on (Essential allows four call-outs). Tessa rules out Essential because its 10-mile tow cap won't reach her independent hybrid garage 24 miles away in Bath."
+        },
+        {
+          "number": 5,
+          "type": "FILL_BLANK",
+          "prompt": "Revised 2026 free towing cap for passenger cars under Regional Plus: ______ miles (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "60"
+          ],
+          "explanation": "35 miles was last year's limit and 45 miles applies only to motorcycles under the January revision; passenger cars receive 60 miles free on Regional Plus."
+        },
+        {
+          "number": 6,
+          "type": "MCQ",
+          "prompt": "What prerequisite applies before Albion Motor Rescue funds overnight hotel accommodation under National Relay?",
+          "options": [
+            "A. The car must break down over a quarter-mile from home and be unrepairable that day",
+            "B. The member must also hold an active European touring extension",
+            "C. The patrol must confirm a mechanical rather than an electrical failure"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. The car must break down over a quarter-mile from home and be unrepairable that day"
+          ],
+          "explanation": "Callum explicitly rejects Option B (European cover is a separate bolt-on) and Option C (electrical and inverter faults qualify equally with mechanical ones), confirming the sole rule in Option A."
+        },
+        {
+          "number": 7,
+          "type": "FILL_BLANK",
+          "prompt": "Final discounted annual premium Tessa agrees to pay by Direct Debit: £______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "128"
+          ],
+          "explanation": "£168 is the brochure rate and £142 reflects only the loyalty rebate; adding the £14 annual Direct Debit reduction brings the final price to £128."
+        },
+        {
+          "number": 8,
+          "type": "FILL_BLANK",
+          "prompt": "Current activation waiting period for Home Start cover: ______ hours (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "48"
+          ],
+          "explanation": "24 hours applies only to standard roadside cover and 72 hours was the old pre-2025 Home Start rule; the current Home Start waiting period is 48 hours."
+        },
+        {
+          "number": 9,
+          "type": "MCQ",
+          "prompt": "Which service does Callum warn is excluded from Tessa's National Relay and Home Start package?",
+          "options": [
+            "A. Draining and flushing the fuel system after accidental misfuelling",
+            "B. Replacing a cracked windscreen and covering roadside glass labour",
+            "C. Jump-starting a depleted battery on the policyholder's own driveway"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Replacing a cracked windscreen and covering roadside glass labour"
+          ],
+          "explanation": "Option A (one misfuelling drain-and-flush per year) and Option C (early-morning driveway jump-start via Home Start) are both included; Callum specifically excludes cracked windscreen glass and labour, directing her to her main motor insurer."
+        },
+        {
+          "number": 10,
+          "type": "FILL_BLANK",
+          "prompt": "Confirmed start date in July for Tessa's new breakdown policy: ______ July (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "9"
+          ],
+          "explanation": "11 July is when her old add-on lapses, 16 July is her departure date, and 14 July was her initial guess; she self-corrects to 9 July so the 48-hour Home Start buffer finishes by 11 July."
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "title": "Part 2: Bramford Downs Roman Villa Public Excavation Orientation (Q11–20)",
+      "context": "You will hear the lead archaeologist at the Bramford Downs Roman Villa excavation briefing weekend visitors on the site's history, safety rules, and outdoor dig layout map.",
+      "script_turns": [
+        {
+          "speaker": "Site Director",
+          "text": "Good morning everyone, and welcome to the Bramford Downs Roman Villa open-dig weekend! I'm Owen Pritchard, the lead field archaeologist. Before we step onto the viewing platforms, let's clear up a couple of local rumours about how this third-century estate came to light. Back in 1882, a Victorian vicar actually dug a trial trench here assuming he'd stumbled on a medieval manor house, and in 1964 a ploughman turned up scattered roof tiles. However, nobody realised a full winged-corridor Roman villa lay underneath until a scorching summer drought produced crisp parch-marks in the barley during 1976 — that's the year aerial photographers finally mapped the estate."
+        },
+        {
+          "speaker": "Site Director",
+          "text": "You may have seen a notice at the gate mentioning that the county heritage trust recently suspended commercial metal-detecting rallies across the adjoining meadow. A few local forums speculated that the tenant farmer had refused to renew our access lease, or that boots were crushing fragile underfloor heating tiles. Actually, neither is true: our landowner remains hugely supportive and signed a five-year extension in March, while the buried bathhouse lies beneath nearly a metre of protective clay. We halted unrecorded rallies because pulling bronze coins straight out of the topsoil erases their exact grid coordinates, destroying the spatial evidence we need to date the timber outbuildings around the main courtyard."
+        },
+        {
+          "speaker": "Site Director",
+          "text": "Now, a couple of strict site-safety protocols before we head out. First, our cantilevered timber viewing deck gives a dramatic bird's-eye angle over the central courtyard. Structural engineers originally rated the scaffolding for 35 people, yet after we bolted heavy steel interpretive plaques along the balustrade last month, the revised health-and-safety limit dropped to 24 visitors at any one time. Don't confuse that with the 18-person cap signposted outside the enclosed mosaic canopy — they're separate structures."
+        },
+        {
+          "speaker": "Site Director",
+          "text": "While you're peering into Trench Four, look out for our zooarchaeology display table showcasing bones sieved from the villa's kitchen midden. Many visitors assume an inland rural estate wouldn't have seafood, yet we've recovered hundreds of oyster shells hauled along the Roman trunk road. Nor did we uncover ritual horse burials under the flagstones — that famous find came from a temple site near Cirencester, not here. What genuinely astounded our specialists was the extraordinarily high ratio of wild red-deer venison and brown hare mixed among routine cattle and sheep bones, proving the villa's owners hosted elite hunting banquets rather than running an ordinary subsistence farm."
+        },
+        {
+          "speaker": "Site Director",
+          "text": "One crucial conservation warning for warm afternoons: we're not worried about dry mud on your boots — just scrape them on the metal grates — and suncream is completely fine if you put it on back in the car park. However, please never spray aerosol insect repellent anywhere near the open trench edges. Fine mist from chemical repellent drifts onto exposed charcoal lenses and ruins our radiocarbon and organic-residue soil assays."
+        },
+        {
+          "speaker": "Site Director",
+          "text": "Right, unfold your A4 visitor site plan showing six lettered zones, A through F, arranged around the central Main Viewing Deck and the South Ticket Gate at the bottom of the sheet. Let's walk through where everything sits today so you don't wander into active wheelbarrow routes. Immediately west of the South Ticket Gate, right on the level gravel apron, is Zone D. Originally our Volunteer Induction and Hard-Hat Cabin stood out in the eastern paddock, but we moved it to Zone D this season so new diggers sign in and collect helmets before crossing a single trench."
+        },
+        {
+          "speaker": "Site Director",
+          "text": "If you glance up to the far north-west corner of the site, tucked right beside the old dry-stone boundary wall, you'll see Zone A. Visitors frequently expect the heated bath suite to sit in the middle of the courtyard, yet ground-penetrating radar revealed our intact Hypocaust Bathhouse Trench up at Zone A, safely downwind so wood-smoke from the Roman furnaces drifted away from the dining rooms."
+        },
+        {
+          "speaker": "Site Director",
+          "text": "Next, look just south-west of the Main Viewing Deck into that low-lying grassy hollow marked Zone C. If you visited last spring, you'll remember our Public Finds-Washing and Pottery Sorting Marquee used to stand in Zone C. Unfortunately, heavy May downpours turned that hollow into a bog, so Zone C is now fenced off strictly as a spoil-heap storage sump. Instead, we relocated the Public Finds-Washing and Pottery Sorting Marquee over to Zone F in the sunny south-east meadow, right alongside the pressurised farm water standpipe."
+        },
+        {
+          "speaker": "Site Director",
+          "text": "Moving directly east of the Main Viewing Deck, shaded by the solitary veteran oak tree, lies Zone B. That breathable cream canvas structure is our Tessellated Mosaic Shelter — some older leaflets still label that patch the Barn Store, which we dismantled in April to expose the geometric dolphin border underneath."
+        },
+        {
+          "speaker": "Site Director",
+          "text": "Finally, follow the path uphill to the north-east ridge overlooking the ancient Roman farm track: that's Zone E, home to our Geophysical Survey and Drone-Mapping Tent. We pitched it on the highest ground at Zone E rather than beside the oak tree so our satellite GPS receivers aren't blocked by overhanging branches. Enjoy your visit, and feel free to quiz our trench supervisors!"
+        }
+      ],
+      "questions": [
+        {
+          "number": 11,
+          "type": "FILL_BLANK",
+          "prompt": "Year when drought crop-marks first revealed the full Roman villa footprint from the air: ______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "1976"
+          ],
+          "explanation": "1882 was a Victorian trial pit misidentified as a medieval manor and 1964 only yielded scattered plough tiles; the full villa was recognised via aerial crop-marks in 1976."
+        },
+        {
+          "number": 12,
+          "type": "MCQ",
+          "prompt": "Why did the county heritage trust suspend commercial metal-detecting rallies on the neighbouring meadow?",
+          "options": [
+            "A. Extracting coins from topsoil destroys spatial grid data needed to date outer buildings",
+            "B. Heavy foot traffic was cracking buried underfloor bathhouse tiles",
+            "C. The tenant farmer declined to renew the excavation's land-access lease"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Extracting coins from topsoil destroys spatial grid data needed to date outer buildings"
+          ],
+          "explanation": "Owen explicitly dismisses Option B (the bathhouse lies under a metre of protective clay) and Option C (the farmer signed a five-year extension in March), confirming Option A."
+        },
+        {
+          "number": 13,
+          "type": "FILL_BLANK",
+          "prompt": "Revised maximum number of people permitted simultaneously on the cantilevered viewing deck: ______ visitors (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "24"
+          ],
+          "explanation": "35 was the original rating before steel interpretive plaques were bolted on, and 18 is the separate cap for the mosaic shelter; the revised viewing deck limit is 24 visitors."
+        },
+        {
+          "number": 14,
+          "type": "MCQ",
+          "prompt": "What aspect of the kitchen-midden animal bones most surprised the excavation specialists?",
+          "options": [
+            "A. A total absence of marine shells despite links to a Roman trunk road",
+            "B. Evidence of ceremonial horse burials beneath the courtyard stones",
+            "C. An unusually large share of wild game alongside routine farm livestock"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. An unusually large share of wild game alongside routine farm livestock"
+          ],
+          "explanation": "Option A is false because hundreds of oyster shells were found, and Option B belongs to a different temple site near Cirencester; Option C matches the unexpectedly high ratio of wild red-deer venison and brown hare."
+        },
+        {
+          "number": 15,
+          "type": "FILL_BLANK",
+          "prompt": "Aerosol product visitors must not spray near open trenches to avoid tainting radiocarbon samples: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "repellent"
+          ],
+          "explanation": "Boot mud is scraped off on grates and suncream is allowed in the car park; aerosol insect repellent contaminates exposed charcoal lenses used in radiocarbon assays."
+        },
+        {
+          "number": 16,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Where is the Volunteer Induction and Hard-Hat Cabin located this season?",
+          "options": [
+            "A. Zone A (North-west corner beside the dry-stone wall)",
+            "B. Zone B (Directly east of the Main Viewing Deck by the oak tree)",
+            "C. Zone C (Low-lying hollow south-west of the Main Viewing Deck)",
+            "D. Zone D (Immediately west of the South Ticket Gate on the gravel apron)",
+            "E. Zone E (North-east ridge overlooking the Roman farm track)",
+            "F. Zone F (South-east meadow beside the farm water standpipe)"
+          ],
+          "accepted_answers": [
+            "D",
+            "D. Zone D (Immediately west of the South Ticket Gate on the gravel apron)"
+          ],
+          "explanation": "Although originally in the eastern paddock, the Volunteer Induction and Hard-Hat Cabin was relocated this season to Zone D, immediately west of the South Ticket Gate."
+        },
+        {
+          "number": 17,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Which zone contains the Hypocaust Bathhouse Trench?",
+          "options": [
+            "A. Zone A (North-west corner beside the dry-stone wall)",
+            "B. Zone B (Directly east of the Main Viewing Deck by the oak tree)",
+            "C. Zone C (Low-lying hollow south-west of the Main Viewing Deck)",
+            "D. Zone D (Immediately west of the South Ticket Gate on the gravel apron)",
+            "E. Zone E (North-east ridge overlooking the Roman farm track)",
+            "F. Zone F (South-east meadow beside the farm water standpipe)"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Zone A (North-west corner beside the dry-stone wall)"
+          ],
+          "explanation": "Visitors expect the bathhouse centrally, but radar located the Hypocaust Bathhouse Trench in the far north-west corner at Zone A beside the dry-stone wall."
+        },
+        {
+          "number": 18,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Where is the Public Finds-Washing and Pottery Sorting Marquee currently situated?",
+          "options": [
+            "A. Zone A (North-west corner beside the dry-stone wall)",
+            "B. Zone B (Directly east of the Main Viewing Deck by the oak tree)",
+            "C. Zone C (Low-lying hollow south-west of the Main Viewing Deck)",
+            "D. Zone D (Immediately west of the South Ticket Gate on the gravel apron)",
+            "E. Zone E (North-east ridge overlooking the Roman farm track)",
+            "F. Zone F (South-east meadow beside the farm water standpipe)"
+          ],
+          "accepted_answers": [
+            "F",
+            "F. Zone F (South-east meadow beside the farm water standpipe)"
+          ],
+          "explanation": "Zone C is a strong decoy because Finds-Washing stood there last spring before May rain turned it boggy; it now sits in Zone F beside the water standpipe in the south-east meadow."
+        },
+        {
+          "number": 19,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Which zone houses the Tessellated Mosaic Shelter?",
+          "options": [
+            "A. Zone A (North-west corner beside the dry-stone wall)",
+            "B. Zone B (Directly east of the Main Viewing Deck by the oak tree)",
+            "C. Zone C (Low-lying hollow south-west of the Main Viewing Deck)",
+            "D. Zone D (Immediately west of the South Ticket Gate on the gravel apron)",
+            "E. Zone E (North-east ridge overlooking the Roman farm track)",
+            "F. Zone F (South-east meadow beside the farm water standpipe)"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Zone B (Directly east of the Main Viewing Deck by the oak tree)"
+          ],
+          "explanation": "Older leaflets mislabelled this spot the Barn Store, which was dismantled in April; the Tessellated Mosaic Shelter now stands at Zone B east of the viewing deck by the oak tree."
+        },
+        {
+          "number": 20,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Where is the Geophysical Survey and Drone-Mapping Tent pitched?",
+          "options": [
+            "A. Zone A (North-west corner beside the dry-stone wall)",
+            "B. Zone B (Directly east of the Main Viewing Deck by the oak tree)",
+            "C. Zone C (Low-lying hollow south-west of the Main Viewing Deck)",
+            "D. Zone D (Immediately west of the South Ticket Gate on the gravel apron)",
+            "E. Zone E (North-east ridge overlooking the Roman farm track)",
+            "F. Zone F (South-east meadow beside the farm water standpipe)"
+          ],
+          "accepted_answers": [
+            "E",
+            "E. Zone E (North-east ridge overlooking the Roman farm track)"
+          ],
+          "explanation": "Kept away from the oak canopy at Zone B to avoid blocking GPS signals, the Geophysical Survey and Drone-Mapping Tent sits on the high north-east ridge at Zone E."
+        }
+      ]
+    },
+    {
+      "part": 3,
+      "title": "Part 3: Research Tutorial on Natural Clay Plasters for Indoor Humidity Buffering (Q21–30)",
+      "context": "You will hear two postgraduate building-science students, Freya and Tariq, reviewing pilot laboratory trials of unfired natural clay plasters with their dissertation supervisor, Dr. Lin.",
+      "script_turns": [
+        {
+          "speaker": "Dr. Lin",
+          "text": "Morning both — thanks for uploading your sorption spreadsheets before the seminar. Before we unpack your four pilot clay-plaster recipes, I'm curious what you made of last year's undergraduate dataset. Tariq, you seemed fairly scathing in your margin notes."
+        },
+        {
+          "speaker": "Tariq",
+          "text": "Well, initially I assumed their mediocre buffering numbers happened because they brushed a mineral lime-wash over the clay face, choking vapour entry. Actually, looking closer at Freya's permeability recalculation, that thin lime-wash barely knocked four percent off vapour flow."
+        },
+        {
+          "speaker": "Freya",
+          "text": "Exactly — the coating wasn't the culprit, and Dr. Lin confirmed they'd already sieve-graded the two quarry clays so baseline shrinkage was properly normalised. What really wrecked their curves was cycling the test chamber in frantic two-hour humidity pulses. Vapour barely diffused past the outer three millimetres before the chamber flipped dry again."
+        },
+        {
+          "speaker": "Tariq",
+          "text": "Right — that's why their graphs looked almost flat. Unless you run realistic daily cycles, you never engage the deeper micropore network; you're basically measuring shallow surface condensation instead of genuine moisture buffering."
+        },
+        {
+          "speaker": "Dr. Lin",
+          "text": "Spot on — diagnosing that methodological flaw saves you months of wasted lab time. Now, Tariq, I noticed a footnote in your draft suggesting we mix short synthetic acrylic fibres into our clay base to eliminate drying fissures. Want to defend that?"
+        },
+        {
+          "speaker": "Tariq",
+          "text": "Only because organic plant fibres can rot if a radiator pipe leaks behind the plaster, whereas acrylic micro-strands stay inert and stop shrinkage cracks cold."
+        },
+        {
+          "speaker": "Freya",
+          "text": "Do synthetic strands hurt tensile grip on brickwork, Dr. Lin? I wondered if they'd make the coat peel off."
+        },
+        {
+          "speaker": "Dr. Lin",
+          "text": "Mechanically, acrylic actually binds quite tightly to brick substrates, so adhesion isn't the objection. No, my issue is lifecycle integrity: the entire architectural justification for unfired earth plaster is zero-waste circularity — you can re-wet it fifty years later, trowel it onto a new partition, or return it cleanly to garden soil. Fold petrochemical polymers into the mix, and you sabotage its compostability overnight."
+        },
+        {
+          "speaker": "Tariq",
+          "text": "Fair point — scratch the acrylic idea, then. Let's move through the four all-natural pilot mixes we actually cast and tested in the environmental cabinet. First up is the chopped barley-straw and kaolin blend. From the literature review, I'd originally bet on barley straw finishing top."
+        },
+        {
+          "speaker": "Freya",
+          "text": "Me too, until I checked our high-humidity stress log. Even though it dried cleanly without hairline cracks, leaving unwashed barley straw at eighty-five percent relative humidity for seventy-two hours fed residual starch on the stalks — grey-green mould patches bloomed right across the sample face."
+        },
+        {
+          "speaker": "Dr. Lin",
+          "text": "Classic organic-nutrient trap when straw isn't heat-washed. What happened with your second recipe, the hemp-shiv and bentonite clay blend? Any surface chalking or delamination from the timber lath?"
+        },
+        {
+          "speaker": "Freya",
+          "text": "Actually, none of our four mixes delaminated from the timber lath — priming the laths with coarse clay slip completely solved that bond problem we saw in the Swiss study. With hemp-shiv and bentonite, the cured surface felt rock-solid and dust-free, yet because porous hemp hurds hoard mixing water, the slab took eleven days rather than our usual six days to reach handling strength — nearly twice the drying time, which builders on tight schedules will hate."
+        },
+        {
+          "speaker": "Tariq",
+          "text": "Which brings us to mix three: crushed cattail-fluff and illite clay. Honestly, I was sceptical about harvesting marsh cattail seed-fibres and expected shrinkage fractures everywhere. Instead, it delivered the highest moisture-buffering value across the whole matrix with zero visible shrinkage cracks whatsoever."
+        },
+        {
+          "speaker": "Dr. Lin",
+          "text": "Remarkable result — cattail's hollow cellulose filaments bridge micro-stresses brilliantly. And your fourth trial, the washed quartz-sand and pure montmorillonite blend?"
+        },
+        {
+          "speaker": "Tariq",
+          "text": "Complete disaster once we pushed the chamber dry. Without plant-fibre reinforcement, dropping below thirty percent relative humidity made the outer skin friable — it suffered heavy surface chalking and shed fine powder at the slightest fingertip brush."
+        },
+        {
+          "speaker": "Dr. Lin",
+          "text": "Clearly cattail-illite goes forward to full-scale wall testing. Now, where on campus should we mount the live test panels? Tariq, you favoured the south-facing student art studio?"
+        },
+        {
+          "speaker": "Tariq",
+          "text": "I did originally, mainly for realistic occupant breath humidity — plus I thought its wired wall hygrometers were plugged straight into the campus telemetry server, though I wondered if oil-paint solvents might degrade the clay."
+        },
+        {
+          "speaker": "Dr. Lin",
+          "text": "Don't fret about studio solvents — unfired clay minerals actually adsorb volatile organic compounds harmlessly without structural damage. However, Freya checked with Estates yesterday, and those wired studio hygrometers have been offline for recalibration since February anyway — we'll be bringing our own battery loggers wherever we set up."
+        },
+        {
+          "speaker": "Freya",
+          "text": "And there's a bigger scientific snag with the south studio: afternoon sun blasting through its tall glazing swings wall-surface temperature by twelve degrees. Because relative humidity shifts sharply with surface warmth even when absolute moisture stays constant, solar glare would muddy our sorption data. The north-facing archive corridor stays cool and thermally flat all day."
+        },
+        {
+          "speaker": "Dr. Lin",
+          "text": "Precisely — if we can't eliminate thermal drift, our moisture isotherms become unreadable noise. Let's install them in the north archive corridor instead."
+        },
+        {
+          "speaker": "Tariq",
+          "text": "Agreed. For panel thickness, standard gypsum skim coats sit around 6 millimetres, and I'd originally budgeted enough clay for 30 millimetres to maximise storage capacity."
+        },
+        {
+          "speaker": "Dr. Lin",
+          "text": "Cut that back. Fraunhofer institute experiments proved that over a normal twenty-four-hour cycle, active moisture exchange plateaus sharply beyond 18 millimetres. Packing clay past 18 millimetres simply loads unnecessary dead weight onto the corridor partition."
+        },
+        {
+          "speaker": "Freya",
+          "text": "18 millimetres it is — that also trims our material haulage nicely. Before we move to the corridor, we're running one final certification test under the Nordtest humidity protocol. Should I program twelve hours wet and twelve hours dry?"
+        },
+        {
+          "speaker": "Tariq",
+          "text": "Wait — no, I checked the official Nordtest specification last night. Unlike the two-hour undergraduate pulses or a balanced twelve-twelve split, the standard mandates exactly 8 hours at seventy-five percent humidity followed by sixteen hours at thirty-three percent."
+        },
+        {
+          "speaker": "Dr. Lin",
+          "text": "Correct — 8 hours high, sixteen low. One final lab detail: make sure water vapour enters strictly through the front exposed face of each test slab. Tariq mentioned brushing molten beeswax or silicone caulk around the timber rim."
+        },
+        {
+          "speaker": "Tariq",
+          "text": "Wouldn't beeswax seal the perimeter cleanly enough?"
+        },
+        {
+          "speaker": "Dr. Lin",
+          "text": "Beeswax hairline-cracks when the timber frame flexes, and fresh silicone releases acetic acid fumes that skew pH readings. Instead, wrap all four perimeter edges tightly with self-adhesive aluminium foil before you weigh the slabs."
+        }
+      ],
+      "questions": [
+        {
+          "number": 21,
+          "type": "MCQ",
+          "prompt": "What do Freya and Tariq implicitly agree was the main flaw in last year's undergraduate clay-plaster study?",
+          "options": [
+            "A. A mineral lime-wash finish blocked water vapour from entering the clay",
+            "B. Rapid humidity cycles prevented moisture from reaching deeper pore layers",
+            "C. Blending clays from two different quarries distorted shrinkage comparisons"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Rapid humidity cycles prevented moisture from reaching deeper pore layers"
+          ],
+          "explanation": "Option A is rejected because Tariq concedes the lime-wash cut permeability by only 4%, and Option C is ruled out because clays were sieve-graded to normalise shrinkage. Freya diagnoses the frantic 2-hour chamber cycles, and Tariq implicitly agrees ('Right — that's why their graphs looked almost flat')."
+        },
+        {
+          "number": 22,
+          "type": "MCQ",
+          "prompt": "Why does Dr. Lin reject Tariq's suggestion of adding synthetic acrylic fibres to prevent cracking?",
+          "options": [
+            "A. They cost substantially more than heat-washed agricultural straw",
+            "B. They weaken the mechanical bond between clay plaster and brickwork",
+            "C. Petrochemical strands destroy the plaster's reusable and compostable lifecycle"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Petrochemical strands destroy the plaster's reusable and compostable lifecycle"
+          ],
+          "explanation": "Dr. Lin explicitly rules out Option B (acrylic binds tightly to brickwork) and never cites cost (Option A); she rejects acrylic because petrochemical polymers ruin unfired earth plaster's re-wettability and soil compostability."
+        },
+        {
+          "number": 23,
+          "type": "MATCHING",
+          "prompt": "Match the chopped barley-straw and kaolin blend to its laboratory trial outcome:",
+          "options": [
+            "A. Suffered severe surface chalking and powder shedding below 30% relative humidity",
+            "B. Developed visible fungal spotting after 72 hours at 85% relative humidity",
+            "C. Delivered peak moisture-buffering performance with zero shrinkage fissures",
+            "D. Detached cleanly from the timber lath substrate during thermal cycling",
+            "E. Needed nearly twice the normal drying duration to attain handling strength"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Developed visible fungal spotting after 72 hours at 85% relative humidity"
+          ],
+          "explanation": "Although Tariq originally expected barley straw to finish top (decoy for C), Freya reveals unwashed starch on the stalks triggered grey-green mould patches after 72 hours at 85% RH (paraphrased as fungal spotting in B)."
+        },
+        {
+          "number": 24,
+          "type": "MATCHING",
+          "prompt": "Match the hemp-shiv and bentonite clay blend to its laboratory trial outcome:",
+          "options": [
+            "A. Suffered severe surface chalking and powder shedding below 30% relative humidity",
+            "B. Developed visible fungal spotting after 72 hours at 85% relative humidity",
+            "C. Delivered peak moisture-buffering performance with zero shrinkage fissures",
+            "D. Detached cleanly from the timber lath substrate during thermal cycling",
+            "E. Needed nearly twice the normal drying duration to attain handling strength"
+          ],
+          "accepted_answers": [
+            "E",
+            "E. Needed nearly twice the normal drying duration to attain handling strength"
+          ],
+          "explanation": "Freya explicitly rules out chalking (A) and timber-lath detachment (D, which only occurred in an external Swiss study); porous hemp hurds retained water so slabs took 11 days instead of 6 to cure (E)."
+        },
+        {
+          "number": 25,
+          "type": "MATCHING",
+          "prompt": "Match the crushed cattail-fluff and illite clay blend to its laboratory trial outcome:",
+          "options": [
+            "A. Suffered severe surface chalking and powder shedding below 30% relative humidity",
+            "B. Developed visible fungal spotting after 72 hours at 85% relative humidity",
+            "C. Delivered peak moisture-buffering performance with zero shrinkage fissures",
+            "D. Detached cleanly from the timber lath substrate during thermal cycling",
+            "E. Needed nearly twice the normal drying duration to attain handling strength"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Delivered peak moisture-buffering performance with zero shrinkage fissures"
+          ],
+          "explanation": "Despite Tariq's initial scepticism expecting fractures, cattail-fluff and illite achieved the highest moisture-buffering score across all mixes with zero visible shrinkage cracks (C)."
+        },
+        {
+          "number": 26,
+          "type": "MATCHING",
+          "prompt": "Match the washed quartz-sand and pure montmorillonite blend to its laboratory trial outcome:",
+          "options": [
+            "A. Suffered severe surface chalking and powder shedding below 30% relative humidity",
+            "B. Developed visible fungal spotting after 72 hours at 85% relative humidity",
+            "C. Delivered peak moisture-buffering performance with zero shrinkage fissures",
+            "D. Detached cleanly from the timber lath substrate during thermal cycling",
+            "E. Needed nearly twice the normal drying duration to attain handling strength"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Suffered severe surface chalking and powder shedding below 30% relative humidity"
+          ],
+          "explanation": "Lacking plant-fibre reinforcement, the mix turned friable below 30% RH, suffering heavy surface chalking and shedding fine powder on contact (A); Option D never occurred in any of their four primed mixes."
+        },
+        {
+          "number": 27,
+          "type": "MCQ",
+          "prompt": "Why do Freya and Dr. Lin prefer the north-facing archive corridor over the south-facing art studio for live wall tests?",
+          "options": [
+            "A. Steady ambient temperatures avoid solar heating distorting humidity measurements",
+            "B. Wired wall hygrometers in the corridor already stream directly to campus servers",
+            "C. Paint solvents in the art studio would chemically weaken the unfired clay"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Steady ambient temperatures avoid solar heating distorting humidity measurements"
+          ],
+          "explanation": "Option B is a decoy (the wired hygrometers are in the studio and offline for recalibration since February), and Option C is rejected by Dr. Lin (clay adsorbs VOCs harmlessly). Both Freya and Dr. Lin agree the cool north corridor avoids the 12-degree solar swings that confound sorption data."
+        },
+        {
+          "number": 28,
+          "type": "FILL_BLANK",
+          "prompt": "Agreed plaster thickness for the corridor test panels: ______ millimetres (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "18"
+          ],
+          "explanation": "6 millimetres is standard gypsum skim and 30 millimetres was Tariq's initial budget; Dr. Lin cites Fraunhofer findings that 24-hour moisture exchange plateaus beyond 18 millimetres."
+        },
+        {
+          "number": 29,
+          "type": "FILL_BLANK",
+          "prompt": "High-humidity exposure duration specified in the official Nordtest daily cycle: ______ hours (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "8"
+          ],
+          "explanation": "Two hours was the flawed undergraduate pulse and Freya mistakenly proposes 12 hours; Tariq corrects her from the Nordtest manual to 8 hours at 75% RH (followed by 16 hours low)."
+        },
+        {
+          "number": 30,
+          "type": "FILL_BLANK",
+          "prompt": "Material Dr. Lin tells the team to wrap around the panel rims to block edge vapour entry: ______ foil (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "aluminium"
+          ],
+          "explanation": "Beeswax cracks under frame flexing and silicone emits acetic acid fumes; Dr. Lin instructs them to seal all four perimeter edges with self-adhesive aluminium foil."
+        }
+      ]
+    },
+    {
+      "part": 4,
+      "title": "Part 4: Light Pollution Mitigation and Dark-Sky Reserve Economics (Q31–40)",
+      "context": "You will hear an environmental economics lecture analysing the unintended consequences of urban LED retrofits, ecological costs of artificial light at night, and the economics of certified dark-sky tourism.",
+      "script_turns": [
+        {
+          "speaker": "Prof. Alistair McAllister",
+          "text": "Good morning, everyone. Today's lecture examines an environmental externality we rarely price on municipal ledgers: artificial light at night, or ALAN, and the rapidly maturing economics of certified dark-sky reserves. Firstly, let's confront an unsettling technological paradox that caught urban planners completely off guard over the past decade. When local authorities across Europe and North America began swapping orange high-pressure sodium streetlights for solid-state white LEDs, treasury departments celebrated projected electricity savings of forty to sixty percent — and rightly noted that LED housings outlast fragile sodium bulbs even in salty coastal climates. Nevertheless, satellite radiometry reveals that global skyglow has actually intensified by nearly ten percent every year since the transition accelerated."
+        },
+        {
+          "speaker": "Prof. Alistair McAllister",
+          "text": "Why did an energy-saving luminaire make the night sky markedly brighter? Economists recognise this immediately as a textbook rebound effect, or Jevons paradox: slashing the running cost per lumen tempted cash-strapped councils and private developers to illuminate previously unlit roundabouts, car parks, and retail facades for longer hours. Compounding that behavioural expansion is atmospheric physics. Unlike narrow-band amber sodium lamps, standard cool-white LEDs emit a sharp peak of short-wavelength blue light, and blue wavelengths disperse disproportionately across suspended atmospheric dust and aerosols through Rayleigh scattering, projecting urban glare tens of kilometres into rural national parks."
+        },
+        {
+          "speaker": "Prof. Alistair McAllister",
+          "text": "Secondly, we must account for hidden ecological and agricultural spillovers that never show up on a council's street-lighting invoice. Nocturnal ecosystems evolved under four billion years of reliable lunar and solar rhythms. Notably, experimental meadow trials demonstrate that night-active pollinators — above all hawkmoths and related moths — suffer drastic foraging declines beneath unshielded luminaires, cutting wildflower fruit set by nearly a third. Remarkably, that nocturnal disruption doesn't stay confined to the dark: because fewer nocturnal flowers set seed and replenish nectar reserves, daytime bee visitation across the very same meadows drops measurably the following afternoon. Furthermore, arable agronomists have documented delayed autumnal leaf drop in roadside shelterbelts alongside retarded pod maturation and heightened autumn frost risk in photosensitive crops such as soybeans planted next to unshielded motorway floodlights."
+        },
+        {
+          "speaker": "Prof. Alistair McAllister",
+          "text": "Turning now to urban policy and public perception, lighting engineers repeatedly stress that curbing skyglow doesn't mean plunging towns into hazardous blackness. However, whenever a county council proposes part-night dimming between midnight and five a.m., resident forums almost invariably predict a surge in street crime and road accidents. In contrast to those understandable anxieties, a landmark peer-reviewed study across sixty-two British local authorities found no statistically meaningful rise in street offences, burglaries, or vehicle collisions along dimmed residential roads — nor did crime displace outward into adjacent fully lit retail parks. Good night-time visibility depends on uniform contrast and glare control, not blinding overhead wattage."
+        },
+        {
+          "speaker": "Prof. Alistair McAllister",
+          "text": "From an engineering standpoint, therefore, the remedy is remarkably straightforward: full-cutoff hoods that channel every lumen strictly downward below the horizontal plane, paired with warm amber-shifted diodes. While many urban councils settled on 4000 kelvin daylight-white LEDs during early rollouts — and later compromised at 3000 kelvin warm-white along arterial roads — dark-sky lighting engineers now stipulate a strict rural spectral ceiling of 2200 kelvin, eliminating almost all biologically disruptive blue scatter while preserving safe pedestrian colour cues."
+        },
+        {
+          "speaker": "Prof. Alistair McAllister",
+          "text": "Moving on to regional development, this shift in lighting discipline has unlocked an unexpected rural industry: certified dark-sky astrotourism. International Dark Sky Reserves — stretching from Northumberland and Bannau Brycheiniog in Britain to the vast Colorado Plateau in the United States — have effectively monetised an untouched nocturnal landscape. What makes astrotourism unusually valuable to rural economists is its counter-seasonal timing. Conventional mountain walking and coastal camping pack rural villages during July and August before collapsing abruptly every October. Consequently, because astronomical twilight arrives early between late autumn and early spring, stargazing lodges and rural guesthouses achieve dramatically steadier winter cash flow during months when beds would otherwise stand vacant and seasonal staff would be laid off."
+        },
+        {
+          "speaker": "Prof. Alistair McAllister",
+          "text": "That commercial dividend isn't handed out for a mere marketing slogan, however. Accreditation carries stringent, verifiable governance obligations. Rather than accepting a one-off pledge at the moment of designation, certifying bodies require participating parishes to log annual sky-brightness readings and maintain audited municipal fixture inventories tracking every public lamp inside the reserve buffer. Although reserves undergo an interim compliance check at five years, parishes are granted a maximum phase-out window of 10 years to retrofit legacy unshielded floodlights and non-compliant car-park poles — failing that benchmark risks formal revocation of reserve status."
+        },
+        {
+          "speaker": "Prof. Alistair McAllister",
+          "text": "Finally, we shouldn't treat dark-sky branding as an unalloyed windfall free of distributional friction. Unlike capital-heavy ski resorts or purpose-built observatories demanding costly telescope domes, public dark-sky conversion requires modest capital outlay — mostly shielded hoods, amber bulbs, and motion timers that keep farmyard security practical without harming livestock or winter crops. Yet rapid astrotourism popularity can inadvertently overheat fragile village property markets as outside investors convert cottages into short-term holiday lets, while convoys of visiting cars funnel headlight glare down narrow country lanes unless local planners pair reserve branding with evening shuttle buses and affordable-housing covenants. To summarise and in conclusion, treating the starry sky as a shared economic commons harmonises biodiversity, municipal energy thrift, and resilient winter livelihoods — provided rural communities govern tourism growth so residents benefit rather than getting priced out of their own dark skies."
+        }
+      ],
+      "questions": [
+        {
+          "number": 31,
+          "type": "FILL_BLANK",
+          "prompt": "Atmospheric physics mechanism causing short-wavelength blue LED emissions to spread urban glare far into rural areas: ______ scattering (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "Rayleigh"
+          ],
+          "explanation": "Prof. McAllister explains that short-wavelength blue light disperses disproportionately across suspended dust and aerosols through Rayleigh scattering (contrasted with narrow-band amber sodium emissions)."
+        },
+        {
+          "number": 32,
+          "type": "MCQ",
+          "prompt": "Why did replacing high-pressure sodium streetlights with white LEDs paradoxically intensify global skyglow?",
+          "options": [
+            "A. Solid-state white LEDs consume more grid power than legacy sodium lamps",
+            "B. Salt-air corrosion degrades LED lens housings faster than sodium fixtures",
+            "C. Lower running costs prompted wider illumination paired with stronger blue-light scatter"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Lower running costs prompted wider illumination paired with stronger blue-light scatter"
+          ],
+          "explanation": "Option A contradicts the lecture's 40–60% electricity savings and Option B is contradicted because LED housings outlast fragile sodium bulbs even in coastal climates; Option C accurately synthesises the Jevons rebound expansion plus blue-spectrum Rayleigh scatter."
+        },
+        {
+          "number": 33,
+          "type": "FILL_BLANK",
+          "prompt": "Night-active pollinators whose reduced foraging under unshielded streetlamps triggers a knock-on drop in daytime bee visits: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "moths",
+            "hawkmoths"
+          ],
+          "explanation": "Bees are daytime pollinators affected indirectly, whereas hawkmoths and related moths are the nocturnal pollinators whose foraging plunges beneath unshielded luminaires."
+        },
+        {
+          "number": 34,
+          "type": "FILL_BLANK",
+          "prompt": "Photosensitive arable crop cited as suffering delayed pod maturation near unshielded motorway floodlights: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "soybeans",
+            "soybean"
+          ],
+          "explanation": "Deciduous shelterbelts experience delayed leaf drop, while soybeans are the specific photosensitive agricultural crop suffering delayed pod maturation and frost vulnerability."
+        },
+        {
+          "number": 35,
+          "type": "MCQ",
+          "prompt": "What did the landmark survey of sixty-two British local authorities show about residential streets with part-night lighting reductions?",
+          "options": [
+            "A. Crime and collision figures showed no statistically meaningful increase",
+            "B. Road accidents dropped sharply as motorists slowed down on dimmer streets",
+            "C. Burglary rates shifted into neighbouring brightly lit commercial retail parks"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Crime and collision figures showed no statistically meaningful increase"
+          ],
+          "explanation": "Option B misrepresents the neutral collision finding and Option C is explicitly refuted ('nor did crime displace outward into adjacent fully lit retail parks'); Option A matches the finding of no statistically meaningful rise despite public fears."
+        },
+        {
+          "number": 36,
+          "type": "FILL_BLANK",
+          "prompt": "Strict rural colour-temperature ceiling stipulated by dark-sky engineers for amber LEDs: ______ kelvin (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "2200"
+          ],
+          "explanation": "4000 kelvin was early urban daylight-white and 3000 kelvin is the arterial warm-white compromise; engineers set a strict rural dark-sky ceiling of 2200 kelvin."
+        },
+        {
+          "number": 37,
+          "type": "FILL_BLANK",
+          "prompt": "Commercial benefit astrotourism delivers to rural guesthouses during dormant off-peak winter months: steadier winter ______ (NO MORE THAN TWO WORDS)",
+          "options": [],
+          "accepted_answers": [
+            "cash flow"
+          ],
+          "explanation": "Unlike July–August summer hiking peaks that collapse in October, autumn-to-spring astrotourism gives lodges and guesthouses dramatically steadier winter cash flow."
+        },
+        {
+          "number": 38,
+          "type": "FILL_BLANK",
+          "prompt": "Audited public record that accredited reserve parishes must maintain to track local streetlamps: municipal fixture ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "inventories",
+            "inventory"
+          ],
+          "explanation": "A one-off pledge is rejected as insufficient; alongside annual sky-brightness readings, parishes must maintain audited municipal fixture inventories."
+        },
+        {
+          "number": 39,
+          "type": "FILL_BLANK",
+          "prompt": "Maximum compliance window granted to designated reserves to replace legacy unshielded floodlights: ______ years (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "10"
+          ],
+          "explanation": "Five years is only the interim compliance review (and sky readings are logged annually); the full phase-out window to retrofit legacy floodlights is 10 years."
+        },
+        {
+          "number": 40,
+          "type": "MCQ",
+          "prompt": "What unintended local risk does the lecturer warn can arise from successful Dark Sky Reserve branding?",
+          "options": [
+            "A. Heavy municipal debt incurred to construct public observatory telescope domes",
+            "B. Local housing inflation from holiday lets alongside extra night-time headlight glare",
+            "C. Reduced winter farm output caused by strict bans on agricultural security lights"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Local housing inflation from holiday lets alongside extra night-time headlight glare"
+          ],
+          "explanation": "Option A is ruled out because dark-sky conversion needs only modest spending on hoods and timers rather than telescope domes, and Option C is rejected because motion-timed amber bulbs keep farmyard security intact without hurting crops; Option B captures both the holiday-let housing inflation and car-headlight glare risks."
+        }
+      ]
+    }
+  ]
+}

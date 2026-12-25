@@ -1,0 +1,501 @@
+{
+  "mock_number": 27,
+  "exam_standard": "2026 CD-IELTS",
+  "pool_type": "practice_bank",
+  "difficulty_tier": "hard_band9",
+  "slug": "academic-hard-practice-27",
+  "title": "Hard Practice 27 — Inca Stone-Fitting Joints, Bacterial Quorum Quenching & Carbon Leakage",
+  "exam_track": "Academic",
+  "duration_minutes": 60,
+  "passages_json": [
+    {
+      "id": "p1",
+      "title": "Passage 1: Hammer-Dressed Polygonal Andesite Ashlar Surviving Andean Earthquakes (Q1–13)",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "When devastating earthquakes tore through Cusco in May 1650 and again in May 1950, the seismic tally exposed an embarrassing architectural irony. Vaulted Spanish colonial churches, tiled monasteries, and civic arcades bound with lime-and-sand mortar ruptured along rigid masonry joints and collapsed into heaps of rubble. Directly beneath those shattered Baroque facades, however, the older dry-laid foundations erected by imperial Inca stonemasons—including the curved sanctuary wall of Qorikancha and the famed Hatun Rumiyoc palace corridor, anchored by its celebrated twelve-angled diorite stone—rode out the violent ground waves virtually unscathed. Spanning the tectonically restless margin where the oceanic Nazca plate plunges beneath South America, Inca engineers achieved extraordinary seismic endurance without using a single trowel of mortar. Early European chroniclers initially dismissed mortarless polygonal stonework as an archaic improvisation born of material scarcity, yet centuries of recurrent tremors gradually forced structural historians to reverse that patronising verdict."
+        },
+        {
+          "label": "B",
+          "text": "Understanding how pre-Hispanic artisans shaped multi-tonne boulders into precision interlocking puzzles without iron chisels, steel saws, or wheeled haulage long confounded archaeologists. That enigma was largely resolved through experimental fieldwork conducted by architectural historian Jean-Pierre Protzen at the imperial quarries of Rumiqolqa and Kachiqhata. Using locally gathered river cobbles of dense quartzite and fine-grained basalt as hand-held hammerstones, Protzen replicated authentic Inca tool marks on hard volcanic andesite within hours. Rather than carving sheared metallic grooves, masons relied on controlled kinetic pulverisation: vertical blows delivered near ninety degrees crushed brittle surface crystals to rough-block each stone, while glancing oblique taps planed away residual ridges to yield subtly pillowed faces. To match an incoming block against its seated neighbours, artisans repeatedly lowered and lifted stones during iterative dry-fitting trials, transferring damp clay or red ochre dust to pinpoint microscopic high spots until completed seams closed tighter than half a millimetre."
+        },
+        {
+          "label": "C",
+          "text": "The remarkable seismic resilience of dry-laid polygonal ashlar stems from an integrated geometric system rather than sheer monolithic bulk. First, monumental Inca walls rarely stand dead vertical; instead, they exhibit a deliberate inward inclination—termed batter—of roughly three to five degrees, shifting each wall's centre of gravity deeper into its supporting terrace or interior footprint. Second, builders graduated masonry mass from colossal basal boulders upward toward lighter crowning courses, dampening top-heavy inertial whip during lateral shaking. Third, and most decisively, multi-faceted interlocking joints pair concave recesses with matching convex facets so adjacent stones restrain one another across multiple planes. Unlike rigid mortared brickwork, which accumulates internal tensile stress until sudden brittle shear fractures cleave an entire facade, dry-fitted blocks undergo controlled micro-rocking and millimetre-scale sliding under seismic acceleration. That constrained motion dissipates destructive earthquake energy as harmless thermal heat via stone-on-stone Coulomb friction before gravity settles the blocks neatly back into alignment."
+        },
+        {
+          "label": "D",
+          "text": "Yet admiring only the sculpted exterior faces of Sacsayhuamán or Ollantaytambo overlooks an equally vital subterranean discipline: foundation and hydraulic engineering. Archaeological trenching beneath monumental Andean retaining terraces has revealed that imperial builders never laid heavy polygonal courses directly atop compressible topsoil or expansive highland clay. Instead, crews excavated deep trenches and compacted layered rubble-and-gravel subbases capable of distributing immense bearing loads while decoupling wall footings from uneven ground settlement. Equally critical was internal water management. Across the high Andes, torrential seasonal rainfall can saturate earthen terrace backfill, generating immense hydrostatic pressure that accelerates soil liquefaction during tremors. Inca civil engineers countered that hazard by packing porous stone chips, coarse sand filters, and concealed slab-lined weep drains directly behind stone facades. Without this hidden hydraulic evacuation network, even faultlessly dressed volcanic andesite walls would have bulged outward and toppled under waterlogged hillside loads long before a major earthquake struck."
+        },
+        {
+          "label": "E",
+          "text": "In recent decades, structural engineers in Lima, Tokyo, and Rome have subjected digital replicas of Inca masonry to discrete-element computational modelling and scaled shake-table excitations. Those simulations demonstrate that irregular polygonal ashlar consistently achieves higher out-of-plane stability than regular rectangular coursed masonry of identical total weight and stone strength. Because non-orthogonal vertices interrupt continuous vertical seam alignments, incipient sliding cracks are forced along tortuous zigzag paths that demand far greater ground acceleration to trigger collapse. Crucially, however, modern forensic models also expose an unglamorous vulnerability: Inca dry-stone walls are resilient rather than indestructible. Whenever municipal crews trench utility lines behind ancient footings, or when well-intentioned twentieth-century conservators inject rigid Portland cement into weathered seams to halt rainwater intrusion, the cement welds neighbouring stones into brittle clusters. Deprived of micro-sliding freedom, retrofitted wall segments lose their frictional energy-dissipation mechanism and suffer severe corner spalling during subsequent moderate tremors."
+        },
+        {
+          "label": "F",
+          "text": "These empirical findings have transformed both Andean heritage conservation and contemporary seismic design. Peruvian preservation protocols now strictly ban cementitious grouting across Inca stonework, mandating reversible dry-realignment interventions guided by high-resolution photogrammetry and terrestrial laser scanning to record every facet's original seating coordinates. Simultaneously, earthquake engineers developing low-cost retaining structures for seismically volatile developing regions are testing precast dry-stack concrete blocks cast with simplified polygonal interlocking keys, attempting to capture passive frictional damping without the prohibitive labour demands of hand-dressed volcanic rock. Even so, replicating the imperial Andean achievement carries a sobering lesson for modern construction. Every fitted boulder in Cusco embodied hundreds of hours of patient kinetic percussion and coordinated timber-roller haulage mobilised under the state's rotational labour levy—reminding contemporary designers that seismic durability depends as heavily on disciplined drainage, granular foundations, and artisanal care as on advanced materials."
+        }
+      ],
+      "questions": [
+        {
+          "number": 1,
+          "type": "TFNG",
+          "prompt": "Early colonial chroniclers immediately appreciated that mortarless Andean walls withstood ground shaking far better than lime-bound European masonry.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["FALSE"],
+          "explanation": "Paragraph A states that early European chroniclers initially dismissed mortarless polygonal stonework as an archaic improvisation, reversing that judgment only after centuries of recurrent tremors."
+        },
+        {
+          "number": 2,
+          "type": "TFNG",
+          "prompt": "Protzen's field experiments proved that Inca stonemasons shaped dense volcanic blocks through controlled surface crushing with harder river cobbles rather than iron tools.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["TRUE"],
+          "explanation": "Paragraph B explains that Protzen replicated Inca tool marks on hard volcanic andesite using quartzite and basalt river-cobble hammerstones through controlled kinetic pulverisation, without iron chisels."
+        },
+        {
+          "number": 3,
+          "type": "TFNG",
+          "prompt": "Quarry workers at Rumiqolqa harnessed teams of domesticated llamas to haul multi-tonne boulders along paved mountain causeways.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["NOT GIVEN"],
+          "explanation": "Paragraph B notes the absence of wheeled haulage at Rumiqolqa and Kachiqhata and Paragraph F mentions coordinated timber-roller haulage, but neither mentions domesticated llamas dragging boulders."
+        },
+        {
+          "number": 4,
+          "type": "TFNG",
+          "prompt": "Computational tests indicate that multi-sided polygonal courses resist outward collapse more effectively than rectangular blocks of matching weight because angled junctions break up straight crack lines.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["TRUE"],
+          "explanation": "Paragraph E reports that discrete-element simulations show irregular polygonal ashlar achieves higher out-of-plane stability than rectangular courses of identical weight because non-orthogonal vertices force cracks along zigzag paths."
+        },
+        {
+          "number": 5,
+          "type": "TFNG",
+          "prompt": "Sealing aged dry-stone seams with rigid Portland cement enhances earthquake safety by blocking rainwater while preserving sliding flexibility.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["FALSE"],
+          "explanation": "Paragraph E explains that injecting rigid Portland cement welds neighbouring stones together, destroying their frictional energy-dissipation mechanism and causing severe corner spalling in later tremors."
+        },
+        {
+          "number": 6,
+          "type": "FILL_BLANK",
+          "prompt": "Hard volcanic rock successfully dressed by Protzen using quartzite and basalt river cobbles during quarry replications: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["andesite"],
+          "explanation": "Paragraph B notes that Protzen replicated authentic Inca tool marks on hard volcanic andesite using river-cobble hammerstones."
+        },
+        {
+          "number": 7,
+          "type": "FILL_BLANK",
+          "prompt": "Architectural term describing the intentional three-to-five-degree inward lean of monumental Inca masonry walls: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["batter"],
+          "explanation": "Paragraph C defines the deliberate inward inclination of three to five degrees in Inca walls as batter."
+        },
+        {
+          "number": 8,
+          "type": "FILL_BLANK",
+          "prompt": "Physical damping force that converts seismic kinetic energy into harmless heat as dry-fitted blocks slide slightly against one another: Coulomb ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["friction"],
+          "explanation": "Paragraph C states that constrained micro-rocking and sliding dissipate earthquake energy as heat via stone-on-stone Coulomb friction."
+        },
+        {
+          "number": 9,
+          "type": "FILL_BLANK",
+          "prompt": "Compacted rubble-and-gravel foundation layers installed beneath monumental terrace walls to distribute loads evenly: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["subbases"],
+          "explanation": "Paragraph D reports that Inca crews excavated deep trenches and compacted layered rubble-and-gravel subbases beneath retaining terraces."
+        },
+        {
+          "number": 10,
+          "type": "FILL_BLANK",
+          "prompt": "Digital imaging method paired with terrestrial laser scanning under modern Peruvian protocols to document stone coordinates before dry realignment: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["photogrammetry"],
+          "explanation": "Paragraph F notes that Peruvian preservation protocols mandate reversible dry-realignment guided by high-resolution photogrammetry and laser scanning."
+        },
+        {
+          "number": 11,
+          "type": "MCQ",
+          "prompt": "According to Paragraph C, what primary mechanical advantage allowed dry-fitted Inca walls to outperform lime-mortared Spanish facades during severe earthquakes?",
+          "options": [
+            "A. Lime mortar dissolved rapidly in dry high-altitude air before tremors occurred",
+            "B. Heavier upper stone courses compressed basal layers into an immovable monolith",
+            "C. Constrained micro-rocking and frictional sliding dissipated seismic energy instead of building brittle tension",
+            "D. Hidden wooden dowels locked each diagonal face together across vertical wall planes"
+          ],
+          "accepted_answers": ["C", "C. Constrained micro-rocking and frictional sliding dissipated seismic energy instead of building brittle tension"],
+          "explanation": "Paragraph C contrasts rigid mortared walls that suffer brittle shear fractures with dry-fitted blocks whose micro-rocking and sliding dissipate energy via Coulomb friction."
+        },
+        {
+          "number": 12,
+          "type": "MCQ",
+          "prompt": "What structural threat did the gravel filters and concealed weep drains described in Paragraph D primarily prevent?",
+          "options": [
+            "A. Water-saturated terrace backfill exerting destabilising hydrostatic pressure during rainfall and tremors",
+            "B. Subterranean mineral springs corroding the basalt hammerstone marks along basal stones",
+            "C. Deep highland frost splitting hollow precast drainage blocks apart during winter nights",
+            "D. Deep agricultural tree roots prying individual diorite blocks out of palace corridors"
+          ],
+          "accepted_answers": ["A", "A. Water-saturated terrace backfill exerting destabilising hydrostatic pressure during rainfall and tremors"],
+          "explanation": "Paragraph D explains that stone chips, sand filters, and concealed weep drains prevented torrential rain from saturating backfill and generating destructive hydrostatic pressure during tremors."
+        },
+        {
+          "number": 13,
+          "type": "MCQ",
+          "prompt": "What concluding perspective does the writer offer in Paragraph F regarding modern attempts to imitate Inca polygonal masonry?",
+          "options": [
+            "A. Precast concrete blocks cannot replicate Coulomb friction under any seismic loading condition",
+            "B. Peruvian conservation agencies now authorise limited Portland cement grouting on non-royal terraces",
+            "C. Volcanic andesite quarries around Cusco were completely exhausted during the colonial period",
+            "D. Long-term seismic resilience rests on patient craft, drainage, and foundations rather than materials alone"
+          ],
+          "accepted_answers": ["D", "D. Long-term seismic resilience rests on patient craft, drainage, and foundations rather than materials alone"],
+          "explanation": "Paragraph F concludes that Inca walls remind contemporary designers that seismic durability depends as heavily on disciplined drainage, granular foundations, and artisanal care as on advanced materials."
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "title": "Passage 2: Enzymatic Signal Disruption Preventing Pathogenic Biofilm Virulence (Q14–26)",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Across modern intensive-care wards and chronic-wound clinics, persistent infections caused by opportunistic pathogens such as Pseudomonas aeruginosa and Staphylococcus aureus rarely involve isolated, free-swimming bacterial cells. Once microbes anchor onto urinary catheters, prosthetic heart valves, or thick cystic-fibrosis pulmonary mucus, they encase themselves inside a self-secreted extracellular polymeric matrix known as a biofilm. Shielded inside this hydrated slimy fortress, embedded bacteria evade host immune phagocytes and exhibit antibiotic tolerance up to one thousand times greater than planktonic counterparts. Conventional bactericidal drugs seek to eradicate invaders outright by rupturing cell membranes or halting ribosomal protein synthesis, yet that lethal assault imposes relentless Darwinian selection pressure that rapidly rewards resistant mutants. Seeking a less escalatory clinical strategy, microbiologists over the past two decades have developed quorum quenching—an anti-virulence paradigm aimed at jamming bacterial communication networks rather than killing the microbes directly."
+        },
+        {
+          "label": "B",
+          "text": "Quorum quenching targets a sophisticated population-census mechanism termed quorum sensing. Individual bacteria continually synthesise and release small diffusible signal molecules called autoinducers—predominantly N-acyl homoserine lactones (AHLs) in Gram-negative pathogens and modified short oligopeptides in Gram-positive species. While a colonising foothold remains sparse, these chemical messengers drift away into surrounding fluids without physiological consequence. Once bacterial numbers surpass a critical local density threshold, however, ambient autoinducer concentrations spike sharply, entering neighbouring cells to bind specialised transcriptional receptor proteins such as LasR in P. aeruginosa. That binding event flips hundreds of coordinated virulence genes in unison, prompting the colony to secrete tissue-dissolving proteases, erect dense biofilm scaffolding, and release toxic pyocyanin pigments. By withholding offensive weaponry until reinforcements reach overwhelming numerical strength, pathogens avoid provoking premature host immune clearance while the pioneer colony is still vulnerable."
+        },
+        {
+          "label": "C",
+          "text": "Disrupting bacterial chatter is hardly a recent human invention; enzymatic signal interception evolved billions of years ago as competitive chemical warfare among rival soil microbes, marine macroalgae, and terrestrial plant roots competing for limited surface niches. Biochemists currently classify natural AHL-degrading quorum-quenching enzymes into three principal catalytic families. Lactonases hydrolyse the ester bond of the core homoserine lactone ring, rendering the signal unrecognisable to target receptors; acylases irreversibly sever the amide linkage between the fatty-acid tail and the lactone ring; and oxidoreductases chemically modify the carbon chain without cleaving the ring itself. Crucially, because all three catalytic classes intercept freely diffusing autoinducers in the extracellular space, they bypass two notorious pharmacokinetic barriers that cripple standard small-molecule antibiotics: they need neither traverse impermeable bacterial outer membranes nor outrun multidrug efflux pumps that actively expel foreign drugs from the cytoplasm."
+        },
+        {
+          "label": "D",
+          "text": "Early advocates hailed enzymatic signal disruption as an effectively evolution-proof therapy, reasoning that disarming toxins and biofilm assembly without suppressing cell division should eliminate selection pressure for drug resistance. Subsequent serial-passage evolutionary experiments by microbiologist Thomas Wood and collaborators, however, have tempered that optimistic assumption considerably. When bacteria inhabit nutrient-scarce host niches where quorum-regulated extracellular proteases are strictly required to digest surrounding proteins into absorbable amino acids, silencing quorum sensing indirectly starves the population—restoring vigorous selection for receptor mutations or signal-independent metabolic bypasses. Moreover, quorum-silenced microbes inside polymicrobial wound communities can behave as opportunistic social cheaters, conserving personal biosynthetic energy while harvesting nutrients liberated by cooperative neighbours. Far from freezing bacterial evolution in place, signal quenching reshapes microbial fitness landscapes in subtle, context-dependent ways that clinicians must anticipate carefully when designing combination protocols."
+        },
+        {
+          "label": "E",
+          "text": "Translating fragile soil-derived enzymes from laboratory flasks onto hospital devices introduces equally demanding biochemical engineering challenges. Native bacterial lactonases typically unfold rapidly at human body temperature, succumb to proteolytic degradation by host tissue enzymes, and risk provoking systemic immune hypersensitivity if infused intravenously. To sidestep bloodstream immunogenicity altogether, bioengineers have focused on covalent immobilisation, anchoring hyper-stable catalytic variants directly onto solid medical biomaterials. Standout candidates include engineered forms of SsoPox, a rugged lactonase originally isolated from hyperthermophilic archaea thriving in near-boiling volcanic vents that retains catalytic potency after steam autoclaving and prolonged clinical storage. In preclinical porcine burn-wound dressings and murine catheter trials, SsoPox-functionalised silicone and hydrogel coatings reduced P. aeruginosa biofilm biomass by more than eighty percent while re-sensitising stubborn colonies to conventional beta-lactam antibiotics that had previously proved clinically ineffective."
+        },
+        {
+          "label": "F",
+          "text": "Even with compelling animal-model efficacy, bringing quorum-quenching coatings through human pharmaceutical licensing presents an awkward regulatory mismatch. Approval frameworks historically evaluate anti-infective candidates by measuring swift reductions in viable bacterial colony counts, whereas an anti-virulence enzyme leaves live—albeit behaviourally pacified—microbes detectable on clinical swabs unless deployed as a dual adjuvant alongside traditional antibiotics. Outside human hospitals, by contrast, commercial adoption is accelerating rapidly without comparable clinical-trial friction. Shrimp and finfish aquaculture hatcheries increasingly incorporate lactonase-secreting probiotic strains into larval rearing tanks to suppress lethal Vibrio epidemics without leaving regulated antibiotic residues in harvested seafood. Similarly, coastal desalination engineers coat reverse-osmosis filtration membranes with immobilised acylases to impede microbial biofouling, substantially lowering chemical cleaning intervals, membrane replacement costs, and pumping energy expenditure across industrial water-treatment plants."
+        }
+      ],
+      "questions": [
+        {
+          "number": 14,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the best heading for Paragraph B (Bacterial Quorum Quenching):",
+          "options": [
+            "i. Regulatory approval hurdles in medicine alongside rapid industrial uptake",
+            "ii. Why disabling microbial signals may still generate evolutionary resistance",
+            "iii. Stabilising heat-tolerant enzymes on medical surfaces to avoid systemic risks",
+            "iv. Population-density signalling that synchronises collective bacterial virulence",
+            "v. Extracellular enzymatic pathways that dismantle diffusing bacterial messengers",
+            "vi. Evidence that bactericidal antibiotics eradicate biofilms faster than enzyme adjuvants"
+          ],
+          "accepted_answers": ["iv", "iv. Population-density signalling that synchronises collective bacterial virulence"],
+          "explanation": "Paragraph B explains how autoinducers accumulate past a cell-density threshold to bind receptors like LasR and switch on coordinated virulence and biofilm genes."
+        },
+        {
+          "number": 15,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the best heading for Paragraph D (Bacterial Quorum Quenching):",
+          "options": [
+            "i. Regulatory approval hurdles in medicine alongside rapid industrial uptake",
+            "ii. Why disabling microbial signals may still generate evolutionary resistance",
+            "iii. Stabilising heat-tolerant enzymes on medical surfaces to avoid systemic risks",
+            "iv. Population-density signalling that synchronises collective bacterial virulence",
+            "v. Extracellular enzymatic pathways that dismantle diffusing bacterial messengers",
+            "vi. Evidence that bactericidal antibiotics eradicate biofilms faster than enzyme adjuvants"
+          ],
+          "accepted_answers": ["ii", "ii. Why disabling microbial signals may still generate evolutionary resistance"],
+          "explanation": "Paragraph D details Thomas Wood's experiments showing that nutrient scarcity and social cheating can reintroduce selective pressure for resistance despite non-lethal signal quenching."
+        },
+        {
+          "number": 16,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the best heading for Paragraph E (Bacterial Quorum Quenching):",
+          "options": [
+            "i. Regulatory approval hurdles in medicine alongside rapid industrial uptake",
+            "ii. Why disabling microbial signals may still generate evolutionary resistance",
+            "iii. Stabilising heat-tolerant enzymes on medical surfaces to avoid systemic risks",
+            "iv. Population-density signalling that synchronises collective bacterial virulence",
+            "v. Extracellular enzymatic pathways that dismantle diffusing bacterial messengers",
+            "vi. Evidence that bactericidal antibiotics eradicate biofilms faster than enzyme adjuvants"
+          ],
+          "accepted_answers": ["iii", "iii. Stabilising heat-tolerant enzymes on medical surfaces to avoid systemic risks"],
+          "explanation": "Paragraph E discusses immobilising rugged hyperthermophilic archaeal lactonases such as SsoPox onto catheters and hydrogels to bypass systemic immune risks and heat instability."
+        },
+        {
+          "number": 17,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the best heading for Paragraph F (Bacterial Quorum Quenching):",
+          "options": [
+            "i. Regulatory approval hurdles in medicine alongside rapid industrial uptake",
+            "ii. Why disabling microbial signals may still generate evolutionary resistance",
+            "iii. Stabilising heat-tolerant enzymes on medical surfaces to avoid systemic risks",
+            "iv. Population-density signalling that synchronises collective bacterial virulence",
+            "v. Extracellular enzymatic pathways that dismantle diffusing bacterial messengers",
+            "vi. Evidence that bactericidal antibiotics eradicate biofilms faster than enzyme adjuvants"
+          ],
+          "accepted_answers": ["i", "i. Regulatory approval hurdles in medicine alongside rapid industrial uptake"],
+          "explanation": "Paragraph F contrasts regulatory obstacles for human anti-virulence trials with swift commercial adoption in aquaculture hatcheries and desalination plants."
+        },
+        {
+          "number": 18,
+          "type": "TFNG",
+          "prompt": "Because quorum-quenching enzymes must cross bacterial cell walls to function, multidrug efflux pumps routinely neutralise their activity.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["FALSE"],
+          "explanation": "Paragraph C explicitly states that all three enzyme classes act in the extracellular space on diffusing signals, so they neither need to penetrate outer membranes nor outrun multidrug efflux pumps."
+        },
+        {
+          "number": 19,
+          "type": "TFNG",
+          "prompt": "In resource-limited environments where secreted digestive enzymes sustain growth, interrupting quorum signals can indirectly penalise bacterial survival and promote resistant variants.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["TRUE"],
+          "explanation": "Paragraph D explains that in nutrient-scarce host niches requiring quorum-regulated proteases to digest proteins, silencing signalling starves cells and restores selection for resistant mutations."
+        },
+        {
+          "number": 20,
+          "type": "TFNG",
+          "prompt": "European drug regulators have already granted accelerated clinical approval for intravenous SsoPox formulations targeting hospital sepsis.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["NOT GIVEN"],
+          "explanation": "Paragraph E mentions systemic immunogenicity risks of intravenous infusion and preclinical animal trials for surface coatings, while Paragraph F notes regulatory bottlenecks, with no mention of European approval for intravenous SsoPox."
+        },
+        {
+          "number": 21,
+          "type": "FILL_BLANK",
+          "prompt": "Small diffusible chemical messengers continuously released by bacteria to monitor local colony density: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["autoinducers"],
+          "explanation": "Paragraph B identifies the small diffusible signal molecules continually synthesised by individual bacteria as autoinducers."
+        },
+        {
+          "number": 22,
+          "type": "FILL_BLANK",
+          "prompt": "Family of natural quorum-quenching enzymes that deactivate Gram-negative AHL signals by hydrolysing the ester bond in the core ring: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["lactonases"],
+          "explanation": "Paragraph C defines lactonases as the enzyme family that hydrolyses the ester bond of the core homoserine lactone ring."
+        },
+        {
+          "number": 23,
+          "type": "FILL_BLANK",
+          "prompt": "Heat-resistant archaeal lactonase originally harvested from volcanic vents and bonded onto medical catheters and hydrogels: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["SsoPox"],
+          "explanation": "Paragraph E identifies engineered forms of SsoPox, isolated from hyperthermophilic archaea in volcanic vents, as standout immobilised enzyme candidates."
+        },
+        {
+          "number": 24,
+          "type": "FILL_BLANK",
+          "prompt": "Undesirable microbial accumulation on industrial reverse-osmosis desalination membranes slowed by immobilised acylases: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["biofouling"],
+          "explanation": "Paragraph F reports that desalination engineers coat reverse-osmosis membranes with immobilised acylases to impede microbial biofouling."
+        },
+        {
+          "number": 25,
+          "type": "MCQ",
+          "prompt": "Why do existing pharmaceutical licensing frameworks pose a hurdle for stand-alone quorum-quenching drugs in Paragraph F?",
+          "options": [
+            "A. Immobilised archaeal enzymes permanently sterilise beneficial commensal gut bacteria",
+            "B. Pacified microbes still appear alive on diagnostic swabs even when virulence has been suppressed",
+            "C. Conventional beta-lactam antibiotics chemically denature lactonases upon simultaneous administration",
+            "D. Porcine burn-wound experiments showed no measurable reduction in biofilm biomass"
+          ],
+          "accepted_answers": ["B", "B. Pacified microbes still appear alive on diagnostic swabs even when virulence has been suppressed"],
+          "explanation": "Paragraph F notes that regulators traditionally judge antimicrobials by rapid drops in viable colony counts, whereas anti-virulence enzymes leave live but pacified microbes detectable on swabs."
+        },
+        {
+          "number": 26,
+          "type": "MCQ",
+          "prompt": "What social dynamic in mixed-species wounds complicates quorum-quenching outcomes according to Paragraph D?",
+          "options": [
+            "A. Gram-positive bacteria begin secreting Gram-negative lactone rings to restore virulence",
+            "B. Host immune phagocytes rapidly digest hydrogel coatings whenever proteases disappear",
+            "C. Signal-silenced bacteria can act as metabolic free-riders exploiting cooperative neighbours",
+            "D. All colonising pathogens halt cell division immediately after receptor binding ceases"
+          ],
+          "accepted_answers": ["C", "C. Signal-silenced bacteria can act as metabolic free-riders exploiting cooperative neighbours"],
+          "explanation": "Paragraph D observes that quorum-silenced microbes inside polymicrobial wound communities can act as opportunistic social cheaters conserving energy while exploiting nutrients freed by cooperative neighbours."
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "title": "Passage 3: Cross-Border Emissions Leakage Under Unilateral Industrial Carbon Caps (Q27–40)",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "When an ambitious economic bloc such as the European Union imposes binding emissions caps on heavy industry while major trading partners maintain minimal or zero carbon pricing, domestic producers of energy-intensive, trade-exposed commodities—steel, clinker cement, primary aluminium, and nitrogenous fertilisers—confront an immediate cost wedge. Environmental economists define the resulting systemic vulnerability as carbon leakage: emissions abated inside the regulated territory are partially, wholly, or even more than offset by expanding industrial output across lightly regulated jurisdictions. If a European electric-arc steel mill forfeits export contracts to an unregulated coal-fired blast furnace overseas, unilateral climate stringency risks inflating aggregate planetary greenhouse-gas output while hollowing out regional manufacturing employment. Resolving that tension between local regulatory ambition and borderless commodity trade has emerged as one of the defining policy dilemmas of global industrial decarbonisation."
+        },
+        {
+          "label": "B",
+          "text": "Economic theory distinguishes three separate mechanisms governing how unilateral carbon caps ripple across international supply chains. Public debate overwhelmingly concentrates on the competitiveness channel, through which higher compliance expenses erode domestic market share or redirect fresh capital expenditure toward jurisdictions with permissive climate rules. Yet multi-region computable general-equilibrium models highlight two equally consequential indirect pathways. Via the energy-market channel, declining fossil-fuel consumption within a carbon-capped economy depresses global prices for thermal coal, crude oil, and liquefied natural gas, inadvertently subsidising heavier hydrocarbon combustion in uncapped nations. Conversely, the technology-spillover channel can generate negative leakage: sustained carbon pricing accelerates commercial breakthroughs—such as hydrogen direct-reduced ironmaking or inert-anode aluminium smelting—whose declining capital costs subsequently diffuse internationally, pulling foreign industrial emissions downward even in countries lacking domestic carbon levies."
+        },
+        {
+          "label": "C",
+          "text": "For nearly two decades, industrial trade associations brandished ex-ante equilibrium forecasts predicting severe leakage rates of twenty to forty percent under unilateral pricing, securing billions of euros in free pollution allowances under the European Union Emissions Trading System (EU ETS). Yet retrospective econometric audits examining Phases I through III of the EU ETS—including landmark plant-level evaluations by Ralf Martin, Mirabelle Muûls, and Ulrich Wagner—uncovered strikingly modest realised leakage, typically registering below five percent across most manufacturing subsectors. Several tangible economic frictions inhibit rapid industrial flight: multi-billion-dollar sunk capital embedded in integrated mills, steep maritime freight costs for dense bulk commodities such as cement, logistical proximity to exacting automotive buyers, and sticky regional ecosystems of specialised engineers. Nevertheless, economists caution against overinterpreting that tranquil historical record: EU permit prices lingered well below thirty euros per tonne prior to 2021, leaving untested whether leakage escalates nonlinearly once carbon prices persist above eighty or one hundred euros."
+        },
+        {
+          "label": "D",
+          "text": "Until recently, policymakers contained competitiveness losses predominantly by distributing free emission allowances benchmarked to each sector's cleanest installations. Although free allocation cushions domestic profit margins in the short term, it systematically blunts the downstream carbon price signal: construction firms and automakers face no material surcharge when selecting emission-heavy primary steel over recycled scrap or low-carbon alternatives, depriving green metallurgy of reliable buyer demand. Seeking to preserve industrial parity without weakening decarbonisation incentives, the European Union enacted the world's first Carbon Border Adjustment Mechanism (CBAM). Under this staged regime, importers of steel, cement, aluminium, fertilisers, electricity, and hydrogen must purchase certificates matching the EU ETS carbon price on verified embedded emissions, while free domestic allowances are progressively phased out by 2034. In principle, border equalisation encourages exporting states to enact domestic carbon pricing so fiscal revenues remain at home rather than accruing to European customs coffers."
+        },
+        {
+          "label": "E",
+          "text": "Trade jurists and supply-chain auditors, however, warn that unilateral border levies introduce subtle evasion dynamics and acute geopolitical friction. Prominent among compliance loopholes is resource shuffling: an exporting conglomerate operating both hydroelectric and coal-fired aluminium smelters can selectively allocate its cleanest low-carbon ingots to European buyers while rerouting high-emission coal-smelted output to unregulated Asian markets—satisfying European border verification on paper without cutting global emissions by a single tonne. Furthermore, calculating auditable installation-level carbon intensity across fragmented multi-tier supply chains imposes heavy administrative overhead on small and medium-sized exporters across emerging economies. Officials in India, Brazil, and South Africa have consequently denounced unilateral border charges as thinly disguised green protectionism incompatible with the United Nations principle of common but differentiated responsibilities, warning of retaliatory tariffs and formal challenges before the World Trade Organization."
+        },
+        {
+          "label": "F",
+          "text": "Against this contentious backdrop, many public-finance and climate scholars conclude that border carbon adjustments represent an indispensable tactical safeguard against high-price leakage rather than a self-sufficient global solution. Relying exclusively on punitive customs barriers risks poisoning multilateral climate diplomacy precisely when industrialising economies require affordable transition capital to retire young coal-fired steel and cement capacity. A sturdier international framework—building on Nobel laureate William Nordhaus's proposal for cooperative climate clubs—would combine harmonised emissions-accounting protocols with plurilateral compacts that recycle border-levy proceeds into concessional grid financing and clean-process technology transfers for lower-income trading partners. Ultimately, durable global industrial decarbonisation cannot be secured merely by policing embedded carbon at national ports; lasting progress requires aligning trade architecture with shared innovation so low-emission production becomes the cheapest worldwide standard rather than a fortified regional enclave."
+        }
+      ],
+      "questions": [
+        {
+          "number": 27,
+          "type": "YNNG",
+          "prompt": "Strict carbon caps adopted by a single region can unintentionally raise worldwide greenhouse-gas output if cleaner local factories lose business to higher-emitting overseas rivals.",
+          "options": ["YES", "NO", "NOT GIVEN"],
+          "accepted_answers": ["YES"],
+          "explanation": "Paragraph A explains that if a European electric-arc steel mill loses contracts to an unregulated coal-fired furnace overseas, unilateral stringency risks inflating aggregate planetary greenhouse-gas output."
+        },
+        {
+          "number": 28,
+          "type": "YNNG",
+          "prompt": "Equilibrium trade models indicate that every economic pathway triggered by unilateral carbon pricing necessarily pushes foreign emissions upward.",
+          "options": ["YES", "NO", "NOT GIVEN"],
+          "accepted_answers": ["NO"],
+          "explanation": "Paragraph B notes that the technology-spillover channel can generate negative leakage, lowering foreign industrial emissions as clean-process breakthroughs diffuse globally."
+        },
+        {
+          "number": 29,
+          "type": "YNNG",
+          "prompt": "Retrospective firm-level analyses revealed that actual industrial leakage during the opening three phases of the EU ETS proved far smaller than earlier model predictions cited by industry lobbies.",
+          "options": ["YES", "NO", "NOT GIVEN"],
+          "accepted_answers": ["YES"],
+          "explanation": "Paragraph C contrasts ex-ante forecasts of 20 to 40 percent leakage cited by trade associations with retrospective audits by Martin, Muûls, and Wagner finding realised leakage typically below five percent."
+        },
+        {
+          "number": 30,
+          "type": "YNNG",
+          "prompt": "A World Trade Organization dispute panel has already issued a formal ruling declaring the European Union's border carbon levy illegal.",
+          "options": ["YES", "NO", "NOT GIVEN"],
+          "accepted_answers": ["NOT GIVEN"],
+          "explanation": "Paragraph E states that India, Brazil, and South Africa have warned of retaliatory tariffs and formal challenges at the World Trade Organization, without mentioning any existing ruling."
+        },
+        {
+          "number": 31,
+          "type": "YNNG",
+          "prompt": "The writer argues that policing embedded carbon through unilateral customs tariffs alone offers an adequate long-term strategy for decarbonising global heavy industry.",
+          "options": ["YES", "NO", "NOT GIVEN"],
+          "accepted_answers": ["NO"],
+          "explanation": "Paragraph F explicitly states that border adjustments are not a self-sufficient global solution and that durable decarbonisation cannot be secured merely by policing embedded carbon at national ports."
+        },
+        {
+          "number": 32,
+          "type": "FILL_BLANK",
+          "prompt": "Term used by environmental economists when emissions cuts inside a capped jurisdiction are offset by rising industrial output elsewhere: carbon ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["leakage"],
+          "explanation": "Paragraph A defines this systemic vulnerability as carbon leakage."
+        },
+        {
+          "number": 33,
+          "type": "FILL_BLANK",
+          "prompt": "Sea transport expense that helps discourage manufacturers of dense bulk materials like cement from relocating production abroad: steep maritime ______ costs (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["freight"],
+          "explanation": "Paragraph C cites steep maritime freight costs for dense bulk commodities such as cement as one real-world friction inhibiting industrial flight."
+        },
+        {
+          "number": 34,
+          "type": "FILL_BLANK",
+          "prompt": "Year by which the European Union intends to complete the gradual elimination of free domestic industrial allowances alongside CBAM: ______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": ["2034"],
+          "explanation": "Paragraph D states that free domestic allowances are progressively phased out by 2034 under CBAM."
+        },
+        {
+          "number": 35,
+          "type": "FILL_BLANK",
+          "prompt": "Compliance loophole whereby exporters redirect cleaner batches to carbon-regulated markets while diverting dirtier output elsewhere without lowering total emissions: resource ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["shuffling"],
+          "explanation": "Paragraph E names this selective batch-allocation loophole resource shuffling."
+        },
+        {
+          "number": 36,
+          "type": "FILL_BLANK",
+          "prompt": "Nobel Prize-winning economist whose cooperative climate-club concept underpins proposals for plurilateral industrial compacts: William ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["Nordhaus"],
+          "explanation": "Paragraph F credits Nobel laureate William Nordhaus's proposal for cooperative climate clubs."
+        },
+        {
+          "number": 37,
+          "type": "MCQ",
+          "prompt": "How does the energy-market channel described in Paragraph B generate cross-border carbon leakage?",
+          "options": [
+            "A. Regulated European mills sell retired blast furnaces cheaply to emerging-market competitors",
+            "B. Maritime carriers raise fuel surcharges on low-carbon scrap metal shipped across oceans",
+            "C. Hydrogen smelting patents inflate industrial electricity tariffs inside uncapped economies",
+            "D. Reduced hydrocarbon demand inside the capped bloc lowers global fuel prices, encouraging heavier burning abroad"
+          ],
+          "accepted_answers": ["D", "D. Reduced hydrocarbon demand inside the capped bloc lowers global fuel prices, encouraging heavier burning abroad"],
+          "explanation": "Paragraph B explains that declining fossil-fuel consumption in a carbon-capped economy depresses global coal, oil, and gas prices, inadvertently subsidising heavier combustion in uncapped nations."
+        },
+        {
+          "number": 38,
+          "type": "MCQ",
+          "prompt": "Why do economists in Paragraph C warn against assuming that historically low EU ETS leakage rates will persist automatically?",
+          "options": [
+            "A. Carbon permit prices remained relatively low before 2021, leaving higher-price behavioural thresholds untested",
+            "B. Previous econometric studies omitted energy-intensive sectors such as steel and primary aluminium",
+            "C. Existing European blast furnaces are nearing simultaneous retirement regardless of carbon pricing",
+            "D. Maritime shipping rates for heavy cement clinker collapsed below inland rail costs after 2021"
+          ],
+          "accepted_answers": ["A", "A. Carbon permit prices remained relatively low before 2021, leaving higher-price behavioural thresholds untested"],
+          "explanation": "Paragraph C cautions that EU permit prices lingered well below thirty euros per tonne prior to 2021, leaving untested whether leakage accelerates nonlinearly above eighty or one hundred euros."
+        },
+        {
+          "number": 39,
+          "type": "MCQ",
+          "prompt": "What structural flaw of distributing free domestic emission allowances is emphasised in Paragraph D?",
+          "options": [
+            "A. It redirects domestic carbon tax revenue from exporting nations into European customs accounts",
+            "B. It dampens downstream price signals, leaving buyers little incentive to choose low-carbon substitutes",
+            "C. It disqualifies clean electric-arc steelmakers from selling into high-specification automotive markets",
+            "D. It forces small foreign exporters to adopt expensive installation-level emissions auditing"
+          ],
+          "accepted_answers": ["B", "B. It dampens downstream price signals, leaving buyers little incentive to choose low-carbon substitutes"],
+          "explanation": "Paragraph D explains that free allocation blunts the downstream carbon price signal so buyers pay no surcharge for high-emission steel over recycled or low-carbon alternatives."
+        },
+        {
+          "number": 40,
+          "type": "MCQ",
+          "prompt": "What long-term policy architecture does the writer advocate in Paragraph F?",
+          "options": [
+            "A. Retaining permanent free domestic permits while abandoning border carbon adjustments entirely",
+            "B. Imposing flat punitive tariffs on all industrial imports without plant-level verification",
+            "C. Pairing harmonised accounting with cooperative climate clubs that channel border revenues into clean-tech support for lower-income partners",
+            "D. Restricting low-carbon industrial patents to regulated blocs until trading partners adopt matching domestic taxes"
+          ],
+          "accepted_answers": ["C", "C. Pairing harmonised accounting with cooperative climate clubs that channel border revenues into clean-tech support for lower-income partners"],
+          "explanation": "Paragraph F advocates harmonised emissions-accounting protocols combined with plurilateral climate clubs that recycle border-levy proceeds into concessional grid financing and clean-tech transfers for lower-income trading partners."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,834 @@
+{
+  "mock_number": 16,
+  "exam_standard": "2026 CD-IELTS",
+  "pool_type": "full_mock",
+  "difficulty_tier": "hard_band9",
+  "slug": "listening-full-mock-16",
+  "title": "Listening Mock 16 — Moving Van Hire, Regional Food Market & Urban Cooling Trees",
+  "duration_minutes": 30,
+  "sections_json": [
+    {
+      "part": 1,
+      "title": "Part 1: Weekend Self-Drive Removal Van Booking (Q1–10)",
+      "context": "You will hear a telephone conversation between a vehicle-hire coordinator at Severn Fleet Rentals and a homeowner booking a self-drive removal van for a weekend house move.",
+      "script_turns": [
+        {
+          "speaker": "Agent",
+          "text": "Good morning, Severn Fleet Rentals, Darren speaking. How can I help you today?"
+        },
+        {
+          "speaker": "Customer",
+          "text": "Hi Darren, I'm hoping to hire a self-drive removal van for a weekend house move from Bristol up to Cheltenham on the twenty-fourth of October. Could I check availability and get a firm quote?"
+        },
+        {
+          "speaker": "Agent",
+          "text": "Certainly, I'll pull up the October diary right now. First, let's get the booking under the exact name printed on your photocard driving licence so there's no hiccup at the counter."
+        },
+        {
+          "speaker": "Customer",
+          "text": "Right — well, I'm actually moving into my brother's old terraced house, so some of our utility paperwork still says Bramwell, and my old Severn Fleet account from university was under my maiden name, Houghton. Wait, sorry — my current licence is in my married surname, Kershaw. That's K-E-R-S-H-A-W, first name Hannah."
+        },
+        {
+          "speaker": "Agent",
+          "text": "Hannah Kershaw — got that logged. Now, which Bristol depot were you planning to collect from? Our Avonmouth logistics hub on BS11 8RD stays busy with articulated lorries, so domestic hirers usually avoid it."
+        },
+        {
+          "speaker": "Customer",
+          "text": "I'd originally assumed I could pick up from your city-centre branch near Temple Meads — BS2 0QS, wasn't it? That's only ten minutes from my flat."
+        },
+        {
+          "speaker": "Agent",
+          "text": "Ah, sorry, we closed the Temple Meads forecourt at the end of August when the council redeveloped the approach road. We've switched all weekend self-drive van handovers to our Bedminster yard instead — the postcode there is BS3 4LP. Just head past the railway viaduct and look for the yellow gates."
+        },
+        {
+          "speaker": "Customer",
+          "text": "BS3 4LP — fine, Bedminster is still very handy for me. Next up, van size. I first thought a standard medium-wheelbase panel van would do, or maybe I'd just make two quick trips up the M5. Actually, thinking about it, we've got an upright cast-iron piano and a two-metre solid oak wardrobe that won't clear a low roof or roll safely up a manual aluminium ramp. I suppose I'll need a 3.5-tonne Luton box van with a hydraulic tail-lift."
+        },
+        {
+          "speaker": "Agent",
+          "text": "Spot on — a Luton tail-lift saves both backs and doorframes. And don't worry about licensing; plenty of callers assume you need a Category C1 commercial entitlement, whereas any full Category B car licence covers our 3.5-tonne Lutons, and the mileage cap is identical to the medium van."
+        },
+        {
+          "speaker": "Customer",
+          "text": "That's a relief, because I only hold a standard car licence! What's the 48-hour weekend tariff looking like?"
+        },
+        {
+          "speaker": "Agent",
+          "text": "Let me verify the seasonal table. Our midweek Tuesday-to-Thursday rate is £145, and during August peak weekends the Luton goes up to £220. Wait — let me double-check the October calendar. Because the twenty-fourth falls just outside half-term bank-holiday surcharges, the confirmed 48-hour weekend rate is £196, excluding optional collision-damage waiver."
+        },
+        {
+          "speaker": "Customer",
+          "text": "£196 is reasonable. I'll add the reduced-excess cover too, just for peace of mind in narrow Cheltenham lanes. What about the refundable security deposit? Last year a friend paid £500."
+        },
+        {
+          "speaker": "Agent",
+          "text": "We revised our deposit tiers in spring. Corporate fleet accounts pay £400, whereas for private domestic hires who take the reduced-excess cover, we only pre-authorise £350 on a credit card — not a debit card, mind you — and release it automatically once the van passes inspection."
+        },
+        {
+          "speaker": "Customer",
+          "text": "Great, I'll bring my credit card for the £350 hold. Now, we're allowed to load outside my Bristol terrace from 8:00 a.m., so could I collect the van at 7:30 a.m. on Saturday? I saw on your website that the Bedminster gate opens at 7:00 a.m."
+        },
+        {
+          "speaker": "Agent",
+          "text": "The gate does open at 7:00 a.m., yes, for our commercial courier contracts. The snag with that specific Luton is that its previous commercial renter — an exhibition stand builder — isn't returning it until mid-morning, so our mechanics won't have finished the mandatory tyre and fluid checks by 7:30. Let me look at the workshop log: I originally pencilled you in for 9:15, wait — no, there's a brake-pad calibration ahead of it, so the earliest guaranteed handover is 9:45 sharp."
+        },
+        {
+          "speaker": "Customer",
+          "text": "9:45 on Saturday morning works — we'll spend the first hour stacking boxes in the hallway instead. How many miles are included before extra charges kick in?"
+        },
+        {
+          "speaker": "Agent",
+          "text": "Our small transit vans carry a 150-mile daily cap, and unlimited mileage only applies to hires lasting seven days or longer. Rather than 150, your weekend Luton hire includes 200 miles per day — plenty for a Bristol-to-Cheltenham run and back with a second trip if you need one."
+        },
+        {
+          "speaker": "Customer",
+          "text": "200 miles a day is heaps. Do you rent moving accessories too? I might need protective kit."
+        },
+        {
+          "speaker": "Agent",
+          "text": "We hire out folding sack trucks at £12, heavy-duty ratchet straps at £8, and packs of ten quilted transit blankets at £15."
+        },
+        {
+          "speaker": "Customer",
+          "text": "Hmm, I've already borrowed a sack truck from my neighbour, and I bought my own ratchet straps at the hardware shop yesterday. So let's just add the quilted blankets, please — they'll stop the piano veneer scratching."
+        },
+        {
+          "speaker": "Agent",
+          "text": "Pack of quilted blankets added. One last point about Sunday drop-off: our office closes at 5:00 p.m., and the inner compound barrier locks automatically then. You can't leave keys with the night security guard because he isn't insured to sign vehicles off, and keeping the van overnight until Monday morning triggers an extra full day's hire. Instead, if you're back after five, park in the marked floodlit bay right outside the main gate, snap a clear phone photo of the fuel gauge and odometer, and post the key fob through the steel night-drop chute."
+        },
+        {
+          "speaker": "Customer",
+          "text": "Crystal clear, Darren. Thanks so much for walking me through everything."
+        }
+      ],
+      "questions": [
+        {
+          "number": 1,
+          "type": "FILL_BLANK",
+          "prompt": "Surname on the customer's driving licence used for the van booking: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "Kershaw"
+          ],
+          "explanation": "Bramwell is her brother's name on utility bills and Houghton was her maiden name on an old account; she corrects both to her current licence surname, Kershaw."
+        },
+        {
+          "number": 2,
+          "type": "FILL_BLANK",
+          "prompt": "Postcode of the Bedminster yard where the customer will collect the van: ______ (WRITE LETTERS AND NUMBERS)",
+          "options": [],
+          "accepted_answers": [
+            "BS3 4LP"
+          ],
+          "explanation": "BS11 8RD is the busy Avonmouth hub and BS2 0QS is the closed Temple Meads branch; weekend handovers switched to the Bedminster yard at BS3 4LP."
+        },
+        {
+          "number": 3,
+          "type": "MCQ",
+          "prompt": "Why does the customer decide to upgrade from a medium-wheelbase van to a Luton box van with a tail-lift?",
+          "options": [
+            "A. It offers a significantly lower per-mile surcharge on motorway journeys",
+            "B. Her commercial driving licence entitles her to a discount on 3.5-tonne vehicles",
+            "C. Heavy tall furniture and a piano require extra roof clearance and powered lifting"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Heavy tall furniture and a piano require extra roof clearance and powered lifting"
+          ],
+          "explanation": "Darren explicitly notes the mileage cap is identical to a medium van (rejecting A) and Hannah only holds a standard Category B car licence (rejecting B); she upgrades because her upright piano and two-metre oak wardrobe need vertical clearance and a hydraulic tail-lift (C)."
+        },
+        {
+          "number": 4,
+          "type": "FILL_BLANK",
+          "prompt": "Confirmed 48-hour weekend rental rate for the Luton van (excluding waiver): £______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "196"
+          ],
+          "explanation": "£145 is the midweek rate and £220 is the August peak weekend tariff; because 24 October avoids bank-holiday surcharges, the confirmed rate is £196."
+        },
+        {
+          "number": 5,
+          "type": "FILL_BLANK",
+          "prompt": "Refundable security deposit pre-authorised on the customer's credit card: £______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "350"
+          ],
+          "explanation": "£500 was last year's rate and £400 applies to corporate fleet accounts; private domestic hires taking reduced-excess cover require £350."
+        },
+        {
+          "number": 6,
+          "type": "MCQ",
+          "prompt": "Why is the customer unable to collect the van at 7:30 a.m. on Saturday?",
+          "options": [
+            "A. The prior commercial hire returns late, delaying mandatory mechanical checks",
+            "B. The Bedminster yard entrance remains locked until 9:00 a.m. at weekends",
+            "C. Bristol street restrictions prohibit loading outside her flat before mid-morning"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. The prior commercial hire returns late, delaying mandatory mechanical checks"
+          ],
+          "explanation": "The yard gate opens at 7:00 a.m. (rejecting B) and street loading is permitted from 8:00 a.m. (rejecting C); the delay occurs because an exhibition stand builder returns the Luton mid-morning, leaving safety and brake checks unfinished at 7:30 (A)."
+        },
+        {
+          "number": 7,
+          "type": "FILL_BLANK",
+          "prompt": "Earliest guaranteed Saturday collection time confirmed by the workshop log: ______ a.m. (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "9:45"
+          ],
+          "explanation": "7:30 was unavailable and 9:15 was rejected due to a scheduled brake-pad calibration ahead of it; the earliest guaranteed handover is 9:45."
+        },
+        {
+          "number": 8,
+          "type": "FILL_BLANK",
+          "prompt": "Included daily mileage allowance for the weekend Luton hire: ______ miles (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "200"
+          ],
+          "explanation": "150 miles per day applies to small transit vans and unlimited mileage only covers seven-day hires; the weekend Luton includes 200 miles per day."
+        },
+        {
+          "number": 9,
+          "type": "FILL_BLANK",
+          "prompt": "Moving accessory the customer asks Darren to add to her booking: quilted ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "blankets"
+          ],
+          "explanation": "Hannah declines the sack truck (borrowed from a neighbour) and ratchet straps (bought yesterday), adding only the quilted blankets."
+        },
+        {
+          "number": 10,
+          "type": "MCQ",
+          "prompt": "What procedure must Hannah follow if she returns the van after 5:00 p.m. on Sunday?",
+          "options": [
+            "A. Drive inside the compound and hand the keys directly to the night security guard",
+            "B. Park in the floodlit bay outside the gate, photograph the fuel gauge, and drop the keys in the chute",
+            "C. Keep the van overnight at home and return it before Monday's opening without surcharge"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Park in the floodlit bay outside the gate, photograph the fuel gauge, and drop the keys in the chute"
+          ],
+          "explanation": "The inner barrier locks at 5:00 p.m. and the guard is uninsured to sign off vehicles (rejecting A), while keeping it overnight incurs an extra day's charge (rejecting C); late returns use the outside floodlit bay, a fuel-gauge photo, and the steel night-drop chute (B)."
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "title": "Part 2: Corn Exchange Covered Regional Farmers' Market Orientation (Q11–20)",
+      "context": "You will hear an operations manager welcoming new stewards to the restored Victorian Corn Exchange Covered Regional Farmers' Market and explaining its revised trading rules and stall layout map.",
+      "script_turns": [
+        {
+          "speaker": "Manager",
+          "text": "Morning everyone, and thanks for volunteering as weekend stewards ahead of our autumn relaunch here at the Victorian Corn Exchange Covered Market. Before we walk the floor, I want to clarify four operational changes that regular shoppers often ask about — especially since several outdated leaflets are still floating around town."
+        },
+        {
+          "speaker": "Manager",
+          "text": "First, our strict regional sourcing radius. When the market originally opened in 2018, the council allowed farms from up to 50 miles away, and neighbouring shire markets still operate on a 40-mile rule. However, after last spring's charter revision, our committee tightened the boundary to 30 miles for all primary meat, dairy, fruit, and veg producers — the only narrow exception being sustainably landed coastal shellfish."
+        },
+        {
+          "speaker": "Manager",
+          "text": "Second, you'll notice the central market-token desk has gone completely card-only this season. Plenty of visitors assume we dropped cash because patchy Wi-Fi forced us onto one system, or because stallholders couldn't get small change from local banks — actually, we installed high-speed fibre last winter, and individual traders are still very welcome to take coins and notes at their own counters. What forced our hand at the central desk was our insurer hiking premiums steeply over storing high-value cash floats overnight inside a listed building."
+        },
+        {
+          "speaker": "Manager",
+          "text": "Third, Saturday opening hours. Traders roll their vans in from 6:30 a.m., and for years we threw the main gates open to the general public at 8:00 a.m. Wait — sorry, let me make sure you've got the updated timetable: we've moved general shopper entry back to 8:30 a.m. That gives elderly and mobility-assisted visitors a calm, uncrowded half-hour from 8:00 before the main rush begins."
+        },
+        {
+          "speaker": "Manager",
+          "text": "Fourth, our autumn zero-waste packaging policy for hot-food stalls. Shoppers often worry they're no longer allowed to hand over their own clean home tubs at deli counters — no, quite the opposite, we actually knock twenty pence off when they do! And unbleached waxed paper is still fine for warm pastries. What we have phased out, rather than paper, is single-use compostable bioplastic cups and soup pots, because local municipal digesters can't break them down quickly enough. Instead, hot-food vendors now serve exclusively in returnable stainless-steel vessels or rinsed glass jars. Incidentally, ceramic mugs used to carry a £5 deposit, and some flyers mistakenly print £2, yet the standardised deposit refunded at the wash station across every reusable tub, cup, and market tote is now a flat £3."
+        },
+        {
+          "speaker": "Manager",
+          "text": "Now please unfold your Hall Floor Plan showing the six lettered zones, Zones A through F, arranged around the Central Clock Fountain, with the Main South Archway at the bottom of the page. Let's pinpoint where five flagship sections sit after our summer reshuffle — and watch out, because almost every one has moved from its old pitch."
+        },
+        {
+          "speaker": "Manager",
+          "text": "Let's start with the Artisan Raw-Milk Cheese and Butter Dairy. Regulars still march straight to the east arcade, Zone C, where the dairy used to trade. Unfortunately, bright morning sun streaming through the glazed herb courtyard warmed their chilled marble slabs, so we switched them over to Zone E — along the west granite colonnade right near the bicycle racks, where thick stone piers keep temperatures naturally cool all afternoon."
+        },
+        {
+          "speaker": "Manager",
+          "text": "Next, the Heritage Grain Mill and Sourdough Bakery. People sometimes guess the bakery went upstairs to Zone B, the north balcony mezzanine overlooking the central clock. Actually, hauling forty-kilo sacks of stoneground rye up narrow cast-iron stairs proved completely impractical, so the bakers took Zone A instead — the north-west brick vault directly beside the rear loading shutter, allowing flour lorries to unload straight into the storeroom."
+        },
+        {
+          "speaker": "Manager",
+          "text": "Moving to the Orchard Cider and Pressed Apple Juice Cellar. We originally drew them into Zone F, the south-west alcove right inside the main entrance archway, until the fire officer warned that stacked wooden apple crates narrowed our primary escape route. Consequently, the cider makers shifted across the entrance to Zone D — the south-east corner beside the stepped cobbled lane."
+        },
+        {
+          "speaker": "Manager",
+          "text": "That freed up Zone F, the south-west alcove inside the main entrance archway, for something we desperately needed to make visible: our Reusable Dish-Return and Zero-Waste Wash Hub. Last winter we hid dish returns back by the loading shutter in Zone A, and half our shoppers simply walked out forgetting to claim their £3 refund. Putting the Wash Hub right at Zone F means nobody can miss it on their way out."
+        },
+        {
+          "speaker": "Manager",
+          "text": "Finally, what about our Small-Batch Ferments, Pickles and Wild Honey Apothecary? Don't send shoppers up to Zone B on the north balcony mezzanine — we've reserved Zone B exclusively for Sunday cookery demonstrations and our acoustic folk duo. Instead, once the cheesemongers vacated Zone C along the east arcade facing the glazed herb courtyard, the pickle and heather-honey jars moved straight in there, where the morning light catches the glass shelves beautifully."
+        }
+      ],
+      "questions": [
+        {
+          "number": 11,
+          "type": "FILL_BLANK",
+          "prompt": "Revised maximum sourcing distance for primary regional food producers: ______ miles (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "30"
+          ],
+          "explanation": "50 miles was the original 2018 limit and 40 miles is used by neighbouring shire markets; last spring's charter revision tightened the boundary to 30 miles."
+        },
+        {
+          "number": 12,
+          "type": "MCQ",
+          "prompt": "Why has the central market-token desk stopped accepting cash payments?",
+          "options": [
+            "A. Individual stallholders complained that banks stopped supplying small change",
+            "B. Insurers sharply increased premiums for storing cash floats overnight on site",
+            "C. Unreliable hall Wi-Fi made operating mixed cash and card tills impractical"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Insurers sharply increased premiums for storing cash floats overnight on site"
+          ],
+          "explanation": "Traders still accept cash at individual stalls (rejecting A) and high-speed fibre was installed last winter (rejecting C); the central desk went card-only because insurers hiked premiums for overnight cash storage in a listed building (B)."
+        },
+        {
+          "number": 13,
+          "type": "FILL_BLANK",
+          "prompt": "Updated Saturday opening time for general public admission: ______ a.m. (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "8:30"
+          ],
+          "explanation": "6:30 a.m. is trader setup and 8:00 a.m. is now reserved for elderly and mobility-assisted shoppers; general admission shifted back to 8:30 a.m."
+        },
+        {
+          "number": 14,
+          "type": "MCQ",
+          "prompt": "What packaging change applies to hot-food vendors this autumn?",
+          "options": [
+            "A. Single-use bioplastic vessels are replaced by returnable steel or rinsed glass containers",
+            "B. Customers may no longer ask stallholders to fill personal home containers",
+            "C. All paper bakery wrappers are banned due to municipal digester contamination"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Single-use bioplastic vessels are replaced by returnable steel or rinsed glass containers"
+          ],
+          "explanation": "Shoppers bringing clean home tubs actually earn a 20p discount (rejecting B) and unbleached waxed paper remains permitted for pastries (rejecting C); bioplastic cups are phased out in favour of returnable stainless-steel vessels or rinsed glass jars (A)."
+        },
+        {
+          "number": 15,
+          "type": "FILL_BLANK",
+          "prompt": "Standardised refundable deposit charged on reusable market containers and totes: £______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "3"
+          ],
+          "explanation": "£5 was the old ceramic mug deposit and £2 is a misprint on some flyers; the standardised flat deposit is £3."
+        },
+        {
+          "number": 16,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Where is the Artisan Raw-Milk Cheese and Butter Dairy now located?",
+          "options": [
+            "A. Zone A (North-west brick vault beside the loading shutter)",
+            "B. Zone B (North balcony mezzanine overlooking the central clock)",
+            "C. Zone C (East arcade facing the glazed herb courtyard)",
+            "D. Zone D (South-east corner beside the stepped cobbled lane)",
+            "E. Zone E (West granite colonnade near the bicycle racks)",
+            "F. Zone F (South-west alcove inside the main entrance archway)"
+          ],
+          "accepted_answers": [
+            "E",
+            "E. Zone E (West granite colonnade near the bicycle racks)"
+          ],
+          "explanation": "Zone C was its former sunny spot that warmed the marble slabs; the dairy switched to the cool stone piers of Zone E."
+        },
+        {
+          "number": 17,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Which zone houses the Heritage Grain Mill and Sourdough Bakery?",
+          "options": [
+            "A. Zone A (North-west brick vault beside the loading shutter)",
+            "B. Zone B (North balcony mezzanine overlooking the central clock)",
+            "C. Zone C (East arcade facing the glazed herb courtyard)",
+            "D. Zone D (South-east corner beside the stepped cobbled lane)",
+            "E. Zone E (West granite colonnade near the bicycle racks)",
+            "F. Zone F (South-west alcove inside the main entrance archway)"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Zone A (North-west brick vault beside the loading shutter)"
+          ],
+          "explanation": "Zone B (upstairs balcony) was rejected because forty-kilo flour sacks couldn't be hauled up stairs; the bakery took Zone A beside the loading shutter."
+        },
+        {
+          "number": 18,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Where has the Orchard Cider and Pressed Apple Juice Cellar been placed?",
+          "options": [
+            "A. Zone A (North-west brick vault beside the loading shutter)",
+            "B. Zone B (North balcony mezzanine overlooking the central clock)",
+            "C. Zone C (East arcade facing the glazed herb courtyard)",
+            "D. Zone D (South-east corner beside the stepped cobbled lane)",
+            "E. Zone E (West granite colonnade near the bicycle racks)",
+            "F. Zone F (South-west alcove inside the main entrance archway)"
+          ],
+          "accepted_answers": [
+            "D",
+            "D. Zone D (South-east corner beside the stepped cobbled lane)"
+          ],
+          "explanation": "Originally drawn into Zone F, stacked crates narrowed the main fire exit, so the cider cellar moved across to Zone D."
+        },
+        {
+          "number": 19,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Which zone now contains the Reusable Dish-Return and Zero-Waste Wash Hub?",
+          "options": [
+            "A. Zone A (North-west brick vault beside the loading shutter)",
+            "B. Zone B (North balcony mezzanine overlooking the central clock)",
+            "C. Zone C (East arcade facing the glazed herb courtyard)",
+            "D. Zone D (South-east corner beside the stepped cobbled lane)",
+            "E. Zone E (West granite colonnade near the bicycle racks)",
+            "F. Zone F (South-west alcove inside the main entrance archway)"
+          ],
+          "accepted_answers": [
+            "F",
+            "F. Zone F (South-west alcove inside the main entrance archway)"
+          ],
+          "explanation": "Last winter it sat hidden back in Zone A where shoppers missed it; it now occupies Zone F right inside the main entrance archway."
+        },
+        {
+          "number": 20,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Where can shoppers find the Small-Batch Ferments, Pickles and Wild Honey Apothecary?",
+          "options": [
+            "A. Zone A (North-west brick vault beside the loading shutter)",
+            "B. Zone B (North balcony mezzanine overlooking the central clock)",
+            "C. Zone C (East arcade facing the glazed herb courtyard)",
+            "D. Zone D (South-east corner beside the stepped cobbled lane)",
+            "E. Zone E (West granite colonnade near the bicycle racks)",
+            "F. Zone F (South-west alcove inside the main entrance archway)"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Zone C (East arcade facing the glazed herb courtyard)"
+          ],
+          "explanation": "Zone B is reserved strictly for cookery demos and live folk music; the pickles and honey moved into the sunlit Zone C vacated by the dairy."
+        }
+      ]
+    },
+    {
+      "part": 3,
+      "title": "Part 3: Marine-Technology Tutorial on Biodegradable Trawler Fishing Nets (Q21–30)",
+      "context": "You will hear two marine-engineering postgraduate students, Tariq and Freya, discussing sea-trial findings on biodegradable fishing nets for coastal trawlers with their supervisor, Dr. Reid.",
+      "script_turns": [
+        {
+          "speaker": "Dr. Reid",
+          "text": "Come in, both of you. I've read your draft literature review comparing biodegradable polymer trawl nets against conventional nylon gear. Before we examine the four resin formulations, let's revisit that landmark Norwegian gillnet study you cited in section two. Tariq, you flagged a methodological weakness — did you pin down what actually skewed their catch numbers?"
+        },
+        {
+          "speaker": "Tariq",
+          "text": "Well, originally I assumed they'd deployed the nylon control nets over deeper rocky ledges than the biodegradable panels, which would naturally favour different cod shoals. Wait — when Freya and I checked the raw GPS annex yesterday, the bathymetry and depths matched to the metre."
+        },
+        {
+          "speaker": "Freya",
+          "text": "Right, and twelve boats across two winters wasn't a tiny sample either — that part was solid. What neither the Norwegian authors nor our first draft accounted for was crew handling on deck. Because the softer biodegradable twine felt slightly stretchier in the rollers, skippers subconsciously throttled back their hydraulic hauling winches, and slower retrieval let active fish wriggle out before reaching the surface."
+        },
+        {
+          "speaker": "Tariq",
+          "text": "Exactly — once you see the winch-speed telemetry in the appendix, that handling bias explains almost the whole gap rather than mesh stiffness itself. Still, if skippers worry about losing even modest income while adapting, shouldn't the government just ring-fence revenue from a marine-plastic landfill levy to subsidise biodegradable nets directly?"
+        },
+        {
+          "speaker": "Freya",
+          "text": "Polymer factories might struggle to ramp up supply overnight, though I suppose phased contracts could handle that."
+        },
+        {
+          "speaker": "Dr. Reid",
+          "text": "Supply bottlenecks are solvable, Freya, and yes, skippers rarely turn down cheaper gear. However, I'm deeply sceptical that handing out a flat subsidy on its own will curb ghost fishing. Without mandatory electronic gear-loss tagging enforced at every landing port, vessels can pocket subsidised panels for inshore inspections and quietly revert to cheaper, heavier nylon further offshore."
+        },
+        {
+          "speaker": "Tariq",
+          "text": "Fair point — carrots without port-level traceability won't stick. Okay, let's walk through the four biodegradable net materials from the coastal trawler trials. One worry we had early on across all lightweight bio-resins was excessive buoyancy stopping bottom footropes hugging the seabed — thankfully, ceramic sinker lines resolved that completely before trials started, so none of the four failed on buoyancy."
+        },
+        {
+          "speaker": "Dr. Reid",
+          "text": "Good clarification. Start with the PBS-PBAT blended twine tested out of Newlyn."
+        },
+        {
+          "speaker": "Tariq",
+          "text": "Initially I suspected cold Atlantic water slowed its breakdown, wait — no, that turned out to be another polymer entirely. Looking closely at the Cornish deck logs, crews routinely left wet orange PBS-PBAT trawls piled uncovered on the open aft deck between five-day trips. Two weeks of summer sunshine triggered severe ultraviolet embrittlement, causing strands to snap cleanly before the net even touched the seabed."
+        },
+        {
+          "speaker": "Dr. Reid",
+          "text": "A classic mismatch between lab dark-tank aging and real deck life. What about pure PHA monofilament tested up in Scotland?"
+        },
+        {
+          "speaker": "Freya",
+          "text": "Pure PHA shrugged off sunlight brilliantly, and its knot retention stayed rock-solid. The catch only showed up when divers sank discarded test panels in Scottish sea lochs in January at six degrees Celsius: marine microbes went almost dormant below eight degrees, so the mesh sat stubbornly intact on the mud for over two years — defeating the whole anti-ghost-fishing purpose."
+        },
+        {
+          "speaker": "Tariq",
+          "text": "Next is the starch-reinforced polycaprolactone — PCL — mesh trialled in the Irish Sea. Skippers praised how cleanly it tracked the seabed, yet its slightly porous surface acted like Velcro for marine algae and barnacle larvae. Within twenty-one days, dense biofilm fouling spiked hydrodynamic drag so sharply that trawlers burned eleven percent extra diesel just towing the same headline width."
+        },
+        {
+          "speaker": "Dr. Reid",
+          "text": "Eleven percent fuel penalty is a non-starter with current marine-diesel prices. That leaves the chitosan-coated seaweed biopolymer net."
+        },
+        {
+          "speaker": "Freya",
+          "text": "We had high hopes for that one in shallow prawn trawls, until crews stored damp nets inside refrigerated blast-hold lockers between tides. Repeated freezing and thawing shattered knot tensile strength by almost forty percent, so meshes tore wide open on the first stony haul."
+        },
+        {
+          "speaker": "Dr. Reid",
+          "text": "That's a crisp, balanced comparative matrix. Now, turning to your own fieldwork design: I noticed you've crossed out the harbour-wide skipper questionnaire. Did the regional fishermen's cooperative decline ethical sign-off?"
+        },
+        {
+          "speaker": "Tariq",
+          "text": "Actually, the cooperative chair was super keen and offered to hand forms out at the quay! I worried it might squeeze our lab tensile-testing schedule, though that wasn't why we dropped it."
+        },
+        {
+          "speaker": "Freya",
+          "text": "Right — it's a validity problem, not a calendar squeeze. Whenever questionnaires ask skippers to self-report annual net losses, respondents drastically under-state figures because they fear triggering marine-enforcement fines."
+        },
+        {
+          "speaker": "Dr. Reid",
+          "text": "Spot on — biased self-reporting would only dilute your empirical chapters; stick with direct gear audits instead. Speaking of skipper thresholds, what maximum dip in marketable catch weight did your Devon focus group say crews would tolerate before walking away from eco-gear? You originally guessed 2 percent, didn't you, Tariq?"
+        },
+        {
+          "speaker": "Tariq",
+          "text": "I did, yes, and an older Korean coastal study quoted 10 percent. Actually, once we showed the Devon skippers how much time they'd save clearing snagged nylon, they settled on 5 percent as the absolute ceiling."
+        },
+        {
+          "speaker": "Freya",
+          "text": "We're also testing hybrid nylon trawls fitted with enzyme-triggered biodegradable escape panels — 'smart-links' — so lost cod-ends pop open automatically. Crab-creel regulators originally trialled 14 days, and another policy paper suggested 45 days, which is far too long for trapped juvenile flatfish. Instead, we've calibrated our coastal trawl panel to dissolve after 28 days of continuous seabed immersion."
+        },
+        {
+          "speaker": "Dr. Reid",
+          "text": "28 days hits the sweet spot between normal operational durability and wildlife rescue. Lastly, Freya, where are you sourcing weathered nylon control offcuts next Tuesday — the municipal scrap yard or the fish-auction quay?"
+        },
+        {
+          "speaker": "Freya",
+          "text": "Neither — the scrap yard mixes domestic rope with trawl twine, and the auction quay won't let non-traders onto the floor. I arranged with the master net-mender at Brixham to collect dated offcuts straight from his net loft at nine o'clock."
+        },
+        {
+          "speaker": "Dr. Reid",
+          "text": "Ideal — a working net loft gives you verified vessel provenance. Send me the revised methodology table by Friday afternoon."
+        }
+      ],
+      "questions": [
+        {
+          "number": 21,
+          "type": "MCQ",
+          "prompt": "What do Tariq and Freya agree was the main flaw distorting the Norwegian gillnet trial results?",
+          "options": [
+            "A. Deploying control nylon nets over deeper rocky seabed than the test gear",
+            "B. Failing to account for skippers slowing hydraulic winches on softer bio-twine",
+            "C. Relying on too few commercial vessels across an unrepresentative winter season"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Failing to account for skippers slowing hydraulic winches on softer bio-twine"
+          ],
+          "explanation": "Tariq rejects his initial depth-difference hunch after checking the GPS annex (rejecting A), and Freya confirms twelve boats over two winters was adequate (rejecting C); both agree slower winch retrieval on softer twine let fish escape (B)."
+        },
+        {
+          "number": 22,
+          "type": "MCQ",
+          "prompt": "Why is Dr. Reid sceptical about Tariq's proposal to fund biodegradable net subsidies via a landfill levy?",
+          "options": [
+            "A. Polymer manufacturers lack the industrial capacity to meet subsidised demand",
+            "B. Coastal skippers routinely reject government grants attached to eco-gear",
+            "C. Subsidies will not prevent offshore nylon use without mandatory gear-loss tagging"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Subsidies will not prevent offshore nylon use without mandatory gear-loss tagging"
+          ],
+          "explanation": "Dr. Reid explicitly dismisses supply bottlenecks as solvable (rejecting A) and says skippers rarely refuse cheaper gear (rejecting B); his core objection is that flat subsidies fail unless ports enforce mandatory electronic gear-loss tagging (C)."
+        },
+        {
+          "number": 23,
+          "type": "MATCHING",
+          "prompt": "Match the PBS-PBAT Blended Twine to its primary operational drawback in coastal trials:",
+          "options": [
+            "A. Excessive buoyancy preventing bottom-trawl footropes from hugging the seabed",
+            "B. Sharp drop in knot tensile strength following repeated cold-hold freezing",
+            "C. Heavy marine biofilm accumulation increasing hydrodynamic drag and fuel burn",
+            "D. Premature ultraviolet embrittlement when stacked uncovered on open decks",
+            "E. Sluggish microbial breakdown in chilly North Atlantic water below eight degrees"
+          ],
+          "accepted_answers": [
+            "D",
+            "D. Premature ultraviolet embrittlement when stacked uncovered on open decks"
+          ],
+          "explanation": "Tariq corrects his initial cold-water guess (rejecting E) and notes ceramic sinkers ruled out buoyancy across all nets (rejecting A); Cornish logs showed uncovered deck sunlight caused UV embrittlement (D)."
+        },
+        {
+          "number": 24,
+          "type": "MATCHING",
+          "prompt": "Match the Pure PHA Monofilament to its primary operational drawback in coastal trials:",
+          "options": [
+            "A. Excessive buoyancy preventing bottom-trawl footropes from hugging the seabed",
+            "B. Sharp drop in knot tensile strength following repeated cold-hold freezing",
+            "C. Heavy marine biofilm accumulation increasing hydrodynamic drag and fuel burn",
+            "D. Premature ultraviolet embrittlement when stacked uncovered on open decks",
+            "E. Sluggish microbial breakdown in chilly North Atlantic water below eight degrees"
+          ],
+          "accepted_answers": [
+            "E",
+            "E. Sluggish microbial breakdown in chilly North Atlantic water below eight degrees"
+          ],
+          "explanation": "Freya notes PHA resisted UV well (rejecting D) and kept knot strength (rejecting B), but below 8°C in Scottish lochs dormant microbes left it intact for over two years (E)."
+        },
+        {
+          "number": 25,
+          "type": "MATCHING",
+          "prompt": "Match the Starch-Reinforced PCL Mesh to its primary operational drawback in coastal trials:",
+          "options": [
+            "A. Excessive buoyancy preventing bottom-trawl footropes from hugging the seabed",
+            "B. Sharp drop in knot tensile strength following repeated cold-hold freezing",
+            "C. Heavy marine biofilm accumulation increasing hydrodynamic drag and fuel burn",
+            "D. Premature ultraviolet embrittlement when stacked uncovered on open decks",
+            "E. Sluggish microbial breakdown in chilly North Atlantic water below eight degrees"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Heavy marine biofilm accumulation increasing hydrodynamic drag and fuel burn"
+          ],
+          "explanation": "Tariq notes PCL tracked the seabed cleanly (rejecting A), yet its porous surface attracted dense algae and barnacle biofilm within 21 days, increasing drag and diesel burn by 11% (C)."
+        },
+        {
+          "number": 26,
+          "type": "MATCHING",
+          "prompt": "Match the Chitosan-Coated Seaweed Biopolymer Net to its primary operational drawback in coastal trials:",
+          "options": [
+            "A. Excessive buoyancy preventing bottom-trawl footropes from hugging the seabed",
+            "B. Sharp drop in knot tensile strength following repeated cold-hold freezing",
+            "C. Heavy marine biofilm accumulation increasing hydrodynamic drag and fuel burn",
+            "D. Premature ultraviolet embrittlement when stacked uncovered on open decks",
+            "E. Sluggish microbial breakdown in chilly North Atlantic water below eight degrees"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Sharp drop in knot tensile strength following repeated cold-hold freezing"
+          ],
+          "explanation": "Freya reports that storing damp chitosan-seaweed nets in refrigerated blast-hold lockers caused freeze-thaw cycles that cut knot tensile strength by nearly 40% (B), whereas buoyancy was solved beforehand (rejecting A)."
+        },
+        {
+          "number": 27,
+          "type": "MCQ",
+          "prompt": "Why do Freya and Dr. Reid decide to remove the harbour-wide skipper questionnaire from the study?",
+          "options": [
+            "A. Skippers systematically under-report lost nets out of fear of regulatory penalties",
+            "B. The fishermen's cooperative refused ethical permission to survey boat owners",
+            "C. Administering interviews left too little time to complete laboratory stress tests"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Skippers systematically under-report lost nets out of fear of regulatory penalties"
+          ],
+          "explanation": "The cooperative chair actually offered to distribute forms (rejecting B) and both Tariq and Freya clarify it was not a scheduling squeeze (rejecting C); they dropped it because fear of enforcement fines biases self-reported gear-loss figures (A)."
+        },
+        {
+          "number": 28,
+          "type": "FILL_BLANK",
+          "prompt": "Maximum marketable catch-weight decline Devon skippers said they would tolerate for biodegradable gear: ______ percent (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "5"
+          ],
+          "explanation": "Tariq originally guessed 2 percent and an older Korean study cited 10 percent; the Devon focus group settled on 5 percent as the absolute ceiling."
+        },
+        {
+          "number": 29,
+          "type": "FILL_BLANK",
+          "prompt": "Target seabed immersion duration before the hybrid trawl escape panel dissolves: ______ days (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "28"
+          ],
+          "explanation": "14 days was trialled for crab creels and 45 days was judged too slow for trapped flatfish; the coastal trawl smart-link panel is calibrated to dissolve after 28 days."
+        },
+        {
+          "number": 30,
+          "type": "FILL_BLANK",
+          "prompt": "Specific Brixham site where Freya will collect weathered nylon control offcuts: a net ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "loft"
+          ],
+          "explanation": "Freya rules out both the municipal scrap yard (mixed domestic rope) and the auction quay (restricted access), arranging to collect dated offcuts from the master net-mender's loft."
+        }
+      ]
+    },
+    {
+      "part": 4,
+      "title": "Part 4: Selecting Heat-Resilient Street Trees for Urban Climate Adaptation (Q31–40)",
+      "context": "You will hear an urban-forestry lecture examining how city planners select drought- and heat-resilient street tree species to cool overheated urban corridors without damaging civic infrastructure or local ecology.",
+      "script_turns": [
+        {
+          "speaker": "Prof. Eleanor Vance",
+          "text": "Good afternoon, everyone. As European and British cities confront forty-degree summer spikes, municipal councils are pledging to plant hundreds of thousands of street trees as living air-conditioners. Yet planting the wrong species in a hostile roadside trench is worse than futile — it squanders public budgets and leaves streets bare within a decade. Today I want to examine how urban foresters evaluate tree physiology, microclimate physics, and engineered planting pits to build heat-resilient streetscapes."
+        },
+        {
+          "speaker": "Prof. Eleanor Vance",
+          "text": "Firstly, let's unpack how urban trees actually cool overheated asphalt. Most laypeople attribute cooling exclusively to direct solar interception — the shadow cast across pavements and shopfronts. Notably, however, shade accounts for only part of the thermal dividend. Equally crucial is active transpiration, the biological process whereby trees pump soil moisture up through sapwood and release it via microscopic leaf pores, converting blistering sensible heat into latent water vapour and dropping ambient street air by up to four degrees Celsius."
+        },
+        {
+          "speaker": "Prof. Eleanor Vance",
+          "text": "Secondly, canopy geometry matters just as much as total leaf area. One might assume that packing dense, low-crowned trees shoulder to shoulder along every busy high street maximises public health. In contrast, aerodynamic wind-tunnel studies reveal a counter-intuitive hazard: when unbroken, low-hanging foliage arches continuously over narrow, high-rise traffic corridors, it throttles upward air exchange, severely impairing ventilation and trapping concentrated diesel exhaust right at pedestrian breathing height. Consequently, planners must match open, high-branching crowns to tight street canyons while reserving wide, dense domes for plazas and avenues."
+        },
+        {
+          "speaker": "Prof. Eleanor Vance",
+          "text": "Turning now to species vulnerability, consider the iconic London plane — long revered as the indestructible backbone of Victorian boulevards. During the consecutive heatwaves between 2022 and 2024, arborists recorded alarming crown dieback in mature planes across Paris, Frankfurt, and southern England. Some commentators blamed over-zealous spring pruning by contractors, while others pointed to winter de-icing salt. Nevertheless, sap-flow sensors pinned down the true culprit: London planes are prodigious water consumers, and when multi-week summer droughts coincide with impervious tarmac sealing their shallow root plates, internal hydraulic columns snap under tension, causing rapid canopy collapse."
+        },
+        {
+          "speaker": "Prof. Eleanor Vance",
+          "text": "Furthermore, street-tree roots inhabit an underground environment utterly unlike woodland humus. Beneath city footways, decades of delivery vans mounting kerbs, utility trenching, and relentless pedestrian footfall create severe compaction, crushing soil pore spaces so rainwater runs straight into storm drains and fine feeder roots literally suffocate for lack of oxygen. Adding to this subterranean stress, species chosen solely for Mediterranean heat tolerance frequently falter during northern European winters. Why? Because cold-snap road gritting flushes dissolved sodium chloride into kerbside planting pits, spiking soil salinity to toxic thresholds that scorch sensitive root tips long before summer arrives."
+        },
+        {
+          "speaker": "Prof. Eleanor Vance",
+          "text": "How, then, should municipalities diversify their street-tree palette against both climatic extremes and emerging pests? Historically, cities planted sweeping monocultures of English elm or common ash, only to watch Dutch elm disease and emerald ash borer strip entire neighbourhoods bare. Consequently, contemporary urban ecologists rely on Frank Santamour's classic diversity ceiling: no more than 30 percent of a municipal forest from any single botanical family, no more than 20 percent from a single genus, and strictly no more than 10 percent from any single species."
+        },
+        {
+          "speaker": "Prof. Eleanor Vance",
+          "text": "However, achieving that resilience isn't as simple as swapping every native oak or lime for drought-hardy exotics imported from North Africa or Central Asia. Critics don't doubt that imports like Turkish hazel or Montpellier maple establish briskly, and specialist European nurseries are already ramping up propagation despite stricter biosecurity paperwork. Rather, ecologists warn that wholesale replacement with non-native species drastically reduces host-plant support for indigenous caterpillars, solitary bees, and insectivorous songbirds — effectively turning leafy green corridors into biological deserts."
+        },
+        {
+          "speaker": "Prof. Eleanor Vance",
+          "text": "Moving on to below-ground engineering, even the toughest climate-adapted oak will stunt if jammed into a one-metre concrete coffin. Rather than tipping saplings into narrow stone trenches, forward-thinking highway engineers now install interlocking, load-bearing modular plastic frames known as structural cells beneath surrounding pavements. These hidden lattices transfer heavy refuse-lorry weights safely to the subsoil while preserving large volumes of loose, uncompacted loam and stormwater storage for expanding roots."
+        },
+        {
+          "speaker": "Prof. Eleanor Vance",
+          "text": "Finally, climate-proofing urban canopies demands matching municipal procurement to biological clocks. While political council budgets typically span 3 years and ornamental park shrubs take barely 2 years to propagate, raising climate-adapted street saplings to heavy-standard trunk girth requires an average nursery lead time of 8 years. Without forward contract-growing agreements, councils end up buying whatever leftover conventional species sit unsold on the wholesale market."
+        },
+        {
+          "speaker": "Prof. Eleanor Vance",
+          "text": "In conclusion, choosing resilient botanical genetics is only half the equation. Applying heavy synthetic nitrogen fertilisers during summer droughts actually backfires by stimulating thirsty soft shoots, and retreating exclusively into broad public parks abandons heat-exposed residential streets that need cooling most. Ultimately, what separates thriving urban canopies from expensive rows of dead stakes is ring-fencing multi-year aftercare budgets for summer watering, mulch replenishment, and root-zone inspection long after the ribbon-cutting ceremony ends."
+        }
+      ],
+      "questions": [
+        {
+          "number": 31,
+          "type": "FILL_BLANK",
+          "prompt": "Biological moisture-release mechanism through which street trees cool ambient air alongside casting shade: active ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "transpiration"
+          ],
+          "explanation": "Prof. Vance contrasts direct solar interception (shade) with active transpiration, which converts sensible heat into latent water vapour."
+        },
+        {
+          "number": 32,
+          "type": "FILL_BLANK",
+          "prompt": "Aerodynamic problem caused when continuous, low-hanging tree crowns arch across narrow traffic corridors: impaired ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "ventilation"
+          ],
+          "explanation": "Rather than improving health, unbroken low canopies over narrow corridors throttle upward air exchange, impairing ventilation and trapping diesel exhaust."
+        },
+        {
+          "number": 33,
+          "type": "MCQ",
+          "prompt": "According to sap-flow studies, what primarily caused mature London plane trees to suffer crown dieback in 2022–2024?",
+          "options": [
+            "A. Contractors pruned upper branches too heavily during early spring",
+            "B. Winter de-icing salt permanently damaged their surface bark",
+            "C. Impervious surfacing and prolonged drought starved their high-demand shallow roots"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Impervious surfacing and prolonged drought starved their high-demand shallow roots"
+          ],
+          "explanation": "The lecturer explicitly rejects spring pruning (A) and winter road salt (B) as commentators' misdiagnoses; sap-flow sensors showed prolonged drought beneath sealed tarmac snapped hydraulic columns in these water-hungry trees (C)."
+        },
+        {
+          "number": 34,
+          "type": "FILL_BLANK",
+          "prompt": "Subterranean soil condition under city footways that eliminates air pores and suffocates feeder roots: severe ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "compaction"
+          ],
+          "explanation": "Unlike loose woodland humus, heavy vehicles mounting kerbs and pedestrian footfall cause severe compaction that suffocates fine roots."
+        },
+        {
+          "number": 35,
+          "type": "FILL_BLANK",
+          "prompt": "Winter roadside chemical hazard that kills delicate roots in Mediterranean species planted in northern Europe: elevated soil ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "salinity"
+          ],
+          "explanation": "Heat-tolerant Mediterranean species often fail in northern winters because road gritting washes sodium chloride into tree pits, spiking soil salinity."
+        },
+        {
+          "number": 36,
+          "type": "FILL_BLANK",
+          "prompt": "Maximum share of a city's tree stock permitted for any individual species under Santamour's diversity guideline: no more than ______ percent (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "10"
+          ],
+          "explanation": "30 percent is the ceiling for a botanical family and 20 percent for a single genus; strictly no more than 10 percent should come from any single species."
+        },
+        {
+          "number": 37,
+          "type": "MCQ",
+          "prompt": "What objection do ecologists raise against wholesale replacement of native street trees with hot-climate exotic species?",
+          "options": [
+            "A. Non-native trees support far fewer indigenous insects and songbirds",
+            "B. Exotic saplings grow too slowly to provide shade within urban lifetimes",
+            "C. Quarantine rules prevent European nurseries from propagating imported varieties"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Non-native trees support far fewer indigenous insects and songbirds"
+          ],
+          "explanation": "Prof. Vance notes exotics like Turkish hazel establish briskly (rejecting B) and nurseries are already ramping up propagation despite paperwork (rejecting C); ecologists warn wholesale replacement hollows out indigenous insect and bird biodiversity (A)."
+        },
+        {
+          "number": 38,
+          "type": "FILL_BLANK",
+          "prompt": "Modular load-bearing plastic lattices installed beneath pavements to preserve aerated soil for expanding roots: structural ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "cells"
+          ],
+          "explanation": "Instead of cramped stone trenches or crushed gravel, engineers install load-bearing polymer frames called structural cells beneath footways."
+        },
+        {
+          "number": 39,
+          "type": "FILL_BLANK",
+          "prompt": "Average commercial nursery cultivation time required to grow street-ready climate-adapted saplings: ______ years (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "8"
+          ],
+          "explanation": "3 years reflects council budget cycles and 2 years applies to ornamental park shrubs; heavy-standard street saplings require an average 8-year lead time."
+        },
+        {
+          "number": 40,
+          "type": "MCQ",
+          "prompt": "What does Prof. Vance conclude is the decisive requirement for ensuring heat-resilient street trees thrive long term?",
+          "options": [
+            "A. Applying synthetic nitrogen fertiliser routinely during dry summer months",
+            "B. Guaranteeing multi-year aftercare funding for irrigation and root-zone upkeep",
+            "C. Relocating new municipal plantings from residential pavements into broad parks"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Guaranteeing multi-year aftercare funding for irrigation and root-zone upkeep"
+          ],
+          "explanation": "Summer nitrogen fertiliser backfires by stimulating thirsty shoots (rejecting A) and retreating into parks abandons overheated residential streets (rejecting C); survival depends on ring-fenced multi-year aftercare funding (B)."
+        }
+      ]
+    }
+  ]
+}

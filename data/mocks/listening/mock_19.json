@@ -1,0 +1,819 @@
+{
+  "mock_number": 19,
+  "exam_standard": "2026 CD-IELTS",
+  "pool_type": "full_mock",
+  "difficulty_tier": "hard_band9",
+  "slug": "listening-full-mock-19",
+  "title": "Listening Mock 19 — Canoe Club Membership, Pottery Village & Rare Earth Recycling",
+  "duration_minutes": 30,
+  "sections_json": [
+    {
+      "part": 1,
+      "title": "Part 1: Riverside Kayak & Canoe Club Novice Membership Enquiry (Q1–10)",
+      "context": "You will hear a telephone conversation between the membership secretary of a riverside kayak and canoe club and a prospective novice member enquiring about joining.",
+      "script_turns": [
+        {
+          "speaker": "Secretary",
+          "text": "Good afternoon, Avonbridge Paddlers Club, Graham speaking. How can I help you today?"
+        },
+        {
+          "speaker": "Caller",
+          "text": "Hi Graham, I'm calling because I'd love to join the club as a complete beginner. I walk past your boathouse every weekend and finally decided to give flat-water kayaking a proper try."
+        },
+        {
+          "speaker": "Secretary",
+          "text": "Brilliant — we're always thrilled to welcome newcomers onto the river. Let's open a provisional registration form while we chat, shall we? Could I take your full name first?"
+        },
+        {
+          "speaker": "Caller",
+          "text": "Of course. My first name's Tessa. For my surname, wait — my partner's surname is Gallagher, which appears on our council tax bill, and I used to be listed under Morris before we married. Actually, put me down under my professional surname, Dalziel — that's D-A-L-Z-I-E-L."
+        },
+        {
+          "speaker": "Secretary",
+          "text": "Dalziel, got it — thank you for spelling that out. And let's note your residential postcode for our emergency contact register. Are you over in the waterside flats at BA2 4QL?"
+        },
+        {
+          "speaker": "Caller",
+          "text": "No, BA2 4QL is where I rented last winter before the lease ended. We've moved up onto Meadow Lane now — wait, is it BA1 7HR? Sorry, 7HR is my dentist down on the High Street; our actual house postcode is BA1 7HT."
+        },
+        {
+          "speaker": "Secretary",
+          "text": "BA1 7HT, noted. Now, let me talk you through our membership options so you don't overpay. Our full river-and-weir racing membership is £195 a year, and our standard adult leisure subscription sits at £138. However, for absolute beginners we run a Novice Summer Starter pass. It used to be £82 last season, though the committee revised it in March to £96 because it now bundles buoyancy-aid and helmet hire."
+        },
+        {
+          "speaker": "Caller",
+          "text": "I'd originally thought about signing straight up for standard adult leisure at £138 so I wouldn't have to upgrade later, or waiting until autumn. Still, if the starter pass covers all the kit until October, let's go for the revised £96 Novice Summer Starter pass instead."
+        },
+        {
+          "speaker": "Secretary",
+          "text": "Very sensible choice. While we're on equipment, a lot of enthusiastic beginners ask whether they should buy a touring kayak right away. People assume our boat-rack storage is full — actually we've got four vacant spaces at the moment — and club third-party insurance covers private boats on led trips anyway. The real snag is that a novice's balance and hull-shape preferences change dramatically during their first six sessions on moving water, so folks who buy a wide recreational boat on day one almost always end up reselling it at a steep loss within months."
+        },
+        {
+          "speaker": "Caller",
+          "text": "That's really honest advice — I'll definitely hold off and try club boats first. Is there a swimming test before I'm allowed on the water?"
+        },
+        {
+          "speaker": "Secretary",
+          "text": "Not a timed race, don't worry! Callers often imagine they have to swim 100 metres unaided, or used to think 25 metres in a heated pool was enough. Actually, British Canoeing's safety standard for our tidal reach requires you to swim 50 metres comfortably in light clothing without pausing, plus feel calm floating in a buoyancy aid."
+        },
+        {
+          "speaker": "Caller",
+          "text": "50 metres is totally fine — I swim lengths twice a week. When are the novice induction sessions?"
+        },
+        {
+          "speaker": "Secretary",
+          "text": "We normally hold beginner inductions on Tuesday evenings at 6:15, Thursday evenings at 6:45, and Sunday mornings at 9:30."
+        },
+        {
+          "speaker": "Caller",
+          "text": "Tuesday at 6:15 clashes with my community choir, so could I book Thursday at 6:45? Wait — sorry, my sister's train arrives from Bristol at seven o'clock this Thursday, so I can't make that either. Let's switch to Sunday morning at 9:30 instead."
+        },
+        {
+          "speaker": "Secretary",
+          "text": "Let me check Coach Owen's roster — ah, Sunday 9:30 has just hit its six-paddler cap for single kayaks. However, because demand's been so high, we've opened an extra novice pod immediately afterwards on Sunday at 10:15. Would 10:15 suit you?"
+        },
+        {
+          "speaker": "Caller",
+          "text": "10:15 on Sunday morning is even better — I won't have to rush breakfast! What kit do I need to bring along?"
+        },
+        {
+          "speaker": "Secretary",
+          "text": "We provide the touring kayak, paddle, spraydeck, buoyancy aid, and a neoprene wetsuit if the breeze feels brisk. Newcomers sometimes buy a waterproof drybag or towline beforehand, though our coaches carry group drybags on the support canoe. The one item we never lend out for hygiene reasons is footwear — you'll need old closed-toe trainers you don't mind soaking, rather than flip-flops or bare feet, because broken glass occasionally washes onto the launching ramp."
+        },
+        {
+          "speaker": "Caller",
+          "text": "Old lace-up trainers — easy. And where exactly do I meet Coach Owen?"
+        },
+        {
+          "speaker": "Secretary",
+          "text": "Don't walk down to the brick rowing clubhouse beside the stone bridge — that belongs to the university eight — and our old green timber hut near the lock was pulled down in February. Instead, head along the towpath until you spot our cedar launching ramp directly underneath the iron footbridge; Owen waits right there ten minutes before launch."
+        },
+        {
+          "speaker": "Caller",
+          "text": "Under the iron footbridge, got it. One last thing — if the weather turns miserable on Sunday, do you cancel?"
+        },
+        {
+          "speaker": "Secretary",
+          "text": "Rain on its own never stops us — you're getting splashed anyway — and a light crosswind actually gives you useful practice steering into gusts. However, we check the Environment Agency gauge upstream at Millford Weir every morning; whenever heavy upland storms push the discharge board onto amber or red, we suspend all novice flat-water outings automatically because fast water drags submerged branches into hazardous strainers along the bends."
+        },
+        {
+          "speaker": "Caller",
+          "text": "Good to know safety comes first. Should I park in the riverside bay?"
+        },
+        {
+          "speaker": "Secretary",
+          "text": "Yes, you'll need an entry code for the vehicle barrier — not the boat-rack padlock, which stays on coach keys. Wait, sorry, I nearly read out KP-482, which was April's expired code, and KP-490 is strictly for grounds contractors. Your current member barrier code is KP-497. See you on Sunday, Tessa!"
+        }
+      ],
+      "questions": [
+        {
+          "number": 1,
+          "type": "FILL_BLANK",
+          "prompt": "Surname under which Tessa asks to be registered at the club: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "Dalziel"
+          ],
+          "explanation": "Gallagher is her partner's surname on the council tax bill and Morris was her previous surname before marriage; she asks Graham to register her professional surname, Dalziel (D-A-L-Z-I-E-L)."
+        },
+        {
+          "number": 2,
+          "type": "FILL_BLANK",
+          "prompt": "Tessa's current residential postcode for the emergency contact register: ______ (WRITE LETTERS AND NUMBERS)",
+          "options": [],
+          "accepted_answers": [
+            "BA1 7HT"
+          ],
+          "explanation": "BA2 4QL was her previous rented flat and BA1 7HR is her dentist's postcode on the High Street; she corrects herself to BA1 7HT."
+        },
+        {
+          "number": 3,
+          "type": "FILL_BLANK",
+          "prompt": "Fee for the revised Novice Summer Starter membership pass Tessa chooses: £______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "96"
+          ],
+          "explanation": "£195 is racing membership, £138 is standard adult leisure (which she rejects), and £82 was last season's outdated starter price; the revised Novice Summer Starter pass costs £96."
+        },
+        {
+          "number": 4,
+          "type": "MCQ",
+          "prompt": "Why does Graham advise Tessa not to purchase her own touring kayak straight away?",
+          "options": [
+            "A. The club's riverside boat-storage racks have a long waiting list",
+            "B. Club third-party liability cover excludes privately owned boats",
+            "C. Beginners' boat preferences evolve rapidly once they paddle on moving water"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Beginners' boat preferences evolve rapidly once they paddle on moving water"
+          ],
+          "explanation": "Graham explicitly rejects A (four storage slots are vacant) and B (club insurance covers private boats on led trips); the real reason is C, because novices' balance and hull preferences shift quickly after their first six outings."
+        },
+        {
+          "number": 5,
+          "type": "FILL_BLANK",
+          "prompt": "Minimum unaided swimming distance required in light clothing for the club's tidal reach: ______ metres (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "50"
+          ],
+          "explanation": "100 metres is a common caller misconception and 25 metres is an outdated pool assumption; British Canoeing's rule for their tidal reach requires 50 metres."
+        },
+        {
+          "number": 6,
+          "type": "FILL_BLANK",
+          "prompt": "Confirmed start time for Tessa's Sunday morning novice induction pod: ______ a.m. (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "10:15"
+          ],
+          "explanation": "Tuesday 6:15 clashes with choir, Thursday 6:45 clashes with her sister's train, and Sunday 9:30 has hit its six-paddler cap; Graham books her into the extra Sunday 10:15 pod."
+        },
+        {
+          "number": 7,
+          "type": "MCQ",
+          "prompt": "Which piece of gear must Tessa supply herself rather than borrowing from the club?",
+          "options": [
+            "A. Closed-toe footwear that can safely get wet",
+            "B. A personal waterproof drybag for spare clothing",
+            "C. A thermal neoprene wetsuit for brisk conditions"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Closed-toe footwear that can safely get wet"
+          ],
+          "explanation": "Option B is rejected because coaches carry group drybags and C is rejected because the club supplies neoprene wetsuits; the club never lends footwear for hygiene reasons, requiring old closed-toe trainers (A)."
+        },
+        {
+          "number": 8,
+          "type": "FILL_BLANK",
+          "prompt": "Landmark directly above the cedar launching ramp where Coach Owen meets novices: the iron ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "footbridge"
+          ],
+          "explanation": "The stone bridge marks the university rowing clubhouse and the old green hut near the lock was demolished; novices meet at the cedar ramp directly underneath the iron footbridge."
+        },
+        {
+          "number": 9,
+          "type": "MCQ",
+          "prompt": "What weather or river condition causes the club to suspend novice flat-water sessions automatically?",
+          "options": [
+            "A. Heavy rain showers that drench paddlers on open stretches",
+            "B. Raised upstream river discharge levels following upland storms",
+            "C. Light crosswinds that make ferry-gliding practice harder"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Raised upstream river discharge levels following upland storms"
+          ],
+          "explanation": "Graham dismisses rain alone (A) and notes light crosswinds are helpful steering practice (C); novice outings stop automatically when Millford Weir's gauge hits amber or red after heavy upland storms (B)."
+        },
+        {
+          "number": 10,
+          "type": "FILL_BLANK",
+          "prompt": "Current member access code for the riverside car park barrier: ______ (WRITE LETTERS AND NUMBERS)",
+          "options": [],
+          "accepted_answers": [
+            "KP-497"
+          ],
+          "explanation": "KP-482 is April's expired code and KP-490 is reserved for grounds contractors; the active member barrier code is KP-497."
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "title": "Part 2: Alderbrook Artisan Pottery Village Heritage Trail & Map Briefing (Q11–20)",
+      "context": "You will hear a heritage guide welcoming visitors to Alderbrook Artisan Pottery Village and explaining the history, daily demonstrations, and walking map of the site.",
+      "script_turns": [
+        {
+          "speaker": "Guide",
+          "text": "Good morning everyone, and welcome to Alderbrook Artisan Pottery Village. I'm Harriet, one of the resident ceramic historians here, and before you wander down the cobbled lanes I'd like to clear up a few historical myths and walk you through today's map. First, if you've read the county guidebook, you've probably seen 1784 printed as the year our earliest bottle kiln was lit. Actually, parish tithe records we uncovered last year show 1784 was merely when the clay-pit lease was signed; the first brick bottle kiln wasn't fired until 1791, and then had to be largely rebuilt after a chimney collapse in 1812."
+        },
+        {
+          "speaker": "Guide",
+          "text": "Another question visitors constantly raise is why nineteenth-century Alderbrook potters stopped digging local river silt and paid hauliers to cart white ball clay overland from Dorset. Many folks assume summer droughts in the 1840s left the river too shallow for barges, or that soaring railway tariffs squeezed coal deliveries. In truth, river barges kept docking smoothly for another thirty years; what forced the switch was iron oxide locked inside the local alluvial silt, which blistered pale tin glazes into muddy brown streaks whenever kilns exceeded eleven hundred degrees."
+        },
+        {
+          "speaker": "Guide",
+          "text": "Now let's talk about today's live demonstrations. Out in our wood-fired kiln yard, people usually expect to see traditional coal slack or seasoned oak logs stacked beside the firebox. We actually used to burn kiln-dried beech until county forestry quotas changed last winter; nowadays our master potter feeds split ash into the side stoke-holes because it throws long, clean flames that leave delicate pale-green ash deposits across unglazed stoneware shoulders."
+        },
+        {
+          "speaker": "Guide",
+          "text": "If you've booked onto this afternoon's wheel-throwing taster workshop, please listen closely to an important change. We haven't trimmed class sizes and we haven't added any extra glazing surcharge — your ticket price still covers everything. However, because our electric bisque-kiln controller tripped overnight, you won't be able to collect your fired bowls tomorrow afternoon as printed on your booking slip; instead, our studio team will fire them next Tuesday and post every finished piece straight to your home address within ten days at no additional charge."
+        },
+        {
+          "speaker": "Guide",
+          "text": "One quick timetable correction too: our live slip-trailing decoration talk with Benji — still chalked up as 3:30 p.m. on the courtyard board — was originally brought forward to 2:15 p.m., then shifted once more to 2:40 p.m. so the visiting college coach group can reach the courtyard in time. So please aim for 2:40 p.m. rather than either of the earlier times."
+        },
+        {
+          "speaker": "Guide",
+          "text": "Right, unfold the village trail map in your leaflet now. You'll notice six lettered sites, Zones A through F, arranged around Kiln Square and the Millstream. Let's start with our Glaze Chemistry & Archive Room. Older laminated maps still place it on the northern terrace overlooking the sunken clay ponds — that's Zone E — however, that terrace building is closed this month for structural roof-timber repairs. To protect our nineteenth-century recipe ledgers from dust and damp, we moved the entire Glaze Chemistry & Archive Room down to the south side of Kiln Square right beside the cobble well, which is marked Zone B."
+        },
+        {
+          "speaker": "Guide",
+          "text": "Next, if you stroll east out of Kiln Square along the narrow brick lane, walk straight past the old weighbridge office on your right and turn immediately behind it to reach Zone D. That vaulted chamber is our Restored Bottle-Kiln Viewing Gallery, complete with an illuminated cutaway wall showing how potters stacked cylindrical saggars three metres high."
+        },
+        {
+          "speaker": "Guide",
+          "text": "Retracing your steps back to the north-east corner of Kiln Square, step directly through the weathered stone archway into Zone A. Visitors often mistake that whitewashed barn for the souvenir shop, yet it's actually our working Pugmill & Clay-Preparation Barn, where raw ball clay is mixed with water and filter-pressed into dense slabs ready for the wheels."
+        },
+        {
+          "speaker": "Guide",
+          "text": "For the live ash-wood firing, head south-west past the long timber drying sheds right out to the far orchard edge at Zone F. We originally sketched plans to build the Wood-Fired Anagama Kiln Shed nearer the stream, yet prevailing winds pushed smoke toward neighbouring cottages, so the orchard edge proved far safer. Finally, whenever you're ready for lunch, cross the narrow timber footbridge over the Millstream onto the west bank at Zone C, where our Ceramicists' Courtyard Café serves homemade scones on stoneware plates thrown by our apprentices."
+        }
+      ],
+      "questions": [
+        {
+          "number": 11,
+          "type": "FILL_BLANK",
+          "prompt": "Year in which Alderbrook's first brick bottle kiln was actually fired: ______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "1791"
+          ],
+          "explanation": "1784 was only when the clay-pit lease was signed and 1812 was the rebuild after a chimney collapse; the first brick bottle kiln was actually fired in 1791."
+        },
+        {
+          "number": 12,
+          "type": "MCQ",
+          "prompt": "Why did nineteenth-century village potters stop using local river silt in favour of Dorset ball clay?",
+          "options": [
+            "A. Summer droughts rendered the local river too shallow for clay barges",
+            "B. Iron impurities in the local silt discoloured pale glazes at high heat",
+            "C. Rising railway freight charges interrupted local coal supplies"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Iron impurities in the local silt discoloured pale glazes at high heat"
+          ],
+          "explanation": "Harriet rejects both myths — barges kept docking for 30 more years (ruling out A) and railway tariffs weren't the cause (ruling out C); iron oxide in the river silt blistered pale glazes into muddy brown streaks (B)."
+        },
+        {
+          "number": 13,
+          "type": "FILL_BLANK",
+          "prompt": "Wood currently burned inside the side stoke-holes during weekend firing demonstrations: split ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "ash"
+          ],
+          "explanation": "Coal slack and oak are visitor misconceptions and seasoned beech was discontinued after forestry quotas changed; the potter now burns split ash."
+        },
+        {
+          "number": 14,
+          "type": "MCQ",
+          "prompt": "What adjustment affects visitors attending today's wheel-throwing taster workshop?",
+          "options": [
+            "A. Finished bowls will be posted home later instead of collected tomorrow",
+            "B. Participants must pay a supplementary glazing fee after a kiln fault",
+            "C. Class sizes have been cut back because the electric kiln tripped"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Finished bowls will be posted home later instead of collected tomorrow"
+          ],
+          "explanation": "Harriet explicitly states class sizes haven't been trimmed (ruling out C) and no extra glazing surcharge applies (ruling out B); because the kiln controller tripped, finished pots will be mailed home within ten days (A)."
+        },
+        {
+          "number": 15,
+          "type": "FILL_BLANK",
+          "prompt": "Revised confirmed start time for Benji's live slip-trailing decoration talk: ______ p.m. (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "2:40"
+          ],
+          "explanation": "3:30 p.m. on the chalkboard is outdated and 2:15 p.m. was an intermediate shift; the talk was moved once more to 2:40 p.m."
+        },
+        {
+          "number": 16,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Which zone currently houses the Glaze Chemistry & Archive Room?",
+          "options": [
+            "A. Zone A (North-east corner, immediately through the stone archway)",
+            "B. Zone B (South side of Kiln Square, beside the cobble well)",
+            "C. Zone C (West bank of the Millstream, across the timber footbridge)",
+            "D. Zone D (East lane, tucked behind the old weighbridge office)",
+            "E. Zone E (Northern terrace, overlooking the sunken clay ponds)",
+            "F. Zone F (Far south-west orchard edge, beyond the drying sheds)"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Zone B (South side of Kiln Square, beside the cobble well)"
+          ],
+          "explanation": "Zone E on the northern terrace is a decoy from older maps (currently shut for roof repairs); the archive was relocated down to Zone B beside the cobble well."
+        },
+        {
+          "number": 17,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Where is the Restored Bottle-Kiln Viewing Gallery located?",
+          "options": [
+            "A. Zone A (North-east corner, immediately through the stone archway)",
+            "B. Zone B (South side of Kiln Square, beside the cobble well)",
+            "C. Zone C (West bank of the Millstream, across the timber footbridge)",
+            "D. Zone D (East lane, tucked behind the old weighbridge office)",
+            "E. Zone E (Northern terrace, overlooking the sunken clay ponds)",
+            "F. Zone F (Far south-west orchard edge, beyond the drying sheds)"
+          ],
+          "accepted_answers": [
+            "D",
+            "D. Zone D (East lane, tucked behind the old weighbridge office)"
+          ],
+          "explanation": "Walking east out of Kiln Square past the weighbridge office leads immediately behind it to Zone D, the Restored Bottle-Kiln Viewing Gallery."
+        },
+        {
+          "number": 18,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Which zone contains the working Pugmill & Clay-Preparation Barn?",
+          "options": [
+            "A. Zone A (North-east corner, immediately through the stone archway)",
+            "B. Zone B (South side of Kiln Square, beside the cobble well)",
+            "C. Zone C (West bank of the Millstream, across the timber footbridge)",
+            "D. Zone D (East lane, tucked behind the old weighbridge office)",
+            "E. Zone E (Northern terrace, overlooking the sunken clay ponds)",
+            "F. Zone F (Far south-west orchard edge, beyond the drying sheds)"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Zone A (North-east corner, immediately through the stone archway)"
+          ],
+          "explanation": "Although visitors often mistake it for the souvenir shop, Zone A through the north-east stone archway is the Pugmill & Clay-Preparation Barn."
+        },
+        {
+          "number": 19,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Where was the Wood-Fired Anagama Kiln Shed built?",
+          "options": [
+            "A. Zone A (North-east corner, immediately through the stone archway)",
+            "B. Zone B (South side of Kiln Square, beside the cobble well)",
+            "C. Zone C (West bank of the Millstream, across the timber footbridge)",
+            "D. Zone D (East lane, tucked behind the old weighbridge office)",
+            "E. Zone E (Northern terrace, overlooking the sunken clay ponds)",
+            "F. Zone F (Far south-west orchard edge, beyond the drying sheds)"
+          ],
+          "accepted_answers": [
+            "F",
+            "F. Zone F (Far south-west orchard edge, beyond the drying sheds)"
+          ],
+          "explanation": "Plans to build it near the stream (decoy C) were rejected due to smoke drift; the Anagama Kiln Shed stands at Zone F on the far south-west orchard edge."
+        },
+        {
+          "number": 20,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Where will visitors find the Ceramicists' Courtyard Café?",
+          "options": [
+            "A. Zone A (North-east corner, immediately through the stone archway)",
+            "B. Zone B (South side of Kiln Square, beside the cobble well)",
+            "C. Zone C (West bank of the Millstream, across the timber footbridge)",
+            "D. Zone D (East lane, tucked behind the old weighbridge office)",
+            "E. Zone E (Northern terrace, overlooking the sunken clay ponds)",
+            "F. Zone F (Far south-west orchard edge, beyond the drying sheds)"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Zone C (West bank of the Millstream, across the timber footbridge)"
+          ],
+          "explanation": "Crossing the timber footbridge over the Millstream to the west bank leads to Zone C, home to the Ceramicists' Courtyard Café."
+        }
+      ]
+    },
+    {
+      "part": 3,
+      "title": "Part 3: Engineering Tutorial on Recycled Rubber Crumb in Permeable Playground Tiles (Q21–30)",
+      "context": "You will hear two civil-engineering undergraduates, Priya and Callum, reviewing their dissertation experiments on recycled tyre rubber crumb in permeable playground tiles with their supervisor, Dr. Brennan.",
+      "script_turns": [
+        {
+          "speaker": "Dr. Brennan",
+          "text": "Come in, both of you. Let's go through your preliminary results on bonding recycled end-of-life tyre crumb with polyurethane resin to make permeable playground safety tiles. Priya, how did the constant-head drainage rig behave last week?"
+        },
+        {
+          "speaker": "Priya",
+          "text": "Well, Dr. Brennan, I'd originally expected our finest one-millimetre rubber granules to drain sluggishly — and sure enough they did, so that part wasn't a surprise. What genuinely threw me was our coarse four-millimetre control mix: when we boosted polyurethane resin to fourteen percent, drainage plunged to practically zero, even worse than the fine crumb."
+        },
+        {
+          "speaker": "Callum",
+          "text": "Honestly, that caught me completely off guard too. I'd assumed extra binder would just tighten up edge cohesion without harming permeability, because rubber itself is hydrophobic and doesn't swell in water. Instead, excess liquid resin dripped downward under gravity during curing and sealed the bottom two millimetres of the mould into an airtight rubbery skin."
+        },
+        {
+          "speaker": "Priya",
+          "text": "Exactly — neither of us foresaw binder pooling choking off the underside like that, whereas everyone in the lab had worried mainly about freeze-thaw cracking."
+        },
+        {
+          "speaker": "Dr. Brennan",
+          "text": "That's a classic formulation trap, and spotting it early saves you weeks. Speaking of resin chemistry, Callum, you emailed about switching our entire test programme from aromatic to aliphatic polyurethane after seeing the balcony samples turn yellowish in spring sunlight."
+        },
+        {
+          "speaker": "Callum",
+          "text": "Yes — six weeks of mild UV discoloured our pale-green tiles noticeably. I'm convinced local council parks buyers will reject anything that looks faded before the warranty even starts, so shouldn't we ditch aromatic resin across all our mixes?"
+        },
+        {
+          "speaker": "Dr. Brennan",
+          "text": "I take your point about colour drift on bright topcoats, Callum, and municipal procurement teams certainly notice unsightly yellowing. Even so, aliphatic binder costs nearly triple per kilogramme, and inside a black or dark-terracotta structural base layer, UV yellowing is completely invisible. Rather than scrapping aromatic resin wholesale — and definitely don't switch to rigid mineral cement, which ruins cushioning — reserve the pricier aliphatic binder strictly for a five-millimetre pigmented wearing course on top."
+        },
+        {
+          "speaker": "Callum",
+          "text": "Fair enough — a two-layer composite keeps material costs viable while solving the visual complaint."
+        },
+        {
+          "speaker": "Dr. Brennan",
+          "text": "Now let's scrutinise the four municipal field benchmarks in your literature table so your discussion section is airtight. Interestingly, sliding-impact surface abrasion stayed comfortably within European EN 1177 tolerances across all four sites, so friction wasn't the culprit anywhere. Start with the Rotterdam Schoolyard Pilot — Callum?"
+        },
+        {
+          "speaker": "Callum",
+          "text": "Right, I originally flagged Rotterdam as a silting failure because it sits beside a busy urban canal. Wait — Priya spotted an error in my summary table yesterday."
+        },
+        {
+          "speaker": "Priya",
+          "text": "Yes, Rotterdam's maintenance crew vacuum-swept the yard every quarter, so infiltration held up nicely. What actually sank their compliance test was chemical: vulcanised truck-tyre crumb released dissolved zinc during simulated acidic rainstorms, pushing runoff above Dutch storm-water limits."
+        },
+        {
+          "speaker": "Callum",
+          "text": "So Glasgow Canal Park was the one that silted up, then?"
+        },
+        {
+          "speaker": "Priya",
+          "text": "Sorry, I muddled those two in my draft notes last Monday, too! Yes — Glasgow borders mature plane trees and winter-gritted footpaths, so shredded leaf mulch and fine street grit packed straight into the open pores before the first wet season ended, slashing permeability by seventy percent."
+        },
+        {
+          "speaker": "Dr. Brennan",
+          "text": "Good catch untangling those two. What about the Calgary Winter Play-Pad Trial?"
+        },
+        {
+          "speaker": "Callum",
+          "text": "At first glance I assumed Calgary's interlocking border clips snapped in sub-zero frost, yet their mechanical joints survived unscathed. The actual failure was elastomeric stiffening: once air temperatures dropped below freezing, the rubber crumb lost resilience so sharply that head-injury shock-absorption scores failed safety certification."
+        },
+        {
+          "speaker": "Priya",
+          "text": "And finally the Lyon Eco-Nursery Courtyard — they specified virgin EPDM granules, so zinc runoff was negligible and southern French winters stay relatively mild. However, their perimeter tongue-and-groove locking tabs were moulded far too thin; repeated frost-heave expansion in the gravel sub-base sheared those interlocking edges clean off."
+        },
+        {
+          "speaker": "Dr. Brennan",
+          "text": "Crystal clear across all four cases. Turning to your own lab batch next week: Callum mentioned borrowing the civil workshop's vibrating steel-plate compactor to speed up tile moulding. Are you both happy with that?"
+        },
+        {
+          "speaker": "Priya",
+          "text": "Actually, I'm hesitant. We ran light vibration on trial slab four — yes, it chased out corner air pockets and certainly beats hand-tamping for speed, and it didn't delay resin curing or scratch the steel moulds. My real worry is segregation: heavy mechanical vibration shakes denser steel-flecked rubber fragments toward the base, creating uneven density layers that skew our drop-hammer rebound data."
+        },
+        {
+          "speaker": "Dr. Brennan",
+          "text": "Priya's spot on — particle stratification would undermine your statistical comparisons. Stick to calibrated dead-weight pressing instead. And what resin ratio have you settled on for the porous base?"
+        },
+        {
+          "speaker": "Callum",
+          "text": "Fourteen percent sealed the underside, whereas six percent crumbled along the bevels when handled. Our tensile-strength curve plateaued cleanly at 9 percent by weight with wide-open drainage voids, so we're standardising the base layer at 9 percent."
+        },
+        {
+          "speaker": "Priya",
+          "text": "And to address the zinc-leaching issue from Rotterdam, I initially proposed detergent-washing the tyre crumb, though that creates dirty rinse water. Instead, we're amending the gravel sub-base bedding layer — wait, not with crushed zeolite, which we used for ammonia in our water-treatment module, but with powdered biochar to bind dissolved zinc ions in situ."
+        },
+        {
+          "speaker": "Dr. Brennan",
+          "text": "Biochar in the bedding layer is a smart, low-cost intervention. Lastly, check your impact-tower booking with technician Stuart. He originally pencilled you in for 19 November, then pushed it back to 24 November while the accelerometer went for recalibration — wait, he emailed ten minutes ago saying calibration finished early, so your confirmed drop-tower slot is now 21 November."
+        }
+      ],
+      "questions": [
+        {
+          "number": 21,
+          "type": "MCQ",
+          "prompt": "What do Priya and Callum both agree was the main surprise in their preliminary drainage trials?",
+          "options": [
+            "A. Fine one-millimetre rubber granules absorbed moisture and swelled shut",
+            "B. Excess polyurethane resin sank during curing and sealed the bottom of coarse tiles",
+            "C. Coarse rubber tiles fractured unexpectedly during initial freeze-thaw testing"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Excess polyurethane resin sank during curing and sealed the bottom of coarse tiles"
+          ],
+          "explanation": "Callum notes rubber is hydrophobic so it doesn't swell (ruling out A), and Priya says freeze-thaw cracking was merely a lab worry rather than the drainage surprise (ruling out C); both agree they hadn't anticipated excess resin pooling at the mould base and blocking coarse-tile drainage (B)."
+        },
+        {
+          "number": 22,
+          "type": "MCQ",
+          "prompt": "How does Dr. Brennan respond to Callum's proposal to switch entirely to aliphatic polyurethane binder?",
+          "options": [
+            "A. She dismisses surface yellowing as an issue municipal buyers rarely notice",
+            "B. She suggests replacing polyurethane with mineral cement to cut resin expenses",
+            "C. She acknowledges the colour issue but advises restricting aliphatic resin to the top layer"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. She acknowledges the colour issue but advises restricting aliphatic resin to the top layer"
+          ],
+          "explanation": "Dr. Brennan explicitly concedes councils notice yellowing (ruling out A) and warns mineral cement ruins cushioning (ruling out B); because aliphatic resin costs triple, she recommends reserving it solely for the top 5 mm wearing course (C)."
+        },
+        {
+          "number": 23,
+          "type": "MATCHING",
+          "prompt": "Match the Rotterdam Schoolyard Pilot to the primary technical defect identified by the students:",
+          "options": [
+            "A. Dissolved zinc runoff breached storm-water thresholds under acidic rain testing",
+            "B. High surface friction caused excessive abrasion during sliding-impact tests",
+            "C. Thin interlocking perimeter lugs snapped under repeated frost-heave movement",
+            "D. Urban leaf debris and footpath grit blocked internal drainage pores within one wet season",
+            "E. Rubber granules stiffened below freezing, causing head-impact safety scores to fail"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Dissolved zinc runoff breached storm-water thresholds under acidic rain testing"
+          ],
+          "explanation": "Callum initially mistook Rotterdam for a silting failure (decoy D), but Priya corrects him: regular sweeping kept pores clear, while truck-tyre crumb leached zinc exceeding Dutch storm-water limits (A)."
+        },
+        {
+          "number": 24,
+          "type": "MATCHING",
+          "prompt": "Match the Glasgow Canal Park Retrofit to the primary technical defect identified by the students:",
+          "options": [
+            "A. Dissolved zinc runoff breached storm-water thresholds under acidic rain testing",
+            "B. High surface friction caused excessive abrasion during sliding-impact tests",
+            "C. Thin interlocking perimeter lugs snapped under repeated frost-heave movement",
+            "D. Urban leaf debris and footpath grit blocked internal drainage pores within one wet season",
+            "E. Rubber granules stiffened below freezing, causing head-impact safety scores to fail"
+          ],
+          "accepted_answers": [
+            "D",
+            "D. Urban leaf debris and footpath grit blocked internal drainage pores within one wet season"
+          ],
+          "explanation": "After clarifying her earlier mix-up with Rotterdam, Priya confirms Glasgow's pores were clogged by leaf mulch and street grit before the first wet season ended (D), cutting infiltration by 70%."
+        },
+        {
+          "number": 25,
+          "type": "MATCHING",
+          "prompt": "Match the Calgary Winter Play-Pad Trial to the primary technical defect identified by the students:",
+          "options": [
+            "A. Dissolved zinc runoff breached storm-water thresholds under acidic rain testing",
+            "B. High surface friction caused excessive abrasion during sliding-impact tests",
+            "C. Thin interlocking perimeter lugs snapped under repeated frost-heave movement",
+            "D. Urban leaf debris and footpath grit blocked internal drainage pores within one wet season",
+            "E. Rubber granules stiffened below freezing, causing head-impact safety scores to fail"
+          ],
+          "accepted_answers": [
+            "E",
+            "E. Rubber granules stiffened below freezing, causing head-impact safety scores to fail"
+          ],
+          "explanation": "Callum clarifies that Calgary's interlocking clips actually survived frost (ruling out decoy C); the genuine defect was sub-zero stiffening that caused head-injury shock-absorption to fail (E)."
+        },
+        {
+          "number": 26,
+          "type": "MATCHING",
+          "prompt": "Match the Lyon Eco-Nursery Courtyard to the primary technical defect identified by the students:",
+          "options": [
+            "A. Dissolved zinc runoff breached storm-water thresholds under acidic rain testing",
+            "B. High surface friction caused excessive abrasion during sliding-impact tests",
+            "C. Thin interlocking perimeter lugs snapped under repeated frost-heave movement",
+            "D. Urban leaf debris and footpath grit blocked internal drainage pores within one wet season",
+            "E. Rubber granules stiffened below freezing, causing head-impact safety scores to fail"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Thin interlocking perimeter lugs snapped under repeated frost-heave movement"
+          ],
+          "explanation": "Virgin EPDM avoided zinc leaching (decoy A) and mild winters prevented extreme stiffening (decoy E), while sliding friction passed everywhere (unused decoy B); Lyon's defect was thin tongue-and-groove locking tabs shearing under frost-heave (C)."
+        },
+        {
+          "number": 27,
+          "type": "MCQ",
+          "prompt": "Why does Priya express reluctance about using the vibrating plate compactor on their next batch?",
+          "options": [
+            "A. It separates granules by density and distorts drop-hammer impact readings",
+            "B. It traps air pockets around mould corners and slows polyurethane curing",
+            "C. It wears down the workshop's steel laboratory moulds prematurely"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. It separates granules by density and distorts drop-hammer impact readings"
+          ],
+          "explanation": "Priya explicitly concedes vibration removed corner air pockets without delaying curing (ruling out B) or scratching steel moulds (ruling out C); her objection is density segregation skewing rebound measurements (A)."
+        },
+        {
+          "number": 28,
+          "type": "FILL_BLANK",
+          "prompt": "Standardised polyurethane binder proportion selected for the porous tile base layer: ______ percent (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "9"
+          ],
+          "explanation": "Fourteen percent sealed the underside and six percent crumbled along the bevels; the team locks in 9 percent by weight."
+        },
+        {
+          "number": 29,
+          "type": "FILL_BLANK",
+          "prompt": "Adsorbent material blended into the gravel sub-base bedding layer to capture dissolved zinc ions: powdered ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "biochar"
+          ],
+          "explanation": "Detergent washing was rejected for wastewater and zeolite was self-corrected as belonging to an ammonia module; powdered biochar is added to trap zinc."
+        },
+        {
+          "number": 30,
+          "type": "FILL_BLANK",
+          "prompt": "Confirmed booking date for the recalibrated drop-tower impact test slot: ______ November (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "21"
+          ],
+          "explanation": "19 November was the original pencil-in and 24 November was the recalibration delay; Stuart's latest email confirms 21 November."
+        }
+      ]
+    },
+    {
+      "part": 4,
+      "title": "Part 4: Hydrometallurgical Recycling of Sintered Rare-Earth Permanent Magnets (Q31–40)",
+      "context": "You will hear an engineering-chemistry lecture examining the technical bottlenecks, chemical separation pathways, and supply-chain economics of hydrometallurgically recycling rare-earth magnets.",
+      "script_turns": [
+        {
+          "speaker": "Prof. Alastair Finch",
+          "text": "Good morning, everyone. Every offshore wind-turbine direct-drive generator and nearly every modern electric-vehicle traction motor depends on sintered neodymium-iron-boron permanent magnets — known in metallurgy as NdFeB alloys. Pound for pound, no rival material delivers comparable magnetic flux density. Yet despite escalating geopolitical anxieties over critical-mineral bottlenecks, barely one percent of end-of-life rare-earth elements currently re-enter global manufacturing loops. Today we'll examine how hydrometallurgical recycling — dissolving and selectively re-precipitating metals in liquid media — attempts to close that loop, and why doing so cleanly is far harder than melting scrap aluminium."
+        },
+        {
+          "speaker": "Prof. Alastair Finch",
+          "text": "Firstly, before a single drop of reagent touches spent magnet scrap, engineers confront a fierce mechanical liberation barrier. Manufacturers cement rotor blocks tightly inside thermosetting epoxy resin and plate them against corrosion, while residual magnetic attraction turns shredded fragments into an unmanageable clump that jams conveyor chutes and sorting screens. Consequently, dismantling lines must first roast extracted rotor assemblies above their Curie threshold of 310 degrees Celsius so magnetic pull vanishes altogether. Once demagnetised, plants increasingly apply hydrogen decrepitation: exposing the brittle alloy to low-pressure hydrogen gas causes crystal grain boundaries to expand and crumble into a fine powder, neatly flaking off protective nickel coatings at the same time."
+        },
+        {
+          "speaker": "Prof. Alastair Finch",
+          "text": "Secondly, once demagnetised alloy powder reaches the chemical leaching reactor, the overwhelming metallurgical nuisance is iron. By mass, sintered NdFeB magnets are roughly two-thirds iron, whereas prized neodymium, praseodymium, and heavy dysprosium together represent less than a third. Conventional hydrometallurgical circuits immerse the powder in concentrated mineral acids — typically hydrochloric or sulphuric acid — which dissolve iron and rare earths indiscriminately. While extraction speeds look impressive on paper, operators are left neutralising colossal volumes of corrosive effluent and landfilling bulky iron-hydroxide sludge."
+        },
+        {
+          "speaker": "Prof. Alastair Finch",
+          "text": "However, selective leaching sidesteps that sludge liability through a clever thermal pretreatment. By roasting the decrepitated powder in air at roughly 750 degrees Celsius before leaching, metallic iron oxidises into stable, virtually insoluble haematite, while rare-earth oxides remain readily soluble. Turning now to reagent choice, rather than deploying aggressive mineral acids, contemporary pilot refineries favour biodegradable organic acids — above all citric acid — which chelate and strip neodymium into solution selectively while leaving more than ninety-five percent of the oxidised iron untouched as a clean filter cake."
+        },
+        {
+          "speaker": "Prof. Alastair Finch",
+          "text": "In contrast to initial leaching, separating individual rare-earth elements from one another — particularly partitioning heavy dysprosium away from lighter neodymium — remains the most punishing step in inorganic chemistry. Traditional industrial solvent extraction chains together dozens of sequential mixer-settler tanks filled with organophosphorus extractants diluted in flammable kerosene. Furthermore, because the ionic radii of neighbouring lanthanides differ by mere picometres — a phenomenon termed the lanthanide contraction — hitting 99.5 percent magnet-grade purity demands vast factory footprints and relentless solvent replenishment."
+        },
+        {
+          "speaker": "Prof. Alastair Finch",
+          "text": "Nevertheless, chemical engineers have recently developed non-volatile deep eutectic solvents — room-temperature mixtures of inexpensive choline chloride and organic carboxylic acids — that operate safely at atmospheric pressure without emitting hazardous hydrocarbon vapours. Notably, by adjusting moisture levels inside these tailored liquid mixtures, plants can precipitate high-purity rare-earth oxalates selectively and then calcine them into motor-grade oxides ready for re-alloying."
+        },
+        {
+          "speaker": "Prof. Alastair Finch",
+          "text": "Moving on to chemical operating costs, direct precipitation with oxalic acid achieves remarkable selectivity, yet oxalic acid itself is pricey and oxidises away into carbon dioxide during thermal calcination. Consequently, several European pilot consortia are pairing organic leaching with closed-loop electrodialysis membranes that continuously regenerate the spent acid stream, cutting fresh reagent consumption by up to 65 percent. Even with streamlined chemistry, though, reverse logistics pose an equally stubborn barrier. Whereas retired wind-turbine nacelles deliver standardised multi-hundred-kilogramme magnet arrays on predictable twenty-year timetables, consumer electronics — such as computer hard-disk voice-coil actuators and cordless power-tool motors — scatter milligram-scale magnets across fragmented municipal waste streams where manual disassembly rarely breaks even."
+        },
+        {
+          "speaker": "Prof. Alastair Finch",
+          "text": "Furthermore, peer-reviewed lifecycle assessments confirm that hydrometallurgical recovery slashes greenhouse-gas intensity by roughly half compared with primary mining and acid-cracking of bastnasite ore, while completely eliminating the radioactive thorium tailings that burden conventional rare-earth refineries. In conclusion, hydrometallurgical recycling won't displace primary mining overnight — not because recycled oxides lack sufficient purity, but simply because accelerating global wind and electric-vehicle rollouts outpace the volume of legacy machinery reaching retirement. Still, if regulators mandate standardised digital product passports inside new electric motors — logging exact alloy grades and adhesive formulations — then when today's clean-energy fleets retire in the 2040s, urban mines will anchor a resilient, low-carbon magnet supply chain."
+        }
+      ],
+      "questions": [
+        {
+          "number": 31,
+          "type": "FILL_BLANK",
+          "prompt": "Curie temperature threshold above which extracted rotor components must be heated to remove magnetic pull: ______ degrees Celsius (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "310"
+          ],
+          "explanation": "Prof. Finch distinguishes thermal demagnetisation at 310 degrees Celsius from the later 750-degree air-roasting step used to oxidise iron."
+        },
+        {
+          "number": 32,
+          "type": "FILL_BLANK",
+          "prompt": "Corrosion-resistant metallic outer layer detached from magnet powder during hydrogen decrepitation: ______ coatings (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "nickel"
+          ],
+          "explanation": "Hydrogen decrepitation crumbles crystal grain boundaries into powder while flaking off protective nickel coatings (not epoxy resin, which is a polymer rather than a metallic barrier)."
+        },
+        {
+          "number": 33,
+          "type": "MCQ",
+          "prompt": "Why does the lecturer criticise conventional leaching with concentrated mineral acids?",
+          "options": [
+            "A. It leaves dysprosium undissolved unless operated at extreme furnace pressures",
+            "B. It dissolves bulk iron alongside rare earths, producing vast quantities of acidic waste sludge",
+            "C. It reacts too slowly on demagnetised powder to sustain industrial throughput"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. It dissolves bulk iron alongside rare earths, producing vast quantities of acidic waste sludge"
+          ],
+          "explanation": "Prof. Finch notes extraction speeds look impressive on paper (ruling out C) and mineral acids dissolve everything indiscriminately rather than missing dysprosium (ruling out A); the drawback is massive corrosive effluent and iron-hydroxide sludge (B)."
+        },
+        {
+          "number": 34,
+          "type": "FILL_BLANK",
+          "prompt": "Biodegradable organic reagent favoured by newer pilot refineries to extract neodymium selectively after air roasting: ______ acid (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "citric"
+          ],
+          "explanation": "Hydrochloric and sulphuric acids are rejected as corrosive mineral acids and oxalic acid is used later for precipitation; pilot plants favour citric acid for selective leaching."
+        },
+        {
+          "number": 35,
+          "type": "FILL_BLANK",
+          "prompt": "Flammable hydrocarbon carrier used alongside organophosphorus extractants in conventional mixer-settler stages: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "kerosene"
+          ],
+          "explanation": "Traditional solvent extraction dilutes organophosphorus extractants in flammable kerosene, contrasting with non-volatile deep eutectic solvents."
+        },
+        {
+          "number": 36,
+          "type": "MCQ",
+          "prompt": "What primarily makes separating neodymium from dysprosium so difficult in industrial solvent extraction?",
+          "options": [
+            "A. Neighbouring lanthanide ions are separated by tiny differences in ionic size",
+            "B. Deep eutectic solvents emit volatile hydrocarbon fumes at atmospheric pressure",
+            "C. Rare-earth oxalates cannot be calcined back into motor-grade oxides"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Neighbouring lanthanide ions are separated by tiny differences in ionic size"
+          ],
+          "explanation": "Option B reverses the lecture (deep eutectic solvents avoid volatile vapours) and C contradicts the lecture (oxalates are calcined into motor-grade oxides); separation is hard because neighbouring lanthanides' ionic radii differ by mere picometres (A)."
+        },
+        {
+          "number": 37,
+          "type": "FILL_BLANK",
+          "prompt": "Maximum reduction in fresh reagent demand reported when electrodialysis membranes regenerate leaching acid: ______ percent (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "65"
+          ],
+          "explanation": "Closed-loop electrodialysis membranes cut fresh reagent consumption by up to 65 percent (distinct from the 95 percent oxidised iron left behind or 99.5 percent purity target)."
+        },
+        {
+          "number": 38,
+          "type": "FILL_BLANK",
+          "prompt": "Hard-disk component cited as an example of dispersed consumer-electronic magnet scrap: voice-coil ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "actuators",
+            "actuator"
+          ],
+          "explanation": "In contrast to standardised wind-turbine nacelles, computer hard-disk voice-coil actuators scatter milligram-scale magnets across fragmented municipal waste streams."
+        },
+        {
+          "number": 39,
+          "type": "FILL_BLANK",
+          "prompt": "Radioactive refinery by-product eliminated when rare earths are recovered hydrometallurgically instead of mined from ore: ______ tailings (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "thorium"
+          ],
+          "explanation": "Bastnasite is the primary ore being mined, whereas radioactive thorium tailings are the hazardous refinery waste eliminated by hydrometallurgical recovery."
+        },
+        {
+          "number": 40,
+          "type": "MCQ",
+          "prompt": "Why does Prof. Finch conclude that magnet recycling cannot replace primary rare-earth mining in the near term?",
+          "options": [
+            "A. Recycled rare-earth oxides still fail to meet motor-grade purity specifications",
+            "B. Digital product passports cannot store alloy and adhesive composition data",
+            "C. Rapidly expanding clean-energy deployments exceed the supply of retiring magnets"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Rapidly expanding clean-energy deployments exceed the supply of retiring magnets"
+          ],
+          "explanation": "Prof. Finch explicitly dismisses purity shortfalls (ruling out A) and endorses digital product passports to log alloy and adhesive data (ruling out B); recycling lags primary demand because global wind and EV growth outpaces retiring machinery (C)."
+        }
+      ]
+    }
+  ]
+}

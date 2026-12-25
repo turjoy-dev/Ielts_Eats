@@ -1,0 +1,824 @@
+{
+  "mock_number": 22,
+  "exam_standard": "2026 CD-IELTS",
+  "pool_type": "full_mock",
+  "difficulty_tier": "hard_band9",
+  "slug": "listening-full-mock-22",
+  "title": "Listening Mock 22 — Conference Venue Inquiry, Forest Canopy Park & Timber Skyscrapers",
+  "duration_minutes": 30,
+  "sections_json": [
+    {
+      "part": 1,
+      "title": "Part 1: Regional Teachers' Summit Seminar Hall Reservation (Q1–10)",
+      "context": "You will hear a telephone conversation between an events coordinator at a civic guildhall and an organiser from a regional teachers' association enquiring about booking a seminar hall for an autumn summit.",
+      "script_turns": [
+        {
+          "speaker": "Coordinator",
+          "text": "Good morning, Alderton Civic Guildhall bookings desk, Malcolm speaking. How can I help you today?"
+        },
+        {
+          "speaker": "Organiser",
+          "text": "Morning, Malcolm. I'm Priya Nair calling from the Pennine Secondary Educators' Network. We're looking to hire one of your main seminar halls for our regional teachers' autumn summit, and we'd like to get a provisional booking logged under our association's finance signatory."
+        },
+        {
+          "speaker": "Coordinator",
+          "text": "Certainly, Priya. Let's get the account holder's surname down first. Should I put it under Nair, or is your treasurer still Mr. Hargreaves from two years ago?"
+        },
+        {
+          "speaker": "Organiser",
+          "text": "Oh, neither of us, actually. Arthur Hargreaves retired in July, and I'm only coordinating the programme. Wait—let me double-check our charity register so the invoice doesn't bounce. Sorry, yes, our newly appointed bursar is Helen Bramwell—that's spelled B-R-A-M-W-E-L-L."
+        },
+        {
+          "speaker": "Coordinator",
+          "text": "Bramwell, got that. Now, which space were you hoping to reserve? Last time your network used the Oakley Suite on the first floor, though that caps out at one hundred and twenty chairs in theatre layout."
+        },
+        {
+          "speaker": "Organiser",
+          "text": "We've outgrown Oakley considerably, so we'd originally requested the Mercer Gallery on our online enquiry form. Has the scaffolding come down in there yet?"
+        },
+        {
+          "speaker": "Coordinator",
+          "text": "Ah, I'm glad you asked—conservation plasterers are still installing acoustic baffles in Mercer until mid-November, so we've switched all autumn conferences across to the Whitby Hall instead. It holds up to two hundred and ten seated and has full tiered sightlines."
+        },
+        {
+          "speaker": "Organiser",
+          "text": "Whitby Hall sounds far better suited anyway. Let's check dates. Our committee initially pencilled in Friday 9 October, except half our northern academies are still finishing autumn moderation panels that week. What about Friday 16 October?"
+        },
+        {
+          "speaker": "Coordinator",
+          "text": "Whitby is completely free on both 16 October and 23 October, so either Friday is yours."
+        },
+        {
+          "speaker": "Organiser",
+          "text": "Hold on—wait a second, I've just spotted an alert on our regional rail calendar. Network Rail has scheduled bridge replacement works on the coastal branch line across the weekend of 16 October, starting Friday morning, so teachers travelling in from the coastal towns wouldn't be able to make it. Let's lock in Friday 23 October instead."
+        },
+        {
+          "speaker": "Coordinator",
+          "text": "Good catch—Friday 23 October in the Whitby Hall it is. How many delegates should I note for our catering and seating team?"
+        },
+        {
+          "speaker": "Organiser",
+          "text": "Well, we originally had 195 sign-ups on Eventbrite, then 22 heads of department withdrew after council travel budgets tightened, which brought us down to 173. Actually, sorry—just before I dialled you, the coastal teacher-training college confirmed 12 extra bursary places, so our confirmed delegate count is 185."
+        },
+        {
+          "speaker": "Coordinator",
+          "text": "185 delegates, noted. Now on pricing: our standard commercial day rate for Whitby is £1,450, and our regular charity tariff is £1,180. However, because you're a weekday state-education consortium, you qualify for our revised civic academic rate of £960 for the full day, inclusive of staging and technician cover."
+        },
+        {
+          "speaker": "Organiser",
+          "text": "£960 is genuinely welcome news for our committee. What about refreshments during the afternoon breakout session? Do you still run the hot pastry trolley outside the courtyard doors?"
+        },
+        {
+          "speaker": "Coordinator",
+          "text": "We do, or we can lay out pre-plated vegetarian sandwiches on round banquet tables in the foyer if you want something heartier."
+        },
+        {
+          "speaker": "Organiser",
+          "text": "I'd almost say yes to the vegetarian sandwiches—no, wait, I've just remembered two of our plenary panellists have severe peanut allergies, and buffet trays carry too much cross-contamination risk. Rather than the trolley or open platters, could your kitchen prepare individual sealed nut-free snack boxes clearly labelled with full ingredients?"
+        },
+        {
+          "speaker": "Coordinator",
+          "text": "Absolutely, our caterers handle allergen-sealed boxes routinely. Now, if your team is bringing display banners or a mixing desk by van, you'll need the PIN for our rear AV loading bay barrier. Please disregard the old AV-402 code from your previous booking and the GL-518 contractor pass printed on our brochure—we rotated the keypad last month, so your dedicated summit entry code is ED-739."
+        },
+        {
+          "speaker": "Organiser",
+          "text": "ED-739, written down. Turning to audio kit: the hall already has a fixed lectern mic, doesn't it? For our audience question sessions, we used table-mounted boundary mics last year and they picked up every coffee cup clattering. I thought about gooseneck floor stands, though delegates hate queueing in aisles. Could we request four wireless handheld microphones for our volunteer stewards to pass around?"
+        },
+        {
+          "speaker": "Coordinator",
+          "text": "Four wireless handheld microphones are no bother at all—they're included in your £960 package. Just one technical compliance rule before we wrap up: your visiting school exhibitors don't need separate public-liability certificates because our guildhall umbrella policy covers educational stalls, and presenters are welcome to plug USB memory sticks in on the morning rather than emailing PDFs ahead. However, if your volunteer technician brings any external laptops, power bricks, or audio mixers, they must email us a Portable Appliance Testing log at least forty-eight hours before arrival."
+        },
+        {
+          "speaker": "Organiser",
+          "text": "Understood—I'll tell our AV volunteer to send that PAT log on the Tuesday beforehand. Lastly, where should our hired shuttle coaches drop off delegates?"
+        },
+        {
+          "speaker": "Coordinator",
+          "text": "Normally coaches unload in Market Square right outside our main portico, except bollards rise at 8:15 a.m. for pedestrian hours. We used to redirect them down Foundry Lane, yet water-main repairs have closed that lane until December. Tell your coach drivers to use Chancery Street—that's C-H-A-N-C-E-R-Y—just ninety metres behind the east wing."
+        }
+      ],
+      "questions": [
+        {
+          "number": 1,
+          "type": "FILL_BLANK",
+          "prompt": "Surname of the association's finance signatory listed on the invoice: Helen ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "Bramwell"
+          ],
+          "explanation": "Nair is the caller and Hargreaves retired in July; Priya self-corrects to the newly appointed bursar, Helen Bramwell (B-R-A-M-W-E-L-L)."
+        },
+        {
+          "number": 2,
+          "type": "FILL_BLANK",
+          "prompt": "Name of the seminar hall reserved for the autumn summit: ______ Hall (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "Whitby"
+          ],
+          "explanation": "Oakley Suite is too small (120 seats) and Mercer Gallery is closed for acoustic baffle installation until mid-November; Malcolm switches them to the Whitby Hall."
+        },
+        {
+          "number": 3,
+          "type": "MCQ",
+          "prompt": "Why does Priya reject holding the summit on Friday 16 October?",
+          "options": [
+            "A. The Whitby Hall is already reserved for a municipal council hearing",
+            "B. Northern academies are still completing autumn exam moderation panels",
+            "C. Scheduled rail engineering works would prevent coastal teachers attending"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Scheduled rail engineering works would prevent coastal teachers attending"
+          ],
+          "explanation": "Moderation panels ruled out 9 October (option B decoy) and Whitby Hall is actually free on 16 October (option A decoy); Priya rejects 16 October because Network Rail bridge replacement works shut the coastal branch line."
+        },
+        {
+          "number": 4,
+          "type": "FILL_BLANK",
+          "prompt": "Confirmed total number of summit delegates for catering and seating: ______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "185"
+          ],
+          "explanation": "Original sign-ups were 195 and dropped to 173 after 22 withdrawals; Priya corrects herself after adding 12 trainee bursary places, confirming 185 delegates."
+        },
+        {
+          "number": 5,
+          "type": "FILL_BLANK",
+          "prompt": "Revised full-day venue hire tariff under the civic academic rate: £______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "960"
+          ],
+          "explanation": "£1,450 is the commercial rate and £1,180 is the regular charity tariff; as a weekday state-education consortium they pay the revised civic academic rate of £960."
+        },
+        {
+          "number": 6,
+          "type": "MCQ",
+          "prompt": "What refreshment option does Priya finally choose for the afternoon breakout?",
+          "options": [
+            "A. Individual sealed nut-free snack boxes with full ingredient labels",
+            "B. A self-service hot pastry trolley beside the courtyard doors",
+            "C. Pre-plated vegetarian sandwiches arranged on foyer banquet tables"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Individual sealed nut-free snack boxes with full ingredient labels"
+          ],
+          "explanation": "Priya rules out the pastry trolley (option B decoy) and abandons the vegetarian sandwiches (option C decoy) due to cross-contamination risks for two peanut-allergic panellists, choosing individual sealed nut-free snack boxes."
+        },
+        {
+          "number": 7,
+          "type": "FILL_BLANK",
+          "prompt": "Dedicated entry code for the rear AV loading bay barrier: ______ (WRITE LETTERS AND NUMBERS)",
+          "options": [],
+          "accepted_answers": [
+            "ED-739"
+          ],
+          "explanation": "AV-402 is last year's expired code and GL-518 is the brochure's general contractor pass; Malcolm provides the rotated summit code ED-739."
+        },
+        {
+          "number": 8,
+          "type": "FILL_BLANK",
+          "prompt": "Type of wireless microphones requested for stewards during audience Q&A: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "handheld"
+          ],
+          "explanation": "Priya rejects table-mounted boundary mics (too noisy) and gooseneck floor stands (aisle queues), requesting four wireless handheld microphones."
+        },
+        {
+          "number": 9,
+          "type": "MCQ",
+          "prompt": "What documentation must the association's technical volunteer submit forty-eight hours in advance?",
+          "options": [
+            "A. Public-liability insurance certificates for each visiting school stall",
+            "B. A Portable Appliance Testing log covering non-guildhall electrical equipment",
+            "C. Final presentation slide decks saved as PDF files for server pre-loading"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. A Portable Appliance Testing log covering non-guildhall electrical equipment"
+          ],
+          "explanation": "Malcolm clarifies the guildhall umbrella policy covers school stalls (option A decoy) and USB sticks can be plugged in on the morning (option C decoy); however, any external laptops, chargers, or mixers require a PAT log forty-eight hours beforehand."
+        },
+        {
+          "number": 10,
+          "type": "FILL_BLANK",
+          "prompt": "Approved overflow street for shuttle coach drop-offs after 8:15 a.m.: ______ Street (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "Chancery"
+          ],
+          "explanation": "Market Square closes behind rising bollards at 8:15 a.m. and Foundry Lane is shut for water-main repairs; Malcolm directs coaches to Chancery Street."
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "title": "Part 2: Kestrel Wood Treetop Forest Adventure Park Safety Briefing & Map (Q11–20)",
+      "context": "You will hear a senior canopy ranger giving a pre-climb safety briefing and walking visitors through the site map of a treetop forest adventure park.",
+      "script_turns": [
+        {
+          "speaker": "Ranger",
+          "text": "Good morning, everyone, and welcome to Kestrel Wood Treetop Adventure Park. I'm Callum, your senior canopy ranger for today's session. Before we clip anyone into a harness, I need to run through our mandatory safety rules and orient you around the woodland map so nobody wanders into a restricted forestry strip."
+        },
+        {
+          "speaker": "Ranger",
+          "text": "First, let's clear up eligibility for our four colour-coded aerial trails. Our junior green circuit starts at 130 centimetres of unbroken upward arm reach, and the mid-tier blue route requires 150 centimetres. Now, quite a few returning climbers assume our toughest circuit, the Black-Grade Skywalk, still uses the old 160-centimetre reach bar printed on older leaflets. Actually, following our spring cable-tensioning audit, we raised the minimum reach for the Black-Grade Skywalk to 175 centimetres so every climber can glide their pulley across high transfer junctions without over-stretching."
+        },
+        {
+          "speaker": "Ranger",
+          "text": "You'll notice we don't issue twin-carabiner lanyards like some European rope parks. Instead, every harness here carries a single continuous-belay C-clip. I won't pretend it's weightless—it actually feels slightly bulkier on your hip loop than twin clips, and because you can't unhook mid-span, faster climbers aren't able to overtake slower friends between tree platforms. However, we switched exclusively to continuous-belay hardware because once a ranger threads your clip onto the steel lifeline at ground level, it's mechanically impossible to detach completely while you're twelve metres up in the canopy."
+        },
+        {
+          "speaker": "Ranger",
+          "text": "A quick word on upland weather. Light drizzle won't pause your session—in fact, Douglas fir bark smells wonderful in the mist. If ridge gusts reach 35 kilometres per hour, we temporarily shut only the exposed valley zip-wire while keeping sheltered rope bridges open. Wait—ignore the 65-kilometre figure still painted on the wooden board near the car park, as our insurers revised that rule last autumn. Nowadays, whenever our hilltop anemometer registers gusts of 50 kilometres per hour, we sound three short horn blasts and initiate an immediate full-canopy evacuation."
+        },
+        {
+          "speaker": "Ranger",
+          "text": "Occasionally a guest gets halfway across a swaying Burma bridge and suddenly decides heights aren't for them. Please don't try turning back to the previous platform—our one-way trolley gates lock behind you to stop mid-wire collisions—and remember our pulleys aren't motorised, so they won't automatically winch you home. Simply stay clipped in, hold the vertical drop-strap, and cross both forearms above your head. One of our ground-roving rangers will spot your signal, climb the nearest portable access ladder, and lower you calmly to the forest floor using a controlled descent winch."
+        },
+        {
+          "speaker": "Ranger",
+          "text": "Before you step into your harness, check your pockets thoroughly. Spectacles secured with elastic sports cords are completely fine, asthma inhalers should stay zipped inside an upper chest pouch, and wristwatches tucked beneath sleeves cause no trouble. Smartphones, however, must stay down in the lockers—even zipped trouser hip pockets pop open when leg loops cinch tight, and a handset dropped from fifteen metres cracks wooden walkways and can seriously injure spectators below."
+        },
+        {
+          "speaker": "Ranger",
+          "text": "Right, unfold the laminated park map showing Zones A through F radiating out from where we're standing on the Central Timber Briefing Deck, with Alder Creek curving along our southern edge. Let's start with our Continuous-Belay Practice Rig, where everyone tests their pulley before climbing. Older brochures show it up on the north-west ridge at Zone A, yet hauling nervous beginners up that steep incline wasted twenty minutes. We relocated the Practice Rig directly west of this briefing deck, opposite the visitor cycle racks—that's Zone F."
+        },
+        {
+          "speaker": "Ranger",
+          "text": "So what occupies the north-west ridge above the wooden suspension footbridge at Zone A nowadays? That high promontory now houses our Dual-Line Valley Zip-Wire Launch Tower—don't confuse it with the disused stone quarry wall over in the north-east hollow at Zone B, which is currently taped off altogether as a seasonal nesting buffer for a pair of peregrine falcons."
+        },
+        {
+          "speaker": "Ranger",
+          "text": "If you've brought younger siblings under eight or non-climbing grandparents, point them towards our Ground-Level Sensory Rope Labyrinth. Originally we drew plans to lay it directly east of here along the gravel firebreak at Zone C, but forestry inspectors insisted we keep that gravel track clear for emergency Land Rovers. Instead, we tucked the Sensory Rope Labyrinth into the sheltered south-east clearing right behind the old charcoal-burners' kiln—that's Zone D."
+        },
+        {
+          "speaker": "Ranger",
+          "text": "That brings us back to Zone C itself, directly east of this deck along the gravel firebreak. Because Zone B's quarry hollow had patchy VHF radio reception, we positioned our Automated Rescue-Winch and First-Aid Hut right there at Zone C so medical vehicles can reach it in seconds. Finally, for lunch and rucksack storage, head down to our Covered Picnic Canopy and Locker Pavilion in the sunny south-west meadow bordering the western loop of Alder Creek—marked Zone E on your map. Grab a locker token there now, and I'll meet you at Zone F in five minutes."
+        }
+      ],
+      "questions": [
+        {
+          "number": 11,
+          "type": "FILL_BLANK",
+          "prompt": "Updated minimum upward arm-reach height required for the Black-Grade Skywalk: ______ centimetres (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "175"
+          ],
+          "explanation": "130 cm is for the junior green circuit, 150 cm is for blue, and 160 cm is the outdated leaflet figure; Callum explains the spring audit raised Black-Grade Skywalk to 175 centimetres."
+        },
+        {
+          "number": 12,
+          "type": "MCQ",
+          "prompt": "Why did Kestrel Wood adopt continuous-belay C-clips instead of twin-carabiner lanyards?",
+          "options": [
+            "A. They are significantly lighter on the climber's hip loop during long circuits",
+            "B. They make it mechanically impossible for climbers to unclip completely at height",
+            "C. They enable faster climbers to overtake slower groups between tree platforms"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. They make it mechanically impossible for climbers to unclip completely at height"
+          ],
+          "explanation": "Callum explicitly rejects options A and C—the C-clip is slightly bulkier and prevents overtaking—stating they adopted it because once threaded at ground level, full detachment at height is mechanically impossible."
+        },
+        {
+          "number": 13,
+          "type": "FILL_BLANK",
+          "prompt": "Current ridge wind-gust threshold triggering an immediate full-canopy evacuation: ______ kilometres per hour (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "50"
+          ],
+          "explanation": "35 km/h shuts only the valley zip-wire and 65 km/h is an outdated car-park board figure; revised insurer rules trigger full evacuation at 50 kilometres per hour."
+        },
+        {
+          "number": 14,
+          "type": "MCQ",
+          "prompt": "What procedure follows when a climber signals for help mid-bridge?",
+          "options": [
+            "A. A ground ranger climbs an access ladder and lowers them with a controlled winch",
+            "B. The climber carefully reverses to the previous platform while others wait",
+            "C. The overhead pulley motor automatically draws them back to the launch tower"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. A ground ranger climbs an access ladder and lowers them with a controlled winch"
+          ],
+          "explanation": "One-way gates prevent reversing (option B decoy) and pulleys are not motorised (option C decoy); a ground-roving ranger ascends an access ladder and lowers the guest via a controlled descent winch."
+        },
+        {
+          "number": 15,
+          "type": "FILL_BLANK",
+          "prompt": "Personal items that must be stored in ground lockers rather than zipped trouser pockets: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "smartphones",
+            "phones",
+            "smartphone",
+            "handsets"
+          ],
+          "explanation": "Spectacles with cords, chest-pocket inhalers, and sleeved watches are permitted; Callum mandates locking away smartphones because leg loops force trouser pockets open and dropped handsets endanger people below."
+        },
+        {
+          "number": 16,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Where is the Continuous-Belay Practice Rig currently located?",
+          "options": [
+            "A. Zone A (North-west ridge above wooden suspension footbridge)",
+            "B. Zone B (North-east hollow beside disused stone quarry wall)",
+            "C. Zone C (Directly east of Briefing Deck along gravel firebreak)",
+            "D. Zone D (South-east clearing behind old charcoal-burners' kiln)",
+            "E. Zone E (South-west meadow bordering western loop of Alder Creek)",
+            "F. Zone F (Directly west of Briefing Deck opposite visitor cycle racks)"
+          ],
+          "accepted_answers": [
+            "F",
+            "F. Zone F (Directly west of Briefing Deck opposite visitor cycle racks)"
+          ],
+          "explanation": "Older brochures placed the Practice Rig at Zone A (decoy), but it was relocated to Zone F directly west of the Central Timber Briefing Deck opposite the cycle racks."
+        },
+        {
+          "number": 17,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Which zone houses the Dual-Line Valley Zip-Wire Launch Tower?",
+          "options": [
+            "A. Zone A (North-west ridge above wooden suspension footbridge)",
+            "B. Zone B (North-east hollow beside disused stone quarry wall)",
+            "C. Zone C (Directly east of Briefing Deck along gravel firebreak)",
+            "D. Zone D (South-east clearing behind old charcoal-burners' kiln)",
+            "E. Zone E (South-west meadow bordering western loop of Alder Creek)",
+            "F. Zone F (Directly west of Briefing Deck opposite visitor cycle racks)"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Zone A (North-west ridge above wooden suspension footbridge)"
+          ],
+          "explanation": "Zone B is taped off for nesting peregrine falcons (decoy); the Dual-Line Valley Zip-Wire Launch Tower sits on the north-west ridge above the suspension footbridge at Zone A."
+        },
+        {
+          "number": 18,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Where will visitors find the Ground-Level Sensory Rope Labyrinth?",
+          "options": [
+            "A. Zone A (North-west ridge above wooden suspension footbridge)",
+            "B. Zone B (North-east hollow beside disused stone quarry wall)",
+            "C. Zone C (Directly east of Briefing Deck along gravel firebreak)",
+            "D. Zone D (South-east clearing behind old charcoal-burners' kiln)",
+            "E. Zone E (South-west meadow bordering western loop of Alder Creek)",
+            "F. Zone F (Directly west of Briefing Deck opposite visitor cycle racks)"
+          ],
+          "accepted_answers": [
+            "D",
+            "D. Zone D (South-east clearing behind old charcoal-burners' kiln)"
+          ],
+          "explanation": "It was originally planned for the gravel firebreak at Zone C (decoy), which had to stay clear for emergency vehicles; instead, the Sensory Rope Labyrinth sits behind the charcoal-burners' kiln at Zone D."
+        },
+        {
+          "number": 19,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Which zone contains the Automated Rescue-Winch and First-Aid Hut?",
+          "options": [
+            "A. Zone A (North-west ridge above wooden suspension footbridge)",
+            "B. Zone B (North-east hollow beside disused stone quarry wall)",
+            "C. Zone C (Directly east of Briefing Deck along gravel firebreak)",
+            "D. Zone D (South-east clearing behind old charcoal-burners' kiln)",
+            "E. Zone E (South-west meadow bordering western loop of Alder Creek)",
+            "F. Zone F (Directly west of Briefing Deck opposite visitor cycle racks)"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Zone C (Directly east of Briefing Deck along gravel firebreak)"
+          ],
+          "explanation": "Zone B had poor VHF radio reception (decoy); the Automated Rescue-Winch and First-Aid Hut was placed at Zone C directly east along the gravel firebreak for fast vehicle access."
+        },
+        {
+          "number": 20,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Where is the Covered Picnic Canopy and Locker Pavilion positioned?",
+          "options": [
+            "A. Zone A (North-west ridge above wooden suspension footbridge)",
+            "B. Zone B (North-east hollow beside disused stone quarry wall)",
+            "C. Zone C (Directly east of Briefing Deck along gravel firebreak)",
+            "D. Zone D (South-east clearing behind old charcoal-burners' kiln)",
+            "E. Zone E (South-west meadow bordering western loop of Alder Creek)",
+            "F. Zone F (Directly west of Briefing Deck opposite visitor cycle racks)"
+          ],
+          "accepted_answers": [
+            "E",
+            "E. Zone E (South-west meadow bordering western loop of Alder Creek)"
+          ],
+          "explanation": "Zone B is closed off for nesting falcons and Zone F holds the Practice Rig; the Covered Picnic Canopy and Locker Pavilion sits in the south-west meadow beside Alder Creek at Zone E."
+        }
+      ]
+    },
+    {
+      "part": 3,
+      "title": "Part 3: Sociolinguistics Tutorial on Oral-History Dialect Shifts (Q21–30)",
+      "context": "You will hear two final-year linguistics students, Nadia and Owen, discussing their dissertation research on regional dialect shifts in archived oral-history recordings with their supervisor, Dr. Fielding.",
+      "script_turns": [
+        {
+          "speaker": "Dr. Fielding",
+          "text": "Come in, both of you. You've spent three weeks auditing those 1960s parish-archive reel-to-reel tapes down in the county record office. Before we inspect your coding sheet, what actually caught you off guard once you started listening closely?"
+        },
+        {
+          "speaker": "Owen",
+          "text": "Well, I'd originally assumed half the recordings would be unusable because rural informants would freeze up and slip into stiff BBC newsreader English the instant a microphone appeared. Actually, Nadia proved me completely wrong—within two minutes of chatting about harvest weather, nearly every interviewee relaxed into natural vernacular."
+        },
+        {
+          "speaker": "Nadia",
+          "text": "Right, though the 1990s cassette transfers were rougher than the catalogue promised—plenty of tape hiss masking word-final consonants. What genuinely floored both of us, though, was the gender split among speakers born before 1910. We'd expected older women living in quiet villages to preserve conservative rural diphthongs longer than men."
+        },
+        {
+          "speaker": "Owen",
+          "text": "Instead, it was the exact reverse—women in that cohort abandoned local vowel pronunciations at nearly twice the rate of male contemporaries. Once we cross-checked parish employment ledgers, it made sense: young village women frequently spent five or six years in urban domestic service before marrying back home, bringing metropolitan vowels with them."
+        },
+        {
+          "speaker": "Dr. Fielding",
+          "text": "That's a textbook illustration of mobility overriding stereotype—definitely foreground that in your literature review. Now, Owen, your draft timeline mentions running neural speech-to-text software across all forty hours of audio to save transcription labour. Have you reconsidered that?"
+        },
+        {
+          "speaker": "Owen",
+          "text": "I know automated engines stumble over obscure Fenland village names, so I'd budgeted two afternoons to proofread proper nouns manually. Plus our university holds a campus licence, so it won't dent our research grant at all."
+        },
+        {
+          "speaker": "Dr. Fielding",
+          "text": "Cost isn't my objection, Owen, and spelling village names isn't the real trap either. Modern neural transcribers are trained to maximise standard English fluency, which means they silently rewrite regional grammar—turning authentic dialect forms like 'we was' or 'he don't' into standard 'we were' and 'he doesn't'. If you rely on them, you'll quietly erase the exact morphosyntactic shifts your dissertation is supposed to measure."
+        },
+        {
+          "speaker": "Nadia",
+          "text": "Good point—we'll drop automated transcription and hand-transcribe a tighter sample instead. Which brings us to our geographical focus. Originally we tried comparing three former coal-mining parishes alongside the Fenland market town, even though the mining parish archives in Lincoln are completely intact."
+        },
+        {
+          "speaker": "Owen",
+          "text": "Wait—didn't we think the market town also had more uniform microphone quality across decades?"
+        },
+        {
+          "speaker": "Nadia",
+          "text": "No, actually the hardware varied wildly in both places, from lapel crystal mics to cheap tabletop recorders. What won both of us over to the market-town cohort is the 1983 commuter-rail electrification—suddenly daily inflows from Cambridge doubled almost overnight, giving us a clean natural break in resident mobility between pre-1983 and post-1983 speakers."
+        },
+        {
+          "speaker": "Owen",
+          "text": "Exactly—having that sharp demographic boundary makes our generational comparison far cleaner than tracking gradual pit closures."
+        },
+        {
+          "speaker": "Dr. Fielding",
+          "text": "Very shrewd decision. Now let's vet the four local oral-history collections you want to weave into your baseline—excluding, of course, the 1952 national postal survey where fieldworkers fed subjects leading vocabulary lists. Start with the 1958 Millwrights' Guild Collection."
+        },
+        {
+          "speaker": "Owen",
+          "text": "At first I worried it suffered from occupational tunnel vision, yet it actually includes apprentices, carters, and wives of millers. However, when I checked the calibration tones, the battery-powered portable spool ran sluggishly in freezing winter barns—that speed drift artificially flattened both vocal pitch and vowel formant frequencies unless we correct against the 50-hertz mains hum."
+        },
+        {
+          "speaker": "Dr. Fielding",
+          "text": "Spot on—never measure formants without checking tape speed first. What about the 1974 Fenway Inn Folklore Tapes, Nadia?"
+        },
+        {
+          "speaker": "Nadia",
+          "text": "I'd originally flagged them for missing copyright clearances, though the museum archivist confirmed last week those releases were signed in 2019. Our genuine snag is acoustic: because the collector recorded right beside the taproom bar, clinking pint glasses and background pub chatter drown out low-energy fricative consonants on our spectral plots."
+        },
+        {
+          "speaker": "Dr. Fielding",
+          "text": "Right, keep those for lexical anecdotes rather than consonant acoustics. Next, the 1989 County Agricultural Society Series?"
+        },
+        {
+          "speaker": "Owen",
+          "text": "The audio is crisp and nobody prompted interviewees with word lists. Nevertheless, once we tabulated speaker biographies, every single interviewee turned out to be a retired male farm bailiff, so seasonal labourers and agricultural women are completely absent—that heavy occupational skew limits any claim about town-wide speech."
+        },
+        {
+          "speaker": "Nadia",
+          "text": "And finally, the 2004 Parish School Centenary Interviews have spotless digital sound and balanced demographics. Unfortunately, when we inspected the original signed consent forms, donors strictly limited playback to internal classroom teaching—so we're barred from printing verbatim quotes in our public thesis appendix until we chase updated family permissions."
+        },
+        {
+          "speaker": "Dr. Fielding",
+          "text": "Thorough auditing across all four. Now let's pin down your acoustic sampling protocol. You initially planned to extract 60 vowel tokens per speaker, which is unrealistic by hand, whereas Owen's fallback suggestion of 20 tokens introduces too much statistical scatter. Aim for 35 clean tokens per vowel category per speaker—that's the sweet spot."
+        },
+        {
+          "speaker": "Owen",
+          "text": "35 tokens per speaker feels manageable. For software, I'm trimming silence in Audacity and building time-aligned tiers in ELAN—can I also pull formant values straight from ELAN?"
+        },
+        {
+          "speaker": "Dr. Fielding",
+          "text": "Keep ELAN for timeline annotations, certainly, rather than trying to force acoustic tracking out of it. For manual formant verification and exact Hertz curves, export your segments into Praat—that's P-R-A-A-T—so your examiners can audit your spectrograms."
+        },
+        {
+          "speaker": "Nadia",
+          "text": "Praat it is. Lastly, our anonymised ethics addendum for re-contacting the 2004 families: our handbook originally listed March as the submission window, though Easter recess pushed committee sittings back. Does that mean we submit in May?"
+        },
+        {
+          "speaker": "Dr. Fielding",
+          "text": "Wait—no, May is far too late because your live community follow-up interviews open on 2 May. Let me check the faculty clerk's revised calendar—yes, the board meets on 24 April, so your addendum must be logged by 18 April."
+        }
+      ],
+      "questions": [
+        {
+          "number": 21,
+          "type": "MCQ",
+          "prompt": "What unexpectedly surprised both Nadia and Owen when they audited the 1960s parish-archive tapes?",
+          "options": [
+            "A. Older female speakers retained far fewer traditional rural vowels than male peers",
+            "B. The 1990s cassette dubs preserved delicate consonant clarity remarkably well",
+            "C. Most rural informants shifted into stiff formal speech beside a microphone"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Older female speakers retained far fewer traditional rural vowels than male peers"
+          ],
+          "explanation": "Owen admits interviewees relaxed quickly (rejecting C) and Nadia notes the 1990s cassettes suffered from tape hiss (rejecting B); both were floored that women born before 1910 dropped rural vowels twice as fast as men due to urban domestic service."
+        },
+        {
+          "number": 22,
+          "type": "MCQ",
+          "prompt": "Why does Dr. Fielding advise against using automated speech-to-text software on the dialect corpus?",
+          "options": [
+            "A. Campus cloud-transcription licences would exhaust their dissertation grant",
+            "B. Misspelled Fenland village names would take too long to fix manually",
+            "C. It silently standardises regional grammar and wipes out key dialect features"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. It silently standardises regional grammar and wipes out key dialect features"
+          ],
+          "explanation": "Dr. Fielding explicitly dismisses cost (option A decoy; campus licence is free) and place-name spelling (option B decoy), warning that neural transcribers autocorrect non-standard grammar like 'we was' into standard English."
+        },
+        {
+          "number": 23,
+          "type": "MCQ",
+          "prompt": "Why do Nadia and Owen agree to centre their generational study on the Fenland market town?",
+          "options": [
+            "A. Neighbouring coal-mining parish archives were damaged and remain incomplete",
+            "B. Commuter-rail electrification in 1983 created a sharp natural break in mobility",
+            "C. Local volunteer interviewers used consistent microphone equipment across decades"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Commuter-rail electrification in 1983 created a sharp natural break in mobility"
+          ],
+          "explanation": "Nadia clarifies the mining archives are intact in Lincoln (rejecting A) and microphone hardware varied wildly everywhere (rejecting C); both choose the market town because 1983 commuter-rail electrification doubled inflows from Cambridge."
+        },
+        {
+          "number": 24,
+          "type": "MATCHING",
+          "prompt": "Match the 1958 Millwrights' Guild Collection to its primary methodological caveat:",
+          "options": [
+            "A. Fieldworkers prompted interviewees with leading vocabulary checklists",
+            "B. Background pub noise obscures low-energy fricative consonants on plots",
+            "C. Informants came solely from one senior agricultural occupation",
+            "D. Recorder speed drift distorted vocal pitch and vowel formant readings",
+            "E. Donor consent sheets prohibit quoting recordings outside classroom teaching"
+          ],
+          "accepted_answers": [
+            "D",
+            "D. Recorder speed drift distorted vocal pitch and vowel formant readings"
+          ],
+          "explanation": "Owen rules out occupational narrowness (decoy C) since apprentices and millers' wives were included; the true flaw is battery-powered spool speed drift in cold barns distorting pitch and formants."
+        },
+        {
+          "number": 25,
+          "type": "MATCHING",
+          "prompt": "Match the 1974 Fenway Inn Folklore Tapes to their primary methodological caveat:",
+          "options": [
+            "A. Fieldworkers prompted interviewees with leading vocabulary checklists",
+            "B. Background pub noise obscures low-energy fricative consonants on plots",
+            "C. Informants came solely from one senior agricultural occupation",
+            "D. Recorder speed drift distorted vocal pitch and vowel formant readings",
+            "E. Donor consent sheets prohibit quoting recordings outside classroom teaching"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Background pub noise obscures low-energy fricative consonants on plots"
+          ],
+          "explanation": "Nadia notes copyright releases were cleared in 2019 (eliminating decoy E); recording beside the taproom bar meant clinking glasses and pub chatter drowned out low-energy fricatives."
+        },
+        {
+          "number": 26,
+          "type": "MATCHING",
+          "prompt": "Match the 1989 County Agricultural Society Series to its primary methodological caveat:",
+          "options": [
+            "A. Fieldworkers prompted interviewees with leading vocabulary checklists",
+            "B. Background pub noise obscures low-energy fricative consonants on plots",
+            "C. Informants came solely from one senior agricultural occupation",
+            "D. Recorder speed drift distorted vocal pitch and vowel formant readings",
+            "E. Donor consent sheets prohibit quoting recordings outside classroom teaching"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Informants came solely from one senior agricultural occupation"
+          ],
+          "explanation": "Owen confirms no leading word lists were used (decoy A belongs to the excluded 1952 postal survey); however, every interviewee was a retired male farm bailiff, skewing occupational diversity."
+        },
+        {
+          "number": 27,
+          "type": "MATCHING",
+          "prompt": "Match the 2004 Parish School Centenary Interviews to their primary methodological caveat:",
+          "options": [
+            "A. Fieldworkers prompted interviewees with leading vocabulary checklists",
+            "B. Background pub noise obscures low-energy fricative consonants on plots",
+            "C. Informants came solely from one senior agricultural occupation",
+            "D. Recorder speed drift distorted vocal pitch and vowel formant readings",
+            "E. Donor consent sheets prohibit quoting recordings outside classroom teaching"
+          ],
+          "accepted_answers": [
+            "E",
+            "E. Donor consent sheets prohibit quoting recordings outside classroom teaching"
+          ],
+          "explanation": "Audio quality and demographics are spotless (eliminating B, C, D); the restriction is ethical, as original consent forms restrict playback to internal classroom teaching rather than public thesis quotation."
+        },
+        {
+          "number": 28,
+          "type": "FILL_BLANK",
+          "prompt": "Revised target number of clean vowel tokens to extract per category per speaker: ______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "35"
+          ],
+          "explanation": "60 tokens was too labour-intensive and Owen's 20-token fallback was statistically noisy; Dr. Fielding sets the target at 35 clean tokens per vowel category per speaker."
+        },
+        {
+          "number": 29,
+          "type": "FILL_BLANK",
+          "prompt": "Acoustic analysis programme Dr. Fielding recommends for manual formant verification: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "Praat"
+          ],
+          "explanation": "Audacity is only for trimming silence and ELAN is for timeline tiers; Dr. Fielding specifies exporting segments into Praat (P-R-A-A-T) for exact Hertz formant curves."
+        },
+        {
+          "number": 30,
+          "type": "FILL_BLANK",
+          "prompt": "Final deadline month for submitting the anonymised ethics addendum to the faculty board: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "April"
+          ],
+          "explanation": "March was pushed back by Easter recess and May is too late because interviews begin on 2 May; Dr. Fielding confirms the deadline is 18 April."
+        }
+      ]
+    },
+    {
+      "part": 4,
+      "title": "Part 4: Cross-Laminated Mass Timber Engineering in Tall Buildings (Q31–40)",
+      "context": "You will hear an engineering lecturer delivering a university lecture on the structural mechanics, fire resilience, and lifecycle trade-offs of cross-laminated mass timber in high-rise architecture.",
+      "script_turns": [
+        {
+          "speaker": "Lecturer",
+          "text": "Good afternoon, everyone. In today's structural materials lecture, we're examining one of the most consequential shifts in urban construction since reinforced concrete entered mainstream engineering a century ago: the ascent of cross-laminated mass timber, or CLT, in multi-storey architecture. Over the next few minutes, we'll unpack how engineered lamination transforms an anisotropic biological fibre into a predictable load-bearing plate, evaluate fire behaviour and lifecycle carbon claims honestly, and assess the acoustic, moisture, and lateral-stability constraints that define real-world tall timber design."
+        },
+        {
+          "speaker": "Lecturer",
+          "text": "Firstly, why couldn't twentieth-century builders simply stack heavy sawn softwood beams into eighteen-storey residential towers? The root obstacle lies in wood's cellular geometry. Conventional solid timber exhibits pronounced directional instability whenever ambient humidity fluctuates, expanding and contracting up to twenty times more perpendicular to its grain than parallel to it. By kiln-drying spruce or pine lamellas and bonding alternating layers at exact ninety-degree angles under hydraulic pressure, cross-laminated timber locks adjacent plies against one another and largely neutralises this shrinkage across wide wall and floor panels. Consequently, architects gain rigid two-way structural slabs capable of spanning six to eight metres without secondary joists."
+        },
+        {
+          "speaker": "Lecturer",
+          "text": "Secondly, consider gravitational efficiency. Reinforced concrete weighs roughly 2,400 kilograms per cubic metre, whereas structural CLT sits near 500 kilograms per cubic metre. While composite steel frames typically shave around 35 percent off foundation dead loads relative to concrete, an all-timber superstructure trims structural weight by nearly 80 percent compared with cast-in-place reinforced concrete. Nevertheless, lower mass isn't an unalloyed blessing. Above twelve storeys, lightweight towers become notably more susceptible to perceptible wind-induced sway, forcing engineers to install tuned mass dampers or stiffer shear walls, and timber's column-free floor spans still trail those of post-tensioned steel. Where that 80 percent weight reduction truly pays dividends on dense inner-city plots is vertical adaptive reuse: developers can hoist three or four prefabricated timber storeys directly atop century-old Victorian masonry or railway-deck foundations without costly subterranean piling or underpinning."
+        },
+        {
+          "speaker": "Lecturer",
+          "text": "Turning now to the question sceptics inevitably raise first: structural fire safety. Public intuition equates wood with kindling, yet massive cross-sections behave completely differently from thin stud framing. Whereas unprotected structural steel forfeits roughly half its load-bearing stiffness abruptly once temperatures surpass five hundred degrees Celsius, thick CLT panels undergo slow, mathematically predictable surface charring at approximately 0.65 millimetres per minute. That carbonised outer crust acts as a natural thermal blanket, starving the intact structural core of oxygen so engineers simply add a sacrificial thickness layer during design. Notably, however, early polyurethane resins revealed a troubling vulnerability in full-scale compartment burns during the 2010s: once heat penetrated past two hundred degrees, certain glue lines softened, allowing charred outer lamellas to peel away and re-ignite freshly exposed wood—a hazardous feedback loop termed delamination. Fortunately, second-generation heat-resistant adhesives mandated across European and North American codes since 2018 have largely closed that failure pathway."
+        },
+        {
+          "speaker": "Lecturer",
+          "text": "Moving on to environmental claims, I want to urge healthy scientific scepticism whenever property brochures trumpet 'carbon-negative skyscrapers'. It's true that kiln-drying softwood lamellas typically burns sawmill sawdust offcuts rather than fossil coal, keeping manufacturing energy far below blast-furnace steel, and cured structural adhesives emit negligible operational greenhouse gases over a building's fifty-year service life. However, calling a timber tower permanently carbon-negative only holds if two stringent boundary conditions are met: the harvest must derive from verifiably replanted, sustainably managed forestry stock, and—crucially—the structural panels must be salvaged and reused at end of life rather than chipped and incinerated during demolition, which immediately returns sequestered carbon to the atmosphere."
+        },
+        {
+          "speaker": "Lecturer",
+          "text": "Furthermore, two pragmatic serviceability headaches frequently catch inexperienced contractors off guard: acoustics and dampness. Blocking airborne speech or television sound between timber flats is straightforward using mineral-wool cavity quilts. In contrast, low-frequency vibration from footsteps—what building physicists classify as impact sound—propagates effortlessly through stiff, lightweight wooden floor plates unless designers pour a dense cementitious screed or washed-gravel ballast bed atop an elastic isolating mat. Meanwhile, on open winter construction sites, relentless protection against moisture during panel erection is non-negotiable. Because cut end-grain wicks standing water like a bundle of microscopic straws, driving rain trapped along unsealed perimeter joints before facade cladding closes can quietly incubate concealed fungal decay behind vapour-tight membranes."
+        },
+        {
+          "speaker": "Lecturer",
+          "text": "What structural form, then, will actually dominate 20-to-35-storey urban timber buildings over the coming decade? Pure all-timber skyscrapers make striking architectural manifestos, yet sourcing tropical hardwoods to stiffen lateral wind drift is ecologically and financially untenable, and wrapping exterior wood columns in precast granite panels squanders the lightweight foundation advantage. Instead, structural pragmatic hybridisation is winning the engineering consensus: pairing rapidly craned CLT floor plates with a central reinforced-concrete or braced-steel lateral core that resists hurricane-grade wind loads and houses lift shafts."
+        },
+        {
+          "speaker": "Lecturer",
+          "text": "In conclusion, to summarise our engineering verdict, mass timber isn't a miraculous substitute for every cubic metre of concrete, yet it offers an extraordinary low-carbon structural chassis when matched to the right typology. If the industry wants mass timber to fulfil its climate promise across centuries rather than a single fifty-year lease, designers must abandon irreversible wet-cast concrete toppings and glued wall junctions in favour of dry-fitted steel bolts, enabling entire prefabricated floor cassettes to be cleanly unfastened, inspected, and redeployed in a second building when their first host structure reaches retirement."
+        }
+      ],
+      "questions": [
+        {
+          "number": 31,
+          "type": "FILL_BLANK",
+          "prompt": "Cross-bonding timber layers at ninety degrees largely suppresses humidity-driven ______ across wide structural panels. (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "shrinkage"
+          ],
+          "explanation": "Solid sawn wood swells and contracts asymmetrically with humidity; orthogonal lamination locks adjacent plies and largely neutralises shrinkage (not joists or lamellas, which are structural components)."
+        },
+        {
+          "number": 32,
+          "type": "FILL_BLANK",
+          "prompt": "Approximate structural weight reduction achieved by a mass-timber superstructure compared with cast-in-place reinforced concrete: ______ percent (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "80"
+          ],
+          "explanation": "35 percent is the dead-load reduction of composite steel frames (decoy); an all-timber superstructure trims structural weight by nearly 80 percent compared with cast-in-place reinforced concrete."
+        },
+        {
+          "number": 33,
+          "type": "MCQ",
+          "prompt": "What key urban-redevelopment advantage does the lecturer attribute to mass timber's low dead weight?",
+          "options": [
+            "A. It removes the need for wind-damping hardware in towers taller than twelve storeys",
+            "B. It achieves wider column-free floor spans than post-tensioned steel framing",
+            "C. It enables extra storeys to be built atop old masonry foundations without underpinning"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. It enables extra storeys to be built atop old masonry foundations without underpinning"
+          ],
+          "explanation": "The lecturer explicitly states low mass worsens wind sway requiring dampers above twelve storeys (rejecting A) and spans trail post-tensioned steel (rejecting B); its prime inner-city payoff is adding vertical storeys atop legacy Victorian masonry or railway-deck foundations without piling."
+        },
+        {
+          "number": 34,
+          "type": "FILL_BLANK",
+          "prompt": "During prolonged fire exposure, predictable surface ______ produces an insulating crust that protects inner wood fibres. (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "charring"
+          ],
+          "explanation": "Unlike unprotected steel softening past 500°C (decoy), thick CLT undergoes predictable surface charring at 0.65 mm/min, forming a carbonised thermal blanket shielding the core."
+        },
+        {
+          "number": 35,
+          "type": "FILL_BLANK",
+          "prompt": "Early heat-sensitive polyurethane resins risked outer charred plies peeling off and re-igniting, a failure mode termed ______. (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "delamination"
+          ],
+          "explanation": "Charring is the protective baseline process (decoy); when early polyurethane glue lines softened past 200°C and dropped charred outer lamellas, the dangerous re-ignition cycle was termed delamination."
+        },
+        {
+          "number": 36,
+          "type": "MCQ",
+          "prompt": "Why does the lecturer question unqualified 'carbon-negative skyscraper' promotional claims?",
+          "options": [
+            "A. Lasting carbon storage relies on verified replanting and salvaging timber instead of burning it",
+            "B. Kiln-drying softwood lamellas burns more fossil fuel than producing blast-furnace steel",
+            "C. Structural adhesives steadily leak greenhouse gases throughout a fifty-year building lifespan"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Lasting carbon storage relies on verified replanting and salvaging timber instead of burning it"
+          ],
+          "explanation": "The lecturer refutes option B (kilns burn sawdust offcuts far below steel's energy) and option C (cured resins emit negligible operational gases); genuine sequestration requires certified replanting and end-of-life reuse rather than demolition incineration."
+        },
+        {
+          "number": 37,
+          "type": "FILL_BLANK",
+          "prompt": "Without dense screed or gravel ballast, stiff lightweight timber floors readily conduct low-frequency impact noise from ______. (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "footsteps"
+          ],
+          "explanation": "Airborne speech and television noise are easily blocked by mineral wool (decoy); the difficult acoustic nuisance propagating through lightweight plates is low-frequency vibration from footsteps."
+        },
+        {
+          "number": 38,
+          "type": "FILL_BLANK",
+          "prompt": "Cut end-grain joints must be shielded from construction-phase ______ to prevent concealed fungal rot inside sealed walls. (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "moisture",
+            "water",
+            "rain",
+            "dampness"
+          ],
+          "explanation": "While vapour-tight cladding seals the finished facade, unsealed perimeter end-grain wicks standing rain during winter erection, making protection against construction-phase moisture critical."
+        },
+        {
+          "number": 39,
+          "type": "MCQ",
+          "prompt": "Which design strategy does the lecturer predict will prevail for 20-to-35-storey timber buildings over the next decade?",
+          "options": [
+            "A. Cladding external timber columns in precast granite panels to eliminate weather exposure",
+            "B. Combining prefabricated CLT floor plates with a concrete or braced-steel lateral core",
+            "C. Substituting spruce lamellas with tropical hardwoods to curb wind-induced lateral drift"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Combining prefabricated CLT floor plates with a concrete or braced-steel lateral core"
+          ],
+          "explanation": "The lecturer dismisses precast granite cladding as defeating weight savings (option A decoy) and tropical hardwoods as ecologically and financially untenable (option C decoy), endorsing hybrid towers pairing CLT floors with a concrete or braced-steel shear core."
+        },
+        {
+          "number": 40,
+          "type": "FILL_BLANK",
+          "prompt": "Replacing wet-cast toppings and permanent glued junctions with dry-fitted steel ______ allows whole floor cassettes to be dismantled and reused. (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "bolts"
+          ],
+          "explanation": "Irreversible wet-cast toppings and glued wall junctions trap panels for demolition (decoys); switching to dry-fitted steel bolts permits unfastening and redeployment of entire floor cassettes."
+        }
+      ]
+    }
+  ]
+}

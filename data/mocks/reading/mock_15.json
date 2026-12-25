@@ -1,0 +1,664 @@
+{
+  "mock_number": 15,
+  "exam_standard": "2026 CD-IELTS",
+  "pool_type": "full_mock",
+  "difficulty_tier": "hard_band9",
+  "slug": "academic-full-mock-15",
+  "title": "Reading Mock 15 — Gutenberg Movable Type, Cloud Seeding Physics & Trust in Automation",
+  "exam_track": "Academic",
+  "duration_minutes": 60,
+  "passages_json": [
+    {
+      "id": "p1",
+      "title": "Passage 1: Metal Alloys and Oil-Based Inks in Early European Printing (Q1–13)",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Popular accounts of the European Renaissance routinely depict Johannes Gutenberg's mid-fifteenth-century workshop in Mainz as the sudden, solitary invention of movable type. Modern historians of technology take a far more nuanced view. Movable type itself was neither unprecedented nor uniquely European: during the eleventh century, the Song Dynasty artisan Bi Sheng had already fired reusable ceramic characters in clay, and Korean royal foundries cast durable bronze founts used to print the Buddhist anthology Jikji in 1377. What distinguished Mainz from earlier East Asian printing traditions was not merely the relative economy of an alphabetic script compared with thousands of logographic characters, but the integration of three mutually dependent material technologies: precision-cast metal type, tacky oil-based ink, and uniform mechanical impression. Solving any single engineering constraint in isolation would have yielded smudged, irregular pages incapable of rivalling the clarity or authority of hand-copied vellum manuscripts."
+        },
+        {
+          "label": "B",
+          "text": "At the mechanical core of Gutenberg's enterprise sat the adjustable hand mould, a hinged, two-part metallic casing engineered with a sliding interior channel. This deceptively compact instrument enabled a typefounder to cast thousands of interchangeable metal letters that shared an identical body height and front-to-back depth while varying smoothly in width from a narrow lowercase 'i' to a broad uppercase 'M'. Producing each character began with a skilled engraver cutting a reversed letterform in sharp relief onto the tip of a hardened steel punch, which was then hammered into a softer copper bar to form a recessed matrix. Clamped securely at the bottom of the hand mould, that copper matrix received molten metal poured from a small ladle. Because every resulting piece emerged with uniform height-to-paper, compositors could lock dense columns of type tightly into a rigid frame without individually shimming uneven characters, achieving geometric precision unattainable through earlier sand-casting techniques."
+        },
+        {
+          "label": "C",
+          "text": "Even the most ingenious mould, however, depended entirely upon a metallurgical breakthrough in formulating type metal. Pure lead was abundant and melted at modest hearth temperatures, yet it deformed quickly under repetitive press loads and contracted as it cooled, leaving rounded, indistinct letter contours. Conversely, pure tin, copper, or iron demanded intense furnace heat that warped precision moulds and solidified too sluggishly for high-volume workshop production. Drawing upon his earlier apprenticeship in Strasbourg as a goldsmith and metal mirror-maker, Gutenberg developed a ternary alloy composed of approximately eighty percent lead, fifteen percent antimony, and five percent tin. Antimony furnished the decisive physical property: unlike almost all other common metals, it expands slightly as it solidifies, counteracting lead's natural shrinkage and pressing the molten alloy crisply into the finest hairline serifs of the copper matrix. Meanwhile, the modest addition of tin lowered the overall melting point, enhanced molten fluidity, and resisted surface oxidation."
+        },
+        {
+          "label": "D",
+          "text": "Producing sharp, wear-resistant metal sorts immediately exposed a second chemical bottleneck. Traditional European writing inks—formulated from iron-gall compounds or carbon soot suspended in water and gum arabic—were well suited to porous quill tips and wooden printing blocks, yet they beaded up and slid erratically off polished metallic typefaces rather than wetting them uniformly. Equally damaging, watery ink penetrated dampened linen-rag sheets unevenly, feathering outward along paper fibres and staining the reverse side whenever heavy pressure was applied. Early Mainz printers overcame this impasse by adapting techniques pioneered by contemporary Flemish panel painters. They boiled linseed or walnut oil over controlled fires until it polymerized into a viscous varnish, then ground pine-resin lampblack into the thickened oil alongside resinous dryers. Dabbed onto metal forms with wool-stuffed leather ink balls, this dense, oleaginous ink clung cleanly to sharp metallic relief and transferred crisply onto both sides of a sheet without bleeding through."
+        },
+        {
+          "label": "E",
+          "text": "Transferring such stiff, high-viscosity ink evenly across an entire folio required far greater and more uniform downward force than manual burnishing could supply. Printers therefore modified the heavy wooden screw press long employed across Rhineland vineyards and papermaking mills, adding a sliding carriage to move the inked type bed smoothly into position and a spring-loaded flat platen that delivered brief, strictly vertical pressure instead of the protracted crushing squeeze of a grape press. Before entering the press, stacks of handmade linen-rag paper were dampened overnight so their softened cellulose fibres would flex slightly into the inked metal contours—a controlled tactile transfer known in the trade as impression bite. Yet mechanization did not immediately simplify typography or reduce artisanal judgement. To replicate the dense, irregular visual rhythm of scribal Gothic textura, Gutenberg's workshop cast over two hundred ninety distinct ligatures, abbreviations, and width-adjusted variant letterforms for the celebrated forty-two-line Bible."
+        },
+        {
+          "label": "F",
+          "text": "Non-destructive analytical physics has only deepened modern admiration for these fifteenth-century craftspeople. Since the 1980s, particle-induced X-ray emission (PIXE) scans conducted at the University of California, Davis on surviving leaves of the forty-two-line Bible have uncovered surprisingly elevated ratios of copper and lead alongside carbon within the black printing ink. Conservation chemists infer that Gutenberg's ink-makers deliberately incorporated metallic compounds—possibly copper-rich mineral pigments or lead-based siccatives—to accelerate surface curing and impart a glossy, jet-black brilliance that has resisted fading for more than five centuries. Intriguingly, subtle elemental fluctuations across successive ink batches have allowed modern bibliographers to reconstruct the exact production sequence of six simultaneous typesetting teams working through the text. Far from emerging as a solitary mechanical gadget, early European printing triumphed because goldsmithing metallurgy, varnish chemistry, adapted press engineering, and disciplined workshop coordination converged into one durable industrial system."
+        }
+      ],
+      "questions": [
+        {
+          "number": 1,
+          "type": "TFNG",
+          "prompt": "According to contemporary technology historians, movable metal type was first invented in Mainz during the mid-fifteenth century.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "FALSE"
+          ],
+          "explanation": "Paragraph A states that movable type was not unprecedented, noting that Korean royal foundries cast bronze founts used to print the Jikji in 1377, decades before Gutenberg's workshop in Mainz."
+        },
+        {
+          "number": 2,
+          "type": "TFNG",
+          "prompt": "The adjustable hand mould enabled typefounders to produce letters of varying widths that still shared an identical vertical alignment.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "TRUE"
+          ],
+          "explanation": "Paragraph B explains that the adjustable hand mould cast interchangeable letters sharing an identical body height and depth while varying smoothly in width from a narrow 'i' to a broad 'M'."
+        },
+        {
+          "number": 3,
+          "type": "TFNG",
+          "prompt": "Gutenberg obtained the antimony for his printing alloy primarily from silver-mining districts in central Saxony.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "NOT GIVEN"
+          ],
+          "explanation": "Paragraph C details the fifteen-percent share and physical function of antimony in Gutenberg's alloy, but Paragraph A through Paragraph F never state where the metal was sourced or mention Saxony."
+        },
+        {
+          "number": 4,
+          "type": "TFNG",
+          "prompt": "Traditional medieval inks mixed with gum arabic proved unsuitable for metal type chiefly because they dried too quickly before reaching the paper.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "FALSE"
+          ],
+          "explanation": "Paragraph D explains that water-based gum arabic inks failed on metal type because they beaded up on polished metal surfaces and feathered unevenly into dampened paper, not because they dried too rapidly."
+        },
+        {
+          "number": 5,
+          "type": "TFNG",
+          "prompt": "Producing the forty-two-line Bible required far more distinct character moulds than the number of letters in the basic Latin alphabet.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "TRUE"
+          ],
+          "explanation": "Paragraph E notes that Gutenberg's workshop cast over two hundred ninety distinct ligatures, abbreviations, and variant letterforms for the forty-two-line Bible."
+        },
+        {
+          "number": 6,
+          "type": "FILL_BLANK",
+          "prompt": "Recessed letter impression created by hammering a hardened steel punch into a softer copper bar: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "matrix"
+          ],
+          "explanation": "Paragraph B states that hammering a hardened steel punch into a softer copper bar formed a recessed matrix."
+        },
+        {
+          "number": 7,
+          "type": "FILL_BLANK",
+          "prompt": "Alloy metal whose slight expansion during solidification forced molten metal into fine serif details: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "antimony"
+          ],
+          "explanation": "Paragraph C identifies antimony as the metal that expands slightly as it solidifies, pressing the alloy crisply into fine hairline serifs."
+        },
+        {
+          "number": 8,
+          "type": "FILL_BLANK",
+          "prompt": "Pigment ground into boiled linseed or walnut oil to create viscous early printing ink: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "lampblack"
+          ],
+          "explanation": "Paragraph D explains that early printers ground pine-resin lampblack into boiled linseed or walnut oil."
+        },
+        {
+          "number": 9,
+          "type": "FILL_BLANK",
+          "prompt": "Printer's term for the slight indentation of softened damp paper fibres against inked metal type: ______ (NO MORE THAN TWO WORDS)",
+          "options": [],
+          "accepted_answers": [
+            "impression bite"
+          ],
+          "explanation": "Paragraph E describes the flexing of softened damp paper fibres into inked metal contours as impression bite."
+        },
+        {
+          "number": 10,
+          "type": "MCQ",
+          "prompt": "Why did Gutenberg include roughly five percent tin in his type-metal formula?",
+          "options": [
+            "A. To make the cast letters expand forcefully into fine copper serifs",
+            "B. To raise the furnace temperature required to melt the lead base",
+            "C. To reduce the alloy's melting point, aid molten flow, and curb oxidation",
+            "D. To prevent water-based gum arabic inks from beading on smooth type"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. To reduce the alloy's melting point, aid molten flow, and curb oxidation"
+          ],
+          "explanation": "Paragraph C states that the five-percent addition of tin lowered the overall melting point, enhanced molten fluidity, and resisted surface oxidation."
+        },
+        {
+          "number": 11,
+          "type": "MCQ",
+          "prompt": "How did early European printing presses differ mechanically from traditional Rhineland wine presses?",
+          "options": [
+            "A. They used a sliding carriage and spring-loaded platen to deliver brief, even vertical pressure",
+            "B. They replaced wooden screws entirely with cast-bronze hydraulic cylinders",
+            "C. They applied prolonged crushing force so ink would penetrate both sides of dry sheets",
+            "D. They inked paper sheets automatically without requiring hand-held leather balls"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. They used a sliding carriage and spring-loaded platen to deliver brief, even vertical pressure"
+          ],
+          "explanation": "Paragraph E explains that printers modified vineyard screw presses by adding a sliding carriage and a spring-loaded platen to apply brief, strictly vertical pressure."
+        },
+        {
+          "number": 12,
+          "type": "MCQ",
+          "prompt": "What unexpected insight have PIXE analyses of surviving Gutenberg Bibles provided to modern bibliographers?",
+          "options": [
+            "A. Proof that Gutenberg printed the entire edition using a single invariant ink vat",
+            "B. Evidence that copper matrices degraded after fewer than fifty impressions",
+            "C. Confirmation that walnut oil faded faster than medieval oak-gall ink",
+            "D. Chemical batch differences across leaves that trace the workflow of six typesetting teams"
+          ],
+          "accepted_answers": [
+            "D",
+            "D. Chemical batch differences across leaves that trace the workflow of six typesetting teams"
+          ],
+          "explanation": "Paragraph F reports that subtle elemental fluctuations across successive ink batches detected by PIXE allowed bibliographers to reconstruct the production sequence of six simultaneous typesetting teams."
+        },
+        {
+          "number": 13,
+          "type": "MCQ",
+          "prompt": "Which statement best captures the central argument of Passage 1?",
+          "options": [
+            "A. European alphabetic scripts alone explain why printing flourished faster in Germany than in East Asia",
+            "B. Early European movable-type printing succeeded through the convergence of specialized metallurgy, oil-ink chemistry, and press design",
+            "C. Flemish oil painters directly financed Gutenberg's workshop in exchange for new metallic pigments",
+            "D. Scribal Gothic manuscripts remained cheaper and more uniform than mechanically printed books throughout the 1450s"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Early European movable-type printing succeeded through the convergence of specialized metallurgy, oil-ink chemistry, and press design"
+          ],
+          "explanation": "Paragraph A and Paragraph F emphasize that early European printing succeeded because precision metallurgy, oil-based varnish chemistry, adapted press engineering, and workshop organization converged."
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "title": "Passage 2: Silver Iodide Glaciogenic Cloud Seeding and Precipitation Attribution (Q14–26)",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Across semi-arid mountain basins where winter snowpack dictates summer irrigation and hydroelectric supply, the ambition to harvest extra snowfall from passing winter storms has intrigued water managers since 1946, when atmospheric chemist Bernard Vonnegut demonstrated that microscopic silver iodide particles could trigger freezing inside laboratory cloud chambers. Far from folkloric rainmaking, modern glaciogenic cloud seeding exploits a well-documented thermodynamic quirk of mountain clouds. Pure atmospheric water droplets frequently remain liquid at temperatures well below zero degrees Celsius—occasionally persisting down to minus thirty-eight degrees—whenever natural ice-nucleating particles such as mineral dust or airborne bacteria are scarce. Within these pockets of supercooled liquid water, moist air masses forced upward over mountain ridges frequently cross the crest and evaporate on the dry downwind slope without ever converting their suspended liquid into precipitation-sized snowflakes."
+        },
+        {
+          "label": "B",
+          "text": "Silver iodide intervenes in this nucleation bottleneck because its hexagonal crystal lattice closely mirrors the atomic geometry of ordinary atmospheric ice, providing an energetically favourable template onto which supercooled water vapour can deposit at temperatures as warm as minus five degrees Celsius. Once artificial ice embryos form within a supercooled cloud layer, a rapid microphysical transfer known as the Wegener–Bergeron–Findeisen process takes command. Because saturation vapour pressure over an ice surface is lower than over a liquid water droplet at the same sub-zero temperature, surrounding liquid droplets evaporate continuously while water vapour diffuses onto the growing ice crystals. Expanding first by vapour deposition and subsequently colliding with and freezing remaining droplets through riming, the heavy snowflakes gain enough terminal fall velocity to overcome turbulent updrafts and settle onto windward mountain catchments before the storm cloud dissipates downwind."
+        },
+        {
+          "label": "C",
+          "text": "Despite the elegance of this laboratory microphysics, demonstrating convincingly that operational cloud seeding measurably increases seasonal snowfall across real watersheds proved remarkably elusive for more than five decades. Natural winter storms vary wildly in moisture transport, wind shear, cloud-top temperature, and background ice-crystal concentration from one hour to the next, creating enormous meteorological noise that easily obscures a modest five-to-fifteen percent precipitation enhancement. Early commercial seeding programmes frequently evaluated success by comparing seeded winters against historical averages or neighbouring unseeded valleys—analytical shortcuts vulnerable to selection bias and multi-year climate oscillations. Even meticulously randomized field campaigns, including the six-year Wyoming Weather Modification Pilot Project concluded in 2014, struggled to reach conventional statistical significance from ground precipitation gauges alone, prompting atmospheric statisticians to question whether operational funds were chasing natural variance."
+        },
+        {
+          "label": "D",
+          "text": "A landmark empirical turning point arrived with the 2017 Seeded and Natural Orographic Wintertime Clouds: The Idaho Experiment (SNOWIE), which shifted scientific strategy from purely statistical gauge comparisons to direct end-to-end physical attribution. Deploying dual-polarization Doppler radars alongside instrumented research aircraft carrying laser optical probes, scientists flew repeatedly through aerosol plumes dispersed from wing-mounted silver iodide flares across Idaho's Payette Mountains. For the first time in natural winter orographic clouds, measurements captured the unbroken causal chain in real time: sharp spikes in ice-crystal concentrations immediately behind the aircraft tracks, unmistakable zigzag bands of heightened radar reflectivity descending toward the ridges, and distinct pulses of snowfall recorded at surface gauges directly underneath. While SNOWIE proved conclusively that seeding can manufacture genuine extra snow, it also demonstrated that meaningful yields materialize only within narrow windows of ample liquid water and favourable thermal stratification."
+        },
+        {
+          "label": "E",
+          "text": "Operational performance is further constrained by delivery physics, microphysical saturation, and environmental oversight. Valley-floor generators—which burn an acetone solution of silver iodide and rely on prevailing upslope winds to lift particles into clouds—cost far less to operate than dedicated seeding aircraft, yet during persistent winter temperature inversions their plumes often remain trapped harmlessly in stagnant cold valley air beneath the target cloud deck. Conversely, injecting excessive nucleating material into a moisture-limited storm causes overseeding: scarce water vapour divides across too many microscopic crystals that stay too buoyant to fall out locally and instead drift miles downwind, potentially suppressing rather than boosting ridge snowfall. On the ecological front, geochemical surveys of snowpack and runoff in repeatedly seeded watersheds generally find total silver concentrations orders of magnitude below drinking-water safety thresholds, though environmental toxicologists still advocate long-term monitoring of bioavailable silver in alpine lake sediments and benthic organisms."
+        },
+        {
+          "label": "F",
+          "text": "Taken together, modern hydrometeorology positions glaciogenic cloud seeding neither as a drought-breaking cure-all nor as discredited pseudoscience, but as a narrow supply-side instrument tightly governed by atmospheric opportunity. Seeding cannot conjure precipitation out of clear skies during prolonged high-pressure droughts; it functions solely by lifting precipitation efficiency inside storms already carrying abundant supercooled liquid water. When guided by high-resolution numerical weather models capable of diagnosing real-time liquid-water paths and inversion heights, targeted winter seeding in western North American basins can deliver incremental snowpack at a lower cost per cubic metre than coastal desalination or long-distance water pipelines. Nevertheless, water-resource analysts emphasize that modest five-to-ten percent seasonal augmentations must supplement—never displace—structural demand management, groundwater recharge, and urban conservation across warming river basins."
+        }
+      ],
+      "questions": [
+        {
+          "number": 14,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the best heading for Paragraph B (Cloud Seeding):",
+          "options": [
+            "i. Legal disputes between neighbouring river basins over diverted atmospheric moisture",
+            "ii. Why natural storm variability frustrated decades of statistical proof",
+            "iii. Operational delivery barriers, overseeding hazards, and trace-metal scrutiny",
+            "iv. The crystalline physics that turns supercooled droplets into falling snow",
+            "v. Why laboratory cloud chambers disproved silver iodide's freezing properties",
+            "vi. Real-time radar and airborne tracking of the physical seeding chain"
+          ],
+          "accepted_answers": [
+            "iv",
+            "iv. The crystalline physics that turns supercooled droplets into falling snow"
+          ],
+          "explanation": "Paragraph B details silver iodide's hexagonal lattice similarity to ice and the Wegener-Bergeron-Findeisen and riming processes that turn supercooled droplets into falling snow."
+        },
+        {
+          "number": 15,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the best heading for Paragraph C (Cloud Seeding):",
+          "options": [
+            "i. Legal disputes between neighbouring river basins over diverted atmospheric moisture",
+            "ii. Why natural storm variability frustrated decades of statistical proof",
+            "iii. Operational delivery barriers, overseeding hazards, and trace-metal scrutiny",
+            "iv. The crystalline physics that turns supercooled droplets into falling snow",
+            "v. Why laboratory cloud chambers disproved silver iodide's freezing properties",
+            "vi. Real-time radar and airborne tracking of the physical seeding chain"
+          ],
+          "accepted_answers": [
+            "ii",
+            "ii. Why natural storm variability frustrated decades of statistical proof"
+          ],
+          "explanation": "Paragraph C explains how wild natural storm variability obscured modest seeding gains and prevented decades of statistical trials, including the Wyoming project, from achieving decisive gauge proof."
+        },
+        {
+          "number": 16,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the best heading for Paragraph D (Cloud Seeding):",
+          "options": [
+            "i. Legal disputes between neighbouring river basins over diverted atmospheric moisture",
+            "ii. Why natural storm variability frustrated decades of statistical proof",
+            "iii. Operational delivery barriers, overseeding hazards, and trace-metal scrutiny",
+            "iv. The crystalline physics that turns supercooled droplets into falling snow",
+            "v. Why laboratory cloud chambers disproved silver iodide's freezing properties",
+            "vi. Real-time radar and airborne tracking of the physical seeding chain"
+          ],
+          "accepted_answers": [
+            "vi",
+            "vi. Real-time radar and airborne tracking of the physical seeding chain"
+          ],
+          "explanation": "Paragraph D describes the 2017 SNOWIE campaign using Doppler radars and research aircraft to track the unbroken causal chain from flare plumes to ground snowfall in real time."
+        },
+        {
+          "number": 17,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the best heading for Paragraph E (Cloud Seeding):",
+          "options": [
+            "i. Legal disputes between neighbouring river basins over diverted atmospheric moisture",
+            "ii. Why natural storm variability frustrated decades of statistical proof",
+            "iii. Operational delivery barriers, overseeding hazards, and trace-metal scrutiny",
+            "iv. The crystalline physics that turns supercooled droplets into falling snow",
+            "v. Why laboratory cloud chambers disproved silver iodide's freezing properties",
+            "vi. Real-time radar and airborne tracking of the physical seeding chain"
+          ],
+          "accepted_answers": [
+            "iii",
+            "iii. Operational delivery barriers, overseeding hazards, and trace-metal scrutiny"
+          ],
+          "explanation": "Paragraph E examines temperature inversions trapping valley-generator plumes, overseeding risks in moisture-limited storms, and ecological scrutiny of trace silver in sediments."
+        },
+        {
+          "number": 18,
+          "type": "FILL_BLANK",
+          "prompt": "Year in which Bernard Vonnegut demonstrated that microscopic silver iodide crystals induce freezing in cloud chambers: ______ (ONE NUMBER ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "1946"
+          ],
+          "explanation": "Paragraph A notes that Bernard Vonnegut demonstrated silver iodide's ice-nucleating behaviour in laboratory cloud chambers in 1946."
+        },
+        {
+          "number": 19,
+          "type": "FILL_BLANK",
+          "prompt": "Process by which growing ice crystals acquire extra mass by colliding with remaining supercooled droplets: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "riming"
+          ],
+          "explanation": "Paragraph B states that growing ice crystals gain additional mass by colliding with and freezing remaining droplets through riming."
+        },
+        {
+          "number": 20,
+          "type": "FILL_BLANK",
+          "prompt": "Liquid solvent burned in valley-floor generators to disperse silver iodide particles into winter clouds: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "acetone"
+          ],
+          "explanation": "Paragraph E explains that valley-floor generators burn an acetone solution of silver iodide."
+        },
+        {
+          "number": 21,
+          "type": "TFNG",
+          "prompt": "Water droplets inside mountain clouds invariably freeze as soon as atmospheric temperatures drop below zero degrees Celsius.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "FALSE"
+          ],
+          "explanation": "Paragraph A states that pure atmospheric water droplets frequently remain liquid well below zero degrees Celsius, down to minus thirty-eight degrees, when natural ice-nucleating particles are scarce."
+        },
+        {
+          "number": 22,
+          "type": "TFNG",
+          "prompt": "The research aircraft deployed during the SNOWIE campaign flew primarily at night to avoid commercial air traffic over Idaho.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "NOT GIVEN"
+          ],
+          "explanation": "Paragraph D describes the SNOWIE research aircraft over Idaho's Payette Mountains, but Paragraph A through Paragraph F never state whether flights took place at night or mention commercial air traffic."
+        },
+        {
+          "number": 23,
+          "type": "TFNG",
+          "prompt": "Glaciogenic seeding cannot generate rain or snow during dry spells dominated by cloudless high-pressure systems.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "TRUE"
+          ],
+          "explanation": "Paragraph F clarifies that seeding cannot conjure precipitation out of clear skies during prolonged high-pressure droughts and works solely inside storms already holding supercooled liquid water."
+        },
+        {
+          "number": 24,
+          "type": "MCQ",
+          "prompt": "Why do ice crystals expand rapidly at the expense of neighbouring liquid droplets during the Wegener–Bergeron–Findeisen process?",
+          "options": [
+            "A. Ice crystals carry a stronger electrostatic charge than liquid droplets at sub-zero temperatures",
+            "B. Saturation vapour pressure is lower over ice than over liquid water at the same sub-zero temperature",
+            "C. Silver iodide reacts chemically with liquid water to release heat that melts surrounding droplets",
+            "D. Turbulent updrafts compress liquid droplets onto the hexagonal faces of falling snowflakes"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Saturation vapour pressure is lower over ice than over liquid water at the same sub-zero temperature"
+          ],
+          "explanation": "Paragraph B explains that saturation vapour pressure over ice is lower than over liquid water at identical sub-zero temperatures, causing neighbouring droplets to evaporate and diffuse onto ice crystals."
+        },
+        {
+          "number": 25,
+          "type": "MCQ",
+          "prompt": "What unintended atmospheric outcome can occur when operators release excessive silver iodide into a moisture-limited cloud?",
+          "options": [
+            "A. Ground-level drinking water immediately exceeds regulatory silver toxicity limits",
+            "B. Strong winter temperature inversions dissipate prematurely across valley floors",
+            "C. Supercooled droplets warm above freezing and convert into heavy freezing rain",
+            "D. Available water vapour spreads across too many tiny crystals that stay aloft and drift downwind"
+          ],
+          "accepted_answers": [
+            "D",
+            "D. Available water vapour spreads across too many tiny crystals that stay aloft and drift downwind"
+          ],
+          "explanation": "Paragraph E explains that overseeding divides scarce vapour across too many microscopic crystals that remain too buoyant to precipitate locally and drift downwind."
+        },
+        {
+          "number": 26,
+          "type": "MCQ",
+          "prompt": "How do contemporary water-resource analysts evaluate the role of winter cloud seeding in western North American basins?",
+          "options": [
+            "A. As a cost-effective marginal supplement that cannot replace conservation or demand management",
+            "B. As an unproven pseudoscience that should be defunded in favour of desalination plants",
+            "C. As a standalone solution capable of eliminating multi-year droughts without aquifer recharge",
+            "D. As a cheaper alternative to weather modelling that renders real-time forecasting unnecessary"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. As a cost-effective marginal supplement that cannot replace conservation or demand management"
+          ],
+          "explanation": "Paragraph F notes that guided winter seeding produces incremental snowpack more cheaply per cubic metre than desalination or pipelines, yet must supplement rather than displace demand management, recharge, and conservation."
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "title": "Passage 3: Automation Bias and Over-Reliance in Aviation and Clinical Decisions (Q27–40)",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "When engineers first introduced automated decision aids into commercial flight decks and hospital wards, they widely presumed that pairing a fallible human professional with a rapid, tireless algorithm would yield an additive safety gain. Decades of empirical human-factors research have steadily dismantled that optimistic arithmetic. Far from merely offloading routine calculations, highly capable software alters how operators scan raw instruments, weigh contradictory cues, and experience personal accountability. Cognitive psychologists Kathleen Mosier and Linda Skitka formalized this vulnerability as automation bias: the systematic tendency of human decision-makers to treat automated prompts as heuristic substitutes for vigilant independent inspection. Crucially, the phenomenon does not arise from laziness or professional incompetence; rather, it reflects an adaptive cognitive shortcut—conserving scarce working memory under severe time pressure—that misfires dangerously whenever an automated system confronts an anomaly outside its sensor limits or statistical training distribution."
+        },
+        {
+          "label": "B",
+          "text": "Human-factors theorists classify automation bias into two distinct operational failure modes: errors of omission and errors of commission. An omission error arises when an operator fails to notice or act upon an unfolding hazard because the automated monitor remains silent—for example, a flight crew overlooking slow asymmetrical fuel depletion in the absence of a master caution chime, or a radiologist failing to mark a subtle lung nodule left unflagged by computer-aided detection software. A commission error is even more striking: operators actively carry out a flawed automated directive even when raw primary indicators directly contradict it. Controlled clinical trials examining automated electrocardiogram interpretation have demonstrated that both trainee physicians and seasoned cardiologists are substantially more likely to misdiagnose a cardiac rhythm abnormality when an algorithm appends a confident yet erroneous preliminary label than when they inspect the exact same tracing unassisted."
+        },
+        {
+          "label": "C",
+          "text": "Counterintuitively, elevating an algorithm's baseline accuracy frequently deepens rather than eliminates human over-reliance—a dynamic ergonomic researchers describe as the paradox of high reliability. When an automated flight-management suite or diagnostic screener performs reliably ninety-eight percent of the time, operators rationally reallocate scarce visual attention toward competing secondary tasks. Across months of uneventful routine, active cross-checking decays into passive supervision while seldom-used manual competencies quietly atrophy. When a rare sensor malfunction or atypical clinical presentation eventually intrudes, the operator is abruptly forced back into active control with eroded situational awareness and acute startle latency. Aviation accident investigations have repeatedly documented crews struggling to diagnose unexpected autopilot disconnections or corrupted airspeed readings not because raw flight instruments had vanished from the cockpit, but because years of benign automation performance had conditioned pilots to trust synthesized guidance ahead of fundamental pitch-and-power cues."
+        },
+        {
+          "label": "D",
+          "text": "At the opposite extreme of system calibration, hypersensitive decision aids provoke a destructive mirror pathology known as alert fatigue. Across intensive-care units and electronic prescribing platforms, rule-based warning engines routinely trigger dozens of clinically trivial or false-positive pop-ups during a single shift. Confronted with an incessant stream of low-specificity interruptions, clinicians habitually override up to ninety percent of medication alerts within milliseconds—inadvertently dismissing the rare high-severity hazard buried amid the clutter. Nor can software designers neatly solve over-reliance merely by pairing predictions with intuitive explanations. Recent randomized studies in AI-assisted medical imaging reveal that fluent textual rationales or persuasive visual heat maps can actually intensify commission errors: when a diagnostic model errs yet accompanies its wrong prediction with a plausible-looking highlighted region, clinicians frequently become more confident in the faulty conclusion rather than more skeptical."
+        },
+        {
+          "label": "E",
+          "text": "Consequently, contemporary human-factors scholarship has pivoted away from maximizing blind trust in automation toward cultivating calibrated trust—a dynamic alignment between an operator's level of reliance and the system's genuine reliability across shifting operational contexts. One widely studied intervention involves cognitive forcing functions: interface protocols that oblige a clinician or pilot to formulate and record an independent preliminary hypothesis before revealing the algorithm's output, or that display explicit uncertainty intervals alongside the environmental conditions under which model accuracy deteriorates. Controlled laboratory experiments demonstrate that such pre-commitment workflows measurably curb uncritical anchoring on erroneous AI advice. Yet introducing deliberate friction into high-tempo emergency departments or congested airport approaches meets stubborn organizational resistance: mandatory pauses can frustrate experienced practitioners, slow routine throughput, and prompt resourceful staff to invent informal workarounds that quietly bypass the very safeguards designed to protect patients and passengers."
+        },
+        {
+          "label": "F",
+          "text": "Taken together, evidence from glass cockpits and clinical wards indicates that automation bias cannot be eradicated through brief awareness seminars or generic admonitions to stay vigilant. Because human attention evolved for active engagement rather than prolonged passive watchkeeping over mostly infallible machines, durable safety requires redesigning joint human-machine systems from the ground up. Effective governance demands recurrent manual-proficiency drills that preserve baseline domain mastery, rigorous prospective auditing of automated tools inside authentic operational workflows rather than sterile retrospective datasets, and transparent institutional accountability that discourages organizations from treating human supervisors as mere legal liability sponges for opaque software. Ultimately, decision automation delivers its promised safety dividend only when engineered to sharpen—rather than eclipse—the independent critical judgement of the professionals still held accountable whenever rare systemic failures occur."
+        }
+      ],
+      "questions": [
+        {
+          "number": 27,
+          "type": "YNNG",
+          "prompt": "Automation bias arises primarily because careless or undertrained operators wish to avoid exerting mental effort.",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "NO"
+          ],
+          "explanation": "Paragraph A explicitly states that automation bias does not arise from laziness or professional incompetence, but reflects an adaptive cognitive shortcut conserving working memory under time pressure."
+        },
+        {
+          "number": 28,
+          "type": "YNNG",
+          "prompt": "Even highly experienced medical specialists can be misled into misreading an electrocardiogram by an inaccurate automated diagnosis.",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "YES"
+          ],
+          "explanation": "Paragraph B cites clinical trials demonstrating that both trainee physicians and seasoned cardiologists misdiagnose rhythm abnormalities more frequently when an algorithm supplies a confident but erroneous label."
+        },
+        {
+          "number": 29,
+          "type": "YNNG",
+          "prompt": "Commercial airlines now mandate more hours of manual simulator flying per year for senior captains than for newly licensed first officers.",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "NOT GIVEN"
+          ],
+          "explanation": "Paragraph C discusses manual skill atrophy and Paragraph F advocates recurrent proficiency drills, but Paragraph A through Paragraph F never compare mandated simulator hours for senior captains versus newly licensed first officers."
+        },
+        {
+          "number": 30,
+          "type": "YNNG",
+          "prompt": "Providing clinicians with visual heat maps that explain an AI tool's reasoning reliably prevents them from accepting erroneous predictions.",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "NO"
+          ],
+          "explanation": "Paragraph D states that persuasive visual heat maps accompanying an erroneous diagnostic prediction can intensify commission errors and make clinicians more confident in the faulty conclusion."
+        },
+        {
+          "number": 31,
+          "type": "YNNG",
+          "prompt": "Short training workshops urging professionals to remain alert are insufficient on their own to eliminate automation bias.",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "YES"
+          ],
+          "explanation": "Paragraph F argues that automation bias cannot be eradicated through brief awareness seminars or generic admonitions to stay vigilant."
+        },
+        {
+          "number": 32,
+          "type": "FILL_BLANK",
+          "prompt": "Failure category in which an operator overlooks a genuine hazard because an automated alert fails to trigger: ______ error (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "omission"
+          ],
+          "explanation": "Paragraph B defines an omission error as failing to notice or act upon an unfolding hazard because the automated monitor remains silent."
+        },
+        {
+          "number": 33,
+          "type": "FILL_BLANK",
+          "prompt": "Delayed cognitive response experienced by crews when an edge-case failure abruptly forces them back into manual control: ______ latency (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "startle"
+          ],
+          "explanation": "Paragraph C notes that sudden malfunctions force operators back into active control with eroded situational awareness and acute startle latency."
+        },
+        {
+          "number": 34,
+          "type": "FILL_BLANK",
+          "prompt": "Term for the desensitization that leads hospital clinicians to override up to ninety percent of low-specificity warnings: ______ (NO MORE THAN TWO WORDS)",
+          "options": [],
+          "accepted_answers": [
+            "alert fatigue"
+          ],
+          "explanation": "Paragraph D names the destructive desensitization caused by excessive low-specificity warnings alert fatigue."
+        },
+        {
+          "number": 35,
+          "type": "FILL_BLANK",
+          "prompt": "Goal of aligning an operator's level of reliance with an automated system's actual context-dependent reliability: ______ (NO MORE THAN TWO WORDS)",
+          "options": [],
+          "accepted_answers": [
+            "calibrated trust"
+          ],
+          "explanation": "Paragraph E defines calibrated trust as a dynamic alignment between an operator's level of reliance and the system's genuine reliability across shifting contexts."
+        },
+        {
+          "number": 36,
+          "type": "MCQ",
+          "prompt": "According to Paragraph B, what distinguishes a commission error from an omission error?",
+          "options": [
+            "A. A commission error occurs exclusively in aviation rather than in hospital medicine",
+            "B. A commission error happens only when an automated monitor fails to sound any alarm",
+            "C. A commission error involves actively following a wrong automated prompt despite conflicting raw evidence",
+            "D. A commission error is restricted to inexperienced trainees lacking clinical supervision"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. A commission error involves actively following a wrong automated prompt despite conflicting raw evidence"
+          ],
+          "explanation": "Paragraph B explains that a commission error occurs when operators actively carry out a flawed automated directive even when raw primary indicators directly contradict it."
+        },
+        {
+          "number": 37,
+          "type": "MCQ",
+          "prompt": "What does the 'paradox of high reliability' described in Paragraph C refer to?",
+          "options": [
+            "A. Very accurate automation encourages passive supervision and skill erosion, worsening rare failure outcomes",
+            "B. Highly accurate algorithms generate far more false-positive alerts than less reliable systems",
+            "C. Operators abandon automated tools entirely once system accuracy exceeds ninety-eight percent",
+            "D. Flight-management software automatically disables raw pitch-and-power cockpit instruments during cruise"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Very accurate automation encourages passive supervision and skill erosion, worsening rare failure outcomes"
+          ],
+          "explanation": "Paragraph C explains that elevating baseline accuracy encourages passive supervision and manual skill atrophy, impairing operator performance when rare anomalies intrude."
+        },
+        {
+          "number": 38,
+          "type": "MCQ",
+          "prompt": "What practical drawback can limit the adoption of cognitive forcing functions in busy clinical or aviation settings?",
+          "options": [
+            "A. They eliminate all confidence intervals from diagnostic interfaces",
+            "B. They have failed to reduce anchoring bias even in controlled laboratory trials",
+            "C. They prevent organizations from auditing software accuracy prospectively",
+            "D. The added workflow friction can slow routine work and prompt staff to devise workarounds"
+          ],
+          "accepted_answers": [
+            "D",
+            "D. The added workflow friction can slow routine work and prompt staff to devise workarounds"
+          ],
+          "explanation": "Paragraph E warns that mandatory pauses from cognitive forcing functions can frustrate experienced practitioners, slow routine throughput, and prompt staff to invent informal workarounds."
+        },
+        {
+          "number": 39,
+          "type": "MCQ",
+          "prompt": "Why does the writer criticize treating human supervisors as 'legal liability sponges' in Paragraph F?",
+          "options": [
+            "A. Because software engineers are already fully immune from regulatory audits",
+            "B. Because holding humans nominally responsible for opaque software undermines institutional accountability and system safety",
+            "C. Because manual-proficiency drills cannot be scheduled alongside automated clinical workflows",
+            "D. Because retrospective datasets are superior to prospective trials for proving legal fault"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Because holding humans nominally responsible for opaque software undermines institutional accountability and system safety"
+          ],
+          "explanation": "Paragraph F calls for transparent institutional accountability that discourages organizations from treating human supervisors as mere legal liability sponges for opaque software."
+        },
+        {
+          "number": 40,
+          "type": "MCQ",
+          "prompt": "Which title best summarizes the overall scope and argument of Passage 3?",
+          "options": [
+            "A. Why Commercial Aviation Has Abandoned Automated Flight-Management Systems",
+            "B. Eliminating False Alarms Through Explainable Medical Heat Maps",
+            "C. Cognitive Traps of High-Reliability Automation and Designing for Calibrated Human Oversight",
+            "D. Replacing Passive Human Watchkeepers With Fully Autonomous Clinical Software"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Cognitive Traps of High-Reliability Automation and Designing for Calibrated Human Oversight"
+          ],
+          "explanation": "Paragraph A through Paragraph F analyse omission and commission bias, the high-reliability paradox, alert fatigue, calibrated trust, and systemic human-machine governance."
+        }
+      ]
+    }
+  ]
+}

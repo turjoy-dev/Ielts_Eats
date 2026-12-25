@@ -1,0 +1,501 @@
+{
+  "mock_number": 29,
+  "exam_standard": "2026 CD-IELTS",
+  "pool_type": "practice_bank",
+  "difficulty_tier": "hard_band9",
+  "slug": "academic-hard-practice-29",
+  "title": "Hard Practice 29 — Ancient Indian Wootz Steel, Cave Troglobite Metabolism & Herd Behaviour",
+  "exam_track": "Academic",
+  "duration_minutes": 60,
+  "passages_json": [
+    {
+      "id": "p1",
+      "title": "Passage 1: Crucible Carbon-Nanotube Banding in Historical South Indian Damascene Blades (Q1–13)",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Few historical metallurgical artefacts have inspired as much technical fascination as the watered Damascus steel blades encountered by European Crusaders across the Levant. Celebrated for their sinuous light-and-dark surface mottling—known in Arabic treatises as jawhar—these curved sabres combined extraordinary cutting sharpness with remarkable resistance to shattering during combat. Crucially, however, workshops in Syria and Persia did not smelt the raw metal themselves. Instead, smiths forged imported circular ingots of high-carbon crucible steel termed wootz, an anglicisation of the South Indian word ukku, manufactured across Telangana, Karnataka, and Tamil Nadu from at least the late first millennium BCE. Maritime dhows and overland caravans carried tens of thousands of these palm-sized metallic cakes across the Arabian Sea toward major Islamic armouries. Because wootz contained roughly 1.5 percent carbon by weight, it occupied the treacherous hypereutectoid regime where ordinary forged steels turn brittle and fracture under shock unless subjected to extraordinarily disciplined thermal processing."
+        },
+        {
+          "label": "B",
+          "text": "Archaeological excavations at Konasamudram and Gatihosahalli reveal how South Indian smelters achieved such chemical precision inside sealed refractory clay crucibles. Artisans packed each vessel with low-carbon bloomery iron, dried wood chips from local shrubs such as Cassia auriculata, and green leaves before firing hundreds of stacked crucibles in charcoal-fuelled draught furnaces for up to twenty-four hours. Rice-husk ash blended into the crucible clay kept the sealed walls porous enough to vent trapped gases without admitting oxidising furnace air. Rather than quenching the molten cakes immediately, smelters sealed the kiln and allowed solidification to unfold over several days. This agonisingly slow cooling nurtured coarse austenite dendrites while pushing excess carbon and trace impurities into interdendritic troughs. Once shipped westward, Damascus blacksmiths had to hammer the ingots within a tight sub-critical window below roughly 850 degrees Celsius; overheating dissolved the segregated carbide architecture permanently, erasing both the coveted watered motif and the steel's fracture resilience."
+        },
+        {
+          "label": "C",
+          "text": "Throughout the nineteenth century, prominent European scientists including Michael Faraday and Jean-Robert Bréant attempted to replicate authentic watered blades, assuming that alloying iron with precious elements such as platinum, silver, or rhodium generated the swirling surface bands. Their trials yielded lustrous yet mechanically inferior steel lacking the genuine ladder-like topography, leaving Western laboratories baffled for more than a century. The metallurgical bottleneck remained unsolved until the late twentieth century, when Iowa State University researcher John Verhoeven and master bladesmith Alfred Pendray systematically varied trace chemistry in experimental crucibles. They demonstrated that tiny concentrations of carbide-forming transition elements—principally vanadium and molybdenum at levels as low as 0.003 percent—were indispensable. During repeated low-temperature forging and annealing cycles, those trace atoms pinned micro-segregated planes of spherical iron carbide along original dendritic valleys, creating alternating strata of hard cementite and softer dark pearlite."
+        },
+        {
+          "label": "D",
+          "text": "A startling nanoscale dimension entered the debate in 2006 when materials physicist Peter Paufler and colleagues at Technische Universität Dresden examined a genuine seventeenth-century Damascus sabre attributed to renowned master smith Assad Ullah. After dissolving minute blade fragments in hydrochloric acid to isolate non-metallic residues, the Dresden group inspected the remaining particles under high-resolution transmission electron microscopy. To the astonishment of archaeometallurgists worldwide, the micrographs revealed hollow cylindrical carbon nanotubes measuring tens of nanometres across, some encapsulating slender cementite nanowires directly inside their graphitic shells. Such tubular carbon structures had previously been considered quintessential inventions of late-twentieth-century cleanroom nanotechnology rather than accidental products of pre-industrial smelting. Paufler's team hypothesised that trace catalytic metals native to specific South Indian ores, reacting with organic plant vapours sealed inside the clay crucibles, triggered natural chemical vapour deposition of nanotubes during smelting, which subsequently acted as microscopic templates guiding nanowire precipitation throughout forging."
+        },
+        {
+          "label": "E",
+          "text": "Yet the carbon-nanotube explanation has encountered brisk scrutiny across the materials-science community. Several independent specialists, including Verhoeven, have cautioned that aggressive acid dissolution or carbon contamination during electron-microscopy preparation could generate misleading nanoscale filaments, and that even genuine nanotubes appear far too sparse to account for macroscopic blade toughness. Furthermore, replicating Paufler's observations across additional antique museum sabres has proven inconsistently repeatable, raising doubts about whether nanoscale tubes occurred universally across authentic Damascene weaponry. Instrumented micro-indentation and edge-retention tests conducted on Pendray's modern vanadium-doped wootz replicas—which reproduce authentic watered banding and formidable cutting endurance without verified nanotube encapsulation—indicate that mechanical superiority stems predominantly from the hierarchical alternation of banded cementite spheroids and ductile matrix layers. Consequently, many archaeometallurgists now regard carbon nanotubes in Assad Ullah's blade as an intriguing catalytic byproduct of particular ore chemistries rather than the indispensable secret behind historical Damascene performance."
+        },
+        {
+          "label": "F",
+          "text": "Equally debated is why genuine wootz smelting collapsed across southern India by the mid-nineteenth century. Colonial-era observers routinely attributed its disappearance to fading artisanal secrecy or declining craft transmission, yet modern geochemical provenance studies point toward a sharper structural convergence. Exhaustion of specific vanadium-bearing magnetite seams in historical mining districts coincided with British East India Company export tariffs, colonial forest restrictions that curtailed charcoal supply, and the rapid influx of inexpensive industrial Bessemer steel from Europe. Once regional foundries abandoned vanadium-bearing ores for alternative iron sources, even master smiths could no longer summon the prized surface bands reliably. Far from remaining a closed antiquarian chapter, South Indian crucible metallurgy now informs contemporary alloy design. Industrial metallurgists are adapting cyclic thermal treatments inspired by hypereutectoid wootz to fabricate wear-resistant, superplastic tool steels that reconcile ceramic-like edge hardness with reliable structural ductility under extreme mechanical loads."
+        }
+      ],
+      "questions": [
+        {
+          "number": 1,
+          "type": "TFNG",
+          "prompt": "Bladesmiths operating in Syria and Persia smelted their own raw wootz cakes locally before shaping them into curved sabres.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["FALSE"],
+          "explanation": "Paragraph A explicitly states that workshops in Syria and Persia did not smelt the raw metal themselves, instead forging imported ingots manufactured across southern India."
+        },
+        {
+          "number": 2,
+          "type": "TFNG",
+          "prompt": "Exposing wootz ingots to excessive heat during blacksmithing irreversibly destroys the internal carbide segregation behind their wavy surface appearance.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["TRUE"],
+          "explanation": "Paragraph B explains that hammering above roughly 850 degrees Celsius dissolved the segregated carbide architecture permanently and erased the watered motif."
+        },
+        {
+          "number": 3,
+          "type": "TFNG",
+          "prompt": "Master smith Assad Ullah personally travelled to South Indian mining districts to select ore batches for his seventeenth-century workshops.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["NOT GIVEN"],
+          "explanation": "Paragraph D attributes a seventeenth-century sabre to Assad Ullah and mentions South Indian ores, without stating whether he travelled to India or selected ore batches personally."
+        },
+        {
+          "number": 4,
+          "type": "TFNG",
+          "prompt": "Contemporary experimental blades containing minute vanadium additions can display genuine watered patterns even without confirmed nanotube structures.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["TRUE"],
+          "explanation": "Paragraph E notes that Pendray's modern vanadium-doped wootz replicas reproduce authentic watered banding and high cutting endurance without verified nanotube encapsulation."
+        },
+        {
+          "number": 5,
+          "type": "TFNG",
+          "prompt": "Modern geochemical researchers conclude that a loss of secretive guild skills was the primary cause of wootz steel's nineteenth-century demise.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["FALSE"],
+          "explanation": "Paragraph F contrasts colonial-era claims of fading artisanal secrecy with modern geochemical studies pointing to ore exhaustion, tariffs, charcoal curbs, and cheap European Bessemer steel."
+        },
+        {
+          "number": 6,
+          "type": "FILL_BLANK",
+          "prompt": "Arabic term found in historical treatises denoting the sinuous light-and-dark surface pattern of Damascus blades: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["jawhar"],
+          "explanation": "Paragraph A identifies the sinuous light-and-dark surface mottling as known in Arabic treatises as jawhar."
+        },
+        {
+          "number": 7,
+          "type": "FILL_BLANK",
+          "prompt": "Coarse crystalline formations grown during multi-day crucible cooling that pushed carbon into intervening valleys: austenite ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["dendrites"],
+          "explanation": "Paragraph B states that agonisingly slow cooling nurtured coarse austenite dendrites while pushing excess carbon into interdendritic troughs."
+        },
+        {
+          "number": 8,
+          "type": "FILL_BLANK",
+          "prompt": "Softer dark metallic phase alternating with hard cementite planes in banded hypereutectoid wootz steel: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["pearlite"],
+          "explanation": "Paragraph C explains that trace elements created alternating strata of hard cementite and softer dark pearlite."
+        },
+        {
+          "number": 9,
+          "type": "FILL_BLANK",
+          "prompt": "Chemical reagent employed by Dresden physicists to dissolve antique sabre fragments before microscopy: ______ acid (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["hydrochloric"],
+          "explanation": "Paragraph D notes that Paufler's team dissolved minute blade fragments in hydrochloric acid to isolate non-metallic residues."
+        },
+        {
+          "number": 10,
+          "type": "FILL_BLANK",
+          "prompt": "Iron ore mineral whose vanadium-rich deposits were gradually exhausted in historical South Indian smelting districts: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["magnetite"],
+          "explanation": "Paragraph F identifies the depleted mineral deposits as specific vanadium-bearing magnetite seams."
+        },
+        {
+          "number": 11,
+          "type": "MCQ",
+          "prompt": "Why did nineteenth-century European metallurgists such as Michael Faraday fail to reproduce genuine Damascus banding?",
+          "options": [
+            "A. They refused to cool their molten ingots slowly inside clay crucibles",
+            "B. They lacked charcoal furnaces capable of heating iron above 850 degrees Celsius",
+            "C. They mistakenly tested precious-metal alloys instead of trace carbide-forming impurities",
+            "D. They etched their experimental blades in hydrochloric acid before forging"
+          ],
+          "accepted_answers": ["C", "C. They mistakenly tested precious-metal alloys instead of trace carbide-forming impurities"],
+          "explanation": "Paragraph C explains Faraday and Bréant assumed alloying iron with platinum, silver, or rhodium caused banding, missing the role of trace vanadium and molybdenum."
+        },
+        {
+          "number": 12,
+          "type": "MCQ",
+          "prompt": "According to Peter Paufler's hypothesis in Paragraph D, how did cementite nanowires form inside the seventeenth-century sabre?",
+          "options": [
+            "A. Catalytic ore metals and organic plant vapours formed carbon nanotubes that templated nanowire growth",
+            "B. Repeated water quenching fractured coarse austenite crystals into nanoscale filaments",
+            "C. Hydrochloric acid treatment chemically converted pearlite layers into graphitic cylinders",
+            "D. Syrian smiths dusted forged blanks with powdered graphite imported from southern India"
+          ],
+          "accepted_answers": ["A", "A. Catalytic ore metals and organic plant vapours formed carbon nanotubes that templated nanowire growth"],
+          "explanation": "Paragraph D details Paufler's proposal that trace catalytic metals and organic plant vapours caused nanotube deposition during smelting, templating nanowire precipitation during forging."
+        },
+        {
+          "number": 13,
+          "type": "MCQ",
+          "prompt": "What assessment do many archaeometallurgists in Paragraph E currently make regarding carbon nanotubes in antique wootz blades?",
+          "options": [
+            "A. Nanotubes were deliberately engineered by smelters to prevent hypereutectoid brittleness",
+            "B. Nanotubes explain why Pendray's replicas cut better than nineteenth-century Bessemer steel",
+            "C. Nanotubes occur exclusively when platinum and silver are sealed inside clay crucibles",
+            "D. Nanotubes were probably an incidental catalytic side effect rather than the main source of toughness"
+          ],
+          "accepted_answers": ["D", "D. Nanotubes were probably an incidental catalytic side effect rather than the main source of toughness"],
+          "explanation": "Paragraph E concludes that many archaeometallurgists view nanotubes as an intriguing catalytic byproduct rather than the indispensable secret behind Damascene mechanical performance."
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "title": "Passage 2: Extreme Starvation Adaptation and Circadian Loss in Subterranean Cavefish (Q14–26)",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Deep inside the flooded limestone karst aquifers of northeastern Mexico swims Astyanax mexicanus, a modest freshwater characin that has emerged as one of evolutionary physiology's sharpest natural experiments. Unlike ancient subterranean lineages whose surface ancestors disappeared millions of years ago, A. mexicanus survives today in two interfertile forms: sighted, silvery river fish inhabiting sunlit streams, and roughly thirty independently evolved blind, depigmented cave populations trapped in perpetual darkness. This living ancestral comparison lets geneticists cross surface and subterranean specimens in the laboratory to pinpoint exact chromosomal loci behind extreme cave phenotypes. Because subterranean chambers receive zero sunlight for photosynthesis, cavern food webs rely entirely on sporadic seasonal floods that wash in bat guano, rotting leaf litter, and drowned terrestrial insects once or twice each year. Enduring many months of acute famine between unpredictable deluges has remodelled nearly every organ system in cave morphs, challenging long-standing assumptions about regressive evolution and vertebrate metabolic limits."
+        },
+        {
+          "label": "B",
+          "text": "For generations, evolutionary theorists argued over whether eye loss in cave-dwelling fauna resulted from passive genetic drift—where unused organs decay once purifying selection relaxes—or from active natural selection favouring energetic thrift. Quantitative oxygen-respirometry assays conducted by Damian Moran and collaborators at Lund University swung evidence forcefully toward metabolic economy. By measuring neural oxygen uptake across juvenile surface and cave individuals, the team demonstrated that maintaining a functional visual cortex and photoreceptive retina consumes roughly fifteen percent of a young surface fish's resting energy budget, a punishing overhead in food-barren pools. Shedding that costly optical apparatus frees vital adenosine triphosphate for growth and foraging endurance. Crucially, developmental genetics reveals that heightened midline expression of the signalling gene sonic hedgehog in cave embryos actively arrests optic-cup development while concurrently widening the jaw and multiplying facial taste buds, linking blindness directly to superior foraging through developmental pleiotropy."
+        },
+        {
+          "label": "C",
+          "text": "Equally striking is the near-complete dismantling of the twenty-four-hour circadian pacemaker that orchestrates metabolism across virtually all surface vertebrates. Even when held in continuous laboratory darkness, river-dwelling A. mexicanus preserve robust internal oscillations in swimming activity, clock-gene transcription, and oxygen uptake—anticipating dawn by accelerating metabolic rate hours before sunrise. Subterranean populations, however, display flattened rhythmicity: their resting oxygen consumption remains remarkably steady across the full diurnal cycle, eliminating an anticipatory energy spike that would otherwise burn irreplaceable glycogen stores when no daylight will ever arrive. Molecular assays indicate that cavefish keep key light-activated DNA-repair genes locked in a continuously active state rather than cycling them daily. Sleep behaviour has undergone an equally dramatic contraction, shrinking from roughly eight hours daily in surface fish to barely two hours in cave cousins—a shift driven by elevated hypothalamic hypocretin signalling that keeps starving fish patrolling dark water continuously for fleeting nutrient drifts."
+        },
+        {
+          "label": "D",
+          "text": "Whenever seasonal floodwaters briefly flush organic detritus into a cavern, cavefish pivot instantaneously from ascetic conservation to voracious binge eating, aided by mutations in the melanocortin-4 receptor gene (mc4r) that dampen satiety feedback and sustain relentless feeding. Instead of channelling surplus energy chiefly into skeletal muscle, cave morphs rapidly amass huge visceral fat reserves and pack their livers with dense lipid droplets—a profile that in humans triggers chronic inflammation, tissue scarring, and organ failure. Yet histological examinations led by Misty Riddle and Clifford Tabin at Harvard Medical School revealed that obese cavefish exhibit virtually zero hepatic fibrosis or inflammatory immune infiltration despite fat-laden hepatocytes. Equally remarkable, a mutation in the insulin receptor gene (insra) leaves cavefish chronically hyperglycaemic, yet free of the vascular damage, protein cross-linking, or curtailed longevity that afflict diabetic mammals. Remarkably, this metabolic resilience persists even when laboratory colonies are fed abundant daily rations for years."
+        },
+        {
+          "label": "E",
+          "text": "Investigating how cavefish remain healthy amid persistent hyperglycaemia and fatty livers has uncovered interlocking layers of cellular protection. Transcriptomic analyses reveal that cave lineages upregulate antioxidant enzymes and express modified lipid-droplet coating proteins that sequester reactive free fatty acids safely away from fragile mitochondria before oxidative stress can ignite scarring cascades. Simultaneously, a resting metabolic rate roughly thirty percent below that of size-matched surface fish during fasting works alongside heightened autophagy to dismantle and recycle worn intracellular organelles cleanly across prolonged famine. Rather than exhausting blood sugar prematurely, restrained insulin signalling rations circulating glucose steadily to essential nervous tissue over barren winter months. Tellingly, geographically isolated Mexican cave populations such as Pachón and Tinaja have independently converged upon nearly identical insulin-resistant physiology via distinct genetic routes, confirming that natural selection repeatedly harnesses controlled hyperglycaemia as an adaptive energy buffer where episodic feasts alternate with austere scarcity."
+        },
+        {
+          "label": "F",
+          "text": "These subterranean survival traits are now prompting a conceptual shift in biomedical diabetes research. Whereas conventional pharmacology treats insulin resistance and elevated blood sugar strictly as toxic defects to be driven down aggressively, cavefish physiology hints that vertebrate genomes harbour latent molecular shields capable of uncoupling high glucose from downstream microvascular injury. Translational teams studying insra-mutant cavefish are screening candidate compounds that replicate their protective hepatic and vascular gene signatures, aiming to safeguard human kidneys, retinas, and peripheral nerves even when tight glycaemic control proves elusive. Still, comparative physiologists urge caution against naive clinical extrapolation: cold-blooded aquatic ectotherms dwelling in cool cavern pools experience far slower chemical glycation kinetics over shorter lifespans than warm-blooded humans living eight decades. Even with that biological caveat, blind cavefish show that apparent metabolic pathologies can originate as refined survival architecture forged under ecological austerity."
+        }
+      ],
+      "questions": [
+        {
+          "number": 14,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the best heading for Paragraph B (Subterranean Cavefish Adaptation):",
+          "options": [
+            "i. Abolishing daily metabolic anticipation and drastically curtailing rest",
+            "ii. Translational promise and physiological caveats for human metabolic medicine",
+            "iii. How seasonal cavern floods restrict genetic mixing among surface rivers",
+            "iv. Quantifying the energetic savings of eye loss and linked sensory expansion",
+            "v. Why subterranean predators select for depigmented scales in karst aquifers",
+            "vi. Cellular defences that neutralise toxicity during chronic hyperglycaemia and fasting"
+          ],
+          "accepted_answers": ["iv", "iv. Quantifying the energetic savings of eye loss and linked sensory expansion"],
+          "explanation": "Paragraph B quantifies the 15% resting energy cost of vision via respirometry and links optic-cup arrest to widened jaws and extra taste buds through developmental pleiotropy."
+        },
+        {
+          "number": 15,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the best heading for Paragraph C (Subterranean Cavefish Adaptation):",
+          "options": [
+            "i. Abolishing daily metabolic anticipation and drastically curtailing rest",
+            "ii. Translational promise and physiological caveats for human metabolic medicine",
+            "iii. How seasonal cavern floods restrict genetic mixing among surface rivers",
+            "iv. Quantifying the energetic savings of eye loss and linked sensory expansion",
+            "v. Why subterranean predators select for depigmented scales in karst aquifers",
+            "vi. Cellular defences that neutralise toxicity during chronic hyperglycaemia and fasting"
+          ],
+          "accepted_answers": ["i", "i. Abolishing daily metabolic anticipation and drastically curtailing rest"],
+          "explanation": "Paragraph C details the flattening of the circadian dawn metabolic spike and the sharp reduction in daily sleep from eight hours to barely two hours."
+        },
+        {
+          "number": 16,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the best heading for Paragraph E (Subterranean Cavefish Adaptation):",
+          "options": [
+            "i. Abolishing daily metabolic anticipation and drastically curtailing rest",
+            "ii. Translational promise and physiological caveats for human metabolic medicine",
+            "iii. How seasonal cavern floods restrict genetic mixing among surface rivers",
+            "iv. Quantifying the energetic savings of eye loss and linked sensory expansion",
+            "v. Why subterranean predators select for depigmented scales in karst aquifers",
+            "vi. Cellular defences that neutralise toxicity during chronic hyperglycaemia and fasting"
+          ],
+          "accepted_answers": ["vi", "vi. Cellular defences that neutralise toxicity during chronic hyperglycaemia and fasting"],
+          "explanation": "Paragraph E explains antioxidant enzymes, protective lipid-droplet proteins, lowered fasting metabolism, and autophagy that keep hyperglycaemic cavefish healthy."
+        },
+        {
+          "number": 17,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the best heading for Paragraph F (Subterranean Cavefish Adaptation):",
+          "options": [
+            "i. Abolishing daily metabolic anticipation and drastically curtailing rest",
+            "ii. Translational promise and physiological caveats for human metabolic medicine",
+            "iii. How seasonal cavern floods restrict genetic mixing among surface rivers",
+            "iv. Quantifying the energetic savings of eye loss and linked sensory expansion",
+            "v. Why subterranean predators select for depigmented scales in karst aquifers",
+            "vi. Cellular defences that neutralise toxicity during chronic hyperglycaemia and fasting"
+          ],
+          "accepted_answers": ["ii", "ii. Translational promise and physiological caveats for human metabolic medicine"],
+          "explanation": "Paragraph F discusses screening protective compounds inspired by cavefish for human diabetes care while highlighting ectotherm-versus-human caveats."
+        },
+        {
+          "number": 18,
+          "type": "TFNG",
+          "prompt": "Sighted river populations and blind subterranean populations of Astyanax mexicanus remain capable of interbreeding.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["TRUE"],
+          "explanation": "Paragraph A states that A. mexicanus survives today in two interfertile forms: sighted river fish and blind cave populations."
+        },
+        {
+          "number": 19,
+          "type": "TFNG",
+          "prompt": "Controlled fasting experiments showed that Pachón cavefish endure starvation for twice as many months as Tinaja cavefish.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["NOT GIVEN"],
+          "explanation": "Paragraph E notes that Pachón and Tinaja independently evolved similar insulin-resistant physiology via different genetic routes, without comparing their fasting survival durations."
+        },
+        {
+          "number": 20,
+          "type": "TFNG",
+          "prompt": "Dense lipid deposits inside cavefish livers provoke widespread tissue scarring similar to human cirrhosis.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["FALSE"],
+          "explanation": "Paragraph D reports that obese cavefish exhibit virtually zero hepatic fibrosis or inflammatory immune infiltration despite fat-laden hepatocytes."
+        },
+        {
+          "number": 21,
+          "type": "FILL_BLANK",
+          "prompt": "Animal-derived nutrient source flushed into dark caverns during seasonal deluges alongside leaf litter and insects: bat ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["guano"],
+          "explanation": "Paragraph A states sporadic seasonal floods wash in bat guano, rotting leaf litter, and drowned terrestrial insects."
+        },
+        {
+          "number": 22,
+          "type": "FILL_BLANK",
+          "prompt": "Genetic phenomenon by which a single altered signalling pathway simultaneously halts eye development and enhances facial taste buds: developmental ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["pleiotropy"],
+          "explanation": "Paragraph B explains that sonic hedgehog links blindness directly to superior foraging through developmental pleiotropy."
+        },
+        {
+          "number": 23,
+          "type": "FILL_BLANK",
+          "prompt": "Elevated brain signalling molecule responsible for severely shortened sleep and continuous foraging patrols in cave morphs: hypothalamic ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["hypocretin"],
+          "explanation": "Paragraph C identifies elevated hypothalamic hypocretin signalling as the driver of drastically shortened sleep and continuous patrolling."
+        },
+        {
+          "number": 24,
+          "type": "FILL_BLANK",
+          "prompt": "Intracellular recycling mechanism upregulated alongside depressed metabolic rate to clear worn organelles during extended starvation: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["autophagy"],
+          "explanation": "Paragraph E notes that lowered fasting metabolism works alongside heightened autophagy to dismantle and recycle worn intracellular organelles."
+        },
+        {
+          "number": 25,
+          "type": "MCQ",
+          "prompt": "What did Damian Moran's oxygen-respirometry experiments in Paragraph B establish about cavefish blindness?",
+          "options": [
+            "A. Optic nerves degenerate purely through random neutral mutations once predators vanish",
+            "B. Sustaining functional eyes and visual cortex consumes a hefty share of a juvenile fish's resting energy",
+            "C. Facial taste buds require more resting oxygen than photoreceptive retinal cells",
+            "D. Adult cavefish absorb retinal lipids to fuel seasonal migrations across aquifers"
+          ],
+          "accepted_answers": ["B", "B. Sustaining functional eyes and visual cortex consumes a hefty share of a juvenile fish's resting energy"],
+          "explanation": "Paragraph B reports Moran's team showed maintaining a visual cortex and photoreceptive retina consumes roughly 15% of a young surface fish's resting energy budget."
+        },
+        {
+          "number": 26,
+          "type": "MCQ",
+          "prompt": "Why do comparative physiologists in Paragraph F caution against applying cavefish diabetes findings directly to human patients?",
+          "options": [
+            "A. Cavefish lack insulin receptor mutations comparable to human metabolic disorders",
+            "B. Elevated blood sugar rapidly damages cavefish retinas whenever water oxygen drops",
+            "C. Cool-water ectotherms undergo far slower protein glycation over shorter lives than warm-blooded humans",
+            "D. Small-molecule drugs cannot activate antioxidant pathways inside mammalian liver cells"
+          ],
+          "accepted_answers": ["C", "C. Cool-water ectotherms undergo far slower protein glycation over shorter lives than warm-blooded humans"],
+          "explanation": "Paragraph F notes that cold-blooded aquatic ectotherms in cool pools experience far slower chemical glycation kinetics over shorter lifespans than warm-blooded humans living eight decades."
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "title": "Passage 3: Informational Cascades and Fragile Herding in Venture Capital Syndicates (Q27–40)",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Venture capital is routinely portrayed as the boldest capital-allocation mechanism in contemporary finance: small teams of domain specialists hunting overlooked startups to back contrarian breakthroughs that conservative commercial banks shun. Yet longitudinal records of Silicon Valley investment waves—from turn-of-the-century optical networking to recent generative software platforms—tell a markedly less independent story. Rather than spreading bets across uncorrelated scientific hypotheses, institutional funds repeatedly stampede into identical sub-sectors at soaring valuations, only to desert those exact themes in synchronised lockstep months later. When dozens of rival partnerships simultaneously finance near-identical business models, competitive customer acquisition costs surge and aggregate fund returns compress predictably. Financial economists emphasise that such collective surges need not stem from amateur exuberance or naive crowd psychology; counter-intuitively, intense herding can arise spontaneously among wholly rational, technically sophisticated investors operating under profound commercial uncertainty and sequential deal-making norms."
+        },
+        {
+          "label": "B",
+          "text": "The canonical economic explanation for rational herding—the informational cascade—was formalised in 1992 by Sushil Bikhchandani, David Hirshleifer, and Ivo Welch. In a sequential setting where each investor observes both a noisy private evaluation of a startup's viability and the visible funding decisions of earlier peers, rational Bayesian inference quickly reaches an inflection point. Once two or three respected lead firms publicly commit capital, the informational weight implied by their consensus overrides the private reservations of subsequent investors. Even if a fourth partner uncovers troubling unit-economics evidence during internal screening, mathematically rational updating can still dictate following the crowd rather than trusting one solitary signal. Crucially, the moment a later fund sets aside private scepticism to join the syndicate, its cheque contributes zero genuinely new analytical information to the market—yet external observers mistake the lengthening roster of prestigious backers for independent validation, cementing an increasingly fragile self-reinforcing loop."
+        },
+        {
+          "label": "C",
+          "text": "Early-stage venture syndication magnifies informational cascades far more acutely than liquid equity markets because nascent startups lack audited revenue histories, short-selling pressure, or objective failure benchmarks. In a 2021 econometric study covering more than twelve thousand technology financing rounds, researchers documented that once a single tier-one lead investor issued a signed term sheet, follow-on syndicate funds compressed their technical due-diligence timelines by nearly forty percent while conceding notably looser governance covenants. Competitive auction dynamics accelerate this rush further, since funds requesting additional weeks for customer reference checks risk being excluded from oversubscribed allocations altogether. Institutional status hierarchies deepen this distortion: junior partners at mid-tier funds frequently prize co-investing alongside an iconic Sand Hill Road franchise as career-enhancing social proof for future fundraising, treating marquee co-investors as a low-cost proxy for independent engineering scrutiny. Savvy founders exploit this dynamic deliberately, orchestrating crowded party rounds in which early headline commitments manufacture urgency among reluctant latecomers."
+        },
+        {
+          "label": "D",
+          "text": "Complementing pure information inference, career-concern agency models developed by David Scharfstein and Jeremy Stein expose a second, even stickier catalyst for venture herding: reputational insurance. Because venture partnerships must raise new funds every three to five years from cautious institutional limited partners—including university endowments and public pension boards—general partners confront sharply asymmetric career penalties. Backing an idiosyncratic, unfashionable startup that eventually fails signals personal misjudgement and threatens the partner's next fundraise; by contrast, losing capital inside a crowded, consensus-endorsed boom sector can be framed credibly as unavoidable macroeconomic turbulence. Internal partnership politics reinforce that defensive bias, as aspiring principals hesitate to champion unorthodox theses without senior allies willing to share blame if milestones slip. As John Maynard Keynes famously remarked of financial convention, worldly wisdom teaches that it is safer for a professional reputation to fail conventionally alongside eminent peers than to succeed unconventionally after enduring prolonged scepticism."
+        },
+        {
+          "label": "E",
+          "text": "What makes cascade-fuelled venture booms uniquely hazardous is their defining theoretical attribute: extreme fragility. Because an entire twenty-fund syndicate chain often rests upon the private signals of only the first two or three lead evaluators rather than the pooled scrutiny of every participating firm, a single adverse revelation—a stalled clinical endpoint, an accounting whistleblower, or one flagship partner quietly declining a pro-rata follow-on cheque—can shatter sector-wide conviction overnight. When that abrupt reversal arrives, follow-on liquidity vanishes simultaneously across the category, stranding genuinely promising deep-tech startups alongside hollow imitators simply because their financing runways depended on the same brittle momentum narrative. Secondary mark-downs then cascade across pension portfolios, triggering prolonged fundraising freezes that outlast the original sectoral shock by several years. Such synchronised boom-bust cycles misallocate billions in scarce engineering talent while starving slower, capital-intensive arenas—such as industrial decarbonisation or grid-scale energy storage—that rarely ignite rapid social-proof cascades."
+        },
+        {
+          "label": "F",
+          "text": "Curbing destructive herding in venture capital cannot succeed merely by lecturing individual partners to cultivate contrarian courage, since sequential syndication and fundraising cycles systematically punish lone dissenters. Corporate governance scholars instead recommend embedding structured friction directly into investment committees: mandating that every partner record written, blinded conviction scores and explicit falsification thresholds before viewing colleagues' votes or competing term sheets. Rotating devil's-advocate assignments on late-stage memos similarly forces teams to articulate concrete failure pathways before wiring capital. Equally decisive, institutional limited partners assessing fund managers must look beyond paper markup multiples during exuberant peaks and reward demonstrably low portfolio overlap—allocating capital to specialist seed funds whose deal pipelines diverge measurably from crowded coastal syndicates. Only by severing institutional prestige from consensus conformity can venture capital honour its foundational mandate: channelling patient risk capital toward genuinely uncertain technological frontiers rather than amplifying the loudest echo chamber."
+        }
+      ],
+      "questions": [
+        {
+          "number": 27,
+          "type": "YNNG",
+          "prompt": "Synchronised funding rushes into identical startup themes can unfold even when venture investors behave rationally under severe commercial uncertainty.",
+          "options": ["YES", "NO", "NOT GIVEN"],
+          "accepted_answers": ["YES"],
+          "explanation": "Paragraph A states that intense herding can arise spontaneously among wholly rational, technically sophisticated investors operating under profound commercial uncertainty."
+        },
+        {
+          "number": 28,
+          "type": "YNNG",
+          "prompt": "Once investors start copying earlier backers, every additional syndicate member supplies fresh independent evidence confirming the startup's underlying merit.",
+          "options": ["YES", "NO", "NOT GIVEN"],
+          "accepted_answers": ["NO"],
+          "explanation": "Paragraph B explains that once a later fund overrides private scepticism to join the syndicate, its cheque contributes zero genuinely new analytical information to the market."
+        },
+        {
+          "number": 29,
+          "type": "YNNG",
+          "prompt": "Public pension boards currently levy contractual fee penalties on venture partnerships whose portfolios mirror rival Silicon Valley syndicates.",
+          "options": ["YES", "NO", "NOT GIVEN"],
+          "accepted_answers": ["NOT GIVEN"],
+          "explanation": "Paragraph D mentions public pension boards as cautious limited partners and Paragraph F urges LPs to reward low portfolio overlap, with no mention of current contractual fee penalties."
+        },
+        {
+          "number": 30,
+          "type": "YNNG",
+          "prompt": "When a venture cascade reverses suddenly, technically sound startups within the affected sector easily secure follow-on financing while weaker mimics fail.",
+          "options": ["YES", "NO", "NOT GIVEN"],
+          "accepted_answers": ["NO"],
+          "explanation": "Paragraph E warns that when reversal arrives, follow-on liquidity vanishes simultaneously across the category, stranding genuinely promising deep-tech startups alongside hollow imitators."
+        },
+        {
+          "number": 31,
+          "type": "YNNG",
+          "prompt": "The writer believes urging partners to think independently will fail unless investment-committee rules and limited-partner evaluation standards are reformed.",
+          "options": ["YES", "NO", "NOT GIVEN"],
+          "accepted_answers": ["YES"],
+          "explanation": "Paragraph F argues curbing herding cannot succeed merely by lecturing partners to be contrarian and instead recommends blinded committee friction and revised LP assessment standards."
+        },
+        {
+          "number": 32,
+          "type": "FILL_BLANK",
+          "prompt": "Economic model formalised in 1992 describing sequential rational herding that overrides private doubts: an informational ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["cascade"],
+          "explanation": "Paragraph B identifies the canonical 1992 framework by Bikhchandani, Hirshleifer, and Welch as the informational cascade."
+        },
+        {
+          "number": 33,
+          "type": "FILL_BLANK",
+          "prompt": "Informal venture term for founder-staged crowded financings that leverage early headline commitments to pressure hesitant investors: ______ rounds (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["party"],
+          "explanation": "Paragraph C describes savvy founders orchestrating crowded party rounds where early headline commitments manufacture urgency."
+        },
+        {
+          "number": 34,
+          "type": "FILL_BLANK",
+          "prompt": "Career-protection motive highlighted by Scharfstein and Stein whereby fund managers mimic peer investments to safeguard future fundraising: reputational ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["insurance"],
+          "explanation": "Paragraph D names this second catalyst for venture herding reputational insurance."
+        },
+        {
+          "number": 35,
+          "type": "FILL_BLANK",
+          "prompt": "Characteristic theoretical weakness of cascade-driven investment booms whereby one adverse disclosure can unravel consensus overnight: extreme ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["fragility"],
+          "explanation": "Paragraph E states that the defining theoretical attribute making cascade-fuelled booms hazardous is extreme fragility."
+        },
+        {
+          "number": 36,
+          "type": "FILL_BLANK",
+          "prompt": "Written pre-vote evaluations that governance scholars recommend partners log prior to seeing peers' opinions: ______ conviction scores (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["blinded"],
+          "explanation": "Paragraph F recommends mandating that every partner record written, blinded conviction scores before viewing colleagues' votes."
+        },
+        {
+          "number": 37,
+          "type": "MCQ",
+          "prompt": "In the 2021 econometric study cited in Paragraph C, how did a tier-one lead investor's signed term sheet influence follow-on syndicate members?",
+          "options": [
+            "A. It prompted follow-on investors to insist upon audited multi-year revenue histories",
+            "B. It lengthened technical engineering audits while lowering startup valuations",
+            "C. It discouraged junior partners from co-investing with iconic Silicon Valley franchises",
+            "D. It sharply reduced technical due-diligence duration and relaxed governance safeguards"
+          ],
+          "accepted_answers": ["D", "D. It sharply reduced technical due-diligence duration and relaxed governance safeguards"],
+          "explanation": "Paragraph C reports that follow-on funds compressed technical due-diligence timelines by nearly forty percent while conceding notably looser governance covenants."
+        },
+        {
+          "number": 38,
+          "type": "MCQ",
+          "prompt": "Why does the writer quote John Maynard Keynes in Paragraph D?",
+          "options": [
+            "A. To capture why career-conscious investors prefer shared conventional losses over lonely contrarian risk",
+            "B. To demonstrate that university endowments earn higher returns than public pension funds",
+            "C. To contend that macroeconomic downturns explain most early-stage startup failures",
+            "D. To show that sequential Bayesian inference outperforms institutional investment committees"
+          ],
+          "accepted_answers": ["A", "A. To capture why career-conscious investors prefer shared conventional losses over lonely contrarian risk"],
+          "explanation": "Paragraph D cites Keynes's maxim that it is safer for a professional reputation to fail conventionally alongside eminent peers than to succeed unconventionally."
+        },
+        {
+          "number": 39,
+          "type": "MCQ",
+          "prompt": "What wider economic distortion resulting from venture herding does Paragraph E highlight?",
+          "options": [
+            "A. Commercial banks cease extending credit to profitable industrial manufacturers",
+            "B. Engineering talent is misdirected into boom-bust cycles while capital-heavy sectors like energy storage are starved",
+            "C. Accounting whistleblowers deter founders from accepting pro-rata follow-on cheques",
+            "D. Deep-tech startups artificially inflate clinical trial endpoints to attract marquee leads"
+          ],
+          "accepted_answers": ["B", "B. Engineering talent is misdirected into boom-bust cycles while capital-heavy sectors like energy storage are starved"],
+          "explanation": "Paragraph E concludes that boom-bust cycles misallocate billions in scarce engineering talent while starving slower, capital-intensive arenas such as industrial decarbonisation and grid-scale energy storage."
+        },
+        {
+          "number": 40,
+          "type": "MCQ",
+          "prompt": "Which institutional reform does the writer advocate in Paragraph F to counteract venture herding?",
+          "options": [
+            "A. Banning marquee coastal firms from syndicating deals with mid-tier partnerships",
+            "B. Requiring early-stage startups to establish public short-selling benchmarks before Series A",
+            "C. Pairing blinded pre-vote committee scoring with limited-partner rewards for differentiated portfolios",
+            "D. Extending venture fundraise cycles from five years to twenty years by federal statute"
+          ],
+          "accepted_answers": ["C", "C. Pairing blinded pre-vote committee scoring with limited-partner rewards for differentiated portfolios"],
+          "explanation": "Paragraph F recommends mandating written blinded conviction scores and falsification thresholds alongside limited partners rewarding low portfolio overlap."
+        }
+      ]
+    }
+  ]
+}

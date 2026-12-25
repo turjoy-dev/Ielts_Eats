@@ -1,0 +1,664 @@
+{
+  "mock_number": 14,
+  "exam_standard": "2026 CD-IELTS",
+  "pool_type": "full_mock",
+  "difficulty_tier": "hard_band9",
+  "slug": "academic-full-mock-14",
+  "title": "Reading Mock 14 — Mayan Forest Gardens, Bio-Concrete Bacteria & Spatial Memory",
+  "exam_track": "Academic",
+  "duration_minutes": 60,
+  "passages_json": [
+    {
+      "id": "p1",
+      "title": "Passage 1: Milpa Agroforestry and Soil Enrichment in Classic Maya Cities (Q1–13)",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Throughout much of the twentieth century, popular syntheses depicted the Classic Maya civilization (circa 250–900 CE) as a cautionary tale of ecological hubris, arguing that expanding urban populations felled tropical rainforests for crude slash-and-burn maize fields until soil exhaustion triggered sudden demographic collapse. That orthodoxy has been radically overturned over the past decade by airborne LiDAR surveys capable of pulsing laser beams through dense jungle canopies across Guatemala's Petén basin and southern Mexico. Rather than isolated ceremonial temples surrounded by empty wilderness, high-resolution terrain models have revealed tens of thousands of previously undetected limestone terraces, wetland drainage channels, check dams, and low-density urban corridors linking polities such as Tikal, Caracol, and El Pilar. Supporting millions of inhabitants for more than a millennium across shallow karst terrain required something far more sophisticated than destructive shifting cultivation: an adaptive, multi-decade agroforestry system known as the milpa."
+        },
+        {
+          "label": "B",
+          "text": "Far from being an annual monoculture, the traditional Maya milpa operates as a carefully choreographed twenty-year sequence of ecological succession that transforms open clearings back into productive woodland. During the opening phase, farmers clear a modest plot before the seasonal rains and plant an interlocking polyculture often termed the Three Sisters: tall stalks of maize provide vertical trellises for climbing beans, whose root nodules host rhizobial bacteria that convert atmospheric nitrogen into plant-available nitrates, while broad squash foliage shades the ground to retain moisture and inhibit weeds. After four or five harvests, when staple grain yields naturally taper off, cultivators do not abandon the clearing as degraded wasteland. Instead, they selectively prune and nurture fast-growing pioneer shrubs alongside papaya, guava, allspice, and avocado trees, steadily steering regrowth toward a mature closed canopy rich in ramón nut trees and mahogany that rebuilds soil humus before the cycle restarts."
+        },
+        {
+          "label": "C",
+          "text": "Sustaining dense settlements across the limestone lowlands also posed a formidable pedological challenge, because tropical karst soils are typically thin, strongly alkaline, and prone to rapid nutrient leaching during intense monsoon storms. Geoarchaeological trenches excavated beside Classic Maya residential compounds have uncovered artificially darkened, exceptionally fertile soils known as anthrosols, chemically distinct from surrounding upland clays. Microscopic and isotopic analyses show that households systematically amended garden beds with composted organic refuse, wood ash, crushed bone, and low-temperature charcoal—a stable carbon matrix functionally comparable to Amazonian terra preta that enhances cation-exchange capacity and locks bioavailable phosphorus within the root zone. Beyond residential kitchen gardens, civic farming crews periodically dredged calcareous silt and decaying aquatic plants from seasonal wetland depressions called bajos, hauling this nutrient-dense muck uphill onto stone-walled hillside terraces to counteract sheet erosion and sustain intensive crop rotations."
+        },
+        {
+          "label": "D",
+          "text": "This agricultural architecture produced an urban morphology fundamentally unlike the densely packed, walled metropolises of ancient Mesopotamia or medieval Europe. Classic Maya centres functioned as sprawling agro-urban mosaics in which stepped limestone pyramids, paved causeways, residential patio groups, orchards, and terraced fields interlaced seamlessly across rolling terrain. Because porous karst bedrock drains surface rainfall rapidly underground and leaves vast districts without perennial rivers, urban engineers lined expansive sunken reservoirs with waterproof lime plaster, capturing hundreds of thousands of cubic metres of monsoon runoff. At sites such as Tikal, quartz sand beds filtered suspended sediment while floating aquatic lilies shaded the stored water and served as living indicators of potability. Yet recent geochemical cores from Tikal's central reservoirs complicate overly idyllic portraits: sharp late-Classic spikes in mercury traced to cinnabar pigments used in elite rituals, alongside phosphate runoff from crowded barrios, reveal that urban water quality deteriorated acutely during prolonged ninth-century droughts."
+        },
+        {
+          "label": "E",
+          "text": "Such nuanced hydrological evidence has reframed scholarly interpretations of the ninth-century Terminal Classic political crisis across the southern Maya lowlands. Oxygen-isotope profiles preserved inside cave stalagmites from Belize and the Yucatán confirm a sequence of severe multi-year megadroughts between 800 and 950 CE, reducing seasonal precipitation by up to 40 percent at precisely the moment escalating dynastic rivalries fractured trade networks and strained corvée labour systems. Under converging climatic and fiscal stress, divine kingship lost legitimacy across inland capitals, prompting the cessation of monumental stone carving and the gradual depopulation of central civic plazas. Crucially, however, archaeologists and epigraphers insist that political decentralization did not equate to biological or cultural extinction. Rural farming households persisted along perennial river valleys and northern coastal hubs, carrying milpa forest-gardening knowledge intact through centuries of Spanish colonial disruption straight into contemporary indigenous communities."
+        },
+        {
+          "label": "F",
+          "text": "Today, tropical ecologists and conservation planners increasingly study living Yucatec and Lacandon Maya forest gardeners to design climate-resilient land management across Mesoamerica. Botanical inventories consistently demonstrate that traditionally stewarded milpa landscapes contain markedly higher proportions of economically useful native tree species—while supporting avian, insect, and mammalian diversity comparable to strictly uninhabited biological reserves—directly challenging fortress-conservation paradigms that equate all human presence with habitat degradation. Nevertheless, anthropologists warn against idealizing the milpa as an effortlessly replicable formula for industrial-scale agribusiness. Its long-term ecological balance relies on secure communal land tenure, diverse heirloom seed stocks, and multi-generational botanical literacy that cannot be compressed into quarterly financial cycles. Where state subsidies favour synthetic agrochemicals, extensive cattle pasture, or fragmented smallholder parcels too small for twenty-year forest regeneration, both soil fertility and traditional agroforestry stewardship erode swiftly."
+        }
+      ],
+      "questions": [
+        {
+          "number": 1,
+          "type": "TFNG",
+          "prompt": "Recent airborne laser surveys have reinforced mid-twentieth-century claims that Classic Maya territories were largely uninhabited forest punctuated by minor ceremonial shrines.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "FALSE"
+          ],
+          "explanation": "Paragraph A explains that airborne LiDAR surveys overturned earlier assumptions by uncovering tens of thousands of terraces, channels, and sprawling low-density urban corridors supporting millions of inhabitants."
+        },
+        {
+          "number": 2,
+          "type": "TFNG",
+          "prompt": "When annual grain productivity begins to decline, milpa farmers deliberately guide regenerating vegetation toward productive perennial trees rather than abandoning the land.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "TRUE"
+          ],
+          "explanation": "Paragraph B states that after four or five harvests, cultivators do not abandon the clearing as wasteland but selectively nurture fruit trees, pioneer shrubs, ramón, and mahogany."
+        },
+        {
+          "number": 3,
+          "type": "TFNG",
+          "prompt": "Classic Maya scribes recorded standardized soil-amendment recipes on bark-paper codices specifying the exact ratio of bone ash to wood charcoal.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "NOT GIVEN"
+          ],
+          "explanation": "Paragraph A through Paragraph F never mention Maya scribes writing soil-amendment recipes or bark-paper codices."
+        },
+        {
+          "number": 4,
+          "type": "TFNG",
+          "prompt": "Geochemical core sampling at Tikal has shown that the city's central reservoirs stayed completely free of heavy-metal contamination right through the ninth century.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "FALSE"
+          ],
+          "explanation": "Paragraph D reports sharp late-Classic spikes in mercury from cinnabar pigments alongside phosphate runoff inside Tikal's central reservoirs."
+        },
+        {
+          "number": 5,
+          "type": "TFNG",
+          "prompt": "Although centralized dynastic kingship broke down in southern inland capitals during the Terminal Classic period, rural Maya agrarian traditions survived into modern times.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "TRUE"
+          ],
+          "explanation": "Paragraph E explains that while divine kingship collapsed in inland capitals, rural households persisted along river valleys and coasts, preserving milpa knowledge into contemporary communities."
+        },
+        {
+          "number": 6,
+          "type": "FILL_BLANK",
+          "prompt": "Airborne remote-sensing technology used to detect ancient Maya terraces and drainage channels beneath dense jungle canopies: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "LiDAR"
+          ],
+          "explanation": "Paragraph A identifies airborne LiDAR surveys pulsing laser beams through dense jungle canopies."
+        },
+        {
+          "number": 7,
+          "type": "FILL_BLANK",
+          "prompt": "Seasonal wetland depressions from which Maya farming crews dredged calcareous silt to enrich hillside terraces: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "bajos"
+          ],
+          "explanation": "Paragraph C notes that crews dredged calcareous silt and decaying plants from seasonal wetland depressions called bajos."
+        },
+        {
+          "number": 8,
+          "type": "FILL_BLANK",
+          "prompt": "Mineral pigment used in elite rituals that contributed to elevated mercury readings in Tikal's central reservoirs: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "cinnabar"
+          ],
+          "explanation": "Paragraph D traces late-Classic mercury spikes in Tikal's reservoirs to cinnabar pigments used in elite rituals."
+        },
+        {
+          "number": 9,
+          "type": "FILL_BLANK",
+          "prompt": "Maximum estimated percentage reduction in seasonal rainfall during the ninth-century megadroughts recorded in cave stalagmites: ______ percent (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "40"
+          ],
+          "explanation": "Paragraph E states that stalagmite oxygen-isotope records confirm megadroughts reducing seasonal precipitation by up to 40 percent."
+        },
+        {
+          "number": 10,
+          "type": "MCQ",
+          "prompt": "According to Paragraph B, what key ecological role do climbing beans perform during the opening stage of the milpa polyculture?",
+          "options": [
+            "A. Covering bare topsoil with wide leaves to prevent torrential monsoon runoff",
+            "B. Enriching soil nitrogen through symbiotic bacteria housed inside their root nodules",
+            "C. Suppressing competing hardwood seedlings until maize harvests conclude",
+            "D. Generating dense woody biomass required to produce low-temperature charcoal"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Enriching soil nitrogen through symbiotic bacteria housed inside their root nodules"
+          ],
+          "explanation": "Paragraph B states that climbing beans host rhizobial bacteria in their root nodules that convert atmospheric nitrogen into plant-available nitrates."
+        },
+        {
+          "number": 11,
+          "type": "MCQ",
+          "prompt": "Why does the writer introduce geochemical core evidence from Tikal's central reservoirs in Paragraph D?",
+          "options": [
+            "A. To prove that aquatic lilies were incapable of shading standing monsoon water",
+            "B. To argue that porous limestone prevented the Maya from building waterproof basins",
+            "C. To demonstrate that urban residents evacuated Tikal decades before any regional drought",
+            "D. To temper idealized views of Maya urban ecology by highlighting late-stage water pollution"
+          ],
+          "accepted_answers": [
+            "D",
+            "D. To temper idealized views of Maya urban ecology by highlighting late-stage water pollution"
+          ],
+          "explanation": "Paragraph D explicitly states that recent geochemical cores complicate overly idyllic portraits by revealing mercury and phosphate contamination during prolonged ninth-century droughts."
+        },
+        {
+          "number": 12,
+          "type": "MCQ",
+          "prompt": "What finding from botanical surveys of traditionally managed milpa landscapes is highlighted in Paragraph F?",
+          "options": [
+            "A. They maintain rich concentrations of useful native trees alongside wildlife diversity rivalling uninhabited reserves",
+            "B. They preserve soil humus effectively only when local communities are barred from harvesting fruit trees",
+            "C. They outperform uninhabited reserves in insect diversity but fail to sustain native bird populations",
+            "D. They depend on modest applications of synthetic fertilizer to sustain closed hardwood canopies"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. They maintain rich concentrations of useful native trees alongside wildlife diversity rivalling uninhabited reserves"
+          ],
+          "explanation": "Paragraph F notes that traditionally stewarded milpa landscapes hold higher proportions of useful native trees while supporting avian, insect, and mammalian diversity comparable to uninhabited reserves."
+        },
+        {
+          "number": 13,
+          "type": "MCQ",
+          "prompt": "Which contemporary pressure do anthropologists in Paragraph F identify as undermining traditional milpa stewardship?",
+          "options": [
+            "A. Rising atmospheric nitrogen levels that eliminate rhizobial bacteria on bean roots",
+            "B. Opposition from tropical ecologists who favour cattle grazing over mixed woodlands",
+            "C. Policy incentives and land fragmentation that prevent long-term communal forest regeneration",
+            "D. Insufficient archaeological proof that Classic Maya farmers ever grew ramón or mahogany"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Policy incentives and land fragmentation that prevent long-term communal forest regeneration"
+          ],
+          "explanation": "Paragraph F warns that state subsidies for agrochemicals and cattle pasture, along with fragmented smallholder parcels too small for twenty-year forest regeneration, swiftly erode milpa stewardship."
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "title": "Passage 2: Calcite-Precipitating Bacteria in Self-Healing Structural Concrete (Q14–26)",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Ordinary Portland cement concrete is the second most widely consumed material on Earth after fresh water, yet its manufacturing footprint accounts for roughly 8 percent of global anthropogenic carbon dioxide emissions, primarily from calcining limestone in high-temperature rotary kilns. Although cured concrete resists immense compressive loads, its brittle tensile character makes hairline micro-cracking virtually unavoidable as structures undergo drying shrinkage, seasonal thermal expansion, and repetitive traffic fatigue. Taken individually, fissures narrower than half a millimetre rarely threaten immediate structural collapse. Nevertheless, they act as capillary conduits permitting rainwater, dissolved de-icing chlorides, and atmospheric carbon dioxide to infiltrate deep into the concrete cover toward embedded steel reinforcement bars. Once electrochemical corrosion causes the steel rebar to rust and expand, internal tensile stresses spall away surrounding masonry, compelling municipalities to execute disruptive lane-closure repairs or demolish bridges and parking decks decades ahead of their theoretical design lifespan."
+        },
+        {
+          "label": "B",
+          "text": "Inspired by biological bone remodelling, microbiologists and civil engineers have developed self-healing bio-concrete by incorporating dormant spores of alkaliphilic bacteria—principally Bacillus pseudofirmus and Bacillus cohnii—directly into fresh structural mixes. Conventional soil microorganisms die almost instantaneously inside newly poured cement, whose caustic pore water reaches pH levels between 12 and 13 before hardening into a desiccated mineral matrix. By contrast, thick-walled bacterial endospores remain metabolically inert yet viable inside cured concrete for decades without consuming oxygen or nutrients, insulated from mechanical pressure inside microscopic voids. Whenever a tensile micro-crack opens and admits rainwater alongside dissolved oxygen, local alkalinity drops slightly at the fracture face. Awakened spores then germinate into active cells and metabolize a co-embedded organic precursor—most commonly calcium lactate—precipitating insoluble crystals of calcium carbonate, or calcite, that knit cracks up to 0.8 millimetres wide shut within three to six weeks."
+        },
+        {
+          "label": "C",
+          "text": "Early laboratory prototypes confronted a stubborn materials-engineering snag: blending unprotected bacterial spores and raw calcium lactate powder directly into wet cement paste either crushed vulnerable cells as hydration shrank internal pores, or chemically retarded setting times and reduced compressive strength by nearly a fifth. Researchers overcame this trade-off by encapsulating both spores and organic nutrients inside protective micro-carriers—such as porous expanded clay pellets, diatomaceous earth granules, biochar particles, or polymeric microcapsules—that replace a carefully metered fraction of conventional sand aggregate without disturbing workability or curing schedules. Designing the carrier wall demands razor-sharp mechanical calibration. Microcapsules must possess sufficient shear resilience to survive violent tumbling inside industrial rotating drum mixers without premature leakage, yet remain brittle enough to rupture instantaneously whenever a propagating tensile fissure intersects them, releasing their biological healing payload exclusively at the site of structural damage."
+        },
+        {
+          "label": "D",
+          "text": "Alongside delivery mechanics, durability specialists actively weigh two competing microbial calcification pathways whose chemical side effects diverge sharply. Ureolytic bacteria such as Sporosarcina pasteurii deploy the enzyme urease to hydrolyze urea rapidly, achieving dense calcite bridging in mere days rather than weeks. However, ureolysis releases free ammonium ions as an unavoidable metabolic by-product, raising serious environmental and structural objections: excess ammonia can volatilize into indoor spaces, leach into adjacent groundwater, or accelerate corrosion of the very steel reinforcement bars that crack sealing is meant to shield. Consequently, structural durability engineers increasingly favour non-ureolytic, organic-acid-oxidizing Bacillus consortia fed on calcium lactate. Because lactate oxidation yields benign carbon dioxide and water alongside calcite without nitrogenous effluent, it preserves rebar chemistry cleanly—even though its slower mineralization kinetics demand several extra weeks of sustained dampness to restore full water tightness across exposed structural faces."
+        },
+        {
+          "label": "E",
+          "text": "Translating bio-concrete from climate-controlled university curing chambers into working bridges, coastal seawalls, and underground culverts has exposed strict physical and climatic boundaries that temper early commercial enthusiasm. Full-scale field demonstrators—including a self-healing lifeguard station in the Netherlands and experimental highway deck slabs in the United Kingdom—confirmed autonomous crack sealing and lowered water permeability under temperate, damp maritime conditions. Yet bacterial enzymatic activity drops precipitously below 10 degrees Celsius and ceases altogether during sub-zero winters or inside arid desert viaducts where micro-cracks remain bone-dry for months. Moreover, autonomous calcite precipitation struggles to bridge wide structural fractures exceeding roughly one millimetre, and repeatedly shears apart inside active cracks subjected to continuous cyclic flexing beneath heavy freight locomotives or articulated lorries, where relentless mechanical movement outpaces delicate mineral crystal growth."
+        },
+        {
+          "label": "F",
+          "text": "Commercial scalability currently faces formidable economic and regulatory friction across conservative construction markets. Because aseptic spore fermentation and micro-carrier encapsulation remain capital-intensive, self-healing bio-concrete commands an upfront price premium of 40 to 100 percent above conventional ready-mix concrete—a surcharge that deters private commercial developers judged on short-term construction expenditure rather than multi-decade asset durability. Yet whole-life cost analyses demonstrate that across inaccessible or high-consequence civil assets—such as subsea tunnels, nuclear containment vaults, marine piers, and municipal wastewater channels—preventing even one disruptive structural refurbishment swiftly recoups the initial premium while sharply lowering lifecycle embodied carbon. Rather than pouring costly biological mixes indiscriminately throughout entire buildings, industry strategists therefore advocate targeted deployment inside vulnerable outer cover zones, paired with updated national building codes and standardized fifty-year durability accreditation protocols."
+        }
+      ],
+      "questions": [
+        {
+          "number": 14,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the most suitable heading for Paragraph A (Bio-Concrete):",
+          "options": [
+            "i. Weighing upfront material surcharges against long-term infrastructure maintenance savings",
+            "ii. Shielding dormant biological payloads without weakening structural cement performance",
+            "iii. Why bacterial calcite has completely replaced steel reinforcement in coastal bridges",
+            "iv. How microscopic tensile fissures initiate progressive rebar corrosion in conventional concrete",
+            "v. Eliminating carbon dioxide emissions entirely during Portland cement kiln manufacture",
+            "vi. Environmental and mechanical boundaries limiting autonomous repair in field structures"
+          ],
+          "accepted_answers": [
+            "iv",
+            "iv. How microscopic tensile fissures initiate progressive rebar corrosion in conventional concrete"
+          ],
+          "explanation": "Paragraph A explains how hairline tensile micro-cracks let water, chlorides, and CO2 reach embedded steel rebar, triggering corrosion, spalling, and premature demolition."
+        },
+        {
+          "number": 15,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the most suitable heading for Paragraph C (Bio-Concrete):",
+          "options": [
+            "i. Weighing upfront material surcharges against long-term infrastructure maintenance savings",
+            "ii. Shielding dormant biological payloads without weakening structural cement performance",
+            "iii. Why bacterial calcite has completely replaced steel reinforcement in coastal bridges",
+            "iv. How microscopic tensile fissures initiate progressive rebar corrosion in conventional concrete",
+            "v. Eliminating carbon dioxide emissions entirely during Portland cement kiln manufacture",
+            "vi. Environmental and mechanical boundaries limiting autonomous repair in field structures"
+          ],
+          "accepted_answers": [
+            "ii",
+            "ii. Shielding dormant biological payloads without weakening structural cement performance"
+          ],
+          "explanation": "Paragraph C details encapsulating spores and calcium lactate in calibrated micro-carriers so cells survive mixing and hydration without compromising compressive strength."
+        },
+        {
+          "number": 16,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the most suitable heading for Paragraph E (Bio-Concrete):",
+          "options": [
+            "i. Weighing upfront material surcharges against long-term infrastructure maintenance savings",
+            "ii. Shielding dormant biological payloads without weakening structural cement performance",
+            "iii. Why bacterial calcite has completely replaced steel reinforcement in coastal bridges",
+            "iv. How microscopic tensile fissures initiate progressive rebar corrosion in conventional concrete",
+            "v. Eliminating carbon dioxide emissions entirely during Portland cement kiln manufacture",
+            "vi. Environmental and mechanical boundaries limiting autonomous repair in field structures"
+          ],
+          "accepted_answers": [
+            "vi",
+            "vi. Environmental and mechanical boundaries limiting autonomous repair in field structures"
+          ],
+          "explanation": "Paragraph E outlines real-world limits on bio-concrete, including cold temperatures below 10 degrees Celsius, arid climates, fractures over 1 mm, and cyclic flexing under freight loads."
+        },
+        {
+          "number": 17,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the most suitable heading for Paragraph F (Bio-Concrete):",
+          "options": [
+            "i. Weighing upfront material surcharges against long-term infrastructure maintenance savings",
+            "ii. Shielding dormant biological payloads without weakening structural cement performance",
+            "iii. Why bacterial calcite has completely replaced steel reinforcement in coastal bridges",
+            "iv. How microscopic tensile fissures initiate progressive rebar corrosion in conventional concrete",
+            "v. Eliminating carbon dioxide emissions entirely during Portland cement kiln manufacture",
+            "vi. Environmental and mechanical boundaries limiting autonomous repair in field structures"
+          ],
+          "accepted_answers": [
+            "i",
+            "i. Weighing upfront material surcharges against long-term infrastructure maintenance savings"
+          ],
+          "explanation": "Paragraph F contrasts the 40 to 100 percent upfront price premium with whole-life cost savings on high-consequence infrastructure and recommends selective cover-zone deployment."
+        },
+        {
+          "number": 18,
+          "type": "TFNG",
+          "prompt": "Typical soil bacteria cannot survive the caustic, high-pH fluid environment present inside freshly mixed Portland cement.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "TRUE"
+          ],
+          "explanation": "Paragraph B notes that conventional soil microorganisms die almost instantaneously inside newly poured cement with pH levels between 12 and 13."
+        },
+        {
+          "number": 19,
+          "type": "TFNG",
+          "prompt": "National transport regulators in the Netherlands have already mandated bacterial self-healing concrete for every new coastal tunnel constructed after 2025.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "NOT GIVEN"
+          ],
+          "explanation": "Paragraph E mentions a Dutch lifeguard station pilot and Paragraph F discusses updating national building codes, but neither mentions a Dutch coastal-tunnel mandate after 2025."
+        },
+        {
+          "number": 20,
+          "type": "TFNG",
+          "prompt": "Ureolytic bacterial strains bridge concrete fissures far more slowly than lactate-oxidizing Bacillus species, though they avoid releasing any harmful nitrogen by-products.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "FALSE"
+          ],
+          "explanation": "Paragraph D states the reverse: ureolytic strains seal cracks faster in mere days, but release free ammonium ions that threaten groundwater and rebar corrosion."
+        },
+        {
+          "number": 21,
+          "type": "FILL_BLANK",
+          "prompt": "Approximate share of global human-generated carbon dioxide emissions attributed to ordinary Portland cement concrete: ______ percent (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "8"
+          ],
+          "explanation": "Paragraph A states that ordinary Portland cement concrete accounts for roughly 8 percent of global anthropogenic carbon dioxide emissions."
+        },
+        {
+          "number": 22,
+          "type": "FILL_BLANK",
+          "prompt": "Organic nutrient compound most frequently co-embedded alongside Bacillus spores to fuel calcite crystal precipitation: ______ (TWO WORDS ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "calcium lactate"
+          ],
+          "explanation": "Paragraph B identifies calcium lactate as the organic precursor most commonly metabolized by awakened spores to precipitate calcite."
+        },
+        {
+          "number": 23,
+          "type": "FILL_BLANK",
+          "prompt": "Temperature threshold below which bacterial enzymatic healing slows sharply in exposed structures: ______ degrees Celsius (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "10"
+          ],
+          "explanation": "Paragraph E states that bacterial enzymatic activity drops precipitously below 10 degrees Celsius."
+        },
+        {
+          "number": 24,
+          "type": "MCQ",
+          "prompt": "According to Paragraph C, what competing mechanical criteria must engineers balance when designing microcapsule walls for bio-concrete?",
+          "options": [
+            "A. Ensuring capsules dissolve immediately in alkaline mixing water while strengthening setting times",
+            "B. Keeping capsules dense enough to settle beside steel rebar without absorbing atmospheric oxygen",
+            "C. Allowing capsules to expand permanently during hydration so they replace coarse gravel aggregate",
+            "D. Making shells resilient enough to endure industrial drum mixing yet brittle enough to fracture under crack growth"
+          ],
+          "accepted_answers": [
+            "D",
+            "D. Making shells resilient enough to endure industrial drum mixing yet brittle enough to fracture under crack growth"
+          ],
+          "explanation": "Paragraph C explains that microcapsules must withstand violent tumbling in drum mixers without leaking, yet rupture instantaneously when intersected by a propagating tensile fissure."
+        },
+        {
+          "number": 25,
+          "type": "MCQ",
+          "prompt": "Why do durability specialists in Paragraph D increasingly favour lactate-oxidizing Bacillus consortia over Sporosarcina pasteurii?",
+          "options": [
+            "A. Lactate-oxidizing strains mend active cracks wider than one millimetre without requiring moisture",
+            "B. Lactate oxidation yields benign water and carbon dioxide instead of ammonium ions that can corrode steel rebar",
+            "C. Sporosarcina pasteurii fails to precipitate insoluble calcite crystals inside alkaline cement pastes",
+            "D. Sporosarcina pasteurii requires several months of warm dampness before crack bridging begins"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Lactate oxidation yields benign water and carbon dioxide instead of ammonium ions that can corrode steel rebar"
+          ],
+          "explanation": "Paragraph D contrasts ureolytic Sporosarcina pasteurii, which emits corrosive ammonium ions, with lactate-oxidizing Bacillus strains that yield benign carbon dioxide and water."
+        },
+        {
+          "number": 26,
+          "type": "MCQ",
+          "prompt": "Which practical deployment strategy does Paragraph F endorse to accelerate commercial uptake of bio-concrete?",
+          "options": [
+            "A. Confining biological mixes to exposed structural cover zones alongside modernized durability standards",
+            "B. Requiring private housing developers to pour self-healing concrete across every interior floor slab",
+            "C. Eliminating protective encapsulation carriers so upfront ready-mix costs drop below standard cement",
+            "D. Restricting field trials strictly to arid desert bridges where frost damage never occurs"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Confining biological mixes to exposed structural cover zones alongside modernized durability standards"
+          ],
+          "explanation": "Paragraph F advocates targeted deployment inside vulnerable outer cover zones paired with updated national building codes and standardized fifty-year accreditation protocols."
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "title": "Passage 3: GPS Navigation Dependence and Hippocampal Spatial Mapping (Q27–40)",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Across virtually the entire span of human evolutionary history, moving through unfamiliar territory imposed a demanding cognitive workout: travellers had to encode visual landmarks, gauge turning angles, track self-motion, and integrate shifting perspectives into a unified mental map. Over the past twenty years, however, smartphone-based Global Positioning System (GPS) applications have largely automated everyday wayfinding for billions of commuters, replacing active spatial problem-solving with effortless adherence to turn-by-turn voice directions and real-time congestion alerts. Cognitive neuroscientists increasingly scrutinize this behavioural transformation not out of nostalgic technophobia, but because spatial navigation recruits one of the adult brain's most plastically responsive structures—the hippocampus. As digital guidance migrates from occasional highway aid to default habit for short neighbourhood errands, researchers are asking whether chronic navigational offloading subtly alters human neural architecture across a lifetime."
+        },
+        {
+          "label": "B",
+          "text": "Decades of cellular electrophysiology and structural neuroimaging clarify why independent wayfinding exercises the medial temporal lobe so intensively. Within the hippocampus, specialized neurons termed place cells fire selectively whenever an individual occupies a particular location, operating in concert with grid cells in the adjacent entorhinal cortex that construct a coordinate-like geometric lattice measuring distance and heading across open and cluttered environments alike. Landmark longitudinal MRI research led by Eleanor Maguire among London black-cab trainees memorizing The Knowledge—an intricate urban labyrinth encompassing roughly 25,000 streets and thousands of civic landmarks—demonstrated measurable grey-matter expansion in the posterior hippocampus exclusively among candidates who qualified. Unsuccessful trainees and matched London bus drivers navigating repetitive fixed timetables exhibited no comparable volumetric enlargement, establishing that active cognitive map-building, rather than prolonged hours spent behind the wheel, drives experience-dependent hippocampal plasticity."
+        },
+        {
+          "label": "C",
+          "text": "More recent functional imaging and longitudinal cohort studies probe the reverse scenario: what happens to spatial circuits when digital algorithms take over route computation completely? In a widely cited functional MRI experiment at University College London, volunteers navigating a virtual reconstruction of Soho displayed pronounced hippocampal activation whenever they planned detours or calculated street angles autonomously; yet that regional signal nearly flatlined the moment software switched to automated turn-by-turn instructions. Complementing these acute laboratory scans, a three-year longitudinal study led by Louisa Dahmani and Véronique Bohbot at McGill University tracked healthy young adults and found that heavier habitual GPS reliance predicted steeper declines in hippocampal-dependent spatial memory over time, measured through virtual town exploration and landmark-recall tasks. Crucially, the association persisted even after statistically controlling for baseline navigational skill, weakening the rival explanation that innately weak navigators merely reach for GPS more frequently."
+        },
+        {
+          "label": "D",
+          "text": "Neuroscientists interpret these findings through a well-documented functional rivalry between two distinct learning architectures inside the mammalian brain. Allocentric spatial learners recruit the hippocampus to synthesize flexible, viewpoint-independent mental maps capable of generating novel shortcuts whenever construction blocks a familiar arterial road or unexpected detours arise. By contrast, stimulus-response learners rely heavily on the caudate nucleus within the striatum to execute habitual, ego-centred action chains—such as turning left at the second petrol station—without encoding how individual junctions relate geometrically to the wider city. Importantly, neuroimaging evidence indicates an inverse competitive balance between these systems: prolonged dependence on striatal autopilot, which turn-by-turn GPS prompts systematically reward, progressively dampens hippocampal engagement. Drivers consequently struggle to orient themselves, estimate cardinal directions, or retrace familiar routes if a handset battery dies or satellite signals drop beneath dense skyscrapers."
+        },
+        {
+          "label": "E",
+          "text": "Nevertheless, methodological sceptics within cognitive psychology caution against sensationalist media claims that navigation apps inflict irreversible brain damage. Critics point out that many experimental paradigms test participants inside flat desktop virtual mazes devoid of vestibular balance signals, proprioceptive feedback, and natural optic flow that anchor real-world locomotion across actual streets. Others note that diminished metabolic recruitment of a brain circuit during an outsourced task does not automatically produce lasting structural atrophy, just as the mass adoption of pocket calculators never precipitated an epidemic of mathematical impairment. What keeps clinical gerontologists deeply attentive, however, is the hippocampus's dual role in episodic autobiographical memory and its early degeneration in Alzheimer's disease: because greater hippocampal grey-matter volume correlates with stronger cognitive reserve in late adulthood, sustaining active spatial navigation may offer an accessible, non-pharmacological buffer against age-related memory decline—even though definitive causal proof in ageing cohorts remains pending."
+        },
+        {
+          "label": "F",
+          "text": "Rather than advocating an unrealistic boycott of satellite navigation, human-computer interaction researchers are redesigning digital wayfinding tools to reconcile logistical convenience with sustained mental exercise. Controlled driving-simulator trials show that landmark-based audio cues—directing motorists to turn right immediately after a red-brick library or Gothic spire rather than in three hundred metres—compel drivers to anchor verbal instructions onto physical features of the landscape, substantially boosting subsequent map recall without lengthening journey times. Parallel interface prototypes employ fading spatial scaffolds that progressively strip away redundant turn-by-turn prompts along regularly travelled commuter corridors, gently coaxing users from passive obedience back into autonomous mental mapping and deliberate environmental scanning. Viewed through this design lens, the decisive issue is not satellite technology itself, but whether software engineers choose frictionless cognitive passivity over durable human spatial agency."
+        }
+      ],
+      "questions": [
+        {
+          "number": 27,
+          "type": "YNNG",
+          "prompt": "The writer suggests that neuroscientists examine everyday GPS reliance mainly because they harbour a nostalgic prejudice against digital tools.",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "NO"
+          ],
+          "explanation": "Paragraph A states that cognitive neuroscientists scrutinize this shift not out of nostalgic technophobia, but because spatial navigation recruits the plastically responsive hippocampus."
+        },
+        {
+          "number": 28,
+          "type": "YNNG",
+          "prompt": "Maguire's comparison of London cab qualifiers with bus drivers confirmed that extended daily driving alone fails to enlarge the posterior hippocampus.",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "YES"
+          ],
+          "explanation": "Paragraph B reports that London bus drivers following fixed routes showed no volumetric enlargement, confirming that active map-building rather than time behind the wheel drives hippocampal plasticity."
+        },
+        {
+          "number": 29,
+          "type": "YNNG",
+          "prompt": "In the McGill University longitudinal cohort, older adults suffered steeper GPS-linked declines in spatial memory than younger university students.",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "NOT GIVEN"
+          ],
+          "explanation": "Paragraph C explains that the McGill study tracked healthy young adults and never compares their declines with older adults."
+        },
+        {
+          "number": 30,
+          "type": "YNNG",
+          "prompt": "Methodological critics contend that desktop virtual navigation trials omit key bodily motion cues involved in traversing physical environments.",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "YES"
+          ],
+          "explanation": "Paragraph E notes critics' objection that flat desktop virtual mazes lack vestibular balance signals, proprioceptive feedback, and natural optic flow."
+        },
+        {
+          "number": 31,
+          "type": "YNNG",
+          "prompt": "The writer concludes that commuters must completely abandon smartphone navigation apps if they wish to preserve healthy spatial cognition.",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "NO"
+          ],
+          "explanation": "Paragraph F explicitly rejects an unrealistic boycott of satellite navigation and advocates redesigning interfaces to combine convenience with mental exercise."
+        },
+        {
+          "number": 32,
+          "type": "FILL_BLANK",
+          "prompt": "Entorhinal cortex neurons that collaborate with hippocampal place cells to form a coordinate-like lattice of distance and heading: ______ (TWO WORDS ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "grid cells"
+          ],
+          "explanation": "Paragraph B names grid cells in the adjacent entorhinal cortex as constructing a coordinate-like geometric lattice."
+        },
+        {
+          "number": 33,
+          "type": "FILL_BLANK",
+          "prompt": "Approximate count of London streets memorized by black-cab trainees preparing for The Knowledge: ______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "25,000"
+          ],
+          "explanation": "Paragraph B notes that The Knowledge encompasses roughly 25,000 streets."
+        },
+        {
+          "number": 34,
+          "type": "FILL_BLANK",
+          "prompt": "Brain structure inside the striatum heavily recruited by stimulus-response learners following fixed action sequences: ______ (TWO WORDS ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "caudate nucleus"
+          ],
+          "explanation": "Paragraph D states that stimulus-response learners rely heavily on the caudate nucleus within the striatum."
+        },
+        {
+          "number": 35,
+          "type": "FILL_BLANK",
+          "prompt": "Protective late-life mental capacity associated with larger hippocampal grey-matter volume in older adults: ______ (TWO WORDS ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "cognitive reserve"
+          ],
+          "explanation": "Paragraph E links greater hippocampal grey-matter volume with stronger cognitive reserve in late adulthood."
+        },
+        {
+          "number": 36,
+          "type": "MCQ",
+          "prompt": "Why did controlling for baseline navigational skill make the McGill University longitudinal study in Paragraph C particularly influential?",
+          "options": [
+            "A. It proved that University College London scans exaggerated hippocampal activation during virtual detours",
+            "B. It confirmed that London bus drivers lose grey matter faster than infrequent smartphone users",
+            "C. It weakened the objection that innately poor navigators simply choose to rely on GPS more often",
+            "D. It demonstrated that three years of smartphone abstinence reverses early Alzheimer's pathology"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. It weakened the objection that innately poor navigators simply choose to rely on GPS more often"
+          ],
+          "explanation": "Paragraph C notes that the link between heavier GPS reliance and steeper spatial-memory decline persisted after controlling for baseline skill, weakening the reverse-causation hypothesis."
+        },
+        {
+          "number": 37,
+          "type": "MCQ",
+          "prompt": "What does Paragraph D reveal about the relationship between allocentric hippocampal mapping and striatal stimulus-response learning?",
+          "options": [
+            "A. Habitual reliance on striatal autopilot progressively suppresses hippocampal spatial engagement",
+            "B. Turn-by-turn audio cues stimulate both the hippocampus and caudate nucleus at peak capacity",
+            "C. Stimulus-response learners invent flexible detours more reliably when arterial roads close",
+            "D. Striatal habits protect drivers from disorientation whenever satellite coverage disappears"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Habitual reliance on striatal autopilot progressively suppresses hippocampal spatial engagement"
+          ],
+          "explanation": "Paragraph D describes an inverse competitive balance in which prolonged dependence on striatal autopilot progressively dampens hippocampal engagement."
+        },
+        {
+          "number": 38,
+          "type": "MCQ",
+          "prompt": "Why does the writer cite the widespread adoption of pocket calculators in Paragraph E?",
+          "options": [
+            "A. To argue that arithmetic offloading permanently damaged numerical circuits in adult brains",
+            "B. To show that older adults rely on calculators more heavily than on smartphone GPS apps",
+            "C. To prove that flat desktop virtual mazes replicate real-world proprioceptive feedback",
+            "D. To illustrate that reduced circuit recruitment during an outsourced task need not cause lasting atrophy"
+          ],
+          "accepted_answers": [
+            "D",
+            "D. To illustrate that reduced circuit recruitment during an outsourced task need not cause lasting atrophy"
+          ],
+          "explanation": "Paragraph E cites pocket calculators to illustrate critics' point that diminished neural recruitment during an outsourced task does not automatically cause lasting structural atrophy or impairment."
+        },
+        {
+          "number": 39,
+          "type": "MCQ",
+          "prompt": "How do landmark-based audio cues in Paragraph F alter a driver's cognitive engagement compared with standard distance prompts?",
+          "options": [
+            "A. They remove the need to observe external street features while approaching complex junctions",
+            "B. They require motorists to link directions to visible surroundings, improving subsequent map recall",
+            "C. They extend typical commuting times significantly in exchange for modest memory benefits",
+            "D. They silence all voice prompts permanently after a driver completes a route twice"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. They require motorists to link directions to visible surroundings, improving subsequent map recall"
+          ],
+          "explanation": "Paragraph F explains that landmark-based cues compel drivers to anchor verbal instructions onto physical features of the landscape, boosting subsequent map recall without lengthening journey times."
+        },
+        {
+          "number": 40,
+          "type": "MCQ",
+          "prompt": "Which statement best summarizes the writer's overall perspective across the passage?",
+          "options": [
+            "A. Smartphone GPS has been conclusively shown to trigger irreversible Alzheimer's neurodegeneration",
+            "B. Adult hippocampal volume is fixed genetically and cannot respond to daily wayfinding habits",
+            "C. Thoughtful interface design can pair digital navigation convenience with active spatial cognition",
+            "D. Urban transport authorities should remove distinctive architectural landmarks to simplify voice routing"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Thoughtful interface design can pair digital navigation convenience with active spatial cognition"
+          ],
+          "explanation": "Paragraph A through Paragraph F examine the neural trade-offs of GPS offloading and conclude in Paragraph F that redesigned interfaces like landmark cues and fading scaffolds can preserve both convenience and human spatial agency."
+        }
+      ]
+    }
+  ]
+}

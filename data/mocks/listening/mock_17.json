@@ -1,0 +1,831 @@
+{
+  "mock_number": 17,
+  "exam_standard": "2026 CD-IELTS",
+  "pool_type": "full_mock",
+  "difficulty_tier": "hard_band9",
+  "slug": "listening-full-mock-17",
+  "title": "Listening Mock 17 — Optician Eye Exam, Observatory Planetarium & Smart Irrigation",
+  "duration_minutes": 30,
+  "sections_json": [
+    {
+      "part": 1,
+      "title": "Part 1: Comprehensive Eye Examination and Contact Lens Trial Booking (Q1–10)",
+      "context": "You will hear a telephone conversation between a clinic receptionist at Aldersgate Optical and a patient booking a comprehensive eye examination alongside a contact lens trial.",
+      "script_turns": [
+        {
+          "speaker": "Receptionist",
+          "text": "Good morning, Aldersgate Optical and Contact Lens Clinic, Priya speaking. How can I help you today?"
+        },
+        {
+          "speaker": "Caller",
+          "text": "Hello Priya, I'm calling to book a full eye examination and hopefully arrange a fortnight's contact lens trial as well. I haven't been seen since we moved across Bristol, so I'm probably due an extensive check rather than a quick routine test."
+        },
+        {
+          "speaker": "Receptionist",
+          "text": "Certainly, we can book both into a single extended slot. Let's locate or open your patient record first. Could I take your full name, please?"
+        },
+        {
+          "speaker": "Caller",
+          "text": "Sure, it's Toby Bramwell. Just a quick heads-up—if you search under my partner's account, she's registered as Clara Hargreaves, and my old NHS GP practice actually misspelled me as Brampton for years! The correct spelling is Bramwell—that's B-R-A-M-W-E-L-L."
+        },
+        {
+          "speaker": "Receptionist",
+          "text": "Got it, Toby Bramwell, spelled cleanly with a double L. Now let me check your residential postcode—I'm seeing an archived record from 2021 under BS8 2LQ near Clifton Village. Is that still where you live?"
+        },
+        {
+          "speaker": "Caller",
+          "text": "Oh, no, BS8 2LQ was my tiny postgraduate flat—we left there three winters ago. Don't put down BS1 4TR either, because that's my architectural studio down by the harbour where I sometimes get parcels delivered. Our current house in Redland is BS6 7NP."
+        },
+        {
+          "speaker": "Receptionist",
+          "text": "Brilliant, I've updated your home address to BS6 7NP. Before I pick an examination slot, could I ask what's prompted you to request a comprehensive appointment? Are you renewing an HGV driving licence, or have your everyday spectacles broken?"
+        },
+        {
+          "speaker": "Caller",
+          "text": "Neither, actually—my driving licence isn't due for renewal until 2028, and although I did scratch an old backup pair of reading glasses last weekend, my main varifocals are intact. What's genuinely worried me over the past three weeks is seeing faint rainbow halos around streetlights after dusk, paired with occasional shimmering migraines behind my right temple."
+        },
+        {
+          "speaker": "Receptionist",
+          "text": "Right, I'm very glad you mentioned evening halos and visual migraines—our senior optometrist will definitely want to inspect the optic nerve head and drainage angle closely. Now, regarding fees: a standard sight test costs £25, or you can add a widefield surface photograph on its own for £38. However, for halos we strongly recommend our full 3D OCT retinal scan package—it used to be £62 last year, though we revised our spring tariff down to £54, which includes the sight test and complete cross-sectional retinal imaging."
+        },
+        {
+          "speaker": "Caller",
+          "text": "£54 for the full 3D scan and exam sounds well worth the peace of mind, so let's go with that package instead of the basic photograph. What about the contact lens trial?"
+        },
+        {
+          "speaker": "Receptionist",
+          "text": "The clinical fitting assessment is complimentary once you're on the OCT package. Have you worn lenses previously?"
+        },
+        {
+          "speaker": "Caller",
+          "text": "Years ago I used monthly hydrogel lenses, and then an optician in Bath suggested trying rigid gas-permeable lenses when my prescription changed. Wait—honestly, I hated the gritty feeling of rigid lenses, and I'm staring at CAD monitors ten hours a day now. My last prescription mentioned mild astigmatism in both eyes."
+        },
+        {
+          "speaker": "Receptionist",
+          "text": "In that case we'll rule out ordinary spherical dailies as well as monthly hydrogels—for mild astigmatism and long screen hours, our optometrist almost always starts patients on breathable daily toric lenses. They stay aligned when you blink and avoid overnight protein build-up."
+        },
+        {
+          "speaker": "Caller",
+          "text": "Daily toric lenses sound ideal—let's trial those. Is there anything I need to do beforehand so the measurements aren't skewed? Should I skip my morning espresso before the eye-pressure test, or stop using my preservative-free lubricating drops?"
+        },
+        {
+          "speaker": "Receptionist",
+          "text": "Good question! A single morning coffee won't distort corneal mapping, and preservative-free artificial tears are completely fine right up to the appointment. What you must avoid, however, is wearing any contact lenses for a full twenty-four hours beforehand, because lenses subtly flatten the corneal surface and warp our topography scan."
+        },
+        {
+          "speaker": "Caller",
+          "text": "Understood—spectacles only for the day before. Let's pin down a date in May."
+        },
+        {
+          "speaker": "Receptionist",
+          "text": "Let's see: Tuesday 12 May is completely full in the OCT scanning room, so how about Thursday 14 May?"
+        },
+        {
+          "speaker": "Caller",
+          "text": "Sorry, I've got an all-day site audit in Bath on 14 May, and I guess Saturday 16 May won't work if your specialist contact lens fitter doesn't work weekends."
+        },
+        {
+          "speaker": "Receptionist",
+          "text": "Spot on—our lens specialist only works weekdays. Let's switch to Monday 18 May instead. I can offer 9:15 a.m., or there's a late-afternoon slot at 2:30 p.m.—wait, sorry, I just refreshed the rota and 2:30 p.m. has been moved to a paediatric clinic! Let's look mid-morning: we've got an opening at 11:40 a.m."
+        },
+        {
+          "speaker": "Caller",
+          "text": "9:15 would clash with my daughter's school drop-off anyway, so Monday 18 May at 11:40 a.m. fits brilliantly. One last thing—I heard roadworks along Whiteladies Road had shut your patient car park, so should I leave the car at home?"
+        },
+        {
+          "speaker": "Receptionist",
+          "text": "Actually, the council finished resurfacing and our car park reopened on Monday morning! Even so, I strongly advise catching the bus rather than driving yourself back, because our optometrist will instil pupil-dilating drops to examine your peripheral retina—those blur near focus and make daylight glare intense for about four hours, so you legally shouldn't drive afterwards. Oh, and don't bother bringing your old saline bottle or NHS paperwork, just bring your current glasses and a dark pair of sunglasses for the bright walk back to the bus stop."
+        },
+        {
+          "speaker": "Caller",
+          "text": "That's a huge help, Priya. I'll pack my sunglasses and take the number 8 bus. See you on the eighteenth!"
+        }
+      ],
+      "questions": [
+        {
+          "number": 1,
+          "type": "FILL_BLANK",
+          "prompt": "Correctly spelled surname of the patient booking the appointment: Toby ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "Bramwell"
+          ],
+          "explanation": "Hargreaves is his partner's surname and Brampton was an NHS GP misspelling; the caller confirms his surname is Bramwell (B-R-A-M-W-E-L-L)."
+        },
+        {
+          "number": 2,
+          "type": "FILL_BLANK",
+          "prompt": "Patient's current residential postcode in Redland: ______ (WRITE LETTERS AND NUMBERS)",
+          "options": [],
+          "accepted_answers": [
+            "BS6 7NP"
+          ],
+          "explanation": "BS8 2LQ was his old student flat and BS1 4TR is his architectural studio; his current home postcode is BS6 7NP."
+        },
+        {
+          "number": 3,
+          "type": "MCQ",
+          "prompt": "What has primarily prompted the caller to request a comprehensive eye examination?",
+          "options": [
+            "A. His driving licence requires an updated distance-vision certificate this month",
+            "B. His main everyday varifocal spectacles snapped over the weekend",
+            "C. He has been experiencing evening light halos alongside intermittent visual migraines"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. He has been experiencing evening light halos alongside intermittent visual migraines"
+          ],
+          "explanation": "Decoy A is rejected because his licence is not due until 2028; decoy B is rejected because he only scratched a backup pair of reading glasses while his main varifocals remain intact; he is worried about evening halos around streetlights and shimmering migraines."
+        },
+        {
+          "number": 4,
+          "type": "FILL_BLANK",
+          "prompt": "Revised spring tariff selected for the full 3D OCT retinal scan package: £______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "54"
+          ],
+          "explanation": "£25 is the basic sight test, £38 is the standalone widefield photograph, and £62 was last year's fee; the caller chooses the revised £54 full 3D OCT package."
+        },
+        {
+          "number": 5,
+          "type": "FILL_BLANK",
+          "prompt": "Specific type of breathable daily contact lenses recommended for the caller's astigmatism: daily ______ lenses (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "toric"
+          ],
+          "explanation": "Monthly hydrogel lenses, rigid gas-permeable lenses, and ordinary spherical dailies are all ruled out in favour of breathable daily toric lenses."
+        },
+        {
+          "number": 6,
+          "type": "MCQ",
+          "prompt": "What must the caller avoid during the twenty-four hours prior to his appointment?",
+          "options": [
+            "A. Wearing any contact lenses so the corneal curvature returns to its unaltered shape",
+            "B. Applying preservative-free lubricating eye drops on the morning of the test",
+            "C. Drinking caffeinated coffee before his eye-pressure measurement"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Wearing any contact lenses so the corneal curvature returns to its unaltered shape"
+          ],
+          "explanation": "Decoys B and C are explicitly cleared as safe by the receptionist; wearing contact lenses within 24 hours is prohibited because they flatten the cornea and distort topography measurements."
+        },
+        {
+          "number": 7,
+          "type": "FILL_BLANK",
+          "prompt": "Confirmed May date for the combined eye exam and lens trial: Monday ______ May (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "18"
+          ],
+          "explanation": "12 May is full, 14 May clashes with the caller's Bath site audit, and 16 May has no lens specialist on duty; they confirm Monday 18 May."
+        },
+        {
+          "number": 8,
+          "type": "FILL_BLANK",
+          "prompt": "Confirmed start time for the Monday appointment: ______ a.m. (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "11:40"
+          ],
+          "explanation": "9:15 a.m. clashes with school drop-off and 2:30 p.m. was reassigned to a paediatric clinic; they settle on 11:40 a.m."
+        },
+        {
+          "number": 9,
+          "type": "MCQ",
+          "prompt": "Why does Priya advise the caller to travel home by bus instead of driving?",
+          "options": [
+            "A. Ongoing roadworks along Whiteladies Road have closed the clinic car park",
+            "B. Pupil-dilating drops used during the exam will blur focus and heighten daylight glare",
+            "C. The contact lens trial requires walking outdoors to test photochromic tinting"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Pupil-dilating drops used during the exam will blur focus and heighten daylight glare"
+          ],
+          "explanation": "Decoy A is rejected because the car park reopened on Monday morning, and decoy C is unsupported; pupil-dilating drops blur near vision and intensify glare for around four hours, making driving unsafe."
+        },
+        {
+          "number": 10,
+          "type": "FILL_BLANK",
+          "prompt": "Protective item the receptionist advises bringing for the walk home after dilation: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "sunglasses"
+          ],
+          "explanation": "Priya tells him to leave behind his old saline bottle and NHS paperwork, advising him to bring a dark pair of sunglasses alongside his current glasses."
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "title": "Part 2: Beacon Hill Observatory and Planetarium Visitor Site Map Orientation (Q11–20)",
+      "context": "You will hear the Head of Public Astronomy at Beacon Hill Observatory and Planetarium welcoming evening visitors and orienting them to the hilltop compound map.",
+      "script_turns": [
+        {
+          "speaker": "Curator",
+          "text": "Good evening, everyone, and welcome up to Beacon Hill Observatory and Planetarium. My name's Dr. Alistair Finch, and before you wander across the ridge, I'd like to run through a little site history, a couple of night-sky etiquette rules, and the exact layout of our six lettered compound zones."
+        },
+        {
+          "speaker": "Curator",
+          "text": "First, a quick historical correction for anyone reading the weathered bronze plaque bolted beside our South Gate. That plaque claims our prized 16-inch refracting telescope first saw starlight in 1889—which is actually a foundry error! The stone watchtower below it dates back to 1842, and the twin glass objective lens was indeed ground in Dublin in 1887, yet gale damage delayed dome carpentry so the telescope wasn't mounted inside the dome until 1891."
+        },
+        {
+          "speaker": "Curator",
+          "text": "As dusk settles, you'll notice every walkway bollard across the hilltop glows in muted narrow-band amber rather than crisp white LED. Many first-time guests assume we switched purely to satisfy county bylaws protecting roosting bats along the ridge, or to slash electricity bills over winter. Actually, our local horseshoe bats hibernate half a mile down in the chalk caverns, and our hilltop solar microgrid easily covers walkway power. We changed the bulbs strictly to preserve visitors' dark-adapted scotopic night vision and prevent harsh blue wavelengths from scattering across our telescope optics."
+        },
+        {
+          "speaker": "Curator",
+          "text": "A quick scheduling update on tonight's deep-sky nebula programme inside the planetarium theatre: printed leaflets at the railway station still advertise 7:30 p.m., and our website briefly showed 8:15 p.m. when British Summer Time began. We've revised the confirmed start time to 8:00 p.m. sharp so families can catch the final twilight views of Saturn beforehand without missing the 9:30 p.m. valley shuttle."
+        },
+        {
+          "speaker": "Curator",
+          "text": "Before heading out to the observing terraces, please check your mobile phones. We used to require visitors to deposit phones inside shielded lockers at the South Gate, yet that created huge queues and stopped people running astronomical star-chart apps. Likewise, you don't need to toggle aeroplane mode on the optical terrace—mobile signals only disturb our radio dish far down the ridge. Instead, simply pick up a complimentary red-cellophane screen filter at reception so white screen glare doesn't ruin your neighbours' night vision."
+        },
+        {
+          "speaker": "Curator",
+          "text": "One structural note about our flagship Great Equatorial Dome at the north end of the promenade: the ground-floor exhibition hall comfortably seats 40 guests for daytime lectures, and the Victorian mahogany railing on the upper observing gallery was originally rated for 24 people. However, under modern heritage conservation rules protecting the nineteenth-century floorboards, we cap the upper wooden gallery strictly at 14 visitors at any one time."
+        },
+        {
+          "speaker": "Curator",
+          "text": "Now please unfold the hilltop site map showing six lettered locations—Zones A through F—arranged around the central Meridian Courtyard. You entered at the bottom via the South Gate Entrance, with the Main Promenade running straight north to the Great Equatorial Dome. Let's place our five visitor facilities carefully, because several moved during last winter's refurbishment."
+        },
+        {
+          "speaker": "Curator",
+          "text": "First, the Digital Full-Dome Planetarium Theatre. Visitors frequently expect to find it inside the gleaming octagonal glass annexe at Zone F, right between the Meridian Courtyard and the Great Dome. Actually, acoustically isolating a fourteen-metre projection dome required heavy masonry walls, so we built the planetarium inside the converted Victorian brick stables immediately west of the South Gate Entrance—that's Zone D on your map."
+        },
+        {
+          "speaker": "Curator",
+          "text": "Next is our Iron Meteorite and Lunar Sample Vault. Originally, architects planned to display the specimens on the south-east slope at Zone E, just below the timber viewing boardwalk overlooking the reservoir. However, rising valley damp threatened to rust our nickel-iron meteorites, so Zone E is currently closed off as a rainwater-harvesting and electrical substation instead. We relocated the meteorite vault into the climate-controlled octagonal glass annexe at Zone F, directly between the Meridian Courtyard and the Great Equatorial Dome."
+        },
+        {
+          "speaker": "Curator",
+          "text": "Moving to the Solar Spectrograph and Live Sunspot Deck—open whenever clear daytime skies return tomorrow morning. Earlier drafts placed it behind the yew hedge east of the courtyard at Zone B, until winter shadows from the hedge blocked low southern sunlight. Instead, climb the cobbled steps immediately to the left of the Great Dome onto the exposed north-west terrace overlooking the chalk escarpment: that high vantage point is Zone A."
+        },
+        {
+          "speaker": "Curator",
+          "text": "That sheltered spot directly east of the Meridian Courtyard—tucked behind the yew hedge beside the sunken sundial garden—became the ideal home for our Public Dark-Sky Telescope Loan Desk, marked Zone B. We moved it out of the old stables so evening guests can borrow binoculars and Dobsonian reflectors well away from arriving car-park headlights."
+        },
+        {
+          "speaker": "Curator",
+          "text": "Finally, follow the narrow ridge path all the way to the north-east corner beside our twin steel radio-dish mast: that's Zone C, housing the Citizen Radio-Astronomy Listening Cabin. It sits as far as possible from the planetarium's audio amplifiers so visitors can listen cleanly to Jupiter's decametric radio storms without electromagnetic interference. Enjoy your evening under the stars!"
+        }
+      ],
+      "questions": [
+        {
+          "number": 11,
+          "type": "FILL_BLANK",
+          "prompt": "Actual year the 16-inch refracting telescope was mounted inside the observatory dome: ______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "1891"
+          ],
+          "explanation": "1842 is the watchtower date, 1887 is when the lens was ground in Dublin, and 1889 is a foundry error on the bronze plaque; gale damage delayed installation until 1891."
+        },
+        {
+          "number": 12,
+          "type": "MCQ",
+          "prompt": "Why did the observatory convert its exterior pathway lights to narrow-band amber bollards?",
+          "options": [
+            "A. To satisfy county wildlife bylaws protecting roosting bats along the chalk ridge",
+            "B. To reduce winter electricity demand on the hilltop solar battery bank",
+            "C. To protect visitors' night-adapted vision and prevent blue light scattering across telescope lenses"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. To protect visitors' night-adapted vision and prevent blue light scattering across telescope lenses"
+          ],
+          "explanation": "Decoy A is rejected because the bats hibernate half a mile away in valley caverns, and decoy B is rejected because the solar microgrid easily covers pathway power; amber lighting preserves scotopic vision and prevents blue-wavelength scatter."
+        },
+        {
+          "number": 13,
+          "type": "FILL_BLANK",
+          "prompt": "Confirmed evening start time for the deep-sky nebula planetarium show: ______ p.m. (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "8:00",
+            "8"
+          ],
+          "explanation": "Printed station leaflets show an outdated 7:30 p.m. time and the website briefly listed 8:15 p.m.; the curator confirms the revised start time is 8:00 p.m."
+        },
+        {
+          "number": 14,
+          "type": "MCQ",
+          "prompt": "What smartphone precaution are evening visitors asked to follow on the optical observing terraces?",
+          "options": [
+            "A. Cover screens with a free red-cellophane filter from reception to prevent white glare",
+            "B. Lock mobile devices inside shielded storage boxes beside the South Gate",
+            "C. Keep handsets in aeroplane mode to avoid disrupting optical telescope motors"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Cover screens with a free red-cellophane filter from reception to prevent white glare"
+          ],
+          "explanation": "Decoy B was an abandoned policy that caused queues and blocked star-chart apps, and decoy C confuses optical terraces with the distant radio dish; visitors simply attach a complimentary red-cellophane filter."
+        },
+        {
+          "number": 15,
+          "type": "FILL_BLANK",
+          "prompt": "Maximum number of visitors permitted simultaneously on the upper wooden gallery of the Great Dome: ______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "14"
+          ],
+          "explanation": "40 is the ground-floor lecture capacity and 24 was the Victorian railing rating; heritage conservation rules strictly limit the upper wooden gallery to 14 visitors."
+        },
+        {
+          "number": 16,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Which zone houses the Digital Full-Dome Planetarium Theatre?",
+          "options": [
+            "A. Zone A (North-west terrace via cobbled steps left of the Great Dome)",
+            "B. Zone B (East of Meridian Courtyard behind yew hedge by sundial garden)",
+            "C. Zone C (North-east corner at far end of ridge path beside radio-dish mast)",
+            "D. Zone D (Converted Victorian brick stables immediately west of South Gate)",
+            "E. Zone E (South-east slope below boardwalk overlooking valley reservoir)",
+            "F. Zone F (Octagonal glass annexe between Meridian Courtyard and Great Dome)"
+          ],
+          "accepted_answers": [
+            "D",
+            "D. Zone D (Converted Victorian brick stables immediately west of South Gate)"
+          ],
+          "explanation": "Visitors mistakenly assume Zone F (the glass annexe), but acoustic isolation required the thick masonry walls of the converted Victorian stables at Zone D."
+        },
+        {
+          "number": 17,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Where is the Iron Meteorite and Lunar Sample Vault located?",
+          "options": [
+            "A. Zone A (North-west terrace via cobbled steps left of the Great Dome)",
+            "B. Zone B (East of Meridian Courtyard behind yew hedge by sundial garden)",
+            "C. Zone C (North-east corner at far end of ridge path beside radio-dish mast)",
+            "D. Zone D (Converted Victorian brick stables immediately west of South Gate)",
+            "E. Zone E (South-east slope below boardwalk overlooking valley reservoir)",
+            "F. Zone F (Octagonal glass annexe between Meridian Courtyard and Great Dome)"
+          ],
+          "accepted_answers": [
+            "F",
+            "F. Zone F (Octagonal glass annexe between Meridian Courtyard and Great Dome)"
+          ],
+          "explanation": "Zone E was originally proposed but abandoned due to rising valley damp (now a closed substation); the specimens were moved into the climate-controlled octagonal glass annexe at Zone F."
+        },
+        {
+          "number": 18,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Which zone contains the Solar Spectrograph and Live Sunspot Deck?",
+          "options": [
+            "A. Zone A (North-west terrace via cobbled steps left of the Great Dome)",
+            "B. Zone B (East of Meridian Courtyard behind yew hedge by sundial garden)",
+            "C. Zone C (North-east corner at far end of ridge path beside radio-dish mast)",
+            "D. Zone D (Converted Victorian brick stables immediately west of South Gate)",
+            "E. Zone E (South-east slope below boardwalk overlooking valley reservoir)",
+            "F. Zone F (Octagonal glass annexe between Meridian Courtyard and Great Dome)"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Zone A (North-west terrace via cobbled steps left of the Great Dome)"
+          ],
+          "explanation": "Zone B was ruled out because winter hedge shadows obstructed low sunlight; the Solar Spectrograph Deck sits on the exposed north-west terrace at Zone A."
+        },
+        {
+          "number": 19,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Where can evening visitors find the Public Dark-Sky Telescope Loan Desk?",
+          "options": [
+            "A. Zone A (North-west terrace via cobbled steps left of the Great Dome)",
+            "B. Zone B (East of Meridian Courtyard behind yew hedge by sundial garden)",
+            "C. Zone C (North-east corner at far end of ridge path beside radio-dish mast)",
+            "D. Zone D (Converted Victorian brick stables immediately west of South Gate)",
+            "E. Zone E (South-east slope below boardwalk overlooking valley reservoir)",
+            "F. Zone F (Octagonal glass annexe between Meridian Courtyard and Great Dome)"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Zone B (East of Meridian Courtyard behind yew hedge by sundial garden)"
+          ],
+          "explanation": "Relocated away from the old stables (Zone D) to keep guests clear of car-park headlights, the Loan Desk now operates behind the yew hedge beside the sundial garden at Zone B."
+        },
+        {
+          "number": 20,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Which zone houses the Citizen Radio-Astronomy Listening Cabin?",
+          "options": [
+            "A. Zone A (North-west terrace via cobbled steps left of the Great Dome)",
+            "B. Zone B (East of Meridian Courtyard behind yew hedge by sundial garden)",
+            "C. Zone C (North-east corner at far end of ridge path beside radio-dish mast)",
+            "D. Zone D (Converted Victorian brick stables immediately west of South Gate)",
+            "E. Zone E (South-east slope below boardwalk overlooking valley reservoir)",
+            "F. Zone F (Octagonal glass annexe between Meridian Courtyard and Great Dome)"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Zone C (North-east corner at far end of ridge path beside radio-dish mast)"
+          ],
+          "explanation": "Positioned furthest from the planetarium's audio amplifiers at Zone D to prevent electromagnetic interference, the Listening Cabin stands at the north-east corner beside the radio mast at Zone C."
+        }
+      ]
+    },
+    {
+      "part": 3,
+      "title": "Part 3: Research Tutorial on Background Instrumental Music and Coding Accuracy (Q21–30)",
+      "context": "You will hear two postgraduate students, Hannah and Callum, discussing their empirical study on how background instrumental music affects software-coding accuracy with their supervisor, Dr. Okafor.",
+      "script_turns": [
+        {
+          "speaker": "Dr. Okafor",
+          "text": "Come in, both of you. I've read your pilot summary on background audio and software debugging accuracy, and the interaction effects look far messier—and frankly more interesting—than your original proposal predicted. Hannah, what caught you off guard most in the raw logs?"
+        },
+        {
+          "speaker": "Hannah",
+          "text": "Well, we both assumed lyrical pop would wreck concentration, and it certainly did. What genuinely blindsided me, though, was how developer seniority completely inverted the effect of upbeat instrumental tempo. Senior engineers with five-plus years' experience sailed through tricky refactoring under brisk electronic loops, whereas novices' logic-error rates nearly doubled under the exact same playlist."
+        },
+        {
+          "speaker": "Callum",
+          "text": "Same here—I'd originally expected rhythmic music to affect every programmer in roughly the same direction, just at different magnitudes. Seeing skill level flip a performance boost into a penalty really threw me! I did wonder if dead silence raised self-reported anxiety slightly, though Hannah's right that the stress difference wasn't statistically significant."
+        },
+        {
+          "speaker": "Dr. Okafor",
+          "text": "That's a textbook cognitive-load split: experts rely on automated schema retrieval, freeing auditory bandwidth, while novices exhaust working memory just parsing syntax. Now, let's scrutinise your accuracy metric. Callum, your draft proposes scoring participants strictly by automated unit-test pass rates."
+        },
+        {
+          "speaker": "Callum",
+          "text": "Originally I argued for automated unit tests because they're rapid, reproducible, and dodge the subjectivity of human graders—though after looking closely at the pilot submissions, I'm starting to have second thoughts."
+        },
+        {
+          "speaker": "Hannah",
+          "text": "Exactly! Three participants passed every single automated assertion while producing brittle spaghetti code packed with cryptic variable names and fragile workarounds that would fail immediately in production. Relying solely on green test ticks hides serious maintainability and architectural flaws."
+        },
+        {
+          "speaker": "Dr. Okafor",
+          "text": "Hannah's hit the nail on the head. Pure keystroke-speed logging won't fix that either—it only tells you how fast someone types nonsense. You'll need to keep unit tests as a baseline filter, yet add a blinded peer code-review rubric to capture genuine accuracy. Callum, how's volunteer recruitment shaping up? I saw you'd targeted the university computer-science society."
+        },
+        {
+          "speaker": "Hannah",
+          "text": "Initially I worried the society might be too small to fill four randomised arms, yet ninety undergraduates signed up within forty-eight hours."
+        },
+        {
+          "speaker": "Dr. Okafor",
+          "text": "Ninety is plenty—unless ethics committee clearance is holding up onboarding?"
+        },
+        {
+          "speaker": "Callum",
+          "text": "No, ethics signed everything off on Tuesday morning. My real concern is sampling bias: almost every regular at the computer-science society codes daily wearing noise-cancelling headphones blasting video-game soundtracks, so they've built atypical auditory habituation. If we recruit exclusively there, our results won't generalise to ordinary office developers who rarely listen while debugging."
+        },
+        {
+          "speaker": "Dr. Okafor",
+          "text": "Sharp catch—broaden recruitment to local tech-park firms as well. Now let's lock down the four specific audio stimuli you're pitting against silence, and check what distinct cognitive mechanism or risk each one introduces. Wait—Callum, earlier you asked whether twenty minutes of headphones causes ear fatigue across all tracks?"
+        },
+        {
+          "speaker": "Callum",
+          "text": "Yes, I thought ear fatigue might confound long sessions, until audiology confirmed our calibrated volume limiter removes acoustic fatigue completely across every condition. So let's review the four actual tracks. First, the Baroque harpsichord fugues—Dr. Okafor, you seemed sceptical of the classic Mozart-effect literature."
+        },
+        {
+          "speaker": "Dr. Okafor",
+          "text": "Very sceptical! Unlike gentle piano nocturnes, dense polyphonic harpsichord fugues contain abrupt harmonic modulations and sudden key changes—those unexpected structural turns jolt executive attention, triggering micro-attentional resets right when coders are holding nested loops in working memory."
+        },
+        {
+          "speaker": "Hannah",
+          "text": "In contrast, our second track—continuous ambient rainfall blended with brown-noise loops—showed a totally different pattern in my literature audit. Coders consistently report feeling calmer and less irritated by corridor chatter, yet their objective bug-detection accuracy sits statistically flat compared with quiet rooms."
+        },
+        {
+          "speaker": "Callum",
+          "text": "Our third stimulus is high-tempo video-game boss-battle synth music, which loads of engineers swear by. Yet our pilot screen recordings revealed something sneaky: that driving pulse creates a seductive illusion of effortless fluency, making coders breeze past boundary checks and overlook subtle edge-case bugs while feeling wonderfully productive."
+        },
+        {
+          "speaker": "Dr. Okafor",
+          "text": "And fourth, the foreign-language vocal jazz track. Callum, you originally thought Portuguese or Japanese lyrics wouldn't interfere with English-speaking programmers because they can't decode the vocabulary."
+        },
+        {
+          "speaker": "Callum",
+          "text": "Right—I thought it was semantic meaning that caused disruption, rather than sound structure! Turns out even unintelligible sung phonemes hijack the brain's phonological loop, colliding directly with the silent verbal rehearsal coders use to juggle variable names."
+        },
+        {
+          "speaker": "Dr. Okafor",
+          "text": "Precisely—the irrelevant-speech effect ignores comprehension. Now let's finalise your operational parameters before Friday's protocol lock. First, participant headcount: Hannah budgeted for 48 volunteers, while Callum pushed for 96 across four arms. Having run a formal power calculation this morning, 64 participants will give you solid 85 percent statistical power without blowing your gift-voucher grant."
+        },
+        {
+          "speaker": "Hannah",
+          "text": "64 participants is far more realistic to schedule inside three weeks. What about our studio headphone ceiling? Our draft protocol listed 72 decibels, though the audiology technician warned that's far too punchy for sustained concentration and suggested dropping it to 58 decibels."
+        },
+        {
+          "speaker": "Dr. Okafor",
+          "text": "Yes, lock every station strictly at 58 decibels using the acoustic coupler before each run. Lastly, which programming language did you settle on for the standardised debugging tasks?"
+        },
+        {
+          "speaker": "Callum",
+          "text": "I'd originally lobbied for Rust because its compiler catches memory errors cleanly, though Hannah convinced me the steep syntax curve would trip up intermediate recruits. We briefly considered JavaScript as well, until we noticed inconsistent type-coercion quirks muddying error classification. So we've switched to Python instead—its clean indentation keeps the focus squarely on algorithmic logic."
+        },
+        {
+          "speaker": "Dr. Okafor",
+          "text": "Python is the wisest choice. Send me the revised pre-registration sheet by Thursday afternoon."
+        }
+      ],
+      "questions": [
+        {
+          "number": 21,
+          "type": "MCQ",
+          "prompt": "What outcome from the pilot study surprised both Hannah and Callum?",
+          "options": [
+            "A. Upbeat electronic music improved coding accuracy uniformly across all skill levels",
+            "B. Developer experience reversed whether rhythmic instrumental tracks helped or hindered accuracy",
+            "C. Complete silence caused significantly higher participant anxiety than lyrical music"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Developer experience reversed whether rhythmic instrumental tracks helped or hindered accuracy"
+          ],
+          "explanation": "Decoy A reverses the finding (novices' errors nearly doubled), and decoy C is dismissed because the stress difference was not statistically significant; both students agree they were caught off guard by seniority flipping the effect."
+        },
+        {
+          "number": 22,
+          "type": "MCQ",
+          "prompt": "What do Hannah and Dr. Okafor agree on regarding automated unit-test pass rates?",
+          "options": [
+            "A. Passing automated tests on their own can conceal serious maintainability and design flaws",
+            "B. Blind peer code reviews are too subjective to compare reliably across audio groups",
+            "C. Keystroke-speed logs should replace unit-test suites as the main accuracy metric"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Passing automated tests on their own can conceal serious maintainability and design flaws"
+          ],
+          "explanation": "Decoy B reflects Callum's abandoned initial hesitation and decoy C is explicitly rejected by Dr. Okafor; both Hannah and Dr. Okafor concur that green test suites alone hide brittle, poorly structured code."
+        },
+        {
+          "number": 23,
+          "type": "MCQ",
+          "prompt": "What is Callum's genuine concern about recruiting exclusively from the computer-science society?",
+          "options": [
+            "A. The society lacks enough active members to populate four experimental arms",
+            "B. Ethics committee approval for student-society recruitment has been held up",
+            "C. Habitual headphone users in the society possess prior audio conditioning that limits generalisation"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Habitual headphone users in the society possess prior audio conditioning that limits generalisation"
+          ],
+          "explanation": "Decoy A is refuted by 90 sign-ups within 48 hours and decoy B is refuted because ethics cleared the study on Tuesday; Callum fears habitual gaming-soundtrack listeners have atypical auditory habituation."
+        },
+        {
+          "number": 24,
+          "type": "MATCHING",
+          "prompt": "Match the Baroque harpsichord fugues to the specific cognitive effect or risk identified by the speakers:",
+          "options": [
+            "A. Creates an illusion of fluency that masks oversights in edge-case verification",
+            "B. Interferes with the phonological loop used to mentally rehearse variable names",
+            "C. Triggers sudden attentional resets when unexpected harmonic key changes occur",
+            "D. Improves subjective comfort while leaving objective bug detection statistically unchanged",
+            "E. Induces rapid ear fatigue unless session lengths stay under twenty minutes"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Triggers sudden attentional resets when unexpected harmonic key changes occur"
+          ],
+          "explanation": "Decoy E is explicitly ruled out across all tracks by the volume limiter; Dr. Okafor explains that abrupt harmonic modulations and key changes in harpsichord fugues trigger micro-attentional resets."
+        },
+        {
+          "number": 25,
+          "type": "MATCHING",
+          "prompt": "Match the ambient rainfall and brown-noise loops to the specific cognitive effect or risk identified by the speakers:",
+          "options": [
+            "A. Creates an illusion of fluency that masks oversights in edge-case verification",
+            "B. Interferes with the phonological loop used to mentally rehearse variable names",
+            "C. Triggers sudden attentional resets when unexpected harmonic key changes occur",
+            "D. Improves subjective comfort while leaving objective bug detection statistically unchanged",
+            "E. Induces rapid ear fatigue unless session lengths stay under twenty minutes"
+          ],
+          "accepted_answers": [
+            "D",
+            "D. Improves subjective comfort while leaving objective bug detection statistically unchanged"
+          ],
+          "explanation": "Hannah explains that broadband rainfall and brown-noise loops make coders feel calmer and less annoyed by chatter without moving objective bug-detection scores relative to quiet rooms."
+        },
+        {
+          "number": 26,
+          "type": "MATCHING",
+          "prompt": "Match the video-game boss-battle synth music to the specific cognitive effect or risk identified by the speakers:",
+          "options": [
+            "A. Creates an illusion of fluency that masks oversights in edge-case verification",
+            "B. Interferes with the phonological loop used to mentally rehearse variable names",
+            "C. Triggers sudden attentional resets when unexpected harmonic key changes occur",
+            "D. Improves subjective comfort while leaving objective bug detection statistically unchanged",
+            "E. Induces rapid ear fatigue unless session lengths stay under twenty minutes"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Creates an illusion of fluency that masks oversights in edge-case verification"
+          ],
+          "explanation": "Callum notes that despite feeling productive, the driving gaming pulse produces a seductive illusion of effortless fluency that leads coders to skim past boundary checks and miss edge-case bugs."
+        },
+        {
+          "number": 27,
+          "type": "MATCHING",
+          "prompt": "Match the foreign-language vocal jazz track to the specific cognitive effect or risk identified by the speakers:",
+          "options": [
+            "A. Creates an illusion of fluency that masks oversights in edge-case verification",
+            "B. Interferes with the phonological loop used to mentally rehearse variable names",
+            "C. Triggers sudden attentional resets when unexpected harmonic key changes occur",
+            "D. Improves subjective comfort while leaving objective bug detection statistically unchanged",
+            "E. Induces rapid ear fatigue unless session lengths stay under twenty minutes"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Interferes with the phonological loop used to mentally rehearse variable names"
+          ],
+          "explanation": "Callum abandons his earlier assumption that unintelligible lyrics are harmless, noting that sung phonemes still hijack the phonological loop needed for subvocal rehearsal of variable names."
+        },
+        {
+          "number": 28,
+          "type": "FILL_BLANK",
+          "prompt": "Final sample size approved after Dr. Okafor's statistical power calculation: ______ participants (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "64"
+          ],
+          "explanation": "Hannah originally budgeted for 48 volunteers and Callum requested 96; Dr. Okafor's power calculation settles on 64 participants for 85 percent statistical power."
+        },
+        {
+          "number": 29,
+          "type": "FILL_BLANK",
+          "prompt": "Revised calibrated headphone volume ceiling enforced across every audio trial: ______ decibels (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "58"
+          ],
+          "explanation": "72 decibels from the draft protocol was deemed too loud by the audiology technician; Dr. Okafor locks all stations strictly at 58 decibels."
+        },
+        {
+          "number": 30,
+          "type": "FILL_BLANK",
+          "prompt": "Programming language finally chosen for the standardised debugging tasks: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "Python"
+          ],
+          "explanation": "Rust was dropped for its steep syntax curve and JavaScript for inconsistent type-coercion quirks; the team switched to Python to isolate algorithmic logic."
+        }
+      ]
+    },
+    {
+      "part": 4,
+      "title": "Part 4: Precision Drip Irrigation, Soil-Moisture Telemetry and Watershed Hydrological Trade-offs (Q31–40)",
+      "context": "You will hear an agricultural-hydrology lecture examining subsurface precision drip irrigation, wireless soil-moisture telemetry networks, and the basin-scale paradoxes of subsidised irrigation efficiency.",
+      "script_turns": [
+        {
+          "speaker": "Prof. Elena Kowalczyk",
+          "text": "Good morning, everyone. Agriculture currently accounts for roughly seventy percent of global freshwater withdrawals, yet conventional gravity-fed flood furrows and overhead centre-pivot sprinklers lose anywhere from thirty-five to fifty percent of applied water to surface runoff, wind drift, and direct atmospheric evaporation before roots ever intercept it. Today we'll evaluate how subsurface precision drip irrigation—coupled with buried soil-moisture telemetry—transforms water-use efficiency, alongside the subtle agronomic and hydrological traps that frequently catch policymakers off guard."
+        },
+        {
+          "speaker": "Prof. Elena Kowalczyk",
+          "text": "Firstly, consider the biophysical mechanism behind subsurface drip delivery. Rather than broadcasting droplets across open soil and saturating aerial foliage, pressurised polyethylene laterals buried directly within the active root zone meter water and soluble nutrients drop by drop. Aside from slashing evaporative losses, keeping crop canopies consistently dry delivers a major phytosanitary bonus: orchards and vineyards report dramatic declines in moisture-dependent fungal pathogens such as downy mildew and late blight, enabling growers to cut preventative fungicide sprays substantially."
+        },
+        {
+          "speaker": "Prof. Elena Kowalczyk",
+          "text": "Secondly, contemporary precision systems have progressed far beyond fixed mechanical timers by integrating multi-depth wireless soil-moisture telemetry across distinct soil horizons. Notably, raw volumetric water content alone can mislead irrigators, because twenty percent soil moisture represents comfortable saturation in coarse sandy loam yet crippling drought stress inside heavy clay. Agronomists therefore pair dielectric capacitance probes with matric-potential sensors that gauge the actual suction tension plant roots must overcome. Strategically, probes are stacked at two elevations: an upper sensor at 15 centimetres monitors active root extraction, while a deeper sentinel probe at 45 centimetres detects excess downward percolation—automatically halting pumps before dissolved nitrate fertilisers leach into underlying aquifers."
+        },
+        {
+          "speaker": "Prof. Elena Kowalczyk",
+          "text": "However, miniaturising water delivery introduces acute hydraulic vulnerability. In contrast to wide open-channel canals where suspended silt settles relatively harmlessly along the bed, precision drip emitters rely on labyrinthine flow passages barely a millimetre across. Microscopic bacterial biofilms, oxidised iron precipitates, and calcium carbonate mineral scale can silently occlude underground orifices, generating patchy yield losses weeks before leaf wilting becomes visible to the naked eye. Consequently, resilient installations combine high-capacity mechanical disc filtration with scheduled low-concentration acid flushing to dissolve carbonate crusts before lines fail permanently."
+        },
+        {
+          "speaker": "Prof. Elena Kowalczyk",
+          "text": "Turning now to a counter-intuitive geochemical hazard in semi-arid basins: localised root-zone salinisation. Because precision drip matches water volume almost exactly to daily plant transpiration, there is negligible surplus downward drainage to flush naturally dissolved groundwater salts deep below the rooting profile. Instead, salts migrate radially outward and crystallise into a concentrated halo around the perimeter of each wetted soil bulb—not because plastic tubing leaches sodium, nor because automated pumps overdose potassium. Ironically, when a light unseasonal rainstorm subsequently falls, rainwater can wash that accumulated salt ring straight back across tender shallow feeder roots, scorching high-value crops overnight."
+        },
+        {
+          "speaker": "Prof. Elena Kowalczyk",
+          "text": "Furthermore, linking hundreds of subterranean sensor nodes across rolling terrain poses an underestimated telecommunications hurdle. High-frequency Wi-Fi signals dissipate rapidly through dense summer leaf canopies, exhausting field batteries in roughly 4 months, while standard cellular modems rarely survive beyond 18 months without costly maintenance rounds. Consequently, commercial telemetry networks increasingly deploy low-power sub-gigahertz radio links routed to solar-charged edge gateways, extending unattended field-sensor battery life to over 5 years across sprawling estates."
+        },
+        {
+          "speaker": "Prof. Elena Kowalczyk",
+          "text": "Moving on to closed-loop automation, agronomists now fuse buried probe streams with local meteorological evapotranspiration models and periodic multispectral drone imagery to pinpoint stressed micro-zones and trigger solenoid valves automatically. Nevertheless, fully hands-off autonomous irrigation remains surprisingly rare even on well-capitalised farms. Field interviews reveal that mechanical valve jamming is uncommon and underlying soil-water algorithms perform accurately; rather, seasoned farm managers routinely override automated schedules during heatwaves because opaque software dashboards fail to explain why a valve stayed shut—and no grower willingly bets an entire annual harvest on an unverified black-box decision."
+        },
+        {
+          "speaker": "Prof. Elena Kowalczyk",
+          "text": "Finally, let us zoom out from the individual field to the entire river basin—where economists encounter the notorious irrigation efficiency paradox. When governments subsidise drip retrofits anticipating fuller rivers, total regional water consumption frequently climbs instead of falling. Freed from pumping bottlenecks, farmers rationally reinvest per-hectare water savings into cultivating previously fallow land or converting seasonal grain acreage into thirsty perennial orchards—tree crops that demand uninterrupted water even throughout severe droughts. Worse still, water once branded as wasted leakage from unlined flood canals had quietly percolated back into downstream wetlands and village wells; sealing off that return flow can diminish downstream aquifer recharge by up to 30 percent."
+        },
+        {
+          "speaker": "Prof. Elena Kowalczyk",
+          "text": "To summarise, precision drip networks and real-time soil telemetry achieve remarkable gains in crop productivity per cubic metre and curb nitrate runoff dramatically. In conclusion, however, public equipment subsidies will never deliver genuine basin-wide conservation—not even if growers run winter salt-leaching pulses or restrict specific crop varieties—unless water authorities couple precision technology directly with enforceable legal caps on total farm water abstraction."
+        }
+      ],
+      "questions": [
+        {
+          "number": 31,
+          "type": "FILL_BLANK",
+          "prompt": "Category of moisture-dependent crop disease curtailed when subsurface drip keeps plant foliage dry: ______ pathogens (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "fungal"
+          ],
+          "explanation": "While bacterial biofilms clog emitters later in the lecture, dry crop canopies specifically curb moisture-dependent fungal pathogens such as downy mildew and late blight."
+        },
+        {
+          "number": 32,
+          "type": "FILL_BLANK",
+          "prompt": "Depth of the lower sentinel soil sensor positioned to catch wasted deep water percolation: ______ centimetres (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "45"
+          ],
+          "explanation": "15 centimetres is the upper probe depth for active root extraction; the deeper sentinel sensor tracking excess percolation and nitrate leaching sits at 45 centimetres."
+        },
+        {
+          "number": 33,
+          "type": "FILL_BLANK",
+          "prompt": "Scheduled chemical maintenance technique paired with disc filtration to clear mineral scale inside emitters: ______ flushing (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "acid"
+          ],
+          "explanation": "Mechanical disc filtration handles suspended particulates, while periodic low-concentration acid flushing dissolves calcium carbonate scale inside narrow orifices."
+        },
+        {
+          "number": 34,
+          "type": "MCQ",
+          "prompt": "Why can highly efficient drip irrigation inadvertently concentrate harmful salts near shallow crop roots in arid regions?",
+          "options": [
+            "A. Buried polyethylene laterals gradually release sodium ions into dry surrounding soil",
+            "B. Automated fertigation injectors routinely overdose potassium fertilisers during heatwaves",
+            "C. Eliminating excess downward drainage causes dissolved salts to build up around the wetted bulb perimeter"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Eliminating excess downward drainage causes dissolved salts to build up around the wetted bulb perimeter"
+          ],
+          "explanation": "Decoys A and B are explicitly ruled out by the lecturer (neither plastic leaching nor potassium overdosing causes it); minimal surplus drainage leaves dissolved groundwater salts crystallising along the edge of the wetted soil bulb."
+        },
+        {
+          "number": 35,
+          "type": "FILL_BLANK",
+          "prompt": "Minimum operational battery lifespan achieved by field sensors using sub-gigahertz radio telemetry: over ______ years (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "5"
+          ],
+          "explanation": "Wi-Fi drains cells in roughly 4 months and cellular modems last up to 18 months; switching to low-power sub-gigahertz radio stretches battery life to over 5 years."
+        },
+        {
+          "number": 36,
+          "type": "FILL_BLANK",
+          "prompt": "Aerial remote-sensing platform combined with buried probes to locate orchard water stress: multispectral ______ imagery (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "drone"
+          ],
+          "explanation": "Closed-loop systems fuse buried probe telemetry and weather evapotranspiration models with periodic multispectral drone imagery."
+        },
+        {
+          "number": 37,
+          "type": "MCQ",
+          "prompt": "What primary barrier discourages experienced growers from trusting fully autonomous closed-loop irrigation?",
+          "options": [
+            "A. Reluctance to trust opaque dashboards that fail to justify why watering was withheld",
+            "B. Frequent mechanical jamming of solenoid valves during extreme summer heatwaves",
+            "C. Poor accuracy of underlying soil-moisture algorithms across variable soil textures"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Reluctance to trust opaque dashboards that fail to justify why watering was withheld"
+          ],
+          "explanation": "Decoys B and C are explicitly dismissed (valve jamming is uncommon and algorithms perform accurately); growers override schedules because black-box dashboards do not explain why a valve stayed shut."
+        },
+        {
+          "number": 38,
+          "type": "FILL_BLANK",
+          "prompt": "Thirsty perennial agricultural land use farmers frequently expand into after receiving drip subsidies: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "orchards"
+          ],
+          "explanation": "Seasonal grain crops are converted rather than expanded; growers reinvest water savings into fallow ground or thirsty perennial orchards that cannot be left dry during droughts."
+        },
+        {
+          "number": 39,
+          "type": "FILL_BLANK",
+          "prompt": "Upper percentage by which halting canal return flows can diminish downstream aquifer recharge: up to ______ percent (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "30"
+          ],
+          "explanation": "35 to 50 percent refers to flood-canal application losses and 70 percent is global agricultural withdrawal; eliminating return flows can shrink downstream recharge by up to 30 percent."
+        },
+        {
+          "number": 40,
+          "type": "MCQ",
+          "prompt": "According to Prof. Kowalczyk, what policy measure is indispensable if subsidised drip irrigation is to save water across a whole river basin?",
+          "options": [
+            "A. Prohibiting farmers from planting perennial tree crops in semi-arid catchments",
+            "B. Linking equipment subsidies directly to enforceable legal limits on total farm water abstraction",
+            "C. Mandating seasonal flood-irrigation pulses to replenish downstream village aquifers"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Linking equipment subsidies directly to enforceable legal limits on total farm water abstraction"
+          ],
+          "explanation": "Decoys A and C are rejected in the conclusion (neither restricting specific crop varieties nor running winter pulses suffices alone); authorities must pair subsidies with enforceable legal caps on total farm water abstraction."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,831 @@
+{
+  "mock_number": 14,
+  "exam_standard": "2026 CD-IELTS",
+  "pool_type": "full_mock",
+  "difficulty_tier": "hard_band9",
+  "slug": "listening-full-mock-14",
+  "title": "Listening Mock 14 — Home Solar Survey, National Aquarium & Biochar Soils",
+  "duration_minutes": 30,
+  "sections_json": [
+    {
+      "part": 1,
+      "title": "Part 1: Scheduling a Residential Rooftop Solar Panel Site Survey (Q1–10)",
+      "context": "You will hear a telephone conversation between a scheduling coordinator at a renewable energy installer and a homeowner booking a structural and shading survey for a domestic rooftop solar and battery system.",
+      "script_turns": [
+        {
+          "speaker": "Coordinator",
+          "text": "Good morning, Helios Home Renewables, Hannah speaking. How can I help today?"
+        },
+        {
+          "speaker": "Homeowner",
+          "text": "Hi Hannah, I submitted an online enquiry last night about getting solar panels and a home battery fitted on our terrace house in Bristol, and your email asked me to ring in to schedule the technical site survey."
+        },
+        {
+          "speaker": "Coordinator",
+          "text": "Lovely, I can get that booked straight into our surveyor's diary. Let's pull up your provisional file first. What surname should the formal survey certificate and grid application be registered under?"
+        },
+        {
+          "speaker": "Homeowner",
+          "text": "Well, our old council tax bill still shows my late mother-in-law's surname, Aldridge—sorry, wait, we changed the mortgage deeds last year into my wife's maiden name, Bramwell, which might be what I typed online. Actually, since the electricity account is solely in my name, you'd better register the booking under Trelawney. That's T-R-E-L-A-W-N-E-Y."
+        },
+        {
+          "speaker": "Coordinator",
+          "text": "Trelawney—got that updated so there's no mismatch with your energy supplier later. Now let's verify the exact property postcode. Your web enquiry lists BS8 4QP, doesn't it?"
+        },
+        {
+          "speaker": "Homeowner",
+          "text": "Oh, good catch! Let me check my keys—no, BS6 7RL is our old rental flat over in Redland, and BS8 4QP is actually the dental clinic two doors along; my phone must've autofilled it by mistake. Our house is BS8 4QT."
+        },
+        {
+          "speaker": "Coordinator",
+          "text": "BS8 4QT, corrected on the job sheet. Before I allocate the right mounting kit for our engineer's inspection, could you confirm your roof covering? Your online tick-box said interlocking concrete tiles."
+        },
+        {
+          "speaker": "Homeowner",
+          "text": "Ah, that was me guessing from the pavement! Our back kitchen extension from the 1920s originally had corrugated zinc sheeting, and the previous owner put concrete tiles over the bay porch. However, I climbed up with binoculars this morning and the main south-facing roof pitch is definitely Welsh slate, so I suppose that changes the fixings?"
+        },
+        {
+          "speaker": "Coordinator",
+          "text": "It certainly does—Welsh slate needs specialist stainless-steel hook brackets and lead flashing rather than standard tile clamps, so I'm glad you checked. Now, our surveyor always flies a compact aerial drone to model roof pitch and seasonal shading, and we never schedule Bristol flights before 10:15 a.m. this month."
+        },
+        {
+          "speaker": "Homeowner",
+          "text": "Is that because of the hospital air-ambulance corridor overhead, or the tall oak trees casting morning shadows across our eaves?"
+        },
+        {
+          "speaker": "Coordinator",
+          "text": "Neither, actually—our Civil Aviation permit already clears the hospital flight path, and those oaks on the western boundary only shade your roof late in the afternoon. What disrupts us early on is persistent river mist drifting up from the Avon Gorge, which blurs our thermal-imaging roof scans until the sun burns it off after 10:15."
+        },
+        {
+          "speaker": "Homeowner",
+          "text": "That makes total sense. Could we aim for Tuesday 23 June at 10:30 a.m. then?"
+        },
+        {
+          "speaker": "Coordinator",
+          "text": "Tuesday 23 June at 10:30 is open—hang on, let me check whether you need loft access clear. Will anyone be working upstairs that morning?"
+        },
+        {
+          "speaker": "Homeowner",
+          "text": "Wait—I completely forgot! Decorators are sanding our landing floorboards all Tuesday morning, so the loft hatch will be blocked. Let's switch to Wednesday 24 June instead—is 10:45 a.m. free?"
+        },
+        {
+          "speaker": "Coordinator",
+          "text": "Our engineer is already inspecting a bungalow in Clifton at 10:45 on Wednesday, sorry. The next slot is 11:15 a.m. on Wednesday 24 June—does that fit around your schedule?"
+        },
+        {
+          "speaker": "Homeowner",
+          "text": "11:15 a.m. works brilliantly. Now, how much is the survey deposit today? Your brochure mentioned £240 for commercial roofs and £165 for standard domestic surveys."
+        },
+        {
+          "speaker": "Coordinator",
+          "text": "Yes, £240 is strictly for three-phase commercial premises, and our standard domestic structural-plus-shading survey used to be £165. However, because you already uploaded a clear photograph of your smart meter and incoming mains fuse, we waive the £40 pre-visit admin surcharge, bringing today's refundable deposit down to £125—which comes straight off your final invoice if you go ahead."
+        },
+        {
+          "speaker": "Homeowner",
+          "text": "Even better! Should I switch off the immersion heater at the fuse board or roll back the loose fibreglass loft insulation around the water tank before your engineer climbs up?"
+        },
+        {
+          "speaker": "Coordinator",
+          "text": "Definitely leave the power on because we take live loop-impedance voltage readings, and please don't touch the fibreglass insulation around the tank. All we need you to do beforehand is shift any stacked suitcases or boxes away from the gable-end timber rafters so our surveyor can measure the beam spacing and inspect for damp."
+        },
+        {
+          "speaker": "Homeowner",
+          "text": "Easy enough, I'll move the holiday luggage out on Tuesday evening. One last thing on layout: we're thinking ahead about where the hybrid inverter and battery cabinet will live. Originally I pictured bolting them inside our detached garage beside the chest freezer, or maybe tucking them into the narrow under-stairs cupboard."
+        },
+        {
+          "speaker": "Coordinator",
+          "text": "Our surveyor will verify clearance on site, though fire-safety standards now strongly discourage placing lithium batteries inside an under-stairs escape corridor, and an unheated garage drops below five degrees in winter, which slows charging. Do you have a ventilated utility room on an external wall?"
+        },
+        {
+          "speaker": "Homeowner",
+          "text": "We do, right behind the kitchen! Let's earmark the utility room as the preferred location then. By the way, my neighbour thinks batteries are only worth buying if you suffer regular blackouts or want a higher export tariff—that's not why I want one, though."
+        },
+        {
+          "speaker": "Coordinator",
+          "text": "Oh? What's your main reason for adding storage?"
+        },
+        {
+          "speaker": "Homeowner",
+          "text": "We've only had one brief power cut in five years, and my supplier pays the exact same export rate with or without a battery. What sold me is charging the unit overnight on our cheap off-peak tariff during dark winter months when rooftop generation barely boils the kettle."
+        },
+        {
+          "speaker": "Coordinator",
+          "text": "Smart move—winter load-shifting cuts bills dramatically. Finally, for your peace of mind on the doorstep, ignore the archived quote number HR-402 on your email header and SOL-819, which is our scaffolding partner's code. When our lead surveyor Marcus rings your bell, he'll present his photo ID and quote verification code PV-934."
+        }
+      ],
+      "questions": [
+        {
+          "number": 1,
+          "type": "FILL_BLANK",
+          "prompt": "Homeowner surname to be registered on the formal survey booking: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "Trelawney"
+          ],
+          "explanation": "Aldridge is on the old council tax bill and Bramwell is his wife's maiden name on the deeds; he corrects both and asks to register under his own surname, Trelawney (spelled T-R-E-L-A-W-N-E-Y)."
+        },
+        {
+          "number": 2,
+          "type": "FILL_BLANK",
+          "prompt": "Verified residential postcode for the survey property: ______ (WRITE LETTERS AND NUMBERS)",
+          "options": [],
+          "accepted_answers": [
+            "BS8 4QT"
+          ],
+          "explanation": "BS6 7RL is his former rental flat and BS8 4QP is the neighbouring dental clinic autofilled by mistake; he confirms the house postcode is BS8 4QT."
+        },
+        {
+          "number": 3,
+          "type": "FILL_BLANK",
+          "prompt": "Roofing material on the main south-facing pitch requiring specialist hook brackets: Welsh ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "slate"
+          ],
+          "explanation": "Concrete tiles only cover the bay porch and corrugated zinc was on the old kitchen extension; the main south-facing roof pitch is Welsh slate."
+        },
+        {
+          "number": 4,
+          "type": "MCQ",
+          "prompt": "Why does Hannah avoid scheduling aerial drone surveys in Bristol before 10:15 a.m.?",
+          "options": [
+            "A. A nearby hospital air-ambulance corridor blocks early morning flights",
+            "B. Tall oak trees cast dense shadows across the roof eaves in the morning",
+            "C. River mist from the Avon Gorge blurs the thermal-imaging roof scans"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. River mist from the Avon Gorge blurs the thermal-imaging roof scans"
+          ],
+          "explanation": "Hannah rules out the hospital flight corridor (already cleared by their Civil Aviation permit) and the western oak trees (which only shade the roof late in the afternoon); river mist from the Avon Gorge blurs the thermal scans until after 10:15 a.m."
+        },
+        {
+          "number": 5,
+          "type": "FILL_BLANK",
+          "prompt": "Confirmed arrival time for the site surveyor on Wednesday 24 June: ______ a.m. (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "11:15"
+          ],
+          "explanation": "Tuesday 10:30 clashed with landing floor sanders blocking the loft hatch and Wednesday 10:45 was booked in Clifton; they confirm 11:15 a.m."
+        },
+        {
+          "number": 6,
+          "type": "FILL_BLANK",
+          "prompt": "Refundable survey deposit payable today after the meter-photo waiver: £______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "125"
+          ],
+          "explanation": "£240 applies to commercial roofs and £165 is the standard fee before the £40 smart-meter photo waiver; the reduced payable deposit is £125."
+        },
+        {
+          "number": 7,
+          "type": "MCQ",
+          "prompt": "What must the homeowner prepare inside the loft before Marcus arrives?",
+          "options": [
+            "A. Move stored luggage away from the gable-end timber rafters",
+            "B. Turn off the immersion heater circuit at the main fuse board",
+            "C. Roll back loose fibreglass insulation surrounding the water tank"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Move stored luggage away from the gable-end timber rafters"
+          ],
+          "explanation": "Hannah explicitly warns against switching off the power (needed for live voltage readings) or disturbing the fibreglass tank insulation; he only needs to move suitcases away from the gable-end rafters."
+        },
+        {
+          "number": 8,
+          "type": "FILL_BLANK",
+          "prompt": "Agreed indoor location earmarked for the hybrid inverter and battery cabinet: ______ room (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "utility"
+          ],
+          "explanation": "The unheated garage gets too cold in winter and the under-stairs cupboard is discouraged on fire-escape grounds; they earmark the ventilated utility room."
+        },
+        {
+          "number": 9,
+          "type": "MCQ",
+          "prompt": "What is the homeowner's primary motive for adding a home battery to the solar array?",
+          "options": [
+            "A. Maintaining uninterrupted power during frequent local electricity outages",
+            "B. Charging with inexpensive overnight grid power during dark winter months",
+            "C. Qualifying for a higher electricity export tariff from his energy supplier"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Charging with inexpensive overnight grid power during dark winter months"
+          ],
+          "explanation": "He rejects power cuts (only one brief outage in five years) and export tariffs (his supplier pays the same rate either way), explaining he wants to load-shift cheap overnight off-peak electricity in winter."
+        },
+        {
+          "number": 10,
+          "type": "FILL_BLANK",
+          "prompt": "Doorstep verification code that the lead surveyor will quote on arrival: ______ (WRITE LETTERS AND NUMBERS)",
+          "options": [],
+          "accepted_answers": [
+            "PV-934"
+          ],
+          "explanation": "HR-402 is an archived email quote number and SOL-819 belongs to the scaffolding partner; the surveyor's verification code is PV-934."
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "title": "Part 2: National Marine Aquarium Gallery Layout & Feeding Timetable (Q11–20)",
+      "context": "You will hear a senior aquarist welcoming annual pass holders to the refurbished National Marine Aquarium, outlining today's revised feeding schedule and describing the six lettered gallery zones.",
+      "script_turns": [
+        {
+          "speaker": "Senior Aquarist",
+          "text": "Good morning everyone, and a warm welcome to our early-access briefing here at the National Marine Aquarium. Before the public doors open at ten, I'll run through a few adjustments to today's feeding timetable and walk you around our newly redesigned six-zone gallery map so you don't waste time searching for relocated habitats."
+        },
+        {
+          "speaker": "Senior Aquarist",
+          "text": "First, please ignore the printed autumn leaflet in the foyer regarding our headline Atlantic Reef diver feed. It still lists 10:45 a.m., and regular weekend visitors will remember our 11:30 slot. However, our veterinary team is weighing our resident nurse shark right after breakfast, so today's live reef talk has moved from 10:45 to 11:10 a.m. You'll still catch the full scuba commentary through the acrylic viewing window."
+        },
+        {
+          "speaker": "Senior Aquarist",
+          "text": "Next, a quick venue change for the 12:00 Humboldt penguin scatter-feed. Usually we host it out on the open seafront terrace, yet today we've shifted it indoors to the sheltered viewing cove. A couple of guests asked whether builders were still re-sealing the concrete perimeter wall—actually, that waterproofing wrapped up on Tuesday—and our coastal penguins couldn't care less about today's brisk westerly breeze. The real nuisance is a flock of bold wild herring gulls that have started swooping straight into the fish buckets on the open terrace, so keeping the morning feed under cover avoids any mid-air theft."
+        },
+        {
+          "speaker": "Senior Aquarist",
+          "text": "At 1:15 p.m., don't miss our Giant Pacific Octopus enrichment puzzle. Keepers normally stuff acrylic tubes with defrosted squid and chopped mackerel, though our early-morning squid delivery failed its cold-chain temperature check at dawn and was rejected. Rather than cancelling the demonstration, our biologists are hiding whole clams inside screw-top jars so you can watch her unscrew the lids using her suckers."
+        },
+        {
+          "speaker": "Senior Aquarist",
+          "text": "Moving to the afternoon, at 2:15 p.m. we run the Bioluminescent Abyss plankton agitation demo inside our pitch-black corridor. The walkway is completely step-free for pushchairs and wheelchairs, and unlike last summer's trial, there's no ten-minute stay limit—you can linger as long as you wish. However, even the faint blue glow of a raised smartphone or illuminated smartwatch destroys human dark adaptation and washes out the microscopic dinoflagellate shimmer. Staff will hand out black Velcro bands to cover watches, and we ask that mobile phones stay switched off inside pockets."
+        },
+        {
+          "speaker": "Senior Aquarist",
+          "text": "Finally on the schedule, our behind-the-scenes Life-Support Filtration Walk departs at 3:40 p.m. Originally our website advertised sixteen places per tour, and we trialled twelve during Easter; however, the elevated steel catwalks above the ozone protein skimmers are quite narrow, so our fire marshal revised the cap strictly down to 8 guests per slot. Sign up at the reception desk straight after this briefing if you'd like a place."
+        },
+        {
+          "speaker": "Senior Aquarist",
+          "text": "Now unfold your laminated gallery map showing six lettered zones, Zones A through F, radiating from the Central Tidal Atrium where the suspended fin-whale skeleton hangs. Let's trace where five key exhibits now sit—bearing in mind we swapped several rooms during winter refit. Regulars often head straight up the main escalators to the north-east mezzanine, Zone B, expecting to find the Seagrass and Seahorse Nursery. Actually, Zone B is temporarily closed to visitors while we run a native oyster-larvae quarantine bay there. Instead, walk east from the atrium and turn right into the south-east corner beside the stepped lecture theatre—that's Zone D, where dimmed amber tanks now shelter our breeding spiny seahorses."
+        },
+        {
+          "speaker": "Senior Aquarist",
+          "text": "If you've brought younger family members keen on the Intertidal Rockpool Touch-Tank, you won't find it down in the lower vault where our heavy electrical switchgear sits. We relocated the shallow limestone splash pools along the western arcade linking the atrium directly to the café courtyard—Zone F—so visitors can rinse sandy hands at the outdoor washbasins straight afterwards."
+        },
+        {
+          "speaker": "Senior Aquarist",
+          "text": "For something far more dramatic, descend the spiral ramp into the south-west sunken vault beneath the glass floor. That chamber is Zone E, our brand-new Deep-Sea Hydrothermal Vent Theatre, built with acoustic insulation to mimic the crushing stillness of mid-Atlantic black smokers. Don't confuse it with Zone C in the eastern wing, which only houses sunlit coastal and pelagic species."
+        },
+        {
+          "speaker": "Senior Aquarist",
+          "text": "Speaking of the eastern wing, step directly behind our two-storey Kelp Forest cylinder and you'll enter Zone C—the Open-Ocean Pelagic Tunnel, a curved acrylic walkway where spotted eagle rays and sand-tiger sharks glide overhead. Lastly, head north-west from the whale skeleton into the curved glass rotunda overlooking the working harbour: that's Zone A. Originally our trustees planned a flagship souvenir bookshop there, yet its panoramic sea-level windows proved far better suited as our Estuary Bird and Otter Observation Deck, where you can watch rescued Eurasian otters and curlews beside the tidal mudflats."
+        }
+      ],
+      "questions": [
+        {
+          "number": 11,
+          "type": "FILL_BLANK",
+          "prompt": "Revised start time for today's Atlantic Reef diver feeding talk: ______ a.m. (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "11:10"
+          ],
+          "explanation": "The printed leaflet lists 10:45 a.m. and weekends use 11:30 a.m., but because vets are weighing the nurse shark first, today's talk moved to 11:10 a.m."
+        },
+        {
+          "number": 12,
+          "type": "MCQ",
+          "prompt": "Why has the midday Humboldt penguin scatter-feed been moved indoors today?",
+          "options": [
+            "A. Wild herring gulls have been swooping down to steal fish on the open terrace",
+            "B. Maintenance crews are still waterproofing the outdoor concrete perimeter wall",
+            "C. Brisk coastal winds have discouraged the penguins from entering the terrace pool"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Wild herring gulls have been swooping down to steal fish on the open terrace"
+          ],
+          "explanation": "The aquarist notes the concrete wall waterproofing finished on Tuesday and the coastal penguins ignore the brisk breeze; bold wild herring gulls diving into the buckets forced the move indoors."
+        },
+        {
+          "number": 13,
+          "type": "FILL_BLANK",
+          "prompt": "Seafood hidden inside twist-lid enrichment jars for today's octopus demonstration: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "clams"
+          ],
+          "explanation": "Defrosted squid failed its dawn cold-chain temperature check and mackerel is only mentioned as a usual tube filler; today keepers are hiding whole clams inside screw-top jars."
+        },
+        {
+          "number": 14,
+          "type": "MCQ",
+          "prompt": "What visitor rule is strictly enforced during the 2:15 p.m. Bioluminescent Abyss demonstration?",
+          "options": [
+            "A. Pushchairs and wheelchairs must bypass the darkened corridor via an outer ramp",
+            "B. Mobile phones must remain switched off and smartwatches covered to block light",
+            "C. Pass holders must exit the dark viewing walkway after a maximum of ten minutes"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Mobile phones must remain switched off and smartwatches covered to block light"
+          ],
+          "explanation": "The walkway is fully step-free for pushchairs and wheelchairs and no longer has a ten-minute time limit; phones must be switched off and watches covered with Velcro bands so faint blue screens don't wash out the bioluminescence."
+        },
+        {
+          "number": 15,
+          "type": "FILL_BLANK",
+          "prompt": "Revised maximum number of visitors permitted per Life-Support Filtration Walk slot: ______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "8"
+          ],
+          "explanation": "Sixteen was advertised online and twelve was trialled at Easter, but narrow catwalks above the protein skimmers led the fire marshal to cap tours at 8 guests."
+        },
+        {
+          "number": 16,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Where is the Seagrass and Seahorse Nursery now located?",
+          "options": [
+            "A. Zone A (North-west curved glass rotunda overlooking the harbour)",
+            "B. Zone B (North-east mezzanine above the main escalators)",
+            "C. Zone C (Eastern wing directly behind the Kelp Forest cylinder)",
+            "D. Zone D (South-east corner beside the stepped lecture theatre)",
+            "E. Zone E (South-west sunken vault beneath the glass floor)",
+            "F. Zone F (Western arcade linking the atrium to the café courtyard)"
+          ],
+          "accepted_answers": [
+            "D",
+            "D. Zone D (South-east corner beside the stepped lecture theatre)"
+          ],
+          "explanation": "Zone B on the north-east mezzanine is the decoy former location (currently closed as an oyster quarantine bay); the Seagrass and Seahorse Nursery moved to Zone D beside the stepped lecture theatre."
+        },
+        {
+          "number": 17,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Which gallery zone houses the Intertidal Rockpool Touch-Tank?",
+          "options": [
+            "A. Zone A (North-west curved glass rotunda overlooking the harbour)",
+            "B. Zone B (North-east mezzanine above the main escalators)",
+            "C. Zone C (Eastern wing directly behind the Kelp Forest cylinder)",
+            "D. Zone D (South-east corner beside the stepped lecture theatre)",
+            "E. Zone E (South-west sunken vault beneath the glass floor)",
+            "F. Zone F (Western arcade linking the atrium to the café courtyard)"
+          ],
+          "accepted_answers": [
+            "F",
+            "F. Zone F (Western arcade linking the atrium to the café courtyard)"
+          ],
+          "explanation": "Kept away from electrical switchgear in the lower vault (Zone E), the shallow touch-tank sits in Zone F along the western arcade leading to the café courtyard."
+        },
+        {
+          "number": 18,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Where is the Deep-Sea Hydrothermal Vent Theatre situated?",
+          "options": [
+            "A. Zone A (North-west curved glass rotunda overlooking the harbour)",
+            "B. Zone B (North-east mezzanine above the main escalators)",
+            "C. Zone C (Eastern wing directly behind the Kelp Forest cylinder)",
+            "D. Zone D (South-east corner beside the stepped lecture theatre)",
+            "E. Zone E (South-west sunken vault beneath the glass floor)",
+            "F. Zone F (Western arcade linking the atrium to the café courtyard)"
+          ],
+          "accepted_answers": [
+            "E",
+            "E. Zone E (South-west sunken vault beneath the glass floor)"
+          ],
+          "explanation": "The speaker explicitly warns not to confuse it with sunlit Zone C; descending the spiral ramp into the south-west sunken vault brings visitors to Zone E."
+        },
+        {
+          "number": 19,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Which zone contains the Open-Ocean Pelagic Tunnel?",
+          "options": [
+            "A. Zone A (North-west curved glass rotunda overlooking the harbour)",
+            "B. Zone B (North-east mezzanine above the main escalators)",
+            "C. Zone C (Eastern wing directly behind the Kelp Forest cylinder)",
+            "D. Zone D (South-east corner beside the stepped lecture theatre)",
+            "E. Zone E (South-west sunken vault beneath the glass floor)",
+            "F. Zone F (Western arcade linking the atrium to the café courtyard)"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Zone C (Eastern wing directly behind the Kelp Forest cylinder)"
+          ],
+          "explanation": "Stepping directly behind the two-storey Kelp Forest cylinder in the eastern wing leads into Zone C, the curved acrylic pelagic tunnel."
+        },
+        {
+          "number": 20,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Where is the Estuary Bird and Otter Observation Deck positioned?",
+          "options": [
+            "A. Zone A (North-west curved glass rotunda overlooking the harbour)",
+            "B. Zone B (North-east mezzanine above the main escalators)",
+            "C. Zone C (Eastern wing directly behind the Kelp Forest cylinder)",
+            "D. Zone D (South-east corner beside the stepped lecture theatre)",
+            "E. Zone E (South-west sunken vault beneath the glass floor)",
+            "F. Zone F (Western arcade linking the atrium to the café courtyard)"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Zone A (North-west curved glass rotunda overlooking the harbour)"
+          ],
+          "explanation": "Originally slated to become a souvenir bookshop, the north-west curved glass rotunda overlooking the harbour (Zone A) became the Estuary Bird and Otter Observation Deck."
+        }
+      ]
+    },
+    {
+      "part": 3,
+      "title": "Part 3: Consumer Perceptions of Imperfect Supermarket Produce (Q21–30)",
+      "context": "You will hear two consumer-behaviour postgraduate students, Freya and Callum, discussing their empirical supermarket study on cosmetically imperfect ('wonky') fruit and vegetables with their supervisor, Dr. Patel.",
+      "script_turns": [
+        {
+          "speaker": "Dr. Patel",
+          "text": "Come in, both of you. I've read your draft chapter on the Manchester supermarket exit interviews about cosmetically imperfect fruit and vegetables. Freya, before we examine the individual produce trials, what pattern in the raw transcripts caught you off guard?"
+        },
+        {
+          "speaker": "Freya",
+          "text": "Honestly, almost everything contradicted my initial assumptions! I'd bet half my dissertation budget that retired pensioners would turn their noses up at scuffed apples more than cash-strapped undergraduates, yet the exact reverse happened—older shoppers who grew up with backyard allotments bought them happily. Callum wondered whether people thought crooked vegetables had weaker vitamin levels, didn't you?"
+        },
+        {
+          "speaker": "Callum",
+          "text": "I did, actually—thought there'd be a nutritional halo bias. Turns out ninety percent of interviewees knew a lopsided carrot has the exact same beta-carotene as a ruler-straight one."
+        },
+        {
+          "speaker": "Freya",
+          "text": "What genuinely staggered me was price elasticity. When the store trialled a steep forty-percent markdown on wonky bags, sales actually dipped below the modest fifteen-percent discount tier. Shoppers told us a slash that deep made them suspect the contents were bruised inside or hours away from going mouldy—so aggressive discounting acted as a spoilage warning rather than a bargain."
+        },
+        {
+          "speaker": "Dr. Patel",
+          "text": "Classic price-quality inference—that's a publishable finding in itself. Now what about the retailer's experiment with anthropomorphic labels—putting cheerful cartoon eyes and quirky names onto misshapen vegetables? Callum, your charts looked rather sceptical."
+        },
+        {
+          "speaker": "Callum",
+          "text": "Well, during launch week those smiling stickers sparked a lovely buzz, especially among parents with toddlers, and budget shoppers didn't actually resent the branding like we feared. However, by week four, repeat buyers walked straight past the cartoon crates without a second glance. Once the playful joke wore thin, routine weekly shopping kicked back in and people grabbed whatever looked crispiest."
+        },
+        {
+          "speaker": "Dr. Patel",
+          "text": "Precisely—novelty heuristics rarely survive habitual basket-building. Cute anthropomorphism gets you a one-off Instagram photo, not sustained tonnage across fifty-two weekly shops, whether for families or single-person households."
+        },
+        {
+          "speaker": "Freya",
+          "text": "That's why I wanted to benchmark our Manchester figures directly against that famous French supermarket 'Inglorious Fruits' rollout. Surely comparing conversion rates across the two countries would strengthen our discussion?"
+        },
+        {
+          "speaker": "Dr. Patel",
+          "text": "I'd advise against a direct numerical comparison, Freya. Not because the French chain only ran it during autumn harvest gluts—they actually maintained it year-round—and UK charity food-bank redistribution is only a minor background variable. The decisive structural confounder is that the French stores simultaneously ran an in-store soup and fresh-juice bar crafted directly from those ugly crates right beside the produce display. Tasting the finished soup dissolved scepticism immediately, which our Manchester stores never replicated."
+        },
+        {
+          "speaker": "Callum",
+          "text": "Fair point—we'd be comparing apples with smoothies, quite literally! Let's review the four specific produce categories in our empirical matrix so we align our coding tags properly. First, forked and curved heritage carrots."
+        },
+        {
+          "speaker": "Freya",
+          "text": "Originally we predicted farm-heritage storytelling would lift carrot margins, yet rustic wooden signs barely nudged unit sales. What shifted real volume was reframing them on shelf cards as 'peel-and-chop stew cuts'—suddenly shoppers started tossing two or three bags into their trolleys specifically to batch-cook weekend soups and casseroles."
+        },
+        {
+          "speaker": "Callum",
+          "text": "Quite a contrast with our second category, wind-rubbed orchard pears. Even though brown russeting is purely harmless wind friction against branches, eye-tracking and interviews showed shoppers physically pulling their hands back. They mistook the corky skin scarring for pest burrows or insect contamination—an automatic hygiene-avoidance reflex."
+        },
+        {
+          "speaker": "Dr. Patel",
+          "text": "Whereas your third item, undersized heirloom tomatoes, behaved very differently, didn't it?"
+        },
+        {
+          "speaker": "Freya",
+          "text": "Completely! Once the supermarket stopped lumping small asymmetrical tomatoes into bargain 'wonky' nets and instead presented them loose with signage highlighting traditional vine-ripened farm heritage, customers actually paid a modest premium over standard uniform salad tomatoes."
+        },
+        {
+          "speaker": "Callum",
+          "text": "And fourth, hail-dented greenhouse aubergines. Initially our logistics manager worried odd shapes would jam automated packing crates and kill commercial viability, though warehouse staff actually solved crate sizing in week one. Shoppers still hesitated to touch dented skins until store demonstrators offered warm roasted cubes on cocktail sticks at the aisle endcap—that single tasting intervention doubled checkout conversion overnight."
+        },
+        {
+          "speaker": "Dr. Patel",
+          "text": "Superb differentiation across all four categories. Now let's lock down your Phase 2 mobile eye-tracking fieldwork before the summer retail recess. In your March proposal you requested 18 regional branches, which you trimmed to 12 after the travel-grant cap. Honestly, 12 still stretches our four eye-tracking headsets far too thin. Reduce the footprint to 6 high-footfall branches so each store yields two uninterrupted weeks of clean gaze data."
+        },
+        {
+          "speaker": "Freya",
+          "text": "6 branches makes the logistics far calmer. While calibrating the aisles, I originally planned to log ambient refrigeration temperature and adjust display shelf height, though Callum pointed out central chiller controls already keep temperatures uniform and head office won't let us rebuild shelving racks."
+        },
+        {
+          "speaker": "Dr. Patel",
+          "text": "Right—don't waste time fighting fixed shelving. The visual confounder you genuinely must standardise across all six produce fixtures is the overhead LED spectrum. Two of your partner stores run warm amber bulbs while the others use harsh cool-white strips, and cool-white lighting exaggerates minor skin bruising dramatically."
+        },
+        {
+          "speaker": "Callum",
+          "text": "LED spectrum—added to the calibration checklist. Last admin check: we'll upload our revised postgraduate ethics amendment form before the committee meets on 28 May, yes?"
+        },
+        {
+          "speaker": "Dr. Patel",
+          "text": "Wait—no, 28 May is when the university ethics board shuts for the bank-holiday recess, and 19 May is the cut-off strictly for undergraduate projects. Postgraduate fieldwork amendments have to land on the registrar's desk by 14 May without exception."
+        }
+      ],
+      "questions": [
+        {
+          "number": 21,
+          "type": "MCQ",
+          "prompt": "What aspect of the Manchester exit interviews surprised Freya most?",
+          "options": [
+            "A. Retired shoppers rejected blemished apples far more readily than university students",
+            "B. Interviewees assumed lopsided carrots contained lower vitamin concentrations",
+            "C. Steep forty-percent markdowns made shoppers suspicious about looming spoilage"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Steep forty-percent markdowns made shoppers suspicious about looming spoilage"
+          ],
+          "explanation": "Older shoppers actually bought scuffed apples more willingly than students, and ninety percent knew nutrition was identical; Freya was staggered that forty-percent discounts backfired by signalling impending mould or bruising."
+        },
+        {
+          "number": 22,
+          "type": "MCQ",
+          "prompt": "On what point do Callum and Dr. Patel agree regarding cartoon-faced 'cute' produce packaging?",
+          "options": [
+            "A. Its playful appeal fades quickly once shoppers settle into routine weekly purchasing",
+            "B. It alienates budget-conscious consumers who prefer plain unbranded loose bins",
+            "C. It only maintains steady sales when marketed to single-person urban households"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Its playful appeal fades quickly once shoppers settle into routine weekly purchasing"
+          ],
+          "explanation": "Callum notes budget shoppers did not resent the branding and Dr. Patel dismisses household-size exceptions; both agree the novelty wears off by week four as habitual weekly shopping takes over."
+        },
+        {
+          "number": 23,
+          "type": "MCQ",
+          "prompt": "Why does Dr. Patel caution against comparing the Manchester figures directly with the French 'Inglorious Fruits' rollout?",
+          "options": [
+            "A. French hypermarkets restricted the campaign solely to brief autumn harvest gluts",
+            "B. UK supermarkets divert most surplus produce to charity food banks beforehand",
+            "C. The French chain paired produce displays with in-store soups and juices made from the stock"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. The French chain paired produce displays with in-store soups and juices made from the stock"
+          ],
+          "explanation": "Dr. Patel corrects the autumn-glut myth (it ran year-round) and calls UK charity redistribution a minor variable; the key confounder was the French in-store soup and fresh-juice bar validating flavour beside the display."
+        },
+        {
+          "number": 24,
+          "type": "MATCHING",
+          "prompt": "Match 'forked and curved heritage carrots' to the primary consumer response observed in the matrix:",
+          "options": [
+            "A. Commanded higher willingness to pay once framed around traditional farm heritage",
+            "B. Triggered hygiene anxiety because skin scarring resembled pest damage",
+            "C. Failed commercially after irregular dimensions jammed automated warehouse crates",
+            "D. Doubled checkout conversion once demonstrators offered cooked tasting samples",
+            "E. Prompted shoppers to buy larger quantities specifically for batch cooking"
+          ],
+          "accepted_answers": [
+            "E",
+            "E. Prompted shoppers to buy larger quantities specifically for batch cooking"
+          ],
+          "explanation": "Farm-heritage signage (Option A) barely moved carrot sales; reframing them as stew cuts prompted shoppers to buy two or three bags for weekend batch cooking (Option E)."
+        },
+        {
+          "number": 25,
+          "type": "MATCHING",
+          "prompt": "Match 'wind-rubbed orchard pears' to the primary consumer response observed in the matrix:",
+          "options": [
+            "A. Commanded higher willingness to pay once framed around traditional farm heritage",
+            "B. Triggered hygiene anxiety because skin scarring resembled pest damage",
+            "C. Failed commercially after irregular dimensions jammed automated warehouse crates",
+            "D. Doubled checkout conversion once demonstrators offered cooked tasting samples",
+            "E. Prompted shoppers to buy larger quantities specifically for batch cooking"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Triggered hygiene anxiety because skin scarring resembled pest damage"
+          ],
+          "explanation": "Shoppers recoiled from harmless wind-rubbed brown russeting because they mistook the corky scarring for wormholes or insect contamination (Option B)."
+        },
+        {
+          "number": 26,
+          "type": "MATCHING",
+          "prompt": "Match 'undersized heirloom tomatoes' to the primary consumer response observed in the matrix:",
+          "options": [
+            "A. Commanded higher willingness to pay once framed around traditional farm heritage",
+            "B. Triggered hygiene anxiety because skin scarring resembled pest damage",
+            "C. Failed commercially after irregular dimensions jammed automated warehouse crates",
+            "D. Doubled checkout conversion once demonstrators offered cooked tasting samples",
+            "E. Prompted shoppers to buy larger quantities specifically for batch cooking"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Commanded higher willingness to pay once framed around traditional farm heritage"
+          ],
+          "explanation": "Removed from discount 'wonky' nets and presented loose with traditional vine-ripened farm-heritage signage, small asymmetrical tomatoes earned a price premium (Option A)."
+        },
+        {
+          "number": 27,
+          "type": "MATCHING",
+          "prompt": "Match 'hail-dented greenhouse aubergines' to the primary consumer response observed in the matrix:",
+          "options": [
+            "A. Commanded higher willingness to pay once framed around traditional farm heritage",
+            "B. Triggered hygiene anxiety because skin scarring resembled pest damage",
+            "C. Failed commercially after irregular dimensions jammed automated warehouse crates",
+            "D. Doubled checkout conversion once demonstrators offered cooked tasting samples",
+            "E. Prompted shoppers to buy larger quantities specifically for batch cooking"
+          ],
+          "accepted_answers": [
+            "D",
+            "D. Doubled checkout conversion once demonstrators offered cooked tasting samples"
+          ],
+          "explanation": "Warehouse crate sizing (Option C) was solved in week one and did not cause commercial failure; warm roasted tasting cubes at the endcap doubled checkout conversion (Option D)."
+        },
+        {
+          "number": 28,
+          "type": "FILL_BLANK",
+          "prompt": "Final number of supermarket branches retained for the Phase 2 eye-tracking study: ______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "6"
+          ],
+          "explanation": "18 was the March proposal and 12 followed the travel-grant cap; Dr. Patel instructs them to narrow down to 6 high-footfall branches so the four headsets yield clean two-week logs."
+        },
+        {
+          "number": 29,
+          "type": "FILL_BLANK",
+          "prompt": "Visual aisle variable that must be standardised across all participating produce fixtures: LED ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "spectrum",
+            "lighting"
+          ],
+          "explanation": "Ambient chiller temperature is already uniform and shelf height is fixed by head office; Dr. Patel specifies standardising the overhead LED spectrum because cool-white lighting exaggerates bruising."
+        },
+        {
+          "number": 30,
+          "type": "FILL_BLANK",
+          "prompt": "Confirmed deadline to submit the postgraduate ethics amendment form to the registrar: ______ May (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "14"
+          ],
+          "explanation": "28 May is the bank-holiday board closure and 19 May is strictly for undergraduates; postgraduate amendments are due by 14 May."
+        }
+      ]
+    },
+    {
+      "part": 4,
+      "title": "Part 4: Biochar Carbon Sequestration in Degraded Agricultural Soils (Q31–40)",
+      "context": "You will hear an agricultural biogeochemistry lecture evaluating the chemical permanence, agronomic mechanisms, ecological hazards, and climate-accounting constraints of applying biochar to degraded arable soils.",
+      "script_turns": [
+        {
+          "speaker": "Prof. Alistair Finch",
+          "text": "Good afternoon, everyone. Today we are evaluating a carbon-removal strategy that sits right at the crossroads of agronomy and climate engineering: the large-scale burial of pyrolysed biochar in degraded arable soils. Inspired by ancient fertile dark earths discovered across the Amazon basin, modern biochar promoters sometimes portray charred biomass as a miraculous sponge capable of locking atmospheric carbon underground while supercharging global harvests. In this lecture, we'll strip away the hype and scrutinise the underlying chemistry, field evidence, and practical ceilings."
+        },
+        {
+          "speaker": "Prof. Alistair Finch",
+          "text": "Firstly, let's clarify what distinguishes engineered biochar from ordinary bonfire ash or raw plant litter. When crop straw or forestry thinnings rot naturally on the soil surface, microbes respire the vast majority of that carbon straight back into the atmosphere as carbon dioxide within two to five years. By baking dry biomass between 450 and 650 degrees Celsius inside an oxygen-starved kiln—a process called slow pyrolysis—we strip away volatile hydrogen and oxygen atoms and lock the remaining carbon into dense, fused aromatic rings. Because soil fungi and bacteria lack efficient enzymes to cleave those tightly bonded aromatic sheets, high-grade biochar resists microbial decay for centuries rather than seasons."
+        },
+        {
+          "speaker": "Prof. Alistair Finch",
+          "text": "Secondly, consider the hydrological and nutrient-retention benefits observed across weathered tropical ultisols and exhausted sandy loams. Under an electron microscope, biochar resembles a labyrinthine honeycomb riddled with nanoscale cavities. Those negatively charged internal surfaces dramatically expand the soil's cation-exchange capacity, clinging to dissolved mineral nutrients and curbing the washout of agricultural nitrates into aquifers and estuaries during intense monsoon downpours. At the same time, its alkaline mineral ash neutralises acidic subsoils, unlocking phosphorus that would otherwise remain chemically bound to aluminium oxides."
+        },
+        {
+          "speaker": "Prof. Alistair Finch",
+          "text": "In contrast, when agronomists replicated those celebrated Amazonian yield surges across temperate European grain belts—from calcareous loams in East Anglia to silt soils in northern Germany—crop harvests barely shifted, and in several trials dipped slightly during the first season. Early sceptics speculated that winter freeze-thaw cycles shattered the brittle pores before spring sowing, or that earthworm colonies abandoned char-amended furrows during dry spells. Controlled rhizotron studies disproved both explanations: temperate European soils are typically already fertile, clay-rich, and near-neutral in pH, meaning biochar's alkaline liming effect delivers negligible marginal agronomic improvement."
+        },
+        {
+          "speaker": "Prof. Alistair Finch",
+          "text": "Turning now to an operational pitfall that trips up enthusiastic farmers: applying freshly quenched, uncharged biochar directly onto bare seedbeds. Because pristine micropores behave like an empty chemical vacuum, raw char aggressively adsorbs plant-available ammonium out of the soil solution, starving young seedlings during critical germination weeks. Consequently, experienced practitioners avoid broadcasting raw granules straight from the kiln; instead, they pre-charge the porous matrix for two to three weeks by co-composting it with livestock slurry or nutrient-rich digestate so that its internal exchange sites enter the field already loaded."
+        },
+        {
+          "speaker": "Prof. Alistair Finch",
+          "text": "Furthermore, feedstock provenance and kiln discipline dictate toxicological safety. While clean orchard prunings or rice husks pyrolysed above 500 degrees yield benign agricultural char, low-temperature earth pits operating below 350 degrees—or kilns fed with painted demolition timber and sewage solids—can condense carcinogenic polycyclic hydrocarbons and concentrate heavy metals, most notably cadmium, onto the carbon lattice. Without strict batch screening, well-intentioned carbon burial risks permanently tainting food-producing topsoil."
+        },
+        {
+          "speaker": "Prof. Alistair Finch",
+          "text": "Nevertheless, even chemically spotless biochar introduces an unexpected radiative-forcing complication known as the albedo penalty. Scattering jet-black charcoal dust across pale chalk or sandy fields visibly darkens bare ground prior to canopy closure. If farmers leave char sitting unincorporated on the soil surface, that lowered reflectivity absorbs extra incoming solar radiation, offsetting as much as 20 percent of the net climate-cooling advantage achieved by sequestering the carbon—not the exaggerated 50 percent claimed by early worst-case models, yet far more consequential than speculative theories about airborne soot delaying autumn ripening or dark topsoil triggering anaerobic methane pulses. Deep rotary ploughing rapidly eliminates this surface-darkening loss."
+        },
+        {
+          "speaker": "Prof. Alistair Finch",
+          "text": "Consequently, voluntary carbon-removal registries have tightened verification protocols considerably. Rather than awarding credits merely on dry weight buried per hectare, accredited laboratories now quantify the molar ratio of hydrogen to organic carbon in each production batch, requiring a threshold strictly below 0.7 to prove that thermal aromatisation progressed far enough to guarantee multi-century geological stability."
+        },
+        {
+          "speaker": "Prof. Alistair Finch",
+          "text": "Notably, scaling biochar from boutique trials to gigatonne climate relevance runs headlong into finite biomass budgets. Felling intact natural forests to feed pyrolysis reactors would be carbon-negative nonsense; credible deployment must rely exclusively on genuine waste residues—nut shells, forestry brash, and sawmill offcuts. Yet those exact waste streams already face fierce industrial competition from district-heating plants and sustainable aviation fuel refineries, capping how much surplus feedstock can realistically be diverted into kilns."
+        },
+        {
+          "speaker": "Prof. Alistair Finch",
+          "text": "In conclusion, biochar should neither be marketed as a blanket replacement for synthetic nitrogen fertilisers across fertile temperate farmlands nor relegated exclusively to derelict industrial mine spoils. Its enduring strategic value emerges when policymakers align verifiable waste-stream biomass with degraded, acidic, or drought-prone arable soils—delivering auditable carbon sequestration alongside tangible resilience for vulnerable farming communities."
+        }
+      ],
+      "questions": [
+        {
+          "number": 31,
+          "type": "FILL_BLANK",
+          "prompt": "Molecular ring structures that protect pyrolysed biochar from rapid enzymatic breakdown: fused ______ rings (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "aromatic"
+          ],
+          "explanation": "Slow pyrolysis strips volatile hydrogen and oxygen atoms, locking carbon into fused aromatic rings that soil bacteria and fungi cannot easily cleave."
+        },
+        {
+          "number": 32,
+          "type": "FILL_BLANK",
+          "prompt": "Dissolved agricultural pollutants prevented from leaching into groundwater by biochar's charged micropores: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "nitrates"
+          ],
+          "explanation": "Phosphorus is unlocked from aluminium oxides rather than prevented from leaching; biochar's negatively charged surfaces specifically curb the washout of agricultural nitrates during heavy rains."
+        },
+        {
+          "number": 33,
+          "type": "MCQ",
+          "prompt": "Why did temperate European field trials generally show minimal crop-yield improvements after adding biochar?",
+          "options": [
+            "A. Winter freeze-thaw cycles fractured the carbon micropores before spring planting",
+            "B. Existing European arable soils were already fertile and close to neutral pH",
+            "C. Native earthworm colonies avoided char-treated furrows during summer droughts"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Existing European arable soils were already fertile and close to neutral pH"
+          ],
+          "explanation": "Prof. Finch states controlled rhizotron studies disproved both winter pore-shattering (A) and earthworm avoidance (C); temperate soils already have high fertility, clay minerals, and near-neutral pH, leaving little liming gain."
+        },
+        {
+          "number": 34,
+          "type": "FILL_BLANK",
+          "prompt": "Farm by-product recommended for pre-charging raw biochar to prevent seedling nutrient starvation: livestock ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "slurry"
+          ],
+          "explanation": "Broadcasting raw char straight from the kiln locks up ammonium; practitioners pre-charge it by co-composting with livestock slurry (or digestate) for two to three weeks."
+        },
+        {
+          "number": 35,
+          "type": "FILL_BLANK",
+          "prompt": "Toxic heavy metal highlighted as a contamination hazard when poor-quality waste wood is pyrolysed: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "cadmium"
+          ],
+          "explanation": "Alongside polycyclic hydrocarbons from low-temperature pits or painted demolition timber, Prof. Finch singles out cadmium as a heavy metal that can taint food-producing topsoil."
+        },
+        {
+          "number": 36,
+          "type": "MCQ",
+          "prompt": "What climatic drawback can occur if biochar is spread heavily on bare pale fields without prompt ploughing?",
+          "options": [
+            "A. Lower surface reflectance traps extra solar heat, reducing net cooling benefits",
+            "B. Airborne charcoal soot alters cloud formation and delays autumn grain ripening",
+            "C. Darker topsoil retains excess spring meltwater and stimulates methane emissions"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Lower surface reflectance traps extra solar heat, reducing net cooling benefits"
+          ],
+          "explanation": "Prof. Finch dismisses airborne soot delaying ripening (B) and anaerobic methane pulses (C) as speculative; the real albedo penalty is darkened bare ground absorbing extra solar radiation."
+        },
+        {
+          "number": 37,
+          "type": "FILL_BLANK",
+          "prompt": "Maximum share of net climate-cooling gains potentially offset by unploughed surface darkening: ______ percent (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "20"
+          ],
+          "explanation": "50 percent is rejected as an exaggerated early worst-case claim; unincorporated dark dust can offset as much as 20 percent of the net climate-cooling advantage."
+        },
+        {
+          "number": 38,
+          "type": "FILL_BLANK",
+          "prompt": "Chemical element measured relative to organic carbon by auditors to certify multi-century stability: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "hydrogen"
+          ],
+          "explanation": "Auditors move beyond simple dry tonnage and measure the molar ratio of hydrogen to organic carbon (requiring strictly below 0.7) to confirm deep aromatisation."
+        },
+        {
+          "number": 39,
+          "type": "FILL_BLANK",
+          "prompt": "Competing transport-energy sector vying for the same surplus agricultural biomass residues: sustainable ______ fuel (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "aviation"
+          ],
+          "explanation": "Alongside district-heating plants, sustainable aviation fuel refineries compete fiercely for genuine agricultural waste streams like nut shells and forestry brash."
+        },
+        {
+          "number": 40,
+          "type": "MCQ",
+          "prompt": "What overall conclusion does Prof. Finch draw about biochar's strategic place in global climate policy?",
+          "options": [
+            "A. It should replace synthetic nitrogen fertilisers across intensive temperate grain regions",
+            "B. It should be restricted exclusively to rehabilitating abandoned industrial mine sites",
+            "C. It delivers durable carbon burial best when waste biomass targets degraded farmlands"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. It delivers durable carbon burial best when waste biomass targets degraded farmlands"
+          ],
+          "explanation": "Prof. Finch explicitly rejects using biochar as a blanket fertiliser substitute on fertile temperate land (A) or confining it solely to derelict mine spoils (B), concluding its niche pairs verifiable waste biomass with degraded, acidic, or drought-prone arable soils (C)."
+        }
+      ]
+    }
+  ]
+}

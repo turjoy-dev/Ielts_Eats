@@ -1,0 +1,564 @@
+{
+  "mock_number": 18,
+  "exam_standard": "2026 CD-IELTS",
+  "pool_type": "full_mock",
+  "difficulty_tier": "hard_band9",
+  "slug": "academic-full-mock-18",
+  "title": "Reading Mock 18 — Victorian London Sewers, Tree-Ring Climatology & Gig Work Flexibility",
+  "exam_track": "Academic",
+  "duration_minutes": 60,
+  "passages_json": [
+    {
+      "id": "p1",
+      "title": "Passage 1: Joseph Bazalgette's Brick Embankment Sewers and Cholera Control (Q1–13)",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "By the middle of the nineteenth century, London's explosive demographic growth past two and a half million inhabitants had overwhelmed roughly two hundred thousand domestic cesspits scattered beneath basements and alleyways. Ironically, sanitary reform initially intensified the crisis. Following Edwin Chadwick's 1848 Public Health Act, widespread adoption of flushing water closets routed household effluent into ancient rain-drainage culverts that emptied directly into the tidal Thames—the very waterway from which several private water utilities still drew drinking supplies. Successive cholera epidemics in 1831–32, 1848–49, and 1853–54 claimed tens of thousands of Londoners across rich and impoverished parishes alike. Yet Treasury frugality and bickering municipal vestries stalled metropolitan drainage proposals until the scorching summer of 1858, remembered as the Great Stink, when putrid river odours forced parliamentary clerks at Westminster to drape windows in chloride-of-lime-soaked curtains and swiftly secured a three-million-pound loan for the Metropolitan Board of Works."
+        },
+        {
+          "label": "B",
+          "text": "A striking medical irony lies at the core of chief engineer Joseph Bazalgette's subsequent sanitary triumph. Although physician John Snow had mapped the 1854 Broad Street cholera cluster to a faecally contaminated Soho pump—and registrar William Farr later conceded the link between river water and mortality—Bazalgette, Chadwick, and most parliamentary commissioners still subscribed to the prevailing miasma doctrine. Under that orthodoxy, epidemic contagion travelled primarily through noxious airborne vapours exhaled by rotting mudflats and stagnant drains. Designing vast intercepting sewers to banish foul river odours therefore severed the faecal-oral transmission route of Vibrio cholerae almost by fortunate accident. Public-health historians highlight this epistemic paradox: monumental Victorian engineering extinguished metropolitan cholera decades before Robert Koch isolated the causative bacterium in 1883, not because its architects grasped microbiology, but because their hydraulic remedy for malodorous air physically separated domestic sewage from potable supplies and forced private water companies to relocate intakes upstream beyond tidal reach."
+        },
+        {
+          "label": "C",
+          "text": "Bazalgette's hydraulic scheme displayed extraordinary foresight in both geometry and material science. Rather than permitting hillside tributaries to discharge perpendicularly into the Thames, his crews excavated 83 miles of monumental brick intercepting sewers running parallel to the river across Northern High, Middle, and Low Level lines plus Southern counterparts, capturing 450 miles of main drains and thousands of street branches. Anticipating relentless urban expansion, he audaciously doubled the pipe bore calculated for contemporary population density, adopting egg-shaped tunnels whose narrowed bottom invert maintained self-scouring velocity even during dry summer troughs. Equally decisive was his insistence on replacing unreliable lime mortar with newly invented Portland cement. By subjecting every single barge shipment to rigorous on-site tensile strength trials and rejecting substandard batches outright, Bazalgette forged subterranean masonry vaults strong enough to convey London's wastewater more than a century and a half later."
+        },
+        {
+          "label": "D",
+          "text": "Threading the Northern Low Level interceptor through congested riverside alleys along the Strand and Fleet Street threatened astronomical land-purchase bills and years of paralysed commercial cartage. Bazalgette resolved this urban bottleneck through one of Victorian Britain's boldest civil feats: reclaiming 52 acres of fetid tidal foreshore behind monumental granite-faced river walls to create the Victoria, Albert, and Chelsea Embankments. Concealed inside these reclaimed riverfront promenades ran three vertically stacked utility corridors: the primary brick sewer at the base, a walkable subway accommodating gas mains and water pipes, and—beneath the Victoria Embankment—the cut-and-cover tunnel of London's pioneering Metropolitan District Railway. Simultaneously, constricting the river's sluggish breadth accelerated tidal currents, naturally scouring noxious silt banks while opening wide, plane-tree-lined thoroughfares that eased chronic east-west traffic gridlock across central London and gave the capital an architectural riverfront comparable to Haussmann's Paris."
+        },
+        {
+          "label": "E",
+          "text": "Because eastern London's low-lying marshes lay beneath high-tide levels, gravity alone could not propel effluent through the lower interceptors. Bazalgette therefore commissioned cathedral-like steam pumping stations at Abbey Mills, Crossness, Deptford, and Western—equipped with immense rotative beam engines built by James Watt & Co.—capable of hoisting sewage up to eleven metres into elevated outfall reservoirs. Massive sluice gates discharged untreated effluent strictly during the initial two hours of each outgoing ebb tide at Beckton and Crossness, roughly eleven miles downstream of London Bridge. Yet hydraulic relocation merely displaced ecological harm eastward. In September 1878, when the pleasure steamer Princess Alice sank directly opposite the Beckton outfall shortly after an evening release, more than six hundred passengers perished in anoxic, sewage-laden water—a tragedy that compelled authorities to install chemical precipitation works and deploy sludge steamers dumping solids in the North Sea."
+        },
+        {
+          "label": "F",
+          "text": "Epidemiological vindication arrived starkly during London's final major cholera outbreak in 1866. Fatalities clustered overwhelmingly inside an East End pocket supplied by the East London Water Company's unfiltered Old Ford reservoir—the sole metropolitan district not yet linked to Bazalgette's completed intercepting network. Once those remaining eastern branches were connected, epidemic cholera vanished permanently from the capital, even as continental ports such as Hamburg endured catastrophic outbreaks well into the 1890s. Today, however, Greater London's population nears nine million and impermeable asphalt accelerates storm runoff, causing combined Victorian sewers to spill diluted sewage into the Thames during intense downpours. Completing the 25-kilometre Thames Tideway tunnel deep beneath the riverbed remedies those overflows, yet its continued integration with Bazalgette's nineteenth-century brickwork underscores the enduring dividend of building civic infrastructure with generous spare capacity."
+        }
+      ],
+      "questions": [
+        {
+          "number": 1,
+          "type": "TFNG",
+          "prompt": "Legislation enacted in 1848 encouraging household flushing toilets inadvertently aggravated contamination of the Thames.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["TRUE"],
+          "explanation": "Paragraph A explains that following the 1848 Public Health Act, flushing water closets routed effluent through rain culverts straight into the Thames, intensifying the crisis."
+        },
+        {
+          "number": 2,
+          "type": "TFNG",
+          "prompt": "Joseph Bazalgette designed London's parallel intercepting drains chiefly because John Snow had persuaded him that cholera spread through drinking water.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["FALSE"],
+          "explanation": "Paragraph B states that despite Snow's 1854 findings, Bazalgette still adhered to the miasma doctrine and built the sewers to eliminate foul airborne vapours."
+        },
+        {
+          "number": 3,
+          "type": "TFNG",
+          "prompt": "Bazalgette reverted to traditional lime mortar after on-site tensile tests exposed flaws in Portland cement shipments.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["FALSE"],
+          "explanation": "Paragraph C notes Bazalgette replaced unreliable lime mortar with Portland cement, testing each barge shipment and rejecting substandard batches."
+        },
+        {
+          "number": 4,
+          "type": "TFNG",
+          "prompt": "Parliament paid private riverside wharf owners higher compensation than it awarded to investors in the Metropolitan District Railway.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["NOT GIVEN"],
+          "explanation": "Paragraph D mentions avoiding costly land purchases along riverside alleys and incorporating the railway tunnel, but never compares compensation paid to wharf owners and railway investors."
+        },
+        {
+          "number": 5,
+          "type": "TFNG",
+          "prompt": "During the 1866 cholera epidemic, deaths were heavily concentrated in an eastern sector not yet joined to Bazalgette's drainage grid.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["TRUE"],
+          "explanation": "Paragraph F reports that 1866 cholera fatalities clustered overwhelmingly in the East End pocket served by Old Ford reservoir, the sole district not yet linked to Bazalgette's network."
+        },
+        {
+          "number": 6,
+          "type": "FILL_BLANK",
+          "prompt": "Popular name for the foul-smelling summer crisis of 1858 that finally broke Westminster's funding deadlock: the ______ (NO MORE THAN TWO WORDS)",
+          "options": [],
+          "accepted_answers": ["Great Stink"],
+          "explanation": "Paragraph A refers to the scorching summer of 1858 as the Great Stink."
+        },
+        {
+          "number": 7,
+          "type": "FILL_BLANK",
+          "prompt": "Dominant nineteenth-century medical belief asserting that deadly outbreaks were transmitted via foul airborne vapours: ______ doctrine (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["miasma"],
+          "explanation": "Paragraph B states Bazalgette and most commissioners subscribed to the prevailing miasma doctrine."
+        },
+        {
+          "number": 8,
+          "type": "FILL_BLANK",
+          "prompt": "Total mileage of monumental brick intercepting tunnels excavated parallel to the Thames: ______ miles (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": ["83"],
+          "explanation": "Paragraph C states Bazalgette's crews excavated 83 miles of monumental brick intercepting sewers parallel to the river."
+        },
+        {
+          "number": 9,
+          "type": "FILL_BLANK",
+          "prompt": "Newly developed binding agent tested on every barge delivery for tensile strength prior to vault construction: ______ cement (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["Portland"],
+          "explanation": "Paragraph C details Bazalgette's insistence on newly invented Portland cement tested on every barge shipment."
+        },
+        {
+          "number": 10,
+          "type": "MCQ",
+          "prompt": "Why did Bazalgette build the Thames Embankments instead of digging the Northern Low Level sewer inland beneath existing streets?",
+          "options": [
+            "A. Clay subsoils beneath Fleet Street could not support arched masonry",
+            "B. Private water companies barred tunnelling near Soho pumping wells",
+            "C. Reclaiming tidal foreshore avoided prohibitive property buyouts and severe traffic disruption",
+            "D. Railway executives refused to fund subterranean excavation inland"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Reclaiming tidal foreshore avoided prohibitive property buyouts and severe traffic disruption"
+          ],
+          "explanation": "Paragraph D explains that routing inland along the Strand and Fleet Street threatened astronomical land-purchase bills and years of paralysed commercial cartage, prompting reclamation of tidal foreshore."
+        },
+        {
+          "number": 11,
+          "type": "MCQ",
+          "prompt": "What policy shift resulted directly from the 1878 sinking of the Princess Alice near the Beckton outfall?",
+          "options": [
+            "A. Authorities built chemical precipitation plants and shipped solid sludge out to sea",
+            "B. Parliament suspended construction on the Albert and Chelsea Embankments",
+            "C. Steam beam engines at Crossness were decommissioned in favour of gravity drains",
+            "D. Outfall sluice gates were opened during incoming tides to dilute effluent"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Authorities built chemical precipitation plants and shipped solid sludge out to sea"
+          ],
+          "explanation": "Paragraph E notes that the Princess Alice tragedy compelled authorities to install chemical precipitation works and deploy sludge steamers dumping solids in the North Sea."
+        },
+        {
+          "number": 12,
+          "type": "MCQ",
+          "prompt": "What broader lesson about public engineering does the writer draw from the modern Thames Tideway tunnel in Paragraph F?",
+          "options": [
+            "A. Brick drainage networks inevitably collapse once city populations exceed five million",
+            "B. Continental cities outperformed Victorian London in limiting heavy-rain overflows",
+            "C. Asphalt paving prevents diluted storm runoff from entering subterranean conduits",
+            "D. Oversizing core civic infrastructure creates lasting resilience across generations"
+          ],
+          "accepted_answers": [
+            "D",
+            "D. Oversizing core civic infrastructure creates lasting resilience across generations"
+          ],
+          "explanation": "Paragraph F notes that the Tideway tunnel's continued reliance on Bazalgette's brickwork underscores the enduring dividend of building civic infrastructure with generous spare capacity."
+        },
+        {
+          "number": 13,
+          "type": "MCQ",
+          "prompt": "What central paradox of Victorian public health is emphasized in Paragraph B?",
+          "options": [
+            "A. Robert Koch published his discovery of Vibrio cholerae before Soho's outbreak ended",
+            "B. Infrastructure inspired by an erroneous airborne-disease theory still blocked waterborne cholera",
+            "C. William Farr campaigned against intercepting sewers in favour of river filtration",
+            "D. Private water utilities deliberately drew clean supplies only during hot summers"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Infrastructure inspired by an erroneous airborne-disease theory still blocked waterborne cholera"
+          ],
+          "explanation": "Paragraph B highlights the epistemic paradox that building sewers to eliminate miasmic odours inadvertently severed waterborne faecal-oral cholera transmission."
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "title": "Passage 2: Dendrochronology Reconstructing Pre-Instrumental Megadroughts (Q14–26)",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Instrumental rain gauges and river-flow stations across western North America scarcely predate the late nineteenth century, leaving modern water managers to allocate contested basins—most famously the Colorado River—using an uncharacteristically wet baseline recorded in the early 1900s. Such brief meteorological records cannot capture low-frequency climatic swings that unfold across half a century or longer. To situate twenty-first-century aridification within deep hydrological time, palaeoclimatologists rely on dendrochronology: the quantitative analysis of annual growth rings preserved inside moisture-limited conifers such as Douglas fir, ponderosa pine, and millennial bristlecone pine. Because trees rooted on rocky, arid slopes translate winter and spring soil moisture directly into cellulose ring width, overlapping ring sequences spliced from living trunks, weathered dead snags, and Ancestral Puebloan architectural timbers yield continuous, calendar-exact hydroclimatic archives stretching back more than two thousand years."
+        },
+        {
+          "label": "B",
+          "text": "Simply counting concentric rings inward from bark to pith risks severe dating drift, since severely parched trees occasionally omit an annual growth layer altogether—producing a missing ring—or lay down deceptive false bands during erratic summer monsoon storms. Dendrochronologists eliminate such errors through cross-dating, aligning shared patterns of narrow marker years across dozens of trees within a catchment to anchor every increment to an exact calendar year. Before converting widths into drought indices, analysts must also remove a geometric biological artefact: as a trunk thickens over centuries, an equal volume of new wood wraps more thinly around a widening circumference, creating an age-related taper unrelated to precipitation. Statistical detrending curves strip out this geometric decline, yet aggressive curve fitting can inadvertently erase authentic multi-decade drying signals—a methodological pitfall known as the segment length curse. Newer regional-curve standardisation protocols mitigate this distortion by pooling hundreds of trees of overlapping ages across shared elevation bands."
+        },
+        {
+          "label": "C",
+          "text": "By synthesizing thousands of cross-dated chronologies calibrated against twentieth-century Palmer Drought Severity Index measurements, Edward Cook and colleagues constructed the North American Drought Atlas, a gridded annual record of summer soil moisture reaching back to 800 CE. The reconstruction overturned comfortable assumptions of climatic stationarity. Between roughly 800 and 1600 CE, the American Southwest experienced at least four extraordinary megadroughts—sustained arid regimes persisting twenty to forty years each—far surpassing the 1930s Dust Bowl in both duration and geographic sweep. Especially acute dry spells during the late twelfth and late thirteenth centuries coincided with widespread abandonment of Ancestral Puebloan cliff dwellings across Mesa Verde and Chaco Canyon, although archaeologists emphasize that prolonged drought interacted with shifting trade networks, social strife, and soil exhaustion rather than operating as a solitary deterministic force. Parallel reconstructions from Chile and monsoon Asia later confirmed that medieval oceanic teleconnections synchronised severe aridity across multiple continents."
+        },
+        {
+          "label": "D",
+          "text": "When hydroclimatologist Park Williams and collaborators extended tree-ring baselines through 2021, they identified the 2000–2021 period as the driest twenty-two-year span in western North America since at least 800 CE, eclipsing even the severe late-sixteenth-century megadrought. Crucially, ring widths do not merely track rainfall shortfalls; they integrate evaporative water loss amplified by warmer air, which desiccates mountain soils even during winters with near-normal snowpack. Combining dendroclimatic reconstructions with twenty-nine global climate models, Williams's team disentangled natural oceanic variability—chiefly persistent La Niña cooling across the tropical Pacific—from human-induced greenhouse forcing. Their attribution study found that anthropogenic warming raised regional temperatures by roughly 0.9 degrees Celsius, intensifying atmospheric thirst enough to drive approximately 42 percent of the observed soil-moisture deficit—effectively transforming a moderate natural dry cycle into an exceptional megadrought that persisted despite occasional wet winters."
+        },
+        {
+          "label": "E",
+          "text": "Conventional ring-width series nonetheless encounter blind spots in humid or tropical forests where rainfall seldom restricts radial growth, as well as in arid valleys where deep groundwater renders trees complacent. To sharpen seasonal fidelity, modern laboratories subdivide individual rings into earlywood and latewood zones, deploying X-ray densitometry to measure cell-wall thickness and distinguish winter snowpack deficits from summer monsoon failure. Simultaneously, mass spectrometry of stable oxygen and carbon isotopes preserved inside alpha-cellulose tracks stomatal conductance and atmospheric vapour pressure deficit even where radial width scarcely fluctuates. These geochemical archives also reveal physiological carbon-dioxide fertilization: higher ambient CO2 enables some conifers to conserve moisture by partially closing leaf pores, subtly muting ring-width shrinkage unless researchers explicitly adjust for heightened intrinsic water-use efficiency across post-industrial decades."
+        },
+        {
+          "label": "F",
+          "text": "Tree-ring reconstructions have forced a sobering reassessment across Western water bureaucracies whose interstate compacts rested on misleading twentieth-century abundance. When seven basin states signed the 1922 Colorado River Compact, delegates assumed annual virgin river flows averaged roughly 18 million acre-feet—a figure dendrochronology subsequently exposed as one of the wettest pluvial episodes of the past twelve centuries, compared with a true long-term mean closer to 14.5 million acre-feet. Embedding multi-century tree-ring ensembles within reservoir stress tests cannot forecast exact start dates of future droughts, yet it allows hydrologists to calculate severe tail-risk probabilities that brief instrumental series systematically mask. With Lake Mead and Lake Powell hovering near critical elevation thresholds that imperil hydropower turbines and municipal intakes serving forty million residents, dendrochronology has matured from an archaeological dating craft into an essential operational baseline for renegotiating water allocations across an aridifying continent."
+        }
+      ],
+      "questions": [
+        {
+          "number": 14,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the best heading for Paragraph B (Dendrochronology):",
+          "options": [
+            "i. Recalibrating river allocation treaties around multi-century hydrological reality",
+            "ii. Gridded records exposing multi-decade medieval arid epochs",
+            "iii. Why tropical timber archives predate North American conifer chronologies",
+            "iv. Methodological safeguards against dating drift and age-related width distortion",
+            "v. Attributing recent soil-moisture collapse exclusively to Pacific cooling cycles",
+            "vi. Cellular and isotopic techniques overcoming the limits of raw ring thickness"
+          ],
+          "accepted_answers": [
+            "iv",
+            "iv. Methodological safeguards against dating drift and age-related width distortion"
+          ],
+          "explanation": "Paragraph B explains cross-dating to counter missing/false rings and statistical detrending to correct geometric trunk-width tapering, along with the segment length curse."
+        },
+        {
+          "number": 15,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the best heading for Paragraph C (Dendrochronology):",
+          "options": [
+            "i. Recalibrating river allocation treaties around multi-century hydrological reality",
+            "ii. Gridded records exposing multi-decade medieval arid epochs",
+            "iii. Why tropical timber archives predate North American conifer chronologies",
+            "iv. Methodological safeguards against dating drift and age-related width distortion",
+            "v. Attributing recent soil-moisture collapse exclusively to Pacific cooling cycles",
+            "vi. Cellular and isotopic techniques overcoming the limits of raw ring thickness"
+          ],
+          "accepted_answers": [
+            "ii",
+            "ii. Gridded records exposing multi-decade medieval arid epochs"
+          ],
+          "explanation": "Paragraph C introduces the gridded North American Drought Atlas and its revelation of four 20-to-40-year megadroughts between 800 and 1600 CE."
+        },
+        {
+          "number": 16,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the best heading for Paragraph E (Dendrochronology):",
+          "options": [
+            "i. Recalibrating river allocation treaties around multi-century hydrological reality",
+            "ii. Gridded records exposing multi-decade medieval arid epochs",
+            "iii. Why tropical timber archives predate North American conifer chronologies",
+            "iv. Methodological safeguards against dating drift and age-related width distortion",
+            "v. Attributing recent soil-moisture collapse exclusively to Pacific cooling cycles",
+            "vi. Cellular and isotopic techniques overcoming the limits of raw ring thickness"
+          ],
+          "accepted_answers": [
+            "vi",
+            "vi. Cellular and isotopic techniques overcoming the limits of raw ring thickness"
+          ],
+          "explanation": "Paragraph E details X-ray densitometry of earlywood/latewood cells and stable isotope analysis of alpha-cellulose to move beyond ring-width blind spots."
+        },
+        {
+          "number": 17,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the best heading for Paragraph F (Dendrochronology):",
+          "options": [
+            "i. Recalibrating river allocation treaties around multi-century hydrological reality",
+            "ii. Gridded records exposing multi-decade medieval arid epochs",
+            "iii. Why tropical timber archives predate North American conifer chronologies",
+            "iv. Methodological safeguards against dating drift and age-related width distortion",
+            "v. Attributing recent soil-moisture collapse exclusively to Pacific cooling cycles",
+            "vi. Cellular and isotopic techniques overcoming the limits of raw ring thickness"
+          ],
+          "accepted_answers": [
+            "i",
+            "i. Recalibrating river allocation treaties around multi-century hydrological reality"
+          ],
+          "explanation": "Paragraph F examines how multi-century reconstructions exposed the overly optimistic 1922 Colorado River Compact and now guide reservoir stress tests and allocation renegotiations."
+        },
+        {
+          "number": 18,
+          "type": "TFNG",
+          "prompt": "Archaeologists largely concur that multi-decade drought alone caused the abandonment of Ancestral Puebloan settlements in the late 1200s.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["FALSE"],
+          "explanation": "Paragraph C explicitly notes archaeologists emphasize drought interacted with trade shifts, social strife, and soil exhaustion rather than acting as a solitary deterministic force."
+        },
+        {
+          "number": 19,
+          "type": "TFNG",
+          "prompt": "Park Williams's modelling suggests that without greenhouse warming, natural Pacific cooling would have produced a noticeably milder dry spell between 2000 and 2021.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["TRUE"],
+          "explanation": "Paragraph D reports anthropogenic warming accounted for roughly 42 percent of the observed soil-moisture deficit, turning a moderate natural dry cycle into an exceptional megadrought."
+        },
+        {
+          "number": 20,
+          "type": "TFNG",
+          "prompt": "X-ray densitometry of conifer cell walls was originally developed by federal engineers auditing Lake Mead storage levels.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["NOT GIVEN"],
+          "explanation": "Paragraph E describes modern laboratories using X-ray densitometry and Paragraph F mentions Lake Mead, but nowhere does the passage state who invented X-ray densitometry."
+        },
+        {
+          "number": 21,
+          "type": "FILL_BLANK",
+          "prompt": "Term for the analytical hazard where aggressive statistical detrending removes authentic multi-decade drying signals: the ______ (NO MORE THAN THREE WORDS)",
+          "options": [],
+          "accepted_answers": ["segment length curse"],
+          "explanation": "Paragraph B names the accidental removal of multi-decade drying signals by aggressive detrending the segment length curse."
+        },
+        {
+          "number": 22,
+          "type": "FILL_BLANK",
+          "prompt": "Estimated share of the 2000–2021 western North American soil-moisture deficit attributable to human-induced warming: approximately ______ percent (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": ["42"],
+          "explanation": "Paragraph D states anthropogenic warming accounted for approximately 42 percent of the observed soil-moisture deficit."
+        },
+        {
+          "number": 23,
+          "type": "FILL_BLANK",
+          "prompt": "True long-term average annual Colorado River virgin flow indicated by tree-ring archives: closer to ______ million acre-feet (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": ["14.5"],
+          "explanation": "Paragraph F contrasts the 1922 assumption of 18 million acre-feet with a true long-term mean closer to 14.5 million acre-feet."
+        },
+        {
+          "number": 24,
+          "type": "MCQ",
+          "prompt": "Why must analysts apply statistical detrending to raw conifer ring widths before inferring past drought severity?",
+          "options": [
+            "A. Ancient bristlecone pines halt cellulose production after five hundred years",
+            "B. Expanding trunk girth naturally thins each successive annual wood layer regardless of rain",
+            "C. Monsoon storms leach outer rings from weathered dead snags",
+            "D. Deep valley groundwater reverses the seasonal order of earlywood and latewood"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Expanding trunk girth naturally thins each successive annual wood layer regardless of rain"
+          ],
+          "explanation": "Paragraph B explains that as a trunk thickens over centuries, an equal volume of new wood wraps more thinly around a widening circumference, creating a geometric age-related taper unrelated to precipitation."
+        },
+        {
+          "number": 25,
+          "type": "MCQ",
+          "prompt": "How can elevated atmospheric carbon dioxide distort conventional tree-ring drought estimates, according to Paragraph E?",
+          "options": [
+            "A. It prevents stable oxygen isotopes from binding inside alpha-cellulose",
+            "B. It accelerates termite decay in Ancestral Puebloan roof beams",
+            "C. It causes moisture-limited trees to skip rings even during wet pluvial winters",
+            "D. It helps conifers conserve water through narrower leaf pores, softening ring shrinkage"
+          ],
+          "accepted_answers": [
+            "D",
+            "D. It helps conifers conserve water through narrower leaf pores, softening ring shrinkage"
+          ],
+          "explanation": "Paragraph E notes higher ambient CO2 allows some conifers to conserve moisture by partially closing leaf pores, subtly muting ring-width shrinkage unless adjusted for water-use efficiency."
+        },
+        {
+          "number": 26,
+          "type": "MCQ",
+          "prompt": "What core flaw undermined the 1922 Colorado River Compact, as exposed by dendrochronology?",
+          "options": [
+            "A. Drafters mistook an anomalously wet historical window for normal river supply",
+            "B. Basin states omitted agricultural irrigation from virgin-flow accounting",
+            "C. Early twentieth-century gauges under-recorded snowpack melt in rocky headwaters",
+            "D. Negotiators relied on Puebloan timber records rather than modern stream measurements"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Drafters mistook an anomalously wet historical window for normal river supply"
+          ],
+          "explanation": "Paragraph A and Paragraph F explain that the 1922 Compact assumed 18 million acre-feet based on an unusually wet early-1900s pluvial episode rather than the ~14.5 million acre-foot long-term mean."
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "title": "Passage 3: Algorithmic Dispatch and Income Volatility in Platform Gig Economies (Q27–40)",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Ride-hailing and on-demand delivery platforms routinely market app-mediated labour as an unprecedented liberation from rigid nine-to-five timetables, enabling couriers and drivers to log on whenever caregiving duties or second jobs allow. Economists Keith Chen, Judith Chevalier, and Emily Oehlsen confirmed through extensive Uber transaction datasets that drivers indeed capture measurable economic surplus from hour-to-hour scheduling flexibility compared with fixed-shift taxi leases, particularly parents and students balancing irregular commitments. Yet sociologists and workplace scholars contend that celebrating entry-and-exit freedom obscures a profound shift in managerial control. Once a worker taps online, opaque automated dispatch engines dictate task assignment, route sequencing, dynamic pricing multipliers, and customer-rating penalties—exercising what researcher Alex Rosenblat has termed algorithmic management, a mode of continuous remote supervision that steers worker conduct without traditional human supervisors."
+        },
+        {
+          "label": "B",
+          "text": "In classical spot markets, self-employed contractors evaluate the expected net profit of each job before committing time and equipment. Across numerous ride-hailing and courier apps, however, dispatch screens deliberately withhold vital contract details—including exact drop-off destinations, verified tip amounts, or unpaid restaurant waiting times—until after a worker accepts an offer, an interface pattern critics call blind dispatch. Reinforcing this information asymmetry, routing software penalizes low acceptance ratios by restricting access to lucrative peak-demand zones or revoking eligibility for priority queues. Legal scholar Veena Dubal consequently argues that platform operators practise algorithmic wage discrimination: two drivers performing identical journeys along the same street at the same minute can receive divergent base payouts computed from personalized behavioural profiles estimating each worker's lowest tolerable reservation wage, eroding transparent piece-rate bargaining altogether."
+        },
+        {
+          "label": "C",
+          "text": "Recruitment advertisements habitually showcase attractive gross earnings per active hour—counting strictly the minutes spent conveying a rider or parcel. Independent audits across New York, London, and Melbourne expose a far tighter net reality once unpaid idle intervals, cruising between drop-offs—known as deadhead mileage—vehicle depreciation, commercial insurance, and self-employment payroll taxes are subtracted. Because dynamic surge multipliers materialize abruptly and vanish within minutes as drivers converge on glowing heat maps, weekly take-home pay swings erratically even for full-time workers maintaining steady fifty-hour schedules. Financial-diary research demonstrates that this income volatility exacts a steep secondary penalty: households unable to verify stable monthly cash flow struggle to access mainstream credit, postpone routine vehicle repairs, and increasingly turn to fee-bearing instant-payout advances supplied by the platforms themselves, quietly transferring working-capital risk downward onto individual balance sheets."
+        },
+        {
+          "label": "D",
+          "text": "Even when platforms avoid compulsory shift rosters, interface designers deploy psychological nudges borrowed from behavioural economics and video-game architecture to steer labour supply toward low-margin off-peak hours. Mechanisms such as quest bonuses—requiring sixty completed trips before Sunday midnight—alongside forward-dispatch prompts that queue another fare seconds before the current ride finishes exploit loss aversion and sunk-cost bias. Field telemetry shows that drivers pursuing a bonus cutoff routinely stay logged on during torrential rain or sluggish late-night troughs when net hourly pay falls below statutory floors, solely to avoid forfeiting accumulated trip tallies. Moreover, opaque automated deactivation warnings triggered by brief customer-rating dips deter workers from declining unsafe or unprofitable requests. Critics therefore describe platform flexibility as fundamentally asymmetrical: companies secure instantaneous elastic capacity to absorb volatile consumer demand, whereas workers must drive precisely when algorithms signal scarcity—typically evenings, weekends, and holidays—to preserve viable margins."
+        },
+        {
+          "label": "E",
+          "text": "Confronted with mounting evidence of sub-minimum net pay and fragile social protection, jurisdictions have pursued sharply contrasting regulatory models. In 2019, New York City introduced a minimum-pay utilization formula tying per-minute and per-mile rates to fleet-wide active engagement, compelling ride-hailing firms to internalize the cost of saturating streets with idle cars; econometric evaluations by James Parrott and Michael Reich found driver earnings climbed appreciably without triggering the severe ridership collapse platforms had forecast. Conversely, Spain's 2021 Riders' Law presumed food-delivery couriers to be statutory employees and required algorithmic transparency disclosures to unions, while the United Kingdom's Supreme Court upheld an intermediate worker category granting Uber drivers minimum wage and holiday accrual while logged on. Industry-sponsored analyses nevertheless caution that rigid reclassification or elevated wage floors may induce platforms to restrict open onboarding, enforce scheduled shift lockouts, and curtail the ad-hoc flexibility prized by part-time supplemental earners across tight municipal labour markets."
+        },
+        {
+          "label": "F",
+          "text": "Escaping the polarized stalemate between precarious independent contracting and inflexible conventional employment requires uncoupling social security from single-employer tenure. Policy analysts increasingly propose a dual institutional framework: first, enforceable algorithmic-transparency statutes guaranteeing upfront trip pay, full destination disclosure, and independent appeals over automated account deactivations; second, multi-platform portable benefits accounts financed through pro-rata per-trip contributions funding paid sick leave, occupational injury cover, and pensions regardless of which app a courier opens in a given hour. Pilot funds operating in Washington State and Black Car injury schemes in New York suggest that multi-firm pooling can remain administratively lean without undermining multi-apping freedom. Ultimately, the evolution of platform gig work is neither an inescapable mandate of smartphone algorithms nor an effortlessly benign marketplace triumph. Instead, it reflects deliberate governance choices determining whether automated coordination merely shifts demand volatility onto vulnerable households, or whether authentic scheduling autonomy can coexist with predictable, dignified livelihoods."
+        }
+      ],
+      "questions": [
+        {
+          "number": 27,
+          "type": "YNNG",
+          "prompt": "The writer accepts that quantitative study of Uber records established genuine financial benefits for drivers able to vary their working hours.",
+          "options": ["YES", "NO", "NOT GIVEN"],
+          "accepted_answers": ["YES"],
+          "explanation": "Paragraph A cites Chen, Chevalier, and Oehlsen's Uber dataset findings confirming drivers capture measurable economic surplus from hour-to-hour scheduling flexibility."
+        },
+        {
+          "number": 28,
+          "type": "YNNG",
+          "prompt": "Personalized algorithmic pricing ensures that any two drivers carrying passengers across the same route simultaneously receive equal base pay.",
+          "options": ["YES", "NO", "NOT GIVEN"],
+          "accepted_answers": ["NO"],
+          "explanation": "Paragraph B cites Veena Dubal's concept of algorithmic wage discrimination, noting two drivers on identical simultaneous journeys can receive divergent base payouts."
+        },
+        {
+          "number": 29,
+          "type": "YNNG",
+          "prompt": "Promotional earnings claims published by gig platforms faithfully account for unpaid cruising time and commercial vehicle upkeep.",
+          "options": ["YES", "NO", "NOT GIVEN"],
+          "accepted_answers": ["NO"],
+          "explanation": "Paragraph C contrasts recruitment advertisements emphasizing gross active-hour figures against independent audits that deduct deadhead mileage, idle intervals, depreciation, and insurance."
+        },
+        {
+          "number": 30,
+          "type": "YNNG",
+          "prompt": "Following Spain's 2021 Riders' Law, international courier apps permanently withdrew their food-delivery fleets from Madrid.",
+          "options": ["YES", "NO", "NOT GIVEN"],
+          "accepted_answers": ["NOT GIVEN"],
+          "explanation": "Paragraph E describes Spain's 2021 Riders' Law presuming employee status and requiring algorithmic transparency, but never mentions courier apps exiting Madrid."
+        },
+        {
+          "number": 31,
+          "type": "YNNG",
+          "prompt": "The writer maintains that whether gig work delivers fair livelihoods depends on deliberate regulatory design rather than immutable software logic.",
+          "options": ["YES", "NO", "NOT GIVEN"],
+          "accepted_answers": ["YES"],
+          "explanation": "Paragraph F concludes that platform gig work is not an inescapable mandate of smartphone algorithms, but reflects deliberate governance choices."
+        },
+        {
+          "number": 32,
+          "type": "FILL_BLANK",
+          "prompt": "Term coined by Alex Rosenblat for continuous remote supervision exercised through app dispatch software: ______ (NO MORE THAN TWO WORDS)",
+          "options": [],
+          "accepted_answers": ["algorithmic management"],
+          "explanation": "Paragraph A states researcher Alex Rosenblat termed this continuous remote supervision algorithmic management."
+        },
+        {
+          "number": 33,
+          "type": "FILL_BLANK",
+          "prompt": "Term used for unpaid travel spent cruising between passenger or parcel drop-off points: ______ mileage (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["deadhead"],
+          "explanation": "Paragraph C refers to cruising between drop-offs as deadhead mileage."
+        },
+        {
+          "number": 34,
+          "type": "FILL_BLANK",
+          "prompt": "Psychological bias exploited alongside sunk-cost bias by trip-quota quest bonuses: ______ (NO MORE THAN TWO WORDS)",
+          "options": [],
+          "accepted_answers": ["loss aversion"],
+          "explanation": "Paragraph D states quest bonuses and forward-dispatch prompts exploit loss aversion and sunk-cost bias."
+        },
+        {
+          "number": 35,
+          "type": "FILL_BLANK",
+          "prompt": "Year in which New York City adopted a fleet-utilization minimum-pay formula for ride-hailing drivers: ______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": ["2019"],
+          "explanation": "Paragraph E notes that in 2019 New York City introduced its minimum-pay utilization formula."
+        },
+        {
+          "number": 36,
+          "type": "MCQ",
+          "prompt": "What main drawback of blind dispatch interfaces is highlighted in Paragraph B?",
+          "options": [
+            "A. Passengers cannot verify driver ratings before confirming a booking",
+            "B. Workers are legally forbidden from subscribing to competing delivery apps",
+            "C. Workers must accept jobs without seeing key terms determining net profitability",
+            "D. Navigation algorithms systematically route couriers along congested toll roads"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Workers must accept jobs without seeing key terms determining net profitability"
+          ],
+          "explanation": "Paragraph B explains that blind dispatch withholds drop-off destinations, verified tips, and unpaid wait times until after acceptance, preventing workers from judging profitability upfront."
+        },
+        {
+          "number": 37,
+          "type": "MCQ",
+          "prompt": "According to financial-diary research cited in Paragraph C, what secondary financial strain stems from volatile weekly gig pay?",
+          "options": [
+            "A. Workers face hurdles securing standard credit and rely on fee-charging cash advances",
+            "B. Drivers automatically forfeit commercial motor insurance coverage during slow months",
+            "C. Dynamic heat maps prevent couriers from deducting depreciation on tax returns",
+            "D. Full-time operators cut their weekly logged hours in half to stabilize earnings"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Workers face hurdles securing standard credit and rely on fee-charging cash advances"
+          ],
+          "explanation": "Paragraph C notes households with unstable cash flow struggle to access mainstream credit, postpone car repairs, and turn to fee-bearing instant-payout advances from platforms."
+        },
+        {
+          "number": 38,
+          "type": "MCQ",
+          "prompt": "Why do critics in Paragraph D characterize app-based scheduling flexibility as asymmetrical?",
+          "options": [
+            "A. Only newly onboarded couriers qualify for weekend quest incentives",
+            "B. Automated timers erase trip bonuses whenever weather conditions deteriorate",
+            "C. Dispatch software locks drivers online after a forward-dispatch offer appears",
+            "D. Firms obtain instant labour elasticity while workers must chase peak scarcity windows to earn viable margins"
+          ],
+          "accepted_answers": [
+            "D",
+            "D. Firms obtain instant labour elasticity while workers must chase peak scarcity windows to earn viable margins"
+          ],
+          "explanation": "Paragraph D explains that platforms enjoy instantaneous elastic capacity while workers must drive during evenings, weekends, and holidays when algorithms signal scarcity to protect margins."
+        },
+        {
+          "number": 39,
+          "type": "MCQ",
+          "prompt": "What trade-off do industry-sponsored studies warn about regarding strict employee reclassification in Paragraph E?",
+          "options": [
+            "A. Transparency disclosures would expose private customer payment credentials to unions",
+            "B. Higher mandatory wage floors could push platforms to cap onboarding and impose shift lockouts",
+            "C. Fleet utilization rules caused passenger ridership in New York City to collapse permanently",
+            "D. Intermediate worker status bars courts from granting paid holiday entitlements"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Higher mandatory wage floors could push platforms to cap onboarding and impose shift lockouts"
+          ],
+          "explanation": "Paragraph E reports industry-sponsored analyses warning that rigid reclassification or elevated wage floors may induce platforms to restrict open onboarding and enforce scheduled shift lockouts."
+        },
+        {
+          "number": 40,
+          "type": "MCQ",
+          "prompt": "Which dual policy approach does the writer endorse in Paragraph F to reconcile worker autonomy with income security?",
+          "options": [
+            "A. Outlawing dynamic surge pricing while subsidizing fixed-shift municipal taxis",
+            "B. Replacing private gig platforms with state-operated courier cooperatives",
+            "C. Combining statutory dispatch-transparency rules with multi-platform portable benefit funds",
+            "D. Permitting personalized reservation-wage pricing in return for annual fuel grants"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Combining statutory dispatch-transparency rules with multi-platform portable benefit funds"
+          ],
+          "explanation": "Paragraph F advocates pairing enforceable algorithmic-transparency statutes with multi-platform portable benefits accounts funded by pro-rata per-trip contributions."
+        }
+      ]
+    }
+  ]
+}

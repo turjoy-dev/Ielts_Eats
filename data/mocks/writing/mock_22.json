@@ -1,0 +1,48 @@
+{
+  "mock_number": 22,
+  "slug": "writing-academic-mock-22",
+  "title": "Academic Writing Mock 22: Lithium Battery Recycling & Circular Economy",
+  "exam_track": "Academic",
+  "pool_type": "full_mock",
+  "difficulty_tier": "standard",
+  "duration_minutes": 60,
+  "task1": {
+    "slug": "t1-m22-lithium-battery-hydrometallurgical-recycling",
+    "task_type": "TASK_1",
+    "exam_track": "Academic",
+    "pool_type": "full_mock",
+    "difficulty_tier": "standard",
+    "category": "Process",
+    "title": "Hydrometallurgical Recycling of Spent Electric-Vehicle Lithium-Ion Batteries",
+    "prompt_text": "The diagram illustrates the seven sequential stages of a closed-loop hydrometallurgical process used to recover battery-grade metals from end-of-life electric-vehicle lithium-ion battery packs.\n\nSummarize the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.",
+    "chart_data_json": {
+      "type": "process",
+      "caption": "Closed-Loop Hydrometallurgical EV Lithium-Ion Battery Recycling Workflow",
+      "is_cycle": true,
+      "steps": [
+        "1. Safe Electrical Discharge & Pack Dismantling: Spent EV battery packs are drained of residual voltage in conductive brine baths before automated robots remove outer aluminium casings and wiring looms.",
+        "2. Inert-Atmosphere Mechanical Shredding: Individual battery modules are crushed inside a nitrogen-purged chamber to prevent thermal runaway while volatile organic electrolytes are condensed and captured.",
+        "3. Density Separation & Black-Mass Sieving: Air classifiers and vibrating screens separate copper foil, aluminium fragments, and plastic separators from the fine dark electrode powder known as black mass.",
+        "4. Acid Leaching & Reagent Dissolving: The black mass is agitated in warm sulphuric acid mixed with hydrogen peroxide, dissolving over 96% of lithium, cobalt, nickel, and manganese ions into solution while filtering out inert graphite.",
+        "5. Selective Solvent Extraction: Multi-stage organic extractants isolate cobalt sulphate, nickel sulphate, and manganese sulphate sequentially by adjusting liquid pH levels.",
+        "6. Lithium Carbonate Precipitation: Sodium carbonate is added to the remaining purified brine so battery-grade lithium carbonate crystallises out, while process water is neutralised and recirculated to Stage 4.",
+        "7. Cathode Precursor Resynthesis: Recovered high-purity metal salts are co-precipitated directly into fresh cathode active material for new electric-vehicle battery cells."
+      ]
+    },
+    "min_words": 150,
+    "recommended_minutes": 20
+  },
+  "task2": {
+    "slug": "t2-m22-ewaste-manufacturer-vs-consumer-responsibility",
+    "task_type": "TASK_2",
+    "exam_track": "Academic",
+    "pool_type": "full_mock",
+    "difficulty_tier": "standard",
+    "category": "Discussion (Both Views)",
+    "title": "Manufacturer Take-Back Mandates vs Consumer Responsibility for Electronic Waste",
+    "prompt_text": "Discarded smartphones, laptops, and rechargeable batteries represent one of the fastest-growing hazardous waste streams worldwide. Some environmental policymakers contend that electronics manufacturers should bear full legal and financial responsibility for collecting and recycling every device they sell. Others argue that lasting progress depends primarily on consumers keeping devices longer and paying refundable disposal deposits at purchase.\n\nDiscuss both these views and give your own opinion.\n\nWrite at least 250 words.",
+    "chart_data_json": null,
+    "min_words": 250,
+    "recommended_minutes": 40
+  }
+}

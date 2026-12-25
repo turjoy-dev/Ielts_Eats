@@ -1,0 +1,501 @@
+{
+  "mock_number": 24,
+  "exam_standard": "2026 CD-IELTS",
+  "pool_type": "practice_bank",
+  "difficulty_tier": "hard_band9",
+  "slug": "academic-hard-practice-24",
+  "title": "Hard Practice 24 — Roman Fulling Workshops, Magnetosphere Reconnection & Metacognitive Illusions",
+  "exam_track": "Academic",
+  "duration_minutes": 60,
+  "passages_json": [
+    {
+      "id": "p1",
+      "title": "Passage 1: Alkaline Fuller's Earth Scouring and Urban Zoning of Pompeii Laundries (Q1–13)",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Buried beneath four metres of volcanic lapilli during the AD 79 eruption of Mount Vesuvius, the Roman town of Pompeii preserves the Mediterranean world's finest material record of ancient textile finishing and commercial laundering. Known in Latin as fullonicae, fulling workshops performed a dual industrial function indispensable to civic respectability across Campania. Freshly woven woollen cloth arrived from domestic looms stiff, coarse, and saturated with natural sheep grease—lanolin—alongside starch pastes applied to strengthen warp threads during weaving. Fullers systematically scoured, compacted, and softened these unfinished bolts before tailoring while simultaneously cleaning heavily worn citizens' garments, above all the voluminous white woollen togas mandatory for municipal magistracies, judicial hearings, and public sacrifices. Because social rank in imperial Italy remained legible primarily through spotless pleated drapery, professional fulling underpinned the visual hierarchy of Roman urban dress rather than occupying the margins of commerce."
+        },
+        {
+          "label": "B",
+          "text": "The chemical heart of the workshop unfolded inside recessed masonry treading stalls known as saltus fullonicus, where labourers trampled submerged textiles barefoot inside sunken tubs filled with warm water, fermented human urine, and imported mineral clay. Collected systematically from roadside terracotta amphorae and public latrines—a supply chain lucrative enough to inspire Emperor Vespasian's notorious fiscal levy, the vectigal urinae—aged urine released dissolved ammonium carbonate that yielded a mild alkaline bath. This controlled alkalinity saponified stubborn lanolin lipids into water-soluble soaps without subjecting delicate wool keratin fibres to the caustic scorching caused by concentrated wood-ash lye. Simultaneously, fullers kneaded in creta fullonica, a calcium-rich montmorillonite clay quarried in Umbria and on the Aegean island of Cimolos, whose microscopic layered platelets electrostatically adsorbed suspended grime, sweat salts, and loosened oils straight out of the weave while brightening dull fleece."
+        },
+        {
+          "label": "C",
+          "text": "Once alkaline scouring loosened embedded contaminants, drenched fabrics passed into stepped rows of waterproof plaster-lined rinsing basins fed continuously by pressurised municipal aqueduct lead pipes. Hydraulic engineering inside larger Pompeian complexes exploited counter-current water flow: fresh inflow entered the final, cleanest tank first and spilled progressively through carved stone overflow channels into successively dirtier tubs, maximising detergent removal while conserving precious urban water supply during dry Campanian summers. Wet woollens were then suspended over timber crossbeams, combed vigorously with spiky teasel seed heads or mounted hedgehog pelts to raise a dense insulating nap, and cropped level with heavy iron shears. Exclusively white garments underwent additional bleaching over woven wicker cages draped above smouldering sulphur braziers—a treatment strictly avoided for coloured textiles because sulphur dioxide stripped organic vegetable dyes—before wooden screw presses flattened the cloth to a crisp glossy sheen."
+        },
+        {
+          "label": "D",
+          "text": "Throughout much of the twentieth century, classical historians assumed that pungent urine vats and acrid sulphur fumes forced Roman municipalities to banish fulling establishments to impoverished outer suburbs. Systematic spatial-archaeological mapping by scholar Miko Flohr across all 11 securely identified Pompeian fulleries has decisively overturned that tidy textbook assumption. Rather than clinging to neglected back-alley margins, major workshops such as the celebrated Fullonica of Stephanus fronted directly onto the Via dell'Abbondanza, Pompeii's busiest commercial thoroughfare, standing shoulder to shoulder with bakeries, hot-food counters, wine bars, and affluent atrium residences. Crucially, no surviving municipal charter, juristic digest, or epigraphic decree from Roman Italy mentions formal zoning ordinances segregating laundries from residential quarters. Instead, workshop proprietors weighed immediate visibility to wealthy toga-wearing patrons and proximity to high-pressure aqueduct distribution towers against steep street-front rents, embedding industrial cleaning squarely inside the civic core."
+        },
+        {
+          "label": "E",
+          "text": "Reconciling this central placement with scathing epigrams by Roman satirists such as Martial—who lampooned the sharp stench of stale urine and choking sulphur—requires examining hydraulic disposal infrastructure rather than literary caricature alone. Excavations of Pompeian drainage conduits demonstrate that well-capitalised fulleries did not tip foul scouring liquor straight across pedestrian flagstones; watertight mortar-lined settling basins trapped heavy lanolin sludge before diluted overflow drained quietly into masonry street sewers or sub-floor soakaways beneath courtyard pavements. Experimental chemical reconstructions further indicate that fermented urine heavily diluted in rinsing vats and bound by adsorptive montmorillonite clay emitted far less pervasive odour than decomposing animal hides. Indeed, Pompeii's leather tanneries genuinely clustered beside the outer Porta Stabia fortifications, confirming that Roman urban dwellers selectively marginalised putrefactive slaughter by-products while tolerating routine, comparatively contained textile-finishing smells."
+        },
+        {
+          "label": "F",
+          "text": "Architectural stratigraphy inside Pompeii's larger fulling complexes also dismantles the persistent notion that laundries were run solely by low-status marginalised artisans operating on meagre capital. Following the destructive regional earthquake of AD 62, several aristocratic families retrofitted formerly grand peristyle courtyards inside elite townhouses into multi-basin industrial rinsing suites while retaining finely painted reception rooms nearby—material evidence that patrician landlords either financed fulling operations directly or leased prime domestic footprints to prosperous guild contractors. Fresco panels excavated from the Fullonica of Veranius Hypsaeus proudly depict bustling workers displaying freshly pressed white togas under the tutelage of Minerva, patron goddess of skilled craft and commercial prosperity. Viewed through combined chemical, hydraulic, and spatial evidence, Pompeii's fulleries emerge as technically sophisticated, capital-intensive service enterprises that challenge modern scholarship projecting nineteenth-century industrial zoning onto ancient Mediterranean cities."
+        }
+      ],
+      "questions": [
+        {
+          "number": 1,
+          "type": "TFNG",
+          "prompt": "Roman fulleries processed woollen textiles exclusively to launder garments that had already grown dirty through everyday wear.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["FALSE"],
+          "explanation": "Paragraph A explains that fullonicae served a dual role: scouring, compacting, and softening freshly woven cloth laden with lanolin and weaving starch as well as cleaning worn garments."
+        },
+        {
+          "number": 2,
+          "type": "TFNG",
+          "prompt": "Alkaline fermented urine removed natural fleece oils without inflicting the chemical burn associated with wood-ash lye.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["TRUE"],
+          "explanation": "Paragraph B states that dissolved ammonium carbonate saponified lanolin lipids into soluble soaps without subjecting wool keratin fibres to the caustic scorching caused by wood-ash lye."
+        },
+        {
+          "number": 3,
+          "type": "TFNG",
+          "prompt": "Fullers routinely placed dyed woollen robes over burning sulphur containers to preserve the vibrancy of their plant pigments.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["FALSE"],
+          "explanation": "Paragraph C specifies that sulphur bleaching was reserved exclusively for white garments and strictly avoided for coloured cloth because sulphur dioxide stripped organic vegetable dyes."
+        },
+        {
+          "number": 4,
+          "type": "TFNG",
+          "prompt": "Labourers employed at the Fullonica of Stephanus received smaller daily payments than bakers working along the same commercial street.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["NOT GIVEN"],
+          "explanation": "Paragraph D places the Fullonica of Stephanus beside bakeries on the Via dell'Abbondanza, but provides no comparison of wages paid to workers in either trade."
+        },
+        {
+          "number": 5,
+          "type": "TFNG",
+          "prompt": "Archaeological finds show that Pompeian leather-tanning sites were located closer to the perimeter city walls than major fulling shops.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["TRUE"],
+          "explanation": "Paragraph E contrasts centrally placed fulleries with leather tanneries, which genuinely clustered beside Pompeii's outer Porta Stabia fortifications."
+        },
+        {
+          "number": 6,
+          "type": "FILL_BLANK",
+          "prompt": "Natural sheep grease coating newly woven cloth that alkaline scouring converted into soluble soap: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["lanolin"],
+          "explanation": "Paragraph A identifies natural sheep grease as lanolin, and Paragraph B describes how alkaline baths saponified lanolin lipids."
+        },
+        {
+          "number": 7,
+          "type": "FILL_BLANK",
+          "prompt": "Delicate wool protein fibres protected from caustic scorching by using mild ammonium carbonate instead of lye: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["keratin"],
+          "explanation": "Paragraph B notes that mild alkaline urine baths avoided subjecting delicate wool keratin fibres to caustic scorching."
+        },
+        {
+          "number": 8,
+          "type": "FILL_BLANK",
+          "prompt": "Spiky plant seed heads brushed across damp woollen cloth alongside hedgehog pelts to raise a thick nap: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["teasel"],
+          "explanation": "Paragraph C reports that wet woollens were combed with spiky teasel seed heads or mounted hedgehog pelts to raise an insulating nap."
+        },
+        {
+          "number": 9,
+          "type": "FILL_BLANK",
+          "prompt": "Total count of firmly authenticated Pompeian fulleries plotted in Miko Flohr's spatial-archaeological study: ______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": ["11"],
+          "explanation": "Paragraph D states that Miko Flohr conducted spatial-archaeological mapping across all 11 securely identified Pompeian fulleries."
+        },
+        {
+          "number": 10,
+          "type": "FILL_BLANK",
+          "prompt": "Natural disaster in AD 62 after which several wealthy Pompeian families converted courtyard homes into rinsing complexes: an ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["earthquake"],
+          "explanation": "Paragraph F notes that following the destructive regional earthquake of AD 62, aristocratic families retrofitted grand peristyle courtyards into industrial rinsing suites."
+        },
+        {
+          "number": 11,
+          "type": "MCQ",
+          "prompt": "How did larger Pompeian fulleries conserve municipal aqueduct supply during rinsing in Paragraph C?",
+          "options": [
+            "A. By collecting rainwater from roof gutters into subterranean lead cisterns",
+            "B. By boiling spent urine baths to recover distilled steam for final washing",
+            "C. By channelling clean water into the final rinse tank before letting it cascade into dirtier basins",
+            "D. By restricting wet scouring to winter months when volcanic springs flowed fastest"
+          ],
+          "accepted_answers": ["C", "C. By channelling clean water into the final rinse tank before letting it cascade into dirtier basins"],
+          "explanation": "Paragraph C explains that counter-current water flow fed fresh aqueduct inflow into the cleanest final basin first before spilling through overflow channels into dirtier tubs."
+        },
+        {
+          "number": 12,
+          "type": "MCQ",
+          "prompt": "Why does Paragraph E caution against relying solely on Roman satirical poetry to judge neighbourhood tolerance of fulleries?",
+          "options": [
+            "A. Settling tanks, closed drains, and adsorptive clay kept workshop odours far milder than literary jokes imply",
+            "B. Satirists like Martial wrote exclusively about leather tanneries rather than wool laundries",
+            "C. Pompeian magistrates outlawed the use of fermented urine inside the city core after AD 62",
+            "D. Fullers operated only on windswept rooftops far above pedestrian street level"
+          ],
+          "accepted_answers": ["A", "A. Settling tanks, closed drains, and adsorptive clay kept workshop odours far milder than literary jokes imply"],
+          "explanation": "Paragraph E shows mortar-lined settling basins, enclosed drains, dilution, and adsorptive montmorillonite clay produced much less pervasive odour than satirists' caricatures suggest."
+        },
+        {
+          "number": 13,
+          "type": "MCQ",
+          "prompt": "What does the conversion of aristocratic peristyle courtyards in Paragraph F indicate about the economic standing of Pompeian fulling?",
+          "options": [
+            "A. Impoverished guild labourers illegally squatted inside ruined mansions after volcanic tremors",
+            "B. Patrician families abandoned Pompeii permanently once industrial workshops entered central avenues",
+            "C. Civic temples confiscated private gardens to house ritual garments dedicated to Minerva",
+            "D. Elite property owners actively invested in or leased urban space for profitable textile servicing"
+          ],
+          "accepted_answers": ["D", "D. Elite property owners actively invested in or leased urban space for profitable textile servicing"],
+          "explanation": "Paragraph F interprets retrofitted elite townhouses as evidence that patrician landlords either financed fulling enterprises directly or leased prime space to prosperous contractors."
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "title": "Passage 2: Solar-Wind Magnetic Reconnection Triggering Geomagnetic Grid Currents (Q14–26)",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Surrounding Earth is an invisible magnetic cavity—the magnetosphere—sculpted continuously by the supersonic solar wind streaming outward from the Sun's outer corona at velocities between 400 and 800 kilometres per second. Under quiet interplanetary conditions, this planetary geomagnetic dipole deflects electrically charged solar plasma smoothly around Earth, shielding surface ecosystems, satellite navigation constellations, and high-altitude aviation electronics alike. Yet when explosive solar eruptions known as coronal mass ejections hurl billion-tonne clouds of magnetised plasma across interplanetary space toward our planet, the terrestrial outcome hinges decisively on internal magnetic orientation. Whenever an arriving plasma cloud carries a strongly southward-pointing interplanetary magnetic field—directly opposing Earth's northward dayside dipole—the protective boundary abruptly ruptures through a rapid plasma-physics mechanism called magnetic reconnection, channelling terawatts of electromagnetic power directly into near-Earth space and priming severe geomagnetic storms."
+        },
+        {
+          "label": "B",
+          "text": "First conceptualised by British physicist James Dungey in 1961 and later confirmed by multi-spacecraft magnetospheric missions, this global circulation cycle unfolds across two dynamically coupled reconnection zones. Along the sunlit dayside magnetopause, antiparallel southward solar-wind field lines press tightly against Earth's northward geomagnetic lines inside a razor-thin electron diffusion layer where normally frozen-in plasma conditions break down. The opposing lines sever and cross-connect, allowing the streaming solar wind to drag newly opened magnetic flux tubes backward across both polar caps into an elongated nightside magnetotail stretching hundreds of Earth radii downwind. As magnetic pressure mounts inside that stretched tail, oppositely directed northern and southern tail lobes pinch inward until explosive nightside reconnection snaps field lines violently back toward Earth. This slingshot rebound hurls energetic electrons and ions downward along field-aligned Birkeland currents, igniting intense horizontal auroral electrojets roughly 100 kilometres above the polar landscape."
+        },
+        {
+          "label": "C",
+          "text": "Converting overhead ionospheric turbulence into tangible terrestrial infrastructure hazards depends fundamentally on Faraday's law of electromagnetic induction. Rapid temporal swings in auroral electrojet intensity—often hundreds of nanoteslas per minute during storm intensifications—alter surface magnetic fields within seconds, inducing broad horizontal geoelectric fields across Earth's upper crust. Crucially, subsurface lithospheric geology determines whether those induced voltages dissipate benignly or threaten human utilities. Beneath regions underlain by conductive marine sedimentary basins or salt-saturated coastal shelves, electric currents disperse freely deep underground with minimal surface voltage buildup. By contrast, ancient continental cratons composed of electrically resistive crystalline bedrock—exemplified by the Canadian Shield and Scandinavia's Fennoscandian basement—block deep earth return paths, forcing stray quasi-direct currents, termed geomagnetically induced currents or GICs, to surge upward through earthing rods into the low-resistance copper windings of grounded high-voltage power networks."
+        },
+        {
+          "label": "D",
+          "text": "Extra-high-voltage power transformers engineered specifically for symmetric 50- or 60-hertz alternating current are acutely vulnerable to these slowly varying, quasi-unidirectional GIC flows. Entering simultaneously through grounded neutral leads, even tens of amperes of stray direct-current bias shift alternating magnetisation curves off centre and push laminated silicon-steel transformer cores into asymmetric half-cycle magnetic saturation. Once saturated, magnetic flux escapes the core altogether and sweeps through structural steel tank walls and clamping bolts, driving intense localised eddy currents that rapidly overheat cellulose paper insulation, boil dielectric cooling oil, and liberate flammable dissolved gases inside sealed housings. Simultaneously, saturated transformers draw enormous surges of reactive power while injecting severe harmonic distortions across regional substations that trip protective relays unpredictably. Precisely this cascading reactive-power collapse plunged six million Hydro-Quebec residents into a nine-hour winter blackout during the intense geomagnetic storm of March 1989."
+        },
+        {
+          "label": "E",
+          "text": "A persistent misconception among energy planners assumes that geomagnetic grid risks remain strictly confined to subpolar nations resting directly beneath the routine auroral oval. Although moderate geomagnetic substorms peak between 60 and 70 degrees magnetic latitude, extreme space-weather superstorms—such as the historic 1859 Carrington Event or the October 2003 Halloween storm—expand the auroral boundary sharply equatorward across heavily populated temperate zones. During the 2003 disturbance, South Africa's mid-latitude electricity grid suffered irreversible thermal winding damage across more than a dozen large step-up transformers because resistive crustal geology amplified abrupt storm-onset magnetic impulses thousands of kilometres from the poles. Compounding this broader geographic reach, contemporary continent-spanning 500-kilovolt transmission corridors possess far lower electrical resistance per kilometre than older lower-voltage distribution lines, paradoxically funnelling larger GIC amplitudes into fewer custom-fabricated transformers whose global manufacturing replacement lead times frequently exceed eighteen months."
+        },
+        {
+          "label": "F",
+          "text": "Safeguarding modern electrical grids against rare superstorms combines upstream space monitoring with targeted substation engineering retrofits. Coronagraph satellites stationed at the gravitational balance point known as the Sun-Earth Lagrange Point L1—roughly 1.5 million kilometres sunward of Earth—measure solar-wind velocity, plasma density, and exact magnetic polarity in situ, yet fast coronal mass ejections cross that remaining distance so swiftly that confirmed impact warnings arrive merely 15 to 45 minutes beforehand. Within that tight operational window, grid dispatchers can cancel planned line maintenance, redistribute inter-regional power flows, and bring spinning reactive-power reserves online, though they cannot avert peak ground currents through forecasting alone. Durable long-term resilience therefore focuses on inserting neutral-ground blocking capacitors that permit alternating fault currents while interrupting quasi-DC GICs, pairing real-time magnetometer arrays with three-dimensional crustal conductivity models, and procuring five-limb transformer cores inherently more tolerant of half-cycle saturation."
+        }
+      ],
+      "questions": [
+        {
+          "number": 14,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the best heading for Paragraph B (Solar-Wind Magnetic Reconnection):",
+          "options": [
+            "i. How resistive bedrock steers overhead magnetic fluctuations into grounded metalwork",
+            "ii. Why lower-latitude networks and ultra-high-voltage lines face unexpected storm exposure",
+            "iii. Field-line severing and nightside snapping that drive polar ionospheric currents",
+            "iv. Proposed orbital mirrors designed to deflect coronal mass ejections before Earth impact",
+            "v. Operational warnings and transformer hardware retrofits for grid resilience",
+            "vi. Half-cycle core saturation mechanisms behind transformer overheating and voltage collapse"
+          ],
+          "accepted_answers": ["iii", "iii. Field-line severing and nightside snapping that drive polar ionospheric currents"],
+          "explanation": "Paragraph B traces the Dungey cycle of dayside field-line severing, tailward dragging, and explosive nightside snapping that powers Birkeland currents and auroral electrojets."
+        },
+        {
+          "number": 15,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the best heading for Paragraph D (Solar-Wind Magnetic Reconnection):",
+          "options": [
+            "i. How resistive bedrock steers overhead magnetic fluctuations into grounded metalwork",
+            "ii. Why lower-latitude networks and ultra-high-voltage lines face unexpected storm exposure",
+            "iii. Field-line severing and nightside snapping that drive polar ionospheric currents",
+            "iv. Proposed orbital mirrors designed to deflect coronal mass ejections before Earth impact",
+            "v. Operational warnings and transformer hardware retrofits for grid resilience",
+            "vi. Half-cycle core saturation mechanisms behind transformer overheating and voltage collapse"
+          ],
+          "accepted_answers": ["vi", "vi. Half-cycle core saturation mechanisms behind transformer overheating and voltage collapse"],
+          "explanation": "Paragraph D details how quasi-DC GICs force transformer cores into half-cycle magnetic saturation, causing eddy-current overheating, reactive-power drain, and the 1989 Quebec blackout."
+        },
+        {
+          "number": 16,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the best heading for Paragraph E (Solar-Wind Magnetic Reconnection):",
+          "options": [
+            "i. How resistive bedrock steers overhead magnetic fluctuations into grounded metalwork",
+            "ii. Why lower-latitude networks and ultra-high-voltage lines face unexpected storm exposure",
+            "iii. Field-line severing and nightside snapping that drive polar ionospheric currents",
+            "iv. Proposed orbital mirrors designed to deflect coronal mass ejections before Earth impact",
+            "v. Operational warnings and transformer hardware retrofits for grid resilience",
+            "vi. Half-cycle core saturation mechanisms behind transformer overheating and voltage collapse"
+          ],
+          "accepted_answers": ["ii", "ii. Why lower-latitude networks and ultra-high-voltage lines face unexpected storm exposure"],
+          "explanation": "Paragraph E explains equatorward expansion during superstorms, South Africa's 2003 transformer losses, and how low-resistance 500-kilovolt corridors concentrate GIC amplitudes."
+        },
+        {
+          "number": 17,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the best heading for Paragraph F (Solar-Wind Magnetic Reconnection):",
+          "options": [
+            "i. How resistive bedrock steers overhead magnetic fluctuations into grounded metalwork",
+            "ii. Why lower-latitude networks and ultra-high-voltage lines face unexpected storm exposure",
+            "iii. Field-line severing and nightside snapping that drive polar ionospheric currents",
+            "iv. Proposed orbital mirrors designed to deflect coronal mass ejections before Earth impact",
+            "v. Operational warnings and transformer hardware retrofits for grid resilience",
+            "vi. Half-cycle core saturation mechanisms behind transformer overheating and voltage collapse"
+          ],
+          "accepted_answers": ["v", "v. Operational warnings and transformer hardware retrofits for grid resilience"],
+          "explanation": "Paragraph F reviews L1 satellite early warnings, operational grid actions, neutral-ground blocking capacitors, conductivity mapping, and five-limb transformer cores."
+        },
+        {
+          "number": 18,
+          "type": "TFNG",
+          "prompt": "Dayside magnetic reconnection transfers large amounts of solar-wind power into near-Earth space chiefly when incoming plasma fields point northward.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["FALSE"],
+          "explanation": "Paragraph A and Paragraph B state that reconnection ruptures the dayside boundary when an incoming plasma cloud carries a strongly southward-pointing field opposing Earth's northward dipole."
+        },
+        {
+          "number": 19,
+          "type": "TFNG",
+          "prompt": "Regions resting atop poorly conductive crystalline rock force a greater share of induced geomagnetic currents into surface electricity infrastructure.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["TRUE"],
+          "explanation": "Paragraph C notes that electrically resistive crystalline bedrock blocks deep earth return paths, driving stray GICs upward through earthing rods into power network windings."
+        },
+        {
+          "number": 20,
+          "type": "TFNG",
+          "prompt": "European energy ministries have mandated that all national utilities install neutral-ground blocking hardware on every extra-high-voltage substation by 2030.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["NOT GIVEN"],
+          "explanation": "Paragraph F discusses neutral-ground blocking capacitors as a hardware mitigation measure, without mentioning any European ministerial mandate or 2030 deadline."
+        },
+        {
+          "number": 21,
+          "type": "FILL_BLANK",
+          "prompt": "Field-aligned electrical pathways along which energetic magnetotail particles descend into the polar atmosphere: ______ currents (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["Birkeland"],
+          "explanation": "Paragraph B explains that nightside reconnection hurls energetic electrons and ions downward along field-aligned Birkeland currents."
+        },
+        {
+          "number": 22,
+          "type": "FILL_BLANK",
+          "prompt": "North American region of electrically resistive crystalline bedrock cited as blocking deep underground current dissipation: the Canadian ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["Shield"],
+          "explanation": "Paragraph C cites the Canadian Shield alongside Scandinavia's Fennoscandian basement as ancient cratons composed of electrically resistive crystalline bedrock."
+        },
+        {
+          "number": 23,
+          "type": "FILL_BLANK",
+          "prompt": "Year of the celebrated Carrington Event superstorm noted for driving auroral boundaries far toward the equator: ______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": ["1859"],
+          "explanation": "Paragraph E cites the historic 1859 Carrington Event alongside the October 2003 storm as superstorms expanding the auroral boundary sharply equatorward."
+        },
+        {
+          "number": 24,
+          "type": "FILL_BLANK",
+          "prompt": "Substation components fitted onto transformer neutral-ground leads to block quasi-DC geomagnetic currents while passing alternating fault currents: blocking ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["capacitors"],
+          "explanation": "Paragraph F describes inserting neutral-ground blocking capacitors that permit alternating fault currents while interrupting quasi-DC GICs."
+        },
+        {
+          "number": 25,
+          "type": "MCQ",
+          "prompt": "Why did South Africa's power network experience irreversible transformer damage during the 2003 Halloween storm despite its mid-latitude location?",
+          "options": [
+            "A. Southern-hemisphere substations omit earthing rods on high-voltage step-up transformers",
+            "B. Electrically resistive local geology intensified rapid storm-onset magnetic impulses far from polar regions",
+            "C. Operators mistakenly disconnected spinning reactive-power reserves after receiving an L1 warning",
+            "D. Five-limb steel cores failed to prevent harmonic distortions from tripping coastal relays"
+          ],
+          "accepted_answers": ["B", "B. Electrically resistive local geology intensified rapid storm-onset magnetic impulses far from polar regions"],
+          "explanation": "Paragraph E attributes South Africa's 2003 transformer thermal damage to resistive crustal geology amplifying abrupt storm-onset magnetic impulses far from the poles."
+        },
+        {
+          "number": 26,
+          "type": "MCQ",
+          "prompt": "What operational limitation restricts grid operators' reliance on spacecraft monitoring the solar wind at Lagrange Point L1 in Paragraph F?",
+          "options": [
+            "A. Coronal mass ejections sever satellite radio links before plasma reaches the probe",
+            "B. Coronagraph sensors can detect plasma velocity but cannot determine magnetic polarity",
+            "C. Fast-moving plasma clouds leave less than an hour between confirmed polarity alerts and Earth arrival",
+            "D. Subsurface conductivity models require several days of ground magnetometer readings before activating"
+          ],
+          "accepted_answers": ["C", "C. Fast-moving plasma clouds leave less than an hour between confirmed polarity alerts and Earth arrival"],
+          "explanation": "Paragraph F notes that fast coronal mass ejections cross the 1.5 million kilometres from L1 so swiftly that confirmed impact warnings arrive merely 15 to 45 minutes beforehand."
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "title": "Passage 3: Fluency Illusions and Highlighting Overconfidence in University Revision (Q27–40)",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Walk through any university library during final-examination fortnight and one familiar study ritual dominates nearly every reading carrel: diligent undergraduates sweeping neon highlighters across dense textbook chapters before re-reading their colour-coded margins late into the night. Yet empirical assessments across psychology and medical faculties repeatedly uncover a troubling metacognitive paradox: students who devote the longest hours to passive review routinely overestimate their forthcoming examination scores by fifteen to twenty percentage points. Cognitive psychologists classify this systematic miscalibration as a breakdown in metacognitive monitoring—the internal evaluative faculty through which learners judge what they truly command versus what merely rings familiar. Crucially, misplaced revision confidence seldom reflects intellectual laziness or weak academic ambition. Rather, it arises because human introspection lacks direct readouts of memory durability, forcing learners to rely on seductive heuristic cues—above all processing fluency, which silently equates effortless reading with lasting conceptual mastery."
+        },
+        {
+          "label": "B",
+          "text": "Explaining why familiar prose deceives even conscientious scholars requires distinguishing two independent memory dimensions formalised in Robert and Elizabeth Bjork's influential new theory of disuse: storage strength, capturing how deeply an idea is consolidated within long-term associative networks, and retrieval strength, capturing how effortlessly that material springs to mind at a given moment. When an undergraduate re-reads a technical chapter three times across a single evening, lexical and syntactic priming accelerates visual word recognition until each paragraph glides past without friction. Learners subconsciously mistake that rapid surge in perceptual ease for genuine growth in storage strength. Controlled experiments by Henry Roediger and Jeffrey Karpicke expose the illusion starkly: although massed re-reading buoys immediate confidence and short-term recall on same-day quizzes, one week later students who repeatedly re-read scientific texts remember markedly less conceptual structure than peers who closed the book and performed effortful free recall."
+        },
+        {
+          "label": "C",
+          "text": "Textbook highlighting—arguably higher education's most ingrained revision habit—fares no better under rigorous experimental scrutiny. In a landmark 2013 comparative review evaluating 10 widely used learning techniques across diverse academic disciplines, psychologist John Dunlosky and his co-authors assigned highlighting and underlining the lowest utility rating alongside passive re-reading. Far from operating as a harmlessly neutral crutch, indiscriminate marking can actively degrade relational comprehension. Laboratory trials initiated by Sarah Peterson and replicated across subsequent university cohorts demonstrate that when students highlight isolated factual clauses during an initial read, they grow proficient at recognising marked sentences while performing measurably worse on higher-order inference items requiring synthesis across separate paragraphs. Worse still, bright fluorescent bands act as visual magnets during later revision sessions, funnelling attention narrowly onto pre-selected excerpts while reinforcing premature convictions that unmarked surrounding arguments have already been thoroughly absorbed."
+        },
+        {
+          "label": "D",
+          "text": "A natural behavioural puzzle follows: why do intelligent, grade-conscious students cling so stubbornly to highlighting and re-reading even after absorbing disappointing midterm marks? Campus surveys conducted by Nate Kornell and Robert Bjork indicate that learners overwhelmingly evaluate study methods by immediate subjective ease experienced during the study session itself—a judgement trap reinforced by stability bias and a profound misreading of desirable difficulties. Evidence-backed techniques such as spaced retrieval practice, self-testing, and interleaving distinct problem types feel frustratingly halting, error-prone, and mentally exhausting while underway, leaving learners acutely aware of every forgotten term. Because undergraduates intuitively interpret such cognitive friction as proof of failing comprehension rather than a productive catalyst for neural consolidation, they frequently judge effective retrieval drills as inferior, abandon practice flashcards mid-semester, and retreat to the reassuring perceptual smoothness of brightly annotated notes."
+        },
+        {
+          "label": "E",
+          "text": "Individual cognitive biases do not operate in an institutional vacuum; prevailing university course architectures inadvertently subsidise and reward these persistent metacognitive illusions. Many introductory lecture modules still concentrate course grades into just two high-stakes summative examinations per term, withholding early low-stakes diagnostic checkpoints that would expose fragile familiarity while ample time remains to reform study habits. Simultaneously, the routine online distribution of polished, pre-formatted lecture slide decks and condensed commercial study guides removes the generative cognitive work of organising raw disciplinary ideas, nudging undergraduates toward passive visual recognition rather than active mental reconstruction. Even well-meaning campus study-skills seminars frequently miss their mark when facilitators merely lecture students on cognitive-psychology findings—ironically delivering advice about active retrieval through a passive auditorium format that never compels learners to confront their own inflated confidence directly."
+        },
+        {
+          "label": "F",
+          "text": "Closing the widening chasm between feeling prepared and actually mastering complex scholarship therefore demands structural pedagogical redesign rather than exhortations to stronger personal willpower. Classroom interventions across introductory biology and psychology departments confirm that brief, ungraded weekly retrieval quizzes paired with explicit calibration exercises—prompting undergraduates to forecast their own scores prior to checking feedback—rapidly shrink overconfidence gaps and trigger lasting voluntary shifts toward independent self-testing. Even so, cognitive researchers stop short of advocating dogmatic blanket prohibitions on highlighting. When trained learners postpone marking until a second read-through and restrict annotations to terse margin questions that must subsequently be answered from memory, selective marking becomes a disciplined scaffold for generative retrieval. Ultimately, aligning subjective confidence with durable understanding requires designing university assessments so that effortful recall becomes the normal weekly rhythm rather than a counter-intuitive solitary chore."
+        }
+      ],
+      "questions": [
+        {
+          "number": 27,
+          "type": "YNNG",
+          "prompt": "Undergraduates who misjudge their exam readiness usually do so because they lack academic ambition or refuse to put in long study hours.",
+          "options": ["YES", "NO", "NOT GIVEN"],
+          "accepted_answers": ["NO"],
+          "explanation": "Paragraph A states that misplaced confidence seldom reflects intellectual laziness or weak ambition, noting that diligent students devoting the longest hours to passive review still suffer severe miscalibration."
+        },
+        {
+          "number": 28,
+          "type": "YNNG",
+          "prompt": "Smooth reading comprehension achieved through repeated study in one evening reliably predicts superior conceptual memory a week later.",
+          "options": ["YES", "NO", "NOT GIVEN"],
+          "accepted_answers": ["NO"],
+          "explanation": "Paragraph B cites Roediger and Karpicke's experiments showing that while massed re-reading boosts immediate confidence, one week later re-readers retain markedly less conceptual structure than free-recall peers."
+        },
+        {
+          "number": 29,
+          "type": "YNNG",
+          "prompt": "Marking isolated factual statements can actually weaken a student's ability to answer questions demanding cross-paragraph synthesis.",
+          "options": ["YES", "NO", "NOT GIVEN"],
+          "accepted_answers": ["YES"],
+          "explanation": "Paragraph C reports Peterson's trials and replications showing students who highlight isolated factual clauses perform measurably worse on higher-order inference items requiring synthesis across paragraphs."
+        },
+        {
+          "number": 30,
+          "type": "YNNG",
+          "prompt": "Undergraduate engineering students adopt interleaved problem solving more readily than peers enrolled in literature degrees.",
+          "options": ["YES", "NO", "NOT GIVEN"],
+          "accepted_answers": ["NOT GIVEN"],
+          "explanation": "Paragraph D discusses grade-conscious undergraduates' resistance to interleaving and retrieval practice generally, without comparing engineering and literature students."
+        },
+        {
+          "number": 31,
+          "type": "YNNG",
+          "prompt": "The author accepts that selective marking confined to a second pass with memory-prompting margin questions can support effective retrieval.",
+          "options": ["YES", "NO", "NOT GIVEN"],
+          "accepted_answers": ["YES"],
+          "explanation": "Paragraph F rejects blanket prohibitions on highlighting, noting that postponing marking to a second read-through with terse margin questions answered from memory creates a useful scaffold for generative retrieval."
+        },
+        {
+          "number": 32,
+          "type": "FILL_BLANK",
+          "prompt": "Internal evaluative process through which learners distinguish genuine knowledge from mere familiarity: metacognitive ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["monitoring"],
+          "explanation": "Paragraph A defines metacognitive monitoring as the internal evaluative faculty through which learners judge what they truly command versus what merely rings familiar."
+        },
+        {
+          "number": 33,
+          "type": "FILL_BLANK",
+          "prompt": "Dimension in the Bjorks' theory of disuse representing how deeply an idea is consolidated in long-term networks: ______ strength (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["storage"],
+          "explanation": "Paragraph B distinguishes storage strength, capturing deep long-term consolidation, from momentary retrieval strength."
+        },
+        {
+          "number": 34,
+          "type": "FILL_BLANK",
+          "prompt": "Number of popular study techniques assessed in John Dunlosky and colleagues' 2013 comparative review: ______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": ["10"],
+          "explanation": "Paragraph C refers to John Dunlosky and his co-authors' landmark 2013 comparative review evaluating 10 widely used learning techniques."
+        },
+        {
+          "number": 35,
+          "type": "FILL_BLANK",
+          "prompt": "Productive learning challenges such as spacing and interleaving that feel slow during practice yet strengthen durable memory: desirable ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["difficulties"],
+          "explanation": "Paragraph D attributes learners' avoidance of spacing, self-testing, and interleaving partly to a misreading of desirable difficulties."
+        },
+        {
+          "number": 36,
+          "type": "FILL_BLANK",
+          "prompt": "Classroom tasks asking undergraduates to predict their own quiz scores before reviewing results: ______ exercises (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["calibration"],
+          "explanation": "Paragraph F describes explicit calibration exercises prompting undergraduates to forecast their own scores prior to checking feedback."
+        },
+        {
+          "number": 37,
+          "type": "MCQ",
+          "prompt": "According to Paragraph B, what cognitive error occurs when a student re-reads a dense textbook chapter repeatedly during one evening?",
+          "options": [
+            "A. Lexical priming interferes with visual recognition of newly introduced terminology",
+            "B. Free recall suppresses associative networks built during earlier reading passes",
+            "C. Long-term storage strength drops automatically whenever prose is read rapidly",
+            "D. Short-lived gains in reading ease are misconstrued as durable memory consolidation"
+          ],
+          "accepted_answers": ["D", "D. Short-lived gains in reading ease are misconstrued as durable memory consolidation"],
+          "explanation": "Paragraph B explains that lexical and syntactic priming creates frictionless perceptual ease that learners subconsciously mistake for high long-term storage strength."
+        },
+        {
+          "number": 38,
+          "type": "MCQ",
+          "prompt": "How do traditional university lecture courses inadvertently reinforce revision overconfidence in Paragraph E?",
+          "options": [
+            "A. By concentrating grades in infrequent exams and supplying polished slide decks that bypass active organisation",
+            "B. By requiring weekly diagnostic tests that punish students before material has been lectured",
+            "C. By banning commercial study guides so undergraduates spend excessive time drafting outlines",
+            "D. By forcing freshmen to attend mandatory retrieval workshops that heighten test anxiety"
+          ],
+          "accepted_answers": ["A", "A. By concentrating grades in infrequent exams and supplying polished slide decks that bypass active organisation"],
+          "explanation": "Paragraph E criticises courses relying on two high-stakes summative exams per term and pre-formatted slide decks that withhold early feedback and remove generative organisation."
+        },
+        {
+          "number": 39,
+          "type": "MCQ",
+          "prompt": "Why do conscientious undergraduates often abandon self-testing flashcards partway through a semester in Paragraph D?",
+          "options": [
+            "A. Flashcards test only isolated definitions rather than higher-order conceptual links",
+            "B. Professors rarely align midterm exam questions with interleaved problem sets",
+            "C. Effortful, error-prone recall feels like ineffective learning compared with smooth re-reading",
+            "D. Producing colour-coded notes takes far less time than scheduling spaced review sessions"
+          ],
+          "accepted_answers": ["C", "C. Effortful, error-prone recall feels like ineffective learning compared with smooth re-reading"],
+          "explanation": "Paragraph D explains that learners intuitively interpret the halting cognitive friction of retrieval practice as failing comprehension, causing them to abandon flashcards for smooth notes."
+        },
+        {
+          "number": 40,
+          "type": "MCQ",
+          "prompt": "What central recommendation does the writer advance in Paragraph F for closing student metacognitive gaps?",
+          "options": [
+            "A. Outlawing highlighters across all introductory university modules",
+            "B. Redesigning course assessments so regular active recall and score calibration become built-in habits",
+            "C. Replacing written midterm examinations entirely with oral lectures on cognitive psychology",
+            "D. Relying on motivated undergraduates to override fluency illusions through private willpower"
+          ],
+          "accepted_answers": ["B", "B. Redesigning course assessments so regular active recall and score calibration become built-in habits"],
+          "explanation": "Paragraph F argues for structural pedagogical redesign—weekly ungraded retrieval quizzes with score-forecasting calibration exercises—so effortful recall becomes the normal weekly rhythm."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,540 @@
+{
+  "mock_number": 23,
+  "exam_standard": "2026 CD-IELTS",
+  "pool_type": "practice_bank",
+  "difficulty_tier": "hard_band9",
+  "slug": "academic-hard-practice-23",
+  "title": "Hard Practice 23 — Early Arctic Whaling Logs, Self-Assembling DNA Origami & Wage Compression",
+  "exam_track": "Academic",
+  "duration_minutes": 60,
+  "passages_json": [
+    {
+      "id": "p1",
+      "title": "Passage 1: Logbook Sea-Ice Edge Entries Reconstructing Pre-Satellite Arctic Melt (Q1–13)",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Continuous passive-microwave satellite surveillance of Arctic sea ice commenced only in late 1978, leaving polar climatologists with less than half a century of instrument-grade extent maps. Because internal oceanic oscillations—most notably the Atlantic Multidecadal Oscillation—unfold across sixty-to-eighty-year cycles, spaceborne radiometers alone cannot cleanly disentangle anthropogenic warming from low-frequency natural variability. To push the observational baseline back into the late eighteenth and nineteenth centuries, historical climatologists have excavated an improbable commercial archive: thousands of leather-bound ship logbooks kept by British, Dutch, and American bowhead whalers operating across the Greenland Sea, Baffin Bay, and the Bering Strait. Far from casual maritime diaries, whaling logs functioned as formal navigational and insurance ledgers, pairing daily noon latitude and longitude fixes with crisp qualitative remarks on floe thickness, navigable leads, wind direction, and the impenetrable 'fast-ice' margin where bowhead whales routinely congregated to feed during brief polar summers."
+        },
+        {
+          "label": "B",
+          "text": "Translating nineteenth-century mariners' faded ink notations into gridded sea-ice concentration fields demands rigorous calibration rather than literal transcription. Commercial whaling masters rarely charted pack margins for scientific posterity; they deliberately hugged the marginal ice zone because bowhead whales sheltered beneath broken brash ice to evade predatory killer whales, introducing an acute spatial sampling bias toward navigable ice edges. Climate historians including John Walsh and Dennis Wheeler mitigated this distortion by cross-checking overlapping fleet logs from identical summer weeks and applying standardised lexicons that convert archaic nautical vocabulary—such as 'sailing ice', 'packed streams', and 'beset'—into modern tenths-of-cover categories. Crucially, vessels sailing through open water without logging ice still contribute indispensable negative evidence, constraining the southernmost permissible boundary of spring pack retreat whenever celestial noon fixes confirm unobstructed passage across high latitudes and eliminating implausible reconstructions produced by sparse coastal weather stations alone."
+        },
+        {
+          "label": "C",
+          "text": "Even where textual ice descriptions prove unambiguous, positional coordinates in pre-1850 logbooks harbour systematic errors capable of misplacing reconstructed margins by tens of nautical miles. Prior to the widespread adoption of marine chronometers aboard commercial whalers during the 1830s, longitude estimates depended heavily on dead reckoning—multiplying log-line speed against compass bearings—which accumulated severe positional drift whenever unmapped Arctic currents swept wooden hulls sideways through persistent fog. Compounding that drift, magnetic compass needles experienced extreme declination near the geomagnetic pole, and harried officers periodically neglected to convert compass headings to true north or adjust dated Julian calendars across foreign ports. Contemporary digitisation initiatives—including the Old Weather citizen-science project—therefore reconstruct historic voyages dynamically, anchoring dead-reckoned legs between verified coastal headland sightings and recalculating nineteenth-century magnetic variation fields with paleomagnetic geomagnetic models before plotting a single sea-ice coordinate onto modern climate grids."
+        },
+        {
+          "label": "D",
+          "text": "Once bias-corrected and assimilated into historical climate reanalyses such as HadISST2, digitised whaling ledgers expose pronounced regional asymmetries in pre-satellite Arctic cryosphere behaviour. Across the eastern Greenland Sea and the Barents corridor, nineteenth-century logs document a substantially more expansive spring ice tongue—known to whalers as the Odden feature—than any satellite pass recorded after 1979, followed by abrupt late-spring retreat during the 1920s and 1930s. Conversely, nineteenth-century Bering and Chukchi Sea logbooks compiled by New Bedford fleets between 1848 and 1914 exhibit remarkably stable August ice boundaries, punctuated mainly by brief volcanic cooling spells following the 1883 Krakatoa eruption. This stark geographical divergence demonstrates that although the 1920s–1940s Arctic warm phase rivalled late-twentieth-century temperatures across the Atlantic sector, it remained regionally confined, contrasting sharply with the synchronised pan-Arctic sea-ice collapse observed since 2007 across both Atlantic and Pacific gateways."
+        },
+        {
+          "label": "E",
+          "text": "Ironically, the same industrial shifts that sharpened maritime navigation also brought the golden era of whaling logbooks to an abrupt close just as fossil-fuel emissions accelerated. By the 1890s, relentless overhunting had decimated North Atlantic and Western Arctic bowhead populations, while the collapse of baleen corset markets following the invention of spring steel forced Dundee and New Bedford shipowners to decommission their wooden barques. Fortunately, commercial whaling records overlapped cleanly with an emerging network of state-funded Arctic meteorological stations, Russian icebreaker convoy charts along the Northern Sea Route, and Danish Meteorological Institute annual ice atlases launched in 1893. Beyond charting physical ice boundaries, marine ecologists have recently mined those identical nineteenth-century whaling ledgers for incidental catch-location tallies, revealing that retreating ice edges shifted seasonal zooplankton bloom timing and pushed bowhead summer foraging corridors progressively northward over successive decades."
+        },
+        {
+          "label": "F",
+          "text": "Today, the primary scientific contribution of logbook-derived sea-ice reconstructions lies not in superseding physical paleoclimate archives such as marine sediment biomarkers, but in bridging the temporal resolution gap between millennial mud cores and modern satellite radiometers. Algal lipid biomarkers preserved in Arctic fjord sediments capture multi-century trends reliably yet blur sub-decadal oscillations, whereas historical ship logbooks furnish monthly—and occasionally weekly—spatial snapshots spanning the decisive transition from the Little Ice Age into industrial warming. Climate modellers increasingly benchmark coupled ocean-atmosphere simulations against these verified nineteenth-century ice margins to test whether numerical models accurately reproduce multi-decadal Atlantic heat-transport pulses. Wherever simulated historical ice retreat lags observed whaling-era boundaries, oceanographers can diagnose understated poleward heat-flux parameterisations or overly rigid sea-ice rheology—turning routine ink entries by nineteenth-century harpooners into exacting calibration benchmarks for twenty-first-century Arctic climate projections."
+        }
+      ],
+      "questions": [
+        {
+          "number": 1,
+          "type": "TFNG",
+          "prompt": "Spaceborne monitoring records cover too brief a span by themselves to separate human-driven Arctic warming reliably from natural multi-decadal oceanic cycles.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["TRUE"],
+          "explanation": "Paragraph A states passive-microwave satellite monitoring began in late 1978—less than half a century—while oceanic oscillations span 60–80 years, so satellite data alone cannot cleanly disentangle anthropogenic warming from natural variability."
+        },
+        {
+          "number": 2,
+          "type": "TFNG",
+          "prompt": "Nineteenth-century whaling captains recorded pack-ice edges primarily to supply European observatories with systematic climatological surveys.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["FALSE"],
+          "explanation": "Paragraph B states commercial whaling masters rarely charted pack margins for scientific posterity; they stayed along the marginal ice zone because bowhead whales sheltered there from killer whales."
+        },
+        {
+          "number": 3,
+          "type": "TFNG",
+          "prompt": "Logbook entries from ice-free crossings remain useful to climatologists trying to establish where spring sea ice did not extend.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["TRUE"],
+          "explanation": "Paragraph B explains that vessels sailing through open water without logging ice provide valuable negative evidence constraining the southernmost permissible boundary of pack retreat."
+        },
+        {
+          "number": 4,
+          "type": "TFNG",
+          "prompt": "Scottish shipping firms in Dundee paid cash bonuses to whaling navigators who switched to marine chronometers ahead of American competitors.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["NOT GIVEN"],
+          "explanation": "Paragraph C mentions marine chronometers entering commercial whaling during the 1830s and Paragraph E mentions Dundee and New Bedford shipowners, but neither mentions cash bonuses for early chronometer adoption."
+        },
+        {
+          "number": 5,
+          "type": "TFNG",
+          "prompt": "Digitised whaling ledgers indicate that the 1920s–1940s Arctic warm spell triggered simultaneous sea-ice loss across every Arctic ocean basin.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["FALSE"],
+          "explanation": "Paragraph D emphasises that although the 1920s–1940s warm phase rivalled late-twentieth-century temperatures in the Atlantic sector, it remained regionally confined rather than pan-Arctic."
+        },
+        {
+          "number": 6,
+          "type": "FILL_BLANK",
+          "prompt": "Year in which continuous passive-microwave satellite surveillance of Arctic sea ice began: ______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": ["1978"],
+          "explanation": "Paragraph A states that continuous passive-microwave satellite surveillance of Arctic sea ice commenced only in late 1978."
+        },
+        {
+          "number": 7,
+          "type": "FILL_BLANK",
+          "prompt": "Navigation method pairing hull speed with compass headings that introduced positional drift before chronometers spread widely: ______ reckoning (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["dead"],
+          "explanation": "Paragraph C explains that before marine chronometers spread in the 1830s, longitude estimates depended heavily on dead reckoning."
+        },
+        {
+          "number": 8,
+          "type": "FILL_BLANK",
+          "prompt": "Citizen-science digitisation effort that dynamically recalculates historic whaling tracks before mapping ice boundaries: ______ Weather (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["Old"],
+          "explanation": "Paragraph C identifies the Old Weather citizen-science project as dynamically reconstructing historic voyages."
+        },
+        {
+          "number": 9,
+          "type": "FILL_BLANK",
+          "prompt": "Expansive nineteenth-century spring ice projection in the eastern Greenland Sea frequently recorded by whalers: the ______ feature (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["Odden"],
+          "explanation": "Paragraph D notes that nineteenth-century logs document a more expansive spring ice tongue known to whalers as the Odden feature."
+        },
+        {
+          "number": 10,
+          "type": "FILL_BLANK",
+          "prompt": "Manufactured material whose commercial invention helped destroy corset demand for whale baleen: spring ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["steel"],
+          "explanation": "Paragraph E links the collapse of baleen corset markets directly to the invention of spring steel."
+        },
+        {
+          "number": 11,
+          "type": "MCQ",
+          "prompt": "Why do modern researchers in Paragraph C anchor old vessel routes against coastal headland sightings and paleomagnetic models?",
+          "options": [
+            "A. Because nineteenth-century captains routinely forged noon latitudes to conceal rich hunting leads",
+            "B. Because wooden whaling barques lacked standard nautical terms for dense brash ice",
+            "C. Because unmapped currents and severe magnetic declination near the pole distorted dead-reckoned positions",
+            "D. Because commercial marine chronometers ceased functioning whenever ships entered Baffin Bay"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Because unmapped currents and severe magnetic declination near the pole distorted dead-reckoned positions"
+          ],
+          "explanation": "Paragraph C explains that dead reckoning accumulated severe drift from unmapped currents in fog while polar magnetic declination distorted compass headings unless corrected with headland sightings and paleomagnetic models."
+        },
+        {
+          "number": 12,
+          "type": "MCQ",
+          "prompt": "How do nineteenth-century ship logbooks complement marine sediment biomarkers according to Paragraph F?",
+          "options": [
+            "A. Logbooks supply monthly or weekly spatial ice snapshots across the industrial transition rather than multi-century averages",
+            "B. Logbooks extend sea-ice records several thousand years earlier than Arctic fjord mud cores",
+            "C. Logbooks eliminate the need for ocean-atmosphere coupling inside twenty-first-century climate models",
+            "D. Logbooks directly record dissolved atmospheric carbon levels alongside seasonal sea-surface salinity"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Logbooks supply monthly or weekly spatial ice snapshots across the industrial transition rather than multi-century averages"
+          ],
+          "explanation": "Paragraph F notes that fjord sediment biomarkers capture multi-century trends while blurring sub-decadal oscillations, whereas ship logbooks furnish monthly or weekly snapshots bridging the Little Ice Age to industrial warming."
+        },
+        {
+          "number": 13,
+          "type": "MCQ",
+          "prompt": "According to Paragraph E, what ecological insight have researchers extracted from whaling logbooks beyond physical sea-ice charts?",
+          "options": [
+            "A. Annual coal consumption rates of early Russian icebreaker convoys along the Northern Sea Route",
+            "B. Precise manufacturing output figures for spring-steel corset factories in Britain and America",
+            "C. Direct population counts showing killer whales expanding rapidly across the Barents corridor",
+            "D. Evidence from catch-location tallies that retreating ice shifted zooplankton blooms and moved bowhead foraging northward"
+          ],
+          "accepted_answers": [
+            "D",
+            "D. Evidence from catch-location tallies that retreating ice shifted zooplankton blooms and moved bowhead foraging northward"
+          ],
+          "explanation": "Paragraph E explains that marine ecologists mined incidental catch-location tallies in nineteenth-century whaling ledgers to show retreating ice shifted zooplankton bloom timing and pushed bowhead foraging corridors northward."
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "title": "Passage 2: Scaffolded DNA Nanostructures for Targeted Intracellular Drug Delivery (Q14–26)",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Deoxyribonucleic acid is conventionally treated as an informational biopolymer safeguarding hereditary code inside cellular nuclei, yet its predictable Watson-Crick base-pairing chemistry also renders it a remarkably versatile nanoscale construction material. In 2006, computer scientist Paul Rothemund transformed structural DNA nanotechnology by pioneering 'scaffolded DNA origami': a method in which a single long circular viral strand—typically harvested from the M13mp18 bacteriophage—is folded into bespoke two- or three-dimensional architectures using roughly two hundred short synthetic 'staple' oligonucleotides. Because each staple hybridises with specific non-adjacent segments along the scaffold, heating followed by controlled thermal annealing drives trillions of identical nanometre-scale boxes, tubes, or polyhedra to self-assemble spontaneously inside an aqueous test tube. Crucially, every nucleotide locus along a folded origami lattice carries a unique chemical address, enabling engineers to anchor therapeutic payloads, fluorescent sensors, and cell-targeting ligands with sub-nanometre spatial precision unattainable by conventional polymeric nanoparticles or randomly assembled micelles."
+        },
+        {
+          "label": "B",
+          "text": "This programmable spatial addressability has inspired a class of stimuli-responsive 'DNA nanorobots' designed to shield potent cytotoxic agents during bloodstream transit and release them strictly inside malignant tissues. Rather than leaking cargo indiscriminately via passive diffusion, hollow tubular or clamshell DNA cages are latched shut by molecular fasteners—typically nucleic-acid aptamers engineered to bind tumour-associated surface proteins such as nucleolin or platelet-derived growth factor receptors. In a landmark 2018 rodent study led by Hao Yan and Baoquan Ding, intravenous tubular DNA origami loaded with the blood-clotting enzyme thrombin remained tightly sealed while circulating through healthy organs, unfolding mechanically only upon engaging nucleolin overexpressed on tumour blood-vessel endothelium. Once unlocked, the exposed thrombin triggered localised intravascular thrombosis within forty-eight hours, selectively starving melanoma and breast-tumour masses of oxygen and nutrients while sparing healthy vasculature from systemic coagulation toxicity."
+        },
+        {
+          "label": "C",
+          "text": "Translating DNA origami from controlled laboratory buffers into human clinical circulation nevertheless confronts formidable biochemical hazards that long threatened to keep the platform confined to benchtop demonstrations. Because densely packed DNA double helices carry strongly negative phosphate backbones, maintaining folded structural integrity classically required elevated divalent magnesium-ion concentrations—frequently ten to twenty millimolar—far above the sub-millimolar free magnesium levels present in human blood plasma. Placed unmodified into physiological serum at body temperature, many bare DNA origami constructs rapidly swell, fray, or unravel within minutes as electrostatic repulsion overwhelms short staple junctions. Worse still, mammalian bloodstream and interstitial fluids teem with deoxyribonuclease enzymes—principally DNase I—that cleave exposed nucleic-acid backbones relentlessly, chewing unprotected nanostructures into inert nucleotide fragments long before they can accumulate inside solid tumours via leaky angiogenic capillaries."
+        },
+        {
+          "label": "D",
+          "text": "Over the past decade, nanomedicine groups led by William Shih, Hendrik Dietz, and Björn Högberg have engineered protective chemistries that lengthen DNA origami serum half-life from mere minutes to beyond forty-eight hours without abolishing mechanical gating. One widely adopted technique coats negatively charged cages in electrostatically bound oligolysine-polyethylene glycol copolymers, establishing a hydrated steric shield that simultaneously suppresses inter-helical repulsion in low-magnesium blood and obstructs DNase I enzymes from docking onto the phosphate backbone. Complementary methods apply ultraviolet-induced thymidine cross-linking—forging covalent internal welds between neighbouring staple strands—or encapsulate folded nanostructures within synthetic lipid bilayers imitating natural enveloped viruses to prolong circulatory persistence. Critically, designers must calibrate protective shell density delicately: overly thick polymer coatings can obscure surface targeting aptamers or jam conformational hinges, neutralising the very molecular recognition and logic-gated opening that justify choosing DNA origami over simpler liposomes."
+        },
+        {
+          "label": "E",
+          "text": "Reaching a tumour cell membrane resolves only half the delivery challenge for macromolecular drugs such as small interfering RNAs or CRISPR gene-editing ribonucleoproteins, which must enter the cytoplasm intact to operate. Mammalian cells predominantly internalise DNA nanostructures through receptor-mediated endocytosis, sequestering them inside acidic endosomal vesicles slated to fuse with degradative lysosomes unless an escape mechanism intervenes. Engineers therefore co-assemble pH-sensitive fusogenic peptides or proton-sponge dendrimers onto defined origami facets so that rising vesicle acidity triggers membrane disruption and cytosolic cargo release. Simultaneously, immunologists scrutinise innate pattern-recognition receptors—especially endosomal Toll-like receptor 9 (TLR9)—which evolved to detect unmethylated microbial CpG DNA motifs and ignite inflammatory cytokine cascades. Stripping CpG motifs from synthetic staple sequences, or retaining them deliberately when building immune-activating cancer vaccines, transforms potential immunotoxicity into a tunable pharmacological feature."
+        },
+        {
+          "label": "F",
+          "text": "Even where preclinical potency and bloodstream durability prove compelling, widespread clinical translation depends on resolving steep biomanufacturing and regulatory bottlenecks. Standard solid-phase phosphoramidite synthesis produces short staple oligonucleotides economically only at milligram research scales, rendering gram- or kilogram-scale clinical batches prohibitively costly compared with lipid nanoparticles optimised during recent messenger-RNA vaccine rollouts. To slash manufacturing costs by over two orders of magnitude, researchers at the Technical University of Munich pioneered biotechnological mass production inside stirred-tank bioreactors, deploying engineered bacteriophages to replicate self-cleaving precursor strands that yield both scaffold and staple pools enzymatically through inexpensive microbial fermentation. Nevertheless, rigorous pharmaceutical quality assurance demands verifying batch-to-batch folding uniformity, thorough bacterial endotoxin removal, stable lyophilised cold-chain storage, and predictable hepatic clearance across repeated dosing schedules—regulatory hurdles that will decide whether DNA origami graduates from bespoke experimental prototypes into mainstream precision oncology."
+        }
+      ],
+      "questions": [
+        {
+          "number": 14,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the best heading for Paragraph B (Scaffolded DNA Nanostructures):",
+          "options": [
+            "i. Destabilising ion deficits and enzymatic degradation encountered in human blood",
+            "ii. Cost reduction via bioreactor fermentation and remaining regulatory hurdles",
+            "iii. Why conventional lipid nanoparticles fail to encapsulate messenger-RNA vaccines",
+            "iv. Protein-triggered cages that deploy clotting enzymes specifically at tumour vessels",
+            "v. Complete eradication of metastatic solid tumours in phase-three human trials",
+            "vi. Breaching acidic cellular vesicles while managing innate immune recognition"
+          ],
+          "accepted_answers": [
+            "iv",
+            "iv. Protein-triggered cages that deploy clotting enzymes specifically at tumour vessels"
+          ],
+          "explanation": "Paragraph B describes aptamer-fastened DNA nanorobots that unlock upon encountering tumour-endothelial nucleolin and release thrombin to clot tumour blood vessels selectively."
+        },
+        {
+          "number": 15,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the best heading for Paragraph C (Scaffolded DNA Nanostructures):",
+          "options": [
+            "i. Destabilising ion deficits and enzymatic degradation encountered in human blood",
+            "ii. Cost reduction via bioreactor fermentation and remaining regulatory hurdles",
+            "iii. Why conventional lipid nanoparticles fail to encapsulate messenger-RNA vaccines",
+            "iv. Protein-triggered cages that deploy clotting enzymes specifically at tumour vessels",
+            "v. Complete eradication of metastatic solid tumours in phase-three human trials",
+            "vi. Breaching acidic cellular vesicles while managing innate immune recognition"
+          ],
+          "accepted_answers": [
+            "i",
+            "i. Destabilising ion deficits and enzymatic degradation encountered in human blood"
+          ],
+          "explanation": "Paragraph C details why low free magnesium levels in blood plasma cause bare DNA origami to unravel and how DNase I enzymes cleave exposed nucleic-acid backbones."
+        },
+        {
+          "number": 16,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the best heading for Paragraph E (Scaffolded DNA Nanostructures):",
+          "options": [
+            "i. Destabilising ion deficits and enzymatic degradation encountered in human blood",
+            "ii. Cost reduction via bioreactor fermentation and remaining regulatory hurdles",
+            "iii. Why conventional lipid nanoparticles fail to encapsulate messenger-RNA vaccines",
+            "iv. Protein-triggered cages that deploy clotting enzymes specifically at tumour vessels",
+            "v. Complete eradication of metastatic solid tumours in phase-three human trials",
+            "vi. Breaching acidic cellular vesicles while managing innate immune recognition"
+          ],
+          "accepted_answers": [
+            "vi",
+            "vi. Breaching acidic cellular vesicles while managing innate immune recognition"
+          ],
+          "explanation": "Paragraph E examines escaping acidic endosomal vesicles via pH-sensitive peptides or dendrimers while controlling TLR9 innate immune responses to CpG DNA motifs."
+        },
+        {
+          "number": 17,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the best heading for Paragraph F (Scaffolded DNA Nanostructures):",
+          "options": [
+            "i. Destabilising ion deficits and enzymatic degradation encountered in human blood",
+            "ii. Cost reduction via bioreactor fermentation and remaining regulatory hurdles",
+            "iii. Why conventional lipid nanoparticles fail to encapsulate messenger-RNA vaccines",
+            "iv. Protein-triggered cages that deploy clotting enzymes specifically at tumour vessels",
+            "v. Complete eradication of metastatic solid tumours in phase-three human trials",
+            "vi. Breaching acidic cellular vesicles while managing innate immune recognition"
+          ],
+          "accepted_answers": [
+            "ii",
+            "ii. Cost reduction via bioreactor fermentation and remaining regulatory hurdles"
+          ],
+          "explanation": "Paragraph F covers cutting DNA origami manufacturing costs via stirred-tank bacteriophage bioreactors and outlines quality-assurance and regulatory milestones required for clinical approval."
+        },
+        {
+          "number": 18,
+          "type": "TFNG",
+          "prompt": "Standard polymer drug carriers cannot position targeting molecules as accurately at the sub-nanometre scale as folded DNA origami lattices.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["TRUE"],
+          "explanation": "Paragraph A states that every nucleotide locus on folded DNA origami has a unique chemical address, providing sub-nanometre spatial precision unattainable by conventional polymeric nanoparticles."
+        },
+        {
+          "number": 19,
+          "type": "TFNG",
+          "prompt": "In the 2018 animal experiment, thrombin-carrying DNA tubes triggered dangerous blood clots across healthy organs as well as malignant tumours.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["FALSE"],
+          "explanation": "Paragraph B reports that thrombin-loaded tubes remained tightly sealed while circulating through healthy organs and spared healthy vasculature from systemic coagulation toxicity."
+        },
+        {
+          "number": 20,
+          "type": "TFNG",
+          "prompt": "European medical regulators have already licensed bioreactor-produced DNA origami drugs for standard hospital cancer treatment.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["NOT GIVEN"],
+          "explanation": "Paragraph F describes bioreactor mass production developed in Munich and remaining pharmaceutical quality hurdles, without mentioning any European regulatory licence."
+        },
+        {
+          "number": 21,
+          "type": "FILL_BLANK",
+          "prompt": "Viral source of the long circular scaffold strand typically folded in Rothemund's origami technique: the ______ bacteriophage (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["M13mp18"],
+          "explanation": "Paragraph A notes that the long circular viral scaffold strand is typically harvested from the M13mp18 bacteriophage."
+        },
+        {
+          "number": 22,
+          "type": "FILL_BLANK",
+          "prompt": "Clotting enzyme sealed inside tubular DNA nanorobots to cut off oxygen supply to experimental tumours: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["thrombin"],
+          "explanation": "Paragraph B identifies the blood-clotting enzyme loaded into intravenous tubular DNA origami as thrombin."
+        },
+        {
+          "number": 23,
+          "type": "FILL_BLANK",
+          "prompt": "Bloodstream enzyme primarily responsible for cleaving exposed nucleic-acid backbones of unprotected DNA nanostructures: ______ I (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["DNase"],
+          "explanation": "Paragraph C notes that bloodstream fluids teem with deoxyribonuclease enzymes—principally DNase I—that cleave exposed nucleic-acid backbones."
+        },
+        {
+          "number": 24,
+          "type": "FILL_BLANK",
+          "prompt": "Endosomal pattern-recognition receptor that senses unmethylated microbial CpG DNA motifs and initiates inflammation: Toll-like receptor ______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": ["9"],
+          "explanation": "Paragraph E identifies the endosomal innate immune receptor detecting unmethylated microbial CpG motifs as Toll-like receptor 9 (TLR9)."
+        },
+        {
+          "number": 25,
+          "type": "MCQ",
+          "prompt": "What engineering trade-off must designers navigate when applying protective polymer shells to DNA cages in Paragraph D?",
+          "options": [
+            "A. Raising free magnesium concentrations in patient plasma without disrupting osmotic pressure",
+            "B. Blocking enzymatic attack without masking targeting aptamers or jamming the cage's opening hinges",
+            "C. Replacing viral scaffold strands with synthetic lipid bilayers prior to thermal annealing",
+            "D. Ensuring ultraviolet thymidine cross-linking speeds up rather than slows DNase I breakdown"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Blocking enzymatic attack without masking targeting aptamers or jamming the cage's opening hinges"
+          ],
+          "explanation": "Paragraph D warns that designers must calibrate protective shell density delicately because overly thick coatings can obscure targeting aptamers or jam conformational hinges."
+        },
+        {
+          "number": 26,
+          "type": "MCQ",
+          "prompt": "How do developers manage microbial CpG DNA motifs inside synthetic staple strands in Paragraph E?",
+          "options": [
+            "A. They preserve CpG motifs in every construct because endosomal escape requires TLR9 signalling",
+            "B. They cannot alter CpG sequences because synthetic staples must duplicate bacteriophage genomes verbatim",
+            "C. They delete CpG motifs to curb unwanted inflammation, or retain them deliberately for immune-stimulating cancer vaccines",
+            "D. They bind thrombin directly onto CpG sequences to prevent lysosomal fusion inside healthy cells"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. They delete CpG motifs to curb unwanted inflammation, or retain them deliberately for immune-stimulating cancer vaccines"
+          ],
+          "explanation": "Paragraph E explains that stripping CpG motifs avoids unwanted immunotoxicity whereas retaining them deliberately serves immune-activating cancer vaccines, making immune activation tunable."
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "title": "Passage 3: Minimum-Wage Spillovers and Occupational Wage Compression in Retail (Q27–40)",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "For decades, public debate over statutory minimum wages revolved almost obsessively around a single binary question: whether raising the legal pay floor destroys entry-level jobs. Yet a wave of administrative payroll studies published over the past decade has shifted labour economists' focus toward a quieter, equally consequential margin inside service-sector workplaces: how higher wage floors reshape internal pay hierarchies above the legal threshold. In high-turnover retail chains—where novice cashiers, stock clerks, shift leads, and assistant department managers occupy closely spaced hourly rungs—lifting the statutory minimum rarely stops strictly at employees previously earning below the new mandate. Instead, firms must choose whether to propagate pay raises upward to preserve relative differentials or allow lower tiers to catch up with veteran staff, triggering what labour economists designate 'occupational wage compression'."
+        },
+        {
+          "label": "B",
+          "text": "Empirical analyses of linked employer-employee payroll databases across the United States, Germany, and the United Kingdom uncover consistent yet rapidly attenuating 'ripple effects' above newly enacted wage floors. In a widely cited 2019 Quarterly Journal of Economics study by Doruk Cengiz, Arindrajit Dube, and co-authors, state-level minimum-wage hikes generated measurable earnings gains for retail and hospitality staff earning up to roughly 25 percent above the new statutory threshold—amounting to nearly three dollars per hour above the legal cutoff in several jurisdictions. Above the thirtieth percentile of the local wage distribution, however, spillover gains evaporated almost completely across metropolitan and rural labour markets alike. Crucially, these ripple raises were seldom one-for-one: while a ten-percent rise in the legal floor lifted directly affected entry-level pay commensurately, employees situated one rung higher typically received only a three-to-five-percent adjustment, mechanically narrowing the percentage gap between incoming novices and seasoned floor supervisors."
+        },
+        {
+          "label": "C",
+          "text": "Explaining why retail chains voluntarily award above-mandate raises—yet stop well short of full proportional restoration—exposes competing pressures inside contemporary human-resource strategy. Classical competitive labour models struggled to account for upward spillovers beyond modest substitution toward slightly more skilled hires, whereas modern monopsony and behavioural fairness frameworks spotlight acute retention and morale hazards. Whenever a newly recruited checkout clerk earns nearly the same hourly wage as an experienced shift lead entrusted with opening safes, mediating customer disputes, and auditing cash registers, perceived internal inequity quickly prompts veteran supervisors to resign or decline promotion. Simultaneously, multi-store national retailers bound by uniform corporate pay bands operate under tight store-level payroll budgets; headquarters frequently lifts entry tiers to satisfy municipal ordinances while capping mid-tier merit pools, absorbing part of the statutory labour-cost shock precisely by compressing managerial pay differentials."
+        },
+        {
+          "label": "D",
+          "text": "Whether occupational wage compression ultimately undermines or enhances store productivity remains fiercely debated across field experiments and econometric retail panels. On one side, behavioural economists including Alexandre Mas and Emily Breza demonstrate that when pay differentials narrow abruptly without transparent performance criteria, senior hourly staff frequently perceive fairness breaches—retaliating through subtle effort withdrawal, elevated absenteeism, or reluctance to mentor incoming hires during peak trading hours. Conversely, retail case studies tracking voluntary company-wide wage-floor increases at major national chains show that substantially higher entry pay slashes expensive first-90-day employee attrition, enabling stores to retain seasoned associates who move checkout queues faster, keep promotional displays accurately stocked, and cut inventory shrinkage. The net operational outcome therefore hinges critically on supervisory career ladders: whenever compressed hourly gaps deter dependable clerks from accepting shift-lead duties, lower entry turnover can paradoxically coexist with persistent bottlenecks in frontline store leadership."
+        },
+        {
+          "label": "E",
+          "text": "Concentrating exclusively on nominal hourly wage rates also risks overlooking subtle non-wage channels through which retail managers rebalance total labour expenses under compressed pay structures. Payroll microdata from large grocery and apparel chains indicate that after steep statutory increases, certain store districts sustain headline hourly spillovers while trimming paid break allowances, tightening employer health-insurance eligibility thresholds, curtailing employee merchandise discounts, or expanding algorithmic 'just-in-time' scheduling that splinters full-time shifts into unpredictable part-time blocks. Furthermore, managers routinely counter narrower pay bands by cross-training entry-level associates to absorb routine restocking, online-order fulfilment, and self-checkout troubleshooting formerly handled by higher-paid specialists. From a worker-welfare standpoint, this task bundling blurs the line between genuine efficiency improvements and uncompensated work intensification—meaning two chains displaying identical compressed hourly tables may deliver starkly different real job quality and household income stability on the sales floor."
+        },
+        {
+          "label": "F",
+          "text": "Taken together, the empirical literature on retail wage spillovers cautions against judging minimum-wage reforms solely through aggregate employment headcounts or static poverty-line tallies. Raising the legal floor indisputably lifts earnings at the bottom of the distribution and trims lower-tail inequality inside low-wage establishments, yet abrupt, unannounced jumps can fracture internal career incentives unless paired with predictable multi-year phase-in schedules. Forward-looking policymakers and retail executives increasingly recognise that durable wage floors require complementary investments in transparent skill-tier progression, predictable shift scheduling, and formal supervisory training stipends that reward leadership without fuelling unsustainable payroll inflation. In an era of structural retail labour scarcity, employers who treat statutory wage hikes merely as compliance burdens to be recouped through silent compression risk hollowing out their middle supervisory bench—whereas firms that deliberately redesign internal ladders can convert higher base pay into lasting operational stability."
+        }
+      ],
+      "questions": [
+        {
+          "number": 27,
+          "type": "YNNG",
+          "prompt": "Recent administrative payroll research has widened minimum-wage scholarship beyond headcount job losses to inspect changes across internal store pay tiers.",
+          "options": ["YES", "NO", "NOT GIVEN"],
+          "accepted_answers": ["YES"],
+          "explanation": "Paragraph A notes that administrative payroll studies over the past decade shifted focus from the binary job-destruction question to how higher wage floors reshape internal pay hierarchies above the threshold."
+        },
+        {
+          "number": 28,
+          "type": "YNNG",
+          "prompt": "Cengiz and Dube's 2019 findings indicate that staff just above a new wage floor generally received the same percentage pay rise as workers directly at the floor.",
+          "options": ["YES", "NO", "NOT GIVEN"],
+          "accepted_answers": ["NO"],
+          "explanation": "Paragraph B stresses that ripple raises were seldom one-for-one: a 10% floor increase lifted directly affected entry pay commensurately, whereas staff one rung higher typically received only 3–5%."
+        },
+        {
+          "number": 29,
+          "type": "YNNG",
+          "prompt": "National retail headquarters generally avoid compressing supervisor pay by expanding mid-tier merit budgets in strict proportion to municipal minimum-wage mandates.",
+          "options": ["YES", "NO", "NOT GIVEN"],
+          "accepted_answers": ["NO"],
+          "explanation": "Paragraph C reports the opposite: headquarters frequently lifts entry tiers to satisfy municipal ordinances while capping mid-tier merit pools, absorbing costs by compressing managerial differentials."
+        },
+        {
+          "number": 30,
+          "type": "YNNG",
+          "prompt": "Legislators in Germany and the United Kingdom have recently prohibited grocery chains from deploying algorithmic shift-scheduling software.",
+          "options": ["YES", "NO", "NOT GIVEN"],
+          "accepted_answers": ["NOT GIVEN"],
+          "explanation": "Paragraph B mentions payroll data from Germany and the UK and Paragraph E discusses algorithmic scheduling in grocery and apparel chains, with no mention of legislative bans."
+        },
+        {
+          "number": 31,
+          "type": "YNNG",
+          "prompt": "The writer contends that phasing in statutory wage increases predictably across several years helps protect retail career incentives.",
+          "options": ["YES", "NO", "NOT GIVEN"],
+          "accepted_answers": ["YES"],
+          "explanation": "Paragraph F cautions that abrupt, unannounced jumps can fracture internal career incentives unless paired with predictable multi-year phase-in schedules."
+        },
+        {
+          "number": 32,
+          "type": "FILL_BLANK",
+          "prompt": "Upper percentage margin above a new statutory floor within which Cengiz and Dube measured retail and hospitality pay spillovers: roughly ______ percent (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": ["25"],
+          "explanation": "Paragraph B states that state-level minimum-wage hikes generated measurable gains up to roughly 25 percent above the new statutory threshold."
+        },
+        {
+          "number": 33,
+          "type": "FILL_BLANK",
+          "prompt": "Labour-market framework paired with behavioural fairness models to explain why firms fear resignations when internal pay gaps shrink: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["monopsony"],
+          "explanation": "Paragraph C cites modern monopsony and behavioural fairness frameworks as spotlighting acute retention and morale hazards."
+        },
+        {
+          "number": 34,
+          "type": "FILL_BLANK",
+          "prompt": "Initial onboarding window during which higher voluntary entry pay at major national chains sharply lowered employee attrition: the first-______-day period (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": ["90"],
+          "explanation": "Paragraph D notes that higher entry pay slashes expensive first-90-day employee attrition."
+        },
+        {
+          "number": 35,
+          "type": "FILL_BLANK",
+          "prompt": "Store-level loss measure reduced when higher entry pay helps retail chains retain experienced checkout staff: inventory ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["shrinkage"],
+          "explanation": "Paragraph D explains that retaining seasoned associates moves checkout queues faster and cuts inventory shrinkage."
+        },
+        {
+          "number": 36,
+          "type": "FILL_BLANK",
+          "prompt": "Practice of cross-training entry-level associates to take on specialist store duties under narrower pay bands: task ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["bundling"],
+          "explanation": "Paragraph E refers to cross-training entry-level staff to absorb former specialist duties as task bundling."
+        },
+        {
+          "number": 37,
+          "type": "MCQ",
+          "prompt": "According to Paragraph C, why do veteran retail shift leads frequently resign or turn down promotions when pay scales compress?",
+          "options": [
+            "A. Because municipal labour ordinances prohibit store supervisors from collecting overtime wages",
+            "B. Because corporate headquarters routinely replaces full-time leads with automated cash registers",
+            "C. Because receiving nearly the same hourly rate as novices despite heavier responsibilities feels unfair",
+            "D. Because classical competitive models bar national chains from adjusting store payroll budgets"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Because receiving nearly the same hourly rate as novices despite heavier responsibilities feels unfair"
+          ],
+          "explanation": "Paragraph C notes that when a newly hired clerk earns almost as much as a veteran shift lead handling safes, disputes, and registers, perceived internal inequity prompts leads to resign or decline promotion."
+        },
+        {
+          "number": 38,
+          "type": "MCQ",
+          "prompt": "What operational paradox does Paragraph D identify when evaluating store productivity under compressed pay scales?",
+          "options": [
+            "A. Lower early turnover among entry-level staff can coincide with shortages of clerks willing to take supervisory roles",
+            "B. Voluntary company-wide pay hikes increase ninety-day attrition even as checkout queues speed up",
+            "C. Senior hourly staff mentor incoming novices more enthusiastically whenever pay differentials vanish",
+            "D. Inventory shrinkage declines only inside stores where absenteeism rises alongside entry pay"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Lower early turnover among entry-level staff can coincide with shortages of clerks willing to take supervisory roles"
+          ],
+          "explanation": "Paragraph D explains that when compressed hourly gaps deter reliable clerks from accepting shift-lead duties, lower entry turnover can paradoxically coexist with bottlenecks in frontline leadership."
+        },
+        {
+          "number": 39,
+          "type": "MCQ",
+          "prompt": "Why does Paragraph E caution that identical compressed hourly wage tables can conceal sharply different job quality across retailers?",
+          "options": [
+            "A. Because national payroll microdata excludes grocery and apparel stores from hourly wage surveys",
+            "B. Because algorithmic scheduling guarantees predictable full-time shifts for part-time associates",
+            "C. Because cross-trained novices invariably receive specialist stipends on top of base hourly pay",
+            "D. Because managers may offset narrow hourly bands by trimming benefits, destabilising shifts, or adding extra tasks"
+          ],
+          "accepted_answers": [
+            "D",
+            "D. Because managers may offset narrow hourly bands by trimming benefits, destabilising shifts, or adding extra tasks"
+          ],
+          "explanation": "Paragraph E shows store districts may offset hourly spillovers by trimming paid breaks, tightening health-insurance thresholds, fragmenting shifts algorithmically, or intensifying duties via task bundling."
+        },
+        {
+          "number": 40,
+          "type": "MCQ",
+          "prompt": "What approach does Paragraph F advocate for retail employers adapting to higher statutory wage floors?",
+          "options": [
+            "A. Treating legal wage floors strictly as compliance expenses recovered through quiet mid-tier compression",
+            "B. Combining predictable phase-ins with transparent skill progression, stable schedules, and supervisory training stipends",
+            "C. Abolishing middle supervisory tiers completely to eliminate internal pay-differential disputes",
+            "D. Judging minimum-wage policy exclusively by monitoring aggregate retail employment headcounts"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Combining predictable phase-ins with transparent skill progression, stable schedules, and supervisory training stipends"
+          ],
+          "explanation": "Paragraph F calls for pairing predictable multi-year phase-in schedules with transparent skill-tier progression, predictable shift scheduling, and formal supervisory training stipends."
+        }
+      ]
+    }
+  ]
+}

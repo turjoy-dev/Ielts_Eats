@@ -1,0 +1,854 @@
+{
+  "mock_number": 15,
+  "exam_standard": "2026 CD-IELTS",
+  "pool_type": "full_mock",
+  "difficulty_tier": "hard_band9",
+  "slug": "listening-full-mock-15",
+  "title": "Listening Mock 15 — Language School Placement, Coastal Lighthouse & Robotic Surgery",
+  "duration_minutes": 30,
+  "sections_json": [
+    {
+      "part": 1,
+      "title": "Part 1: Intensive Summer Spanish Course Placement Enquiry (Q1–10)",
+      "context": "You will hear a telephone conversation between an admissions officer at a Bristol language institute and a trainee solicitor enquiring about an intensive summer Spanish placement course.",
+      "script_turns": [
+        {
+          "speaker": "Officer",
+          "text": "Good morning, Iberian Bridge Language Institute in Bristol, Lucia speaking. How can I help you today?"
+        },
+        {
+          "speaker": "Caller",
+          "text": "Hi Lucia, I'm calling to enquire about your four-week intensive summer Spanish course. I'm a trainee maritime solicitor, and my firm's sending me to our Bilbao office for an arbitration secondment in September, so I really need to sharpen my spoken fluency quickly."
+        },
+        {
+          "speaker": "Officer",
+          "text": "That sounds like a fantastic secondment! Let's open an enquiry record so I can check availability for you. Could I take your full name first, please?"
+        },
+        {
+          "speaker": "Caller",
+          "text": "Of course, it's Fiona Thornton—wait, sorry, I always say that out of habit because my old university degree certificate still has my maiden name. My legal surname on my passport now is Bramwell."
+        },
+        {
+          "speaker": "Officer",
+          "text": "Brampton—is that B-R-A-M-P-T-O-N?"
+        },
+        {
+          "speaker": "Caller",
+          "text": "No, actually, there's no P or T in it. It's Bramwell—spelled B-R-A-M-W-E-L-L."
+        },
+        {
+          "speaker": "Officer",
+          "text": "Got it, Fiona Bramwell, thank you. And could I take your residential postcode so we can post your welcome pack?"
+        },
+        {
+          "speaker": "Caller",
+          "text": "Yes, I moved out of my old Clifton flat at BS8 2QT last winter, and I sometimes get parcels delivered to our chambers at BS6 5RL—actually, don't send course materials to work, they get lost in the post room. My actual home postcode is BS3 4HN."
+        },
+        {
+          "speaker": "Officer",
+          "text": "BS3 4HN, noted. Now, we run two upper-intermediate summer tracks. Most applicants choose our General Fluency track, which runs every morning from nine to twelve and focuses on travel, cultural debates, and everyday conversation. Do you have morning commitments, or would you need a grammar certificate first?"
+        },
+        {
+          "speaker": "Caller",
+          "text": "My mornings are completely clear since I've booked study leave, and I already passed a B2 written grammar exam three years ago. The snag is that the general track doesn't give nearly enough practice in live commercial negotiation or formal legal register, so I'd rather apply for the Professional Intensive track instead."
+        },
+        {
+          "speaker": "Officer",
+          "text": "Very sensible decision—our Professional Intensive cohort drills contract phrasing, rapid diplomatic negotiation, and formal correspondence. Let me check July start dates. Our first intake on 7 July is completely full, and the late cohort starting on 21 July would run right into mid-August, wouldn't it?"
+        },
+        {
+          "speaker": "Caller",
+          "text": "Yes, 21 July would clash with my pre-departure briefing in London. Is there anything in between?"
+        },
+        {
+          "speaker": "Officer",
+          "text": "Wait—let me refresh the booking screen. Actually, our director authorised an overflow Professional Intensive group yesterday afternoon, starting on Monday 14 July. We've got three seats left on that 14 July intake."
+        },
+        {
+          "speaker": "Caller",
+          "text": "14 July is ideal! Could you confirm the tuition fee? I saw 780 pounds on last autumn's printed leaflet, though someone in my office mentioned an early-bird rate of 710 pounds."
+        },
+        {
+          "speaker": "Officer",
+          "text": "The standard fee is indeed 780 pounds, and the 710-pound early-bird window closed last Friday. However, because your maritime law firm is registered on our Bristol corporate partner list, you qualify for the revised partner tariff of 640 pounds in total."
+        },
+        {
+          "speaker": "Caller",
+          "text": "640 pounds—that's a huge relief for my training budget. What's the placement procedure before class groups are finalised? Should I come into reception for a 90-minute reading paper, or record a spoken summary of a Spanish statute?"
+        },
+        {
+          "speaker": "Officer",
+          "text": "We used to sit applicants down for a 90-minute reading paper at reception, and we never ask for recorded statutes. Last year we switched to a fifteen-minute diagnostic oral interview over a secure video link, because written comprehension rarely reflects how quickly someone can react in live speech."
+        },
+        {
+          "speaker": "Caller",
+          "text": "That makes complete sense. And what about the weekly pronunciation clinic mentioned on your website—does that still run on Tuesday evenings?"
+        },
+        {
+          "speaker": "Officer",
+          "text": "It originally ran on Tuesday, and then we temporarily shifted it to Wednesday during June while repairs happened in the basement. Wait, let me check the July room sheet—no, sorry, because a local drama company hired the audio studio on Wednesdays, the clinic has been moved permanently to Thursday evenings."
+        },
+        {
+          "speaker": "Caller",
+          "text": "Thursday works even better for me. How many students are typically in each Professional Intensive seminar? I'd hate to be stuck in a huge group."
+        },
+        {
+          "speaker": "Officer",
+          "text": "Our evening conversation classes hold 14 learners, and our autumn executive modules cap at 10. For the summer Professional Intensive seminar, however, we enforce a strict ceiling of 8 students per tutor so everyone gets constant speaking time."
+        },
+        {
+          "speaker": "Caller",
+          "text": "A cap of 8 sounds brilliant. Just to check what's included in the 640 pounds—does it cover official DELE exam registration or local homestay housing?"
+        },
+        {
+          "speaker": "Officer",
+          "text": "No, homestay accommodation near the harbour carries a separate weekly surcharge, and official DELE examination fees are paid directly to the external examining board. What is bundled free of charge, though, is full digital access to our bilingual audio archive, which includes real commercial role-play recordings."
+        },
+        {
+          "speaker": "Caller",
+          "text": "I'll definitely use that audio archive on my commute. How do I secure my seat on the 14 July cohort?"
+        },
+        {
+          "speaker": "Officer",
+          "text": "Just send a bank transfer using your course reference code. Let's see—SP-318M was last term's autumn template, and my screen initially flagged SP-492R, wait, sorry, R is for the residential package. Your non-residential transfer code is SP-492K—that's S-P-4-9-2-K. Once that clears, I'll email your video interview link."
+        }
+      ],
+      "questions": [
+        {
+          "number": 1,
+          "type": "FILL_BLANK",
+          "prompt": "Applicant's confirmed legal surname for enrolment: Fiona ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "Bramwell"
+          ],
+          "explanation": "Thornton is her maiden name on an old degree certificate, and Brampton is a mishearing by the officer; Fiona explicitly spells her current legal surname as Bramwell (B-R-A-M-W-E-L-L)."
+        },
+        {
+          "number": 2,
+          "type": "FILL_BLANK",
+          "prompt": "Confirmed residential postcode for posting the welcome pack: ______ (WRITE LETTERS AND NUMBERS)",
+          "options": [],
+          "accepted_answers": [
+            "BS3 4HN"
+          ],
+          "explanation": "BS8 2QT is her former Clifton flat and BS6 5RL is her chambers work address, which she rejects because parcels get lost in the post room; her confirmed home postcode is BS3 4HN."
+        },
+        {
+          "number": 3,
+          "type": "MCQ",
+          "prompt": "Why does Fiona decide against enrolling in the General Fluency summer track?",
+          "options": [
+            "A. The morning timetable clashes with her existing legal training duties",
+            "B. She has not yet obtained the prerequisite B2 written grammar certificate",
+            "C. It provides insufficient focus on live commercial negotiation and legal register"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. It provides insufficient focus on live commercial negotiation and legal register"
+          ],
+          "explanation": "Decoy A is ruled out because her mornings are clear on study leave, and decoy B is false because she already passed a B2 grammar exam three years ago; she rejects the general track because it lacks practice in live commercial negotiation and formal legal register."
+        },
+        {
+          "number": 4,
+          "type": "FILL_BLANK",
+          "prompt": "Confirmed starting date for Fiona's four-week intensive cohort: ______ July (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "14"
+          ],
+          "explanation": "7 July is fully booked and 21 July clashes with Fiona's pre-departure London briefing; Lucia refreshes the booking screen and confirms seats on a newly authorised overflow group starting 14 July."
+        },
+        {
+          "number": 5,
+          "type": "FILL_BLANK",
+          "prompt": "Total tuition fee payable under the corporate partner tariff: £______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "640"
+          ],
+          "explanation": "£780 is the standard brochure fee and £710 was an early-bird rate that expired last Friday; because her law firm is a registered corporate partner, she pays the revised tariff of £640."
+        },
+        {
+          "number": 6,
+          "type": "MCQ",
+          "prompt": "What assessment must Fiona complete before her class level is finalised?",
+          "options": [
+            "A. A brief diagnostic oral interview conducted via video link",
+            "B. A timed 90-minute reading paper taken at the institute reception",
+            "C. A pre-recorded oral summary of a Spanish maritime statute"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. A brief diagnostic oral interview conducted via video link"
+          ],
+          "explanation": "Decoy B was the discontinued previous procedure and decoy C is explicitly dismissed by the officer ('we never ask for recorded statutes'); the institute switched to a 15-minute diagnostic oral interview over video link."
+        },
+        {
+          "number": 7,
+          "type": "FILL_BLANK",
+          "prompt": "Confirmed evening of the week for the July pronunciation clinic: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "Thursday"
+          ],
+          "explanation": "Tuesday was the original slot and Wednesday was a temporary June arrangement later displaced by a drama company hiring the audio studio; the clinic has moved permanently to Thursday."
+        },
+        {
+          "number": 8,
+          "type": "FILL_BLANK",
+          "prompt": "Maximum number of students permitted in each summer Professional Intensive seminar: ______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "8"
+          ],
+          "explanation": "14 applies to evening conversation classes and 10 is the cap for autumn executive modules; the summer Professional Intensive seminar enforces a strict ceiling of 8 students."
+        },
+        {
+          "number": 9,
+          "type": "MCQ",
+          "prompt": "Which additional benefit is included free of charge in Fiona's course package?",
+          "options": [
+            "A. Weekly residential homestay accommodation near Bristol harbour",
+            "B. Digital access to the institute's bilingual commercial audio archive",
+            "C. Official DELE external examination registration fees"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Digital access to the institute's bilingual commercial audio archive"
+          ],
+          "explanation": "Decoy A carries a separate weekly surcharge and decoy C is paid directly to the external examining board; only digital access to the bilingual audio archive is bundled at no extra cost."
+        },
+        {
+          "number": 10,
+          "type": "FILL_BLANK",
+          "prompt": "Confirmed reference code Fiona must quote on her bank transfer: ______ (WRITE LETTERS AND NUMBERS)",
+          "options": [],
+          "accepted_answers": [
+            "SP-492K"
+          ],
+          "explanation": "SP-318M was last autumn's template and SP-492R is for residential packages; Lucia self-corrects and confirms SP-492K for Fiona's non-residential booking."
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "title": "Part 2: St. Jude's Headland Coastal Lighthouse Museum Orientation & Site Plan (Q11–20)",
+      "context": "You will hear the head curator of a clifftop coastal lighthouse museum in Cornwall welcoming visitors, explaining site history and today's visitor updates, and guiding them through the outdoor headland site plan.",
+      "script_turns": [
+        {
+          "speaker": "Curator",
+          "text": "Good afternoon everyone, and welcome up to St. Jude's Headland Lighthouse Museum. Hold onto your hats—we've got a lively south-westerly breeze coming off the Atlantic today! Before you explore the tower and the clifftop grounds, let me share a bit of background and a couple of important updates for this afternoon."
+        },
+        {
+          "speaker": "Curator",
+          "text": "Many guidebooks blur the construction timeline of this headland, so let's set the record straight. Local fishermen originally burned coal braziers atop a timber beacon here back in 1798, and Trinity House laid the foundation granite for our permanent cylindrical tower in 1849. However, fierce winter gales delayed masonry work by five winters, so the revolving brass Fresnel lens was actually lit for the very first time in 1854."
+        },
+        {
+          "speaker": "Curator",
+          "text": "Down beside the cliff edge you'll spot our twin cast-iron diaphone foghorns, which fell silent permanently in 1998. Visitors often assume that coastal villagers petitioned to shut them down over late-night noise, or that sea salt cracked the compressed-air reservoirs. Actually, neither is true—the air tanks remain in spotless working condition, and locals actually wrote letters mourning the loss of the familiar bass note! In reality, the rapid adoption of satellite navigation and radar transponders on merchant vessels simply rendered acoustic fog blasts obsolete."
+        },
+        {
+          "speaker": "Curator",
+          "text": "Looking up at the whitewashed masonry, people always ask how high the lantern gallery stands. The tower shaft itself rises 38 metres from the courtyard cobbles, sitting atop a 36-metre granite cliff. A Victorian guidebook erroneously printed the combined altitude as 68 metres—a figure some hiking blogs still copy—yet modern laser altimetry confirms the lantern gallery sits exactly 74 metres above mean sea level."
+        },
+        {
+          "speaker": "Curator",
+          "text": "Now, a couple of quick operational reminders for today's visit. You're still very welcome to take flash-free photographs inside the mercury-bath lens room, and we're running normal unescorted climbs of up to twelve visitors at a time up the spiral granite staircase. One temporary restriction, though: our conservation stonemasons are repointing salt-damaged lime mortar outside the lantern dome, so access onto the outer stone parapet balcony is closed all afternoon for your safety."
+        },
+        {
+          "speaker": "Curator",
+          "text": "Also, please double-check your return transport if you arrived by train. Our standard summer coastal minibus back to the railway station normally departs at 5:45 p.m., and a temporary county roadworks notice posted this morning warned of an early 4:50 p.m. departure. Wait—the driver actually just radioed through from the village: the resurfacing crew cleared the junction ahead of schedule, so rather than 4:50 or 5:45, our final minibus will leave the courtyard gate promptly at 5:15 p.m."
+        },
+        {
+          "speaker": "Curator",
+          "text": "Right, please unfold your headland site plan. You'll see six lettered zones—Zones A through F—arranged around the Central Flagstaff Courtyard where we're standing right now. Keep in mind that Zone C, the eastern courtyard alcove adjoining the keeper's wall, originally housed our lamp-oil display, yet it's currently closed to the public while archivists catalogue newly donated Victorian logbooks."
+        },
+        {
+          "speaker": "Curator",
+          "text": "Because of fire-safety rules separating historic fuel drums from the paper archive, we moved the Restored Oil-Store & Wick-Trimming Workshop completely away from Zone C. You'll now find it at Zone E, tucked into the southern meadow corner right beside the limestone gatehouse, where you can smell genuine colza oil and inspect original brass trimming shears."
+        },
+        {
+          "speaker": "Curator",
+          "text": "Next, if you're fascinated by dramatic maritime rescues, follow the flagged path to the north-east terrace overlooking the sheltered landing jetty. That's Zone B, which houses our Coastguard Rocket-Apparatus & Lifeboat Slipway Gallery—positioned there rather than on the exposed western headland where wooden rescue boats couldn't launch safely."
+        },
+        {
+          "speaker": "Curator",
+          "text": "Speaking of the exposed side, head past the dry-stone stile onto the western headland spur to reach Zone F. Tourists frequently wander towards the signal mast expecting binoculars, yet Zone F on that western spur is actually our Seabird Migration & Gannet Observation Hide, giving an unobstructed view straight across to the offshore nesting stacks."
+        },
+        {
+          "speaker": "Curator",
+          "text": "Moving round to the north-west clifftop edge beside the tall whitewashed signal mast, you'll come to Zone A. That elevated plinth holds our Victorian Rainwater Cistern & Brass Weather Vane—originally keepers depended on that stone cistern for drinking water, and the brass vane still catches every unobstructed gust off the sea."
+        },
+        {
+          "speaker": "Curator",
+          "text": "Finally, if the salt wind gets too brisk for your sandwiches, duck down into Zone D—the south-eastern sunken hollow behind the thick granite sea-wall. We've landscaped that sheltered bowl into our Picnic Amphitheatre & Seaweed Herb Garden, where sea-kale and rock samphire thrive completely out of the Atlantic gale. Enjoy your tour!"
+        }
+      ],
+      "questions": [
+        {
+          "number": 11,
+          "type": "FILL_BLANK",
+          "prompt": "Year the permanent granite lighthouse first illuminated its revolving Fresnel lens: ______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "1854"
+          ],
+          "explanation": "1798 was the earlier timber coal beacon and 1849 was when the foundation granite was laid; after five winters of gale delays, the Fresnel lens was first lit in 1854."
+        },
+        {
+          "number": 12,
+          "type": "MCQ",
+          "prompt": "Why were the headland's cast-iron diaphone foghorns permanently silenced in 1998?",
+          "options": [
+            "A. Sea-salt corrosion cracked their compressed-air storage tanks",
+            "B. Nearby coastal villages petitioned to stop nocturnal noise disruption",
+            "C. Advances in satellite navigation and radar made acoustic blasts obsolete"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Advances in satellite navigation and radar made acoustic blasts obsolete"
+          ],
+          "explanation": "The curator explicitly rejects decoy A (air tanks remain in spotless working condition) and decoy B (locals actually wrote mourning the sound); satellite navigation and radar transponders made acoustic fog signals obsolete."
+        },
+        {
+          "number": 13,
+          "type": "FILL_BLANK",
+          "prompt": "Verified altitude of the lantern gallery above mean sea level: ______ metres (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "74"
+          ],
+          "explanation": "38 metres is the tower shaft alone, 36 metres is the cliff height, and 68 metres was an inaccurate Victorian guidebook figure; modern laser altimetry confirms 74 metres."
+        },
+        {
+          "number": 14,
+          "type": "MCQ",
+          "prompt": "Which temporary restriction applies to visitors touring the lighthouse tower this afternoon?",
+          "options": [
+            "A. Stepping onto the outer stone parapet balcony is closed during mortar repointing",
+            "B. Access up the spiral granite staircase is restricted to small escorted groups",
+            "C. Taking photographs inside the mercury-bath lens room is prohibited"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Stepping onto the outer stone parapet balcony is closed during mortar repointing"
+          ],
+          "explanation": "Decoy B is rejected because normal unescorted climbs of up to twelve visitors are running, and decoy C is false because flash-free photography is still welcome; only the outer stone parapet balcony is closed while stonemasons repoint lime mortar."
+        },
+        {
+          "number": 15,
+          "type": "FILL_BLANK",
+          "prompt": "Confirmed departure time for today's final coastal minibus to the railway station: ______ p.m. (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "5:15"
+          ],
+          "explanation": "5:45 p.m. is the usual summer schedule and 4:50 p.m. was an earlier roadworks warning; after the driver radios that resurfacing cleared early, the curator confirms the revised 5:15 p.m. departure."
+        },
+        {
+          "number": 16,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Where is the Restored Oil-Store & Wick-Trimming Workshop currently located?",
+          "options": [
+            "A. Zone A (North-west clifftop edge beside the signal mast)",
+            "B. Zone B (North-east terrace overlooking the landing jetty)",
+            "C. Zone C (Eastern courtyard alcove adjoining the keeper's wall)",
+            "D. Zone D (South-eastern sunken hollow behind the granite sea-wall)",
+            "E. Zone E (Southern meadow corner beside the limestone gatehouse)",
+            "F. Zone F (Western headland spur beyond the dry-stone stile)"
+          ],
+          "accepted_answers": [
+            "E",
+            "E. Zone E (Southern meadow corner beside the limestone gatehouse)"
+          ],
+          "explanation": "Decoy Zone C is where the oil display used to sit before becoming a closed logbook archive; for fire-safety separation, the Restored Oil-Store & Wick-Trimming Workshop was relocated to Zone E beside the limestone gatehouse."
+        },
+        {
+          "number": 17,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Which zone houses the Coastguard Rocket-Apparatus & Lifeboat Slipway Gallery?",
+          "options": [
+            "A. Zone A (North-west clifftop edge beside the signal mast)",
+            "B. Zone B (North-east terrace overlooking the landing jetty)",
+            "C. Zone C (Eastern courtyard alcove adjoining the keeper's wall)",
+            "D. Zone D (South-eastern sunken hollow behind the granite sea-wall)",
+            "E. Zone E (Southern meadow corner beside the limestone gatehouse)",
+            "F. Zone F (Western headland spur beyond the dry-stone stile)"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Zone B (North-east terrace overlooking the landing jetty)"
+          ],
+          "explanation": "The curator rules out the exposed western headland (Zone F) where boats could not launch safely, placing the Coastguard Rocket-Apparatus & Lifeboat Slipway Gallery at Zone B on the north-east terrace overlooking the jetty."
+        },
+        {
+          "number": 18,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Where is the Seabird Migration & Gannet Observation Hide positioned?",
+          "options": [
+            "A. Zone A (North-west clifftop edge beside the signal mast)",
+            "B. Zone B (North-east terrace overlooking the landing jetty)",
+            "C. Zone C (Eastern courtyard alcove adjoining the keeper's wall)",
+            "D. Zone D (South-eastern sunken hollow behind the granite sea-wall)",
+            "E. Zone E (Southern meadow corner beside the limestone gatehouse)",
+            "F. Zone F (Western headland spur beyond the dry-stone stile)"
+          ],
+          "accepted_answers": [
+            "F",
+            "F. Zone F (Western headland spur beyond the dry-stone stile)"
+          ],
+          "explanation": "Visitors often walk to the signal mast at decoy Zone A expecting binoculars, but the Seabird Migration & Gannet Observation Hide is actually at Zone F on the western headland spur past the dry-stone stile."
+        },
+        {
+          "number": 19,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Which zone contains the Victorian Rainwater Cistern & Brass Weather Vane?",
+          "options": [
+            "A. Zone A (North-west clifftop edge beside the signal mast)",
+            "B. Zone B (North-east terrace overlooking the landing jetty)",
+            "C. Zone C (Eastern courtyard alcove adjoining the keeper's wall)",
+            "D. Zone D (South-eastern sunken hollow behind the granite sea-wall)",
+            "E. Zone E (Southern meadow corner beside the limestone gatehouse)",
+            "F. Zone F (Western headland spur beyond the dry-stone stile)"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Zone A (North-west clifftop edge beside the signal mast)"
+          ],
+          "explanation": "Rather than housing birdwatching hides (Zone F), the elevated plinth at Zone A beside the signal mast holds the Victorian Rainwater Cistern & Brass Weather Vane."
+        },
+        {
+          "number": 20,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Where is the Picnic Amphitheatre & Seaweed Herb Garden situated?",
+          "options": [
+            "A. Zone A (North-west clifftop edge beside the signal mast)",
+            "B. Zone B (North-east terrace overlooking the landing jetty)",
+            "C. Zone C (Eastern courtyard alcove adjoining the keeper's wall)",
+            "D. Zone D (South-eastern sunken hollow behind the granite sea-wall)",
+            "E. Zone E (Southern meadow corner beside the limestone gatehouse)",
+            "F. Zone F (Western headland spur beyond the dry-stone stile)"
+          ],
+          "accepted_answers": [
+            "D",
+            "D. Zone D (South-eastern sunken hollow behind the granite sea-wall)"
+          ],
+          "explanation": "Away from the wind-exposed northern and western zones, the sheltered Picnic Amphitheatre & Seaweed Herb Garden occupies Zone D in the south-eastern sunken hollow behind the granite sea-wall."
+        }
+      ]
+    },
+    {
+      "part": 3,
+      "title": "Part 3: Research Tutorial on Public Library Teen Maker-Club Engagement (Q21–30)",
+      "context": "You will hear two community-informatics master's students, Callum and Nadia, discussing their empirical study of teenage engagement across four municipal library maker-clubs with their supervisor, Dr. Patel.",
+      "script_turns": [
+        {
+          "speaker": "Dr. Patel",
+          "text": "Come in, both of you. I've just read your preliminary tables from the four municipal library maker-clubs. Before we examine individual branches, let's unpack that dramatic forty-percent attendance cliff after week four. Callum, last month you were convinced that unreliable 3D-printer hardware was driving newcomers away."
+        },
+        {
+          "speaker": "Callum",
+          "text": "I was, originally! Every time I observed a Tuesday session, somebody's filament jammed halfway through a print. So I assumed hardware frustration was the main culprit—though Nadia also checked whether evening bus fare increases were pricing teenagers out of midweek trips."
+        },
+        {
+          "speaker": "Nadia",
+          "text": "Turned out the borough introduced free evening youth travel passes in January, so bus fares didn't factor in at all. Actually, when we coded the exit-interview transcripts, a completely different pattern jumped out: nearly three-quarters of dropouts complained about mandatory step-by-step induction workshops—making identical plastic keyrings for four straight weeks left them feeling micromanaged, as if they'd walked back into a rigid school classroom."
+        },
+        {
+          "speaker": "Callum",
+          "text": "Yeah, reading those direct quotes completely changed my mind. It wasn't the jammed extruders at all—kids actually laughed off printer glitches once they owned their own designs. Stripping away autonomy with paint-by-numbers exercises was what killed their curiosity."
+        },
+        {
+          "speaker": "Dr. Patel",
+          "text": "That's a strong empirical pivot. Now, Callum, in your draft recommendations you also suggested installing competitive points leaderboards to reignite engagement. Have you thought through how that sits with public-library ethos?"
+        },
+        {
+          "speaker": "Callum",
+          "text": "Well, I figured public rankings and digital badges might keep regulars returning—and the library's existing booking software can track scores without any licensing hassle."
+        },
+        {
+          "speaker": "Dr. Patel",
+          "text": "Technical licensing isn't my worry at all. My concern is psychological: a public leaderboard rewards the confident minority who already own coding kits at home, while intimidating hesitant first-timers who dread seeing their name at the bottom of a screen. You'd inadvertently alienate the exact under-represented teenagers the council wants to welcome."
+        },
+        {
+          "speaker": "Nadia",
+          "text": "I'm glad you flagged that, Dr. Patel—I felt uneasy about rankings too. Speaking of what we present to the council committee, I originally wanted to strip out data from May's school exam fortnight so the attendance curve looks smoother, and Callum wondered if we should recommend replacing volunteer mentors with salaried secondary-school teachers."
+        },
+        {
+          "speaker": "Dr. Patel",
+          "text": "Don't delete exam-fortnight figures—councillors need honest seasonal baselines—and hiring salaried school teachers blows the budget while recreating the classroom authority teenagers dislike. What's the smarter methodological fix for our brief?"
+        },
+        {
+          "speaker": "Nadia",
+          "text": "Instead of relying purely on raw door-counter footfall totals, we could weight those counts alongside teenagers' qualitative reflection diaries, so councillors see genuine skill progression rather than just bodies passing through a turnstile."
+        },
+        {
+          "speaker": "Callum",
+          "text": "Agreed—combining both gives a much fairer picture of sustained learning."
+        },
+        {
+          "speaker": "Dr. Patel",
+          "text": "Precisely—that's the cleanest way to frame impact. Now let's pin down the decisive retention factor at each of the four branches. First, Alderbrook Central Library—a flagship space with gleaming laser cutters, yet dismal repeat visits."
+        },
+        {
+          "speaker": "Callum",
+          "text": "We initially suspected mandatory parental consent forms were holding teens back at Alderbrook, yet those forms actually cleared online in two minutes. The real bottleneck was scheduling: adult hobbyists were reserving all the weekend bench slots weeks in advance, so casual teen drop-ins turned up on Saturdays and got turned away at the desk."
+        },
+        {
+          "speaker": "Dr. Patel",
+          "text": "Classic capacity displacement. What turned things round at Harrowgate Docklands Branch?"
+        },
+        {
+          "speaker": "Nadia",
+          "text": "Originally their maker-club hid in a windowless basement, and almost nobody crossed the threshold. Once librarians relocated the benches into a glass-walled studio right beside the ground-floor atrium, hesitant passers-by could watch peers soldering and cutting graphics from a safe distance before plucking up courage to walk inside."
+        },
+        {
+          "speaker": "Dr. Patel",
+          "text": "Low-barrier visual curiosity—fascinating. And Moorland Estates Hub?"
+        },
+        {
+          "speaker": "Callum",
+          "text": "They started with generic robotics races that fizzled out quickly. Then the coordinator switched to co-designing real community repair projects—fixing cracked headphones for classmates and 3D-printing ergonomic jar-openers for elderly residents on the estate. Having tangible local purpose kept attendance above eighty percent."
+        },
+        {
+          "speaker": "Nadia",
+          "text": "Whereas St. Martin's Riverside Annex achieved equally high loyalty through social structure: rather than adult librarians lecturing from the front, they trained sixteen-year-olds on a rotating peer-mentor rota, which stopped older teens from feeling patronised."
+        },
+        {
+          "speaker": "Dr. Patel",
+          "text": "Clear contrasts across all four sites. Let's check your final quantitative details before you write up. How many completed teen exit interviews remain in your cleaned dataset?"
+        },
+        {
+          "speaker": "Nadia",
+          "text": "Our proposal targeted 80 interviews, and we actually recorded 72 audio files across the four branches. However, eight participants withdrew halfway through or left incomplete consent ticks, so we've got exactly 64 valid interviews in the final sample."
+        },
+        {
+          "speaker": "Dr. Patel",
+          "text": "64 is still robust for qualitative coding. And which low-cost machine topped the teenagers' creative-experimentation poll—I'd bet on the laser cutters or resin printers?"
+        },
+        {
+          "speaker": "Callum",
+          "text": "That's what I expected too! Yet resin printers took hours to cure, and laser cutters required lengthy safety sign-offs. Surprisingly, teenagers ranked desktop vinyl cutters number one, because they could design custom laptop decals and heat-press T-shirt graphics inside twenty minutes."
+        },
+        {
+          "speaker": "Dr. Patel",
+          "text": "Instant creative payoff—highlight that for procurement officers! Finally, watch your calendar: the module handbook originally listed 26 November for the council evaluation report, while the library director emailed asking for 12 November. Actually, I spoke to the committee chair yesterday and secured a compromise deadline of 19 November so we don't rush peer-review edits."
+        }
+      ],
+      "questions": [
+        {
+          "number": 21,
+          "type": "MCQ",
+          "prompt": "What do Callum and Nadia both ultimately conclude caused the steep attendance drop after week four?",
+          "options": [
+            "A. Frequent 3D-printer filament jams discouraged beginners from returning",
+            "B. Rising evening bus fares prevented midweek attendance",
+            "C. Rigid step-by-step induction projects undermined teenagers' autonomy"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Rigid step-by-step induction projects undermined teenagers' autonomy"
+          ],
+          "explanation": "Callum originally blamed printer jams (decoy A) and Nadia investigated bus fares (decoy B, disproved by free youth passes); after reviewing exit quotes, both agree that rigid, identical induction projects stifled teenagers' autonomy."
+        },
+        {
+          "number": 22,
+          "type": "MCQ",
+          "prompt": "How does Dr. Patel respond to Callum's suggestion of introducing competitive leaderboards?",
+          "options": [
+            "A. She supports piloting them across two branches to motivate regulars",
+            "B. She warns they risk intimidating less confident newcomers",
+            "C. She notes library booking software licences prohibit storing user scores"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. She warns they risk intimidating less confident newcomers"
+          ],
+          "explanation": "Dr. Patel rejects decoy A (she opposes rankings) and explicitly dismisses decoy C ('Technical licensing isn't my worry at all'), warning instead that public leaderboards intimidate hesitant first-timers whom libraries aim to welcome."
+        },
+        {
+          "number": 23,
+          "type": "MCQ",
+          "prompt": "Which methodological step do all three speakers agree to adopt for the council policy brief?",
+          "options": [
+            "A. Pairing raw door-counter totals with qualitative teen reflection diaries",
+            "B. Removing May school exam fortnight figures from the attendance graphs",
+            "C. Recommending salaried secondary-school teachers replace volunteers"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Pairing raw door-counter totals with qualitative teen reflection diaries"
+          ],
+          "explanation": "Dr. Patel rejects omitting exam-week data (decoy B) and hiring salaried teachers (decoy C) on budget and classroom-tone grounds; all three agree to combine door-counter totals with qualitative reflection diaries to capture real learning."
+        },
+        {
+          "number": 24,
+          "type": "MATCHING",
+          "prompt": "Match Alderbrook Central Library to the primary factor shaping its teen retention:",
+          "options": [
+            "A. Co-designing practical community repair projects sustained repeat visits",
+            "B. Mandatory parental consent forms delayed first-time equipment access",
+            "C. Glass-walled visibility near the ground-floor atrium drew hesitant passers-by",
+            "D. Rotating peer-mentors prevented older teenagers from feeling patronised",
+            "E. Overbooked weekend bench slots pushed casual teen drop-ins away"
+          ],
+          "accepted_answers": [
+            "E",
+            "E. Overbooked weekend bench slots pushed casual teen drop-ins away"
+          ],
+          "explanation": "Callum explicitly rules out decoy B (online consent forms cleared in two minutes), explaining that adult hobbyists pre-booking all Saturday slots pushed casual teen drop-ins away."
+        },
+        {
+          "number": 25,
+          "type": "MATCHING",
+          "prompt": "Match Harrowgate Docklands Branch to the primary factor shaping its teen retention:",
+          "options": [
+            "A. Co-designing practical community repair projects sustained repeat visits",
+            "B. Mandatory parental consent forms delayed first-time equipment access",
+            "C. Glass-walled visibility near the ground-floor atrium drew hesitant passers-by",
+            "D. Rotating peer-mentors prevented older teenagers from feeling patronised",
+            "E. Overbooked weekend bench slots pushed casual teen drop-ins away"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Glass-walled visibility near the ground-floor atrium drew hesitant passers-by"
+          ],
+          "explanation": "Unlike its earlier hidden basement location, moving into a glass-walled studio beside the ground-floor atrium let shy passers-by observe peers safely before entering."
+        },
+        {
+          "number": 26,
+          "type": "MATCHING",
+          "prompt": "Match Moorland Estates Hub to the primary factor shaping its teen retention:",
+          "options": [
+            "A. Co-designing practical community repair projects sustained repeat visits",
+            "B. Mandatory parental consent forms delayed first-time equipment access",
+            "C. Glass-walled visibility near the ground-floor atrium drew hesitant passers-by",
+            "D. Rotating peer-mentors prevented older teenagers from feeling patronised",
+            "E. Overbooked weekend bench slots pushed casual teen drop-ins away"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Co-designing practical community repair projects sustained repeat visits"
+          ],
+          "explanation": "After generic robotics races failed, switching to co-designed community repair projects (fixing headphones and printing ergonomic jar-openers) lifted attendance above 80%."
+        },
+        {
+          "number": 27,
+          "type": "MATCHING",
+          "prompt": "Match St. Martin's Riverside Annex to the primary factor shaping its teen retention:",
+          "options": [
+            "A. Co-designing practical community repair projects sustained repeat visits",
+            "B. Mandatory parental consent forms delayed first-time equipment access",
+            "C. Glass-walled visibility near the ground-floor atrium drew hesitant passers-by",
+            "D. Rotating peer-mentors prevented older teenagers from feeling patronised",
+            "E. Overbooked weekend bench slots pushed casual teen drop-ins away"
+          ],
+          "accepted_answers": [
+            "D",
+            "D. Rotating peer-mentors prevented older teenagers from feeling patronised"
+          ],
+          "explanation": "Replacing adult librarians lecturing from the front with trained sixteen-year-olds on a rotating peer-mentor rota prevented older teenagers from feeling patronised."
+        },
+        {
+          "number": 28,
+          "type": "FILL_BLANK",
+          "prompt": "Number of valid completed teen exit interviews retained in the cleaned dataset: ______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "64"
+          ],
+          "explanation": "80 was the initial target and 72 audio files were recorded, but eight incomplete or withdrawn transcripts were excluded, leaving 64 valid interviews."
+        },
+        {
+          "number": 29,
+          "type": "FILL_BLANK",
+          "prompt": "Low-cost machine teenagers ranked highest for rapid creative experimentation: desktop ______ cutters (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "vinyl"
+          ],
+          "explanation": "Resin printers and laser cutters were expected decoys rejected due to long curing times and safety sign-offs; teenagers ranked desktop vinyl cutters first."
+        },
+        {
+          "number": 30,
+          "type": "FILL_BLANK",
+          "prompt": "Negotiated final submission date for the council evaluation report: ______ November (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "19"
+          ],
+          "explanation": "26 November was the handbook date and 12 November was the library director's earlier request; Dr. Patel negotiated a compromise deadline of 19 November."
+        }
+      ]
+    },
+    {
+      "part": 4,
+      "title": "Part 4: Haptic Feedback in Minimally Invasive Robotic Surgery (Q31–40)",
+      "context": "You will hear an academic lecture in biomedical engineering examining the engineering obstacles, control-stability paradoxes, and clinical impact of restoring haptic feedback to minimally invasive surgical robots.",
+      "script_turns": [
+        {
+          "speaker": "Prof. Alistair Finch",
+          "text": "Good morning, everyone. Over the past two decades, teleoperated robotic platforms have transformed minimally invasive keyhole surgery by filtering out physiological hand tremor and delivering magnified three-dimensional optics inside narrow anatomical cavities. Yet despite extraordinary visual clarity, almost every commercial surgical robot still operates in complete tactile silence: surgeons can see every capillary in high definition, but they cannot feel the tissue they manipulate."
+        },
+        {
+          "speaker": "Prof. Alistair Finch",
+          "text": "Firstly, consider the clinical consequences of removing tactile resistance from the operating theatre. In conventional open surgery, a clinician's fingertips gauge tissue compliance unconsciously within milliseconds. When robotic operators rely purely on stereoscopic magnification without touch cues, they frequently misjudge tensile loads, leading to inadvertent snapping of ultra-fine sutures or undue crushing of fragile vascular walls—errors that rarely stem from visual fatigue alone."
+        },
+        {
+          "speaker": "Prof. Alistair Finch",
+          "text": "Secondly, why haven't biomedical engineers simply bolted miniature force sensors onto the tips of every laparoscopic instrument? The answer lies in an exceptionally hostile operating environment. Any distal transducer mounted inside an eight-millimetre wrist must endure repeated hospital cycles of high-pressure steam autoclaving at 134 degrees Celsius—an unforgiving thermal regime that rapidly delaminates bonding adhesives, compromises hermetic seals, and causes electrical drift in conventional silicon strain gauges."
+        },
+        {
+          "speaker": "Prof. Alistair Finch",
+          "text": "However, if distal sensors struggle to survive sterilisation, why not measure contact forces proximally—outside the patient's body—using torque sensors built into the robotic arm joints? Several teams attempted exactly that, and electromagnetic interference from overhead theatre lamps was easily ruled out through cable shielding, while gravity-compensation models handled instrument weight cleanly. The insurmountable flaw, rather, is mechanical noise: rubber airtight seals inside the abdominal entry port and internal tendon-cable friction generate drag forces orders of magnitude larger than the delicate millinewton touch of an internal organ, utterly drowning out the true tissue signal."
+        },
+        {
+          "speaker": "Prof. Alistair Finch",
+          "text": "Turning now to materials breakthroughs, researchers have begun bypassing fragile electronic wires altogether by threading hairline optical fibres along hollow surgical shafts. Because these glass-strand sensors infer microscopic bending from shifts in reflected light wavelengths rather than electric current, they remain completely immune to high-frequency interference from electrosurgical cautery blades and survive dozens of sterilisation cycles intact."
+        },
+        {
+          "speaker": "Prof. Alistair Finch",
+          "text": "Nevertheless, measuring tip forces accurately solves only half the problem; transmitting those forces back to the surgeon's hands introduces a subtle control-engineering paradox. While human hand-eye coordination comfortably tolerates visual video lag approaching 150 milliseconds, and long-distance telesurgery networks routinely exhibit 40-millisecond pings, closed-loop bilateral force reflection is ruthlessly unforgiving: if round-trip signal delay exceeds 10 milliseconds, phase lag injects excess mechanical energy into the master console, triggering violent oscillations that can destabilise the surgeon's grip."
+        },
+        {
+          "speaker": "Prof. Alistair Finch",
+          "text": "In contrast to traditional kinaesthetic force reflection—which drives bulky motors against the operator's entire wrist and risks destabilising the control loop—a newer generation of consoles exploits cutaneous feedback. Rather than locking wrist brakes or implanting forearm electrodes, miniature pneumatic bladders and micro-vibrators embedded directly in the finger thimbles deliver gentle, localised skin stretch and shear directly to the fingertips. Crucially, because these low-energy fingertip cues do not push the master linkage backwards, they convey subtle tactile sensations without ever threatening closed-loop stability."
+        },
+        {
+          "speaker": "Prof. Alistair Finch",
+          "text": "Furthermore, restoring refined touch unlocks diagnostic capabilities beyond gentler knot-tying. During open cancer resections, experienced specialists routinely rely on manual palpation to pinpoint hidden subsurface nodules by sensing localised increases in tissue stiffness—an anatomical cue that vanishes during standard keyhole laparoscopy, forcing greater reliance on preoperative scans that shift once organs are mobilised."
+        },
+        {
+          "speaker": "Prof. Alistair Finch",
+          "text": "Notably, because high-precision tactile actuators still add considerable capital cost to hospital procurement budgets, several interim platforms employ visual substitution. Here, software translates real-time jaw clamping pressure into colour-coded amber and crimson rings overlaid inside the stereoscopic viewfinder. Yet clinical simulator audits caution that during acute haemorrhages, piling additional graphic gauges onto an already crowded optical field can overload a surgeon's working memory."
+        },
+        {
+          "speaker": "Prof. Alistair Finch",
+          "text": "Consequently, real-world evidence from clinical trials is vital. A landmark 2025 multicentre randomised study across six European teaching hospitals evaluated next-generation force-sensing needle drivers. While veteran consultants achieved a modest 17 percent decline in peak tissue-crush events—and total suturing duration fell by 28 percent across cohorts—the standout result emerged among junior trainees, who recorded a remarkable 43 percent reduction in unintended excessive gripping force once tactile cues were activated."
+        },
+        {
+          "speaker": "Prof. Alistair Finch",
+          "text": "In conclusion, we shouldn't suspend robotic procedures waiting for theoretically lossless bilateral force reflection, nor assume that fully autonomous surgical bots will render human haptic consoles obsolete within the next five years. Instead, the strongest clinical trajectory lies in hybrid platforms—uniting lightweight cutaneous fingertip cues with restrained visual alerts—whose greatest near-term payoff will arrive in delicate reconstructive microsurgery and accelerating the safety curve for early-career surgical trainees."
+        }
+      ],
+      "questions": [
+        {
+          "number": 31,
+          "type": "FILL_BLANK",
+          "prompt": "Clinical mishap heightened when robotic operators rely exclusively on magnified optics without tactile resistance: accidental breakage of fine ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "sutures"
+          ],
+          "explanation": "Prof. Finch contrasts visual fatigue (not the root cause) with misjudged tensile loads that cause inadvertent snapping of ultra-fine sutures."
+        },
+        {
+          "number": 32,
+          "type": "FILL_BLANK",
+          "prompt": "Hospital sterilisation regime whose high-temperature steam degrades adhesives in tip-mounted strain gauges: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "autoclaving"
+          ],
+          "explanation": "Distal transducers mounted inside narrow wrists fail because repeated high-pressure steam autoclaving at 134 degrees Celsius delaminates adhesives and causes drift."
+        },
+        {
+          "number": 33,
+          "type": "MCQ",
+          "prompt": "Why do force sensors mounted outside the patient's body on robotic arm joints fail to measure delicate organ contact reliably?",
+          "options": [
+            "A. Mechanical drag from entry-port seals and internal cables obscures tiny tissue forces",
+            "B. Electromagnetic noise from overhead theatre lighting corrupts sensor readings",
+            "C. Gravity-compensation software cancels out forces generated by instrument weight"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Mechanical drag from entry-port seals and internal cables obscures tiny tissue forces"
+          ],
+          "explanation": "The lecturer rules out decoy B (shielding handles theatre lighting) and decoy C (gravity models accurately compensate instrument weight); the true barrier is mechanical drag from abdominal entry-port rubber seals and internal cable friction drowning out millinewton tissue signals."
+        },
+        {
+          "number": 34,
+          "type": "FILL_BLANK",
+          "prompt": "Glass-strand sensing technology threaded inside surgical shafts to avoid electrical interference from cautery blades: optical ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "fibres"
+          ],
+          "explanation": "Rather than fragile electrical wires or silicon strain gauges, researchers thread hairline optical fibres along shafts because light-wavelength sensing is immune to cautery interference."
+        },
+        {
+          "number": 35,
+          "type": "FILL_BLANK",
+          "prompt": "Maximum round-trip signal delay tolerated before bilateral force-reflection loops oscillate dangerously: ______ milliseconds (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "10"
+          ],
+          "explanation": "150 milliseconds applies to visual hand-eye lag and 40 milliseconds reflects remote network pings; bilateral force reflection becomes unstable once round-trip delay exceeds 10 milliseconds."
+        },
+        {
+          "number": 36,
+          "type": "MCQ",
+          "prompt": "What distinguishes cutaneous haptic feedback from traditional kinaesthetic force reflection in modern surgical consoles?",
+          "options": [
+            "A. It engages mechanical wrist brakes whenever an operator nears a vessel",
+            "B. It relies on subcutaneous electrodes implanted inside the surgeon's forearm",
+            "C. It delivers localised fingertip skin cues without destabilising the master control loop"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. It delivers localised fingertip skin cues without destabilising the master control loop"
+          ],
+          "explanation": "Prof. Finch explicitly rejects wrist-brake locking (decoy A) and forearm electrodes (decoy B), explaining that cutaneous bladders and micro-vibrators stimulate fingertip skin locally without pushing back on the master linkage or destabilising control loops."
+        },
+        {
+          "number": 37,
+          "type": "FILL_BLANK",
+          "prompt": "Localised tissue characteristic surgeons detect by manual palpation when locating hidden tumours: increased ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "stiffness"
+          ],
+          "explanation": "During open resections, specialists locate hidden subsurface nodules by detecting localised increases in tissue stiffness, rather than relying solely on preoperative scans."
+        },
+        {
+          "number": 38,
+          "type": "FILL_BLANK",
+          "prompt": "Interim strategy translating jaw clamping force into colour-coded viewfinder rings: visual ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "substitution"
+          ],
+          "explanation": "To avoid costly tactile actuators, interim platforms deploy visual substitution—displaying amber and crimson rings—though it can add cognitive load during haemorrhages."
+        },
+        {
+          "number": 39,
+          "type": "FILL_BLANK",
+          "prompt": "Drop in unintended excessive gripping force achieved by junior trainees in the 2025 European trial: ______ percent (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "43"
+          ],
+          "explanation": "17 percent was the reduction in peak crush events among veteran consultants and 28 percent was the drop in total suturing duration; junior trainees achieved a 43 percent reduction in unintended excessive gripping force."
+        },
+        {
+          "number": 40,
+          "type": "MCQ",
+          "prompt": "What overall conclusion does Prof. Finch reach regarding the near-term future of haptic surgical robots?",
+          "options": [
+            "A. Autonomous surgical robots will make human haptic consoles redundant within five years",
+            "B. Hybrid cutaneous-visual platforms will bring greatest benefit to microsurgery and trainee learning",
+            "C. Hospitals should halt robotic surgery until lossless bilateral force reflection is perfected"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Hybrid cutaneous-visual platforms will bring greatest benefit to microsurgery and trainee learning"
+          ],
+          "explanation": "Prof. Finch explicitly rejects both decoy A (autonomous bots won't displace human consoles within five years) and decoy C (hospitals shouldn't suspend robotic procedures), concluding hybrid platforms will deliver their greatest near-term payoff in reconstructive microsurgery and trainee safety."
+        }
+      ]
+    }
+  ]
+}

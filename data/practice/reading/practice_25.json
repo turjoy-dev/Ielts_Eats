@@ -1,0 +1,540 @@
+{
+  "mock_number": 25,
+  "exam_standard": "2026 CD-IELTS",
+  "pool_type": "practice_bank",
+  "difficulty_tier": "hard_band9",
+  "slug": "academic-hard-practice-25",
+  "title": "Hard Practice 25 — Polynesian Barkcloth Felting, Halophyte Salt Glands & Public Procurement",
+  "exam_track": "Academic",
+  "duration_minutes": 60,
+  "passages_json": [
+    {
+      "id": "p1",
+      "title": "Passage 1: Paper-Mulberry Bast Fibre Lamination in Pacific Tapa Textile Traditions (Q1–13)",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Long before woven cotton or synthetic fabrics reached the central Pacific, Austronesian and Polynesian communities manufactured supple, paper-thin sheets of non-woven cloth from tree bark, known broadly as tapa—and regionally as ngatu in Tonga, siapo in Samoa, masi in Fiji, and kapa in Hawai'i. Its premier botanical source, the paper mulberry (Broussonetia papyrifera), was never native to Remote Oceania; instead, ancestral Lapita and Polynesian canoe voyagers transported live root cuttings across thousands of kilometres of open sea from southern China and Taiwan. Because paper mulberry is dioecious—bearing male and female flowers on separate trees—and early migrants seldom carried both sexes to the same island, cultivated Polynesian groves reproduce almost exclusively through human-assisted clonal propagation rather than fertile seed. Far more than utilitarian garments or sleeping mats, finished barkcloth operated as sacred ritual currency, architectural room dividers, and diplomatic gifts binding chiefly lineages across archipelagos."
+        },
+        {
+          "label": "B",
+          "text": "Producing luminous, tear-resistant cloth begins with disciplined silviculture rather than casual forest foraging. Cultivators prune emerging lateral shoots repeatedly along slender saplings so that trunks grow tall, straight, and free of branch knots that would leave weak perforations in the finished fabric. Once stems reach roughly two to three metres in height—usually within twelve to eighteen months—harvested rods are slit lengthwise and stripped cleanly from the woody core. Artisans then pare away the dark, resinous outer epidermis with sharpened bivalve shells to isolate the pale inner bast, a dense phloem tissue packed with elongated cellulose fibres. Before mechanical beating begins, raw bast ribbons undergo controlled soaking in freshwater streams or coastal tide pools; in Hawai'i, craftspeople further wrapped moistened bundles in banana leaves for several days of mild microbial fermentation, enzymatically loosening gummy pectin and hemicellulose binders without weakening the underlying cellulose chains."
+        },
+        {
+          "label": "C",
+          "text": "Unlike linen, silk, or wool textiles that rely on spinning twisted yarns and interlacing warp and weft threads on a loom, barkcloth derives its structural cohesion entirely from wet mechanical felting. Seated beside a resonant hardwood anvil known across much of Polynesia as a tutua, the maker rhythmically pounds the damp bast strip with a four-sided wooden beater, or ike, whose faces carry progressively finer longitudinal grooves. Initial strokes with widely spaced coarse ridges shear and flatten the compact vascular ribbon, fanning a narrow five-centimetre strip laterally to more than forty centimetres while preserving continuous longitudinal strength. As the cloth thins, switching to finely incised and smooth mallet faces presses damp individual microfibrils into intimate contact; as moisture evaporates, dense intermolecular hydrogen bonding locks the overlapping cellulose filaments into an elastic, breathable sheet whose fibre orientation remains surprisingly isotropic."
+        },
+        {
+          "label": "D",
+          "text": "Converting individual beaten strips into sweeping ceremonial textiles—such as monumental Tongan ngatu rolls extending up to 50 metres in length—required ingenious multi-sheet lamination strategies that diverged sharply across Pacific sub-regions. Across Eastern Polynesia and Hawai'i, makers relied predominantly on direct mechanical felting: overlapping the feathered wet margins of adjacent strips and pounding them vigorously until entangled cellulose fibres fused into a seamless single plane with minimal adhesive residue. By contrast, Western Polynesian specialists in Tonga and Samoa perfected composite adhesive lamination, laying longitudinal base sheets across transverse top layers and brushing cooked arrowroot or cassava starch paste between the plies. Working collectively atop a curved wooden bench inlaid with embossed rubbing tablets called kupesi, women rubbed dye-soaked pads across the laminated sheets, transferring crisp geometric relief motifs simultaneously as the dual-ply structure bonded tightly into a thick, leather-like ceremonial drape."
+        },
+        {
+          "label": "E",
+          "text": "Regional divergence extended equally to surface chemistry, pigmentation, and weatherproofing treatments tailored to island microclimates. Across Western Polynesia, reddish-brown tannins boiled from the inner bark of Bischofia javanica (koka) acted both as a lustrous varnish and as a natural fungicide protecting stored textiles from tropical mildew, accented with velvety black soot collected by burning oily candlenut kernels beneath stone baffles and golden yellow pigment grated from wild turmeric rhizomes. Hawaiian kapa artisans pushed decorative physics even further during the eighteenth century by carving intricate geometric latticework, chevron waves, and miniature herringbone patterns directly onto their wooden beaters, impressing subtle translucent watermarks—visible when held against sunlight—into damp sheets during final finishing strokes. For coastal storm cloaks and burial wrappings, makers also impregnated completed barkcloth with pressed kamani or kukui nut oils, creating water-repellent barriers that shed heavy trade-wind rain without stiffening brittlely."
+        },
+        {
+          "label": "F",
+          "text": "During the nineteenth century, cheap Manchester-milled calico cotton and missionary dress regulations displaced everyday barkcloth clothing across much of Polynesia, causing specialized beater-carving lineages on several eastern islands to vanish for decades. Yet barkcloth never disappeared universally: across Tonga, Samoa, and Fiji, formal weddings, royal investitures, and funerary exchanges continuously required authentic hand-laminated cloths, sustaining unbroken intergenerational mastery that now fuels vibrant Pacific-wide cultural revitalisation from Hawai'i to Tahiti. Unexpectedly, contemporary materials engineers have also begun probing historic museum kapa and ngatu using synchrotron micro-CT tomography to quantify their layered pore geometry. Their measurements demonstrate an enviable combination of high tear-resistance-to-weight ratio, acoustic damping, and rapid soil biodegradability, inspiring bio-based packaging films and non-woven architectural panels—even as Pacific growers race to protect heirloom paper-mulberry plots from intensifying cyclones and invasive fungal blights."
+        }
+      ],
+      "questions": [
+        {
+          "number": 1,
+          "type": "TFNG",
+          "prompt": "Clonal propagation became dominant in Polynesian paper-mulberry groves because early migrants rarely transported male and female plants together.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["TRUE"],
+          "explanation": "Paragraph A states that because paper mulberry is dioecious and early migrants seldom carried both sexes to the same island, Polynesian groves reproduce almost exclusively via clonal propagation rather than seed."
+        },
+        {
+          "number": 2,
+          "type": "TFNG",
+          "prompt": "Allowing paper-mulberry saplings to sprout thick side limbs before harvesting strengthens the final barkcloth sheet.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["FALSE"],
+          "explanation": "Paragraph B explains that cultivators repeatedly prune emerging lateral shoots so trunks stay free of branch knots that would leave weak perforations in the finished fabric."
+        },
+        {
+          "number": 3,
+          "type": "TFNG",
+          "prompt": "Beating damp phloem strips first with coarse mallet ridges widens the fabric laterally before smoother faces consolidate the fibres.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["TRUE"],
+          "explanation": "Paragraph C notes that initial strokes with widely spaced coarse ridges flatten and fan a five-centimetre strip to over forty centimetres before finely incised and smooth faces press microfibrils into contact."
+        },
+        {
+          "number": 4,
+          "type": "TFNG",
+          "prompt": "Eighteenth-century Hawaiian artisans traded oil-treated storm cloaks across the eastern Pacific to coastal South American ports.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["NOT GIVEN"],
+          "explanation": "Paragraph E describes Hawaiian artisans impregnating storm cloaks with kamani or kukui nut oils, without mentioning any trade or export to South American ports."
+        },
+        {
+          "number": 5,
+          "type": "TFNG",
+          "prompt": "Cheap nineteenth-century British cotton imports wiped out hand-laminated barkcloth production on every Polynesian archipelago.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["FALSE"],
+          "explanation": "Paragraph F states that barkcloth never disappeared universally, as formal ceremonies in Tonga, Samoa, and Fiji continuously sustained unbroken hand-lamination traditions."
+        },
+        {
+          "number": 6,
+          "type": "FILL_BLANK",
+          "prompt": "Pale phloem tissue isolated beneath the outer bark of paper-mulberry stems to supply long cellulose fibres: inner ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["bast"],
+          "explanation": "Paragraph B notes that artisans pare away the dark outer epidermis with bivalve shells to isolate the pale inner bast."
+        },
+        {
+          "number": 7,
+          "type": "FILL_BLANK",
+          "prompt": "Intermolecular chemical attraction that binds overlapping cellulose microfibrils into a cohesive sheet as moisture dries: ______ bonding (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["hydrogen"],
+          "explanation": "Paragraph C states that as moisture evaporates, dense intermolecular hydrogen bonding locks overlapping cellulose filaments together."
+        },
+        {
+          "number": 8,
+          "type": "FILL_BLANK",
+          "prompt": "Maximum length mentioned for monumental ceremonial Tongan ngatu textiles joined from multiple sheets: up to ______ metres (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": ["50"],
+          "explanation": "Paragraph D refers to monumental Tongan ngatu rolls extending up to 50 metres in length."
+        },
+        {
+          "number": 9,
+          "type": "FILL_BLANK",
+          "prompt": "Embossed rubbing tablets inlaid into curved workbenches to transfer geometric designs during Western Polynesian lamination: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["kupesi"],
+          "explanation": "Paragraph D explains that Western Polynesian women worked over curved benches inlaid with embossed rubbing tablets called kupesi."
+        },
+        {
+          "number": 10,
+          "type": "FILL_BLANK",
+          "prompt": "Oily burnt seed source used beneath stone baffles to gather dark black pigment soot for decorating tapa: ______ kernels (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["candlenut"],
+          "explanation": "Paragraph E describes velvety black soot collected by burning oily candlenut kernels beneath stone baffles."
+        },
+        {
+          "number": 11,
+          "type": "MCQ",
+          "prompt": "What biochemical function did wrapping moistened bast bundles in banana leaves serve in Hawaiian preparation?",
+          "options": [
+            "A. Gently loosening pectin and hemicellulose matrix polymers without damaging cellulose strength",
+            "B. Bleaching dark outer bark tannins directly into translucent geometric watermarks",
+            "C. Coating raw sapling phloem with fungicidal resin prior to ocean voyages",
+            "D. Shrinking wide bast strips back to a uniform five-centimetre starting width"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Gently loosening pectin and hemicellulose matrix polymers without damaging cellulose strength"
+          ],
+          "explanation": "Paragraph B explains that wrapping moistened bundles in banana leaves triggered mild microbial fermentation, enzymatically loosening gummy pectin and hemicellulose binders without weakening cellulose chains."
+        },
+        {
+          "number": 12,
+          "type": "MCQ",
+          "prompt": "How did Western Polynesian multi-sheet joining primarily differ from Eastern Polynesian methods in Paragraph D?",
+          "options": [
+            "A. Western makers wove bast strips on timber looms rather than pounding them on hardwood anvils",
+            "B. Western artisans avoided starch adhesives altogether in favour of dry thermal pressing",
+            "C. Eastern craftspeople exclusively relied on cassava paste and embossed rubbing tablets",
+            "D. Western specialists laminated cross-laid plies with cooked starch paste rather than solely felting wet edges"
+          ],
+          "accepted_answers": [
+            "D",
+            "D. Western specialists laminated cross-laid plies with cooked starch paste rather than solely felting wet edges"
+          ],
+          "explanation": "Paragraph D contrasts Eastern Polynesian direct mechanical felting of wet edges with Western Polynesian adhesive lamination using cooked arrowroot or cassava starch paste between cross-laid plies."
+        },
+        {
+          "number": 13,
+          "type": "MCQ",
+          "prompt": "Why have modern materials scientists examined historic museum barkcloth using synchrotron micro-CT imaging?",
+          "options": [
+            "A. To trace which nineteenth-century Manchester textile mills copied Polynesian watermark designs",
+            "B. To identify genetic mutations capable of restoring fertile seed production in dioecious trees",
+            "C. To measure layered pore structures combining high tear resistance, sound damping, and biodegradability",
+            "D. To prove that unfermented woody cores outperform phloem bast in industrial paper manufacture"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. To measure layered pore structures combining high tear resistance, sound damping, and biodegradability"
+          ],
+          "explanation": "Paragraph F notes that synchrotron micro-CT tomography quantifies layered pore geometry exhibiting high tear-resistance-to-weight ratio, acoustic damping, and rapid biodegradability."
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "title": "Passage 2: Epidermal Salt-Excreting Bladders Enabling Coastal Halophyte Agriculture (Q14–26)",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Roughly one billion hectares of global cropland and coastal plains now suffer measurable soil salinisation, driven by brackish groundwater pumping, seawater intrusion, and evaporative salt accumulation in arid irrigation basins. For conventional staple crops—known botanically as glycophytes, including wheat, rice, and maize—soil salinity exceeding barely 50 to 100 millimolar sodium chloride triggers acute osmotic dehydration alongside toxic sodium interference inside cellular enzymes and chloroplasts, collapsing grain yields long before soil moisture dries out. Remarkably, however, a specialised guild of salt-tolerant plants termed halophytes—exemplified by Andean quinoa (Chenopodium quinoa) and desert saltbushes of the genus Atriplex—flourish even when irrigated with seawater-strength brine approaching 500 millimolar salt. Understanding how these botanical extremophiles neutralise lethal ion loads without halting photosynthesis has become an urgent priority for agronomists seeking to reclaim degraded coastal acreage where conventional freshwater irrigation is rapidly becoming economically and hydrologically untenable."
+        },
+        {
+          "label": "B",
+          "text": "Among the most visually distinctive anatomical adaptations of Chenopodium and Atriplex halophytes are epidermal bladder cells, or EBCs—balloon-like modified leaf hairs densely carpeting emerging shoots, petioles, and young leaf blades during vulnerable vegetative stages. Individual bladders swell to volumes up to 1,000 times larger than ordinary neighbouring epidermal cells, lending foliage a frosted, powdery sheen visible to the naked eye across sunlit coastal flats. Anatomically, each spherical bladder perches atop a narrow basal stalk cell that bridges directly into the underlying photosynthetic mesophyll tissue through dense cytoplasmic plasmodesmata. Rather than allowing excess sodium and chloride ions carried upward in the transpiration stream to poison delicate carbon-fixing enzymes inside internal leaf cells, the plant channels surplus salt outward across the stalk into the oversized external compartment—effectively turning the leaf surface into a sacrificial storage depot that shields vital metabolic machinery beneath."
+        },
+        {
+          "label": "C",
+          "text": "Loading molar concentrations of salt into external bladders cannot proceed through passive diffusion alone; it demands an energetically expensive cascade of membrane ion pumps sustained by daytime photosynthetic respiration. Electrophysiological recordings on quinoa leaf epidermis show that plasma-membrane proton pumps (H+-ATPases) inside both stalk and bladder cells vigorously extrude hydrogen ions, establishing steep electrical voltage gradients across cellular membranes. That electrochemical potential powers specialised secondary transporters—notably NHX-type sodium-proton antiporters and SLAH-family anion channels—which ferry sodium and chloride ions sequentially through the stalk and across the tonoplast membrane into the bladder's cavernous central vacuole, where concentrations can exceed one molar. Simultaneously, to prevent the living cytoplasm surrounding that briny vacuole from shrivelling under extreme osmotic pull, bladder cells synthesise neutral organic osmoprotectants such as proline and glycine betaine, balancing internal water potential without disrupting delicate protein folding."
+        },
+        {
+          "label": "D",
+          "text": "Detailed eco-physiological experiments reveal that epidermal bladders deliver a suite of secondary protective advantages extending well beyond simple sodium detoxification. A dense canopy of glistening, fluid-filled spheres increases leaf surface reflectance against scorching midday ultraviolet radiation while thickening the humid microclimatic boundary layer across leaf pores, thereby curbing wasteful transpirational water loss in windy coastal deserts. Furthermore, the salty outer crust and microscopic calcium oxalate deposits sequestered inside mature bladders act as formidable physical and chemical deterrents against sap-sucking aphids and leaf-chewing caterpillars, reducing herbivory damage in nutrient-poor littoral habitats. Once bladders reach maximum osmotic capacity and rupture or senesce, breezes and morning dew wash dried crystalline salt flakes harmlessly off the foliage—although constructing and pressurising millions of oversized trichomes imposes a measurable photosynthetic carbon tax whenever halophytes grow in benign, salt-free soils."
+        },
+        {
+          "label": "E",
+          "text": "Recent functional genomics in quinoa has nonetheless forced plant physiologists to refine earlier assumptions that epidermal bladders operate as an indispensable, standalone switch for halophyte survival. When researchers gently brushed bladders off juvenile quinoa leaves—or silenced master regulatory genes such as REBC1 that initiate bladder morphogenesis—seedling growth faltered noticeably under abrupt high-salinity shocks, confirming that surface bladders provide vital early buffering for fragile expanding shoots while root systems are still establishing. Yet surprisingly, in full-season glasshouse and field trials, bladderless quinoa mutants still matured and set viable grain under moderate brine irrigation. Transcriptomic profiling revealed that plants lacking external bladders compensated by tightening root-level sodium exclusion, increasing potassium retention in shoots, and expanding vacuolar sequestration directly inside leaf mesophyll cells—demonstrating that epidermal bladders form one specialised layer within a deeply redundant whole-plant salinity architecture."
+        },
+        {
+          "label": "F",
+          "text": "That architectural complexity carries sobering lessons for biotechnologists hoping to transplant functional salt bladders into high-calorie cereal staples such as rice or wheat. Because assembling a working stalk-and-bladder unit demands synchronised spatial expression of dozens of developmental transcription factors, cell-wall loosening enzymes, and polarised ion pumps—alongside rewiring leaf cuticle permeability so stored brine does not leak backward—single-gene transgenic fixes consistently fail to produce functional salt-excreting organs in grasses. Consequently, a growing coalition of biosaline agronomists contends that accelerating the domestication and agronomic breeding of naturally endowed halophytes offers a far faster, commercially viable pathway to coastal food security. Selecting elite lines of high-yielding quinoa, oil-rich Salicornia glasswort, and perennial Atriplex livestock forage can bring brackish tidal flats into productive cultivation within a decade, bypassing the formidable developmental hurdles of re-engineering cereal leaf anatomy from scratch."
+        }
+      ],
+      "questions": [
+        {
+          "number": 14,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the best heading for Paragraph B (Halophyte Salt Bladders):",
+          "options": [
+            "i. Secondary ecological advantages and carbon trade-offs of swollen leaf trichomes",
+            "ii. Why breeding wild halophytes may outpace engineering salt organs into staple cereals",
+            "iii. Active ion-pumping machinery that loads saline solutes against electrochemical gradients",
+            "iv. Evidence that leaf bladders reinforce rather than monopolise whole-plant salt defence",
+            "v. Architectural layout of oversized surface compartments shielding photosynthetic tissue",
+            "vi. Historical archaeological evidence of ancient Mesopotamian irrigation collapse"
+          ],
+          "accepted_answers": [
+            "v",
+            "v. Architectural layout of oversized surface compartments shielding photosynthetic tissue"
+          ],
+          "explanation": "Paragraph B describes the anatomy of epidermal bladder cells—balloon-like trichomes perched on basal stalk cells that store excess salt outside photosynthetic mesophyll."
+        },
+        {
+          "number": 15,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the best heading for Paragraph C (Halophyte Salt Bladders):",
+          "options": [
+            "i. Secondary ecological advantages and carbon trade-offs of swollen leaf trichomes",
+            "ii. Why breeding wild halophytes may outpace engineering salt organs into staple cereals",
+            "iii. Active ion-pumping machinery that loads saline solutes against electrochemical gradients",
+            "iv. Evidence that leaf bladders reinforce rather than monopolise whole-plant salt defence",
+            "v. Architectural layout of oversized surface compartments shielding photosynthetic tissue",
+            "vi. Historical archaeological evidence of ancient Mesopotamian irrigation collapse"
+          ],
+          "accepted_answers": [
+            "iii",
+            "iii. Active ion-pumping machinery that loads saline solutes against electrochemical gradients"
+          ],
+          "explanation": "Paragraph C details proton pumps, NHX antiporters, SLAH anion channels, and organic osmoprotectants actively loading salt into the bladder vacuole."
+        },
+        {
+          "number": 16,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the best heading for Paragraph E (Halophyte Salt Bladders):",
+          "options": [
+            "i. Secondary ecological advantages and carbon trade-offs of swollen leaf trichomes",
+            "ii. Why breeding wild halophytes may outpace engineering salt organs into staple cereals",
+            "iii. Active ion-pumping machinery that loads saline solutes against electrochemical gradients",
+            "iv. Evidence that leaf bladders reinforce rather than monopolise whole-plant salt defence",
+            "v. Architectural layout of oversized surface compartments shielding photosynthetic tissue",
+            "vi. Historical archaeological evidence of ancient Mesopotamian irrigation collapse"
+          ],
+          "accepted_answers": [
+            "iv",
+            "iv. Evidence that leaf bladders reinforce rather than monopolise whole-plant salt defence"
+          ],
+          "explanation": "Paragraph E shows that although bladder removal hurts juvenile shock tolerance, bladderless quinoa still survives moderate salinity via compensatory root and mesophyll mechanisms."
+        },
+        {
+          "number": 17,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the best heading for Paragraph F (Halophyte Salt Bladders):",
+          "options": [
+            "i. Secondary ecological advantages and carbon trade-offs of swollen leaf trichomes",
+            "ii. Why breeding wild halophytes may outpace engineering salt organs into staple cereals",
+            "iii. Active ion-pumping machinery that loads saline solutes against electrochemical gradients",
+            "iv. Evidence that leaf bladders reinforce rather than monopolise whole-plant salt defence",
+            "v. Architectural layout of oversized surface compartments shielding photosynthetic tissue",
+            "vi. Historical archaeological evidence of ancient Mesopotamian irrigation collapse"
+          ],
+          "accepted_answers": [
+            "ii",
+            "ii. Why breeding wild halophytes may outpace engineering salt organs into staple cereals"
+          ],
+          "explanation": "Paragraph F explains why transplanting multicellular salt bladders into cereals is formidably difficult and why breeding native halophytes like quinoa, Salicornia, and Atriplex is faster."
+        },
+        {
+          "number": 18,
+          "type": "TFNG",
+          "prompt": "Conventional cereal crops such as wheat and rice maintain healthy chloroplast activity even when watered with full seawater-strength brine.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["FALSE"],
+          "explanation": "Paragraph A states that glycophytes including wheat, rice, and maize suffer acute osmotic dehydration and toxic sodium interference in chloroplasts above barely 50 to 100 millimolar salt, far below 500 millimolar seawater brine."
+        },
+        {
+          "number": 19,
+          "type": "TFNG",
+          "prompt": "Removing surface bladders from young quinoa plants weakens their resilience when suddenly exposed to intense salt stress.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["TRUE"],
+          "explanation": "Paragraph E reports that brushing bladders off juvenile quinoa leaves or silencing REBC1 caused seedling growth to falter noticeably under abrupt high-salinity shocks."
+        },
+        {
+          "number": 20,
+          "type": "TFNG",
+          "prompt": "Commercial Salicornia glasswort farms currently supply a larger global export volume of edible oil than conventional sunflower plantations.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["NOT GIVEN"],
+          "explanation": "Paragraph F cites oil-rich Salicornia glasswort as a promising halophyte for biosaline breeding, without making any claim about its current export volume relative to sunflower oil."
+        },
+        {
+          "number": 21,
+          "type": "FILL_BLANK",
+          "prompt": "Maximum volume multiplier by which an individual swollen bladder can exceed adjacent normal epidermal cells: up to ______ times (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": ["1,000", "1000"],
+          "explanation": "Paragraph B states that individual bladders swell to volumes up to 1,000 times larger than ordinary neighbouring epidermal cells."
+        },
+        {
+          "number": 22,
+          "type": "FILL_BLANK",
+          "prompt": "Narrow basal cell connecting each external salt bladder directly to the internal photosynthetic mesophyll: a ______ cell (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["stalk"],
+          "explanation": "Paragraph B explains that each spherical bladder perches atop a narrow basal stalk cell bridging into the underlying mesophyll."
+        },
+        {
+          "number": 23,
+          "type": "FILL_BLANK",
+          "prompt": "Neutral organic osmoprotectant named alongside glycine betaine as protecting bladder cytoplasm from osmotic shrivelling: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["proline"],
+          "explanation": "Paragraph C notes that bladder cells synthesise neutral organic osmoprotectants such as proline and glycine betaine."
+        },
+        {
+          "number": 24,
+          "type": "FILL_BLANK",
+          "prompt": "Humid microclimatic air zone thickened by dense bladder canopies to curb evaporative water loss across leaf pores: the ______ layer (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["boundary"],
+          "explanation": "Paragraph D states that dense fluid-filled spheres thicken the humid microclimatic boundary layer across leaf pores to curb transpirational water loss."
+        },
+        {
+          "number": 25,
+          "type": "MCQ",
+          "prompt": "How did bladderless quinoa mutants still manage to produce viable grain under moderate brine irrigation in Paragraph E?",
+          "options": [
+            "A. By halting daytime photosynthesis until coastal dew washed salt crystals off leaves",
+            "B. By compensating through tighter root sodium exclusion, potassium retention, and mesophyll vacuolar storage",
+            "C. By mutating NHX antiporters to pump sodium directly back into dry desert air",
+            "D. By converting ordinary stalk cells into thick woody barriers blocking all water uptake"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. By compensating through tighter root sodium exclusion, potassium retention, and mesophyll vacuolar storage"
+          ],
+          "explanation": "Paragraph E notes transcriptomic profiling showed bladderless mutants compensated by tightening root-level sodium exclusion, raising potassium retention, and expanding vacuolar sequestration in mesophyll cells."
+        },
+        {
+          "number": 26,
+          "type": "MCQ",
+          "prompt": "Why have single-gene transgenic approaches failed to engineer functional salt bladders into wheat or rice?",
+          "options": [
+            "A. Cereal leaves already contain too many calcium oxalate crystals to support trichomes",
+            "B. Grasses completely lack proton pumps capable of creating membrane voltage gradients",
+            "C. Building a working stalk-and-bladder organ requires synchronised expression of dozens of developmental and transport genes",
+            "D. International agricultural treaties forbid irrigating transgenic cereal cultivars with brackish water"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Building a working stalk-and-bladder organ requires synchronised expression of dozens of developmental and transport genes"
+          ],
+          "explanation": "Paragraph F explains that assembling a working stalk-and-bladder unit demands synchronised spatial expression of dozens of transcription factors, cell-wall enzymes, and ion pumps alongside cuticle rewiring."
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "title": "Passage 3: Lowest-Bid Auctions vs Quality-Weighted Scoring in Infrastructure Tenders (Q27–40)",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Public infrastructure procurement—covering highways, rail tunnels, desalination plants, flood barriers, and civic hospitals—absorbs roughly 12 percent of gross domestic product across OECD economies, making tender design one of the most consequential yet quietly debated levers of fiscal governance. For more than a century, anti-corruption reformers championed sealed-bid lowest-price auctions, under which agencies award civil works automatically to whichever pre-qualified contractor submits the cheapest compliant figure. Its political and legal appeal is transparent: stripping evaluating officials of discretionary judgement visibly insulates public treasuries from nepotism, bribery, and backroom political patronage while simplifying judicial review whenever losing firms challenge an outcome. Over recent decades, however, chronic schedule slippage, premature asphalt rutting, and spiralling repair bills have forced procurement economists to confront an uncomfortable paradox—namely, that mechanically rewarding the lowest upfront tender price frequently inflates total whole-life expenditure for taxpayers."
+        },
+        {
+          "label": "B",
+          "text": "Economic auction theory explains this pathology through the twin dynamics of the winner's curse and opportunistic low-balling in asymmetric markets. Unlike purchasing standardised office stationery or bulk diesel fuel whose exact specifications are unambiguous at delivery, major civil engineering contracts are inherently incomplete: subterranean rock fractures, unmapped utility lines, shifting groundwater tables, and extreme weather routinely compel design revisions mid-construction. Under strict lowest-price rules, contractors who naively miscalculate geological hazards—or who strategically bid below marginal cost while anticipating lucrative post-award change orders and renegotiation claims—systematically underbid conscientious builders that price engineering contingencies realistically. Landmark empirical studies of Californian and Italian highway tenders by economists Patrick Bajari and Francesco Decarolis document that aggressive upfront bid discounts routinely evaporate once subsequent variation payments, protracted arbitration fees, and public traffic-delay penalties are totalled upon final completion."
+        },
+        {
+          "label": "C",
+          "text": "Disillusioned by adversarial renegotiation cycles and premature structural deterioration, many jurisdictions shifted toward quality-weighted scoring—codified in European Union procurement directives as the Most Economically Advantageous Tender (MEAT) framework and widely termed best-value contracting across North America. Rather than evaluating bid price in isolation, procuring authorities publish explicit numeric weights combining financial cost with non-price dimensions such as geotechnical methodology, lifecycle maintenance projections, traffic-management staging, worker safety track records, and embodied carbon footprints. Advocates contend that awarding decisive points for verified technical merit redirects competitive pressure away from corner-cutting toward durable concrete formulations, corrosion-resistant steel, and credible risk mitigation. When properly structured and rigorously verified, proponents argue, paying a modest five to eight percent premium at contract signature can dramatically cut litigation friction and prevent disruptive unscheduled bridge closures across a 50-year asset lifespan."
+        },
+        {
+          "label": "D",
+          "text": "Yet quality-weighted auctions introduce stubborn governance vulnerabilities and procedural complexities of their own. Because evaluation committees must convert qualitative engineering narratives into numerical point totals, multi-criteria formulas inevitably restore wide administrative discretion—reopening avenues for subtle specification tailoring, incumbent bias, and covert manipulation of weighting thresholds to steer contracts toward politically favoured syndicates. Procurement mathematicians have further exposed an unsettling quirk in widely used relative scoring algorithms, where each firm's price score depends mathematically on the cheapest competing bid: if an unrelated peripheral bidder is disqualified or withdraws late, the relative rankings of the remaining finalists can invert paradoxically without any underlying change in their technical or financial offers. Meanwhile, nimble regional contractors complain that scoring heavily on glossy multi-volume technical dossiers rewards multinational conglomerates staffed with full-time bid-writing teams rather than genuinely superior field engineers."
+        },
+        {
+          "label": "E",
+          "text": "Comparative empirical research across European municipalities reveals that neither procurement mechanism dominates unconditionally; instead, local institutional capacity operates as the decisive moderator governing real-world outcomes. Econometric studies analysing thousands of municipal public works contracts demonstrate a striking governance divide: inside high-capacity authorities staffed with seasoned civil engineers, independent audit offices, transparent open-data portals, and swift bid-protest tribunals, quality-weighted scoring consistently achieves superior asset durability, tighter delivery schedules, and fewer post-award disputes than rigid lowest-price auctions. Conversely, within under-resourced or corruption-vulnerable agencies lacking technical evaluation staff or external judicial oversight, broad scoring discretion frequently produces substantially higher contract prices alongside negligible or zero gains in construction quality. Under weak oversight, economists observe, constraining officials through rigid price-only tenders can remain the pragmatic lesser evil, trading away subtle quality optimisation to contain far costlier patronage abuse."
+        },
+        {
+          "label": "F",
+          "text": "Consequently, contemporary public-finance scholars are converging on hybrid tender architectures engineered to preserve transparent price discipline while neutralising predatory underbidding and subjective bias. Promising institutional safeguards include two-envelope evaluations—where technical panels grade anonymised engineering plans before financial envelopes are unsealed—automated abnormal-low-bid screening rules requiring suspiciously cheap bidders to substantiate unit labour and material costs, and audited past-performance registries that automatically dock scoring points from contractors with chronic cost-overrun records. Equally vital is investing in dedicated civil-service engineering cadres capable of drafting tighter baseline blueprints before tenders ever go to market. Ultimately, no single procurement formula suits every civic purchase. Matching auction mechanics pragmatically to technical complexity—retaining brisk lowest-price bidding for straightforward, fully specified tasks such as routine road repaving while reserving structured, transparently audited quality-weighted scoring for bespoke, high-uncertainty megaprojects—offers the most resilient blueprint for protecting both infrastructure longevity and public treasuries."
+        }
+      ],
+      "questions": [
+        {
+          "number": 27,
+          "type": "YNNG",
+          "prompt": "Reformers historically backed sealed lowest-price bidding mainly because curbing official discretion helps protect public spending from patronage.",
+          "options": ["YES", "NO", "NOT GIVEN"],
+          "accepted_answers": ["YES"],
+          "explanation": "Paragraph A explains that anti-corruption reformers championed sealed-bid lowest-price auctions because stripping officials of discretionary judgement visibly insulates treasuries from nepotism, bribery, and patronage."
+        },
+        {
+          "number": 28,
+          "type": "YNNG",
+          "prompt": "Empirical evidence from Californian and Italian road contracts confirms that deep upfront bid discounts consistently yield net savings by project completion.",
+          "options": ["YES", "NO", "NOT GIVEN"],
+          "accepted_answers": ["NO"],
+          "explanation": "Paragraph B reports that studies by Bajari and Decarolis document how aggressive upfront bid discounts routinely evaporate once variation payments, arbitration fees, and delay penalties are totalled."
+        },
+        {
+          "number": 29,
+          "type": "YNNG",
+          "prompt": "Under certain relative scoring formulas, removing one fringe competitor can reverse the ranking order among the remaining contenders.",
+          "options": ["YES", "NO", "NOT GIVEN"],
+          "accepted_answers": ["YES"],
+          "explanation": "Paragraph D notes that in relative scoring algorithms, disqualifying or withdrawing an unrelated peripheral bidder can paradoxically invert the relative rankings of remaining finalists."
+        },
+        {
+          "number": 30,
+          "type": "YNNG",
+          "prompt": "European Union statutes now compel every member municipality to apply two-envelope blind scoring to all public works above one million euros.",
+          "options": ["YES", "NO", "NOT GIVEN"],
+          "accepted_answers": ["NOT GIVEN"],
+          "explanation": "Paragraph F describes two-envelope evaluations as promising safeguards advocated by scholars, without stating that EU statutes legally mandate them above one million euros."
+        },
+        {
+          "number": 31,
+          "type": "YNNG",
+          "prompt": "The writer argues that quality-weighted scoring should completely abolish lowest-price auctions across every category of public infrastructure.",
+          "options": ["YES", "NO", "NOT GIVEN"],
+          "accepted_answers": ["NO"],
+          "explanation": "Paragraph F concludes that no single formula suits every purchase and recommends retaining lowest-price bidding for straightforward, fully specified tasks like routine road repaving."
+        },
+        {
+          "number": 32,
+          "type": "FILL_BLANK",
+          "prompt": "Approximate share of gross domestic product accounted for by public infrastructure procurement across OECD nations: roughly ______ percent (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": ["12"],
+          "explanation": "Paragraph A states that public infrastructure procurement absorbs roughly 12 percent of gross domestic product across OECD economies."
+        },
+        {
+          "number": 33,
+          "type": "FILL_BLANK",
+          "prompt": "Contractual mechanisms counted on by strategic low-ball bidders to recover profits after winning complex civil works: post-award ______ orders (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["change"],
+          "explanation": "Paragraph B describes contractors strategically bidding below marginal cost while anticipating lucrative post-award change orders."
+        },
+        {
+          "number": 34,
+          "type": "FILL_BLANK",
+          "prompt": "Four-letter acronym for the European Union's quality-weighted infrastructure tender framework: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["MEAT"],
+          "explanation": "Paragraph C notes that quality-weighted scoring is codified in European Union directives as the Most Economically Advantageous Tender (MEAT) framework."
+        },
+        {
+          "number": 35,
+          "type": "FILL_BLANK",
+          "prompt": "Asset service duration cited by proponents of best-value contracting as benefiting from fewer unscheduled bridge closures: a ______-year lifespan (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": ["50"],
+          "explanation": "Paragraph C mentions preventing disruptive unscheduled bridge closures across a 50-year asset lifespan."
+        },
+        {
+          "number": 36,
+          "type": "FILL_BLANK",
+          "prompt": "Audited historical tracking systems proposed in Paragraph F to penalise firms with recurring budget overruns: past-performance ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["registries"],
+          "explanation": "Paragraph F proposes audited past-performance registries that automatically dock scoring points from contractors with chronic cost-overrun records."
+        },
+        {
+          "number": 37,
+          "type": "MCQ",
+          "prompt": "Why do conscientious builders often lose complex civil engineering contracts under rigid lowest-price rules?",
+          "options": [
+            "A. Pre-qualification committees forbid experienced firms from factoring subsurface geology into bids",
+            "B. Standardised office-supply rules prevent highway contractors from submitting sealed estimates",
+            "C. Honest builders refuse to pay upfront arbitration fees required before contract signature",
+            "D. Competitors who underestimate hidden risks or bid below cost expecting renegotiation claims outbid them"
+          ],
+          "accepted_answers": [
+            "D",
+            "D. Competitors who underestimate hidden risks or bid below cost expecting renegotiation claims outbid them"
+          ],
+          "explanation": "Paragraph B explains that contractors who miscalculate geological hazards or strategically low-ball expecting post-award change orders systematically underbid builders who price contingencies realistically."
+        },
+        {
+          "number": 38,
+          "type": "MCQ",
+          "prompt": "What criticism do smaller regional construction firms raise regarding multi-criteria scoring in Paragraph D?",
+          "options": [
+            "A. Heavy weighting on elaborate written dossiers favours large conglomerates with dedicated bid-writing teams",
+            "B. Technical evaluation panels refuse to assign numerical points to embodied carbon footprints",
+            "C. Multi-criteria tenders eliminate all opportunity for local firms to submit bid protests",
+            "D. Relative scoring algorithms legally disqualify regional builders whenever a rival withdraws"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Heavy weighting on elaborate written dossiers favours large conglomerates with dedicated bid-writing teams"
+          ],
+          "explanation": "Paragraph D notes that nimble regional contractors complain that scoring heavily on glossy multi-volume technical dossiers rewards multinational conglomerates staffed with full-time bid-writing teams rather than superior field engineers."
+        },
+        {
+          "number": 39,
+          "type": "MCQ",
+          "prompt": "According to comparative European municipal studies in Paragraph E, when can strict price-only auctions remain the preferable option?",
+          "options": [
+            "A. Whenever megaprojects contain highly unpredictable subterranean rock formations",
+            "B. Inside under-resourced or corruption-prone agencies that lack independent oversight and technical evaluators",
+            "C. In high-capacity cities equipped with seasoned civil engineers and rapid protest tribunals",
+            "D. Whenever municipalities wish to reward low-carbon concrete formulations over fifty years"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Inside under-resourced or corruption-prone agencies that lack independent oversight and technical evaluators"
+          ],
+          "explanation": "Paragraph E explains that in under-resourced or corruption-vulnerable agencies lacking technical evaluation staff, broad scoring discretion raises prices without quality gains, making rigid price-only tenders the pragmatic lesser evil."
+        },
+        {
+          "number": 40,
+          "type": "MCQ",
+          "prompt": "What overarching procurement approach does the writer advocate in Paragraph F?",
+          "options": [
+            "A. Mandating fixed eight-percent price premiums across every municipal tender regardless of project scope",
+            "B. Replacing all competitive bidding with negotiated direct awards to incumbent multinational consortia",
+            "C. Allowing contractors to unseal rivals' financial envelopes before submitting technical methodologies",
+            "D. Matching tender design to project complexity while adding blind technical scoring and past-performance safeguards"
+          ],
+          "accepted_answers": [
+            "D",
+            "D. Matching tender design to project complexity while adding blind technical scoring and past-performance safeguards"
+          ],
+          "explanation": "Paragraph F recommends hybrid safeguards—two-envelope blind technical grading, abnormal-low-bid screening, and past-performance registries—while matching lowest-price vs quality-weighted mechanics pragmatically to project complexity."
+        }
+      ]
+    }
+  ]
+}

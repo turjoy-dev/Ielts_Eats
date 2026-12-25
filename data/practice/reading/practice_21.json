@@ -1,0 +1,501 @@
+{
+  "mock_number": 21,
+  "exam_standard": "2026 CD-IELTS",
+  "pool_type": "practice_bank",
+  "difficulty_tier": "hard_band9",
+  "slug": "academic-hard-practice-21",
+  "title": "Hard Practice 21 — Hellenistic Torsion Catapults, Alpine Cushion Plants & Credence Goods",
+  "exam_track": "Academic",
+  "duration_minutes": 60,
+  "passages_json": [
+    {
+      "id": "p1",
+      "title": "Passage 1: Sinew-Spring Scaling Formulas in Third-Century Alexandrian Artillery (Q1–13)",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Early Greek mechanical artillery originated in the fourth century BCE with the gastraphetes, or belly-bow, a heavy composite crossbow cocked by bracing its curved rear stock against an operator's abdomen. Although composite staves laminated from wood, horn, and sinew stored far more elastic energy than simple self-bows, enlarging them to hurl heavy siege projectiles soon hit an unforgiving structural ceiling: thicker bow-arms snapped unpredictably or lost resiliency after repeated firing. By the mid-fourth century, Hellenistic engineers overcame this impasse by abandoning flexible bow-arms altogether in favour of torsion springs. Instead of bending a solid stave, rigid wooden throwing-arms were inserted through twin vertical bundles of tightly twisted animal sinew—typically neck ligaments from cattle or horses, or occasionally human hair—housed inside reinforced timber frames. Pulling the bowstring twisted those elastic skeins further, storing colossal rotational energy capable of launching iron bolts or stone spheres across hundreds of metres."
+        },
+        {
+          "label": "B",
+          "text": "Transforming torsion engines from temperamental workshop curiosities into reliable siege weapons required solving a formidable mathematical problem: how to scale every timber beam, washer, and arm proportionately whenever a ruler ordered a heavier machine. As documented in the Belopoeica, a technical treatise composed around 200 BCE by Philo of Byzantium, Alexandrian engineers achieved this breakthrough by identifying a single governing calibration module—the diameter of the circular frame aperture accommodating each sinew bundle. Once that diameter was fixed, every remaining component could be calculated as an exact fractional multiple of it. For arrow-shooters, the spring-hole diameter equalled one-ninth of the bolt's length; for stone-throwers, it scaled proportionally to the cube root of the projectile's weight. Because extracting arbitrary cube roots defeated ruler-and-compass geometry, Alexandrian mathematicians including Eratosthenes devised mechanical proportional calculators such as the mesolabe, enabling arsenal directors to convert target stone weights into repeatable carpentry templates."
+        },
+        {
+          "label": "C",
+          "text": "Maintaining uniform elasticity across twin sinew springs demanded painstaking assembly and constant field maintenance. Builders threaded freshly prepared sinew cord vertically through bronze-bushed holes capped by notched cast-bronze washers, locking the skein above and below with stout iron crossbars. Rotating those washers with levers pretensioned each bundle before combat; to ensure both springs pulled evenly so projectiles flew straight, artillery technicians plucked the taut skeins like lyre strings and adjusted the washers until both bundles emitted an identical musical pitch. Yet organic sinew possessed a notorious physical weakness: it was acutely hygroscopic, absorbing ambient moisture during humid coastal sieges or maritime voyages until tension slackened and range collapsed. Prolonged high tension also induced irreversible structural creep, compelling seasoned crews to store reserve skeins inside sealed oiled hides and retune their washers immediately prior to bombardment."
+        },
+        {
+          "label": "D",
+          "text": "Aware of sinew's vulnerability to rain, sea spray, and fatigue, third-century Alexandrian innovators experimented boldly with non-organic energy storage. Philo himself recorded testing a bronze-spring catapult whose throwing-arms pressed against curved, cold-hammered tin-bronze plates rather than twisted ligaments. Though immune to humidity, metallic leaf springs could not match the vast elastic strain capacity of animal collagen; under full cocking arcs, hammered bronze either suffered permanent plastic deformation or fractured abruptly. Even more audacious was the aerotonon invented by the Alexandrian mechanic Ctesibius, which replaced torsion skeins with twin forged-bronze cylinders fitted with snugly ground pistons compressing sealed pockets of air. Despite its intellectual brilliance, the pneumatic weapon never entered routine military service: hand-lapped piston seals leaked pressure under sustained cycling, and its precision metallurgy exceeded the repair tolerances available in field siege camps."
+        },
+        {
+          "label": "E",
+          "text": "Crucially, Philo attributed the discovery of the proportional scaling law not to solitary philosophical brilliance, but to the unusual institutional economics of Ptolemaic Alexandria. Earlier Mediterranean artillery makers had operated within secretive craft workshops that altered designs incrementally without recording failures or preserving dimensional tolerances across generations. By contrast, ambitious rulers such as Ptolemy II and Ptolemy III subsidised Alexandrian royal engineers generously enough to construct successive full-scale prototypes, run systematic destructive tests, and correlate incremental adjustments in spring-hole diameter against measured shot velocity and frame distortion. Philo explicitly noted that earlier craftsmen had missed the underlying governing ratio simply because they lacked the royal patronage required to test machines across wide weight intervals. By codifying those empirical findings into portable mathematical tables, Alexandrian engineers forged one of antiquity's earliest examples of state-funded applied mechanics—bridging manual workshop experience with rigorous geometric generalisation."
+        },
+        {
+          "label": "F",
+          "text": "Modern experimental archaeology has largely vindicated the quantitative sophistication of these Hellenistic manuals. Beginning with classical historian Eric Marsden's twentieth-century reconstructions and continuing with contemporary mechanical-engineering trials filmed via high-speed cameras, replicas built strictly to Philo's proportional formulas have demonstrated remarkable structural balance and energy transfer efficiency. Finite-element stress analyses reveal that the Alexandrian cube-root rule keeps frame bending loads safely beneath timber buckling thresholds across an astonishing range of calibres, from light antipersonnel darts to stone spheres exceeding twenty-five kilograms. Even minor deliberate deviations from Philo's bronze-washer dimensions rapidly degrade projectile velocity or fracture oak stanchions during repeated volley cycles. Rather than representing rough rules of thumb inherited by blind tradition, third-century sinew-scaling formulas operated as genuinely parametric design codes—anticipating principles of dimensional similarity nearly two millennia before formal engineering mechanics emerged in early modern Europe."
+        }
+      ],
+      "questions": [
+        {
+          "number": 1,
+          "type": "TFNG",
+          "prompt": "Composite bows fractured or weakened when enlarged for heavy siege work, encouraging the move toward torsion engines.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["TRUE"],
+          "explanation": "Paragraph A explains that enlarging laminated composite staves hit a structural ceiling where thicker arms snapped or lost resiliency, prompting engineers to adopt torsion springs."
+        },
+        {
+          "number": 2,
+          "type": "TFNG",
+          "prompt": "Alexandrian engineers resized heavy stone-throwers through unsystematic guesswork rather than anchoring parts to a common unit.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["FALSE"],
+          "explanation": "Paragraph B states that Alexandrian engineers established a single calibration module—the spring-hole diameter—from which every remaining component was calculated as an exact fractional multiple."
+        },
+        {
+          "number": 3,
+          "type": "TFNG",
+          "prompt": "Artillery crews sometimes verified equal spring tension by comparing the notes sounded when both twisted bundles were plucked.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["TRUE"],
+          "explanation": "Paragraph C notes that technicians plucked the taut sinew skeins like lyre strings and adjusted washers until both bundles emitted an identical musical pitch."
+        },
+        {
+          "number": 4,
+          "type": "TFNG",
+          "prompt": "Philo of Byzantium personally directed Ptolemaic naval siege squadrons during military campaigns across the Aegean Sea.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["NOT GIVEN"],
+          "explanation": "Paragraph B and Paragraph E discuss Philo's treatise Belopoeica and his observations on Ptolemaic patronage, without mentioning whether he commanded naval siege squadrons."
+        },
+        {
+          "number": 5,
+          "type": "TFNG",
+          "prompt": "Cold-hammered bronze leaf springs rapidly displaced animal sinew across Mediterranean armies because they withstood repeated cocking effortlessly.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["FALSE"],
+          "explanation": "Paragraph D explains that hammered bronze springs could not match collagen's elastic strain capacity and either deformed permanently or fractured under full cocking arcs."
+        },
+        {
+          "number": 6,
+          "type": "FILL_BLANK",
+          "prompt": "Early heavy composite crossbow braced against the operator's stomach before torsion artillery appeared: the ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["gastraphetes", "belly-bow"],
+          "explanation": "Paragraph A identifies the fourth-century belly-bow predecessor to torsion artillery as the gastraphetes."
+        },
+        {
+          "number": 7,
+          "type": "FILL_BLANK",
+          "prompt": "Mathematical relationship connecting a stone-thrower's spring-aperture diameter to projectile mass: the ______ root (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["cube"],
+          "explanation": "Paragraph B notes that for stone-throwers, the spring-hole diameter scaled proportionally to the cube root of the projectile's weight."
+        },
+        {
+          "number": 8,
+          "type": "FILL_BLANK",
+          "prompt": "Mechanical calculator devised by Eratosthenes to help engineers solve proportional scaling geometry: the ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["mesolabe"],
+          "explanation": "Paragraph B credits Alexandrian mathematicians including Eratosthenes with devising the mesolabe to convert stone weights into carpentry templates."
+        },
+        {
+          "number": 9,
+          "type": "FILL_BLANK",
+          "prompt": "Moisture-absorbing property that caused animal sinew skeins to slacken during damp coastal campaigns: acutely ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["hygroscopic"],
+          "explanation": "Paragraph C describes organic sinew as acutely hygroscopic, absorbing ambient moisture until tension slackened."
+        },
+        {
+          "number": 10,
+          "type": "FILL_BLANK",
+          "prompt": "Pneumatic catapult designed by Ctesibius that substituted compressed-air bronze cylinders for twisted sinew: the ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["aerotonon"],
+          "explanation": "Paragraph D names Ctesibius's compressed-air piston weapon the aerotonon."
+        },
+        {
+          "number": 11,
+          "type": "MCQ",
+          "prompt": "Why did experienced Hellenistic artillery crews store spare sinew skeins inside sealed oiled hides in Paragraph C?",
+          "options": [
+            "A. Humidity absorption and sustained stretching eroded the elasticity of exposed bundles",
+            "B. Coastal sea salt corroded notched bronze washers before iron crossbars could turn",
+            "C. Sub-zero winter winds snapped taut cattle ligaments during overnight sieges",
+            "D. Royal regulations banned crews from adjusting spring tension outside Alexandria"
+          ],
+          "accepted_answers": ["A", "A. Humidity absorption and sustained stretching eroded the elasticity of exposed bundles"],
+          "explanation": "Paragraph C explains that hygroscopic moisture uptake slackened tension and prolonged tension caused irreversible creep, requiring reserve skeins to be sealed in oiled hides."
+        },
+        {
+          "number": 12,
+          "type": "MCQ",
+          "prompt": "Why did Ctesibius's compressed-air catapult fail to gain routine battlefield deployment in Paragraph D?",
+          "options": [
+            "A. Compressed air lacked the kinetic energy needed to propel iron bolts",
+            "B. Ptolemaic monarchs halted royal funding before any working cylinder was cast",
+            "C. Hand-fitted piston seals leaked pressure and demanded repair precision unavailable on campaign",
+            "D. Forged-bronze cylinders proved too heavy for timber carriages to transport"
+          ],
+          "accepted_answers": ["C", "C. Hand-fitted piston seals leaked pressure and demanded repair precision unavailable on campaign"],
+          "explanation": "Paragraph D reports that hand-lapped piston seals leaked pressure under sustained cycling and its precision metallurgy exceeded field siege-camp repair tolerances."
+        },
+        {
+          "number": 13,
+          "type": "MCQ",
+          "prompt": "According to Paragraph E, what enabled Alexandrian engineers to uncover proportional scaling laws missed by earlier workshops?",
+          "options": [
+            "A. Replacing physical trials completely with abstract geometric deduction",
+            "B. Prohibiting craft apprentices from altering standard bow dimensions",
+            "C. Collecting commercial tolls from grain vessels to fund private arsenals",
+            "D. Generous Ptolemaic patronage supporting systematic destructive testing across varied calibres"
+          ],
+          "accepted_answers": ["D", "D. Generous Ptolemaic patronage supporting systematic destructive testing across varied calibres"],
+          "explanation": "Paragraph E notes that subsidies from Ptolemy II and Ptolemy III allowed engineers to build full-scale prototypes, run systematic destructive tests, and test across wide weight intervals."
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "title": "Passage 2: Boundary-Layer Microclimates Created by High-Elevation Cushion Flora (Q14–26)",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Above the climatic treeline across the high Andes, Tibetan Plateau, and European Alps, relentless gale-force winds, freezing nocturnal air, intense ultraviolet radiation, and skeletal scree slopes render upright woody stature virtually untenable. Yet more than three hundred vascular plant species scattered across dozens of unrelated botanical families have independently converged on an extraordinarily resilient architectural strategy: the alpine cushion plant. Exemplified by Andean Azorella compacta—known locally as yareta—and northern-hemisphere moss campion (Silene acaulis), these perennials form dense, hemispherical domes pressed flush against bedrock or gravel. Every shoot branches repeatedly at uniform internode lengths so thousands of terminal leaf tips lock into a stone-hard living mosaic capable of supporting an adult hiker's full weight. Because high-mountain growing seasons last barely weeks, radial expansion proceeds at a glacial pace of one to two millimetres annually; radiocarbon assays indicate that massive high-Andean yareta mounds can exceed two thousand years in age while retaining an unbroken, tightly knitted canopy."
+        },
+        {
+          "label": "B",
+          "text": "The biophysical foundation of cushion-plant persistence is aerodynamic decoupling from the frigid free atmosphere. Air flowing across a smooth, low-slung convex dome decelerates sharply within millimetres of the foliage surface, establishing a calm, insulating boundary layer that shields delicate growing tips from scouring ice crystals and turbulent gusts. Under bright high-altitude skies—even when surrounding air hovers near zero degrees Celsius—tightly packed dark leaf rosettes absorb abundant short-wave solar radiation, warming the canopy surface ten to twenty degrees above ambient wind temperatures. Micro-meteorological probes pioneered by alpine ecologist Christian Körner confirm that this self-generated warmth extends metabolic carbon assimilation into chilly spring mornings when neighbouring tall sedges remain photosynthetically dormant. Simultaneously, compact hemispherical geometry minimises exposed surface area per unit volume, suppressing convective heat loss and slashing transpirational moisture demand across parched, wind-blasted ridges where upright herbs would rapidly desiccate."
+        },
+        {
+          "label": "C",
+          "text": "Beneath the thin outer skin of living shoots lies a dense internal core assembled over centuries from undecayed leaf litter, wind-trapped mineral silt, and interwoven adventitious roots. Whereas neighbouring glacial gravel drains rapidly and freezes solid within hours of dusk, this spongy humic interior behaves like a coupled thermal and hydrological reservoir. Fine organic fibres hold spring meltwater well into dry summer spells, buffer violent day-to-night freeze-thaw cycles, and foster sheltered microbial communities that mineralise scarce nitrogen and phosphorus into plant-available forms. Chemical assays of Andean and Himalayan domes routinely detect two- to fourfold higher organic carbon and extractable ammonium concentrations inside cushion cores than in bare soil barely centimetres away. Thermal-imaging field measurements further confirm that internal cushion substrates remain several degrees above freezing long after adjacent bare talus drops well below zero, preserving root activity throughout cold mountain nights."
+        },
+        {
+          "label": "D",
+          "text": "By engineering localized pockets of warmth, retained moisture, and enriched soil inside otherwise sterile alpine deserts, cushion domes function as ecological nurse plants supporting diverse high-mountain assemblages. Coordinated global field surveys across more than seventy alpine sites led by ecologists Lohengrin Cavieres and Bradley Butterfield demonstrate that the diversity of grasses, forbs, and surface-dwelling arthropods is consistently greater atop cushion canopies than across surrounding open scree. Crucially, this community enrichment spans distant phylogenetic lineages, sheltering rare endemic seedlings that fail to germinate altogether on exposed frost-heaved mineral debris. These findings furnish robust empirical support for the stress-gradient hypothesis, which predicts that positive facilitation increasingly supersedes competitive exclusion as abiotic harshness intensifies. Sheltered cushion surfaces also offer wind-free thermal refuges for pollinating flies and soil invertebrates, extending functional food webs close to the upper elevation limit of vascular plant life."
+        },
+        {
+          "label": "E",
+          "text": "Such microclimatic hospitality, however, exacts a measurable physiological toll on the host cushion itself. Controlled beneficiary-removal experiments conducted by Christian Schöb and collaborators in Spain's Sierra Nevada and the central Chilean Andes reveal that guest herbs rooting directly into a cushion dome can depress the host's flower density and fruit set by intercepting sunlight and drawing down internal moisture stores. Moreover, long-term demographic tracking shows that heavily colonised domes experience accelerated necrotic dieback across shaded sectors, reducing their structural integrity against winter wind erosion. Crucially, the net balance of this interaction shifts along elevation gradients: under milder mid-alpine conditions where frost and wind severity abate, fast-growing beneficiary species frequently transition from benign tenants into aggressive competitors that overtop and smother sectors of their benefactor's canopy. Facilitation and competition thus operate along a plastic continuum governed by ambient stress rather than as fixed species attributes."
+        },
+        {
+          "label": "F",
+          "text": "Accelerating mountain climate warming now poses an ironic conservation peril for these master microclimate engineers. Because cushion flora invest in slow, stress-tolerant compactness rather than rapid vertical elongation, rising temperatures allow taller tussock grasses and subalpine shrubs to colonise upslope zones, overtopping ancient domes and depriving their dark rosettes of the direct solar irradiance required to generate boundary-layer warmth. Once shaded by taller newcomers, cushion canopies lose both their thermal advantage and their slow photosynthetic carbon surplus, triggering irreversible senescence across centuries-old individuals. Concurrently, declining winter snowpack leaves dormant cushions exposed to harsh early-spring radiative frosts before protective daytime heating can compensate. Long-term summit-monitoring initiatives such as GLORIA therefore interpret contracting cushion populations not merely as the retreat of specialised endemic flora, but as an early harbinger of cascading biodiversity losses across entire high-elevation nurse networks."
+        }
+      ],
+      "questions": [
+        {
+          "number": 14,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the best heading for Paragraph B (High-Elevation Cushion Flora):",
+          "options": [
+            "i. An organic interior reservoir moderating frost, drought, and nutrient scarcity",
+            "ii. Why upslope shrub expansion and thinner snowpacks threaten slow-growing domes",
+            "iii. Independent evolution of low dome architecture across unrelated mountain families",
+            "iv. Aerodynamic heat trapping and reduced moisture loss across smooth canopies",
+            "v. Global evidence of nurse-plant facilitation confirming the stress-gradient hypothesis",
+            "vi. Reproductive costs when sheltered tenants shift into resource competitors"
+          ],
+          "accepted_answers": ["iv", "iv. Aerodynamic heat trapping and reduced moisture loss across smooth canopies"],
+          "explanation": "Paragraph B explains how smooth dome geometry creates an insulating boundary layer that traps solar warmth and cuts convective heat and moisture loss."
+        },
+        {
+          "number": 15,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the best heading for Paragraph C (High-Elevation Cushion Flora):",
+          "options": [
+            "i. An organic interior reservoir moderating frost, drought, and nutrient scarcity",
+            "ii. Why upslope shrub expansion and thinner snowpacks threaten slow-growing domes",
+            "iii. Independent evolution of low dome architecture across unrelated mountain families",
+            "iv. Aerodynamic heat trapping and reduced moisture loss across smooth canopies",
+            "v. Global evidence of nurse-plant facilitation confirming the stress-gradient hypothesis",
+            "vi. Reproductive costs when sheltered tenants shift into resource competitors"
+          ],
+          "accepted_answers": ["i", "i. An organic interior reservoir moderating frost, drought, and nutrient scarcity"],
+          "explanation": "Paragraph C describes how the spongy humic core of dead litter and silt retains meltwater, buffers freeze-thaw cycles, and supplies mineralised nutrients."
+        },
+        {
+          "number": 16,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the best heading for Paragraph E (High-Elevation Cushion Flora):",
+          "options": [
+            "i. An organic interior reservoir moderating frost, drought, and nutrient scarcity",
+            "ii. Why upslope shrub expansion and thinner snowpacks threaten slow-growing domes",
+            "iii. Independent evolution of low dome architecture across unrelated mountain families",
+            "iv. Aerodynamic heat trapping and reduced moisture loss across smooth canopies",
+            "v. Global evidence of nurse-plant facilitation confirming the stress-gradient hypothesis",
+            "vi. Reproductive costs when sheltered tenants shift into resource competitors"
+          ],
+          "accepted_answers": ["vi", "vi. Reproductive costs when sheltered tenants shift into resource competitors"],
+          "explanation": "Paragraph E details Schöb's experiments showing guest species reduce host flower density and fruit set, turning into competitors under milder mid-alpine conditions."
+        },
+        {
+          "number": 17,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the best heading for Paragraph F (High-Elevation Cushion Flora):",
+          "options": [
+            "i. An organic interior reservoir moderating frost, drought, and nutrient scarcity",
+            "ii. Why upslope shrub expansion and thinner snowpacks threaten slow-growing domes",
+            "iii. Independent evolution of low dome architecture across unrelated mountain families",
+            "iv. Aerodynamic heat trapping and reduced moisture loss across smooth canopies",
+            "v. Global evidence of nurse-plant facilitation confirming the stress-gradient hypothesis",
+            "vi. Reproductive costs when sheltered tenants shift into resource competitors"
+          ],
+          "accepted_answers": ["ii", "ii. Why upslope shrub expansion and thinner snowpacks threaten slow-growing domes"],
+          "explanation": "Paragraph F explains how warming drives upslope invasion by taller shrubs and grasses that shade cushions while thinner snowpacks expose them to early-spring frosts."
+        },
+        {
+          "number": 18,
+          "type": "TFNG",
+          "prompt": "Every high-altitude cushion plant descends from a single ancestral botanical lineage originating in the Andes.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["FALSE"],
+          "explanation": "Paragraph A states that more than three hundred vascular species across dozens of unrelated botanical families independently converged on the cushion form."
+        },
+        {
+          "number": 19,
+          "type": "TFNG",
+          "prompt": "Under harsher alpine abiotic extremes, supportive interactions among plants tend to outweigh competitive exclusion.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["TRUE"],
+          "explanation": "Paragraph D notes that global surveys support the stress-gradient hypothesis, which predicts positive facilitation increasingly supersedes competitive exclusion as abiotic harshness intensifies."
+        },
+        {
+          "number": 20,
+          "type": "TFNG",
+          "prompt": "GLORIA ecologists have transplanted Andean yareta domes onto European ski resorts to stabilise eroding gravel slopes.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "accepted_answers": ["NOT GIVEN"],
+          "explanation": "Paragraph A mentions Andean yareta and Paragraph F cites GLORIA summit monitoring, without mentioning any transplantation programme onto European ski resorts."
+        },
+        {
+          "number": 21,
+          "type": "FILL_BLANK",
+          "prompt": "Local Andean name for giant Azorella compacta cushion mounds capable of exceeding two thousand years in age: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["yareta"],
+          "explanation": "Paragraph A identifies Andean Azorella compacta as known locally as yareta."
+        },
+        {
+          "number": 22,
+          "type": "FILL_BLANK",
+          "prompt": "Still, insulating air envelope trapped millimetres above a cushion dome's convex foliage: a ______ layer (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["boundary"],
+          "explanation": "Paragraph B states that decelerating wind over the smooth dome establishes a calm, insulating boundary layer."
+        },
+        {
+          "number": 23,
+          "type": "FILL_BLANK",
+          "prompt": "Ecological term for cushion domes whose mild microhabitats harbour diverse neighbouring herbs and invertebrates: ______ plants (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["nurse"],
+          "explanation": "Paragraph D states that cushion domes function as ecological nurse plants supporting diverse high-mountain assemblages."
+        },
+        {
+          "number": 24,
+          "type": "FILL_BLANK",
+          "prompt": "Long-term mountain monitoring network that treats shrinking cushion populations as an indicator of wider biodiversity loss: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["GLORIA"],
+          "explanation": "Paragraph F names GLORIA as a long-term summit-monitoring initiative interpreting cushion contraction as an early warning of cascading biodiversity losses."
+        },
+        {
+          "number": 25,
+          "type": "MCQ",
+          "prompt": "How does a cushion dome's internal substrate differ from surrounding bare glacial gravel in Paragraph C?",
+          "options": [
+            "A. Deep woody taproots conduct geothermal warmth upward from sub-alpine bedrock",
+            "B. Accumulated organic litter and silt retain water, moderate night frosts, and supply mineralised nutrients",
+            "C. Reflective pale hairs bounce excess solar radiation away from dormant roots",
+            "D. Dense fungal mats block meltwater infiltration to prevent internal ice formation"
+          ],
+          "accepted_answers": ["B", "B. Accumulated organic litter and silt retain water, moderate night frosts, and supply mineralised nutrients"],
+          "explanation": "Paragraph C contrasts bare draining gravel with the cushion's spongy humic interior, which holds meltwater, buffers freeze-thaw cycles, and hosts microbes mineralising nitrogen and phosphorus."
+        },
+        {
+          "number": 26,
+          "type": "MCQ",
+          "prompt": "What did Christian Schöb's removal experiments in Paragraph E reveal about guest species rooting inside cushion domes?",
+          "options": [
+            "A. They can curb the host's seed production and outcompete it when environmental stress eases",
+            "B. They reliably increase the host cushion's flower output by attracting extra flies",
+            "C. They germinate only after the host's living leaf canopy has died back naturally",
+            "D. They completely halt microbial nitrogen release inside the humic interior"
+          ],
+          "accepted_answers": ["A", "A. They can curb the host's seed production and outcompete it when environmental stress eases"],
+          "explanation": "Paragraph E reports that guest herbs depress host flower density and fruit set, and shift into aggressive competitors smothering the host under milder mid-alpine conditions."
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "title": "Passage 3: Information Asymmetry and Overtreatment Incentives in Credence Markets (Q27–40)",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Conventional microeconomics partitions everyday transactions into search goods—items whose attributes consumers inspect before purchase, such as fresh produce—and experience goods, whose value becomes clear only after consumption, such as a restaurant dinner. In 1973, however, economists Michael Darby and Edi Karni identified a far more vexing category they termed credence goods. Whenever a patient consults an orthopaedic surgeon, a driver visits an auto mechanic, or a property owner hires a structural engineer, the specialist simultaneously diagnoses the hidden ailment and supplies the paid remedy. Crucially, the buyer frequently cannot ascertain whether the recommended intervention was genuinely necessary even after it has been executed and settled: once a vehicle transmission is rebuilt or an elective spinal operation is completed, no observable counterfactual remains to prove what would have occurred without treatment. Modern industrial economies devote an expanding share of gross domestic product to precisely these expertise-intensive services, magnifying the macroeconomic stakes of informational imbalance."
+        },
+        {
+          "label": "B",
+          "text": "Because diagnosis and execution are bundled within a single revenue-seeking provider, credence markets remain structurally exposed to three distinct distortions formalised by economists Uwe Dulleck and Rudolf Kerschbamer. First, experts may practise overtreatment, delivering an elaborate, lucrative remedy when an inexpensive adjustment would have solved the fault. Second, particularly under rigid fixed-price contracts, providers may slip into undertreatment, supplying an inadequate low-cost patch that leaves the core defect unresolved. Third, dishonest specialists may resort to overcharging, billing the client for premium replacement parts or intensive procedures that were never actually performed. Unlike straightforward price gouging on transparent commodities, each distortion persists specifically because lay consumers lack the technical competence to audit either the initial diagnosis or the delivered intervention. Furthermore, because clients rarely recognise whether an adverse outcome stemmed from professional negligence or unavoidable biological or mechanical complexity, ordinary warranty disputes seldom resolve credence failures cleanly."
+        },
+        {
+          "label": "C",
+          "text": "Controlled field audits deploying undercover testers carrying documented, verifiable defects confirm that these theoretical hazards translate readily into everyday markets. In a widely cited Swiss investigation led by Felix Gottschalk and colleagues, a single undercover patient exhibiting minor tooth wear that warranted no invasive drilling visited 180 dental practices; nearly thirty percent of dentists recommended unnecessary fillings, with overtreatment rates climbing sharply among clinics experiencing slack appointment schedules. Remarkably, diagnostic errors were not confined to low-status practices: even upscale clinics equipped with advanced digital imaging frequently advised restorative drilling when chair occupancy ran low. Parallel field experiments examining European computer-repair shops and Athens taxi services led by Loukas Balafoutas uncovered systematic overcharging and circuitous detours aimed disproportionately at nonlocal passengers presumed unfamiliar with city geography, whereas drivers rarely exploited local commuters who signalled route knowledge."
+        },
+        {
+          "label": "D",
+          "text": "Economists once hoped that vigorous market competition, consumer review portals, and occupational licensing would automatically curb expert opportunism. Yet controlled laboratory experiments engineered by Dulleck, Kerschbamer, and Matthias Sutter severely qualify that reassuring faith. Even when strict liability rules eliminate undertreatment by guaranteeing a working outcome, price competition alone seldom eradicates overtreatment: scrupulous specialists who honestly prescribe cheap minor fixes earn thin profits unless they levy substantial upfront diagnostic fees—a pricing structure that drives sceptical shoppers toward rivals offering 'free inspections' subsidised by unnecessary repairs. Online rating platforms prove equally flawed: grateful patients whose superfluous surgery healed smoothly routinely award five-star reviews, perversely rewarding aggressive overtreatment while penalising restrained clinicians who counsel conservative watchful waiting. Paradoxically, third-party insurance coverage can intensify this bias even further, since insulated customers face minimal out-of-pocket costs when consenting to lucrative but marginal interventions."
+        },
+        {
+          "label": "E",
+          "text": "Effective institutional safeguards therefore hinge on decoupling diagnostic counsel from treatment revenue or recalibrating provider compensation and verification. Separating assessment from execution—as when independent vehicle-testing centres certify mechanical faults without performing repairs, or when health insurers require impartial second opinions prior to high-margin joint replacements—extinguishes the immediate financial temptation to oversell. Where separation sacrifices practical economies of scope, shifting clinicians away from pure fee-for-service billing toward salaried pay or blended capitation markedly curbs excessive procedure volumes. Empirical evaluations of European hospital reforms indicate that decoupling surgical pay from procedure counts reduces discretionary caesarean deliveries and spinal fusions without harming patient mortality rates. Yet health economists caution that any payment reform carries an opposing hazard: stripping away procedure-linked incentives without strict quality monitoring risks nudging overworked providers toward undertreatment and prolonged specialist referral delays."
+        },
+        {
+          "label": "F",
+          "text": "Taken together, credence-market scholarship demonstrates why naive deference to consumer sovereignty falters wherever specialised knowledge is sharply asymmetric. Equipping laypeople with mandatory price-transparency tables or glossy comparison portals accomplishes surprisingly little if buyers still cannot evaluate whether an expensive remedy was warranted in the first place. Durable public trust in medicine, engineering, and repair trades rests less on assuming heroic individual altruism than on deliberate institutional design: peer-audited diagnostic registries, split diagnostic-and-treatment fee rules, randomised mystery-shopper inspections, and calibrated malpractice liability that make honest restraint commercially sustainable. Emerging artificial-intelligence diagnostic triage tools may eventually narrow informational gaps, yet even algorithmic second opinions will require strict conflict-of-interest governance to avoid inheriting the commercial biases of their sponsors. Only when market architecture aligns specialist earnings with verifiable necessity can credence industries serve consumers rather than quietly taxing their uncertainty."
+        }
+      ],
+      "questions": [
+        {
+          "number": 27,
+          "type": "YNNG",
+          "prompt": "Buyers of credence services often remain unable to verify whether a completed procedure was genuinely required.",
+          "options": ["YES", "NO", "NOT GIVEN"],
+          "accepted_answers": ["YES"],
+          "explanation": "Paragraph A states that credence-goods buyers frequently cannot ascertain whether a recommended intervention was genuinely necessary even after it has been executed and settled."
+        },
+        {
+          "number": 28,
+          "type": "YNNG",
+          "prompt": "In Gottschalk's Swiss dental audit, practices with fully booked calendars were the likeliest to advise superfluous fillings.",
+          "options": ["YES", "NO", "NOT GIVEN"],
+          "accepted_answers": ["NO"],
+          "explanation": "Paragraph C reports the opposite pattern: overtreatment rates climbed sharply among clinics experiencing slack appointment schedules."
+        },
+        {
+          "number": 29,
+          "type": "YNNG",
+          "prompt": "Consumer rating websites can inadvertently reward practitioners who carry out unnecessary interventions over cautious peers.",
+          "options": ["YES", "NO", "NOT GIVEN"],
+          "accepted_answers": ["YES"],
+          "explanation": "Paragraph D notes that grateful patients whose superfluous surgery healed smoothly award five-star reviews, perversely rewarding overtreatment while penalising restrained watchful waiting."
+        },
+        {
+          "number": 30,
+          "type": "YNNG",
+          "prompt": "Most European Union member states have already abolished fee-for-service reimbursement across private dental clinics.",
+          "options": ["YES", "NO", "NOT GIVEN"],
+          "accepted_answers": ["NOT GIVEN"],
+          "explanation": "Paragraph C discusses Swiss dental audits and Paragraph E examines shifting clinicians from fee-for-service billing, without mentioning whether EU member states have abolished it."
+        },
+        {
+          "number": 31,
+          "type": "YNNG",
+          "prompt": "The writer concludes that mandatory price-transparency tables are sufficient by themselves to protect lay buyers in credence markets.",
+          "options": ["YES", "NO", "NOT GIVEN"],
+          "accepted_answers": ["NO"],
+          "explanation": "Paragraph F argues that mandatory price-transparency tables accomplish surprisingly little if buyers still cannot evaluate whether an expensive remedy was warranted."
+        },
+        {
+          "number": 32,
+          "type": "FILL_BLANK",
+          "prompt": "Category of ordinary purchase whose quality consumers discover only after consuming it, such as a restaurant meal: ______ goods (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["experience"],
+          "explanation": "Paragraph A defines experience goods as items whose value becomes clear only after consumption, citing a restaurant dinner."
+        },
+        {
+          "number": 33,
+          "type": "FILL_BLANK",
+          "prompt": "Credence-market distortion in which a provider invoices clients for premium components or procedures never supplied: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["overcharging"],
+          "explanation": "Paragraph B defines overcharging as billing the client for premium replacement parts or intensive procedures that were never actually performed."
+        },
+        {
+          "number": 34,
+          "type": "FILL_BLANK",
+          "prompt": "Number of Swiss dental clinics visited by the undercover tester in Gottschalk's field investigation: ______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": ["180"],
+          "explanation": "Paragraph C states that the single undercover patient visited 180 dental practices in Gottschalk's Swiss investigation."
+        },
+        {
+          "number": 35,
+          "type": "FILL_BLANK",
+          "prompt": "Category of Athens taxi riders disproportionately targeted with circuitous detours in Balafoutas's experiment: ______ passengers (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["nonlocal"],
+          "explanation": "Paragraph C reports that systematic overcharging and circuitous detours were aimed disproportionately at nonlocal passengers presumed unfamiliar with city geography."
+        },
+        {
+          "number": 36,
+          "type": "FILL_BLANK",
+          "prompt": "Clinician payment structure combining fixed per-patient allowances to curb excessive procedure volumes: blended ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": ["capitation"],
+          "explanation": "Paragraph E notes that shifting clinicians toward salaried pay or blended capitation markedly curbs excessive procedure volumes."
+        },
+        {
+          "number": 37,
+          "type": "MCQ",
+          "prompt": "Why does an elective spinal operation or rebuilt transmission leave consumers unsure of its necessity in Paragraph A?",
+          "options": [
+            "A. Specialists legally withhold diagnostic notes once invoices are settled",
+            "B. Buyers are barred from comparing competing quotes prior to treatment",
+            "C. Service warranties prohibit independent inspection after parts are replaced",
+            "D. Performing the remedy erases any direct proof of what would have happened without it"
+          ],
+          "accepted_answers": ["D", "D. Performing the remedy erases any direct proof of what would have happened without it"],
+          "explanation": "Paragraph A explains that once a transmission is rebuilt or an elective spinal operation is completed, no observable counterfactual remains to prove what would have occurred without treatment."
+        },
+        {
+          "number": 38,
+          "type": "MCQ",
+          "prompt": "In Paragraph D, why does price competition alone fail to eliminate overtreatment in laboratory credence markets?",
+          "options": [
+            "A. Strict liability rules prevent specialists from charging any inspection fee",
+            "B. Without upfront diagnostic fees honest experts earn little, but charging them drives sceptical buyers to rivals",
+            "C. Consumer portals automatically delete negative feedback about major procedures",
+            "D. Licensing boards penalise practitioners who prescribe low-cost conservative fixes"
+          ],
+          "accepted_answers": ["B", "B. Without upfront diagnostic fees honest experts earn little, but charging them drives sceptical buyers to rivals"],
+          "explanation": "Paragraph D notes that scrupulous specialists earn thin profits on cheap fixes unless they levy substantial upfront diagnostic fees that drive shoppers toward rivals offering 'free inspections'."
+        },
+        {
+          "number": 39,
+          "type": "MCQ",
+          "prompt": "What risk do health economists highlight in Paragraph E when replacing fee-for-service pay with salaries or blended capitation?",
+          "options": [
+            "A. Impartial second-opinion boards begin approving costly surgeries indiscriminately",
+            "B. Independent testing stations lose the right to certify mechanical faults",
+            "C. Overburdened clinicians may drift toward undertreatment and sluggish specialist referrals",
+            "D. Patients stop attending diagnostic assessments once upfront fees rise"
+          ],
+          "accepted_answers": ["C", "C. Overburdened clinicians may drift toward undertreatment and sluggish specialist referrals"],
+          "explanation": "Paragraph E warns that removing procedure-linked incentives without strict quality monitoring risks nudging overworked providers toward undertreatment and prolonged specialist referral delays."
+        },
+        {
+          "number": 40,
+          "type": "MCQ",
+          "prompt": "What does the writer identify in Paragraph F as the foundation of durable public trust in credence industries?",
+          "options": [
+            "A. Relying primarily on practitioners' personal altruism during professional schooling",
+            "B. Replacing occupational licensing completely with consumer comparison websites",
+            "C. Banning combined diagnosis and repair across every technical service sector",
+            "D. Institutional incentives and oversight frameworks that make honest restraint financially viable"
+          ],
+          "accepted_answers": ["D", "D. Institutional incentives and oversight frameworks that make honest restraint financially viable"],
+          "explanation": "Paragraph F concludes that durable trust rests on deliberate institutional design—audited registries, split fee rules, mystery-shopper oversight, and calibrated liability—making honest restraint commercially sustainable."
+        }
+      ]
+    }
+  ]
+}

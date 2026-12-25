@@ -1,0 +1,814 @@
+{
+  "mock_number": 21,
+  "exam_standard": "2026 CD-IELTS",
+  "pool_type": "full_mock",
+  "difficulty_tier": "hard_band9",
+  "slug": "listening-full-mock-21",
+  "title": "Listening Mock 21 — Piano Tuning Service, Textile Mill Museum & Mangrove Shields",
+  "duration_minutes": 30,
+  "sections_json": [
+    {
+      "part": 1,
+      "title": "Part 1: Concert Grand Piano Tuning & Humidification Service Booking (Q1–10)",
+      "context": "You will hear a telephone conversation between a senior concert piano technician and a recital hall stage manager arranging a tuning, humidification inspection, and voicing visit.",
+      "script_turns": [
+        {
+          "speaker": "Graham",
+          "text": "Good morning, Alderbrook Concert Piano Services, Graham speaking. How can I help you today?"
+        },
+        {
+          "speaker": "Helena",
+          "text": "Morning Graham, I'm calling from St Jude's Recital Room in Bristol. We've got a chamber residency starting on Friday evening and need our concert grand tuned alongside a full humidification check. My name's Helena Bramwell, and our previous artistic director, Mr. Chatterjee, used to handle your bookings — wait, sorry, he retired in January, so our finance office insists the work order must be authorised under our new director's surname instead: Dr. Trelawney. That's spelled T-R-E-L-A-W-N-E-Y."
+        },
+        {
+          "speaker": "Graham",
+          "text": "Trelawney, lovely — I've updated the venue contact sheet. Now, we service three instruments in your complex, so could you confirm the serial identifier for the main stage grand? Is it BK-408?"
+        },
+        {
+          "speaker": "Helena",
+          "text": "No, BK-408 is the rehearsal upright down in Studio Two. Let me check the sticker tucked under the music desk — it says SP-719. Wait, actually, my mistake — that's just our old municipal insurance barcode. Let me lift the fallboard and read the code stamped straight onto the cast-iron frame: it's SG-582."
+        },
+        {
+          "speaker": "Graham",
+          "text": "SG-582, brilliant — that's your nine-foot concert grand. Next, what concert pitch frequency do the visiting players want? You normally book A-440 for solo piano recitals, though I remember the touring symphony asked us to pull it up to 444 Hz last autumn."
+        },
+        {
+          "speaker": "Helena",
+          "text": "That's right, we originally pencilled in 440 Hz on the draft schedule, and their cellist briefly floated 444 Hz before changing his mind. However, the string quartet's manager emailed a revised technical rider yesterday evening requesting exactly 442 Hz instead."
+        },
+        {
+          "speaker": "Graham",
+          "text": "442 Hz it is — glad I checked before arriving. You also mentioned wanting the humidification check carried out before I touch the tuning pins. Is that because your venue insurance warranty requires an annual moisture log, or are the engineers flushing the underfloor heating pipes tomorrow?"
+        },
+        {
+          "speaker": "Helena",
+          "text": "Actually, we flushed the heating circuit back in October, and the warranty audit isn't due until June. The real worry is that three weeks of frosty easterly winds have dried the hall out badly. The soundboard crown has dropped slightly and we're hearing a faint metallic buzz on the top octave, so if you raise the pitch before we stabilise the moisture, the tuning won't hold overnight."
+        },
+        {
+          "speaker": "Graham",
+          "text": "Very sensible call — dry winter air is the fastest way to crack a spruce soundboard. What's your wall hygrometer reading at the moment?"
+        },
+        {
+          "speaker": "Helena",
+          "text": "It dropped to 31 percent yesterday morning. I thought wooden concert instruments preferred around 55 percent, the same as our stringed-instrument vault."
+        },
+        {
+          "speaker": "Graham",
+          "text": "No, 55 percent is actually too damp for a grand piano — excess moisture swells the felt bushings in the action and leaves keys sluggish, while 31 percent is dangerously arid. We'll recalibrate the under-piano humidistat to hold a steady 45 percent right through winter."
+        },
+        {
+          "speaker": "Helena",
+          "text": "45 percent, noted. Our stage crew need to top up the humidifier reservoir before you arrive. Will filtered Bristol tap water do, or should I grab bottles of still mineral water from the green room?"
+        },
+        {
+          "speaker": "Graham",
+          "text": "Neither, I'm afraid. Local tap water is far too chalky, and mineral water still deposits calcium scale across the wicking pads within a fortnight. You must pour in distilled water rather than tap or mineral — we sell five-litre drums if your caretaker doesn't keep any in stock."
+        },
+        {
+          "speaker": "Helena",
+          "text": "We've got distilled water in the lighting store, so we'll top it up tonight. While you're with the piano, could we squeeze in one extra adjustment? I wondered whether the copper bass-string windings were fraying or if the brass castors on the pedal lyre had worked loose again."
+        },
+        {
+          "speaker": "Graham",
+          "text": "Checking my log from six months ago, we bolted down the pedal lyre securely back then, and those bass strings aren't even three years old. However, your resident accompanist did leave a note saying the middle octaves sounded overly harsh and glassy after the autumn concerto series. Shall we needle the compressed hammer felts across the middle octaves to mellow the tone?"
+        },
+        {
+          "speaker": "Helena",
+          "text": "Yes, let's do that — soft, warm voicing in the middle register will suit Mozart and Brahms far better. What's the total charge for the full visit?"
+        },
+        {
+          "speaker": "Graham",
+          "text": "A standalone concert tuning is £195, and adding a full voicing session normally pushes the bill to £340. However, because St Jude's holds our quarterly maintenance agreement, the combined pitch raise, humidistat calibration, and mid-register voicing comes to £285 instead."
+        },
+        {
+          "speaker": "Helena",
+          "text": "£285 is completely within budget. Now let's pin down Thursday's arrival time at the goods entrance."
+        },
+        {
+          "speaker": "Graham",
+          "text": "I could swing by at 8:30 a.m. if your caretaker's unlocked the building."
+        },
+        {
+          "speaker": "Helena",
+          "text": "Unfortunately our stagehands don't open the goods lift until 9:00 a.m., and a lighting rig van is occupying the courtyard from 9:00 until 9:45 a.m. Wait — let's switch to 10:15 a.m. rather than 9:00 or 9:45. That gives you a silent auditorium until the quartet arrives for soundcheck at 12:30."
+        },
+        {
+          "speaker": "Graham",
+          "text": "10:15 a.m. works cleanly for me. One last practical thing: can I still leave my technician van tucked inside the cathedral cloister bay behind your stage door?"
+        },
+        {
+          "speaker": "Helena",
+          "text": "Sorry, the city council turned the cloister bay into a pedestrian-only walkway last month. You can pull onto the marked loading apron opposite our ticket office for ten minutes to roll out your voicing case, then you'll need to move the van over to the municipal multi-storey car park beside the harbour. Just bring the parking ticket to our box office and we'll validate it free of charge."
+        },
+        {
+          "speaker": "Graham",
+          "text": "Brilliant, thanks Helena. See you on Thursday at 10:15 sharp."
+        }
+      ],
+      "questions": [
+        {
+          "number": 1,
+          "type": "FILL_BLANK",
+          "prompt": "Surname of the artistic director who must authorise the service order: Dr. ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "Trelawney"
+          ],
+          "explanation": "Bramwell is the stage manager and Chatterjee retired in January; Helena self-corrects to the current director, Dr. Trelawney (T-R-E-L-A-W-N-E-Y)."
+        },
+        {
+          "number": 2,
+          "type": "FILL_BLANK",
+          "prompt": "Serial code stamped directly onto the concert grand's cast-iron frame: ______ (WRITE LETTERS AND NUMBERS)",
+          "options": [],
+          "accepted_answers": [
+            "SG-582"
+          ],
+          "explanation": "BK-408 belongs to the rehearsal upright in Studio Two and SP-719 is an old insurance barcode; Helena corrects herself to the frame stamp SG-582."
+        },
+        {
+          "number": 3,
+          "type": "FILL_BLANK",
+          "prompt": "Revised concert pitch frequency requested by the visiting quartet: ______ Hz (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "442"
+          ],
+          "explanation": "440 Hz was the original draft figure and 444 Hz was briefly suggested by the cellist and used by an earlier orchestra; the revised rider specifies 442 Hz."
+        },
+        {
+          "number": 4,
+          "type": "MCQ",
+          "prompt": "Why does Helena insist on having the humidification check done before the tuning?",
+          "options": [
+            "A. Building engineers are flushing the underfloor heating circuit the next morning",
+            "B. The concert grand's warranty mandates a certified annual moisture certificate",
+            "C. Dry winter air has lowered the soundboard crown and produced treble buzzing"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Dry winter air has lowered the soundboard crown and produced treble buzzing"
+          ],
+          "explanation": "Helena rejects Graham's guesses about the heating flush (done in October) and warranty audit (not due till June), explaining that dry air flattened the soundboard crown and caused upper-octave buzzing."
+        },
+        {
+          "number": 5,
+          "type": "FILL_BLANK",
+          "prompt": "Relative humidity level Graham will calibrate the under-piano humidistat to maintain: ______ percent (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "45"
+          ],
+          "explanation": "31 percent is the dangerously arid current reading and 55 percent (used for violins) would swell action bushings; Graham sets the humidistat to 45 percent."
+        },
+        {
+          "number": 6,
+          "type": "FILL_BLANK",
+          "prompt": "Specific type of water required to refill the under-soundboard humidifier tank: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "distilled"
+          ],
+          "explanation": "Graham rejects both filtered tap water (too chalky) and bottled mineral water (causes calcium scale on wicking pads), requiring distilled water exclusively."
+        },
+        {
+          "number": 7,
+          "type": "MCQ",
+          "prompt": "Which additional maintenance task do Graham and Helena agree to include during Thursday's visit?",
+          "options": [
+            "A. Softening overly bright hammer felts across the middle octaves",
+            "B. Replacing worn copper windings on the lowest bass strings",
+            "C. Tightening loose brass castors fitted beneath the pedal lyre"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Softening overly bright hammer felts across the middle octaves"
+          ],
+          "explanation": "Graham rules out the pedal lyre castors (bolted six months ago) and bass strings (under three years old); they agree to needle compressed middle-octave hammer felts to soften the harsh tone."
+        },
+        {
+          "number": 8,
+          "type": "FILL_BLANK",
+          "prompt": "Discounted total fee for the combined tuning, humidistat check, and voicing package: £______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "285"
+          ],
+          "explanation": "£195 covers standalone tuning only and £340 is the standard non-contract price with voicing; under St Jude's quarterly contract the combined total is £285."
+        },
+        {
+          "number": 9,
+          "type": "FILL_BLANK",
+          "prompt": "Confirmed arrival time for Graham at the goods entrance on Thursday: ______ a.m. (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "10:15"
+          ],
+          "explanation": "8:30 is before the lift opens, 9:00 clashes with a lighting delivery, and 9:45 is when that van leaves; Helena switches the arrival slot to 10:15 a.m."
+        },
+        {
+          "number": 10,
+          "type": "MCQ",
+          "prompt": "Where must Graham park his van after unloading his voicing equipment?",
+          "options": [
+            "A. Inside the cathedral cloister bay behind the stage door",
+            "B. In the municipal multi-storey car park beside the harbour",
+            "C. On the marked loading apron opposite the ticket office"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. In the municipal multi-storey car park beside the harbour"
+          ],
+          "explanation": "The cloister bay is now pedestrian-only and the ticket-office apron is strictly for ten-minute unloading; Graham must park in the municipal multi-storey car park beside the harbour."
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "title": "Part 2: Cinderford Victorian Cotton Mill Museum Orientation & Compound Map (Q11–20)",
+      "context": "You will hear a senior curator welcoming visitors to a preserved nineteenth-century Lancashire cotton-spinning mill and explaining the layout of its historic yard.",
+      "script_turns": [
+        {
+          "speaker": "Imogen",
+          "text": "Good morning everyone, and welcome to Cinderford Spinning Mill Museum. Before you wander across the cobbles, let me give you a brief historical orientation and walk you through our site map so you don't miss today's live demonstrations. Cinderford began spinning raw imported cotton in 1832 using a colossal wooden overshot waterwheel fed by the Pennine stream behind us. An older local guidebook claims the owners switched to steam power immediately after the attic fire of 1848, however our archive ledgers prove otherwise: the twin-cylinder coal-fired condensing steam engine wasn't actually commissioned until 1856."
+        },
+        {
+          "speaker": "Imogen",
+          "text": "As you step into our ground-floor weaving shed, you'll notice the air feels noticeably warm and muggy even in crisp autumn weather. First-time visitors frequently assume Victorian mill overseers pumped steam into the rooms to dry freshly dyed cloth faster, or perhaps to prevent cast-iron loom gears from seizing during harsh northern winters. Actually, dyeing took place in an external stone outbuilding, and whale-oil lubrication kept the gears turning smoothly. The genuine technical reason was fibre physics: dry indoor air generates static electricity that snaps delicate long-staple cotton threads, halting the looms and slashing piece-rate wages."
+        },
+        {
+          "speaker": "Imogen",
+          "text": "People also ask what goods actually left Cinderford's loading doors. Because we sit near the Yorkshire border, school parties often expect woollen tweed, and it's true the directors briefly trialled Irish linen during the 1860s raw-cotton shortage. Yet for nearly eighty years our bread-and-butter export to West Africa and India was unbleached calico — plain, tightly woven cotton sheeting prized for durability."
+        },
+        {
+          "speaker": "Imogen",
+          "text": "Now, a quick operational update regarding today's live Lancashire power-loom demonstrations. You may have spotted an outdated notice on social media warning that a cracked boxwood shuttle forced us to run the looms empty without warp threads, or that canal-bank dredging had shifted the morning run. No, our master mechanic finished turning a replacement shuttle yesterday evening and the dredging barge is a mile downstream. The only revised arrangement today is that our 2:30 afternoon session has been shortened from forty minutes to twenty minutes so a visiting primary school class can safely try hand-carding on the floor afterwards."
+        },
+        {
+          "speaker": "Imogen",
+          "text": "If you're planning to take the heritage narrowboat cruise after lunch, our printed leaflet still quotes the old 600-metre detour around the stone weir — and don't confuse it with the 950-metre circular reservoir trail either. Since we opened our new timber footbridge last spring, the level towpath walk from our main gate straight to the narrowboat landing stage is just 350 metres."
+        },
+        {
+          "speaker": "Imogen",
+          "text": "Right, please unfold your compound map showing the Central Mill Yard with the Main Gate on the western edge, the Mill Pond to the north, our tall red-brick Chimney Stack on the east, and the Canal Wharf bounding the south. You'll see six lettered zones, A through F, ringing the cobbles. Let's start immediately inside the Main Gate at the south-west archway, marked Zone E. That ground-floor vaulted bay now houses the Apprentice Dormitory Reconstruction. It originally stood upstairs beside the pond in Zone A, though we relocated it to Zone E last winter so wheelchair users enjoy step-free access."
+        },
+        {
+          "speaker": "Imogen",
+          "text": "Now look across to the north-east brick wing nestled right beside the Chimney Stack — that's Zone B, our Beam-Engine Boiler House. Its subterranean brick flues still connect directly into the base of the chimney, and you can inspect the original riveted Lancashire boilers there. Just south of Zone B, occupying the east side directly facing the Central Mill Yard, sits Zone C. Historically that single-storey annex served as the dye-mixing shed and later held our Jacquard looms; however, Zone C is completely sealed off this month while masons repoint the lime mortar."
+        },
+        {
+          "speaker": "Imogen",
+          "text": "Because damp from the weir threatened the pasteboard cards in Zone C, we moved the Jacquard Pattern-Card Workshop straight across the yard to Zone F — the west courtyard block directly opposite the Chimney Stack. Do drop into Zone F if you'd like to punch your own woven-pattern card on a foot-treadle press. Moving up to the north-west corner overlooking the Mill Pond brings you to Zone A: the Raw Cotton Conditioning Vault, built right above the cool northern water intake so natural humidity kept raw fibres supple before carding. Finally, stroll down to the south-east corner adjacent to the Canal Wharf at Zone D, which is our Bale-Weighing & Dispatch Gallery, where overhead iron hoists once swung finished cloth bales straight onto waiting narrowboats."
+        }
+      ],
+      "questions": [
+        {
+          "number": 11,
+          "type": "FILL_BLANK",
+          "prompt": "Verified year the mill's condensing steam engine entered service: ______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "1856"
+          ],
+          "explanation": "1832 was the waterwheel opening year and 1848 was an attic fire mistakenly linked to steam conversion in an older guidebook; archive ledgers confirm 1856."
+        },
+        {
+          "number": 12,
+          "type": "MCQ",
+          "prompt": "Why did Victorian mill overseers maintain hot, humid conditions inside the spinning and weaving rooms?",
+          "options": [
+            "A. To accelerate drying on freshly dyed lengths of cloth",
+            "B. To stop cast-iron gears from stiffening in winter cold",
+            "C. To curb static electricity and keep fine cotton threads intact"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. To curb static electricity and keep fine cotton threads intact"
+          ],
+          "explanation": "Imogen dismisses drying dyes (done in a separate outbuilding) and winter gears (lubricated with whale oil), explaining that humidity prevented static from snapping delicate cotton threads."
+        },
+        {
+          "number": 13,
+          "type": "FILL_BLANK",
+          "prompt": "Principal unbleached fabric exported by Cinderford Mill for nearly eighty years: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "calico"
+          ],
+          "explanation": "Woollen tweed is a false assumption due to Yorkshire's proximity and Irish linen was only a brief 1860s trial; the mill's core export was unbleached calico."
+        },
+        {
+          "number": 14,
+          "type": "MCQ",
+          "prompt": "What alteration applies to today's live power-loom demonstrations?",
+          "options": [
+            "A. The afternoon run has been cut short to accommodate a visiting school group",
+            "B. The morning demonstration was moved due to canal-bank dredging noise",
+            "C. The looms are operating empty because a boxwood shuttle cracked"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. The afternoon run has been cut short to accommodate a visiting school group"
+          ],
+          "explanation": "The cracked shuttle was replaced yesterday and dredging is a mile downstream; the sole change is shortening the 2:30 afternoon run from forty to twenty minutes for a primary school class."
+        },
+        {
+          "number": 15,
+          "type": "FILL_BLANK",
+          "prompt": "Current towpath distance from the main gate to the narrowboat landing stage via the new footbridge: ______ metres (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "350"
+          ],
+          "explanation": "600 metres is the outdated weir detour and 950 metres is the circular reservoir trail; the new footbridge reduces the walk to 350 metres."
+        },
+        {
+          "number": 16,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Where is the Apprentice Dormitory Reconstruction now located?",
+          "options": [
+            "A. Zone A (North-west corner overlooking the Mill Pond)",
+            "B. Zone B (North-east brick wing beside the Chimney Stack)",
+            "C. Zone C (East side facing the Central Mill Yard)",
+            "D. Zone D (South-east corner adjacent to the Canal Wharf)",
+            "E. Zone E (South-west archway near the Main Gate)",
+            "F. Zone F (West courtyard block opposite the Chimney Stack)"
+          ],
+          "accepted_answers": [
+            "E",
+            "E. Zone E (South-west archway near the Main Gate)"
+          ],
+          "explanation": "Although it originally stood upstairs in Zone A beside the pond, it was relocated to Zone E at the south-west archway for step-free wheelchair access."
+        },
+        {
+          "number": 17,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Which zone houses the Beam-Engine Boiler House?",
+          "options": [
+            "A. Zone A (North-west corner overlooking the Mill Pond)",
+            "B. Zone B (North-east brick wing beside the Chimney Stack)",
+            "C. Zone C (East side facing the Central Mill Yard)",
+            "D. Zone D (South-east corner adjacent to the Canal Wharf)",
+            "E. Zone E (South-west archway near the Main Gate)",
+            "F. Zone F (West courtyard block opposite the Chimney Stack)"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Zone B (North-east brick wing beside the Chimney Stack)"
+          ],
+          "explanation": "Zone B in the north-east brick wing beside the Chimney Stack contains the Beam-Engine Boiler House, distinct from closed Zone C to its south."
+        },
+        {
+          "number": 18,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Where has the Jacquard Pattern-Card Workshop been moved?",
+          "options": [
+            "A. Zone A (North-west corner overlooking the Mill Pond)",
+            "B. Zone B (North-east brick wing beside the Chimney Stack)",
+            "C. Zone C (East side facing the Central Mill Yard)",
+            "D. Zone D (South-east corner adjacent to the Canal Wharf)",
+            "E. Zone E (South-west archway near the Main Gate)",
+            "F. Zone F (West courtyard block opposite the Chimney Stack)"
+          ],
+          "accepted_answers": [
+            "F",
+            "F. Zone F (West courtyard block opposite the Chimney Stack)"
+          ],
+          "explanation": "Zone C was its previous location before weir damp and mortar repointing forced relocation across the yard to Zone F opposite the Chimney Stack."
+        },
+        {
+          "number": 19,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Which zone contains the Raw Cotton Conditioning Vault?",
+          "options": [
+            "A. Zone A (North-west corner overlooking the Mill Pond)",
+            "B. Zone B (North-east brick wing beside the Chimney Stack)",
+            "C. Zone C (East side facing the Central Mill Yard)",
+            "D. Zone D (South-east corner adjacent to the Canal Wharf)",
+            "E. Zone E (South-west archway near the Main Gate)",
+            "F. Zone F (West courtyard block opposite the Chimney Stack)"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Zone A (North-west corner overlooking the Mill Pond)"
+          ],
+          "explanation": "Built above the cool water intake at the north-west corner overlooking the Mill Pond, Zone A is the Raw Cotton Conditioning Vault (after the dormitory moved to Zone E)."
+        },
+        {
+          "number": 20,
+          "type": "MAP_LABEL",
+          "prompt": "Map Labelling: Where is the Bale-Weighing & Dispatch Gallery positioned?",
+          "options": [
+            "A. Zone A (North-west corner overlooking the Mill Pond)",
+            "B. Zone B (North-east brick wing beside the Chimney Stack)",
+            "C. Zone C (East side facing the Central Mill Yard)",
+            "D. Zone D (South-east corner adjacent to the Canal Wharf)",
+            "E. Zone E (South-west archway near the Main Gate)",
+            "F. Zone F (West courtyard block opposite the Chimney Stack)"
+          ],
+          "accepted_answers": [
+            "D",
+            "D. Zone D (South-east corner adjacent to the Canal Wharf)"
+          ],
+          "explanation": "Zone D at the south-east corner adjacent to the Canal Wharf houses the Bale-Weighing & Dispatch Gallery where hoists loaded narrowboats."
+        }
+      ]
+    },
+    {
+      "part": 3,
+      "title": "Part 3: Paediatric Health-Tech Tutorial on Gamified Asthma Inhalers (Q21–30)",
+      "context": "You will hear two paediatric health-technology Master's students, Priya and Callum, reviewing a primary-school pilot of gamified asthma inhalers with their clinical supervisor, Dr. Osei.",
+      "script_turns": [
+        {
+          "speaker": "Dr. Osei",
+          "text": "Thanks for sending through the six-week school pilot data. Before we pick hardware for Phase Two, what caught you both most off guard once the Bluetooth inhaler sensors went live with seven- to ten-year-olds?"
+        },
+        {
+          "speaker": "Callum",
+          "text": "Honestly, I'd originally assumed classroom teachers would resent spending morning registration charging the Bluetooth caps, or that ten-year-olds would outgrow the cartoon dragon avatar within a fortnight."
+        },
+        {
+          "speaker": "Priya",
+          "text": "Actually, teachers loved getting an automatic attendance-style adherence log without chasing paper diaries, and even Year Six pupils stayed engaged with the avatar right to week six. What floored me was auditing the timestamp spikes at 3:15 every Friday: several children with mild asthma were pressing their preventer canisters two or three times back-to-back just to unlock weekend treasure badges."
+        },
+        {
+          "speaker": "Callum",
+          "text": "Wait — you're dead right, I hadn't noticed those clustered timestamps until you plotted the minute-by-minute intervals. Realising that our own reward mechanics could actually incentivise accidental overdosing completely upends the idea that higher actuation counts always signal better adherence."
+        },
+        {
+          "speaker": "Dr. Osei",
+          "text": "That's a textbook clinical safety catch, well spotted. Now Callum, in section three of your draft you suggested replacing individual badges with a live class-wide adherence leaderboard so classmates cheer each other on."
+        },
+        {
+          "speaker": "Callum",
+          "text": "Only if pupils pick anonymous animal nicknames, obviously! I thought the main obstacle would be patchy primary-school Wi-Fi routers dropping live sync updates."
+        },
+        {
+          "speaker": "Dr. Osei",
+          "text": "The Wi-Fi infrastructure is the least of my worries, Callum — and pseudonyms don't rescue the concept either. Turning a chronic medical regimen into a visible classroom ranking inevitably stigmatises children who miss doses during chaotic home mornings, and parents would quite rightly pull consent. Any progress display has to remain strictly private between the pupil, their family, and the school nurse."
+        },
+        {
+          "speaker": "Priya",
+          "text": "Fair enough, we'll strip the leaderboard completely. While we're revising the literature review, I noticed several papers on commercial smart inhalers got criticised for weak rural clinic recruitment or hiding battery-failure dropouts."
+        },
+        {
+          "speaker": "Dr. Osei",
+          "text": "Actually, the large Scandinavian cohorts sampled rural practices pretty thoroughly, and most peer-reviewed trials do disclose battery dropouts in their supplementary tables. The deeper methodological blind spot running through almost every published study is treating a mechanical canister click as proof that medicine actually reached the bronchioles."
+        },
+        {
+          "speaker": "Callum",
+          "text": "Exactly — a seven-year-old can fire a metered-dose inhaler cleanly into thin air, or press it while breathing out rather than inhaling slowly, and a basic switch records a flawless adherence score."
+        },
+        {
+          "speaker": "Priya",
+          "text": "I'm completely with you both on that. Without verifying inhalation technique, click logs alone overstate real therapeutic coverage."
+        },
+        {
+          "speaker": "Dr. Osei",
+          "text": "Good. Let's run through the four prototype hardware modules you bench-tested at the partner schools so we know which flaws to engineer out. Did the silicone clip-on sleeves turn out too bulky for standard school-bag pockets?"
+        },
+        {
+          "speaker": "Callum",
+          "text": "No, actually we shaved four millimetres off the outer mould before testing, so pocket fit wasn't an issue on any of the four prototypes. First up, the AeroQuest Acoustic Mouthpiece: its miniature microphone looked brilliant in our quiet university lab, yet once pupils stepped outside at breaktime, its acoustic sensors repeatedly misread playground chatter as valid slow inhalations."
+        },
+        {
+          "speaker": "Priya",
+          "text": "Second was the PuffPal Spacer Ring with the animated tortoise pacing light. Originally we thought it was ideal for training slow breaths, however the cartoon pacing sequence demanded a full five-second draw — far too slow for younger six- and seven-year-old lungs, who ran out of breath halfway and aborted the dose."
+        },
+        {
+          "speaker": "Dr. Osei",
+          "text": "Classic adult-ergonomics bias. What happened with the BreezeBeacon Cap?"
+        },
+        {
+          "speaker": "Priya",
+          "text": "I'd braced for complaints about its warning light, yet firmware version two dimmed that cleanly. Instead, its rigid fifteen-minute cloud-sync polling schedule chewed through the replaceable coin-cell batteries inside ten days, leaving half the caps dead before the second Monday."
+        },
+        {
+          "speaker": "Callum",
+          "text": "Whereas the fourth prototype, the LumoBreath Sleeve, lasted over a month on one charge and slipped neatly into coat pockets — however, its bright celebratory flashing LEDs lit up the entire table whenever a child took a lunchtime dose, distracting classmates during quiet reading periods."
+        },
+        {
+          "speaker": "Dr. Osei",
+          "text": "Crystal clear diagnostics across all four. Turning to Phase Two recruitment: Priya originally budgeted for 12 primary schools across the county, while Callum argued we should scale back to 4 before half-term. Actually, twelve stretches our research nurses past breaking point, whereas four won't give us adequate cluster statistical power. Let's revise the protocol to exactly 8 schools instead."
+        },
+        {
+          "speaker": "Callum",
+          "text": "8 schools feels manageable. For clinical endpoints alongside sensor logs, should we track emergency-ward admissions or parent satisfaction questionnaires?"
+        },
+        {
+          "speaker": "Dr. Osei",
+          "text": "Hospital admissions are far too rare across a twelve-week window to detect shifts, and parent questionnaires suffer badly from optimistic recall bias. I briefly considered missed school days, wait — winter cold viruses skew attendance horribly. Instead, have families log morning peak flow readings every Sunday and Wednesday; peak flow is objective and tracks genuine airway narrowing."
+        },
+        {
+          "speaker": "Priya",
+          "text": "Morning peak flow — got it. Finally, the NHS ethics panel sits on 28 November, so I pencilled in 21 November to upload our amended dossier."
+        },
+        {
+          "speaker": "Dr. Osei",
+          "text": "Don't leave it till 21 November — our clinical governance officer requires a full fourteen days for mandatory peer sign-off before the committee meets. Switch your submission deadline to 14 November instead, otherwise our trial gets bumped into January."
+        }
+      ],
+      "questions": [
+        {
+          "number": 21,
+          "type": "MCQ",
+          "prompt": "What do Priya and Callum come to agree was the most unexpected outcome of the six-week school pilot?",
+          "options": [
+            "A. Older pupils abandoned the cartoon avatar sooner than younger children",
+            "B. Classroom teachers disliked recharging the Bluetooth inhaler caps",
+            "C. Certain pupils triggered extra puffs deliberately to unlock digital rewards"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Certain pupils triggered extra puffs deliberately to unlock digital rewards"
+          ],
+          "explanation": "Callum's assumptions about reluctant teachers and bored Year Six pupils were disproved; both agree the shocking finding was pupils pressing canisters repeatedly on Fridays to earn weekend badges."
+        },
+        {
+          "number": 22,
+          "type": "MCQ",
+          "prompt": "How does Dr. Osei respond to Callum's proposal for a class-wide adherence leaderboard?",
+          "options": [
+            "A. She rejects it outright because public rankings risk stigmatising ill children",
+            "B. She accepts a pilot provided pupils use anonymous animal nicknames",
+            "C. She warns school Wi-Fi routers cannot maintain live leaderboard syncing"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. She rejects it outright because public rankings risk stigmatising ill children"
+          ],
+          "explanation": "Dr. Osei dismisses Wi-Fi as unimportant and rejects anonymous animal nicknames too, insisting visible medical rankings shame children who miss doses and breach family trust."
+        },
+        {
+          "number": 23,
+          "type": "MCQ",
+          "prompt": "Which methodological weakness in previous smart-inhaler research do all three speakers agree upon?",
+          "options": [
+            "A. Trials under-sample rural clinics where pollen levels peak",
+            "B. Studies equate mechanical canister clicks with effective inhalation technique",
+            "C. Commercial papers conceal battery-drain dropouts from supplementary tables"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Studies equate mechanical canister clicks with effective inhalation technique"
+          ],
+          "explanation": "Dr. Osei refutes Priya's initial points about rural sampling and hidden battery dropouts; all three agree the core flaw is logging canister clicks without verifying actual inhalation technique."
+        },
+        {
+          "number": 24,
+          "type": "MATCHING",
+          "prompt": "Match the AeroQuest Acoustic Mouthpiece to the operational drawback discovered during school testing:",
+          "options": [
+            "A. Acoustic sensors misread playground background chatter as valid breaths",
+            "B. Bright flashing LEDs distracted classmates during quiet reading lessons",
+            "C. Clip-on sleeves added too much bulk for standard school-bag pockets",
+            "D. Rigid cloud-sync schedules drained coin-cell batteries within ten days",
+            "E. Cartoon breath-pacing animations ran too slowly for younger lungs"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Acoustic sensors misread playground background chatter as valid breaths"
+          ],
+          "explanation": "Callum explicitly rules out pocket bulk (C) across all four modules and explains that AeroQuest's microphone misread outdoor playground chatter as valid inhalations."
+        },
+        {
+          "number": 25,
+          "type": "MATCHING",
+          "prompt": "Match the PuffPal Spacer Ring to the operational drawback discovered during school testing:",
+          "options": [
+            "A. Acoustic sensors misread playground background chatter as valid breaths",
+            "B. Bright flashing LEDs distracted classmates during quiet reading lessons",
+            "C. Clip-on sleeves added too much bulk for standard school-bag pockets",
+            "D. Rigid cloud-sync schedules drained coin-cell batteries within ten days",
+            "E. Cartoon breath-pacing animations ran too slowly for younger lungs"
+          ],
+          "accepted_answers": [
+            "E",
+            "E. Cartoon breath-pacing animations ran too slowly for younger lungs"
+          ],
+          "explanation": "Priya explains PuffPal's five-second tortoise animation ran too slowly for six- and seven-year-olds, causing them to abort breaths (not LED glare or battery drain)."
+        },
+        {
+          "number": 26,
+          "type": "MATCHING",
+          "prompt": "Match the BreezeBeacon Cap to the operational drawback discovered during school testing:",
+          "options": [
+            "A. Acoustic sensors misread playground background chatter as valid breaths",
+            "B. Bright flashing LEDs distracted classmates during quiet reading lessons",
+            "C. Clip-on sleeves added too much bulk for standard school-bag pockets",
+            "D. Rigid cloud-sync schedules drained coin-cell batteries within ten days",
+            "E. Cartoon breath-pacing animations ran too slowly for younger lungs"
+          ],
+          "accepted_answers": [
+            "D",
+            "D. Rigid cloud-sync schedules drained coin-cell batteries within ten days"
+          ],
+          "explanation": "Priya notes firmware v2 fixed the warning light trap (B); the true failure was fifteen-minute cloud-sync polling killing coin-cell batteries within ten days."
+        },
+        {
+          "number": 27,
+          "type": "MATCHING",
+          "prompt": "Match the LumoBreath Sleeve to the operational drawback discovered during school testing:",
+          "options": [
+            "A. Acoustic sensors misread playground background chatter as valid breaths",
+            "B. Bright flashing LEDs distracted classmates during quiet reading lessons",
+            "C. Clip-on sleeves added too much bulk for standard school-bag pockets",
+            "D. Rigid cloud-sync schedules drained coin-cell batteries within ten days",
+            "E. Cartoon breath-pacing animations ran too slowly for younger lungs"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Bright flashing LEDs distracted classmates during quiet reading lessons"
+          ],
+          "explanation": "LumoBreath avoided both battery failure (lasted over a month) and pocket bulk (C), but its bright celebratory flashing LEDs disrupted quiet reading periods."
+        },
+        {
+          "number": 28,
+          "type": "FILL_BLANK",
+          "prompt": "Revised number of primary schools selected for the Phase Two cluster trial: ______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "8"
+          ],
+          "explanation": "12 schools stretched nurse capacity and 4 lacked statistical power; Dr. Osei revises the target to exactly 8 schools."
+        },
+        {
+          "number": 29,
+          "type": "FILL_BLANK",
+          "prompt": "Objective physiological metric Dr. Osei adds to verify genuine airway control: morning ______ (NO MORE THAN TWO WORDS)",
+          "options": [],
+          "accepted_answers": [
+            "peak flow"
+          ],
+          "explanation": "Dr. Osei rejects emergency admissions (too rare), questionnaires (recall bias), and missed school days (skewed by cold viruses), selecting morning peak flow readings."
+        },
+        {
+          "number": 30,
+          "type": "FILL_BLANK",
+          "prompt": "Amended deadline for uploading the NHS ethics-committee dossier: ______ November (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "14"
+          ],
+          "explanation": "28 November is the panel meeting and 21 November ignores the fourteen-day clinical governance sign-off; Dr. Osei sets the submission deadline at 14 November."
+        }
+      ]
+    },
+    {
+      "part": 4,
+      "title": "Part 4: Coastal Mangrove Restoration as Storm-Surge Infrastructure (Q31–40)",
+      "context": "You will hear an academic lecture in coastal geomorphology examining how restored mangrove ecosystems function as living storm-surge barriers and why conventional reforestation projects often fail.",
+      "script_turns": [
+        {
+          "speaker": "Prof. Fiona Gallagher",
+          "text": "Good afternoon. Across low-lying tropical deltas from Jakarta to Dhaka, municipal engineers spent most of the twentieth century equating coastal security with poured concrete. Yet as intensifying cyclones collide with accelerating sea-level rise and compounding land subsidence, rigid seawalls are proving both fiscally ruinous and geomorphologically brittle. Today we'll examine how restored mangrove belts operate as adaptive storm-surge infrastructure — and why ecological engineering succeeds where well-intentioned tree-planting campaigns routinely collapse."
+        },
+        {
+          "speaker": "Prof. Fiona Gallagher",
+          "text": "Firstly, consider the contrasting fluid mechanics of concrete versus living roots. A vertical masonry seawall violently reflects incoming wave momentum, concentrating turbulence at its base until scour hollows out the foundation. In contrast, a dense thicket of arching mangrove prop roots and vertical breathing pneumatophores exerts intense hydraulic drag across the entire water column. While broad storm-surge water levels decline gradually — roughly fifteen to fifty centimetres per kilometre of forest — destructive short-period wind waves attenuate far more dramatically, shedding up to 66 percent of their height inside the first hundred metres of mature canopy, whereas sparsely spaced saplings barely trim 12 percent."
+        },
+        {
+          "speaker": "Prof. Fiona Gallagher",
+          "text": "However, enthusiasm for nature-based defence triggered a wave of high-profile coastal planting drives whose empirical record has been sobering. Post-project audits across Southeast Asia document five-year survival rates plunging below fifteen percent. Commentators frequently blame invasive barnacles colonising stems or rapid nitrogen exhaustion inside monoculture plots. Actually, both factors are secondary. The overwhelming cause of mortality is hydrological misplacement: volunteers routinely press single-species seedlings directly onto bare, seaward mudflats lying far too low in the tidal frame, where excessive daily submergence and relentless wave scour uproot young stems long before anchor roots establish."
+        },
+        {
+          "speaker": "Prof. Fiona Gallagher",
+          "text": "Turning now to the methodology that has transformed restoration outcomes: ecological mangrove rehabilitation, centred on hydrological reconnection. Rather than forcing nursery-raised seedlings into hostile open mudflats, geomorphologists identify abandoned intertidal shrimp ponds and excavate strategic breaches through their earthen perimeter dykes. Once natural tidal flushing resumes, incoming currents sweep buoyant, salt-tolerant propagules straight into the sheltered basins, allowing multi-species mangrove forests to self-assemble along exact micro-elevation contours at a fraction of manual planting costs. Equally important, these reopened tidal creeks rapidly revive juvenile fish nurseries and mud-crab harvests, giving neighbouring fishing villages a tangible economic stake in defending the young trees against illegal timber felling."
+        },
+        {
+          "speaker": "Prof. Fiona Gallagher",
+          "text": "Moving on to climate co-benefits, mangrove belts rank among the planet's densest carbon vaults — often termed blue carbon. Students occasionally assume mangrove leaves photosynthesise twice as fast per square metre as upland tropical rainforests, or that root exudates precipitate permanent limestone reefs beneath the mud. Neither claim holds up under measurement. What truly distinguishes coastal mangrove mud is its anaerobic, permanently waterlogged sediment: starved of dissolved oxygen, decomposer microbes operate at a glacial crawl, locking buried root peat away for millennia unless excavators drain the wetland and expose that organic matter to air."
+        },
+        {
+          "speaker": "Prof. Fiona Gallagher",
+          "text": "Furthermore, intact mangrove fringes exhibit a self-elevating capacity impossible for static poured concrete. Through vertical surface accretion, intricate root lattices trap suspended estuarine silt on every slack high tide while simultaneously building subterranean root peat, enabling the forest floor to climb upward in step with moderate sea-level rise. Nevertheless, this biological resilience falters wherever coastal highways, urban sea-defences, or reclaimed farmland embankments pin the landward boundary tight behind the trees. Trapped between rising seawater and immovable infrastructure, belts narrow relentlessly in a process geomorphologists call coastal squeeze, eliminating any corridor for gradual inland retreat."
+        },
+        {
+          "speaker": "Prof. Fiona Gallagher",
+          "text": "Consequently, pragmatic delta planners in Vietnam and the Mekong basin are pivoting away from either-or debates toward hybrid green-grey defences — pairing a two-hundred-metre mangrove foreshore with a markedly lower, gentler earthen levee behind it. Notably, while promotional NGO pamphlets occasionally boast 80 percent capital reductions, rigorous World Bank engineering audits confirm realistic construction cost savings of around 40 percent compared with standalone concrete seawalls, comfortably outperforming the modest 15 percent efficiencies achieved through precast modular concrete blocks. Even so, hybrid corridors still demand post-typhoon inspection so storm-snapped branches do not gouge the earthen embankment behind the canopy."
+        },
+        {
+          "speaker": "Prof. Fiona Gallagher",
+          "text": "Finally, securing durable maintenance funding requires an institutional mindset shift. Handing public tidal shorelines wholly to speculative private carbon brokers risks greenwashing and neglects storm-protection maintenance, while blanket bans on shrimp aquaculture within ten kilometres of estuaries provoke severe livelihood backlash among coastal families. In conclusion, governments must formally reclassify protective mangrove belts as insurable public-works assets — backed by parametric cyclone insurance policies that disburse rapid restoration finance within days of a storm strike, placing living coastal shields on the exact same balance-sheet footing as bridges, sluices, and floodgates."
+        }
+      ],
+      "questions": [
+        {
+          "number": 31,
+          "type": "FILL_BLANK",
+          "prompt": "Hydrodynamic force exerted by interwoven prop-root webs that drains incoming wave energy: hydraulic ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "drag"
+          ],
+          "explanation": "Unlike concrete walls that trigger reflection and foundation scour, mangrove prop roots and pneumatophores exert intense hydraulic drag across the water column."
+        },
+        {
+          "number": 32,
+          "type": "FILL_BLANK",
+          "prompt": "Maximum proportion of short-period wind-wave height eliminated within the opening hundred metres of mature mangrove forest: up to ______ percent (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "66"
+          ],
+          "explanation": "12 percent applies only to sparse saplings and 15 to 50 centimetres describes broad storm-surge drop per kilometre; mature stands cut short-period wave height by up to 66 percent."
+        },
+        {
+          "number": 33,
+          "type": "MCQ",
+          "prompt": "Why does Prof. Gallagher argue that volunteer mangrove-planting projects on bare outer mudflats usually fail?",
+          "options": [
+            "A. Invasive barnacles smother newly planted stems before foliage develops",
+            "B. Single-species stands exhaust intertidal nitrogen needed by native fauna",
+            "C. Excessive tidal submergence and wave exposure kill poorly sited seedlings"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Excessive tidal submergence and wave exposure kill poorly sited seedlings"
+          ],
+          "explanation": "Prof. Gallagher explicitly labels barnacles and nitrogen depletion as secondary decoys; survival plunges below 15 percent because seedlings are sited too low in the tidal frame under prolonged submergence and wave scour."
+        },
+        {
+          "number": 34,
+          "type": "FILL_BLANK",
+          "prompt": "Geomorphological strategy of breaching disused pond embankments to restore natural tidal flows: hydrological ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "reconnection"
+          ],
+          "explanation": "Rather than manual mudflat planting, ecological mangrove rehabilitation centres on hydrological reconnection by excavating breaches through disused shrimp-pond dykes."
+        },
+        {
+          "number": 35,
+          "type": "FILL_BLANK",
+          "prompt": "Buoyant plant dispersal units carried naturally into breached ponds by incoming tidal currents: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "propagules"
+          ],
+          "explanation": "Instead of nursery-raised seedlings, tidal flushing sweeps buoyant, salt-tolerant propagules naturally into sheltered basins to self-assemble along elevation contours."
+        },
+        {
+          "number": 36,
+          "type": "MCQ",
+          "prompt": "What accounts for the exceptional long-term carbon storage of coastal mangrove mud compared with terrestrial forests?",
+          "options": [
+            "A. Oxygen-depleted waterlogged mud slows microbial decomposition for millennia",
+            "B. Salt-tolerant canopies fix twice as much atmospheric carbon per square metre",
+            "C. Subterranean roots mineralise dissolved seawater carbon into limestone rock"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Oxygen-depleted waterlogged mud slows microbial decomposition for millennia"
+          ],
+          "explanation": "Prof. Gallagher dismisses both double-rate leaf photosynthesis and limestone reef formation, explaining that anaerobic waterlogged sediment starves decomposer microbes and preserves buried root peat for millennia."
+        },
+        {
+          "number": 37,
+          "type": "FILL_BLANK",
+          "prompt": "Vertical ground-building process through which mangroves trap silt and accumulate peat to keep pace with rising tides: surface ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "accretion"
+          ],
+          "explanation": "Unlike static concrete levees, living mangroves climb vertically through surface accretion by trapping estuarine silt and building subterranean root peat."
+        },
+        {
+          "number": 38,
+          "type": "FILL_BLANK",
+          "prompt": "Geomorphological process trapping narrowing mangrove belts between rising seas and fixed landward structures: coastal ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "squeeze"
+          ],
+          "explanation": "When highways, sea-defences, or farmland embankments block inland retreat, rising seas compress mangrove belts in a process termed coastal squeeze."
+        },
+        {
+          "number": 39,
+          "type": "FILL_BLANK",
+          "prompt": "Audited construction cost reduction delivered by hybrid mangrove-and-levee defences versus standalone concrete seawalls: around ______ percent (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "40"
+          ],
+          "explanation": "80 percent comes from exaggerated promotional NGO pamphlets and 15 percent refers to precast modular concrete efficiencies; World Bank audits confirm around 40 percent savings."
+        },
+        {
+          "number": 40,
+          "type": "MCQ",
+          "prompt": "What institutional reform does Prof. Gallagher recommend to ensure dependable upkeep of mangrove storm barriers?",
+          "options": [
+            "A. Transferring public tidal wetlands entirely to private carbon-credit brokers",
+            "B. Recognising mangrove belts as insurable public assets backed by parametric cyclone payouts",
+            "C. Prohibiting commercial shrimp ponds within ten kilometres of tropical estuaries"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Recognising mangrove belts as insurable public assets backed by parametric cyclone payouts"
+          ],
+          "explanation": "Prof. Gallagher rejects private carbon-broker transfers (greenwashing risk) and ten-kilometre aquaculture bans (livelihood backlash), advocating insurable public-works status with parametric cyclone insurance."
+        }
+      ]
+    }
+  ]
+}

@@ -306,6 +306,14 @@ body {
   color: var(--color-slate-950);
 }
 
+/* A select sizes its text box from the first font only, so vertical padding cuts off descenders
+   and Bangla vowel signs. Give it a height instead; the browser centres the text. */
+select {
+  min-height: 2.25rem;
+  padding-block: 0;
+  text-overflow: ellipsis;
+}
+
 /* Press / tap feedback */
 button {
   transition: color 0.15s, background-color 0.15s, border-color 0.15s, opacity 0.15s, scale 0.12s var(--ease-out);

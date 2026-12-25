@@ -416,6 +416,13 @@ export default function ReadingCbtPage() {
 
   return (
     <div className="space-y-4">
+      <header className="no-print">
+        <h1 className="text-3xl font-semibold text-slate-900">Reading</h1>
+        <p className="mt-1 max-w-2xl text-base text-slate-600">
+          Three passages with 40 questions. Take the full test against the clock, or practise one passage.
+        </p>
+      </header>
+
       {/* Top-Level Dual-Pool Switcher (Zero-Overlap Pool A vs Pool B) + Passage 1-3 Drill Pills */}
       <div className="rounded-2xl bg-white border border-slate-200 px-5 py-3.5 shadow-xs flex flex-wrap items-center justify-between gap-3">
         <div
@@ -428,19 +435,19 @@ export default function ReadingCbtPage() {
             role="tab"
             aria-selected={activePool === "full_mock"}
             onClick={() => handleSwitchPool("full_mock")}
-            className={`inline-flex items-center gap-2 rounded-lg px-3.5 py-2 text-xs font-semibold transition-all cursor-pointer ${
+            className={`inline-flex items-center gap-2 rounded-lg px-3.5 py-2 text-xs font-semibold transition-colors cursor-pointer ${
               activePool === "full_mock"
                 ? "bg-white text-indigo-700 shadow-xs ring-1 ring-slate-200/80"
                 : "text-slate-600 hover:text-slate-900"
             }`}
           >
             <Layers className="h-3.5 w-3.5" />
-            <span>Full Mock Pool (01–50)</span>
-            <span className="rounded-full bg-indigo-50 px-2 py-0.5 text-[10px] font-bold text-indigo-700 tabular-nums">
-              {fullMockTests.length} Verified
+            <span>Full mocks</span>
+            <span className="rounded-full bg-indigo-50 px-2 py-0.5 text-xs font-bold text-indigo-700 tabular-nums">
+              {fullMockTests.length}
             </span>
             {fullMockCompletedCount > 0 && (
-              <span className="inline-flex items-center gap-0.5 text-[10px] font-bold text-emerald-700 tabular-nums">
+              <span className="inline-flex items-center gap-0.5 text-xs font-bold text-emerald-700 tabular-nums">
                 <CheckCircle2 className="h-3 w-3" /> {fullMockCompletedCount}
               </span>
             )}
@@ -451,22 +458,22 @@ export default function ReadingCbtPage() {
             role="tab"
             aria-selected={activePool === "practice_bank"}
             onClick={() => handleSwitchPool("practice_bank")}
-            className={`inline-flex items-center gap-2 rounded-lg px-3.5 py-2 text-xs font-semibold transition-all cursor-pointer ${
+            className={`inline-flex items-center gap-2 rounded-lg px-3.5 py-2 text-xs font-semibold transition-colors cursor-pointer ${
               activePool === "practice_bank"
                 ? "bg-white text-rose-700 shadow-xs ring-1 ring-rose-200"
                 : "text-slate-600 hover:text-slate-900"
             }`}
           >
             <Flame className="h-3.5 w-3.5 text-rose-600" />
-            <span>Hard Practice Bank (01–50)</span>
-            <span className="rounded-full bg-rose-100 px-2 py-0.5 text-[10px] font-bold text-rose-800">
-              Hard Band 9
+            <span>Harder practice</span>
+            <span className="rounded-full bg-rose-100 px-2 py-0.5 text-xs font-bold text-rose-800">
+              Band 9 level
             </span>
-            <span className="rounded-full bg-slate-100 px-2 py-0.5 text-[10px] font-bold text-slate-700 tabular-nums">
-              {practiceTests.length} Verified
+            <span className="rounded-full bg-slate-100 px-2 py-0.5 text-xs font-bold text-slate-700 tabular-nums">
+              {practiceTests.length}
             </span>
             {practiceCompletedCount > 0 && (
-              <span className="inline-flex items-center gap-0.5 text-[10px] font-bold text-emerald-700 tabular-nums">
+              <span className="inline-flex items-center gap-0.5 text-xs font-bold text-emerald-700 tabular-nums">
                 <CheckCircle2 className="h-3 w-3" /> {practiceCompletedCount}
               </span>
             )}
@@ -475,15 +482,15 @@ export default function ReadingCbtPage() {
 
         {/* Passage 1–3 Drill Filter Pills */}
         <div className="flex flex-wrap items-center gap-1.5" aria-label="Passage 1 to 3 Drill Filter">
-          <span className="inline-flex items-center gap-1 text-[11px] font-semibold text-slate-500 mr-1">
-            <Filter className="h-3 w-3" /> Drill:
+          <span className="inline-flex items-center gap-1 text-xs font-semibold text-slate-500 mr-1">
+            <Filter className="h-3 w-3" /> Practise:
           </span>
           <button
             type="button"
             onClick={() => handlePassageDrillFilter(null)}
             className={`rounded-lg px-2.5 py-1.5 text-xs font-semibold transition-colors cursor-pointer ${
               mode === "full"
-                ? "bg-slate-900 text-white"
+                ? "bg-indigo-600 text-white"
                 : "bg-slate-100 text-slate-700 hover:bg-slate-200"
             }`}
           >
@@ -512,14 +519,14 @@ export default function ReadingCbtPage() {
       {/* Top Bar with Searchable Dual-Pool Selector + Mode Switch */}
       <div className="rounded-2xl bg-white border border-slate-200 px-5 py-4 space-y-3 shadow-xs">
         <div className="flex flex-wrap items-center justify-between gap-3">
-          <div className="flex flex-wrap items-center gap-2.5">
+          <div className="flex min-w-0 max-w-full flex-wrap items-center gap-2.5">
             {/* Searchable & Grouped Dual-Pool Test Selector */}
-            <div ref={selectorRef} className="relative">
+            <div ref={selectorRef} className="relative min-w-0 max-w-full">
               <button
                 type="button"
                 aria-label="Select Reading Test"
                 onClick={() => setSelectorOpen((o) => !o)}
-                className="inline-flex items-center justify-between gap-3 min-w-[280px] max-w-[490px] rounded-xl border border-slate-300 bg-white px-3.5 py-2 text-left text-sm font-semibold text-slate-900 hover:bg-slate-50 cursor-pointer"
+                className="inline-flex items-center justify-between gap-3 w-full max-w-[490px] sm:min-w-[280px] rounded-xl border border-slate-300 bg-white px-3.5 py-2 text-left text-sm font-semibold text-slate-900 hover:bg-slate-50 cursor-pointer"
               >
                 <span className="flex items-center gap-2 truncate">
                   {currentSummary?.completed && (
@@ -529,12 +536,12 @@ export default function ReadingCbtPage() {
                 </span>
                 <span className="flex items-center gap-1.5 shrink-0">
                   {isHardMode && (
-                    <span className="inline-flex items-center gap-0.5 rounded-full bg-rose-100 px-2 py-0.5 text-[10px] font-bold text-rose-800">
-                      <Flame className="h-3 w-3" /> Hard Band 9
+                    <span className="inline-flex items-center gap-0.5 rounded-full bg-rose-100 px-2 py-0.5 text-xs font-bold text-rose-800">
+                      <Flame className="h-3 w-3" /> Band 9 level
                     </span>
                   )}
                   {currentSummary?.best_band != null && (
-                    <span className="rounded-full bg-emerald-100 px-2 py-0.5 text-[11px] font-bold text-emerald-800 tabular-nums">
+                    <span className="rounded-full bg-emerald-100 px-2 py-0.5 text-xs font-bold text-emerald-800 tabular-nums">
                       Best {currentSummary.best_band.toFixed(1)}
                     </span>
                   )}
@@ -543,20 +550,21 @@ export default function ReadingCbtPage() {
               </button>
 
               {selectorOpen && (
-                <div className="absolute left-0 z-30 mt-2 w-[380px] sm:w-[465px] rounded-2xl border border-slate-200 bg-white shadow-xl overflow-hidden">
+                <div className="absolute left-0 z-30 mt-2 w-[min(380px,calc(100vw-2rem))] sm:w-[465px] rounded-2xl border border-slate-200 bg-white shadow-xl overflow-hidden">
                   <div className="p-3 border-b border-slate-100 space-y-2 bg-slate-50/70">
-                    <div className="flex items-center justify-between text-[11px] font-semibold text-slate-600">
+                    <div className="flex items-center justify-between text-xs font-semibold text-slate-600">
                       <span>
                         {activePool === "practice_bank"
-                          ? `Hard Practice Bank (${tests.length} Verified Band 8.5–9.0 Tests)`
-                          : `Full Mock Pool (${tests.length} Verified 2026 Academic Mocks)`}
+                          ? `${tests.length} harder tests`
+                          : `${tests.length} full mocks`}
                       </span>
-                      <span className="text-emerald-700">{completedCount} Completed</span>
+                      <span className="text-emerald-700">{completedCount} finished</span>
                     </div>
                     <div className="relative">
-                      <Search className="h-3.5 w-3.5 text-slate-400 absolute left-3 top-1/2 -translate-y-1/2" />
+                      <Search className="h-3.5 w-3.5 text-slate-500 absolute left-3 top-1/2 -translate-y-1/2" />
                       <input
                         type="text"
+                        aria-label="Search tests"
                         value={searchQuery}
                         onChange={(e) => setSearchQuery(e.target.value)}
                         placeholder={
@@ -572,12 +580,12 @@ export default function ReadingCbtPage() {
                   <div className="max-h-80 overflow-y-auto p-2 space-y-3">
                     {groupedTests.length === 0 ? (
                       <div className="py-6 text-center text-xs text-slate-500">
-                        No matching verified tests found in this pool.
+                        No tests match that search.
                       </div>
                     ) : (
                       groupedTests.map(([groupLabel, groupItems]) => (
                         <div key={groupLabel} className="space-y-1">
-                          <div className="px-2 text-[10px] font-bold uppercase tracking-wider text-slate-400">
+                          <div className="px-2 text-xs font-medium text-slate-500">
                             {groupLabel}
                           </div>
                           {groupItems.map((item) => {
@@ -602,24 +610,24 @@ export default function ReadingCbtPage() {
                                   )}
                                   <div className="truncate">
                                     <div className="truncate font-semibold">{item.title}</div>
-                                    <div className="text-[11px] text-slate-500">
-                                      3 Passages • {item.question_count} Qs
-                                      {item.word_count ? ` • ${item.word_count.toLocaleString()} words` : ""} • 60m
+                                    <div className="text-xs text-slate-500">
+                                      3 passages, {item.question_count} questions
+                                      {item.word_count ? `, ${item.word_count.toLocaleString()} words` : ""}
                                     </div>
                                   </div>
                                 </div>
                                 <div className="shrink-0 flex items-center gap-1">
                                   {itemHard && (
-                                    <span className="rounded-full bg-rose-100 px-1.5 py-0.5 text-[10px] font-bold text-rose-800">
-                                      Hard Band 9
+                                    <span className="rounded-full bg-rose-100 px-1.5 py-0.5 text-xs font-bold text-rose-800">
+                                      Band 9 level
                                     </span>
                                   )}
                                   {item.best_band != null ? (
-                                    <span className="inline-flex items-center gap-1 rounded-full bg-emerald-100 px-2 py-0.5 text-[11px] font-bold text-emerald-800 tabular-nums">
+                                    <span className="inline-flex items-center gap-1 rounded-full bg-emerald-100 px-2 py-0.5 text-xs font-bold text-emerald-800 tabular-nums">
                                       <Award className="h-3 w-3" /> {item.best_band.toFixed(1)}
                                     </span>
                                   ) : (
-                                    <span className="rounded-full bg-slate-100 px-2 py-0.5 text-[10px] font-semibold text-slate-500">
+                                    <span className="rounded-full bg-slate-100 px-2 py-0.5 text-xs font-semibold text-slate-500">
                                       New
                                     </span>
                                   )}
@@ -635,7 +643,7 @@ export default function ReadingCbtPage() {
               )}
             </div>
 
-            <div className="inline-flex rounded-lg border border-slate-200 bg-slate-100 p-0.5 text-xs font-semibold">
+            <div className="inline-flex flex-wrap rounded-lg border border-slate-200 bg-slate-100 p-0.5 text-xs font-semibold">
               <button
                 type="button"
                 onClick={() => {
@@ -648,7 +656,7 @@ export default function ReadingCbtPage() {
                   mode === "full" ? "bg-white text-indigo-700 shadow-xs" : "text-slate-600"
                 }`}
               >
-                Full Exam ({test.passages.reduce((a, p) => a + p.questions.length, 0)} Qs • 60m)
+                Full test ({test.passages.reduce((a, p) => a + p.questions.length, 0)} questions, 60 min)
               </button>
               <button
                 type="button"
@@ -662,7 +670,7 @@ export default function ReadingCbtPage() {
                   mode === "part" ? "bg-white text-indigo-700 shadow-xs" : "text-slate-600"
                 }`}
               >
-                Passage Drill (20m)
+                One passage (20 min)
               </button>
             </div>
           </div>
@@ -684,7 +692,7 @@ export default function ReadingCbtPage() {
                 className="inline-flex items-center gap-2 rounded-lg bg-indigo-600 px-4 py-2 text-sm font-semibold text-white hover:bg-indigo-700 disabled:opacity-50 cursor-pointer"
               >
                 <Send className="h-4 w-4" />
-                {mode === "part" ? `Grade Passage ${activePassageIdx + 1}` : "Submit Full Test"}
+                {mode === "part" ? `Grade Passage ${activePassageIdx + 1}` : "Submit test"}
               </button>
             ) : (
               <button
@@ -699,10 +707,10 @@ export default function ReadingCbtPage() {
         </div>
         <div className="flex flex-wrap items-center justify-between gap-2 text-xs text-slate-500">
           <div>
-            Answered <strong className="text-slate-800">{answeredCount}</strong> / {activeQuestions.length} • Flagged:{" "}
-            <strong className="text-amber-700">{flaggedCount}</strong> • Mode:{" "}
+            Answered <strong className="text-slate-800">{answeredCount}</strong> / {activeQuestions.length}, flagged{" "}
+            <strong className="text-amber-700">{flaggedCount}</strong>, mode{" "}
             <span className="font-semibold text-slate-700">
-              {mode === "full" ? "2026 CD-IELTS 60-Min Full Test (No Extra Transfer Time)" : `Passage ${activePassageIdx + 1} Only`}
+              {mode === "full" ? "full test, 60 minutes" : `Passage ${activePassageIdx + 1} Only`}
             </span>
           </div>
           <div className="flex flex-wrap items-center gap-2">
@@ -728,7 +736,7 @@ export default function ReadingCbtPage() {
               }`}
             >
               <StickyNote className="h-3.5 w-3.5" />
-              Passage Notes{currentNote.trim() ? " •" : ""}
+              Passage Notes{currentNote.trim() ? " (saved)" : ""}
             </button>
             {totalHighlightsCount > 0 && (
               <button
@@ -750,6 +758,7 @@ export default function ReadingCbtPage() {
           <div className="pt-2 border-t border-slate-100">
             <textarea
               rows={2}
+              aria-label="Passage notes"
               value={currentNote}
               onChange={(e) => setPassageNotes((prev) => ({ ...prev, [passage.id]: e.target.value }))}
               placeholder={`Scratchpad notes for Passage ${activePassageIdx + 1} (keywords, paragraph summaries, dates)...`}
@@ -786,8 +795,8 @@ export default function ReadingCbtPage() {
       {result && (
         <div className="rounded-2xl bg-emerald-50 border border-emerald-200 p-5 flex flex-wrap items-center justify-between gap-4">
           <div>
-            <div className="text-xs font-bold uppercase tracking-wider text-emerald-700">
-              Official IELTS Academic Reading Band ({mode === "part" ? `Passage ${activePassageIdx + 1} Scaled` : "Full 40-Q Exam"})
+            <div className="text-xs font-bold text-emerald-700">
+              Your reading band ({mode === "part" ? `Passage ${activePassageIdx + 1} Scaled` : "Full 40-Q Exam"})
             </div>
             <div className="text-2xl font-bold text-slate-900 tabular-nums mt-0.5">
               Band {result.band_score.toFixed(1)} ({result.correct_count} / {result.total_questions} Correct)
@@ -817,7 +826,7 @@ export default function ReadingCbtPage() {
               }}
               className={`px-4 py-2 rounded-lg text-sm font-semibold cursor-pointer ${
                 activePassageIdx === idx
-                  ? "bg-slate-900 text-white"
+                  ? "bg-indigo-600 text-white"
                   : "bg-white border border-slate-200 text-slate-700 hover:bg-slate-50"
               }`}
             >
@@ -832,8 +841,8 @@ export default function ReadingCbtPage() {
         <article className="lg:col-span-7 rounded-2xl bg-white border border-slate-200 p-6 space-y-4 lg:h-[66vh] overflow-y-auto shadow-xs">
           <div className="flex flex-wrap items-center justify-between gap-2 border-b border-slate-100 pb-3 sticky top-0 bg-white/95 backdrop-blur-xs z-10">
             <h2 className="text-lg font-bold text-slate-900">{passage.title}</h2>
-            <span className="text-[11px] text-slate-500">
-              Select any phrase to highlight • Click [A]–[F] badge to tint paragraph
+            <span className="text-xs text-slate-500">
+              Select text to highlight it. Click a paragraph letter to tint it.
             </span>
           </div>
 
@@ -848,7 +857,7 @@ export default function ReadingCbtPage() {
                   id={`reading-para-${key}`}
                   key={para.label}
                   onMouseUp={() => handleParagraphMouseUp(key)}
-                  className={`p-3.5 rounded-xl transition-all leading-7 text-[15.5px] ${
+                  className={`p-3.5 rounded-xl transition-colors leading-7 text-[15.5px] ${
                     isEvidenceTarget
                       ? "bg-indigo-50/90 border-2 border-indigo-500 text-slate-900 shadow-xs"
                       : isParaMarked
@@ -865,7 +874,7 @@ export default function ReadingCbtPage() {
                     [{para.label}]
                   </button>
                   {isEvidenceTarget && (
-                    <span className="inline-block text-[10px] font-bold uppercase tracking-wider bg-indigo-600 text-white px-2 py-0.5 rounded-full mr-2 align-middle">
+                    <span className="inline-block text-xs font-bold bg-indigo-600 text-white px-2 py-0.5 rounded-full mr-2 align-middle">
                       Evidence
                     </span>
                   )}
@@ -900,7 +909,7 @@ export default function ReadingCbtPage() {
                 <div className="flex items-center justify-between gap-2">
                   <div className="flex items-center gap-2">
                     <span className="text-xs font-bold text-indigo-700">Question {q.number}</span>
-                    <span className="rounded-full bg-white border border-slate-200 px-2 py-0.5 text-[10px] font-semibold text-slate-600 uppercase">
+                    <span className="rounded-full bg-white border border-slate-200 px-2 py-0.5 text-xs font-semibold text-slate-600 capitalize">
                       {questionTypeLabel(q.type)}
                     </span>
                   </div>
@@ -908,10 +917,10 @@ export default function ReadingCbtPage() {
                     <button
                       type="button"
                       onClick={() => setFlagged((f) => ({ ...f, [q.number]: !f[q.number] }))}
-                      className={`inline-flex items-center gap-1 px-2 py-0.5 rounded text-[11px] font-semibold cursor-pointer ${
+                      className={`inline-flex items-center gap-1 px-2 py-0.5 rounded text-xs font-semibold cursor-pointer ${
                         isFlagged
                           ? "bg-amber-100 text-amber-800"
-                          : "text-slate-400 hover:text-slate-700 hover:bg-slate-100"
+                          : "text-slate-500 hover:text-slate-700 hover:bg-slate-100"
                       }`}
                       title="Flag question for review"
                     >
@@ -948,12 +957,13 @@ export default function ReadingCbtPage() {
                   </div>
                 ) : (
                   <div className="space-y-1.5">
-                    <div className="inline-flex items-center gap-1 rounded-md bg-amber-50 border border-amber-200 px-2 py-0.5 text-[10px] font-bold uppercase tracking-wide text-amber-800">
+                    <div className="inline-flex items-center gap-1 rounded-md bg-amber-50 border border-amber-200 px-2 py-0.5 text-xs font-bold text-amber-800">
                       Word Limit: {limitHint || "CHECK PROMPT INSTRUCTION"}
                     </div>
                     <input
                       type="text"
                       disabled={!!result}
+                      aria-label={`Answer to question ${q.number}`}
                       value={val}
                       onChange={(e) => setAnswers((a) => ({ ...a, [String(q.number)]: e.target.value }))}
                       placeholder={limitHint ? `Type exact answer (${limitHint})...` : "Type your exact answer..."}
@@ -979,7 +989,7 @@ export default function ReadingCbtPage() {
                         <button
                           type="button"
                           onClick={() => handleJumpToEvidence(passage.id, citedPara)}
-                          className="inline-flex items-center gap-1 text-[11px] font-semibold text-indigo-700 hover:text-indigo-900 bg-indigo-50 hover:bg-indigo-100 px-2 py-0.5 rounded cursor-pointer"
+                          className="inline-flex items-center gap-1 text-xs font-semibold text-indigo-700 hover:text-indigo-900 bg-indigo-50 hover:bg-indigo-100 px-2 py-0.5 rounded cursor-pointer"
                         >
                           <BookOpen className="h-3 w-3" /> Jump to Paragraph {citedPara}
                         </button>
@@ -1001,7 +1011,7 @@ export default function ReadingCbtPage() {
 
       {/* Interactive Question Navigator Palette (Answered / Flagged / Unanswered / Graded) */}
       <div className="rounded-xl bg-white border border-slate-200 px-4 py-3 space-y-2 shadow-xs">
-        <div className="flex flex-wrap items-center justify-between gap-2 text-[11px] text-slate-500">
+        <div className="flex flex-wrap items-center justify-between gap-2 text-xs text-slate-500">
           <span className="font-semibold text-slate-700">Question Navigator (Click to jump)</span>
           <div className="flex items-center gap-3">
             <span className="inline-flex items-center gap-1">
@@ -1025,7 +1035,7 @@ export default function ReadingCbtPage() {
                 key={q.number}
                 type="button"
                 onClick={() => handleJumpToQuestion(q.number)}
-                className={`relative h-7 w-7 rounded-md text-xs font-bold flex items-center justify-center tabular-nums cursor-pointer transition-transform hover:scale-105 ${
+                className={`relative h-7 w-7 rounded-md text-xs font-bold flex items-center justify-center tabular-nums cursor-pointer transition-transform ${
                   graded
                     ? graded.is_correct
                       ? "bg-emerald-600 text-white"

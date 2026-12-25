@@ -738,6 +738,13 @@ export default function ListeningCbtPage() {
 
   return (
     <div className="space-y-5">
+      <header className="no-print">
+        <h1 className="text-3xl font-semibold text-slate-900">Listening</h1>
+        <p className="mt-1 max-w-2xl text-base text-slate-600">
+          Four recordings with 40 questions. Take the full test, or practise one part.
+        </p>
+      </header>
+
       {/* Top-Level Dual-Pool Switcher (Zero-Overlap Pool A vs Pool B) + Part 1-4 Drill Filters */}
       <div className="rounded-2xl bg-white border border-slate-200 px-5 py-3.5 shadow-xs flex flex-wrap items-center justify-between gap-3">
         <div
@@ -750,19 +757,19 @@ export default function ListeningCbtPage() {
             role="tab"
             aria-selected={activePool === "full_mock"}
             onClick={() => handleSwitchPool("full_mock")}
-            className={`inline-flex items-center gap-2 rounded-lg px-3.5 py-2 text-xs font-semibold transition-all cursor-pointer ${
+            className={`inline-flex items-center gap-2 rounded-lg px-3.5 py-2 text-xs font-semibold transition-colors cursor-pointer ${
               activePool === "full_mock"
                 ? "bg-white text-indigo-700 shadow-xs ring-1 ring-slate-200/80"
                 : "text-slate-600 hover:text-slate-900"
             }`}
           >
             <Layers className="h-3.5 w-3.5" />
-            <span>Full Mock Pool (01–50)</span>
-            <span className="rounded-full bg-indigo-50 px-2 py-0.5 text-[10px] font-bold text-indigo-700 tabular-nums">
-              {fullMockTests.length} Verified
+            <span>Full mocks</span>
+            <span className="rounded-full bg-indigo-50 px-2 py-0.5 text-xs font-bold text-indigo-700 tabular-nums">
+              {fullMockTests.length}
             </span>
             {fullMockCompletedCount > 0 && (
-              <span className="inline-flex items-center gap-0.5 text-[10px] font-bold text-emerald-700 tabular-nums">
+              <span className="inline-flex items-center gap-0.5 text-xs font-bold text-emerald-700 tabular-nums">
                 <CheckCircle2 className="h-3 w-3" /> {fullMockCompletedCount}
               </span>
             )}
@@ -773,22 +780,22 @@ export default function ListeningCbtPage() {
             role="tab"
             aria-selected={activePool === "practice_bank"}
             onClick={() => handleSwitchPool("practice_bank")}
-            className={`inline-flex items-center gap-2 rounded-lg px-3.5 py-2 text-xs font-semibold transition-all cursor-pointer ${
+            className={`inline-flex items-center gap-2 rounded-lg px-3.5 py-2 text-xs font-semibold transition-colors cursor-pointer ${
               activePool === "practice_bank"
                 ? "bg-white text-rose-700 shadow-xs ring-1 ring-rose-200"
                 : "text-slate-600 hover:text-slate-900"
             }`}
           >
             <Flame className="h-3.5 w-3.5 text-rose-600" />
-            <span>Hard Practice Bank (01–50)</span>
-            <span className="rounded-full bg-rose-100 px-2 py-0.5 text-[10px] font-bold text-rose-800">
-              Hard Mode
+            <span>Harder practice</span>
+            <span className="rounded-full bg-rose-100 px-2 py-0.5 text-xs font-bold text-rose-800">
+              Band 9 level
             </span>
-            <span className="rounded-full bg-slate-100 px-2 py-0.5 text-[10px] font-bold text-slate-700 tabular-nums">
-              {practiceTests.length} Verified
+            <span className="rounded-full bg-slate-100 px-2 py-0.5 text-xs font-bold text-slate-700 tabular-nums">
+              {practiceTests.length}
             </span>
             {practiceCompletedCount > 0 && (
-              <span className="inline-flex items-center gap-0.5 text-[10px] font-bold text-emerald-700 tabular-nums">
+              <span className="inline-flex items-center gap-0.5 text-xs font-bold text-emerald-700 tabular-nums">
                 <CheckCircle2 className="h-3 w-3" /> {practiceCompletedCount}
               </span>
             )}
@@ -797,19 +804,19 @@ export default function ListeningCbtPage() {
 
         {/* Part 1–4 Drill Filter Pills */}
         <div className="flex flex-wrap items-center gap-1.5" aria-label="Part 1 to 4 Drill Filter">
-          <span className="inline-flex items-center gap-1 text-[11px] font-semibold text-slate-500 mr-1">
-            <Filter className="h-3 w-3" /> Drill:
+          <span className="inline-flex items-center gap-1 text-xs font-semibold text-slate-500 mr-1">
+            <Filter className="h-3 w-3" /> Practise:
           </span>
           <button
             type="button"
             onClick={() => handlePartDrillFilter(null)}
             className={`rounded-lg px-2.5 py-1.5 text-xs font-semibold transition-colors cursor-pointer ${
               mode === "full"
-                ? "bg-slate-900 text-white"
+                ? "bg-indigo-600 text-white"
                 : "bg-slate-100 text-slate-700 hover:bg-slate-200"
             }`}
           >
-            All Parts
+            All parts
           </button>
           {[0, 1, 2, 3].map((pIdx) => {
             const active = mode === "part" && activePart === pIdx;
@@ -834,14 +841,14 @@ export default function ListeningCbtPage() {
       {/* Sticky Exam Top Controls */}
       <div className="rounded-2xl bg-white border border-slate-200 px-5 py-4 space-y-3 shadow-xs">
         <div className="flex flex-wrap items-center justify-between gap-3">
-          <div className="flex flex-wrap items-center gap-2.5">
+          <div className="flex min-w-0 max-w-full flex-wrap items-center gap-2.5">
             {/* Searchable & Grouped Dual-Pool Test Selector */}
-            <div ref={selectorRef} className="relative">
+            <div ref={selectorRef} className="relative min-w-0 max-w-full">
               <button
                 type="button"
                 aria-label="Select Listening Test"
                 onClick={() => setSelectorOpen((o) => !o)}
-                className="inline-flex items-center justify-between gap-3 min-w-[280px] max-w-[480px] rounded-xl border border-slate-300 bg-white px-3.5 py-2 text-left text-sm font-semibold text-slate-900 hover:bg-slate-50 cursor-pointer"
+                className="inline-flex items-center justify-between gap-3 w-full max-w-[490px] sm:min-w-[280px] rounded-xl border border-slate-300 bg-white px-3.5 py-2 text-left text-sm font-semibold text-slate-900 hover:bg-slate-50 cursor-pointer"
               >
                 <span className="flex items-center gap-2 truncate">
                   {currentSummary?.completed && (
@@ -851,12 +858,12 @@ export default function ListeningCbtPage() {
                 </span>
                 <span className="flex items-center gap-1.5 shrink-0">
                   {isHardMode && (
-                    <span className="inline-flex items-center gap-0.5 rounded-full bg-rose-100 px-2 py-0.5 text-[10px] font-bold text-rose-800">
-                      <Flame className="h-3 w-3" /> Hard Mode
+                    <span className="inline-flex items-center gap-0.5 rounded-full bg-rose-100 px-2 py-0.5 text-xs font-bold text-rose-800">
+                      <Flame className="h-3 w-3" /> Band 9 level
                     </span>
                   )}
                   {currentSummary?.best_band != null && (
-                    <span className="rounded-full bg-emerald-100 px-2 py-0.5 text-[11px] font-bold text-emerald-800 tabular-nums">
+                    <span className="rounded-full bg-emerald-100 px-2 py-0.5 text-xs font-bold text-emerald-800 tabular-nums">
                       Best {currentSummary.best_band.toFixed(1)}
                     </span>
                   )}
@@ -865,20 +872,21 @@ export default function ListeningCbtPage() {
               </button>
 
               {selectorOpen && (
-                <div className="absolute left-0 z-30 mt-2 w-[380px] sm:w-[460px] rounded-2xl border border-slate-200 bg-white shadow-xl overflow-hidden">
+                <div className="absolute left-0 z-30 mt-2 w-[min(380px,calc(100vw-2rem))] sm:w-[460px] rounded-2xl border border-slate-200 bg-white shadow-xl overflow-hidden">
                   <div className="p-3 border-b border-slate-100 space-y-2 bg-slate-50/70">
-                    <div className="flex items-center justify-between text-[11px] font-semibold text-slate-600">
+                    <div className="flex items-center justify-between text-xs font-semibold text-slate-600">
                       <span>
                         {activePool === "practice_bank"
-                          ? `Hard Practice Bank (${tests.length} Verified Band 8.5–9.0 Tests)`
-                          : `Full Mock Pool (${tests.length} Verified 2026 CD-IELTS Mocks)`}
+                          ? `${tests.length} harder tests`
+                          : `${tests.length} full mocks`}
                       </span>
-                      <span className="text-emerald-700">{completedCount} Completed</span>
+                      <span className="text-emerald-700">{completedCount} finished</span>
                     </div>
                     <div className="relative">
-                      <Search className="h-3.5 w-3.5 text-slate-400 absolute left-3 top-1/2 -translate-y-1/2" />
+                      <Search className="h-3.5 w-3.5 text-slate-500 absolute left-3 top-1/2 -translate-y-1/2" />
                       <input
                         type="text"
+                        aria-label="Search tests"
                         value={searchQuery}
                         onChange={(e) => setSearchQuery(e.target.value)}
                         placeholder={
@@ -894,12 +902,12 @@ export default function ListeningCbtPage() {
                   <div className="max-h-80 overflow-y-auto p-2 space-y-3">
                     {groupedTests.length === 0 ? (
                       <div className="py-6 text-center text-xs text-slate-500">
-                        No matching verified tests found in this pool.
+                        No tests match that search.
                       </div>
                     ) : (
                       groupedTests.map(([groupLabel, groupItems]) => (
                         <div key={groupLabel} className="space-y-1">
-                          <div className="px-2 text-[10px] font-bold uppercase tracking-wider text-slate-400">
+                          <div className="px-2 text-xs font-medium text-slate-500">
                             {groupLabel}
                           </div>
                           {groupItems.map((item) => {
@@ -924,23 +932,23 @@ export default function ListeningCbtPage() {
                                   )}
                                   <div className="truncate">
                                     <div className="truncate font-semibold">{item.title}</div>
-                                    <div className="text-[11px] text-slate-500">
-                                      Parts 1–4 • {item.question_count} Qs • 30m + 2m review
+                                    <div className="text-xs text-slate-500">
+                                      4 parts, {item.question_count} questions, 32 minutes
                                     </div>
                                   </div>
                                 </div>
                                 <div className="shrink-0 flex items-center gap-1">
                                   {itemHard && (
-                                    <span className="rounded-full bg-rose-100 px-1.5 py-0.5 text-[10px] font-bold text-rose-800">
+                                    <span className="rounded-full bg-rose-100 px-1.5 py-0.5 text-xs font-bold text-rose-800">
                                       Hard
                                     </span>
                                   )}
                                   {item.best_band != null ? (
-                                    <span className="inline-flex items-center gap-1 rounded-full bg-emerald-100 px-2 py-0.5 text-[11px] font-bold text-emerald-800 tabular-nums">
+                                    <span className="inline-flex items-center gap-1 rounded-full bg-emerald-100 px-2 py-0.5 text-xs font-bold text-emerald-800 tabular-nums">
                                       <Award className="h-3 w-3" /> {item.best_band.toFixed(1)}
                                     </span>
                                   ) : (
-                                    <span className="rounded-full bg-slate-100 px-2 py-0.5 text-[10px] font-semibold text-slate-500">
+                                    <span className="rounded-full bg-slate-100 px-2 py-0.5 text-xs font-semibold text-slate-500">
                                       New
                                     </span>
                                   )}
@@ -956,7 +964,7 @@ export default function ListeningCbtPage() {
               )}
             </div>
 
-            <div className="inline-flex rounded-lg border border-slate-200 bg-slate-100 p-0.5 text-xs font-semibold">
+            <div className="inline-flex flex-wrap rounded-lg border border-slate-200 bg-slate-100 p-0.5 text-xs font-semibold">
               <button
                 type="button"
                 onClick={() => {
@@ -972,7 +980,7 @@ export default function ListeningCbtPage() {
                   mode === "full" ? "bg-white text-indigo-700 shadow-xs" : "text-slate-600"
                 }`}
               >
-                Full Exam Mode (40 Qs • 1 Play + 2m Review)
+                Full test (40 questions, played once)
               </button>
               <button
                 type="button"
@@ -987,7 +995,7 @@ export default function ListeningCbtPage() {
                   mode === "part" ? "bg-white text-indigo-700 shadow-xs" : "text-slate-600"
                 }`}
               >
-                Part-by-Part Practice
+                One part
               </button>
             </div>
           </div>
@@ -1015,7 +1023,7 @@ export default function ListeningCbtPage() {
                 className="inline-flex items-center gap-2 rounded-lg bg-indigo-600 px-4 py-2 text-sm font-semibold text-white hover:bg-indigo-700 disabled:opacity-50 cursor-pointer"
               >
                 <Send className="h-4 w-4" />
-                {mode === "part" ? `Grade Part ${section.part}` : "Submit Full Exam"}
+                {mode === "part" ? `Grade Part ${section.part}` : "Submit test"}
               </button>
             ) : (
               <button
@@ -1040,10 +1048,10 @@ export default function ListeningCbtPage() {
           </div>
         </div>
         <div className="text-xs text-slate-500">
-          Answered <strong className="text-slate-800">{answeredCount}</strong> / {allQuestions.length} • Flagged:{" "}
-          <strong className="text-amber-700">{flaggedCount}</strong> •{" "}
+          Answered <strong className="text-slate-800">{answeredCount}</strong> / {allQuestions.length}, flagged{" "}
+          <strong className="text-amber-700">{flaggedCount}</strong>,{" "}
           {mode === "full"
-            ? "2026 CD-IELTS Rules: No Part 1 example, 1-play audio lock per Part, transcript hidden until submit, and 2-minute on-screen final review after Part 4."
+            ? "each recording plays once, and you get two minutes to check at the end."
             : "Practice Mode: Replay freely, click any transcript turn to jump, and grade Part 1–4 individually."}
         </div>
       </div>
@@ -1052,9 +1060,9 @@ export default function ListeningCbtPage() {
       {inFinalReview && !result && (
         <div className="rounded-2xl border border-amber-300 bg-amber-50 px-5 py-4 flex flex-wrap items-center justify-between gap-4">
           <div className="space-y-0.5">
-            <div className="text-xs font-bold uppercase tracking-wider text-amber-800 flex items-center gap-1.5">
+            <div className="text-xs font-bold text-amber-800 flex items-center gap-1.5">
               <Timer className="h-4 w-4" />
-              2026 CD-IELTS Final Check Window (2 Minutes — Not 10-Min Paper Transfer)
+              Two minutes to check your answers
             </div>
             <p className="text-sm text-amber-950 font-medium">
               {reviewSecondsLeft > 0
@@ -1083,8 +1091,8 @@ export default function ListeningCbtPage() {
       {result && (
         <div className="rounded-2xl bg-emerald-50 border border-emerald-200 p-5 flex flex-wrap items-center justify-between gap-4">
           <div>
-            <div className="text-xs font-bold uppercase text-emerald-700">
-              Official IELTS Listening Band ({mode === "part" ? `Part ${section.part} Scaled` : "40-Question CD-IELTS Exam"})
+            <div className="text-xs font-bold text-emerald-700">
+              Your listening band ({mode === "part" ? `Part ${section.part} Scaled` : "40 questions"})
             </div>
             <div className="text-2xl font-bold text-slate-900 tabular-nums mt-0.5">
               Band {result.band_score.toFixed(1)} ({result.correct_count} / {result.total_questions} Correct)
@@ -1115,7 +1123,7 @@ export default function ListeningCbtPage() {
               }}
               className={`px-4 py-2 rounded-lg text-sm font-semibold cursor-pointer flex items-center gap-2 ${
                 activePart === idx
-                  ? "bg-slate-900 text-white"
+                  ? "bg-indigo-600 text-white"
                   : "bg-white border border-slate-200 text-slate-700 hover:bg-slate-50"
               }`}
             >
@@ -1136,7 +1144,7 @@ export default function ListeningCbtPage() {
               <Headphones className="h-4 w-4 text-indigo-600" />
               <span>{section.title}</span>
               <span
-                className={`inline-flex items-center gap-1 rounded-full border px-2.5 py-0.5 text-[11px] font-semibold ${
+                className={`inline-flex items-center gap-1 rounded-full border px-2.5 py-0.5 text-xs font-semibold ${
                   activeAudioEngine === "edge_tts"
                     ? "border-indigo-200 bg-indigo-50 text-indigo-700"
                     : "border-slate-200 bg-slate-100 text-slate-600"
@@ -1220,7 +1228,7 @@ export default function ListeningCbtPage() {
             <span className="font-semibold text-slate-700 flex items-center gap-1.5">
               <Volume2
                 className={`h-3.5 w-3.5 ${
-                  isPlaying && !isPaused ? "text-emerald-600 animate-pulse" : "text-slate-400"
+                  isPlaying && !isPaused ? "text-emerald-600" : "text-slate-500"
                 }`}
               />
               {activeSpeaker
@@ -1240,7 +1248,7 @@ export default function ListeningCbtPage() {
           </div>
           <div className="h-2 w-full rounded-full bg-slate-100 overflow-hidden">
             <div
-              className="h-full bg-indigo-600 transition-all duration-300"
+              className="h-full bg-indigo-600 transition-[width] duration-300"
               style={{ width: `${Math.min(100, progressPct)}%` }}
             />
           </div>
@@ -1270,7 +1278,7 @@ export default function ListeningCbtPage() {
               <div className="flex items-center justify-between gap-2">
                 <div className="flex items-center gap-2">
                   <span className="text-xs font-bold text-indigo-700">Question {q.number}</span>
-                  <span className="rounded-full bg-slate-100 px-2 py-0.5 text-[10px] font-semibold uppercase text-slate-600">
+                  <span className="rounded-full bg-slate-100 px-2 py-0.5 text-xs font-semibold capitalize text-slate-600">
                     {questionTypeLabel(q.type)}
                   </span>
                 </div>
@@ -1278,10 +1286,10 @@ export default function ListeningCbtPage() {
                   <button
                     type="button"
                     onClick={() => setFlagged((f) => ({ ...f, [q.number]: !f[q.number] }))}
-                    className={`inline-flex items-center gap-1 px-2 py-0.5 rounded text-[11px] font-semibold cursor-pointer ${
+                    className={`inline-flex items-center gap-1 px-2 py-0.5 rounded text-xs font-semibold cursor-pointer ${
                       isFlagged
                         ? "bg-amber-100 text-amber-800"
-                        : "text-slate-400 hover:text-slate-700 hover:bg-slate-100"
+                        : "text-slate-500 hover:text-slate-700 hover:bg-slate-100"
                     }`}
                     title="Flag question for review"
                   >
@@ -1319,6 +1327,7 @@ export default function ListeningCbtPage() {
                 <input
                   type="text"
                   disabled={!!result}
+                  aria-label={`Answer to question ${q.number}`}
                   value={val}
                   onChange={(e) => setAnswers((a) => ({ ...a, [String(q.number)]: e.target.value }))}
                   placeholder="Type your exact answer..."
@@ -1337,7 +1346,7 @@ export default function ListeningCbtPage() {
                     <span className={graded.is_correct ? "text-emerald-800" : "text-rose-800"}>
                       {graded.is_correct
                         ? `Correct (${graded.accepted_answers?.[0] ?? "—"})`
-                        : `Your answer: "${graded.user_answer || "(blank)"}" → Accepted: ${graded.accepted_answers?.[0] ?? "—"}`}
+                        : `Your answer: "${graded.user_answer || "(blank)"}". Accepted: ${graded.accepted_answers?.[0] ?? "—"}`}
                     </span>
                   </div>
                   <p className="text-slate-600">{graded.explanation}</p>
@@ -1350,7 +1359,7 @@ export default function ListeningCbtPage() {
 
       {/* Interactive Q1–Q40 Question Navigator Palette (Answered / Flagged / Unanswered / Graded) */}
       <div className="rounded-xl bg-white border border-slate-200 px-4 py-3 space-y-2 shadow-xs">
-        <div className="flex flex-wrap items-center justify-between gap-2 text-[11px] text-slate-500">
+        <div className="flex flex-wrap items-center justify-between gap-2 text-xs text-slate-500">
           <span className="font-semibold text-slate-700">Question Navigator (Click to jump)</span>
           <div className="flex items-center gap-3">
             <span className="inline-flex items-center gap-1">
@@ -1374,7 +1383,7 @@ export default function ListeningCbtPage() {
                 key={q.number}
                 type="button"
                 onClick={() => handleJumpToQuestion(q.number)}
-                className={`relative h-7 w-7 rounded-md text-xs font-bold flex items-center justify-center tabular-nums cursor-pointer transition-transform hover:scale-105 ${
+                className={`relative h-7 w-7 rounded-md text-xs font-bold flex items-center justify-center tabular-nums cursor-pointer transition-transform ${
                   graded
                     ? graded.is_correct
                       ? "bg-emerald-600 text-white"
@@ -1401,7 +1410,7 @@ export default function ListeningCbtPage() {
           <h2 className="text-sm font-bold text-slate-900 flex items-center gap-2">
             Part {section.part} Audio Transcript (Study Review)
             {mode === "full" && !result && (
-              <span className="inline-flex items-center gap-1 text-[11px] font-semibold text-amber-700 bg-amber-50 px-2 py-0.5 rounded-full">
+              <span className="inline-flex items-center gap-1 text-xs font-semibold text-amber-700 bg-amber-50 px-2 py-0.5 rounded-full">
                 <Lock className="h-3 w-3" /> Locked until submission
               </span>
             )}
@@ -1434,7 +1443,7 @@ export default function ListeningCbtPage() {
                   <button
                     type="button"
                     onClick={() => playFromTurn(i)}
-                    className="shrink-0 text-[11px] font-semibold text-indigo-600 hover:text-indigo-800 px-2 py-1 rounded bg-indigo-50 cursor-pointer"
+                    className="shrink-0 text-xs font-semibold text-indigo-600 hover:text-indigo-800 px-2 py-1 rounded bg-indigo-50 cursor-pointer"
                   >
                     Play here
                   </button>

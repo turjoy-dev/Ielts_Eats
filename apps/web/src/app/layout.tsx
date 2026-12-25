@@ -3,9 +3,9 @@ import "./globals.css";
 import { AppShell } from "@/components/AppShell";
 
 export const metadata: Metadata = {
-  title: "IELTS Eats — Free AI IELTS Preparation Studio",
+  title: "IELTS Eats: free IELTS practice",
   description:
-    "100% free IELTS Speaking, Writing, Reading, Listening, and Band 8-9 Vocabulary studio powered by Gemini, Groq, OpenRouter, or Local Ollama.",
+    "Free practice tests for IELTS Listening, Reading, Writing and Speaking, with instant band scores and vocabulary in English and Bangla.",
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

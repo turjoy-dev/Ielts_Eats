@@ -149,7 +149,7 @@ export function AnnotatedFeedbackView({
             <Sparkles className="h-4 w-4 text-indigo-600" />
             {title}
           </h3>
-          <div className="flex flex-wrap items-center gap-2 text-[11px] text-slate-500">
+          <div className="flex flex-wrap items-center gap-2 text-xs text-slate-500">
             <span>
               {matchedCount === safeAnnotations.length
                 ? `${safeAnnotations.length} verified inline excerpt(s)`
@@ -224,7 +224,7 @@ export function AnnotatedFeedbackView({
                   type="button"
                   aria-pressed={isSelected}
                   onClick={() => setSelectedIdx(annIdx)}
-                  className={`inline rounded px-1 py-0.5 text-left font-medium transition-all cursor-pointer ${style.bg} ${
+                  className={`inline rounded px-1 py-0.5 text-left font-medium transition-colors cursor-pointer ${style.bg} ${
                     isSelected ? "ring-2 ring-slate-900/40" : ""
                   }`}
                   title={`${style.label}: Click to inspect fix`}
@@ -241,13 +241,13 @@ export function AnnotatedFeedbackView({
               <div className="rounded-xl border border-slate-200 bg-white p-4 space-y-3 shadow-xs">
                 <div className="flex items-center justify-between gap-2">
                   <span
-                    className={`text-[11px] font-bold uppercase px-2.5 py-0.5 rounded-full border ${
+                    className={`text-xs font-bold capitalize px-2.5 py-0.5 rounded-full border ${
                       (ISSUE_STYLES[activeAnn.issue_type] || ISSUE_STYLES.grammar).badge
                     }`}
                   >
                     {(ISSUE_STYLES[activeAnn.issue_type] || ISSUE_STYLES.grammar).label} Issue
                   </span>
-                  <span className="text-[11px] font-mono text-slate-500">
+                  <span className="text-xs font-mono text-slate-500">
                     {safeSelectedIdx + 1} / {safeAnnotations.length}
                   </span>
                 </div>
@@ -285,9 +285,9 @@ export function AnnotatedFeedbackView({
                         key={idx}
                         type="button"
                         onClick={() => setSelectedIdx(idx)}
-                        className={`px-2 py-0.5 rounded text-[11px] font-semibold cursor-pointer ${
+                        className={`px-2 py-0.5 rounded text-xs font-semibold cursor-pointer ${
                           idx === safeSelectedIdx
-                            ? "bg-slate-900 text-white"
+                            ? "bg-indigo-600 text-white"
                             : "bg-slate-100 text-slate-600 hover:bg-slate-200"
                         }`}
                       >
@@ -307,11 +307,11 @@ export function AnnotatedFeedbackView({
       ) : (
         <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
           <div className="rounded-xl border border-slate-200 bg-slate-50 p-4 space-y-2">
-            <div className="text-xs font-bold uppercase tracking-wider text-slate-600">Your Submitted Answer</div>
+            <div className="text-xs font-bold text-slate-600">Your Submitted Answer</div>
             <p className="text-sm text-slate-800 leading-7 whitespace-pre-line">{submittedText}</p>
           </div>
           <div className="rounded-xl border border-indigo-200 bg-indigo-50/50 p-4 space-y-2">
-            <div className="text-xs font-bold uppercase tracking-wider text-indigo-800">Band 9.0 Model Rewrite</div>
+            <div className="text-xs font-bold text-indigo-800">Band 9.0 Model Rewrite</div>
             <p className="text-sm text-slate-900 leading-7 whitespace-pre-line">{band9Rewrite || "—"}</p>
           </div>
         </div>

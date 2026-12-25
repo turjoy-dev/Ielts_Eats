@@ -1,29 +1,40 @@
-# IELTS Eats — Design System (MASTER)
+# IELTS Eats design system
 
-## Visual Direction: Academic Focus & Enterprise Clarity
-Designed for adult IELTS Academic & General Training candidates taking timed 30–60 minute mock tests on a laptop. Calm, distraction-free, high-contrast light mode modeled on official Computer-Delivered IELTS (CBT) clarity enhanced with modern analytics.
+The tokens live in `apps/web/src/app/globals.css`. If this file and the code disagree, the code is right.
 
-## Color Tokens (WCAG AA 4.5:1+ Verified)
-- `--color-primary`: `#4F46E5` (Indigo 600 — primary CTA, active nav, focus ring)
-- `--color-primary-hover`: `#4338CA` (Indigo 700)
-- `--color-surface`: `#FFFFFF` (Cards, exam panes)
-- `--color-background`: `#F8FAFC` (Slate 50 — app canvas)
-- `--color-foreground`: `#0F172A` (Slate 900 — primary text, >15:1 contrast)
-- `--color-muted`: `#F1F5F9` (Slate 100 — subtle containers)
-- `--color-muted-foreground`: `#475569` (Slate 600 — secondary text, >7:1 contrast)
-- `--color-border`: `#E2E8F0` (Slate 200 — clean 1px hairlines)
-- `--color-success`: `#059669` (Emerald 600 — Band 7.0+ & correct answers)
-- `--color-warning`: `#D97706` (Amber 600 — Band 5.5–6.5 & filler/pause alerts)
-- `--color-danger`: `#DC2626` (Red 600 — grammar errors, under-length warnings)
+## Idea
+IELTS has four skills. A tiffin carrier has four stacked tiers. Each skill owns one tier and one enamel colour, and a tier fills as the band score rises. The tiffin on the dashboard (`src/components/Tiffin.tsx`) is the one showpiece. Everything around it stays quiet steel.
 
-## Typography
-- **UI & Headings:** `Plus Jakarta Sans` / `Inter` (system-ui fallback for 100% offline reliability)
-- **Reading Passages & Essays:** Clean 16px–17px, line-height `1.7`, max-width `68ch` for zero eye strain
-- **Timers, Word Counts & Band Scores:** `JetBrains Mono` / tabular-nums (`font-variant-numeric: tabular-nums`)
+## Colour
+| Role | Token | Value |
+| --- | --- | --- |
+| Page | `slate-50` | `#f4f6f7` |
+| Text | `slate-900` | `#151e27` |
+| Secondary text | `slate-600` | `#47535d` |
+| Border | `slate-200` | `#dae0e4` |
+| Primary action, selected state | `indigo-600` | `#1a4fa3` |
+| Listening | `--skill-listening` | `#e9a820` |
+| Reading | `--skill-reading` | `#35884d` |
+| Writing | `--skill-writing` | `#1a4fa3` |
+| Speaking | `--skill-speaking` | `#c8443a` |
 
-## Pre-Delivery UI/UX Checklist
-- Crisp `lucide-react` SVG icons only (no emojis as UI icons)
-- `cursor-pointer` on all interactive controls, smooth 150–200ms transitions
-- Visible focus rings (`focus-visible:ring-2 focus-visible:ring-indigo-600`)
-- Split-screen CBT layout for Reading & Writing with sticky timer header & question navigator
-- Live Local AI Health bar (Ollama, Whisper, TTS) always visible and actionable
+- The Tailwind colour names are kept but remapped. `violet`, `sky`, `blue` and `purple` all resolve to cobalt, `orange` to mustard and `red` to chilli.
+- A skill colour always means that skill. Import it from `src/lib/skills.ts`; do not pick a new one.
+- Text lighter than `slate-500` fails contrast on white. Do not use it for words.
+- No gradients, glows or glass. The steel on the tiffin is the only exception.
+
+## Type
+- Anek Latin and Anek Bangla, self-hosted so the app works offline. One family for both scripts.
+- Page titles 30px, dashboard headline 48px (36px on phones), body 16px, smallest text 13px.
+- Sentence case everywhere. No all-caps labels.
+
+## Shape
+Controls 8 to 10px radius, cards 14px. Cards have a border and no shadow. Shadows are only for things that float, such as menus.
+
+## Motion
+- One load animation: the tiffin stacks and fills (Anime.js).
+- Other motion answers an action: the sidebar highlight and phone menu (Motion), charts (Bklit).
+- Use one animation library per component. Animate transform and opacity only. Turn it off under `prefers-reduced-motion`.
+
+## Words
+Name things the way a learner would: "Listening", "Mistakes", "Submit test". Do not mention databases, engines or model internals. An empty screen says what to do next.

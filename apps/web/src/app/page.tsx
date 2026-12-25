@@ -2,132 +2,58 @@
 
 import Link from "next/link";
 import { useCallback, useEffect, useRef, useState } from "react";
-import {
-  AlertCircle,
-  ArrowRight,
-  Award,
-  BookMarked,
-  BookOpen,
-  CalendarCheck,
-  ClipboardCheck,
-  Flame,
-  Headphones,
-  Mic,
-  PenTool,
-  RefreshCw,
-  Sparkles,
-  Target,
-  TrendingUp,
-} from "lucide-react";
+import { AlertCircle, ArrowRight, RefreshCw } from "lucide-react";
+import { BandTrendChart } from "@/components/BandTrendChart";
+import { Tiffin } from "@/components/Tiffin";
 import { api, type AnalyticsOverview, type DashboardResponse, type PhasedOverviewResponse } from "@/lib/api";
+import { SKILLS, SKILL_BY_KEY, type Skill, type SkillKey } from "@/lib/skills";
 
-function bandBadgeColor(band: number | null): string {
-  if (band === null) return "bg-slate-100 text-slate-500";
-  if (band >= 7.5) return "bg-emerald-100 text-emerald-800";
-  if (band >= 6.5) return "bg-indigo-100 text-indigo-800";
-  if (band >= 5.5) return "bg-amber-100 text-amber-800";
-  return "bg-rose-100 text-rose-800";
+interface NextStep {
+  skill: Skill;
+  heading: string;
+  reason: string;
 }
 
-function DailyGoalRing({ pct, completed, goal }: { pct: number; completed: number; goal: number }) {
-  const radius = 22;
-  const circumference = 2 * Math.PI * radius;
-  const clamped = Math.max(0, Math.min(100, pct));
-  const offset = circumference - (clamped / 100) * circumference;
-  return (
-    <div className="flex items-center gap-3">
-      <svg width="56" height="56" viewBox="0 0 56 56" className="shrink-0" role="img" aria-label={`Daily goal ${clamped}%`}>
-        <circle cx="28" cy="28" r={radius} fill="none" stroke="#e2e8f0" strokeWidth="6" />
-        <circle
-          cx="28"
-          cy="28"
-          r={radius}
-          fill="none"
-          stroke={clamped >= 100 ? "#10b981" : "#4f46e5"}
-          strokeWidth="6"
-          strokeLinecap="round"
-          strokeDasharray={circumference}
-          strokeDashoffset={offset}
-          transform="rotate(-90 28 28)"
-        />
-        <text x="28" y="32" textAnchor="middle" fontSize="11" fontWeight="700" fill="#0f172a">
-          {clamped}%
-        </text>
-      </svg>
-      <div>
-        <div className="text-lg font-bold text-slate-900 tabular-nums">
-          {completed} / {goal}
-        </div>
-        <div className="text-[11px] text-slate-500">sessions today</div>
-      </div>
-    </div>
-  );
-}
-
-function BandTrendSvgChart({
-  points,
-  targetBand,
-}: {
-  points: AnalyticsOverview["band_trend"];
-  targetBand: number;
-}) {
-  if (!points.length) {
-    return (
-      <div className="rounded-xl border border-dashed border-slate-300 bg-slate-50 p-8 text-center space-y-1.5">
-        <TrendingUp className="h-6 w-6 text-slate-400 mx-auto" />
-        <div className="text-sm font-semibold text-slate-700">No graded attempts recorded yet</div>
-        <p className="text-xs text-slate-500">
-          Complete any Reading, Listening, Writing, or Speaking practice to see your real Band 0–9 trajectory here.
-        </p>
-      </div>
-    );
+/** What to do now: the first skill never tried, otherwise the lowest one. */
+function pickNextStep(
+  bands: Record<SkillKey, number | null>,
+  attempts: Record<SkillKey, number>,
+  target: number,
+): NextStep {
+  const untried = SKILLS.filter((s) => attempts[s.key] === 0);
+  if (untried.length === SKILLS.length) {
+    return {
+      skill: untried[0],
+      heading: "Start with one listening test",
+      reason: `One test in each skill gives you a starting band, and shows how far you are from ${target.toFixed(1)}.`,
+    };
   }
+  if (untried.length > 0) {
+    const names = untried.map((s) => s.name.toLowerCase());
+    const list = names.length === 1 ? names[0] : `${names.slice(0, -1).join(", ")} and ${names.at(-1)}`;
+    return {
+      skill: untried[0],
+      heading: `Try ${untried[0].name.toLowerCase()} next`,
+      reason: `You still need a first score in ${list}. After that we can work out your overall band.`,
+    };
+  }
+  const lowest = SKILLS.reduce((low, s) => ((bands[s.key] ?? 0) < (bands[low.key] ?? 0) ? s : low));
+  const band = bands[lowest.key] ?? 0;
+  return band >= target
+    ? {
+        skill: lowest,
+        heading: `Keep ${lowest.name.toLowerCase()} warm`,
+        reason: `Every skill is at your target of ${target.toFixed(1)} or above. ${lowest.name} is the closest to slipping, at ${band.toFixed(1)}.`,
+      }
+    : {
+        skill: lowest,
+        heading: `Work on ${lowest.name.toLowerCase()} next`,
+        reason: `It is your lowest skill at ${band.toFixed(1)}. Your target is ${target.toFixed(1)}.`,
+      };
+}
 
-  const W = 560;
-  const H = 180;
-  const padX = 36;
-  const padY = 20;
-  const plotW = W - padX * 2;
-  const plotH = H - padY * 2;
-
-  const yFor = (band: number) => padY + plotH - (Math.max(0, Math.min(9, band)) / 9) * plotH;
-  const xFor = (i: number) => (points.length === 1 ? padX + plotW / 2 : padX + (i / (points.length - 1)) * plotW);
-
-  const polyPoints = points.map((p, i) => `${xFor(i).toFixed(1)},${yFor(p.band).toFixed(1)}`).join(" ");
-  const targetY = yFor(targetBand);
-
-  return (
-    <svg viewBox={`0 0 ${W} ${H}`} className="w-full h-auto" role="img" aria-label="Chronological IELTS Band Trend Chart">
-      {[3, 5, 7, 9].map((tick) => {
-        const y = yFor(tick);
-        return (
-          <g key={tick}>
-            <line x1={padX} y1={y} x2={W - padX} y2={y} stroke="#e2e8f0" strokeDasharray="3 3" />
-            <text x="8" y={y + 3} fontSize="10" fill="#64748b">
-              {tick}.0
-            </text>
-          </g>
-        );
-      })}
-      {/* Target Band dashed reference line */}
-      <line x1={padX} y1={targetY} x2={W - padX} y2={targetY} stroke="#10b981" strokeWidth="1.5" strokeDasharray="5 4" />
-      <text x={W - padX - 68} y={Math.max(12, targetY - 4)} fontSize="9.5" fill="#047857" fontWeight="600">
-        Target {targetBand.toFixed(1)}
-      </text>
-
-      {points.length > 1 && (
-        <polyline fill="none" stroke="#4f46e5" strokeWidth="2.5" strokeLinejoin="round" points={polyPoints} />
-      )}
-
-      {points.map((p, i) => (
-        <g key={`${p.timestamp}-${i}`}>
-          <circle cx={xFor(i)} cy={yFor(p.band)} r="4" fill="#4f46e5" stroke="#ffffff" strokeWidth="1.5">
-            <title>{`${p.date} • ${p.module.toUpperCase()} • Band ${p.band.toFixed(1)} (${p.label})`}</title>
-          </circle>
-        </g>
-      ))}
-    </svg>
-  );
+function plural(n: number, word: string) {
+  return `${n.toLocaleString()} ${word}${n === 1 ? "" : "s"}`;
 }
 
 export default function DashboardPage() {
@@ -196,56 +122,40 @@ export default function DashboardPage() {
 
   if (loading) {
     return (
-      <div className="space-y-6 animate-pulse">
-        <div className="h-28 rounded-2xl bg-slate-200" />
-        <div className="grid grid-cols-1 md:grid-cols-4 gap-4">
-          {[1, 2, 3, 4].map((i) => (
-            <div key={i} className="h-32 rounded-2xl bg-slate-200" />
-          ))}
+      <div className="animate-pulse space-y-8" aria-busy="true" aria-label="Loading your dashboard">
+        <div className="grid gap-10 xl:grid-cols-[5fr_6fr]">
+          <div className="space-y-4 self-center">
+            <div className="h-10 w-4/5 rounded-lg bg-slate-200" />
+            <div className="h-5 w-3/5 rounded bg-slate-200" />
+            <div className="h-12 w-52 rounded-xl bg-slate-200" />
+          </div>
+          <div className="h-[432px] rounded-2xl bg-slate-200" />
         </div>
+        <div className="h-32 rounded-2xl bg-slate-200" />
       </div>
     );
   }
 
-  const modules = [
-    {
-      key: "speaking" as const,
-      title: "AI Speaking Studio",
-      subtitle: "Part 1, 2 & 3 Voice Examiner + Inline Markup",
-      href: "/speaking",
-      icon: Mic,
-      accent: "text-indigo-600 bg-indigo-50",
-    },
-    {
-      key: "writing" as const,
-      title: "AI Writing Studio",
-      subtitle: "Task 1 & 2 Rubric + Interactive Line Markup",
-      href: "/writing",
-      icon: PenTool,
-      accent: "text-emerald-600 bg-emerald-50",
-    },
-    {
-      key: "reading" as const,
-      title: "Reading CBT Mock",
-      subtitle: "Split-Screen Passages + Highlighter + Band Score",
-      href: "/reading",
-      icon: BookOpen,
-      accent: "text-amber-600 bg-amber-50",
-    },
-    {
-      key: "listening" as const,
-      title: "Listening CBT Mock",
-      subtitle: "4-Section Multi-Voice Audio + Transcript Review",
-      href: "/listening",
-      icon: Headphones,
-      accent: "text-sky-600 bg-sky-50",
-    },
-  ];
+  const target = analytics?.target_band ?? 7.5;
+  const bands = Object.fromEntries(
+    SKILLS.map((s) => [s.key, data?.module_bands[s.key] ?? analytics?.modules[s.key]?.average_band ?? null]),
+  ) as Record<SkillKey, number | null>;
+  const attempts = Object.fromEntries(
+    SKILLS.map((s) => [s.key, analytics?.modules[s.key]?.attempts ?? data?.counts[s.key] ?? 0]),
+  ) as Record<SkillKey, number>;
+  const next = pickNextStep(bands, attempts, target);
+  const goal = analytics?.streak.daily_goal_sessions ?? 2;
+  const doneToday = analytics?.streak.today_completed_sessions ?? 0;
+  const overall = analytics?.overall_band ?? null;
+  const weakest = analytics?.weakest_area;
 
   return (
-    <div className="space-y-6">
+    <div className="space-y-8">
       {loadError && (
-        <div className="rounded-xl border border-rose-200 bg-rose-50 px-4 py-3 text-sm text-rose-800 flex items-center justify-between gap-3">
+        <div
+          role="alert"
+          className="flex items-center justify-between gap-3 rounded-xl border border-rose-200 bg-rose-50 px-4 py-3 text-sm text-rose-800"
+        >
           <span className="flex items-center gap-2">
             <AlertCircle className="h-4 w-4 shrink-0" />
             {loadError}
@@ -253,345 +163,225 @@ export default function DashboardPage() {
           <button
             type="button"
             onClick={loadDashboard}
-            className="inline-flex items-center gap-1 rounded-lg bg-white border border-rose-200 px-3 py-1 text-xs font-semibold text-rose-800 hover:bg-rose-100 cursor-pointer"
+            className="inline-flex min-h-10 items-center gap-1.5 rounded-lg border border-rose-200 bg-white px-3 text-sm font-semibold text-rose-800 hover:bg-rose-100 cursor-pointer"
           >
-            <RefreshCw className="h-3.5 w-3.5" /> Retry
+            <RefreshCw className="h-4 w-4" /> Try again
           </button>
         </div>
       )}
 
-      {/* Hero Header */}
-      <section className="rounded-2xl bg-white border border-slate-200 p-6 flex flex-col md:flex-row md:items-center md:justify-between gap-4 shadow-xs">
-        <div className="space-y-1">
-          <div className="inline-flex items-center gap-1.5 text-xs font-semibold text-indigo-700 bg-indigo-50 px-2.5 py-1 rounded-full">
-            <Sparkles className="h-3.5 w-3.5" />
-            {data?.profile.exam_type || "Academic"} Track • Live SQLite Analytics
+      <section className="grid items-center gap-x-12 gap-y-8 xl:grid-cols-[5fr_6fr]">
+        <div>
+          <h1 className="text-4xl font-semibold leading-[1.08] text-slate-900 sm:text-5xl">{next.heading}</h1>
+          <p className="mt-4 max-w-md text-lg leading-relaxed text-slate-700">{next.reason}</p>
+          <div className="mt-7 flex flex-wrap items-center gap-3">
+            <Link
+              href={next.skill.href}
+              className="group inline-flex min-h-12 items-center gap-2 rounded-xl bg-indigo-600 px-5 text-base font-semibold text-white transition-colors hover:bg-indigo-700"
+            >
+              {next.skill.action}
+              <ArrowRight className="h-4 w-4 transition-transform duration-200 group-hover:translate-x-0.5" />
+            </Link>
+            <Link
+              href="/planner"
+              className="inline-flex min-h-12 items-center rounded-xl border border-slate-300 bg-white px-5 text-base font-medium text-slate-900 transition-colors hover:border-slate-400"
+            >
+              See today&apos;s plan
+            </Link>
           </div>
-          <h1 className="text-2xl font-bold text-slate-900 tracking-tight">
-            Welcome back, {data?.profile.name || "IELTS Candidate"}
-          </h1>
-          <p className="text-sm text-slate-600">
-            Every KPI, trend line, and weak-area recommendation below is computed strictly from your persisted practice history.
-          </p>
+          {overall !== null && (
+            <p className="mt-8 text-base text-slate-700">
+              Your overall band is <strong className="font-semibold text-slate-900">{overall.toFixed(1)}</strong>, from{" "}
+              {plural(analytics?.total_attempts ?? 0, "test")}.
+            </p>
+          )}
         </div>
-        <div className="flex flex-wrap items-center gap-2 shrink-0">
-          <Link
-            href="/planner"
-            className="inline-flex items-center gap-1.5 rounded-xl bg-indigo-600 px-4 py-2.5 text-xs font-semibold text-white hover:bg-indigo-700"
-          >
-            <CalendarCheck className="h-4 w-4" /> Today&apos;s Study Plan
-          </Link>
-          <Link
-            href="/mock-exam"
-            className="inline-flex items-center gap-1.5 rounded-xl border border-slate-300 bg-white px-4 py-2.5 text-xs font-semibold text-slate-800 hover:bg-slate-50"
-          >
-            <ClipboardCheck className="h-4 w-4 text-indigo-600" /> Full Mock Hub
-          </Link>
-        </div>
+        <Tiffin bands={bands} attempts={attempts} targetBand={target} />
       </section>
 
-      {/* Closed-Loop Phased Coaching Strip */}
-      {phased && (
-        <section
-          className={`rounded-2xl border px-5 py-3.5 flex flex-wrap items-center justify-between gap-3 shadow-xs ${
-            phased.checkpoint_gate.status === "due_now"
-              ? "bg-emerald-50 border-emerald-200"
-              : "bg-indigo-50/50 border-indigo-200/80"
-          }`}
-        >
-          <div className="flex flex-wrap items-center gap-2.5 text-xs">
-            <span
-              className={`px-2.5 py-0.5 rounded-full font-bold uppercase ${
-                phased.checkpoint_gate.status === "due_now"
-                  ? "bg-emerald-600 text-white"
-                  : phased.active_phase
-                  ? "bg-indigo-600 text-white"
-                  : "bg-amber-100 text-amber-800"
-              }`}
-            >
-              {phased.checkpoint_gate.status === "due_now"
-                ? `${phased.active_phase?.phase_code} Checkpoint Due`
-                : phased.active_phase
-                ? `${phased.active_phase.phase_code} Active • ${phased.active_phase.completion_pct}%`
-                : phased.diagnostic_status === "completed"
-                ? "Diagnostic Ready"
-                : "Diagnostic Pending"}
-            </span>
-            <span className="text-slate-700 font-medium">
-              {phased.active_phase
-                ? `Focus: ${phased.active_phase.focus_modules
-                    .map((m) => m[0].toUpperCase() + m.slice(1))
-                    .join(" & ")} • ${phased.checkpoint_gate.reason}`
-                : phased.checkpoint_gate.reason}
-            </span>
+      <section
+        aria-label="Your progress"
+        className="grid divide-y divide-slate-200 rounded-2xl border border-slate-200 bg-white sm:grid-cols-3 sm:divide-x sm:divide-y-0"
+      >
+        <div className="p-5">
+          <div className="flex items-center justify-between gap-2">
+            <h2 className="text-sm text-slate-600">Tests today</h2>
+            <label className="flex items-center gap-2 text-sm text-slate-600">
+              Goal
+              <select
+                aria-label="Daily goal, tests per day"
+                disabled={savingGoal}
+                value={goalInput}
+                onChange={(e) => handleGoalChange(Number(e.target.value))}
+                className="min-h-8 rounded-lg border border-slate-300 bg-white px-2 text-sm font-medium text-slate-900 cursor-pointer disabled:opacity-60"
+              >
+                {[1, 2, 3, 4, 5].map((n) => (
+                  <option key={n} value={n}>
+                    {n} a day
+                  </option>
+                ))}
+              </select>
+            </label>
           </div>
-          <Link
-            href="/planner"
-            className="inline-flex items-center gap-1 text-xs font-bold text-indigo-700 hover:text-indigo-900 shrink-0"
-          >
-            Open Phased Coaching <ArrowRight className="h-3.5 w-3.5" />
-          </Link>
-        </section>
-      )}
-
-      {/* 4 Real-Data KPI Cards */}
-      <section className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
-        <div className="rounded-2xl bg-white border border-slate-200 p-5 shadow-xs space-y-1">
-          <div className="text-xs font-bold uppercase tracking-wider text-slate-500 flex items-center gap-1.5">
-            <Award className="h-4 w-4 text-indigo-600" /> Overall Band (0.5)
-          </div>
-          <div className="text-3xl font-bold text-indigo-700 tabular-nums">
-            {analytics?.overall_band !== null && analytics?.overall_band !== undefined
-              ? analytics.overall_band.toFixed(1)
-              : "—"}
-          </div>
-          <div className="text-xs text-slate-500">
-            Target: <strong className="text-slate-700">{(analytics?.target_band ?? 7.5).toFixed(1)}</strong> •{" "}
-            {analytics?.total_attempts ?? 0} total graded attempts
+          <p className="mt-2 text-3xl font-semibold text-slate-900 tabular-nums">
+            {doneToday} <span className="text-lg font-normal text-slate-600">of {goal}</span>
+          </p>
+          <div className="mt-3 flex gap-1.5" aria-hidden="true">
+            {Array.from({ length: goal }, (_, i) => (
+              <span key={i} className="h-2 flex-1 overflow-hidden rounded-full bg-slate-200">
+                <span
+                  className="block h-full origin-left rounded-full bg-emerald-500 transition-transform duration-500"
+                  style={{ transform: `scaleX(${i < doneToday ? 1 : 0})` }}
+                />
+              </span>
+            ))}
           </div>
         </div>
-
-        <div className="rounded-2xl bg-white border border-slate-200 p-5 shadow-xs space-y-1">
-          <div className="text-xs font-bold uppercase tracking-wider text-slate-500 flex items-center gap-1.5">
-            <Flame className="h-4 w-4 text-orange-500" /> Active Study Streak
-          </div>
-          <div className="text-3xl font-bold text-slate-900 tabular-nums">
+        <div className="p-5">
+          <h2 className="text-sm text-slate-600">Study streak</h2>
+          <p className="mt-2 text-3xl font-semibold text-slate-900 tabular-nums">
             {analytics?.streak.current_streak_days ?? 0}{" "}
-            <span className="text-base font-semibold text-slate-500">
+            <span className="text-lg font-normal text-slate-600">
               {analytics?.streak.current_streak_days === 1 ? "day" : "days"}
             </span>
-          </div>
-          <div className="text-xs text-slate-500">
-            {analytics?.streak.active_days_total ?? 0} active study day(s) recorded
-          </div>
+          </p>
+          <p className="mt-2 text-sm text-slate-600">
+            {analytics?.streak.active_days_total
+              ? `${plural(analytics.streak.active_days_total, "study day")} so far`
+              : "Finish a test today to begin one"}
+          </p>
         </div>
-
-        <div className="rounded-2xl bg-white border border-slate-200 p-5 shadow-xs space-y-2">
-          <div className="flex items-center justify-between text-xs font-bold uppercase tracking-wider text-slate-500">
-            <span>Daily Goal</span>
-            <select
-              aria-label="Daily Session Goal"
-              disabled={savingGoal}
-              value={goalInput}
-              onChange={(e) => handleGoalChange(Number(e.target.value))}
-              className="rounded border border-slate-200 bg-slate-50 px-1.5 py-0.5 text-[11px] font-semibold text-slate-700 cursor-pointer"
-            >
-              {[1, 2, 3, 4, 5].map((n) => (
-                <option key={n} value={n}>
-                  {n}/day
-                </option>
-              ))}
-            </select>
-          </div>
-          <DailyGoalRing
-            pct={analytics?.streak.goal_progress_pct ?? 0}
-            completed={analytics?.streak.today_completed_sessions ?? 0}
-            goal={analytics?.streak.daily_goal_sessions ?? 2}
-          />
-        </div>
-
-        <div className="rounded-2xl bg-white border border-slate-200 p-5 shadow-xs space-y-1">
-          <div className="text-xs font-bold uppercase tracking-wider text-slate-500 flex items-center gap-1.5">
-            <BookMarked className="h-4 w-4 text-emerald-600" /> Vocab Mastered
-          </div>
-          <div className="text-3xl font-bold text-emerald-700 tabular-nums">
-            {analytics?.vocab.mastered_count ?? 0}
-          </div>
-          <div className="text-xs text-slate-500">
-            {analytics?.vocab.due_reviews ?? 0} due today • {analytics?.vocab.total_items ?? 0} in DB
-          </div>
-        </div>
+        <Link href="/vocabulary" className="group p-5 transition-colors hover:bg-slate-50 sm:rounded-r-2xl">
+          <h2 className="text-sm text-slate-600">Words learned</h2>
+          <p className="mt-2 text-3xl font-semibold text-slate-900 tabular-nums">
+            {(analytics?.vocab.mastered_count ?? 0).toLocaleString()}{" "}
+            <span className="text-lg font-normal text-slate-600">
+              of {(analytics?.vocab.total_items ?? 0).toLocaleString()}
+            </span>
+          </p>
+          <p className="mt-2 text-sm text-slate-600 group-hover:text-slate-900">
+            {analytics?.vocab.due_reviews
+              ? `${plural(analytics.vocab.due_reviews, "word")} to review today`
+              : "Nothing to review today"}
+          </p>
+        </Link>
       </section>
 
-      {/* Band Trend Chart + 4-Module Breakdown + Weak-Area Spotlight */}
-      <section className="grid grid-cols-1 lg:grid-cols-12 gap-5">
-        <div className="lg:col-span-7 rounded-2xl bg-white border border-slate-200 p-5 space-y-3 shadow-xs">
-          <div className="flex items-center justify-between">
-            <div>
-              <h2 className="text-sm font-bold text-slate-900">Real Band Score Trajectory (Last 30 Attempts)</h2>
-              <p className="text-xs text-slate-500">Hover points to inspect date, module, and graded band.</p>
-            </div>
-            <span className="text-xs font-semibold text-indigo-700 tabular-nums">
-              {analytics?.band_trend.length ?? 0} data point(s)
-            </span>
+      <section className="grid gap-5 lg:grid-cols-[2fr_1fr]">
+        <div className="min-w-0 rounded-2xl border border-slate-200 bg-white p-5 sm:p-6">
+          <div className="mb-4 flex flex-wrap items-center justify-between gap-x-4 gap-y-1">
+            <h2 className="text-lg font-semibold text-slate-900">Band scores over time</h2>
+            {(analytics?.band_trend.length ?? 0) > 1 && (
+              <p className="flex items-center gap-2 text-sm text-slate-600">
+                <span aria-hidden="true" className="w-5 border-t-2 border-dashed border-slate-400" />
+                Target {target.toFixed(1)}
+              </p>
+            )}
           </div>
-          <BandTrendSvgChart
-            points={analytics?.band_trend || []}
-            targetBand={analytics?.target_band ?? 7.5}
-          />
+          <BandTrendChart points={analytics?.band_trend ?? []} targetBand={target} />
         </div>
 
-        <div className="lg:col-span-5 space-y-4">
-          {/* 4-Module Breakdown Bars */}
-          <div className="rounded-2xl bg-white border border-slate-200 p-5 space-y-3 shadow-xs">
-            <h2 className="text-sm font-bold text-slate-900">4-Module Breakdown</h2>
-            <div className="space-y-2.5">
-              {(["listening", "reading", "writing", "speaking"] as const).map((mod) => {
-                const st = analytics?.modules[mod];
-                const avg = st?.average_band ?? null;
-                const pct = avg !== null ? Math.round((avg / 9) * 100) : 0;
-                return (
-                  <div key={mod} className="space-y-1">
-                    <div className="flex items-center justify-between text-xs">
-                      <span className="font-semibold capitalize text-slate-800">{mod}</span>
-                      <span className="text-slate-600 tabular-nums">
-                        {avg !== null
-                          ? `Avg ${avg.toFixed(1)} • Best ${st?.best_band != null ? st.best_band.toFixed(1) : "—"}`
-                          : "Not tested"}{" "}
-                        ({st?.attempts ?? 0})
-                      </span>
-                    </div>
-                    <div className="h-2 rounded-full bg-slate-100 overflow-hidden">
-                      <div
-                        className="h-full rounded-full bg-indigo-600 transition-all"
-                        style={{ width: `${pct}%` }}
-                      />
-                    </div>
-                  </div>
-                );
-              })}
-            </div>
-          </div>
-
-          {/* Weak-Area Spotlight */}
-          {analytics?.weakest_area && (
-            <div className="rounded-2xl bg-amber-50/70 border border-amber-200 p-5 space-y-2.5">
-              <div className="flex items-center justify-between">
-                <span className="text-xs font-bold uppercase tracking-wider text-amber-800 flex items-center gap-1.5">
-                  <Target className="h-4 w-4 text-amber-600" /> Weak-Area Spotlight
-                </span>
-                {analytics.weakest_area.current_band !== null && (
-                  <span className="text-xs font-bold px-2 py-0.5 rounded-full bg-amber-200 text-amber-950 tabular-nums">
-                    Band {analytics.weakest_area.current_band.toFixed(1)}
-                  </span>
-                )}
-              </div>
-              <div className="text-sm font-bold text-slate-900">{analytics.weakest_area.criterion}</div>
-              <p className="text-xs text-slate-700 leading-relaxed">{analytics.weakest_area.recommendation}</p>
-              <div className="flex flex-wrap items-center gap-4 pt-0.5">
-                <Link
-                  href={analytics.weakest_area.href}
-                  className="inline-flex items-center gap-1.5 text-xs font-bold text-indigo-700 hover:text-indigo-900"
-                >
-                  Practice Weakest Area Now <ArrowRight className="h-3.5 w-3.5" />
+        <div className="flex flex-col gap-5">
+          {weakest && (analytics?.total_attempts ?? 0) > 0 && (
+            <div className="flex flex-1 flex-col rounded-2xl border border-slate-200 bg-white p-5 sm:p-6">
+              <h2 className="text-lg font-semibold text-slate-900">Where to gain marks</h2>
+              <p className="mt-3 text-base font-medium text-slate-900">
+                {weakest.criterion}
+                {weakest.current_band !== null && `, band ${weakest.current_band.toFixed(1)}`}
+              </p>
+              <p className="mt-1 text-sm leading-relaxed text-slate-700">{weakest.recommendation}</p>
+              <div className="mt-auto flex flex-wrap gap-x-5 pt-4 text-sm font-semibold">
+                <Link href={weakest.href} className="inline-flex min-h-10 items-center text-indigo-700 hover:underline">
+                  Practise this
                 </Link>
-                <Link
-                  href="/mistakes"
-                  className="inline-flex items-center gap-1.5 text-xs font-bold text-rose-700 hover:text-rose-900"
-                >
-                  Open Smart Mistake Bank <ArrowRight className="h-3.5 w-3.5" />
+                <Link href="/mistakes" className="inline-flex min-h-10 items-center text-indigo-700 hover:underline">
+                  Review mistakes
                 </Link>
               </div>
             </div>
           )}
+          {phased && (
+            <Link
+              href="/planner"
+              className={`group rounded-2xl border p-5 transition-colors sm:p-6 ${
+                phased.checkpoint_gate.status === "due_now"
+                  ? "border-emerald-300 bg-emerald-50 hover:border-emerald-400"
+                  : "border-slate-200 bg-white hover:border-slate-400"
+              }`}
+            >
+              <h2 className="text-lg font-semibold text-slate-900">
+                {phased.checkpoint_gate.status === "due_now"
+                  ? "Checkpoint test is due"
+                  : phased.active_phase
+                    ? `Phase ${phased.active_phase.phase_code}, ${phased.active_phase.completion_pct}% done`
+                    : phased.diagnostic_status === "completed"
+                      ? "Your coaching plan is ready"
+                      : "Coaching plan"}
+              </h2>
+              <p className="mt-1 text-sm leading-relaxed text-slate-700">
+                {phased.active_phase &&
+                  `Focus on ${phased.active_phase.focus_modules
+                    .map((m) => SKILL_BY_KEY[m as SkillKey]?.name.toLowerCase() ?? m)
+                    .join(" and ")}. `}
+                {phased.checkpoint_gate.reason}
+              </p>
+            </Link>
+          )}
         </div>
       </section>
 
-      {/* 1-3-7 Active Recall Vocabulary Course Promo Strip */}
-      <section className="rounded-2xl vocab-3d-hero-glass text-white p-5 flex flex-col md:flex-row md:items-center justify-between gap-4">
-        <div className="space-y-1">
-          <div className="inline-flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-wider text-sky-300">
-            <Sparkles className="h-3.5 w-3.5 text-amber-300" /> 3D Active Recall Course
-          </div>
-          <h2 className="text-lg font-extrabold tracking-tight">
-            7–30 Day 1–3–7 Vocabulary &amp; Paragraph Mastery Studio
-          </h2>
-          <p className="text-xs text-indigo-100">
-            3D flip flashcards, strictly optionless 24h IELTS Cloze paragraphs, and Day 3 &amp; Day 7 AI Examiner paragraph audits with Bangla coaching.
+      <section className="flex flex-col justify-between gap-5 rounded-2xl bg-indigo-900 p-6 text-white md:flex-row md:items-center sm:p-8">
+        <div>
+          <h2 className="text-2xl font-semibold">Learn words that stay learned</h2>
+          <p className="mt-2 max-w-2xl text-base leading-relaxed text-indigo-100">
+            Meet new words on day 1, use them in a paragraph on day 3, and prove them again on day 7. Meanings and
+            coaching come in Bangla too.
           </p>
         </div>
         <Link
           href="/vocab-course"
-          className="inline-flex items-center gap-2 rounded-xl bg-white text-slate-900 px-5 py-2.5 text-xs font-extrabold hover:bg-indigo-50 transition shadow-md shrink-0 self-start md:self-auto"
+          className="inline-flex min-h-12 shrink-0 items-center self-start rounded-xl bg-white px-5 text-base font-semibold text-indigo-900 transition-colors hover:bg-indigo-100 md:self-auto"
         >
-          Launch 1–3–7 Vocab Course <ArrowRight className="h-4 w-4 text-indigo-600" />
+          Open the 1-3-7 course
         </Link>
       </section>
 
-      {/* 4 Module Launch Cards */}
-      <section className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
-        {modules.map((m) => {
-          const Icon = m.icon;
-          const band = data?.module_bands[m.key] ?? null;
-          const count = data?.counts[m.key] ?? 0;
-          return (
-            <Link
-              key={m.key}
-              href={m.href}
-              className="group rounded-2xl bg-white border border-slate-200 p-5 hover:border-indigo-300 hover:shadow-md transition-all flex flex-col justify-between gap-4 cursor-pointer"
-            >
-              <div className="flex items-start justify-between">
-                <div className={`h-10 w-10 rounded-xl flex items-center justify-center ${m.accent}`}>
-                  <Icon className="h-5 w-5" />
-                </div>
-                <span className={`px-2.5 py-1 rounded-full text-xs font-bold tabular-nums ${bandBadgeColor(band)}`}>
-                  {band !== null ? `Band ${band.toFixed(1)}` : "Not Tested"}
-                </span>
-              </div>
-              <div>
-                <h2 className="font-semibold text-slate-900 group-hover:text-indigo-700 transition-colors">
-                  {m.title}
-                </h2>
-                <p className="text-xs text-slate-500 mt-1 leading-relaxed">{m.subtitle}</p>
-              </div>
-              <div className="flex items-center justify-between text-xs pt-2 border-t border-slate-100">
-                <span className="text-slate-500 tabular-nums">{count} completed</span>
-                <span className="font-semibold text-indigo-600 flex items-center gap-1 group-hover:translate-x-0.5 transition-transform">
-                  Start <ArrowRight className="h-3.5 w-3.5" />
-                </span>
-              </div>
-            </Link>
-          );
-        })}
-      </section>
-
-      {/* Recent Activity Table */}
-      <section className="rounded-2xl bg-white border border-slate-200 p-6 space-y-3 shadow-xs">
-        <div className="flex items-center justify-between">
-          <h2 className="text-base font-bold text-slate-900">Recent Practice Activity</h2>
-          <Link href="/planner" className="text-xs font-semibold text-indigo-600 hover:underline">
-            View Adaptive Roadmap →
-          </Link>
-        </div>
+      <section>
+        <h2 className="text-lg font-semibold text-slate-900">Recent practice</h2>
         {!analytics?.recent_activity.length ? (
-          <p className="text-sm text-slate-500 py-4">
-            No completed sessions yet. Launch any module above to log your first real IELTS score.
+          <p className="mt-2 text-base text-slate-600">
+            Finished tests appear here with their band and a link to the full report.
           </p>
         ) : (
-          <div className="overflow-x-auto">
-            <table className="w-full text-sm text-left">
-              <thead className="bg-slate-50 text-xs uppercase text-slate-500">
-                <tr>
-                  <th className="px-3 py-2">Date</th>
-                  <th className="px-3 py-2">Module</th>
-                  <th className="px-3 py-2">Session</th>
-                  <th className="px-3 py-2">Detail</th>
-                  <th className="px-3 py-2">Band</th>
-                  <th className="px-3 py-2 text-right">Review</th>
-                </tr>
-              </thead>
-              <tbody>
-                {analytics.recent_activity.map((act, idx) => (
-                  <tr key={`${act.timestamp}-${idx}`} className="border-t border-slate-100">
-                    <td className="px-3 py-2.5 text-xs text-slate-500 tabular-nums">{act.date}</td>
-                    <td className="px-3 py-2.5">
-                      <span className="text-[11px] font-bold uppercase px-2 py-0.5 rounded bg-slate-100 text-slate-700">
-                        {act.module}
-                      </span>
-                    </td>
-                    <td className="px-3 py-2.5 font-medium text-slate-900 max-w-xs truncate">{act.label}</td>
-                    <td className="px-3 py-2.5 text-xs text-slate-600">{act.detail}</td>
-                    <td className="px-3 py-2.5 font-bold text-indigo-700 tabular-nums">{act.band.toFixed(1)}</td>
-                    <td className="px-3 py-2.5 text-right">
-                      <Link href={act.href} className="text-xs font-semibold text-indigo-600 hover:underline">
-                        {act.report_id ? "Open Report →" : "Practice →"}
-                      </Link>
-                    </td>
-                  </tr>
-                ))}
-              </tbody>
-            </table>
-          </div>
+          <ul className="mt-3 divide-y divide-slate-200 rounded-2xl border border-slate-200 bg-white">
+            {analytics.recent_activity.map((act, idx) => (
+              <li key={`${act.timestamp}-${idx}`}>
+                <Link
+                  href={act.href}
+                  className="flex items-center gap-4 px-4 py-3 transition-colors hover:bg-slate-50 sm:px-6"
+                >
+                  <span
+                    aria-hidden="true"
+                    className="h-8 w-1.5 shrink-0 rounded-full"
+                    style={{ backgroundColor: SKILL_BY_KEY[act.module].color }}
+                  />
+                  <span className="min-w-0 flex-1">
+                    <span className="block truncate text-base font-medium text-slate-900">{act.label}</span>
+                    <span className="block truncate text-sm text-slate-600">
+                      {SKILL_BY_KEY[act.module].name}, {act.date}
+                      {act.detail && <span className="hidden sm:inline">. {act.detail}</span>}
+                    </span>
+                  </span>
+                  <span className="hidden text-sm font-medium text-indigo-700 sm:block">
+                    {act.report_id ? "Open report" : "Practise again"}
+                  </span>
+                  <span className="w-10 text-right text-xl font-semibold text-slate-900 tabular-nums">
+                    {act.band.toFixed(1)}
+                  </span>
+                </Link>
+              </li>
+            ))}
+          </ul>
         )}
       </section>
     </div>

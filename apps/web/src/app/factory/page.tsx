@@ -408,12 +408,9 @@ export default function MockFactoryPage() {
     <div className="space-y-6">
       <div className="flex flex-col md:flex-row md:items-center justify-between gap-4">
         <div>
-          <h1 className="text-2xl font-bold text-slate-900 flex items-center gap-2">
-            <Database className="h-6 w-6 text-indigo-600" />
-            Question Bank Studio &amp; Mock Factory
-          </h1>
-          <p className="text-sm text-slate-600">
-            Build unlimited Cambridge-difficulty tests from open-license academic APIs (Wikipedia CC-BY-SA, arXiv OA, World Bank Open Data) or import your local study files—strictly validated before saving to <code className="font-mono text-xs">data/question_bank.db</code>.
+          <h1 className="text-3xl font-semibold text-slate-900">Question bank</h1>
+          <p className="mt-1 max-w-2xl text-base text-slate-600">
+            Add new tests from open sources or your own files. Each one is checked before it is saved.
           </p>
         </div>
         <Link
@@ -421,8 +418,8 @@ export default function MockFactoryPage() {
           className="inline-flex items-center gap-2 rounded-xl bg-indigo-50 border border-indigo-200 px-4 py-2 text-xs font-bold text-indigo-700 hover:bg-indigo-100 self-start shrink-0"
         >
           <ClipboardCheck className="h-4 w-4" />
-          Open Mock Exam Hub ({stats?.mock_bundles_count ?? 0}{" "}
-          {(stats?.mock_bundles_count ?? 0) === 1 ? "Bundle" : "Bundles"})
+          Full mocks ({stats?.mock_bundles_count ?? 0}{" "}
+          {(stats?.mock_bundles_count ?? 0) === 1 ? "exam" : "exams"})
         </Link>
       </div>
 
@@ -445,25 +442,25 @@ export default function MockFactoryPage() {
       {/* Live Unified Bank Stats */}
       <div className="grid grid-cols-2 lg:grid-cols-4 gap-4">
         <div className="rounded-2xl bg-white border border-slate-200 p-4 shadow-xs">
-          <div className="text-xs font-bold uppercase text-slate-500">Reading Bank</div>
-          <div className="text-2xl font-bold text-amber-700 tabular-nums mt-0.5">{stats?.reading.total_tests ?? "—"}</div>
-          <div className="text-xs text-slate-500">Total Qs: {stats?.reading.total_questions ?? 0}</div>
+          <div className="text-sm text-slate-600">Reading</div>
+          <div className="text-2xl font-bold text-slate-900 tabular-nums mt-0.5">{stats?.reading.total_tests ?? "—"}</div>
+          <div className="text-xs text-slate-500">Questions: {stats?.reading.total_questions ?? 0}</div>
         </div>
         <div className="rounded-2xl bg-white border border-slate-200 p-4 shadow-xs">
-          <div className="text-xs font-bold uppercase text-slate-500">Listening Bank</div>
-          <div className="text-2xl font-bold text-sky-700 tabular-nums mt-0.5">{stats?.listening.total_tests ?? "—"}</div>
-          <div className="text-xs text-slate-500">Total Qs: {stats?.listening.total_questions ?? 0}</div>
+          <div className="text-sm text-slate-600">Listening</div>
+          <div className="text-2xl font-bold text-slate-900 tabular-nums mt-0.5">{stats?.listening.total_tests ?? "—"}</div>
+          <div className="text-xs text-slate-500">Questions: {stats?.listening.total_questions ?? 0}</div>
         </div>
         <div className="rounded-2xl bg-white border border-slate-200 p-4 shadow-xs">
-          <div className="text-xs font-bold uppercase text-slate-500">Writing Bank</div>
-          <div className="text-2xl font-bold text-indigo-700 tabular-nums mt-0.5">{stats?.writing.total_prompts ?? "—"}</div>
+          <div className="text-sm text-slate-600">Writing</div>
+          <div className="text-2xl font-bold text-slate-900 tabular-nums mt-0.5">{stats?.writing.total_prompts ?? "—"}</div>
           <div className="text-xs text-slate-500">
-            T1: {stats?.writing.task_1_count ?? 0} • T2: {stats?.writing.task_2_count ?? 0}
+            Task 1: {stats?.writing.task_1_count ?? 0}, task 2: {stats?.writing.task_2_count ?? 0}
           </div>
         </div>
         <div className="rounded-2xl bg-white border border-slate-200 p-4 shadow-xs">
-          <div className="text-xs font-bold uppercase text-slate-500">Speaking Bank</div>
-          <div className="text-2xl font-bold text-emerald-700 tabular-nums mt-0.5">{stats?.speaking.total_topics ?? "—"}</div>
+          <div className="text-sm text-slate-600">Speaking</div>
+          <div className="text-2xl font-bold text-slate-900 tabular-nums mt-0.5">{stats?.speaking.total_topics ?? "—"}</div>
           <div className="text-xs text-slate-500">
             {(stats?.speaking.part1_questions ?? 0) + (stats?.speaking.part2_cue_cards ?? 0) + (stats?.speaking.part3_questions ?? 0)} total Qs
           </div>
@@ -486,10 +483,10 @@ export default function MockFactoryPage() {
       {/* 4 Studio Tabs */}
       <div className="flex flex-wrap items-center gap-2 border-b border-slate-200 pb-3" role="tablist" aria-label="Content Factory Tabs">
         {[
-          { id: "open_source" as const, label: "1. Build from Real Academic Sources", icon: Globe },
-          { id: "import_file" as const, label: "2. Import Local Study File", icon: FileUp },
-          { id: "manager" as const, label: "3. Question Bank Manager & Bundles", icon: Layers },
-          { id: "scaler" as const, label: "4. Auto-Scale Dataset (5K Vocab & 50 Mocks)", icon: Cpu },
+          { id: "open_source" as const, label: "Build from sources", icon: Globe },
+          { id: "import_file" as const, label: "Import a file", icon: FileUp },
+          { id: "manager" as const, label: "Manage tests", icon: Layers },
+          { id: "scaler" as const, label: "Grow automatically", icon: Cpu },
         ].map((t) => {
           const Icon = t.icon;
           const isRunningBadge = t.id === "scaler" && scalerStatus?.state === "running";
@@ -509,7 +506,7 @@ export default function MockFactoryPage() {
               <Icon className="h-4 w-4" />
               <span>{t.label}</span>
               {isRunningBadge && (
-                <span className="inline-flex items-center gap-1 rounded-full bg-emerald-500/20 px-2 py-0.5 text-[11px] font-bold text-emerald-100">
+                <span className="inline-flex items-center gap-1 rounded-full bg-emerald-500/20 px-2 py-0.5 text-xs font-bold text-emerald-100">
                   <Loader2 className="h-3 w-3 animate-spin" />
                   Live
                 </span>
@@ -525,10 +522,10 @@ export default function MockFactoryPage() {
           <section className="lg:col-span-7 rounded-2xl bg-white border border-slate-200 p-6 space-y-5 shadow-xs">
             <div className="flex items-center gap-2">
               <Sparkles className="h-5 w-5 text-indigo-600" />
-              <h2 className="text-lg font-bold text-slate-900">Open-License Academic Test Builder</h2>
+              <h2 className="text-lg font-bold text-slate-900">Build from open sources</h2>
             </div>
             <p className="text-xs text-slate-600 leading-relaxed">
-              Fetches verified open-license sources (Wikipedia CC-BY-SA, arXiv Open Access abstracts, or World Bank Open Data API v2) and adapts them through your active AI provider + strict validator gate. Zero copyrighted scraping.
+              Takes open-licence sources (Wikipedia CC-BY-SA, arXiv Open Access abstracts, or World Bank Open Data API v2) and turns them into a test with your AI. Nothing copyrighted is used.
             </p>
 
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
@@ -624,7 +621,7 @@ export default function MockFactoryPage() {
                     key={sug}
                     type="button"
                     onClick={() => setOsTopic(sug)}
-                    className="text-[11px] font-semibold px-2.5 py-1 rounded-full bg-slate-100 text-slate-700 hover:bg-indigo-50 hover:text-indigo-700 cursor-pointer"
+                    className="text-xs font-semibold px-2.5 py-1 rounded-full bg-slate-100 text-slate-700 hover:bg-indigo-50 hover:text-indigo-700 cursor-pointer"
                   >
                     {sug}
                   </button>
@@ -639,14 +636,14 @@ export default function MockFactoryPage() {
               className="w-full inline-flex items-center justify-center gap-2 rounded-xl bg-indigo-600 px-5 py-3 text-sm font-semibold text-white hover:bg-indigo-700 disabled:opacity-50 cursor-pointer"
             >
               {building ? <Loader2 className="h-4 w-4 animate-spin" /> : <Sparkles className="h-4 w-4" />}
-              {building ? "Fetching Open Source & Validating..." : "Generate & Validate into Question Bank"}
+              {building ? "Fetching Open Source & Validating..." : "Make this test"}
             </button>
           </section>
 
           <aside className="lg:col-span-5 rounded-2xl bg-white border border-slate-200 p-6 space-y-4 shadow-xs">
             <div className="flex items-center gap-2 font-bold text-slate-900">
               <ShieldCheck className="h-5 w-5 text-emerald-600" />
-              Strict Quality Validator Gate
+              What we check
             </div>
             {lastBuilt ? (
               <div className="space-y-3 text-xs">
@@ -654,29 +651,29 @@ export default function MockFactoryPage() {
                   <div className="font-bold text-emerald-900">PASSED &amp; SAVED TO QUESTION BANK</div>
                   <div className="text-sm font-bold text-slate-900">{lastBuilt.title}</div>
                   <div className="text-emerald-800">
-                    Module: <strong className="uppercase">{lastBuilt.module}</strong> • Items: {lastBuilt.questions_imported} •{" "}
+                    Module: <strong className="capitalize">{lastBuilt.module}</strong>, {lastBuilt.questions_imported} items,{" "}
                     {lastBuilt.difficulty}
                   </div>
                 </div>
                 <div className="rounded-xl bg-slate-50 border border-slate-200 p-3.5 space-y-1">
-                  <div className="font-bold text-slate-700">Verified Source Attribution</div>
+                  <div className="font-bold text-slate-700">Source</div>
                   <div className="text-slate-600 break-words">{lastBuilt.source_attribution}</div>
                 </div>
                 {lastBuilt.validation.warnings.length > 0 && (
                   <div className="rounded-xl bg-amber-50 border border-amber-200 p-3 space-y-1 text-amber-900">
                     <div className="font-bold">Validator Notes</div>
                     {lastBuilt.validation.warnings.map((w, i) => (
-                      <div key={i}>• {w}</div>
+                      <div key={i}>{w}</div>
                     ))}
                   </div>
                 )}
               </div>
             ) : (
               <ul className="space-y-2 text-xs text-slate-600 leading-relaxed">
-                <li>• <strong>Reading:</strong> Enforces labeled Paragraphs A–F, academic length, 0 duplicate prompts, and 100% verbatim passage-backed <code className="font-mono">FILL_BLANK</code> answers.</li>
-                <li>• <strong>Listening:</strong> Verifies multi-speaker turns, classic IELTS distractor corrections, and 100% transcript-backed keys.</li>
-                <li>• <strong>Writing Task 1:</strong> Uses real World Bank Open Data multi-country numeric time series (works even offline once fetched!).</li>
-                <li>• <strong>Speaking:</strong> Guarantees exact 4-bullet Part 2 Cue Cards and zero duplicate questions across the entire bank.</li>
+                <li><strong>Reading:</strong> Enforces labeled Paragraphs A–F, academic length, 0 duplicate prompts, and 100% verbatim passage-backed <code className="font-mono">FILL_BLANK</code> answers.</li>
+                <li><strong>Listening:</strong> Verifies multi-speaker turns, classic IELTS distractor corrections, and 100% transcript-backed keys.</li>
+                <li><strong>Writing Task 1:</strong> Uses real World Bank Open Data multi-country numeric time series (works even offline once fetched!).</li>
+                <li><strong>Speaking:</strong> Guarantees exact 4-bullet Part 2 Cue Cards and zero duplicate questions across the entire bank.</li>
               </ul>
             )}
           </aside>
@@ -689,7 +686,7 @@ export default function MockFactoryPage() {
           <section className="lg:col-span-7 rounded-2xl bg-white border border-slate-200 p-6 space-y-5 shadow-xs">
             <div className="flex items-center gap-2">
               <Upload className="h-5 w-5 text-emerald-600" />
-              <h2 className="text-lg font-bold text-slate-900">Import Your Local Study Files</h2>
+              <h2 className="text-lg font-bold text-slate-900">Import your own files</h2>
             </div>
             <p className="text-xs text-slate-600">
               Upload your own locally saved sample papers or notes (<code className="font-mono">.json</code>, <code className="font-mono">.txt</code>, <code className="font-mono">.md</code>, or <code className="font-mono">.pdf</code>) for personal offline practice. Preview schema validation before saving.
@@ -821,18 +818,18 @@ export default function MockFactoryPage() {
                 {filePreview.validation.errors.length > 0 && (
                   <ul className="space-y-1 text-rose-800 bg-rose-50/50 border border-rose-200 rounded-xl p-3">
                     {filePreview.validation.errors.map((e, i) => (
-                      <li key={i}>• {e}</li>
+                      <li key={i}>{e}</li>
                     ))}
                   </ul>
                 )}
                 {filePreview.validation.warnings.length > 0 && (
                   <ul className="space-y-1 text-amber-800 bg-amber-50/50 border border-amber-200 rounded-xl p-3">
                     {filePreview.validation.warnings.map((w, i) => (
-                      <li key={i}>• {w}</li>
+                      <li key={i}>{w}</li>
                     ))}
                   </ul>
                 )}
-                <pre className="rounded-xl bg-slate-900 text-slate-100 p-3 text-[11px] overflow-x-auto max-h-64">
+                <pre className="rounded-xl bg-slate-900 text-slate-100 p-3 text-xs overflow-x-auto max-h-64">
                   {JSON.stringify(filePreview.parsed_preview, null, 2)}
                 </pre>
               </div>
@@ -852,7 +849,7 @@ export default function MockFactoryPage() {
                 Assemble New Full Mock Exam Bundle (#{(stats?.mock_bundles_count ?? 0) + 1})
               </div>
               <Link href="/mock-exam" className="text-xs font-semibold text-indigo-600 hover:underline">
-                View All Bundles →
+                View all exams
               </Link>
             </div>
 
@@ -940,7 +937,7 @@ export default function MockFactoryPage() {
                     type="button"
                     onClick={() => setMgrFilter(m)}
                     className={`px-3 py-1 rounded-lg text-xs font-semibold capitalize cursor-pointer ${
-                      mgrFilter === m ? "bg-slate-900 text-white" : "bg-slate-100 text-slate-700 hover:bg-slate-200"
+                      mgrFilter === m ? "bg-indigo-600 text-white" : "bg-slate-100 text-slate-700 hover:bg-slate-200"
                     }`}
                   >
                     {m}
@@ -967,18 +964,18 @@ export default function MockFactoryPage() {
                     <div key={itemKey} className="py-3 flex flex-wrap items-center justify-between gap-3">
                       <div className="space-y-0.5 min-w-0">
                         <div className="flex flex-wrap items-center gap-2">
-                          <span className="text-[10px] font-bold uppercase px-2 py-0.5 rounded bg-slate-900 text-white">
+                          <span className="text-xs font-bold capitalize px-2 py-0.5 rounded bg-slate-200 text-slate-800">
                             {item.module}
                           </span>
                           <span className="text-sm font-semibold text-slate-900 truncate">{item.title}</span>
-                          <span className={`text-[10px] font-semibold px-2 py-0.5 rounded-full border ${badge.style}`}>
+                          <span className={`text-xs font-semibold px-2 py-0.5 rounded-full border ${badge.style}`}>
                             {badge.label}
                           </span>
-                          <span className="text-[10px] font-semibold px-2 py-0.5 rounded-full bg-indigo-50 text-indigo-700">
+                          <span className="text-xs font-semibold px-2 py-0.5 rounded-full bg-indigo-50 text-indigo-700">
                             {item.difficulty}
                           </span>
                         </div>
-                        <div className="text-[11px] text-slate-500 truncate">{item.source_attribution}</div>
+                        <div className="text-xs text-slate-500 truncate">{item.source_attribution}</div>
                       </div>
                       <div className="flex items-center gap-2 shrink-0">
                         {item.source_type !== "built_in" && (
@@ -1012,7 +1009,7 @@ export default function MockFactoryPage() {
                 <div className="flex items-center gap-2">
                   <Cpu className="h-5 w-5 text-indigo-600" />
                   <h2 className="text-lg font-bold text-slate-900">
-                    Live Dataset Inventory &amp; Zero-Cost Auto-Scaler
+                    Grow the question bank
                   </h2>
                 </div>
                 <p className="text-xs text-slate-600 mt-1">
@@ -1046,7 +1043,7 @@ export default function MockFactoryPage() {
                     target: inv?.vocab.target ?? 5000,
                     accent: "bg-violet-600",
                     textAccent: "text-violet-700",
-                    sub: `${inv?.vocab.completed_topics ?? 0}/${inv?.vocab.total_topics ?? 20} topics • ${inv?.vocab.phrases_current ?? 0}/${inv?.vocab.phrases_target ?? 250} phrases`,
+                    sub: `${inv?.vocab.completed_topics ?? 0}/${inv?.vocab.total_topics ?? 20} topics, ${inv?.vocab.phrases_current ?? 0}/${inv?.vocab.phrases_target ?? 250} phrases`,
                     extra:
                       inv && inv.vocab.checkpoint_words > 0
                         ? `+${inv.vocab.checkpoint_words} in checkpoint`
@@ -1059,7 +1056,7 @@ export default function MockFactoryPage() {
                     target: inv?.listening.target ?? 50,
                     accent: "bg-sky-600",
                     textAccent: "text-sky-700",
-                    sub: `${inv?.listening.remaining ?? 0} remaining • ${inv?.listening.practice_bank_current ?? 0} hard practice`,
+                    sub: `${inv?.listening.remaining ?? 0} remaining, ${inv?.listening.practice_bank_current ?? 0} hard practice`,
                     extra: null,
                   },
                   {
@@ -1069,7 +1066,7 @@ export default function MockFactoryPage() {
                     target: inv?.reading.target ?? 50,
                     accent: "bg-amber-600",
                     textAccent: "text-amber-700",
-                    sub: `${inv?.reading.remaining ?? 0} remaining • ${inv?.reading.practice_bank_current ?? 0} hard practice`,
+                    sub: `${inv?.reading.remaining ?? 0} remaining, ${inv?.reading.practice_bank_current ?? 0} hard practice`,
                     extra: null,
                   },
                   {
@@ -1089,7 +1086,7 @@ export default function MockFactoryPage() {
                   return (
                     <div key={card.key} className="rounded-xl border border-slate-200 bg-slate-50/70 p-4 space-y-2.5">
                       <div className="flex items-center justify-between gap-2">
-                        <span className="text-xs font-bold uppercase tracking-wide text-slate-600">{card.title}</span>
+                        <span className="text-xs font-bold text-slate-600">{card.title}</span>
                         <span className={`text-xs font-bold tabular-nums ${card.textAccent}`}>{pct}%</span>
                       </div>
                       <div className="text-2xl font-extrabold text-slate-900 tabular-nums">
@@ -1109,9 +1106,9 @@ export default function MockFactoryPage() {
                           style={{ width: `${pct}%` }}
                         />
                       </div>
-                      <div className="text-[11px] text-slate-600 tabular-nums">
+                      <div className="text-xs text-slate-600 tabular-nums">
                         {card.sub}
-                        {card.extra ? ` • ${card.extra}` : ""}
+                        {card.extra ? `, ${card.extra}` : ""}
                       </div>
                     </div>
                   );
@@ -1128,14 +1125,14 @@ export default function MockFactoryPage() {
                   <Sparkles className="h-5 w-5 text-indigo-600" />
                   <h3 className="text-base font-bold text-slate-900">1-Click Job Launcher</h3>
                 </div>
-                <span className="text-[11px] font-semibold text-slate-600">
+                <span className="text-xs font-semibold text-slate-600">
                   Active AI: {scalerStatus?.ai.active_provider_label ?? "Local Ollama"}
                 </span>
               </div>
 
               {/* Quick Presets */}
               <div className="space-y-2">
-                <div className="text-xs font-bold uppercase tracking-wide text-slate-500">Quick Presets</div>
+                <div className="text-xs font-bold text-slate-500">Quick Presets</div>
                 <div className="grid grid-cols-1 gap-2">
                   {SCALER_PRESETS.map((preset) => {
                     const selected =
@@ -1157,7 +1154,7 @@ export default function MockFactoryPage() {
                       >
                         <div className="flex items-center justify-between gap-2">
                           <span className="text-sm font-bold text-slate-900">{preset.label}</span>
-                          <span className="text-[11px] font-semibold text-indigo-700 tabular-nums">
+                          <span className="text-xs font-semibold text-indigo-700 tabular-nums">
                             {preset.job_type === "vocab_shards" ? `${preset.count} topics` : `${preset.count} tests`}
                           </span>
                         </div>
@@ -1209,7 +1206,7 @@ export default function MockFactoryPage() {
                   Single-Job Lock &amp; Checkpoint Safety
                 </div>
                 <p>
-                  Only one generator runs at a time to protect GPU VRAM and SQLite WAL integrity. Stopping mid-run keeps every finished shard and atomic checkpoint intact for instant resume.
+                  One job runs at a time. If you stop it, finished tests are kept and you can carry on later.
                 </p>
               </div>
 
@@ -1262,7 +1259,7 @@ export default function MockFactoryPage() {
                     };
                     return (
                       <span
-                        className={`inline-flex items-center gap-1.5 rounded-full border px-2.5 py-0.5 text-[11px] font-bold uppercase ${styles[st] ?? styles.idle}`}
+                        className={`inline-flex items-center gap-1.5 rounded-full border px-2.5 py-0.5 text-xs font-bold capitalize ${styles[st] ?? styles.idle}`}
                       >
                         {st === "running" && <Loader2 className="h-3 w-3 animate-spin" />}
                         {st}
@@ -1299,7 +1296,7 @@ export default function MockFactoryPage() {
                           : line.includes("[OK") || line.includes("SAVED") || line.includes("completed cleanly")
                             ? "text-emerald-300 whitespace-pre-wrap break-words"
                             : line.startsWith("[SCALER]")
-                              ? "text-sky-300 whitespace-pre-wrap break-words"
+                              ? "text-sky-200 whitespace-pre-wrap break-words"
                               : "text-slate-200 whitespace-pre-wrap break-words"
                       }
                     >
@@ -1314,7 +1311,7 @@ export default function MockFactoryPage() {
                 )}
               </div>
 
-              <div className="mt-3 flex flex-wrap items-center justify-between gap-2 text-[11px] text-slate-400">
+              <div className="mt-3 flex flex-wrap items-center justify-between gap-2 text-xs text-slate-400">
                 <span>
                   {scalerStatus?.state === "running"
                     ? "Auto-polling status every 2.5s (stops automatically when finished)"

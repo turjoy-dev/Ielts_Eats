@@ -279,17 +279,17 @@ export default function FullMockExamPage() {
     return [
       {
         step: 1,
-        name: "Listening CBT (30m + 2m review • 40 Qs)",
+        name: "Listening (40 questions, 32 minutes)",
         assigned: (activeCustom ? activeCustom.listening_title : activeSlot?.listening_title) || null,
         band: effectiveL,
         ready: Boolean(lAppId),
         href: lAppId ? `/listening?mode=full&testId=${lAppId}` : null,
         icon: Headphones,
-        desc: "Parts 1–4 in strict 2026 CD-IELTS mode (1 play per part, 2-min review window).",
+        desc: "Each recording plays once, then two minutes to check.",
       },
       {
         step: 2,
-        name: "Academic Reading CBT (60m • 40 Qs)",
+        name: "Academic Reading (40 questions, 60 minutes)",
         assigned: (activeCustom ? activeCustom.reading_title : activeSlot?.reading_title) || null,
         band: effectiveR,
         ready: Boolean(rAppId),
@@ -299,7 +299,7 @@ export default function FullMockExamPage() {
       },
       {
         step: 3,
-        name: "Academic Writing CBT (60m • Task 1 & 2)",
+        name: "Academic Writing (tasks 1 and 2, 60 minutes)",
         assigned: (activeCustom ? activeCustom.writing_title : activeSlot?.writing_title) || null,
         band: effectiveW,
         ready: Boolean(wAppId),
@@ -313,7 +313,7 @@ export default function FullMockExamPage() {
       },
       {
         step: 4,
-        name: "Speaking Studio (11–14m • Parts 1–3)",
+        name: "Speaking (parts 1 to 3, 11–14 minutes)",
         assigned: (activeCustom ? activeCustom.speaking_title : activeSlot?.speaking_title) || null,
         band: effectiveS,
         ready: Boolean(sAppId),
@@ -335,12 +335,9 @@ export default function FullMockExamPage() {
       {/* Header */}
       <div className="flex flex-col md:flex-row md:items-center justify-between gap-4">
         <div>
-          <h1 className="text-2xl font-bold text-slate-900 flex items-center gap-2">
-            <ClipboardCheck className="h-6 w-6 text-indigo-600" />
-            2026 Full 4-Module IELTS Mock Exam Hub (50 Bundles)
-          </h1>
-          <p className="text-sm text-slate-600">
-            Official 2026 CD-IELTS Exam Order (Listening → Reading → Writing → Speaking) synced with verified local shards — never links to missing tests.
+          <h1 className="text-3xl font-semibold text-slate-900">Full mock exam</h1>
+          <p className="mt-1 max-w-2xl text-base text-slate-600">
+            All four skills in the real exam order: listening, reading, writing, then speaking.
           </p>
         </div>
         <div className="flex flex-wrap items-center gap-2 self-start">
@@ -349,7 +346,7 @@ export default function FullMockExamPage() {
             onClick={() => setShowBuilder((v) => !v)}
             className="inline-flex items-center gap-1.5 rounded-lg bg-indigo-600 px-3.5 py-2 text-xs font-semibold text-white hover:bg-indigo-700 cursor-pointer"
           >
-            <Plus className="h-3.5 w-3.5" /> New Custom Bundle
+            <Plus className="h-3.5 w-3.5" /> Build your own
           </button>
           <Link
             href="/factory"
@@ -372,24 +369,21 @@ export default function FullMockExamPage() {
         <div className="flex flex-col md:flex-row md:items-center justify-between gap-3">
           <div>
             <div className="text-sm font-bold text-slate-900 tabular-nums">
-              {completedCount} / 50 Full Mock Exams Completed • {readyCount} / 50 Full Bundles Ready (4/4 Modules)
+              {completedCount} of {readyCount} mock exams finished
             </div>
-            <p className="text-xs text-slate-500 mt-0.5">
-              Expand remaining Listening, Reading, or Writing shards via CLI generators to unlock additional 4/4 bundles automatically.
-            </p>
           </div>
           {catalog && (
             <div className="flex flex-wrap gap-2 text-xs font-semibold tabular-nums">
-              <span className="px-2.5 py-1 rounded-full bg-indigo-50 text-indigo-700">
+              <span className="px-2.5 py-1 rounded-full bg-amber-50 text-amber-800">
                 Listening {catalog.shard_counts.listening}/50
               </span>
-              <span className="px-2.5 py-1 rounded-full bg-sky-50 text-sky-700">
+              <span className="px-2.5 py-1 rounded-full bg-emerald-50 text-emerald-800">
                 Reading {catalog.shard_counts.reading}/50
               </span>
-              <span className="px-2.5 py-1 rounded-full bg-violet-50 text-violet-700">
+              <span className="px-2.5 py-1 rounded-full bg-indigo-50 text-indigo-800">
                 Writing {catalog.shard_counts.writing}/50
               </span>
-              <span className="px-2.5 py-1 rounded-full bg-emerald-50 text-emerald-700">
+              <span className="px-2.5 py-1 rounded-full bg-rose-50 text-rose-800">
                 Speaking {catalog.shard_counts.speaking}/50
               </span>
             </div>
@@ -397,39 +391,39 @@ export default function FullMockExamPage() {
         </div>
         <div className="h-2.5 w-full rounded-full bg-slate-100 overflow-hidden">
           <div
-            className="h-full rounded-full bg-gradient-to-r from-indigo-600 to-emerald-500 transition-all"
-            style={{ width: `${Math.max(completionPct, readyCount > 0 ? 4 : 0)}%` }}
+            className="h-full rounded-full bg-indigo-600 transition-[width]"
+            style={{ width: `${completionPct}%` }}
           />
         </div>
         {catalog?.practice_counts && (
           <div className="pt-2 border-t border-slate-100 flex flex-col sm:flex-row sm:items-center justify-between gap-2 text-xs">
             <span className="font-semibold text-slate-700">
-              Separate Hard Practice Bank (Pool B • 0 Overlap with Full Mocks):
+              Harder practice, with different questions from the mocks
             </span>
             <div className="flex flex-wrap gap-2 font-semibold tabular-nums">
               <Link
                 href="/listening"
                 className="px-2.5 py-1 rounded-full bg-rose-50 text-rose-700 border border-rose-200 hover:bg-rose-100"
               >
-                L Hard Practice {catalog.practice_counts.listening}/50
+                Listening {catalog.practice_counts.listening}/50
               </Link>
               <Link
                 href="/reading"
                 className="px-2.5 py-1 rounded-full bg-rose-50 text-rose-700 border border-rose-200 hover:bg-rose-100"
               >
-                R Hard Practice {catalog.practice_counts.reading}/50
+                Reading {catalog.practice_counts.reading}/50
               </Link>
               <Link
                 href="/writing?mode=practice"
                 className="px-2.5 py-1 rounded-full bg-rose-50 text-rose-700 border border-rose-200 hover:bg-rose-100"
               >
-                W Hard Practice {catalog.practice_counts.writing}/50
+                Writing {catalog.practice_counts.writing}/50
               </Link>
               <Link
                 href="/speaking?mode=practice"
                 className="px-2.5 py-1 rounded-full bg-rose-50 text-rose-700 border border-rose-200 hover:bg-rose-100"
               >
-                S Hard Practice {catalog.practice_counts.speaking}/50
+                Speaking {catalog.practice_counts.speaking}/50
               </Link>
             </div>
           </div>
@@ -457,12 +451,14 @@ export default function FullMockExamPage() {
           <div className="grid grid-cols-1 md:grid-cols-5 gap-3">
             <input
               type="text"
+              aria-label="Exam name"
               value={newTitle}
               onChange={(e) => setNewTitle(e.target.value)}
               placeholder="Custom Full Mock Exam"
               className="rounded-lg border border-indigo-200 bg-white px-3 py-2 text-xs text-slate-900"
             />
             <select
+              aria-label="Listening test"
               value={newL}
               onChange={(e) => setNewL(e.target.value)}
               className="rounded-lg border border-indigo-200 bg-white px-2.5 py-2 text-xs text-slate-800"
@@ -474,6 +470,7 @@ export default function FullMockExamPage() {
               ))}
             </select>
             <select
+              aria-label="Reading test"
               value={newR}
               onChange={(e) => setNewR(e.target.value)}
               className="rounded-lg border border-indigo-200 bg-white px-2.5 py-2 text-xs text-slate-800"
@@ -485,6 +482,7 @@ export default function FullMockExamPage() {
               ))}
             </select>
             <select
+              aria-label="Writing test"
               value={newW}
               onChange={(e) => setNewW(e.target.value)}
               className="rounded-lg border border-indigo-200 bg-white px-2.5 py-2 text-xs text-slate-800"
@@ -496,6 +494,7 @@ export default function FullMockExamPage() {
               ))}
             </select>
             <select
+              aria-label="Speaking test"
               value={newS}
               onChange={(e) => setNewS(e.target.value)}
               className="rounded-lg border border-indigo-200 bg-white px-2.5 py-2 text-xs text-slate-800"
@@ -548,7 +547,7 @@ export default function FullMockExamPage() {
           </div>
 
           <div className="flex flex-wrap items-center gap-2">
-            <div className="inline-flex rounded-lg border border-slate-200 bg-slate-100 p-0.5 text-[11px] font-semibold">
+            <div className="inline-flex rounded-lg border border-slate-200 bg-slate-100 p-0.5 text-xs font-semibold">
               {(
                 [
                   { id: "all", label: "All" },
@@ -569,9 +568,10 @@ export default function FullMockExamPage() {
               ))}
             </div>
             <div className="relative">
-              <Search className="h-3.5 w-3.5 text-slate-400 absolute left-2.5 top-1/2 -translate-y-1/2" />
+              <Search className="h-3.5 w-3.5 text-slate-500 absolute left-2.5 top-1/2 -translate-y-1/2" />
               <input
                 type="text"
+                aria-label="Search mock exams"
                 value={searchQuery}
                 onChange={(e) => setSearchQuery(e.target.value)}
                 placeholder="Search #01–#50..."
@@ -611,30 +611,30 @@ export default function FullMockExamPage() {
                     Mock #{String(slot.mock_number).padStart(2, "0")}
                   </span>
                   {slot.overall_band !== null ? (
-                    <span className="px-2 py-0.5 rounded-full bg-emerald-100 text-emerald-800 text-[10px] font-bold tabular-nums">
+                    <span className="px-2 py-0.5 rounded-full bg-emerald-100 text-emerald-800 text-xs font-bold tabular-nums">
                       Band {slot.overall_band.toFixed(1)}
                     </span>
                   ) : isReady ? (
-                    <span className="px-2 py-0.5 rounded-full bg-emerald-50 text-emerald-700 border border-emerald-200 text-[10px] font-bold">
+                    <span className="px-2 py-0.5 rounded-full bg-emerald-50 text-emerald-700 border border-emerald-200 text-xs font-bold">
                       4/4 Ready
                     </span>
                   ) : (
-                    <span className="px-2 py-0.5 rounded-full bg-amber-50 text-amber-800 border border-amber-200 text-[10px] font-semibold">
+                    <span className="px-2 py-0.5 rounded-full bg-amber-50 text-amber-800 border border-amber-200 text-xs font-semibold">
                       {slot.ready_modules}/4 Pending
                     </span>
                   )}
                 </div>
-                <div className="text-[11px] text-slate-600 line-clamp-1">
+                <div className="text-xs text-slate-600 line-clamp-1">
                   {slot.speaking_title || slot.title}
                 </div>
-                <div className="flex items-center gap-1 text-[10px] font-semibold">
+                <div className="flex items-center gap-1 text-xs font-semibold">
                   {(["listening", "reading", "writing", "speaking"] as const).map((mod) => {
                     const ok = !slot.missing_modules.includes(mod);
                     return (
                       <span
                         key={mod}
-                        className={`px-1.5 py-0.5 rounded uppercase ${
-                          ok ? "bg-indigo-100 text-indigo-800" : "bg-slate-200/70 text-slate-400"
+                        className={`px-1.5 py-0.5 rounded capitalize ${
+                          ok ? "bg-indigo-100 text-indigo-800" : "bg-slate-200/70 text-slate-500"
                         }`}
                       >
                         {mod[0]}
@@ -651,7 +651,7 @@ export default function FullMockExamPage() {
         {/* Custom User Bundles Strip */}
         {customBundles.length > 0 && (
           <div className="pt-2 border-t border-slate-100 flex flex-wrap items-center gap-2">
-            <span className="text-[11px] font-bold text-slate-500 uppercase">Custom Bundles:</span>
+            <span className="text-xs font-bold text-slate-500">Your own:</span>
             {customBundles.map((b) => (
               <div key={b.id} className="inline-flex items-center gap-1">
                 <button
@@ -659,12 +659,12 @@ export default function FullMockExamPage() {
                   onClick={() => setSelectedCustomId(b.id)}
                   className={`px-3 py-1.5 rounded-lg text-xs font-bold cursor-pointer border ${
                     activeCustom?.id === b.id
-                      ? "bg-slate-900 text-white border-slate-900"
+                      ? "bg-indigo-600 text-white border-slate-900"
                       : "bg-white text-slate-700 border-slate-200 hover:bg-slate-50"
                   }`}
                 >
                   #{b.bundle_number} {b.title}
-                  {b.overall_band !== null ? ` • ${b.overall_band.toFixed(1)}` : ""}
+                  {b.overall_band !== null ? `, band ${b.overall_band.toFixed(1)}` : ""}
                 </button>
                 <button
                   type="button"
@@ -688,7 +688,7 @@ export default function FullMockExamPage() {
           <div>
             <h2 className="text-lg font-bold text-slate-900">{activeTitle}</h2>
             <p className="text-xs text-slate-500">
-              Complete all 4 stages in official 2026 CD-IELTS sequence: Listening → Reading → Writing → Speaking.
+              Do the four parts in order, just like exam day.
             </p>
           </div>
           {activeSlot && activeSlot.readiness !== "ready" && (
@@ -720,7 +720,7 @@ export default function FullMockExamPage() {
                       <Icon className="h-5 w-5" />
                     </div>
                     <div>
-                      <div className="text-xs font-bold uppercase text-slate-500">Stage {s.step}</div>
+                      <div className="text-xs font-bold text-slate-500">Stage {s.step}</div>
                       <h3 className="font-semibold text-slate-900">{s.name}</h3>
                     </div>
                   </div>
@@ -747,11 +747,11 @@ export default function FullMockExamPage() {
                     href={s.href}
                     className="inline-flex items-center gap-1.5 text-xs font-semibold text-indigo-600 hover:text-indigo-800 cursor-pointer"
                   >
-                    Launch Stage {s.step} <ArrowRight className="h-3.5 w-3.5" />
+                    Start stage {s.step} <ArrowRight className="h-3.5 w-3.5" />
                   </Link>
                 ) : (
-                  <span className="inline-flex items-center gap-1.5 text-xs font-semibold text-slate-400">
-                    <Lock className="h-3.5 w-3.5" /> Generate shard first (never links to missing test)
+                  <span className="inline-flex items-center gap-1.5 text-xs font-semibold text-slate-500">
+                    <Lock className="h-3.5 w-3.5" /> Not available yet
                   </span>
                 )}
               </div>
@@ -764,9 +764,9 @@ export default function FullMockExamPage() {
           <div className="rounded-2xl bg-white border border-slate-200 p-6 space-y-4 shadow-xs">
             <div className="flex flex-col md:flex-row md:items-center justify-between gap-4">
               <div className="space-y-1">
-                <div className="text-sm font-bold text-slate-900">Record Official Scorecard for {activeTitle}</div>
+                <div className="text-sm font-bold text-slate-900">Save your scores for {activeTitle}</div>
                 <p className="text-xs text-slate-500">
-                  Currently {completedModules}/4 modules scored • Official 0.5-Rounded Overall Band Preview:{" "}
+                  {completedModules} of 4 skills scored. Overall band so far:{" "}
                   <strong className="text-indigo-700 tabular-nums">
                     {previewOverall !== null ? `Band ${previewOverall.toFixed(1)}` : "—"}
                   </strong>
@@ -781,7 +781,7 @@ export default function FullMockExamPage() {
                     className="inline-flex items-center gap-2 rounded-xl border border-indigo-200 bg-indigo-50 px-4 py-2.5 text-xs font-semibold text-indigo-800 hover:bg-indigo-100 disabled:opacity-50 cursor-pointer"
                   >
                     <Award className="h-4 w-4" />
-                    {saving ? "Saving Scorecard..." : "Save Official Scorecard"}
+                    {saving ? "Saving Scorecard..." : "Save scores"}
                   </button>
                 )}
                 {completedModules === 4 && (
@@ -789,7 +789,7 @@ export default function FullMockExamPage() {
                     type="button"
                     disabled={checkpointBusy}
                     onClick={handleRecordPhaseCheckpoint}
-                    className="inline-flex items-center gap-2 rounded-xl bg-gradient-to-r from-indigo-600 to-emerald-600 px-5 py-2.5 text-xs font-bold text-white hover:from-indigo-700 hover:to-emerald-700 disabled:opacity-50 cursor-pointer shadow-xs"
+                    className="inline-flex items-center gap-2 rounded-xl bg-indigo-600 px-5 py-2.5 text-xs font-bold text-white hover:bg-indigo-700 disabled:opacity-50 cursor-pointer shadow-xs"
                   >
                     <Sparkles className="h-4 w-4" />
                     {checkpointBusy ? "Recalibrating Plan..." : "Record as Phase Checkpoint & Recalibrate Plan"}
@@ -802,10 +802,10 @@ export default function FullMockExamPage() {
               <div className="rounded-xl border border-emerald-200 bg-emerald-50/70 px-4 py-3 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
                 <div className="space-y-1 text-xs text-emerald-950">
                   <div className="font-bold">
-                    Auto-Recalibrated → {recalibrationRes.recalibrated_phase?.phase_code}:{" "}
+                    Study plan updated: {recalibrationRes.recalibrated_phase?.phase_code}:{" "}
                     {recalibrationRes.recalibrated_phase?.focus_modules.map((m) => m.toUpperCase()).join(" & ")} Focus
                   </div>
-                  <div className="flex flex-wrap gap-2 text-[11px] tabular-nums">
+                  <div className="flex flex-wrap gap-2 text-xs tabular-nums">
                     {(["listening", "reading", "writing", "speaking", "overall"] as const).map((k) => {
                       const d = recalibrationRes.recorded_checkpoint.delta_vs_baseline?.[k];
                       if (d === undefined) return null;

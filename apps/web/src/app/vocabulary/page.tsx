@@ -49,7 +49,7 @@ export default function VocabularyPage() {
   const [stats, setStats] = useState<VocabStats | null>(null);
   const [notice, setNotice] = useState<{ kind: "ok" | "err"; text: string } | null>(null);
 
-  // Tab 1: Active Recall Studio
+  // Tab 1: Flashcards
   const [queue, setQueue] = useState<VocabItem[]>([]);
   const [queueLoading, setQueueLoading] = useState(true);
   const [cardIdx, setCardIdx] = useState(0);
@@ -60,7 +60,7 @@ export default function VocabularyPage() {
   const [reviewing, setReviewing] = useState(false);
   const queueSeqRef = useRef(0);
 
-  // Tab 2: Vocabulary Testing Center
+  // Tab 2: Test yourself
   const [testTypeFilter, setTestTypeFilter] = useState<"all" | "word" | "phrase">("all");
   const [testTopic, setTestTopic] = useState("all");
   const [testModule, setTestModule] = useState<"all" | "writing" | "speaking" | "both">("all");
@@ -71,7 +71,7 @@ export default function VocabularyPage() {
   const [testResult, setTestResult] = useState<VocabTestSubmitResult | null>(null);
   const [testLoading, setTestLoading] = useState(false);
 
-  // Tab 3: Active Production Lab
+  // Tab 3: Write sentences
   const [prodItem, setProdItem] = useState<VocabItem | null>(null);
   const prodInitRef = useRef(false);
   const [prodSentence, setProdSentence] = useState("");
@@ -189,7 +189,7 @@ export default function VocabularyPage() {
       const res = await api.reviewVocab(currentCard.id, quality);
       setNotice({
         kind: "ok",
-        text: `Updated "${res.term}" → ${res.status} (next review in ${res.interval_days} day${res.interval_days === 1 ? "" : "s"}, EF ${res.ease_factor})`,
+        text: `"${res.term}" is now ${res.status} (next review in ${res.interval_days} day${res.interval_days === 1 ? "" : "s"})`,
       });
       setFlipped(false);
       setRecallInput("");
@@ -291,12 +291,9 @@ export default function VocabularyPage() {
       {/* Header */}
       <div className="flex flex-col md:flex-row md:items-center justify-between gap-4">
         <div>
-          <h1 className="text-2xl font-bold text-slate-900 flex items-center gap-2">
-            <BookMarked className="h-6 w-6 text-indigo-600" />
-            IELTS Band 8–9 Vocabulary & Active Learning Studio
-          </h1>
-          <p className="text-sm text-slate-600">
-            Real SM-2 spaced repetition, 4-mode lexical testing, active sentence production, and authentic Bangla + English meanings.
+          <h1 className="text-3xl font-semibold text-slate-900">Word bank</h1>
+          <p className="mt-1 max-w-2xl text-base text-slate-600">
+            Learn words for band 8 and 9 with English and Bangla meanings. Each one comes back for review just before you forget it.
           </p>
         </div>
       </div>
@@ -304,41 +301,41 @@ export default function VocabularyPage() {
       {/* Top Real-Time Verified DB Stats Bar (Never Faked) */}
       <section className="grid grid-cols-2 lg:grid-cols-5 gap-3">
         <div className="rounded-2xl bg-white border border-slate-200 p-4 shadow-xs">
-          <div className="text-[11px] font-bold uppercase text-slate-500">Verified Words (DB)</div>
-          <div className="text-2xl font-bold text-indigo-700 tabular-nums mt-0.5">
+          <div className="text-sm text-slate-500">Words</div>
+          <div className="text-2xl font-bold text-slate-900 tabular-nums mt-0.5">
             {stats ? stats.words_count.toLocaleString() : "—"}
           </div>
-          <div className="text-[11px] text-slate-500">Goal bank: {stats?.target_words.toLocaleString() ?? "5,000"}</div>
+          <div className="text-xs text-slate-500">Goal: {stats?.target_words.toLocaleString() ?? "5,000"}</div>
         </div>
         <div className="rounded-2xl bg-white border border-slate-200 p-4 shadow-xs">
-          <div className="text-[11px] font-bold uppercase text-slate-500">High-Score Phrases</div>
-          <div className="text-2xl font-bold text-emerald-700 tabular-nums mt-0.5">
+          <div className="text-sm text-slate-500">Phrases</div>
+          <div className="text-2xl font-bold text-slate-900 tabular-nums mt-0.5">
             {stats ? stats.phrases_count.toLocaleString() : "—"}
           </div>
-          <div className="text-[11px] text-slate-500">Goal vault: {stats?.target_phrases ?? 250}</div>
+          <div className="text-xs text-slate-500">Goal: {stats?.target_phrases ?? 250}</div>
         </div>
         <div className="rounded-2xl bg-white border border-slate-200 p-4 shadow-xs">
-          <div className="text-[11px] font-bold uppercase text-slate-500">Mastered (SM-2)</div>
+          <div className="text-sm text-slate-500">Learned</div>
           <div className="text-2xl font-bold text-slate-900 tabular-nums mt-0.5">
             {stats?.mastered_count ?? 0}
           </div>
-          <div className="text-[11px] text-slate-500">Learning: {stats?.learning_count ?? 0}</div>
+          <div className="text-xs text-slate-500">Learning: {stats?.learning_count ?? 0}</div>
         </div>
         <div className="rounded-2xl bg-white border border-slate-200 p-4 shadow-xs">
-          <div className="text-[11px] font-bold uppercase text-slate-500">Due Today</div>
-          <div className="text-2xl font-bold text-amber-600 tabular-nums mt-0.5">
+          <div className="text-sm text-slate-500">Due today</div>
+          <div className="text-2xl font-bold text-slate-900 tabular-nums mt-0.5">
             {stats?.due_reviews ?? 0}
           </div>
-          <div className="text-[11px] text-slate-500">Tests logged: {stats?.tests_taken ?? 0}</div>
+          <div className="text-xs text-slate-500">Tests taken: {stats?.tests_taken ?? 0}</div>
         </div>
         <div className="rounded-2xl bg-white border border-slate-200 p-4 shadow-xs col-span-2 lg:col-span-1">
-          <div className="text-[11px] font-bold uppercase text-slate-500 flex items-center gap-1">
-            <Flame className="h-3.5 w-3.5 text-orange-500" /> Active Streak
+          <div className="text-sm text-slate-500 flex items-center gap-1">
+            <Flame className="h-3.5 w-3.5 text-orange-500" /> Streak
           </div>
           <div className="text-2xl font-bold text-slate-900 tabular-nums mt-0.5">
             {stats?.active_streak_days ?? 0} {stats?.active_streak_days === 1 ? "day" : "days"}
           </div>
-          <div className="text-[11px] text-slate-500">Persisted SQLite state</div>
+          <div className="text-xs text-slate-500">Days in a row</div>
         </div>
       </section>
 
@@ -358,10 +355,10 @@ export default function VocabularyPage() {
       {/* 4 Tabs */}
       <div className="flex flex-wrap items-center gap-2 border-b border-slate-200 pb-3">
         {[
-          { id: "recall" as const, label: "Active Recall Studio", icon: Brain },
-          { id: "test" as const, label: "Vocabulary Testing Center", icon: ClipboardList },
-          { id: "produce" as const, label: "Active Production Lab", icon: PenLine },
-          { id: "explorer" as const, label: `Explorer & Phrases Vault (${stats?.phrases_count ?? 0})`, icon: Search },
+          { id: "recall" as const, label: "Flashcards", icon: Brain },
+          { id: "test" as const, label: "Test yourself", icon: ClipboardList },
+          { id: "produce" as const, label: "Write sentences", icon: PenLine },
+          { id: "explorer" as const, label: `Browse all`, icon: Search },
         ].map((t) => {
           const Icon = t.icon;
           return (
@@ -395,7 +392,7 @@ export default function VocabularyPage() {
               >
                 <option value="all">All Types ({stats?.total_items ?? 0})</option>
                 <option value="word">Academic & Spoken Words ({stats?.words_count ?? 0})</option>
-                <option value="phrase">High-Score Phrases ({stats?.phrases_count ?? 0})</option>
+                <option value="phrase">Phrases ({stats?.phrases_count ?? 0})</option>
               </select>
               <select
                 aria-label="Filter Recall Topic"
@@ -427,7 +424,7 @@ export default function VocabularyPage() {
           ) : !currentCard ? (
             <div className="rounded-2xl bg-white border border-slate-200 p-10 text-center space-y-2">
               <CheckCircle2 className="h-9 w-9 text-emerald-600 mx-auto" />
-              <h2 className="font-bold text-slate-900">Queue Complete</h2>
+              <h2 className="font-bold text-slate-900">All done for now</h2>
               <p className="text-sm text-slate-600">No items match this filter right now. Switch topic or load fresh cards.</p>
             </div>
           ) : (
@@ -441,7 +438,7 @@ export default function VocabularyPage() {
                     {prettyTopic(currentCard.topic)}
                   </span>
                   <span className="px-2.5 py-1 rounded-full font-semibold bg-emerald-50 text-emerald-700 capitalize">
-                    {currentCard.module_focus} • {currentCard.pos}
+                    {currentCard.module_focus}, {currentCard.pos}
                   </span>
                 </div>
                 <span className="text-slate-500 tabular-nums">
@@ -451,7 +448,7 @@ export default function VocabularyPage() {
 
               {/* Prompt-First Active Recall Front */}
               <div className="rounded-2xl bg-slate-50 border border-slate-200 p-6 space-y-4 text-center">
-                <div className="text-xs font-bold uppercase tracking-wider text-slate-500">
+                <div className="text-xs font-bold text-slate-500">
                   Upgrade this Band 6 Expression to Band 8–9
                 </div>
                 <div className="text-xl font-bold text-slate-900">
@@ -465,6 +462,7 @@ export default function VocabularyPage() {
                 <div className="max-w-md mx-auto pt-2 space-y-2">
                   <input
                     type="text"
+                    aria-label="Your guess"
                     value={recallInput}
                     onChange={(e) => setRecallInput(e.target.value)}
                     onKeyDown={(e) => {
@@ -479,7 +477,7 @@ export default function VocabularyPage() {
                       onClick={() => setFlipped(true)}
                       className="w-full rounded-xl bg-indigo-600 py-2.5 text-sm font-semibold text-white hover:bg-indigo-700 cursor-pointer"
                     >
-                      Reveal Answer & Examples
+                      Show the answer
                     </button>
                   )}
                 </div>
@@ -519,7 +517,7 @@ export default function VocabularyPage() {
 
                   {/* Collocations */}
                   <div className="space-y-1.5">
-                    <div className="text-xs font-bold uppercase text-slate-500">Natural Band 8–9 Collocations</div>
+                    <div className="text-xs font-bold text-slate-500">Natural Band 8–9 Collocations</div>
                     <div className="flex flex-wrap gap-2">
                       {currentCard.collocations.map((c) => (
                         <span
@@ -535,11 +533,11 @@ export default function VocabularyPage() {
                   {/* Writing & Speaking Examples */}
                   <div className="grid grid-cols-1 md:grid-cols-2 gap-3 text-sm">
                     <div className="rounded-xl bg-slate-50 border border-slate-200 p-4 space-y-1">
-                      <div className="text-[11px] font-bold uppercase text-indigo-700">Academic Writing Example</div>
+                      <div className="text-xs font-bold text-indigo-700">Academic Writing Example</div>
                       <p className="text-slate-800 leading-relaxed">{currentCard.writing_example}</p>
                     </div>
                     <div className="rounded-xl bg-slate-50 border border-slate-200 p-4 space-y-1">
-                      <div className="text-[11px] font-bold uppercase text-emerald-700">Natural Speaking Example</div>
+                      <div className="text-xs font-bold text-emerald-700">Natural Speaking Example</div>
                       <p className="text-slate-800 leading-relaxed">{currentCard.speaking_example}</p>
                     </div>
                   </div>
@@ -648,8 +646,8 @@ export default function VocabularyPage() {
               >
                 <option value="mixed">Mixed (All 3 Modes)</option>
                 <option value="cloze">Context Cloze (____)</option>
-                <option value="band_upgrade">Band 6 → 8–9 Upgrade</option>
-                <option value="bn_to_en">Bangla → English</option>
+                <option value="band_upgrade">Band 6 to band 8–9</option>
+                <option value="bn_to_en">Bangla to English</option>
               </select>
             </label>
 
@@ -679,7 +677,7 @@ export default function VocabularyPage() {
           {testResult && (
             <div className="rounded-2xl bg-emerald-50 border border-emerald-200 p-5 flex flex-wrap items-center justify-between gap-4">
               <div>
-                <div className="text-xs font-bold uppercase text-emerald-700">Server-Graded Lexical Score</div>
+                <div className="text-xs font-bold text-emerald-700">Your score</div>
                 <div className="text-2xl font-bold text-slate-900 tabular-nums mt-0.5">
                   Band {testResult.band_estimate.toFixed(1)} ({testResult.correct_count} / {testResult.total_questions} Correct)
                 </div>
@@ -703,10 +701,10 @@ export default function VocabularyPage() {
                 <div key={q.vocab_id} className="rounded-2xl bg-white border border-slate-200 p-5 space-y-3 shadow-xs">
                   <div className="flex items-center justify-between text-xs">
                     <span className="font-bold text-indigo-700">
-                      Q{q.question_number} • {q.question_mode.replace("_", " ").toUpperCase()}
+                      Question {q.question_number}, {q.question_mode.replace("_", " ")}
                     </span>
                     <span className="text-slate-500">
-                      {prettyTopic(q.topic)} • {q.band_level}
+                      {prettyTopic(q.topic)}, {q.band_level}
                     </span>
                   </div>
                   <p className="text-base font-semibold text-slate-900 leading-relaxed">{q.prompt}</p>
@@ -799,8 +797,8 @@ export default function VocabularyPage() {
             <div className="rounded-2xl bg-white border border-slate-200 p-6 space-y-5 shadow-xs">
               <div className="flex flex-wrap items-center justify-between gap-3 border-b border-slate-100 pb-4">
                 <div>
-                  <span className="text-xs font-bold uppercase text-indigo-600">
-                    Use It to Own It • {prettyTopic(prodItem.topic)}
+                  <span className="text-xs font-bold text-indigo-600">
+                    Use it in a sentence: {prettyTopic(prodItem.topic)}
                   </span>
                   <div className="flex items-center gap-3 mt-1">
                     <h2 className="text-2xl font-bold text-slate-900">{prodItem.term}</h2>
@@ -844,6 +842,7 @@ export default function VocabularyPage() {
 
               <textarea
                 rows={4}
+                aria-label="Your sentence"
                 value={prodSentence}
                 onChange={(e) => setProdSentence(e.target.value)}
                 placeholder={`Write your original IELTS sentence containing "${prodItem.term}"...`}
@@ -868,30 +867,30 @@ export default function VocabularyPage() {
                     <span className="text-lg font-bold text-indigo-900 tabular-nums">
                       Usage Estimate: Band {prodResult.estimated_usage_band.toFixed(1)}
                     </span>
-                    <span className="text-[11px] font-mono px-2.5 py-1 rounded-full bg-white border border-indigo-200 text-indigo-700">
+                    <span className="text-xs font-mono px-2.5 py-1 rounded-full bg-white border border-indigo-200 text-indigo-700">
                       Engine: {prodResult.evaluation_mode}
                     </span>
                   </div>
                   {prodResult.strengths.length > 0 && (
                     <ul className="text-xs text-emerald-800 space-y-1">
                       {prodResult.strengths.map((s, i) => (
-                        <li key={i}>• {s}</li>
+                        <li key={i}>{s}</li>
                       ))}
                     </ul>
                   )}
                   {prodResult.issues.length > 0 && (
                     <ul className="text-xs text-amber-800 space-y-1">
                       {prodResult.issues.map((s, i) => (
-                        <li key={i}>• {s}</li>
+                        <li key={i}>{s}</li>
                       ))}
                     </ul>
                   )}
                   <div className="rounded-xl bg-white border border-indigo-100 p-3.5 text-sm text-slate-900">
-                    <div className="text-[11px] font-bold uppercase text-indigo-700 mb-1">Band 9 Polish</div>
+                    <div className="text-xs font-bold text-indigo-700 mb-1">Band 9 Polish</div>
                     {prodResult.band9_polish}
                   </div>
                   <div className="rounded-xl bg-emerald-50 border border-emerald-200 p-3.5 text-sm text-emerald-950">
-                    <div className="text-[11px] font-bold uppercase text-emerald-700 mb-1">বাংলা টিপস</div>
+                    <div className="text-xs font-bold text-emerald-700 mb-1">বাংলা টিপস</div>
                     {prodResult.bn_tip}
                   </div>
                 </div>
@@ -906,9 +905,10 @@ export default function VocabularyPage() {
         <section className="space-y-4">
           <div className="rounded-2xl bg-white border border-slate-200 p-4 flex flex-wrap items-center gap-3 shadow-xs">
             <div className="relative flex-1 min-w-[220px]">
-              <Search className="h-4 w-4 text-slate-400 absolute left-3 top-2.5" />
+              <Search className="h-4 w-4 text-slate-500 absolute left-3 top-2.5" />
               <input
                 type="text"
+                aria-label="Search words"
                 value={expQuery}
                 onChange={(e) => {
                   setExpQuery(e.target.value);
@@ -930,7 +930,7 @@ export default function VocabularyPage() {
             >
               <option value="all">All ({stats?.total_items ?? 0})</option>
               <option value="word">Words ({stats?.words_count ?? 0})</option>
-              <option value="phrase">Phrases Vault ({stats?.phrases_count ?? 0})</option>
+              <option value="phrase">Phrases ({stats?.phrases_count ?? 0})</option>
             </select>
 
             <select
@@ -1018,18 +1018,18 @@ export default function VocabularyPage() {
                         >
                           <Volume2 className="h-4 w-4" />
                         </button>
-                        <span className="text-[11px] font-bold px-2 py-0.5 rounded-full bg-indigo-50 text-indigo-700">
+                        <span className="text-xs font-bold px-2 py-0.5 rounded-full bg-indigo-50 text-indigo-700">
                           {it.band_level}
                         </span>
                       </div>
                       <div className="text-xs font-mono text-slate-500">
-                        {it.ipa} • {it.pos} • {prettyTopic(it.topic)}
+                        {it.ipa}, {it.pos}, {prettyTopic(it.topic)}
                       </div>
                     </div>
                     <button
                       type="button"
                       onClick={() => handleEnqueueMissed([it.id])}
-                      className="inline-flex items-center gap-1 rounded-lg border border-slate-200 bg-slate-50 px-2.5 py-1 text-[11px] font-semibold text-slate-700 hover:border-indigo-300 hover:text-indigo-700 cursor-pointer shrink-0"
+                      className="inline-flex items-center gap-1 rounded-lg border border-slate-200 bg-slate-50 px-2.5 py-1 text-xs font-semibold text-slate-700 hover:border-indigo-300 hover:text-indigo-700 cursor-pointer shrink-0"
                     >
                       <BookmarkPlus className="h-3.5 w-3.5" /> Review
                     </button>
@@ -1041,7 +1041,7 @@ export default function VocabularyPage() {
                   </div>
                   <div className="flex flex-wrap gap-1.5">
                     {it.collocations.map((c) => (
-                      <span key={c} className="px-2 py-0.5 rounded bg-slate-100 text-[11px] text-slate-700">
+                      <span key={c} className="px-2 py-0.5 rounded bg-slate-100 text-xs text-slate-700">
                         {c}
                       </span>
                     ))}

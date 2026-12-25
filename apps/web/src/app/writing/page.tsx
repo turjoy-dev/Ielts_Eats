@@ -122,7 +122,7 @@ function EvaluationReportCard({
           </h3>
           <div className="text-xs text-slate-500 tabular-nums mt-0.5">
             {result.word_count} words{result.min_words ? ` (min ${result.min_words})` : ""}
-            {result.under_length ? " • Under official word target" : ""}
+            {result.under_length ? ", under the word target" : ""}
           </div>
         </div>
 
@@ -134,7 +134,7 @@ function EvaluationReportCard({
             { label: "Grammar Range", score: result.scores.grammatical_range },
           ].map((c) => (
             <div key={c.label} className="rounded-xl bg-slate-50 border border-slate-200 px-3.5 py-2.5 text-center">
-              <div className="text-[11px] text-slate-500">{c.label}</div>
+              <div className="text-xs text-slate-500">{c.label}</div>
               <div className="text-lg font-bold text-indigo-700 tabular-nums">{c.score.toFixed(1)}</div>
             </div>
           ))}
@@ -145,14 +145,14 @@ function EvaluationReportCard({
 
       {result.paragraph_feedback && (
         <div className="rounded-xl bg-slate-50 border border-slate-200 p-4 space-y-1">
-          <div className="text-xs font-bold uppercase tracking-wider text-slate-700">Paragraph Structure & Flow</div>
+          <div className="text-xs font-bold text-slate-700">Paragraph Structure & Flow</div>
           <p className="text-sm text-slate-700 leading-relaxed">{result.paragraph_feedback}</p>
         </div>
       )}
 
       <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
         <div className="rounded-xl bg-emerald-50/60 border border-emerald-200 p-4 space-y-2">
-          <div className="text-xs font-bold text-emerald-800 uppercase">Strengths</div>
+          <div className="text-xs font-bold text-emerald-800">Strengths</div>
           <ul className="space-y-1.5 text-sm text-slate-800">
             {result.strengths.map((s, i) => (
               <li key={i} className="flex items-start gap-2">
@@ -163,7 +163,7 @@ function EvaluationReportCard({
           </ul>
         </div>
         <div className="rounded-xl bg-amber-50/60 border border-amber-200 p-4 space-y-2">
-          <div className="text-xs font-bold text-amber-800 uppercase">Priority Fixes</div>
+          <div className="text-xs font-bold text-amber-800">Priority Fixes</div>
           <ul className="space-y-1.5 text-sm text-slate-800">
             {result.improvements.map((s, i) => (
               <li key={i} className="flex items-start gap-2">
@@ -685,9 +685,9 @@ export default function WritingLabPage() {
       {/* Header & Dual-Pool Mode Switcher */}
       <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-4">
         <div>
-          <h1 className="text-2xl font-bold text-slate-900">2026 CD-IELTS Writing CBT Studio</h1>
-          <p className="text-sm text-slate-600">
-            {fullMocks.length} Full Mock Sets + {practiceMocks.length} Hard Practice Bank Sets (0 overlap, Band 8.5–9.0 calibration), official 1/3 + 2/3 weighted scoring, and General Letters.
+          <h1 className="text-3xl font-semibold text-slate-900">Writing</h1>
+          <p className="mt-1 max-w-2xl text-base text-slate-600">
+            Write task 1 and task 2, then see your band and line-by-line corrections. {fullMocks.length} full mocks and {practiceMocks.length} harder sets.
           </p>
         </div>
 
@@ -700,7 +700,7 @@ export default function WritingLabPage() {
                 mode === "full_mock" ? "bg-white text-indigo-700 shadow-xs" : "text-slate-600 hover:text-slate-900"
               }`}
             >
-              Full Mock Sets ({fullMocks.length}/50)
+              Full mocks ({fullMocks.length}/50)
             </button>
             <button
               type="button"
@@ -710,7 +710,7 @@ export default function WritingLabPage() {
               }`}
             >
               <Flame className="h-3.5 w-3.5 text-rose-600" />
-              Hard Practice Bank ({practiceMocks.length}/50)
+              Harder ({practiceMocks.length}/50)
             </button>
             <button
               type="button"
@@ -719,7 +719,7 @@ export default function WritingLabPage() {
                 mode === "single" ? "bg-white text-indigo-700 shadow-xs" : "text-slate-600 hover:text-slate-900"
               }`}
             >
-              Single Task ({academicPrompts.length})
+              One task ({academicPrompts.length})
             </button>
             <button
               type="button"
@@ -728,7 +728,7 @@ export default function WritingLabPage() {
                 mode === "general" ? "bg-white text-indigo-700 shadow-xs" : "text-slate-600 hover:text-slate-900"
               }`}
             >
-              General Letters ({generalPrompts.length})
+              Letters ({generalPrompts.length})
             </button>
           </div>
 
@@ -738,7 +738,7 @@ export default function WritingLabPage() {
             className="no-print inline-flex items-center gap-1.5 rounded-lg border border-slate-300 bg-white px-3 py-1.5 text-xs font-semibold text-slate-700 hover:bg-slate-50 cursor-pointer"
           >
             <History className="h-3.5 w-3.5 text-indigo-600" />
-            Past Reports ({pastReports.length})
+            Past reports ({pastReports.length})
           </button>
         </div>
       </div>
@@ -747,7 +747,7 @@ export default function WritingLabPage() {
       {historyOpen && (
         <section className="no-print rounded-2xl bg-white border border-slate-200 p-5 space-y-3 shadow-xs">
           <div className="flex items-center justify-between">
-            <h2 className="text-sm font-bold text-slate-900">Past Graded Writing Reports</h2>
+            <h2 className="text-sm font-bold text-slate-900">Past writing reports</h2>
             <button type="button" onClick={() => setHistoryOpen(false)} className="text-slate-500 hover:text-slate-800 cursor-pointer">
               <X className="h-4 w-4" />
             </button>
@@ -765,8 +765,8 @@ export default function WritingLabPage() {
                 >
                   <div className="min-w-0">
                     <div className="text-xs font-bold text-slate-900 truncate">{rep.title}</div>
-                    <div className="text-[11px] text-slate-500">
-                      {rep.task_label} • {rep.word_count} words • {rep.created_at?.slice(0, 10)}
+                    <div className="text-xs text-slate-500">
+                      {rep.task_label}, {rep.word_count} words, {rep.created_at?.slice(0, 10)}
                     </div>
                   </div>
                   <span className="px-2 py-0.5 rounded-full bg-indigo-50 text-indigo-700 text-xs font-bold tabular-nums shrink-0">
@@ -786,12 +786,12 @@ export default function WritingLabPage() {
             <div className="flex flex-wrap items-center gap-2">
               <span className="text-xs font-bold text-slate-800">
                 {mode === "practice_bank"
-                  ? `Hard Practice Bank (${completedMockCount}/${activePoolMocks.length} Completed • 0 Overlap with Full Mocks)`
+                  ? `Harder sets (${completedMockCount} of ${activePoolMocks.length} finished)`
                   : `Academic Full Mocks (${completedMockCount}/${activePoolMocks.length} Completed)`}
               </span>
               {mode === "practice_bank" && (
-                <span className="inline-flex items-center gap-1 rounded-full border border-rose-200 bg-rose-50 px-2 py-0.5 text-[10px] font-bold uppercase text-rose-700">
-                  <Flame className="h-3 w-3" /> Hard Band 9
+                <span className="inline-flex items-center gap-1 rounded-full border border-rose-200 bg-rose-50 px-2 py-0.5 text-xs font-bold text-rose-700">
+                  <Flame className="h-3 w-3" /> Band 9 level
                 </span>
               )}
               <div className="flex flex-wrap gap-1">
@@ -803,7 +803,7 @@ export default function WritingLabPage() {
                       key={b.id}
                       type="button"
                       onClick={() => setMockRange(b.id)}
-                      className={`px-2 py-1 rounded-md text-[11px] font-semibold cursor-pointer ${
+                      className={`px-2 py-1 rounded-md text-xs font-semibold cursor-pointer ${
                         mockRange === b.id
                           ? mode === "practice_bank"
                             ? "bg-rose-600 text-white"
@@ -846,9 +846,10 @@ export default function WritingLabPage() {
                 ))}
               </select>
               <div className="relative">
-                <Search className="h-3.5 w-3.5 text-slate-400 absolute left-2.5 top-1/2 -translate-y-1/2" />
+                <Search className="h-3.5 w-3.5 text-slate-500 absolute left-2.5 top-1/2 -translate-y-1/2" />
                 <input
                   type="text"
+                  aria-label="Search mocks"
                   value={mockSearch}
                   onChange={(e) => setMockSearch(e.target.value)}
                   placeholder={mode === "practice_bank" ? "Search practice sets..." : "Search mocks..."}
@@ -876,18 +877,18 @@ export default function WritingLabPage() {
                   }`}
                 >
                   <div className="flex items-center justify-between gap-1">
-                    <span className={`text-[11px] font-bold tabular-nums ${isHard ? "text-rose-700" : "text-indigo-700"}`}>
+                    <span className={`text-xs font-bold tabular-nums ${isHard ? "text-rose-700" : "text-indigo-700"}`}>
                       {mode === "practice_bank" ? "Practice" : "Mock"} {String(m.mock_number).padStart(2, "0")}
                     </span>
                     <div className="flex items-center gap-1">
                       {isHard && (
-                        <span className="text-[9px] font-bold px-1.5 py-0.5 rounded-full bg-rose-100 text-rose-800 uppercase">
-                          Hard Band 9
+                        <span className="text-xs font-bold px-1.5 py-0.5 rounded-full bg-rose-100 text-rose-800">
+                          Band 9 level
                         </span>
                       )}
                       {m.completed && <CheckCircle2 className="h-3.5 w-3.5 text-emerald-600" />}
                       {m.best_band !== null && (
-                        <span className="text-[10px] font-bold px-1.5 py-0.5 rounded-full bg-emerald-100 text-emerald-800 tabular-nums">
+                        <span className="text-xs font-bold px-1.5 py-0.5 rounded-full bg-emerald-100 text-emerald-800 tabular-nums">
                           Best {m.best_band.toFixed(1)}
                         </span>
                       )}
@@ -896,7 +897,7 @@ export default function WritingLabPage() {
                   <div className="text-xs font-semibold text-slate-900 line-clamp-1">
                     {m.title.replace(/^(?:Academic Writing Mock|Hard Practice Writing) \d+:\s*/i, "")}
                   </div>
-                  <div className="flex flex-wrap gap-1 text-[10px]">
+                  <div className="flex flex-wrap gap-1 text-xs">
                     <span className="px-1.5 py-0.5 rounded bg-slate-100 text-slate-700 font-medium">
                       {VISUAL_TYPE_LABEL[m.visual_type] || m.visual_type}
                     </span>
@@ -953,7 +954,7 @@ export default function WritingLabPage() {
           >
             {filteredSinglePrompts.map((p) => (
               <option key={p.id} value={p.id}>
-                [{p.task_type.replace("_", " ")} • {p.category}] {p.title}
+                [{p.task_type.replace("_", " ")}, {p.category}] {p.title}
               </option>
             ))}
           </select>
@@ -970,11 +971,11 @@ export default function WritingLabPage() {
           <div className="flex flex-wrap items-center gap-2 font-semibold text-slate-900">
             <ShieldCheck className={`h-4 w-4 shrink-0 ${selectedMock.difficulty_tier === "hard_band9" ? "text-rose-600" : "text-indigo-600"}`} />
             <span>
-              {selectedMock.title} • Shared 60m CBT Clock • Weighted Formula: (Task 1 + 2 × Task 2) ÷ 3
+              {selectedMock.title}. 60 minutes for both tasks. Task 2 counts double.
             </span>
             {selectedMock.difficulty_tier === "hard_band9" && (
-              <span className="inline-flex items-center gap-1 rounded-full bg-rose-600 px-2 py-0.5 text-[10px] font-bold text-white uppercase">
-                Hard Band 9
+              <span className="inline-flex items-center gap-1 rounded-full bg-rose-600 px-2 py-0.5 text-xs font-bold text-white">
+                Band 9 level
               </span>
             )}
           </div>
@@ -990,7 +991,7 @@ export default function WritingLabPage() {
             >
               Part 1: Task 1 (1/3)
               <span
-                className={`px-1.5 py-0.5 rounded-full text-[10px] tabular-nums ${
+                className={`px-1.5 py-0.5 rounded-full text-xs tabular-nums ${
                   t1Words >= 150
                     ? "bg-emerald-500 text-white"
                     : activePart === "TASK_1"
@@ -1012,7 +1013,7 @@ export default function WritingLabPage() {
             >
               Part 2: Task 2 (2/3)
               <span
-                className={`px-1.5 py-0.5 rounded-full text-[10px] tabular-nums ${
+                className={`px-1.5 py-0.5 rounded-full text-xs tabular-nums ${
                   t2Words >= 250
                     ? "bg-emerald-500 text-white"
                     : activePart === "TASK_2"
@@ -1041,12 +1042,12 @@ export default function WritingLabPage() {
           {activePrompt && (
             <div className="rounded-2xl bg-white border border-slate-200 p-6 space-y-4 shadow-xs">
               <div className="flex flex-wrap items-center justify-between gap-2">
-                <span className="text-xs font-bold uppercase tracking-wider text-indigo-700 bg-indigo-50 px-2.5 py-1 rounded-full">
-                  {activePrompt.task_type.replace("_", " ")} • {activePrompt.exam_track} • {activePrompt.category}
+                <span className="text-xs font-bold text-indigo-700 bg-indigo-50 px-2.5 py-1 rounded-full">
+                  {activePrompt.task_type.replace("_", " ")}, {activePrompt.exam_track}, {activePrompt.category}
                 </span>
                 <span className="text-xs font-semibold text-slate-600">
-                  Min {activePrompt.min_words} words • ~{activePrompt.recommended_minutes}m
-                  {isPairedMode ? (activePart === "TASK_1" ? " • 1/3 Weight" : " • 2/3 Weight") : ""}
+                  At least {activePrompt.min_words} words, about {activePrompt.recommended_minutes} minutes
+                  {isPairedMode ? (activePart === "TASK_1" ? ", one third of your band" : ", two thirds of your band") : ""}
                 </span>
               </div>
 
@@ -1109,14 +1110,14 @@ export default function WritingLabPage() {
                   <RotateCcw className="h-3 w-3" /> Reset Draft
                 </button>
                 {isStrictExamCbt && (
-                  <span className="inline-flex items-center gap-1 text-[11px] font-semibold px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">
-                    CD-IELTS: Spellcheck Off
+                  <span className="inline-flex items-center gap-1 text-xs font-semibold px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">
+                    Spellcheck is off
                   </span>
                 )}
               </div>
               <div className="flex items-center gap-2">
                 {draftSavedAt && (
-                  <span className="inline-flex items-center gap-1 text-[11px] text-slate-500">
+                  <span className="inline-flex items-center gap-1 text-xs text-slate-500">
                     <Save className="h-3 w-3 text-emerald-600" /> Saved {draftSavedAt}
                   </span>
                 )}
@@ -1146,6 +1147,7 @@ export default function WritingLabPage() {
 
             <textarea
               rows={16}
+              aria-label="Your answer"
               value={activeEssay}
               spellCheck={isStrictExamCbt ? false : true}
               autoCorrect={isStrictExamCbt ? "off" : "on"}
@@ -1168,8 +1170,8 @@ export default function WritingLabPage() {
             <div className="flex flex-wrap items-center justify-between gap-3">
               <span className="text-xs text-slate-500">
                 {isPairedMode
-                  ? "Copy/Cut/Paste enabled • Drafts auto-save separately for Part 1 & Part 2."
-                  : "Minimum 30 words to evaluate • Graded by your active AI provider."}
+                  ? "Drafts save by themselves for each task."
+                  : "Write at least 30 words to get a score."}
               </span>
 
               {isPairedMode ? (
@@ -1188,7 +1190,7 @@ export default function WritingLabPage() {
                     className="inline-flex items-center gap-2 rounded-xl bg-indigo-600 px-5 py-2.5 text-sm font-semibold text-white hover:bg-indigo-700 disabled:opacity-50 cursor-pointer"
                   >
                     {submitting ? <Loader2 className="h-4 w-4 animate-spin" /> : <Send className="h-4 w-4" />}
-                    {submitting ? "Grading Both Tasks..." : "Submit Both Tasks (Weighted Band)"}
+                    {submitting ? "Grading Both Tasks..." : "Submit both tasks"}
                   </button>
                 </div>
               ) : (
@@ -1210,10 +1212,10 @@ export default function WritingLabPage() {
       {/* Paired Academic Writing Evaluation Report (Official 1/3 + 2/3 Weighting) */}
       {isPairedMode && pairResult && (
         <section className="rounded-2xl bg-white border border-slate-200 p-6 space-y-6 shadow-xs">
-          <div className="rounded-2xl bg-gradient-to-r from-indigo-600 to-violet-600 text-white p-5 flex flex-col md:flex-row md:items-center justify-between gap-4">
+          <div className="rounded-2xl bg-indigo-600 text-white p-5 flex flex-col md:flex-row md:items-center justify-between gap-4">
             <div className="space-y-1">
-              <div className="inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-wider text-indigo-100">
-                <Award className="h-4 w-4" /> Official 2026 CD-IELTS Weighted Writing Band
+              <div className="inline-flex items-center gap-1.5 text-xs font-semibold text-indigo-100">
+                <Award className="h-4 w-4" /> Your writing band
               </div>
               <div className="text-3xl font-extrabold tabular-nums">
                 Combined Band {pairResult.overall_band.toFixed(1)}
@@ -1225,11 +1227,11 @@ export default function WritingLabPage() {
 
             <div className="flex items-center gap-3">
               <div className="rounded-xl bg-white/15 px-4 py-2.5 text-center backdrop-blur-xs">
-                <div className="text-[11px] text-indigo-100">Task 1 (1/3)</div>
+                <div className="text-xs text-indigo-100">Task 1 (1/3)</div>
                 <div className="text-xl font-bold tabular-nums">{pairResult.task1_band.toFixed(1)}</div>
               </div>
               <div className="rounded-xl bg-white/15 px-4 py-2.5 text-center backdrop-blur-xs">
-                <div className="text-[11px] text-indigo-100">Task 2 (2/3)</div>
+                <div className="text-xs text-indigo-100">Task 2 (2/3)</div>
                 <div className="text-xl font-bold tabular-nums">{pairResult.task2_band.toFixed(1)}</div>
               </div>
             </div>
@@ -1245,7 +1247,7 @@ export default function WritingLabPage() {
                   : "bg-slate-100 text-slate-700 hover:bg-slate-200"
               }`}
             >
-              Part 1 Feedback (Task 1 • Band {pairResult.task1_band.toFixed(1)})
+              Part 1 Feedback (task 1, band {pairResult.task1_band.toFixed(1)})
             </button>
             <button
               type="button"
@@ -1256,7 +1258,7 @@ export default function WritingLabPage() {
                   : "bg-slate-100 text-slate-700 hover:bg-slate-200"
               }`}
             >
-              Part 2 Feedback (Task 2 • Band {pairResult.task2_band.toFixed(1)})
+              Part 2 Feedback (task 2, band {pairResult.task2_band.toFixed(1)})
             </button>
           </div>
 

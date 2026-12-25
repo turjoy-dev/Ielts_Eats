@@ -283,20 +283,17 @@ export default function StudyPlannerPage() {
       {/* Header */}
       <div className="flex flex-col md:flex-row md:items-center justify-between gap-4">
         <div>
-          <h1 className="text-2xl font-bold text-slate-900 flex items-center gap-2">
-            <CalendarCheck className="h-6 w-6 text-indigo-600" />
-            Closed-Loop IELTS Coaching &amp; Adaptive Study Planner
-          </h1>
-          <p className="text-sm text-slate-600">
-            Diagnostic Baseline → 2-Week Weak-Module Phase → Self-Practice Auto-Credit → Checkpoint Mock → Auto-Recalibration.
+          <h1 className="text-3xl font-semibold text-slate-900">Study plan</h1>
+          <p className="mt-1 max-w-2xl text-base text-slate-600">
+            Take a diagnostic test, work on your weakest skills for two weeks, then check your progress and repeat.
           </p>
         </div>
         {data?.profile.days_until_exam !== null && data?.profile.days_until_exam !== undefined && (
           <div className="rounded-xl bg-indigo-50 border border-indigo-200 px-4 py-2 text-right self-start">
-            <div className="text-[11px] font-bold uppercase text-indigo-700">Exam Countdown</div>
+            <div className="text-xs font-bold text-indigo-700">Your exam</div>
             <div className="text-lg font-bold text-indigo-950 tabular-nums">
               {data.profile.days_until_exam === 0
-                ? "Exam day!"
+                ? "Today"
                 : `${data.profile.days_until_exam} ${data.profile.days_until_exam === 1 ? "day" : "days"} left`}
             </div>
           </div>
@@ -333,30 +330,30 @@ export default function StudyPlannerPage() {
         <section className="rounded-2xl bg-white border border-slate-200 p-6 space-y-5 shadow-xs">
           <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-4">
             <div className="space-y-1">
-              <div className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider px-2.5 py-1 rounded-full bg-indigo-50 text-indigo-700">
+              <div className="inline-flex items-center gap-1.5 text-xs font-bold px-2.5 py-1 rounded-full bg-indigo-50 text-indigo-700">
                 <Target className="h-3.5 w-3.5" />
                 {phased.diagnostic_status === "completed"
-                  ? "Diagnostic Baseline Verified (Live SQLite)"
+                  ? "Starting bands set"
                   : `Diagnostic Baseline Pending (${completedDiagMods}/4 Modules Scored)`}
               </div>
               <h2 className="text-lg font-bold text-slate-900">
                 {phased.diagnostic_status === "completed"
-                  ? `Current Overall Band ${phased.current_bands.overall?.toFixed(1) ?? "—"} vs Target Band ${phased.target_band.toFixed(1)}`
-                  : "Complete Your 4-Module Diagnostic Mock to Calibrate Exact Band Gaps"}
+                  ? `You are at band ${phased.current_bands.overall?.toFixed(1) ?? "—"}. Your target is ${phased.target_band.toFixed(1)}.`
+                  : "Take one test in each skill to find your starting bands"}
               </h2>
               <p className="text-xs text-slate-600">
                 {phased.diagnostic_status === "completed"
                   ? "Every band gap below is computed strictly from your verified Diagnostic or latest Checkpoint Mock — zero simulated scores."
-                  : "We never fabricate baseline scores. Complete all 4 modules below (or log an existing 4-module Diagnostic scorecard) to unlock exact band-gap targeting."}
+                  : "Do all four below, or enter scores from a mock you already took."}
               </p>
             </div>
             <div className="flex flex-wrap items-center gap-2 shrink-0">
               <Link
                 href="/mock-exam"
-                className="inline-flex items-center gap-1.5 rounded-xl bg-slate-900 px-4 py-2 text-xs font-semibold text-white hover:bg-slate-800"
+                className="inline-flex items-center gap-1.5 rounded-xl bg-indigo-600 px-4 py-2 text-xs font-semibold text-white hover:bg-indigo-700"
               >
                 <ClipboardCheck className="h-3.5 w-3.5" />
-                {phased.diagnostic_status === "completed" ? "Open Full Mock Hub" : "Take Diagnostic Mock"}
+                {phased.diagnostic_status === "completed" ? "Open Full Mock Hub" : "Take the diagnostic test"}
                 <ArrowRight className="h-3.5 w-3.5" />
               </Link>
               <button
@@ -366,7 +363,7 @@ export default function StudyPlannerPage() {
                 className="inline-flex items-center gap-1.5 rounded-xl bg-indigo-600 px-4 py-2 text-xs font-semibold text-white hover:bg-indigo-700 disabled:opacity-50 cursor-pointer"
               >
                 {phaseBusy ? <Loader2 className="h-3.5 w-3.5 animate-spin" /> : <Sparkles className="h-3.5 w-3.5" />}
-                {phased.active_phase ? `Recalibrate ${phased.active_phase.phase_code}` : "Generate Phase-01 Plan"}
+                {phased.active_phase ? `Recalibrate ${phased.active_phase.phase_code}` : "Make my plan"}
               </button>
             </div>
           </div>
@@ -388,16 +385,16 @@ export default function StudyPlannerPage() {
                   >
                     <div>
                       <div className="text-xs font-bold text-slate-900">{m.label}</div>
-                      <div className="text-[11px] text-slate-600 mt-0.5 tabular-nums">
-                        {done && band !== null ? `Scored: Band ${band.toFixed(1)}` : "Pending Diagnostic"}
+                      <div className="text-xs text-slate-600 mt-0.5 tabular-nums">
+                        {done && band !== null ? `Scored: Band ${band.toFixed(1)}` : "No score yet"}
                       </div>
                     </div>
                     <span
-                      className={`px-2 py-0.5 rounded-full text-[10px] font-bold uppercase ${
+                      className={`px-2 py-0.5 rounded-full text-xs font-bold ${
                         done ? "bg-emerald-100 text-emerald-800" : "bg-amber-100 text-amber-800"
                       }`}
                     >
-                      {done ? "Done" : "Start →"}
+                      {done ? "Done" : "Start"}
                     </span>
                   </Link>
                 );
@@ -421,7 +418,7 @@ export default function StudyPlannerPage() {
                     <div className="flex items-center justify-between gap-2">
                       <span className="text-xs font-bold text-slate-900">{m.label}</span>
                       <span
-                        className={`text-[10px] font-bold px-2 py-0.5 rounded-full tabular-nums ${
+                        className={`text-xs font-bold px-2 py-0.5 rounded-full tabular-nums ${
                           gap <= 0
                             ? "bg-emerald-100 text-emerald-800"
                             : isFocus
@@ -434,14 +431,14 @@ export default function StudyPlannerPage() {
                     </div>
                     <div className="flex items-baseline justify-between">
                       <span className="text-2xl font-extrabold text-slate-900 tabular-nums">{current.toFixed(1)}</span>
-                      <span className="text-[11px] text-slate-500 tabular-nums">
+                      <span className="text-xs text-slate-500 tabular-nums">
                         Target {phased.target_band.toFixed(1)}
-                        {baseline !== null ? ` • Base ${baseline.toFixed(1)}` : ""}
+                        {baseline !== null ? `, started at ${baseline.toFixed(1)}` : ""}
                       </span>
                     </div>
                     <div className="h-2 w-full rounded-full bg-slate-200 overflow-hidden">
                       <div
-                        className={`h-full rounded-full transition-all ${
+                        className={`h-full rounded-full transition-[width] ${
                           gap <= 0 ? "bg-emerald-500" : isFocus ? "bg-indigo-600" : "bg-sky-500"
                         }`}
                         style={{ width: `${fillPct}%` }}
@@ -462,7 +459,7 @@ export default function StudyPlannerPage() {
             <div>
               <h2 className="text-base font-bold text-slate-900 flex items-center gap-2">
                 <Flag className="h-4 w-4 text-indigo-600" />
-                2-Week Coaching Phases &amp; Auto-Credited Self-Practice Quotas
+                Two-week phases
               </h2>
               <p className="text-xs text-slate-500">
                 Every graded Reading, Listening, Writing, Speaking, or Vocab session automatically credits your active phase quotas.
@@ -477,7 +474,7 @@ export default function StudyPlannerPage() {
               {showCheckpointForm
                 ? "Close Checkpoint Recorder"
                 : phased.diagnostic_status === "pending"
-                ? "Log Diagnostic Mock Scores"
+                ? "Enter my scores"
                 : "Record Checkpoint Mock & Recalibrate"}
             </button>
           </div>
@@ -502,13 +499,13 @@ export default function StudyPlannerPage() {
                         ? "border-amber-300 bg-amber-50 text-amber-900 hover:bg-amber-100 cursor-pointer"
                         : found
                         ? "border-indigo-200 bg-indigo-50 text-indigo-800 hover:bg-indigo-100 cursor-pointer"
-                        : "border-dashed border-slate-200 bg-slate-50 text-slate-400 cursor-not-allowed"
+                        : "border-dashed border-slate-200 bg-slate-50 text-slate-500 cursor-not-allowed"
                     }`}
                   >
                     <span>Phase-{String(num).padStart(2, "0")}</span>
                     {found && (
                       <span
-                        className={`text-[10px] px-1.5 py-0.5 rounded-full tabular-nums ${
+                        className={`text-xs px-1.5 py-0.5 rounded-full tabular-nums ${
                           isSelected ? "bg-white/20 text-white" : "bg-white/80 text-slate-700"
                         }`}
                       >
@@ -521,7 +518,7 @@ export default function StudyPlannerPage() {
                     )}
                   </button>
                   {idx < stepperNumbers.length - 1 && (
-                    <span className="text-[11px] font-semibold text-slate-400 flex items-center gap-1">
+                    <span className="text-xs font-semibold text-slate-500 flex items-center gap-1">
                       → <span className="px-1.5 py-0.5 rounded bg-slate-100 text-slate-600">CP #{num}</span> →
                     </span>
                   )}
@@ -532,11 +529,11 @@ export default function StudyPlannerPage() {
 
           {/* Checkpoint Gate Status Banner */}
           {phased.checkpoint_gate.status === "due_now" && (
-            <div className="rounded-xl border border-emerald-300 bg-gradient-to-r from-emerald-50 to-teal-50 px-5 py-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+            <div className="rounded-xl border border-emerald-300 bg-emerald-50 px-5 py-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
               <div className="space-y-0.5">
-                <div className="text-xs font-extrabold uppercase tracking-wider text-emerald-800 flex items-center gap-1.5">
+                <div className="text-xs font-extrabold text-emerald-800 flex items-center gap-1.5">
                   <Sparkles className="h-4 w-4 text-emerald-600" />
-                  2-Week Checkpoint Gate Unlocked!
+                  Your checkpoint test is ready
                 </div>
                 <p className="text-xs text-emerald-950">{phased.checkpoint_gate.reason}</p>
               </div>
@@ -564,7 +561,7 @@ export default function StudyPlannerPage() {
               <div>
                 <div className="text-sm font-bold text-indigo-950">
                   {phased.diagnostic_status === "pending"
-                    ? "Record 4-Module Diagnostic Baseline & Calibrate Phase-01"
+                    ? "Enter your four starting bands"
                     : `Record Completed 4-Module Checkpoint Mock (${phased.active_phase?.phase_code || "Phase"}) & Auto-Recalibrate Next Phase`}
                 </div>
                 <p className="text-xs text-indigo-800/80">
@@ -619,7 +616,7 @@ export default function StudyPlannerPage() {
               <div>
                 <strong>Auto-Recalibrated!</strong> Recorded Overall{" "}
                 <strong className="tabular-nums">Band {lastRecalibration.recorded_checkpoint.overall_band.toFixed(1)}</strong>{" "}
-                → Launched <strong>{lastRecalibration.recalibrated_phase?.phase_code}</strong> focusing on{" "}
+                Started <strong>{lastRecalibration.recalibrated_phase?.phase_code}</strong> focusing on{" "}
                 <strong>
                   {lastRecalibration.recalibrated_phase?.focus_modules.map((m) => m.toUpperCase()).join(" & ")}
                 </strong>
@@ -645,8 +642,8 @@ export default function StudyPlannerPage() {
                       {inspectedPhase.phase_code}
                     </span>
                     <span className="text-sm font-bold text-slate-900">{inspectedPhase.title}</span>
-                    <span className="text-[11px] font-mono text-slate-500">
-                      {inspectedPhase.start_date} → {inspectedPhase.end_date} (Week {inspectedPhase.current_week} of 2)
+                    <span className="text-xs font-mono text-slate-500">
+                      {inspectedPhase.start_date} to {inspectedPhase.end_date} (week {inspectedPhase.current_week} of 2)
                     </span>
                   </div>
                   <span className="text-xs font-bold text-indigo-700 tabular-nums">
@@ -656,13 +653,13 @@ export default function StudyPlannerPage() {
                 <p className="text-xs text-slate-700 leading-relaxed">{inspectedPhase.coach_note}</p>
                 <div className="h-2 w-full rounded-full bg-slate-200 overflow-hidden">
                   <div
-                    className={`h-full rounded-full transition-all ${
+                    className={`h-full rounded-full transition-[width] ${
                       inspectedPhase.completion_pct >= 80 ? "bg-emerald-500" : "bg-indigo-600"
                     }`}
                     style={{ width: `${Math.min(100, inspectedPhase.completion_pct)}%` }}
                   />
                 </div>
-                <div className="text-[11px] text-slate-500">{phased.checkpoint_gate.reason}</div>
+                <div className="text-xs text-slate-500">{phased.checkpoint_gate.reason}</div>
               </div>
 
               <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-3">
@@ -679,20 +676,20 @@ export default function StudyPlannerPage() {
                       <div className="flex items-center justify-between gap-1">
                         <span className="text-xs font-bold text-slate-900">{mp.label}</span>
                         {mp.is_focus ? (
-                          <span className="px-1.5 py-0.5 rounded bg-indigo-600 text-white text-[9px] font-bold uppercase">
+                          <span className="px-1.5 py-0.5 rounded bg-indigo-600 text-white text-xs font-bold">
                             Focus 2x
                           </span>
                         ) : (
-                          <span className="px-1.5 py-0.5 rounded bg-slate-100 text-slate-600 text-[9px] font-semibold uppercase">
+                          <span className="px-1.5 py-0.5 rounded bg-slate-100 text-slate-600 text-xs font-semibold">
                             Maintain
                           </span>
                         )}
                       </div>
                       <div className="text-lg font-extrabold text-slate-900 tabular-nums">
                         {mp.weekly_completed} / {mp.weekly_prescribed}
-                        <span className="text-[11px] font-medium text-slate-500 ml-1">this wk</span>
+                        <span className="text-xs font-medium text-slate-500 ml-1">this wk</span>
                       </div>
-                      <div className="text-[11px] text-slate-500 tabular-nums">
+                      <div className="text-xs text-slate-500 tabular-nums">
                         2-Wk Total: {mp.phase_completed} / {mp.phase_prescribed} ({mp.pct}%)
                       </div>
                       <div className="h-1.5 w-full rounded-full bg-slate-200 overflow-hidden">
@@ -706,7 +703,7 @@ export default function StudyPlannerPage() {
                     </div>
                     <Link
                       href={mp.href}
-                      className="inline-flex items-center justify-center gap-1 rounded-lg bg-slate-900 px-3 py-1.5 text-[11px] font-semibold text-white hover:bg-indigo-600 transition"
+                      className="inline-flex items-center justify-center gap-1 rounded-lg bg-indigo-600 px-3 py-1.5 text-xs font-semibold text-white hover:bg-indigo-600 transition"
                     >
                       Practice Now <ArrowRight className="h-3 w-3" />
                     </Link>
@@ -717,7 +714,7 @@ export default function StudyPlannerPage() {
           ) : (
             <div className="rounded-xl border border-dashed border-slate-300 bg-slate-50 p-6 text-center space-y-3">
               <p className="text-sm text-slate-600">
-                No 2-week coaching phase active yet. Generate <strong>Phase-01</strong> to get weighted weekly quotas targeting your 2 weakest IELTS modules.
+                No phase yet. Make a plan to get weekly targets for your two weakest skills.
               </p>
               <button
                 type="button"
@@ -725,7 +722,7 @@ export default function StudyPlannerPage() {
                 onClick={handleGeneratePhasedPlan}
                 className="inline-flex items-center gap-1.5 rounded-xl bg-indigo-600 px-5 py-2.5 text-xs font-bold text-white hover:bg-indigo-700 cursor-pointer"
               >
-                <Sparkles className="h-4 w-4" /> Generate Phase-01 Coaching Plan
+                <Sparkles className="h-4 w-4" /> Make my plan
               </button>
             </div>
           )}
@@ -739,7 +736,7 @@ export default function StudyPlannerPage() {
             <div>
               <h2 className="text-base font-bold text-slate-900 flex items-center gap-2">
                 <TrendingUp className="h-4 w-4 text-emerald-600" />
-                Baseline vs Checkpoint Band Growth
+                Progress between checkpoints
               </h2>
               <p className="text-xs text-slate-500">
                 Exact module-by-module band deltas compared against your Diagnostic Baseline and Target Band {phased.target_band.toFixed(1)}.
@@ -753,7 +750,7 @@ export default function StudyPlannerPage() {
           <div className="overflow-x-auto">
             <table className="w-full text-left border-collapse text-xs">
               <thead>
-                <tr className="border-b border-slate-200 text-[11px] uppercase tracking-wider text-slate-500">
+                <tr className="border-b border-slate-200 text-xs text-slate-500">
                   <th className="py-2 pr-3 font-bold">Milestone</th>
                   <th className="py-2 px-3 font-bold">Listening</th>
                   <th className="py-2 px-3 font-bold">Reading</th>
@@ -771,7 +768,7 @@ export default function StudyPlannerPage() {
                       <td className="py-2.5 pr-3 font-bold text-slate-900">
                         {row.label}
                         {row.created_at && (
-                          <div className="text-[10px] font-normal text-slate-400">{row.created_at.slice(0, 10)}</div>
+                          <div className="text-xs font-normal text-slate-500">{row.created_at.slice(0, 10)}</div>
                         )}
                       </td>
                       {(["listening", "reading", "writing", "speaking"] as const).map((m) => {
@@ -781,7 +778,7 @@ export default function StudyPlannerPage() {
                           <td key={m} className="py-2.5 px-3 tabular-nums">
                             <span className="font-bold text-slate-900">{val.toFixed(1)}</span>
                             {!isBase && (
-                              <span className={`ml-1.5 px-1.5 py-0.5 rounded text-[10px] font-bold ${d.cls}`}>
+                              <span className={`ml-1.5 px-1.5 py-0.5 rounded text-xs font-bold ${d.cls}`}>
                                 {d.text}
                               </span>
                             )}
@@ -791,7 +788,7 @@ export default function StudyPlannerPage() {
                       <td className="py-2.5 pl-3 tabular-nums">
                         <span className="font-extrabold text-indigo-700">{row.overall_band.toFixed(1)}</span>
                         {!isBase && (
-                          <span className={`ml-1.5 px-1.5 py-0.5 rounded text-[10px] font-bold ${overallDelta.cls}`}>
+                          <span className={`ml-1.5 px-1.5 py-0.5 rounded text-xs font-bold ${overallDelta.cls}`}>
                             {overallDelta.text}
                           </span>
                         )}
@@ -861,7 +858,7 @@ export default function StudyPlannerPage() {
               onClick={() => handleSaveAndGenerate(false)}
               className="inline-flex items-center gap-1.5 rounded-xl border border-slate-300 bg-white px-4 py-2 text-xs font-semibold text-slate-800 hover:bg-slate-50 disabled:opacity-50 cursor-pointer"
             >
-              <Save className="h-3.5 w-3.5" /> Save Goals
+              <Save className="h-3.5 w-3.5" /> Save goals
             </button>
             <button
               type="button"
@@ -870,7 +867,7 @@ export default function StudyPlannerPage() {
               className="inline-flex items-center gap-1.5 rounded-xl bg-indigo-600 px-4 py-2 text-xs font-semibold text-white hover:bg-indigo-700 disabled:opacity-50 cursor-pointer"
             >
               {busy ? <Loader2 className="h-3.5 w-3.5 animate-spin" /> : <RefreshCw className="h-3.5 w-3.5" />}
-              {data?.has_roadmap ? "Regenerate Daily Roadmap" : "Generate Daily Roadmap"}
+              {data?.has_roadmap ? "Rebuild my plan" : "Generate Daily Roadmap"}
             </button>
           </div>
         </div>
@@ -881,14 +878,14 @@ export default function StudyPlannerPage() {
         <div className="flex items-center gap-3">
           <BookMarked className="h-5 w-5 text-violet-600 shrink-0" />
           <div className="text-xs text-violet-950">
-            <strong>SM-2 Spaced Repetition Queue:</strong> You currently have{" "}
+            <strong>Word reviews:</strong> You currently have{" "}
             <strong className="tabular-nums">{data?.due_vocab_cards ?? 0}</strong> Band 8–9 vocabulary card(s) due for active recall today.
           </div>
         </div>
         <div className="flex flex-wrap items-center gap-2">
           <Link
             href="/vocab-course"
-            className="inline-flex items-center gap-1 rounded-lg bg-gradient-to-r from-indigo-600 to-violet-600 px-3.5 py-1.5 text-xs font-bold text-white hover:from-indigo-700 hover:to-violet-700 shadow-xs"
+            className="inline-flex items-center gap-1 rounded-lg bg-indigo-600 px-3.5 py-1.5 text-xs font-bold text-white hover:bg-indigo-700 shadow-xs"
           >
             <Sparkles className="h-3.5 w-3.5" /> 1–3–7 Vocab Course <ArrowRight className="h-3.5 w-3.5" />
           </Link>
@@ -906,9 +903,9 @@ export default function StudyPlannerPage() {
         <div className="flex items-center justify-between">
           <div>
             <h2 className="text-base font-bold text-slate-900 flex items-center gap-1.5">
-              <Sparkles className="h-4 w-4 text-indigo-600" /> Today&apos;s Action Queue ({data?.today_date})
+              <Sparkles className="h-4 w-4 text-indigo-600" /> Today&apos;s tasks
             </h2>
-            <p className="text-xs text-slate-500">Check off tasks as you complete them — progress persists in SQLite.</p>
+            <p className="text-xs text-slate-500">Tick off each task as you finish it. {data?.today_date}</p>
           </div>
         </div>
 
@@ -950,12 +947,12 @@ export default function StudyPlannerPage() {
                     {task.completed ? (
                       <CheckCircle2 className="h-5 w-5 text-emerald-600" />
                     ) : (
-                      <Circle className="h-5 w-5 text-slate-400" />
+                      <Circle className="h-5 w-5 text-slate-500" />
                     )}
                   </button>
                   <div className="space-y-0.5 min-w-0">
                     <div className="flex flex-wrap items-center gap-2">
-                      <span className="text-[10px] font-bold uppercase px-2 py-0.5 rounded bg-slate-900 text-white">
+                      <span className="text-xs font-bold capitalize px-2 py-0.5 rounded bg-slate-200 text-slate-800">
                         {task.module}
                       </span>
                       <span className={`text-sm font-semibold ${task.completed ? "line-through text-slate-500" : "text-slate-900"}`}>
@@ -973,7 +970,7 @@ export default function StudyPlannerPage() {
                     href={task.href}
                     className="inline-flex items-center gap-1 rounded-lg bg-indigo-600 px-3 py-1.5 text-xs font-semibold text-white hover:bg-indigo-700"
                   >
-                    Start Now <ArrowRight className="h-3.5 w-3.5" />
+                    Start <ArrowRight className="h-3.5 w-3.5" />
                   </Link>
                 </div>
               </div>
@@ -985,7 +982,7 @@ export default function StudyPlannerPage() {
       {/* Expandable Week-by-Week Roadmap Timeline */}
       {data && data.roadmap_weeks.length > 0 && (
         <section className="space-y-3">
-          <h2 className="text-base font-bold text-slate-900">Week-by-Week Adaptive Roadmap</h2>
+          <h2 className="text-base font-bold text-slate-900">Week by week</h2>
           {data.roadmap_weeks.map((wk) => {
             const isOpen = expandedWeek === wk.week_number;
             const pct = wk.total_count > 0 ? Math.round((wk.completed_count / wk.total_count) * 100) : 0;
@@ -997,7 +994,7 @@ export default function StudyPlannerPage() {
                   className="w-full px-5 py-4 flex flex-wrap items-center justify-between gap-3 hover:bg-slate-50 cursor-pointer text-left"
                 >
                   <div className="flex items-center gap-3">
-                    <span className="text-xs font-bold uppercase px-2.5 py-1 rounded-full bg-indigo-50 text-indigo-700">
+                    <span className="text-xs font-bold px-2.5 py-1 rounded-full bg-indigo-50 text-indigo-700">
                       Week {wk.week_number}
                     </span>
                     <span className="font-bold text-slate-900 text-sm">{wk.phase}</span>
@@ -1024,16 +1021,16 @@ export default function StudyPlannerPage() {
                             {t.completed ? (
                               <CheckCircle2 className="h-4 w-4 text-emerald-600" />
                             ) : (
-                              <Circle className="h-4 w-4 text-slate-400" />
+                              <Circle className="h-4 w-4 text-slate-500" />
                             )}
                           </button>
-                          <span className="text-[11px] font-mono text-slate-400">{t.scheduled_date}</span>
-                          <span className={`text-xs font-semibold ${t.completed ? "line-through text-slate-400" : "text-slate-800"}`}>
+                          <span className="text-xs font-mono text-slate-500">{t.scheduled_date}</span>
+                          <span className={`text-xs font-semibold ${t.completed ? "line-through text-slate-500" : "text-slate-800"}`}>
                             {t.title}
                           </span>
                         </div>
                         <Link href={t.href} className="text-xs font-semibold text-indigo-600 hover:underline shrink-0">
-                          Start Now →
+                          Start now
                         </Link>
                       </div>
                     ))}

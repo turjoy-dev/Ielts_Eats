@@ -716,7 +716,7 @@ export default function SpeakingStudioPage() {
       };
     return {
       color: "bg-slate-100 text-slate-700",
-      text: "2026 Part 2 Flow: 60s Prep + Scratchpad → 120s Uninterrupted Talk → 1–2 Rounding-Off Qs",
+      text: "Part 2: one minute to prepare, two minutes to talk, then one or two short questions",
     };
   })();
 
@@ -724,9 +724,9 @@ export default function SpeakingStudioPage() {
     <div className="space-y-6">
       <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-4">
         <div>
-          <h1 className="text-2xl font-bold text-slate-900">2026 AI Speaking Studio</h1>
-          <p className="text-sm text-slate-600">
-            {fullTopics.length} Full Mock Sets + {practiceTopics.length} Hard Practice Bank Sets (0 duplicate questions, Band 8.5–9.0 stress-test calibration) with equal-weight 4-criterion grading.
+          <h1 className="text-3xl font-semibold text-slate-900">Speaking</h1>
+          <p className="mt-1 max-w-2xl text-base text-slate-600">
+            Answer an examiner out loud and get a band score with fixes. {fullTopics.length} full mocks and {practiceTopics.length} harder sets.
           </p>
         </div>
 
@@ -746,7 +746,7 @@ export default function SpeakingStudioPage() {
                 mode === "practice" ? "bg-white text-indigo-700 shadow-xs" : "text-slate-600"
               }`}
             >
-              Part-by-Part
+              One part
             </button>
             <button
               type="button"
@@ -765,7 +765,7 @@ export default function SpeakingStudioPage() {
                 mode === "full" ? "bg-white text-indigo-700 shadow-xs" : "text-slate-600"
               }`}
             >
-              Full 3-Part Exam (14m)
+              Full test (14 min)
             </button>
           </div>
 
@@ -782,7 +782,7 @@ export default function SpeakingStudioPage() {
             title="Toggle Examiner Voice"
           >
             {examinerMuted ? <VolumeX className="h-4 w-4 text-rose-600" /> : <Volume2 className="h-4 w-4 text-indigo-600" />}
-            {examinerMuted ? "Muted" : "Voice On"}
+            {examinerMuted ? "Muted" : "Voice on"}
           </button>
 
           <button
@@ -791,7 +791,7 @@ export default function SpeakingStudioPage() {
             className="no-print inline-flex items-center gap-1.5 rounded-lg border border-slate-300 bg-white px-3 py-1.5 text-xs font-semibold text-slate-700 hover:bg-slate-50 cursor-pointer"
           >
             <History className="h-3.5 w-3.5 text-indigo-600" />
-            Past Reports ({pastReports.length})
+            Past reports ({pastReports.length})
           </button>
 
           <button
@@ -821,7 +821,7 @@ export default function SpeakingStudioPage() {
                 pool === "full_mock" ? "bg-white text-indigo-700 shadow-xs" : "text-slate-600 hover:text-slate-900"
               }`}
             >
-              Full Mock Pool ({fullTopics.length}/50)
+              Full mocks ({fullTopics.length}/50)
             </button>
             <button
               type="button"
@@ -837,12 +837,12 @@ export default function SpeakingStudioPage() {
               }`}
             >
               <Flame className="h-3.5 w-3.5 text-rose-600" />
-              Hard Practice Bank ({practiceTopics.length}/50)
+              Harder ({practiceTopics.length}/50)
             </button>
           </div>
           {pool === "practice_bank" && (
-            <span className="inline-flex items-center gap-1 rounded-full border border-rose-200 bg-rose-50 px-2.5 py-0.5 text-[11px] font-bold text-rose-700">
-              <Flame className="h-3 w-3" /> Band 8.5–9.0 Stress-Test • 0 Shared Questions with Full Mocks
+            <span className="inline-flex items-center gap-1 rounded-full border border-rose-200 bg-rose-50 px-2.5 py-0.5 text-xs font-bold text-rose-700">
+              <Flame className="h-3 w-3" /> Band 8.5–9.0 level, no questions shared with the full mocks
             </span>
           )}
         </div>
@@ -864,7 +864,7 @@ export default function SpeakingStudioPage() {
                     key={b.id}
                     type="button"
                     onClick={() => setTopicRange(b.id)}
-                    className={`px-2 py-1 rounded-md text-[11px] font-semibold cursor-pointer ${
+                    className={`px-2 py-1 rounded-md text-xs font-semibold cursor-pointer ${
                       topicRange === b.id
                         ? pool === "practice_bank"
                           ? "bg-rose-600 text-white"
@@ -880,9 +880,10 @@ export default function SpeakingStudioPage() {
           </div>
 
           <div className="relative">
-            <Search className="h-3.5 w-3.5 text-slate-400 absolute left-2.5 top-1/2 -translate-y-1/2" />
+            <Search className="h-3.5 w-3.5 text-slate-500 absolute left-2.5 top-1/2 -translate-y-1/2" />
             <input
               type="text"
+              aria-label="Search topics"
               value={topicSearch}
               onChange={(e) => setTopicSearch(e.target.value)}
               placeholder={pool === "practice_bank" ? "Search Hard Practice 01–50..." : "Search Mock 01–50 or theme..."}
@@ -909,25 +910,25 @@ export default function SpeakingStudioPage() {
                 }`}
               >
                 <div className="flex items-center justify-between gap-1">
-                  <span className={`text-[11px] font-bold tabular-nums ${isHard ? "text-rose-700" : "text-indigo-700"}`}>
+                  <span className={`text-xs font-bold tabular-nums ${isHard ? "text-rose-700" : "text-indigo-700"}`}>
                     {pool === "practice_bank" ? "Practice" : "Mock"} {String(num).padStart(2, "0")}
                   </span>
                   <div className="flex items-center gap-1">
                     {isHard && (
-                      <span className="text-[9px] font-bold px-1.5 py-0.5 rounded-full bg-rose-100 text-rose-800 uppercase">
-                        Hard Band 9
+                      <span className="text-xs font-bold px-1.5 py-0.5 rounded-full bg-rose-100 text-rose-800">
+                        Band 9 level
                       </span>
                     )}
                     {t.completed && <CheckCircle2 className="h-3.5 w-3.5 text-emerald-600" />}
                     {t.best_band !== null && t.best_band !== undefined && (
-                      <span className="text-[10px] font-bold px-1.5 py-0.5 rounded-full bg-emerald-100 text-emerald-800 tabular-nums">
+                      <span className="text-xs font-bold px-1.5 py-0.5 rounded-full bg-emerald-100 text-emerald-800 tabular-nums">
                         {t.best_band.toFixed(1)}
                       </span>
                     )}
                   </div>
                 </div>
                 <div className="text-xs font-semibold text-slate-900 line-clamp-1">{t.title}</div>
-                <div className="text-[10px] text-slate-500 truncate">{t.category}</div>
+                <div className="text-xs text-slate-500 truncate">{t.category}</div>
               </button>
             );
           })}
@@ -937,7 +938,7 @@ export default function SpeakingStudioPage() {
       {historyOpen && (
         <section className="no-print rounded-2xl bg-white border border-slate-200 p-5 space-y-3 shadow-xs">
           <div className="flex items-center justify-between">
-            <h2 className="text-sm font-bold text-slate-900">Past Graded Speaking Reports</h2>
+            <h2 className="text-sm font-bold text-slate-900">Past speaking reports</h2>
             <button type="button" onClick={() => setHistoryOpen(false)} className="text-slate-500 hover:text-slate-800 cursor-pointer">
               <X className="h-4 w-4" />
             </button>
@@ -955,8 +956,8 @@ export default function SpeakingStudioPage() {
                 >
                   <div className="min-w-0">
                     <div className="text-xs font-bold text-slate-900 truncate">{rep.title}</div>
-                    <div className="text-[11px] text-slate-500">
-                      {rep.task_label} • {rep.word_count} words • {rep.created_at?.slice(0, 10)}
+                    <div className="text-xs text-slate-500">
+                      {rep.task_label}, {rep.word_count} words, {rep.created_at?.slice(0, 10)}
                     </div>
                   </div>
                   <span className="px-2 py-0.5 rounded-full bg-indigo-50 text-indigo-700 text-xs font-bold tabular-nums shrink-0">
@@ -973,8 +974,8 @@ export default function SpeakingStudioPage() {
         <div className="rounded-xl bg-indigo-50 border border-indigo-200 px-4 py-3 flex flex-wrap items-center justify-between gap-3 text-xs">
           <div className="font-semibold text-indigo-900 flex items-center gap-2">
             <Clock className="h-4 w-4 text-indigo-600" />
-            Full 11–14 Min Speaking Exam • Remaining Clock:{" "}
-            <span className="font-mono font-bold tabular-nums">{formatClock(examSecondsLeft)}</span> • Completed Turns:{" "}
+            Time left:{" "}
+            <span className="font-mono font-bold tabular-nums">{formatClock(examSecondsLeft)}</span>, answers given:{" "}
             <span className="font-bold tabular-nums">
               {turnResults.length} / {totalExamTurns}
             </span>
@@ -1019,10 +1020,10 @@ export default function SpeakingStudioPage() {
           >
             Part {part}{" "}
             {part === 1
-              ? `(Interview • ${selectedTopic?.part1_questions.length || 4} Qs)`
+              ? `(interview, ${selectedTopic?.part1_questions.length || 4} questions)`
               : part === 2
               ? `(Cue Card + ${part2RoundingQs.length} Rounding-Off)`
-              : `(Discussion • ${selectedTopic?.part3_questions.length || 4} Qs)`}
+              : `(discussion, ${selectedTopic?.part3_questions.length || 4} questions)`}
           </button>
         ))}
       </div>
@@ -1032,10 +1033,10 @@ export default function SpeakingStudioPage() {
         <div className="lg:col-span-7 space-y-4">
           <div className="rounded-2xl bg-white border border-slate-200 p-6 space-y-4 shadow-xs">
             <div className="flex flex-wrap items-center justify-between gap-2">
-              <span className="text-xs font-bold uppercase tracking-wider text-indigo-600 bg-indigo-50 px-2.5 py-1 rounded-full">
-                {selectedTopic ? `Mock ${String(selectedTopic.mock_number ?? 1).padStart(2, "0")} • ` : ""}
-                Examiner Prompt • Part {activePart}
-                {activePart === 2 && qIndex > 0 ? ` • Rounding-Off Q${qIndex}` : ""}
+              <span className="text-xs font-bold text-indigo-600 bg-indigo-50 px-2.5 py-1 rounded-full">
+                {selectedTopic ? `Mock ${String(selectedTopic.mock_number ?? 1).padStart(2, "0")}, ` : ""}
+                part {activePart}
+                {activePart === 2 && qIndex > 0 ? `, follow-up ${qIndex}` : ""}
               </span>
               <button
                 type="button"
@@ -1054,7 +1055,7 @@ export default function SpeakingStudioPage() {
               <div className="space-y-3">
                 {qIndex === 0 && (
                   <div className="rounded-xl bg-amber-50/70 border border-amber-200 p-4 space-y-3">
-                    <div className="text-xs font-bold uppercase tracking-wider text-amber-800">You should say:</div>
+                    <div className="text-xs font-bold text-amber-800">You should say:</div>
                     <ul className="list-disc pl-5 text-sm text-slate-800 space-y-1">
                       {selectedTopic.part2_cue_card.bullets.map((b, i) => (
                         <li key={i}>{b}</li>
@@ -1084,6 +1085,7 @@ export default function SpeakingStudioPage() {
 
                     <textarea
                       rows={3}
+                      aria-label="Preparation notes"
                       value={part2Notes}
                       onChange={(e) => setPart2Notes(e.target.value)}
                       placeholder="Part 2 Scratchpad Notes (jot down 4-5 keywords & Band 8 idioms during your 1-minute prep)..."
@@ -1112,7 +1114,7 @@ export default function SpeakingStudioPage() {
                         setRecSeconds(0);
                       }}
                       className={`px-3 py-1.5 rounded-md text-xs font-semibold cursor-pointer ${
-                        qIndex === 0 ? "bg-slate-900 text-white" : "bg-slate-100 text-slate-700 hover:bg-slate-200"
+                        qIndex === 0 ? "bg-indigo-600 text-white" : "bg-slate-100 text-slate-700 hover:bg-slate-200"
                       }`}
                     >
                       Cue Card Talk (2m)
@@ -1159,7 +1161,7 @@ export default function SpeakingStudioPage() {
                       setRecSeconds(0);
                     }}
                     className={`px-3 py-1 rounded-md text-xs font-semibold cursor-pointer ${
-                      qIndex === idx ? "bg-slate-900 text-white" : "bg-slate-100 text-slate-600 hover:bg-slate-200"
+                      qIndex === idx ? "bg-indigo-600 text-white" : "bg-slate-100 text-slate-600 hover:bg-slate-200"
                     }`}
                   >
                     Q{idx + 1}
@@ -1176,14 +1178,14 @@ export default function SpeakingStudioPage() {
                 <button
                   type="button"
                   onClick={toggleRecording}
-                  className={`inline-flex items-center gap-2 px-4 py-2.5 rounded-xl font-semibold text-sm transition-all cursor-pointer ${
+                  className={`inline-flex items-center gap-2 px-4 py-2.5 rounded-xl font-semibold text-sm transition-colors cursor-pointer ${
                     isRecording
                       ? "bg-rose-600 text-white hover:bg-rose-700 shadow-sm"
                       : "bg-indigo-600 text-white hover:bg-indigo-700 shadow-xs"
                   }`}
                 >
                   {isRecording ? <MicOff className="h-4 w-4" /> : <Mic className="h-4 w-4" />}
-                  {isRecording ? "Stop Speaking" : "Start Voice Answer"}
+                  {isRecording ? "Stop Speaking" : "Start speaking"}
                 </button>
                 {isRecording && (
                   <span className="inline-flex items-center gap-1.5 text-sm font-mono font-semibold text-rose-600 tabular-nums">
@@ -1193,7 +1195,7 @@ export default function SpeakingStudioPage() {
                 )}
               </div>
               <span className="text-xs font-medium text-slate-500 tabular-nums">
-                {liveWordCount} words {recSeconds > 0 ? `• ${recSeconds}s` : "(min 5 words to grade)"}
+                {liveWordCount} words {recSeconds > 0 ? `in ${recSeconds}s` : "(min 5 words to grade)"}
               </span>
             </div>
 
@@ -1214,18 +1216,19 @@ export default function SpeakingStudioPage() {
 
             <textarea
               rows={5}
+              aria-label="Your spoken or typed answer"
               value={fullLiveTranscript}
               onChange={(e) => {
                 setTranscript(e.target.value);
                 setInterimText("");
               }}
-              placeholder="Click 'Start Voice Answer' and speak naturally, or type your response here if your mic is unavailable..."
+              placeholder="Click 'Start speaking' and speak naturally, or type your response here if your mic is unavailable..."
               className="w-full rounded-xl border border-slate-300 bg-slate-50 p-3.5 text-sm text-slate-900 leading-relaxed focus:bg-white focus:outline-none focus:ring-2 focus:ring-indigo-600"
             />
 
             <div className="flex flex-wrap items-center justify-between gap-3">
               <span className="text-xs text-slate-500">
-                Zero fake scores: short (&lt;5 words) answers are rejected; WPM &amp; fillers are measured deterministically.
+                Answers need at least five words to get a score.
               </span>
               <button
                 type="button"
@@ -1234,7 +1237,7 @@ export default function SpeakingStudioPage() {
                 className="inline-flex items-center gap-2 rounded-xl bg-emerald-600 px-5 py-2.5 text-sm font-semibold text-white hover:bg-emerald-700 disabled:opacity-50 cursor-pointer"
               >
                 {submitting ? <Loader2 className="h-4 w-4 animate-spin" /> : <Send className="h-4 w-4" />}
-                {submitting ? "Evaluating with AI..." : "Evaluate Turn"}
+                {submitting ? "Evaluating with AI..." : "Get my band"}
               </button>
             </div>
           </div>
@@ -1245,7 +1248,7 @@ export default function SpeakingStudioPage() {
           {!latest ? (
             <div className="rounded-2xl border border-dashed border-slate-300 bg-white p-8 text-center space-y-2">
               <Sparkles className="h-8 w-8 text-indigo-400 mx-auto" />
-              <h2 className="font-semibold text-slate-800">Ready for Your Turn</h2>
+              <h2 className="font-semibold text-slate-800">Your feedback will appear here</h2>
               <p className="text-xs text-slate-500 leading-relaxed">
                 Speak or type a full answer to receive equal-weight 4-criterion Band 0–9 grading, real WPM &amp; filler metrics,
                 tailored Band 8–9 vocabulary upgrades, grammar fixes, and a Band 8.5–9.0 rewrite.
@@ -1255,7 +1258,7 @@ export default function SpeakingStudioPage() {
             <div className="rounded-2xl bg-white border border-slate-200 p-6 space-y-5 shadow-xs">
               <div className="flex items-center justify-between border-b border-slate-100 pb-4">
                 <div className="space-y-1">
-                  <div className="inline-flex items-center gap-1.5 text-[11px] font-semibold px-2.5 py-0.5 rounded-full bg-indigo-50 text-indigo-700 border border-indigo-200">
+                  <div className="inline-flex items-center gap-1.5 text-xs font-semibold px-2.5 py-0.5 rounded-full bg-indigo-50 text-indigo-700 border border-indigo-200">
                     <Sparkles className="h-3 w-3" />
                     {latest.provider_label && latest.model_used
                       ? `Graded by ${latest.provider_label} (${latest.model_used})`
@@ -1289,7 +1292,7 @@ export default function SpeakingStudioPage() {
               </div>
 
               {latest.pronunciation_note && (
-                <div className="rounded-lg bg-slate-50 border border-slate-200 px-3 py-2 text-[11px] text-slate-600 flex items-start gap-1.5">
+                <div className="rounded-lg bg-slate-50 border border-slate-200 px-3 py-2 text-xs text-slate-600 flex items-start gap-1.5">
                   <Info className="h-3.5 w-3.5 text-indigo-600 mt-0.5 shrink-0" />
                   <span>{latest.pronunciation_note}</span>
                 </div>
@@ -1300,17 +1303,17 @@ export default function SpeakingStudioPage() {
                 <div className="text-xs font-bold text-slate-700">Objective Fluency Metrics</div>
                 <div className="grid grid-cols-3 gap-2 text-center">
                   <div className="rounded-lg bg-white p-2 border border-slate-100">
-                    <div className="text-[11px] text-slate-500">Speed</div>
+                    <div className="text-xs text-slate-500">Speed</div>
                     <div className="font-bold text-sm text-slate-900 tabular-nums">
                       {latest.metrics.words_per_minute ? `${latest.metrics.words_per_minute} WPM` : "Text"}
                     </div>
                   </div>
                   <div className="rounded-lg bg-white p-2 border border-slate-100">
-                    <div className="text-[11px] text-slate-500">Fillers</div>
+                    <div className="text-xs text-slate-500">Fillers</div>
                     <div className="font-bold text-sm text-amber-700 tabular-nums">{latest.metrics.filler_count}</div>
                   </div>
                   <div className="rounded-lg bg-white p-2 border border-slate-100">
-                    <div className="text-[11px] text-slate-500">Vocab Diversity</div>
+                    <div className="text-xs text-slate-500">Vocab Diversity</div>
                     <div className="font-bold text-sm text-emerald-700 tabular-nums">
                       {Math.round(latest.metrics.lexical_diversity_ratio * 100)}%
                     </div>
@@ -1328,7 +1331,7 @@ export default function SpeakingStudioPage() {
                   <div className="text-xs font-bold text-indigo-800">Band 8–9 Lexical Upgrades</div>
                   <ul className="text-xs text-slate-800 space-y-1">
                     {latest.lexical_upgrades.map((u, i) => (
-                      <li key={i}>• {u}</li>
+                      <li key={i}>{u}</li>
                     ))}
                   </ul>
                 </div>
@@ -1339,7 +1342,7 @@ export default function SpeakingStudioPage() {
                   <div className="text-xs font-bold text-amber-900">Grammar Corrections</div>
                   <ul className="text-xs text-slate-800 space-y-1">
                     {latest.grammar_corrections.map((g, i) => (
-                      <li key={i}>• {g}</li>
+                      <li key={i}>{g}</li>
                     ))}
                   </ul>
                 </div>

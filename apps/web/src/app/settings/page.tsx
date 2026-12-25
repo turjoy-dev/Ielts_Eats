@@ -324,7 +324,7 @@ export default function SettingsPage() {
       } finally {
         URL.revokeObjectURL(url);
       }
-      setBackupMsg(`Downloaded verified SQLite Online Backup: ${filename} (${formatBytes(blob.size)})`);
+      setBackupMsg(`Backup downloaded: ${filename} (${formatBytes(blob.size)})`);
       const fresh = await api.getBackupStatus().catch(() => null);
       if (mountedRef.current && fresh) setBackupStatus(fresh);
     } catch (err) {
@@ -373,7 +373,7 @@ export default function SettingsPage() {
       setRestorePreview(null);
       setRestoreFile(null);
       setBackupMsg(
-        `Restore complete! All 3 SQLite databases verified (PRAGMA integrity_check = ok). Automatic safety snapshot saved: ${res.safety_backup_file || "data/backups/pre_restore_*.zip"}`
+        `Restore finished. A copy of your old data is in ${res.safety_backup_file || "data/backups/pre_restore_*.zip"}`
       );
       if (typeof window !== "undefined") {
         window.dispatchEvent(new Event("ielts:health-refresh"));
@@ -433,11 +433,10 @@ export default function SettingsPage() {
   return (
     <div className="max-w-4xl space-y-6">
       <div>
-        <h1 className="text-2xl font-bold text-slate-900">AI Engine & Profile Settings</h1>
-        <p className="text-sm text-slate-600">
-          Run Speaking grading, Writing grading, and Band 8–9 Vocabulary Active Check on 100% free cloud AI
-          (Google Gemini, Groq, OpenRouter) or keep Local Ollama for offline use.
-        </p>
+        <h1 className="text-3xl font-semibold text-slate-900">Settings</h1>
+          <p className="mt-1 max-w-2xl text-base text-slate-600">
+            Choose the AI that marks your work, set your target band, and back up your progress.
+          </p>
       </div>
 
       {/* Multi-Provider AI Configuration */}
@@ -448,7 +447,7 @@ export default function SettingsPage() {
         <div className="flex flex-wrap items-center justify-between gap-2">
           <div className="flex items-center gap-2">
             <Sparkles className="h-5 w-5 text-indigo-600" />
-            <h2 className="text-lg font-bold text-slate-900">AI Grader Provider</h2>
+            <h2 className="text-lg font-bold text-slate-900">AI marker</h2>
           </div>
           {aiSettings && (
             <span className="inline-flex items-center gap-1.5 text-xs font-semibold px-3 py-1 rounded-full bg-indigo-50 text-indigo-700 border border-indigo-200">
@@ -469,7 +468,7 @@ export default function SettingsPage() {
                 key={pId}
                 type="button"
                 onClick={() => handleSelectCard(pId)}
-                className={`text-left rounded-xl border p-4 transition-all cursor-pointer space-y-2 ${
+                className={`text-left rounded-xl border p-4 transition-colors cursor-pointer space-y-2 ${
                   isSelected
                     ? "border-indigo-600 bg-indigo-50/40 ring-2 ring-indigo-600/20"
                     : "border-slate-200 bg-white hover:border-slate-300 hover:bg-slate-50/60"
@@ -486,12 +485,12 @@ export default function SettingsPage() {
                     )}
                     {cfg?.label || pId}
                   </span>
-                  <span className={`text-[11px] font-semibold px-2 py-0.5 rounded-full border ${meta.accent}`}>
+                  <span className={`text-xs font-semibold px-2 py-0.5 rounded-full border ${meta.accent}`}>
                     {meta.badge}
                   </span>
                 </div>
                 <p className="text-xs text-slate-600 leading-relaxed">{meta.helper}</p>
-                <div className="flex items-center justify-between pt-1 text-[11px]">
+                <div className="flex items-center justify-between pt-1 text-xs">
                   <span className="font-mono text-slate-500 truncate max-w-[210px]">
                     {cfg?.model || cfg?.default_model || ""}
                   </span>
@@ -501,7 +500,7 @@ export default function SettingsPage() {
                         <CheckCircle2 className="h-3.5 w-3.5" /> Saved ({cfg.masked_api_key})
                       </span>
                     ) : (
-                      <span className="text-slate-400">No key yet</span>
+                      <span className="text-slate-500">No key yet</span>
                     )
                   ) : (
                     <span className="font-semibold text-slate-600">
@@ -575,7 +574,7 @@ export default function SettingsPage() {
                   </label>
                   <div className="flex flex-wrap items-center gap-2">
                     {currentProviderCfg?.has_api_key && (
-                      <span className="inline-flex items-center gap-1 text-[11px] font-semibold px-2 py-0.5 rounded-full bg-emerald-100 text-emerald-800">
+                      <span className="inline-flex items-center gap-1 text-xs font-semibold px-2 py-0.5 rounded-full bg-emerald-100 text-emerald-800">
                         <CheckCircle2 className="h-3 w-3" /> Saved ({currentProviderCfg.masked_api_key})
                       </span>
                     )}
@@ -681,20 +680,20 @@ export default function SettingsPage() {
                 className="inline-flex items-center gap-2 rounded-xl bg-indigo-600 px-5 py-2.5 text-sm font-semibold text-white hover:bg-indigo-700 disabled:opacity-50 cursor-pointer"
               >
                 {aiSaving ? <Loader2 className="h-4 w-4 animate-spin" /> : <Save className="h-4 w-4" />}
-                Save & Activate Provider
+                Save and use this AI
               </button>
             </div>
           </div>
         </div>
       </form>
 
-      {/* Zero-Cost Auto-Failover Chain */}
+      {/* Backup AI providers */}
       <section className="rounded-2xl bg-white border border-slate-200 p-6 space-y-5 shadow-xs">
         <div className="flex flex-wrap items-start justify-between gap-4">
           <div className="space-y-1">
             <div className="flex items-center gap-2">
               <ShieldCheck className="h-5 w-5 text-emerald-600" />
-              <h2 className="text-lg font-bold text-slate-900">Zero-Cost Auto-Failover Chain</h2>
+              <h2 className="text-lg font-bold text-slate-900">Backup AI providers</h2>
             </div>
             <p className="text-xs text-slate-600 max-w-2xl">
               If your active free-tier provider hits an HTTP 429 rate limit or times out, IELTS Eats automatically rolls
@@ -746,22 +745,22 @@ export default function SettingsPage() {
                 className="flex flex-wrap items-center justify-between gap-3 rounded-xl border border-slate-200 bg-slate-50/70 px-4 py-3"
               >
                 <div className="flex flex-wrap items-center gap-2.5 min-w-0">
-                  <span className="inline-flex h-6 w-6 items-center justify-center rounded-full bg-slate-900 text-xs font-bold text-white shrink-0">
+                  <span className="inline-flex h-6 w-6 items-center justify-center rounded-full bg-slate-200 text-xs font-bold text-slate-800 shrink-0">
                     {idx + 1}
                   </span>
                   <div className="min-w-0">
                     <div className="flex flex-wrap items-center gap-2">
                       <span className="text-sm font-bold text-slate-900">{cfg?.label || pId}</span>
                       {isPrimary && (
-                        <span className="rounded-full bg-indigo-100 px-2 py-0.5 text-[10px] font-bold uppercase tracking-wide text-indigo-700">
+                        <span className="rounded-full bg-indigo-100 px-2 py-0.5 text-xs font-bold text-indigo-700">
                           Primary
                         </span>
                       )}
-                      <span className={`rounded-full border px-2 py-0.5 text-[11px] font-semibold ${readiness.cls}`}>
+                      <span className={`rounded-full border px-2 py-0.5 text-xs font-semibold ${readiness.cls}`}>
                         {readiness.label}
                       </span>
                     </div>
-                    <div className="font-mono text-[11px] text-slate-500 truncate">
+                    <div className="font-mono text-xs text-slate-500 truncate">
                       {cfg?.model || cfg?.default_model || ""}
                     </div>
                   </div>
@@ -770,7 +769,7 @@ export default function SettingsPage() {
                 <div className="flex items-center gap-2">
                   {chainPing && (
                     <span
-                      className={`text-[11px] font-semibold px-2.5 py-1 rounded-lg border ${
+                      className={`text-xs font-semibold px-2.5 py-1 rounded-lg border ${
                         chainPing.status === "ready"
                           ? "bg-emerald-50 text-emerald-800 border-emerald-200"
                           : chainPing.status === "not_configured"
@@ -779,10 +778,10 @@ export default function SettingsPage() {
                       }`}
                     >
                       {chainPing.status === "ready"
-                        ? `OK • ${chainPing.latency_ms} ms`
+                        ? `OK, ${chainPing.latency_ms} ms`
                         : chainPing.status === "not_configured"
                         ? "Skipped (No Key)"
-                        : `HTTP ${chainPing.status_code || 503} • ${chainPing.latency_ms} ms`}
+                        : `HTTP ${chainPing.status_code || 503}, ${chainPing.latency_ms} ms`}
                     </span>
                   )}
                   <div className="flex items-center gap-1">
@@ -858,12 +857,12 @@ export default function SettingsPage() {
         </div>
       </section>
 
-      {/* Candidate Profile Settings */}
+      {/* Your profile Settings */}
       <form
         onSubmit={handleSaveProfile}
         className="rounded-2xl bg-white border border-slate-200 p-6 space-y-5 shadow-xs"
       >
-        <h2 className="text-lg font-bold text-slate-900">Candidate Profile</h2>
+        <h2 className="text-lg font-bold text-slate-900">Your profile</h2>
         <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
           <label className="space-y-1.5 text-sm">
             <span className="font-semibold text-slate-700">Your Name</span>
@@ -911,12 +910,12 @@ export default function SettingsPage() {
               <CheckCircle2 className="h-4 w-4" /> Profile saved locally!
             </span>
           ) : (
-            <span className="text-xs text-slate-500">Stored in local SQLite database.</span>
+            <span className="text-xs text-slate-500">Saved on this computer.</span>
           )}
           <button
             type="submit"
             disabled={profileSaving}
-            className="inline-flex items-center gap-2 rounded-xl bg-slate-900 px-5 py-2.5 text-sm font-semibold text-white hover:bg-slate-800 disabled:opacity-50 cursor-pointer"
+            className="inline-flex items-center gap-2 rounded-xl bg-indigo-600 px-5 py-2.5 text-sm font-semibold text-white hover:bg-indigo-700 disabled:opacity-50 cursor-pointer"
           >
             {profileSaving ? <Loader2 className="h-4 w-4 animate-spin" /> : <Save className="h-4 w-4" />}
             Save Profile
@@ -930,10 +929,10 @@ export default function SettingsPage() {
           <div className="space-y-1">
             <div className="flex items-center gap-2">
               <Database className="h-5 w-5 text-indigo-600" />
-              <h2 className="text-lg font-bold text-slate-900">Data Backup &amp; Restore (SQLite Online Snapshot)</h2>
+              <h2 className="text-lg font-bold text-slate-900">Back up and restore</h2>
             </div>
             <p className="text-xs text-slate-600">
-              Uses SQLite&apos;s transactional Online Backup API across all 3 local databases.{" "}
+              Saves your progress, vocabulary and tests in one file.{" "}
               <strong className="text-slate-800">API keys are never included in backups.</strong>
             </p>
           </div>
@@ -962,20 +961,20 @@ export default function SettingsPage() {
                       (rc.listening_attempts || 0) +
                       (rc.writing_submissions || 0) +
                       (rc.speaking_sessions || 0);
-                    return `${attempts} graded attempt(s) • ${rc.study_phases || 0} phase(s) • ${rc.resolved_mistakes || 0} resolved mistake(s)`;
+                    return `${attempts} graded attempt(s), ${rc.study_phases || 0} phase(s), ${rc.resolved_mistakes || 0} resolved mistake(s)`;
                   },
                 },
                 {
                   key: "vocab.db",
                   label: "Band 8–9 Vocab & 1–3–7 Course",
                   metrics: (rc: Record<string, number>) =>
-                    `${rc.vocab_items || 0} vocab items • ${rc.user_vocab_progress || 0} SM-2 tracked • ${rc.vocab_paragraph_submissions || 0} paragraph(s)`,
+                    `${rc.vocab_items || 0} vocab items, ${rc.user_vocab_progress || 0} SM-2 tracked, ${rc.vocab_paragraph_submissions || 0} paragraph(s)`,
                 },
                 {
                   key: "question_bank.db",
                   label: "Unified Question Bank & Bundles",
                   metrics: (rc: Record<string, number>) =>
-                    `${rc.mock_exam_bundles || 0} mock bundle(s) • ${(rc.reading_tests || 0) + (rc.listening_tests || 0) + (rc.writing_prompts || 0) + (rc.speaking_sets || 0)} bank items`,
+                    `${rc.mock_exam_bundles || 0} mock bundle(s), ${(rc.reading_tests || 0) + (rc.listening_tests || 0) + (rc.writing_prompts || 0) + (rc.speaking_sets || 0)} bank items`,
                 },
               ] as const
             ).map((item) => {
@@ -984,12 +983,12 @@ export default function SettingsPage() {
                 <div key={item.key} className="rounded-xl border border-slate-200 bg-slate-50/70 p-4 space-y-1.5">
                   <div className="flex items-center justify-between gap-2">
                     <span className="text-xs font-bold text-slate-900 font-mono">{item.key}</span>
-                    <span className="text-[11px] font-bold px-2 py-0.5 rounded-full bg-indigo-50 text-indigo-700 tabular-nums">
+                    <span className="text-xs font-bold px-2 py-0.5 rounded-full bg-indigo-50 text-indigo-700 tabular-nums">
                       {formatBytes(dbInfo?.size_bytes || 0)}
                     </span>
                   </div>
-                  <div className="text-[11px] font-semibold text-slate-700">{item.label}</div>
-                  <div className="text-[11px] text-slate-500 tabular-nums">
+                  <div className="text-xs font-semibold text-slate-700">{item.label}</div>
+                  <div className="text-xs text-slate-500 tabular-nums">
                     {item.metrics(dbInfo?.row_counts || {})}
                   </div>
                 </div>
@@ -1006,12 +1005,12 @@ export default function SettingsPage() {
               <strong className="text-slate-900 tabular-nums">
                 {formatBytes(backupStatus?.total_size_bytes || 0)}
               </strong>{" "}
-              • Local safety snapshots in <code className="font-mono">data/backups/</code>:{" "}
+              Local safety snapshots in <code className="font-mono">data/backups/</code>:{" "}
               <strong className="text-slate-900 tabular-nums">{backupStatus?.local_backups_count ?? 0}</strong>
             </span>
           </span>
           {backupStatus?.latest_local_backup && (
-            <span className="text-[11px] font-mono text-slate-500 truncate">
+            <span className="text-xs font-mono text-slate-500 truncate">
               Latest: {backupStatus.latest_local_backup.filename}
             </span>
           )}
@@ -1039,8 +1038,8 @@ export default function SettingsPage() {
                 <HardDriveUpload className="h-4 w-4 text-indigo-600" />
                 Safe 2-Step Restore from Backup (.zip)
               </div>
-              <p className="text-[11px] text-slate-600">
-                Step 1 verifies SHA-256 checksums, SQLite <code className="font-mono">PRAGMA integrity_check</code>, and row counts without modifying live data. Step 2 saves an automatic safety snapshot before restoring.
+              <p className="text-xs text-slate-600">
+                First we check the file without changing anything. Then we save a copy of your current data and restore.
               </p>
             </div>
             <label className="inline-flex items-center gap-2 rounded-xl border border-slate-300 bg-white px-3.5 py-2 text-xs font-semibold text-slate-800 hover:bg-slate-50 cursor-pointer shrink-0 self-start">
@@ -1060,7 +1059,7 @@ export default function SettingsPage() {
           {restoreBusy && !restorePreview && (
             <div className="flex items-center gap-2 text-xs font-semibold text-indigo-700">
               <Loader2 className="h-4 w-4 animate-spin" />
-              Verifying ZIP structure, SHA-256 checksums, and SQLite integrity...
+              Checking the file...
             </div>
           )}
 
@@ -1068,8 +1067,8 @@ export default function SettingsPage() {
             <div className="rounded-xl border border-indigo-200 bg-white p-4 space-y-4">
               <div className="flex flex-wrap items-center justify-between gap-2">
                 <div className="flex flex-wrap items-center gap-2">
-                  <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-emerald-100 text-emerald-800 text-[11px] font-bold">
-                    <CheckCircle2 className="h-3.5 w-3.5" /> SHA-256 &amp; Integrity Verified
+                  <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-emerald-100 text-emerald-800 text-xs font-bold">
+                    <CheckCircle2 className="h-3.5 w-3.5" /> File is OK
                   </span>
                   <span className="text-xs text-slate-600 tabular-nums">
                     Snapshot UTC:{" "}
@@ -1094,11 +1093,11 @@ export default function SettingsPage() {
               <div className="overflow-x-auto">
                 <table className="w-full text-left border-collapse text-xs">
                   <thead>
-                    <tr className="border-b border-slate-200 text-[11px] uppercase tracking-wider text-slate-500">
+                    <tr className="border-b border-slate-200 text-xs text-slate-500">
                       <th className="py-1.5 pr-3 font-bold">Database</th>
                       <th className="py-1.5 px-3 font-bold">Current Size</th>
                       <th className="py-1.5 px-3 font-bold">Backup Size</th>
-                      <th className="py-1.5 px-3 font-bold">Key Records (Current → Backup)</th>
+                      <th className="py-1.5 px-3 font-bold">Key Records (now, then backup)</th>
                       <th className="py-1.5 pl-3 font-bold">SHA-256</th>
                     </tr>
                   </thead>
@@ -1114,9 +1113,9 @@ export default function SettingsPage() {
                             {formatBytes(cmp.incoming_size_bytes)}
                           </td>
                           <td className="py-2 px-3 tabular-nums text-slate-800">
-                            {curSum} → <strong className="text-indigo-700">{incSum}</strong> rows
+                            {curSum} now, <strong className="text-indigo-700">{incSum}</strong> rows
                           </td>
-                          <td className="py-2 pl-3 font-mono text-[11px] text-emerald-700">
+                          <td className="py-2 pl-3 font-mono text-xs text-emerald-700">
                             {cmp.sha256.slice(0, 12)}…
                           </td>
                         </tr>
@@ -1127,7 +1126,7 @@ export default function SettingsPage() {
               </div>
 
               <div className="rounded-lg bg-amber-50 border border-amber-200 px-3.5 py-2.5 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
-                <span className="text-[11px] text-amber-900">
+                <span className="text-xs text-amber-900">
                   An automatic safety backup (<code className="font-mono">data/backups/pre_restore_*.zip</code>) will be saved before replacing your live databases.
                 </span>
                 <button
@@ -1155,7 +1154,7 @@ export default function SettingsPage() {
           <div className="rounded-xl bg-slate-50 border border-slate-200 p-3.5">
             <div className="text-slate-500">Active AI Provider</div>
             <div className={`font-bold mt-1 ${health?.ai_ready ? "text-emerald-700" : "text-amber-700"}`}>
-              {health?.active_provider_label || aiSettings?.active_provider_label || "Loading..."} •{" "}
+              {health?.active_provider_label || aiSettings?.active_provider_label || "Loading..."},{" "}
               {health?.ai_ready ? "Ready" : "Setup Needed"}
             </div>
           </div>

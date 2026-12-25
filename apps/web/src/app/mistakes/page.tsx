@@ -191,12 +191,9 @@ export default function SmartMistakeBankPage() {
       {/* Header */}
       <div className="flex flex-col md:flex-row md:items-center justify-between gap-4">
         <div>
-          <h1 className="text-2xl font-bold text-slate-900 flex items-center gap-2">
-            <ShieldAlert className="h-6 w-6 text-rose-600" />
-            Smart Mistake Bank &amp; Weak-Pattern Retry Engine
-          </h1>
-          <p className="text-sm text-slate-600">
-            100% real wrong answers, examiner line annotations, and missed 1–3–7 Cloze words aggregated from SQLite — eliminate recurring Band 6.5–7.0 leaks to reach Band 8.0–9.0.
+          <h1 className="text-3xl font-semibold text-slate-900">Mistakes</h1>
+          <p className="mt-1 max-w-2xl text-base text-slate-600">
+            Every answer you got wrong, with the correct one and why. Retry each until it sticks.
           </p>
         </div>
         <div className="flex flex-wrap items-center gap-2 self-start">
@@ -245,10 +242,10 @@ export default function SmartMistakeBankPage() {
                       : "border-slate-200 bg-slate-50/50 hover:border-slate-300"
                   }`}
                 >
-                  <div className="text-[11px] font-bold uppercase tracking-wider text-slate-500">{mod}</div>
+                  <div className="text-xs font-bold capitalize text-slate-500">{mod}</div>
                   <div className="text-2xl font-extrabold text-slate-900 tabular-nums mt-0.5">{openCnt}</div>
-                  <div className="text-[11px] text-slate-500 tabular-nums">
-                    open • <span className="text-emerald-700 font-semibold">{resCnt} resolved</span>
+                  <div className="text-xs text-slate-500 tabular-nums">
+                    open, <span className="text-emerald-700 font-semibold">{resCnt} resolved</span>
                   </div>
                 </button>
               );
@@ -362,9 +359,9 @@ export default function SmartMistakeBankPage() {
             <Sparkles className="h-6 w-6" />
           </div>
           <div className="space-y-1 max-w-lg mx-auto">
-            <h2 className="text-lg font-bold text-slate-900">No Real Mistakes Recorded Yet</h2>
+            <h2 className="text-lg font-bold text-slate-900">No mistakes yet</h2>
             <p className="text-xs text-slate-600 leading-relaxed">
-              We never populate placeholder or fake errors. Take any Reading CBT, Listening CBT, AI Writing, AI Speaking, or 1–3–7 Vocabulary Cloze session, and every missed question or examiner annotation will automatically appear here for targeted retry.
+              Take a test or a vocabulary paragraph. Anything you miss lands here, ready to retry.
             </p>
           </div>
           <div className="flex flex-wrap items-center justify-center gap-2 pt-1">
@@ -372,25 +369,25 @@ export default function SmartMistakeBankPage() {
               href="/reading"
               className="inline-flex items-center gap-1.5 rounded-xl bg-amber-50 border border-amber-200 px-3.5 py-2 text-xs font-bold text-amber-900 hover:bg-amber-100"
             >
-              <BookOpen className="h-3.5 w-3.5" /> Reading CBT
+              <BookOpen className="h-3.5 w-3.5" /> Reading
             </Link>
             <Link
               href="/listening"
               className="inline-flex items-center gap-1.5 rounded-xl bg-sky-50 border border-sky-200 px-3.5 py-2 text-xs font-bold text-sky-900 hover:bg-sky-100"
             >
-              <Headphones className="h-3.5 w-3.5" /> Listening CBT
+              <Headphones className="h-3.5 w-3.5" /> Listening
             </Link>
             <Link
               href="/writing"
               className="inline-flex items-center gap-1.5 rounded-xl bg-emerald-50 border border-emerald-200 px-3.5 py-2 text-xs font-bold text-emerald-900 hover:bg-emerald-100"
             >
-              <PenTool className="h-3.5 w-3.5" /> AI Writing
+              <PenTool className="h-3.5 w-3.5" /> Writing
             </Link>
             <Link
               href="/speaking"
               className="inline-flex items-center gap-1.5 rounded-xl bg-indigo-50 border border-indigo-200 px-3.5 py-2 text-xs font-bold text-indigo-900 hover:bg-indigo-100"
             >
-              <Mic className="h-3.5 w-3.5" /> AI Speaking
+              <Mic className="h-3.5 w-3.5" /> Speaking
             </Link>
             <Link
               href="/vocab-course"
@@ -404,7 +401,7 @@ export default function SmartMistakeBankPage() {
         <section className="rounded-2xl bg-emerald-50/60 border border-emerald-200 p-8 text-center space-y-2">
           <CheckCircle2 className="h-7 w-7 text-emerald-600 mx-auto" />
           <h2 className="text-base font-bold text-emerald-950">
-            {statusFilter === "open" ? "Zero Open Mistakes in This Filter!" : "No Resolved Mistakes in This Filter Yet"}
+            {statusFilter === "open" ? "Nothing left to fix here" : "Nothing resolved here yet"}
           </h2>
           <p className="text-xs text-emerald-800">
             {statusFilter === "open"
@@ -440,24 +437,24 @@ export default function SmartMistakeBankPage() {
                 <div className="flex flex-wrap items-start justify-between gap-3">
                   <div className="space-y-1">
                     <div className="flex flex-wrap items-center gap-2">
-                      <span className={`px-2 py-0.5 rounded-md text-[10px] font-extrabold uppercase ${moduleBadge(item.module)}`}>
+                      <span className={`px-2 py-0.5 rounded-md text-xs font-extrabold capitalize ${moduleBadge(item.module)}`}>
                         {item.module}
                       </span>
-                      <span className="px-2 py-0.5 rounded-md bg-slate-900 text-white text-[10px] font-bold uppercase">
+                      <span className="px-2 py-0.5 rounded-md bg-slate-200 text-slate-800 text-xs font-bold capitalize">
                         {item.error_label}
                       </span>
                       {item.question_number !== null && (
                         <span className="text-xs font-bold text-slate-600 tabular-nums">Q{item.question_number}</span>
                       )}
                       {item.retry_attempts > 0 && (
-                        <span className="text-[11px] text-slate-500 tabular-nums">
-                          • {item.retry_attempts} retry {item.retry_attempts === 1 ? "attempt" : "attempts"}
+                        <span className="text-xs text-slate-500 tabular-nums">
+                          {item.retry_attempts} retry {item.retry_attempts === 1 ? "attempt" : "attempts"}
                         </span>
                       )}
                     </div>
                     <div className="text-sm font-bold text-slate-900">
                       {item.title}{" "}
-                      <span className="text-xs font-medium text-slate-500">• {item.context_label}</span>
+                      <span className="text-xs font-medium text-slate-500">{item.context_label}</span>
                     </div>
                   </div>
 
@@ -511,7 +508,7 @@ export default function SmartMistakeBankPage() {
                   <div className="font-semibold text-slate-900 leading-relaxed">{item.prompt}</div>
 
                   {item.module === "vocabulary" && (
-                    <div className="flex flex-wrap items-center gap-2 text-[11px] text-slate-600">
+                    <div className="flex flex-wrap items-center gap-2 text-xs text-slate-600">
                       {item.en_meaning && <span>Meaning: <strong>{item.en_meaning}</strong></span>}
                       {item.bn_meaning && (
                         <span className="px-2 py-0.5 rounded bg-violet-100 text-violet-900 font-semibold">
@@ -526,19 +523,19 @@ export default function SmartMistakeBankPage() {
                     <div className="space-y-2 pt-1">
                       {item.original_excerpt && (
                         <div className="rounded-lg bg-rose-50 border border-rose-200 px-3 py-2 text-rose-900">
-                          <span className="text-[10px] font-bold uppercase text-rose-600 block">Your Original Excerpt</span>
+                          <span className="text-xs font-bold text-rose-600 block">What you wrote</span>
                           <span className="line-through decoration-rose-400">{item.original_excerpt}</span>
                         </div>
                       )}
                       {item.suggested_fix && (
                         <div className="rounded-lg bg-emerald-50 border border-emerald-200 px-3 py-2 text-emerald-950">
-                          <span className="text-[10px] font-bold uppercase text-emerald-700 block">Suggested Fix</span>
+                          <span className="text-xs font-bold text-emerald-700 block">Fix</span>
                           <span className="font-semibold">{item.suggested_fix}</span>
                         </div>
                       )}
                       {item.band9_alternative && item.band9_alternative !== item.suggested_fix && (
                         <div className="rounded-lg bg-indigo-50 border border-indigo-200 px-3 py-2 text-indigo-950">
-                          <span className="text-[10px] font-bold uppercase text-indigo-700 block">Band 9 Upgrade</span>
+                          <span className="text-xs font-bold text-indigo-700 block">Band 9 version</span>
                           <span className="font-semibold">{item.band9_alternative}</span>
                         </div>
                       )}
@@ -621,7 +618,7 @@ export default function SmartMistakeBankPage() {
                           {retryRes.is_correct ? (
                             <>
                               <CheckCircle2 className="h-4 w-4 text-emerald-600" />
-                              Correct! Automatically marked Resolved in SQLite.
+                              Correct! Moved to resolved.
                             </>
                           ) : (
                             <>
@@ -664,9 +661,9 @@ export default function SmartMistakeBankPage() {
                     )}
                     {item.collocations.length > 0 && (
                       <div className="flex flex-wrap items-center gap-1.5">
-                        <span className="text-[11px] font-bold text-slate-500">Collocations:</span>
+                        <span className="text-xs font-bold text-slate-500">Collocations:</span>
                         {item.collocations.map((c) => (
-                          <span key={c} className="px-2 py-0.5 rounded bg-violet-50 text-violet-800 text-[11px] font-medium">
+                          <span key={c} className="px-2 py-0.5 rounded bg-violet-50 text-violet-800 text-xs font-medium">
                             {c}
                           </span>
                         ))}
@@ -676,8 +673,8 @@ export default function SmartMistakeBankPage() {
                 )}
 
                 {/* Card Footer */}
-                <div className="pt-2 border-t border-slate-100 flex flex-wrap items-center justify-between gap-2 text-[11px] text-slate-500">
-                  <span>{item.created_at ? `Logged ${item.created_at.slice(0, 10)}` : "Tracked in SQLite"}</span>
+                <div className="pt-2 border-t border-slate-100 flex flex-wrap items-center justify-between gap-2 text-xs text-slate-500">
+                  <span>{item.created_at ? `Logged ${item.created_at.slice(0, 10)}` : "Saved"}</span>
                   <Link
                     href={item.practice_href}
                     className="inline-flex items-center gap-1 font-bold text-indigo-600 hover:text-indigo-800"

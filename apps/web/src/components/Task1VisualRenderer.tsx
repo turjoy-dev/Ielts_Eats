@@ -4,12 +4,12 @@ import { ArrowDown, Compass, RefreshCw } from "lucide-react";
 import type { Task1VisualData } from "@/lib/api";
 
 const PALETTE = [
-  "#4f46e5", // indigo-600
-  "#0ea5e9", // sky-500
-  "#10b981", // emerald-500
-  "#f59e0b", // amber-500
-  "#ec4899", // pink-500
-  "#8b5cf6", // violet-500
+  "#1a4fa3", // indigo-600
+  "#e9a820", // sky-500
+  "#35884d", // emerald-500
+  "#c8443a", // amber-500
+  "#5b6872", // pink-500
+  "#8a6bb0", // violet-500
 ];
 
 const MAP_CATEGORY_STYLE: Record<string, { fill: string; stroke: string; label: string }> = {
@@ -93,13 +93,13 @@ function LineGraphSvg({
       <div className="bg-slate-50 px-3.5 py-2 border-b border-slate-200 flex items-center justify-between gap-2">
         <span className="text-xs font-bold text-slate-800">{data.caption}</span>
         {data.unit && (
-          <span className="text-[10px] font-semibold uppercase tracking-wide px-2 py-0.5 rounded bg-indigo-50 text-indigo-700">
+          <span className="text-xs font-semibold px-2 py-0.5 rounded bg-indigo-50 text-indigo-700">
             Unit: {data.unit}
           </span>
         )}
       </div>
       <div className="p-3 space-y-2.5">
-        <div className="flex flex-wrap gap-3 text-[11px] font-semibold text-slate-700">
+        <div className="flex flex-wrap gap-3 text-xs font-semibold text-slate-700">
           {series.map((s, idx) => (
             <span key={`${s.name}-${idx}`} className="inline-flex items-center gap-1.5">
               <span
@@ -116,7 +116,7 @@ function LineGraphSvg({
             return (
               <g key={`yt-${tIdx}`}>
                 <line x1={pad.left} y1={y} x2={width - pad.right} y2={y} stroke="#e2e8f0" strokeDasharray="3 3" />
-                <text x={pad.left - 7} y={y + 3} textAnchor="end" fontSize="10" fill="#64748b">
+                <text x={pad.left - 7} y={y + 3} textAnchor="end" fontSize="12" fill="#64748b">
                   {formatTick(tv)}
                 </text>
               </g>
@@ -131,7 +131,7 @@ function LineGraphSvg({
               x={xPos(idx)}
               y={height - 12}
               textAnchor="middle"
-              fontSize="10"
+              fontSize="12"
               fontWeight="600"
               fill="#475569"
             >
@@ -159,7 +159,7 @@ function LineGraphSvg({
           })}
         </svg>
         <div className="overflow-x-auto border-t border-slate-100 pt-2">
-          <table className="w-full text-[11px] text-left">
+          <table className="w-full text-xs text-left">
             <thead>
               <tr className="text-slate-500">
                 <th className="py-1 pr-2 font-semibold">Series</th>
@@ -239,13 +239,13 @@ function BarChartSvg({
       <div className="bg-slate-50 px-3.5 py-2 border-b border-slate-200 flex items-center justify-between gap-2">
         <span className="text-xs font-bold text-slate-800">{data.caption}</span>
         {data.unit && (
-          <span className="text-[10px] font-semibold uppercase tracking-wide px-2 py-0.5 rounded bg-indigo-50 text-indigo-700">
+          <span className="text-xs font-semibold px-2 py-0.5 rounded bg-indigo-50 text-indigo-700">
             Unit: {data.unit}
           </span>
         )}
       </div>
       <div className="p-3 space-y-2.5">
-        <div className="flex flex-wrap gap-3 text-[11px] font-semibold text-slate-700">
+        <div className="flex flex-wrap gap-3 text-xs font-semibold text-slate-700">
           {series.map((s, idx) => (
             <span key={`${s.name}-${idx}`} className="inline-flex items-center gap-1.5">
               <span
@@ -262,7 +262,7 @@ function BarChartSvg({
             return (
               <g key={`yt-${tIdx}`}>
                 <line x1={pad.left} y1={y} x2={width - pad.right} y2={y} stroke="#e2e8f0" strokeDasharray="3 3" />
-                <text x={pad.left - 7} y={y + 3} textAnchor="end" fontSize="10" fill="#64748b">
+                <text x={pad.left - 7} y={y + 3} textAnchor="end" fontSize="12" fill="#64748b">
                   {formatTick(tv)}
                 </text>
               </g>
@@ -301,7 +301,7 @@ function BarChartSvg({
                   x={pad.left + cIdx * groupW + groupW / 2}
                   y={height - 18}
                   textAnchor="middle"
-                  fontSize="9.5"
+                  fontSize="11"
                   fontWeight="600"
                   fill="#334155"
                 >
@@ -312,7 +312,7 @@ function BarChartSvg({
           })}
         </svg>
         <div className="overflow-x-auto border-t border-slate-100 pt-2">
-          <table className="w-full text-[11px] text-left">
+          <table className="w-full text-xs text-left">
             <thead>
               <tr className="text-slate-500">
                 <th className="py-1 pr-2 font-semibold">Category</th>
@@ -396,7 +396,7 @@ function PieChartSvg({
                       x={cx}
                       y={cy - r * 0.62 + 3}
                       textAnchor="middle"
-                      fontSize="9.5"
+                      fontSize="11"
                       fontWeight="700"
                       fill="#ffffff"
                     >
@@ -432,7 +432,7 @@ function PieChartSvg({
                       x={lx}
                       y={ly + 3}
                       textAnchor="middle"
-                      fontSize="9.5"
+                      fontSize="11"
                       fontWeight="700"
                       fill="#ffffff"
                     >
@@ -445,7 +445,7 @@ function PieChartSvg({
           )}
           <circle cx={cx} cy={cy} r="22" fill="#ffffff" />
         </svg>
-        <div className="w-full space-y-1 text-[11px]">
+        <div className="w-full space-y-1 text-xs">
           {slices.map((sl, sIdx) => (
             <div key={`${sl.label}-${sIdx}`} className="flex items-center justify-between gap-2 text-slate-700">
               <span className="inline-flex items-center gap-1.5 truncate">
@@ -529,7 +529,7 @@ function ProcessDiagramVisual({
       <div className="flex items-center justify-between gap-2">
         <span className="text-xs font-bold text-slate-800">{data.caption}</span>
         {data.is_cycle && (
-          <span className="inline-flex items-center gap-1 text-[10px] font-bold uppercase tracking-wide px-2 py-0.5 rounded-full bg-emerald-100 text-emerald-800">
+          <span className="inline-flex items-center gap-1 text-xs font-bold capitalize px-2 py-0.5 rounded-full bg-emerald-100 text-emerald-800">
             <RefreshCw className="h-3 w-3" /> Closed-Loop Cycle
           </span>
         )}
@@ -540,7 +540,7 @@ function ProcessDiagramVisual({
           return (
             <li key={i} className="space-y-1">
               <div className="rounded-lg bg-white border border-slate-200 px-3 py-2 shadow-2xs flex items-start gap-2.5">
-                <span className="h-5 w-5 rounded-full bg-indigo-600 text-white text-[10px] font-bold flex items-center justify-center shrink-0 mt-0.5">
+                <span className="h-5 w-5 rounded-full bg-indigo-600 text-white text-xs font-bold flex items-center justify-center shrink-0 mt-0.5">
                   {i + 1}
                 </span>
                 <span className="leading-relaxed">{text}</span>
@@ -555,7 +555,7 @@ function ProcessDiagramVisual({
         })}
       </ol>
       {data.is_cycle && (
-        <div className="text-[11px] font-semibold text-emerald-700 text-center pt-1">
+        <div className="text-xs font-semibold text-emerald-700 text-center pt-1">
           ↻ Continuous closed-loop cycle returns to Stage 1
         </div>
       )}
@@ -588,7 +588,7 @@ function MapComparisonSvg({
     <div className="rounded-lg border border-slate-200 bg-slate-50/70 p-2.5 space-y-1.5">
       <div className="flex items-center justify-between text-xs font-bold text-slate-800 px-1">
         <span>Site Plan — {year}</span>
-        <span className="inline-flex items-center gap-1 text-[10px] font-semibold text-slate-500">
+        <span className="inline-flex items-center gap-1 text-xs font-semibold text-slate-500">
           <Compass className="h-3 w-3 text-indigo-500" /> N ↑
         </span>
       </div>
@@ -639,8 +639,8 @@ function MapComparisonSvg({
     <div className="rounded-xl border border-slate-200 bg-white overflow-hidden">
       <div className="bg-slate-50 px-3.5 py-2 border-b border-slate-200 flex items-center justify-between gap-2">
         <span className="text-xs font-bold text-slate-800">{data.caption}</span>
-        <span className="text-[10px] font-semibold px-2 py-0.5 rounded bg-indigo-50 text-indigo-700">
-          {data.before_year} → {data.after_year}
+        <span className="text-xs font-semibold px-2 py-0.5 rounded bg-indigo-50 text-indigo-700">
+          {data.before_year} to {data.after_year}
         </span>
       </div>
       <div className="p-3 space-y-3">
@@ -648,7 +648,7 @@ function MapComparisonSvg({
           {renderPlan(data.before_year, "before")}
           {renderPlan(data.after_year, "after")}
         </div>
-        <div className="flex flex-wrap gap-2 text-[10px] font-semibold text-slate-600">
+        <div className="flex flex-wrap gap-2 text-xs font-semibold text-slate-600">
           {usedCategories.map((c) => {
             const st = MAP_CATEGORY_STYLE[c] || MAP_CATEGORY_STYLE.commercial;
             return (
@@ -660,7 +660,7 @@ function MapComparisonSvg({
           })}
         </div>
         <div className="overflow-x-auto border-t border-slate-100 pt-2">
-          <table className="w-full text-[11px] text-left">
+          <table className="w-full text-xs text-left">
             <thead className="text-slate-500">
               <tr>
                 <th className="py-1 pr-2 font-semibold">Zone</th>

@@ -21,9 +21,9 @@ export default function GlobalError({
         <div className="mx-auto mb-4 flex h-12 w-12 items-center justify-center rounded-full bg-rose-50 text-rose-600">
           <AlertTriangle className="h-6 w-6" />
         </div>
-        <h1 className="text-xl font-bold text-slate-900">Something went wrong</h1>
+        <h1 className="text-xl font-bold text-slate-900">This page hit an error</h1>
         <p className="mt-2 text-sm text-slate-600">
-          An unexpected display error interrupted this view. Your saved IELTS progress and database records are safe.
+          This page stopped working. Your saved progress is safe. Try again, or go back to the dashboard.
         </p>
         {error?.digest && (
           <p className="mt-3 rounded-lg bg-slate-50 px-3 py-1.5 font-mono text-xs text-slate-500">
@@ -34,17 +34,17 @@ export default function GlobalError({
           <button
             type="button"
             onClick={() => reset()}
-            className="inline-flex items-center gap-2 rounded-xl bg-slate-900 px-4 py-2.5 text-sm font-semibold text-white transition hover:bg-slate-800"
+            className="inline-flex items-center gap-2 rounded-xl bg-indigo-600 px-4 py-2.5 text-sm font-semibold text-white transition hover:bg-indigo-700"
           >
             <RotateCcw className="h-4 w-4" />
-            Try Again
+            Try again
           </button>
           <Link
             href="/"
             className="inline-flex items-center gap-2 rounded-xl border border-slate-200 bg-white px-4 py-2.5 text-sm font-semibold text-slate-700 transition hover:bg-slate-50"
           >
             <Home className="h-4 w-4" />
-            Back to Dashboard
+            Back to dashboard
           </Link>
         </div>
       </div>

@@ -48,7 +48,7 @@ Write-Host "============================================================" -Foreg
 
 if (-not (Test-Path $VenvPython)) {
     Write-Host "[ERROR] Python virtual environment not found at: $VenvPython" -ForegroundColor Red
-    Write-Host "        Run: cd apps\api; python -m venv .venv; .\.venv\Scripts\python.exe -m pip install -r requirements.txt" -ForegroundColor Yellow
+    Write-Host "        Run: cd apps\api; python -m venv .venv; .\.venv\Scripts\python.exe -m pip install -e .[dev]" -ForegroundColor Yellow
     exit 1
 }
 

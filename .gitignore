@@ -53,3 +53,5 @@ Thumbs.db
 *.bak
 *.log
 design-system/ielts-eats/.*.tmp
+
+*.egg-info/

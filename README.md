@@ -9,7 +9,7 @@
 [![FastAPI](https://img.shields.io/badge/FastAPI-Python%203.11+-009688?style=flat-square&logo=fastapi)](https://fastapi.tiangolo.com/)
 [![SQLite WAL](https://img.shields.io/badge/SQLite-WAL%20Mode-003B57?style=flat-square&logo=sqlite)](https://www.sqlite.org/)
 [![Tailwind CSS v4](https://img.shields.io/badge/Tailwind%20CSS-v4-38BDF8?style=flat-square&logo=tailwindcss)](https://tailwindcss.com/)
-[![Tests](https://img.shields.io/badge/Pytest-62%20Passed-10B981?style=flat-square)](#verification--testing)
+[![Tests](https://github.com/turjoy-dev/Ielts_Eats/actions/workflows/ci.yml/badge.svg)](#verification--testing)
 [![License: MIT](https://img.shields.io/badge/Cost-%240%20Local--First-4F46E5?style=flat-square)](#quick-start)
 
 <br />
@@ -434,14 +434,33 @@ Keys are saved locally to gitignored `data/ai_settings.json` (or configured via 
 # 2. Full end-to-end pipeline verification (0 errors)
 .\apps\api\.venv\Scripts\python.exe scripts\verify_full_pipeline.py
 
-# 3. Complete backend pytest suite (62 passed)
+# 3. Backend test suite (uses a temporary data folder, never your own)
 cd apps\api
 .\.venv\Scripts\python.exe -m pytest -v
 
-# 4. Strict TypeScript & Next.js 15 production build (15/15 static routes)
+# 4. Web tests, strict TypeScript and production build
 cd ..\web
+npm test
 npx tsc --noEmit
 npm run build
+```
+
+---
+
+## 💾 Backup & Restore
+
+Your progress lives in three SQLite files in `data/`. Back them up with:
+
+```powershell
+.\scripts\backup_data.ps1
+```
+
+Snapshots are saved to `data/backups/` (the latest 10 are kept). To restore one, open **Settings** in the app, choose the `.zip`, review the preview and confirm. A safety snapshot is taken before anything is replaced.
+
+To back up every day at 9 pm, run this once from the project folder:
+
+```powershell
+schtasks /Create /SC DAILY /ST 21:00 /TN "IELTS Eats backup" /TR "powershell -ExecutionPolicy Bypass -File '$PWD\scripts\backup_data.ps1'"
 ```
 
 ---

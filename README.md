@@ -4,7 +4,7 @@
 
 **A production-hardened, zero-cost IELTS Academic & General preparation platform with 2026 CD-IELTS 4-module mock exams, multi-provider AI auto-failover, neural UK/AU listening audio, a 3D 1–3–7 Bangla + English vocabulary mastery course, closed-loop phased coaching, and a smart mistake retry engine.**
 
-[![Next.js 15](https://img.shields.io/badge/Next.js-15.1.7-000000?style=flat-square&logo=next.js)](https://nextjs.org/)
+[![Next.js 15](https://img.shields.io/badge/Next.js-15.5.31-000000?style=flat-square&logo=next.js)](https://nextjs.org/)
 [![React 19](https://img.shields.io/badge/React-19-149ECA?style=flat-square&logo=react)](https://react.dev/)
 [![FastAPI](https://img.shields.io/badge/FastAPI-Python%203.11+-009688?style=flat-square&logo=fastapi)](https://fastapi.tiangolo.com/)
 [![SQLite WAL](https://img.shields.io/badge/SQLite-WAL%20Mode-003B57?style=flat-square&logo=sqlite)](https://www.sqlite.org/)
@@ -14,7 +14,7 @@
 
 <br />
 
-<img src="docs/screenshots/dashboard.png" alt="IELTS Eats Dashboard — Live SQLite Analytics & Coaching Hub" width="100%" />
+<img src="docs/screenshots/dashboard.png" alt="IELTS Eats dashboard" width="100%" />
 
 </div>
 
@@ -353,29 +353,38 @@ erDiagram
 
 ## 📸 Application Screenshots
 
-### Landing Page & Live SQLite Analytics Dashboard (`/`)
-<img src="docs/screenshots/dashboard.png" alt="Landing Page & Dashboard" width="100%" />
+### Dashboard (`/`)
+<img src="docs/screenshots/dashboard.png" alt="Dashboard with a starting point for each skill, daily goal, streak and words learned" width="100%" />
 
-### Closed-Loop Diagnostic & Phased Coaching Planner (`/planner`)
-<img src="docs/screenshots/planner.png" alt="Closed-Loop IELTS Coaching Planner" width="100%" />
+### Full mock exam (`/mock-exam`)
+<img src="docs/screenshots/mock-exam.png" alt="List of full mock exams with listening, reading, writing and speaking stages" width="100%" />
 
-### Academic Reading CBT Simulator (`/reading`)
-<img src="docs/screenshots/reading.png" alt="Academic Reading CBT Mock Test" width="100%" />
+### Listening (`/listening`)
+<img src="docs/screenshots/listening.png" alt="Listening test with audio player, timer and answer boxes" width="100%" />
 
-### AI Writing Studio — Paired Task 1 SVG Visuals & Task 2 (`/writing`)
-<img src="docs/screenshots/writing.png" alt="AI Writing Studio" width="100%" />
+### Reading (`/reading`)
+<img src="docs/screenshots/reading.png" alt="Reading passage beside its questions, with timer and highlighter" width="100%" />
 
-### AI Speaking Studio — 50 Mocks & Acoustic Examiner (`/speaking`)
-<img src="docs/screenshots/speaking.png" alt="AI Speaking Studio" width="100%" />
+### Writing (`/writing`)
+<img src="docs/screenshots/writing.png" alt="Writing mock picker with a task 1 prompt and the answer editor" width="100%" />
 
-### Listening CBT + Neural British/Australian Audio Engine (`/listening`)
-<img src="docs/screenshots/listening.png" alt="Listening CBT with Neural Voices" width="100%" />
+### Speaking (`/speaking`)
+<img src="docs/screenshots/speaking.png" alt="Speaking mock picker with an examiner question and recorder" width="100%" />
 
-### 3D 1–3–7 Active Recall Vocabulary & Paragraph Course (`/vocab-course`)
-<img src="docs/screenshots/vocab-course.png" alt="3D 1-3-7 Active Recall Vocabulary Course" width="100%" />
+### 1-3-7 vocabulary course (`/vocab-course`)
+<img src="docs/screenshots/vocab-course.png" alt="Vocabulary course showing daily tasks and the 1-3-7 review steps" width="100%" />
 
-### Smart Mistake Bank & Weak-Pattern Retry Engine (`/mistakes`)
-<img src="docs/screenshots/mistakes.png" alt="Smart Mistake Bank & Retry Engine" width="100%" />
+### Word bank (`/vocabulary`)
+<img src="docs/screenshots/vocabulary.png" alt="Word bank flashcard with English and Bangla meanings" width="100%" />
+
+### Study plan (`/planner`)
+<img src="docs/screenshots/planner.png" alt="Study plan with diagnostic tests, two-week phases and goals" width="100%" />
+
+### Mistakes (`/mistakes`)
+<img src="docs/screenshots/mistakes.png" alt="Mistakes page grouped by skill, with open and resolved counts" width="100%" />
+
+### Question bank (`/factory`)
+<img src="docs/screenshots/factory.png" alt="Question bank page for building new tests from open sources" width="100%" />
 
 ---
 

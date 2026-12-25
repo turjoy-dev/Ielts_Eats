@@ -19,6 +19,7 @@ from app.presentation.request_guard import guard_requests
 from app.presentation.routers.api import router
 from app.presentation.routers.vocab import vocab_router
 from app.presentation.routers.vocab_course import vocab_course_router
+from app.presentation.submit_once import submit_once
 
 logger = logging.getLogger("ielts_eats.api")
 
@@ -41,6 +42,8 @@ async def lifespan(_app: FastAPI):
 
 app = FastAPI(title=settings.app_name, version="0.1.0", lifespan=lifespan)
 
+# Each middleware wraps the ones above it: requests pass CORS, then the guard, then submit_once.
+app.middleware("http")(submit_once)
 # Registered before CORS so that CORS stays outermost and preflights are answered by it.
 app.middleware("http")(guard_requests)
 app.add_middleware(
@@ -48,7 +51,7 @@ app.add_middleware(
     allow_origins=settings.cors_origins,
     allow_credentials=True,
     allow_methods=["GET", "POST", "PUT", "PATCH", "DELETE", "OPTIONS"],
-    allow_headers=["Content-Type", "Authorization", "Accept", "X-Requested-With"],
+    allow_headers=["Content-Type", "Authorization", "Accept", "X-Requested-With", "Idempotency-Key"],
 )
 
 

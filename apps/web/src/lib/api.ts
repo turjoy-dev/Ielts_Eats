@@ -1,3 +1,5 @@
+import { forgetSubmitKey, submitKey } from "@/lib/submitKey";
+
 export const API_BASE = process.env.NEXT_PUBLIC_API_URL || "http://127.0.0.1:8000";
 
 function extractErrorDetail(body: unknown, rawText: string, status: number): string {
@@ -89,6 +91,17 @@ async function request<T>(path: string, init?: RequestInit): Promise<T> {
     throw new Error(`Invalid non-JSON response from server (${res.status})`);
   }
   return parsed as T;
+}
+
+/** Posts the learner's work so that a retry after a lost reply is not saved as a second attempt. */
+async function submitOnce<T>(path: string, body: object, work: object = body): Promise<T> {
+  const saved = await request<T>(path, {
+    method: "POST",
+    body: JSON.stringify(body),
+    headers: { "Idempotency-Key": submitKey(path, work) },
+  });
+  forgetSubmitKey(path, work);
+  return saved;
 }
 
 export interface HealthResponse {
@@ -1498,7 +1511,7 @@ export const api = {
   getWritingMocks: (pool: "full_mock" | "practice_bank" | "all" = "full_mock") =>
     request<WritingMockSummary[]>(`/api/writing/mocks?pool=${encodeURIComponent(pool)}`),
   evaluateWriting: (payload: { prompt_id: number; essay_text: string; time_spent_seconds: number }) =>
-    request<WritingEvaluation>("/api/writing/evaluate", { method: "POST", body: JSON.stringify(payload) }),
+    submitOnce<WritingEvaluation>("/api/writing/evaluate", payload, { ...payload, time_spent_seconds: 0 }),
   evaluateWritingPair: (payload: {
     task1_prompt_id: number;
     task1_essay: string;
@@ -1506,10 +1519,7 @@ export const api = {
     task2_essay: string;
     time_spent_seconds: number;
   }) =>
-    request<WritingPairEvaluation>("/api/writing/evaluate-pair", {
-      method: "POST",
-      body: JSON.stringify(payload),
-    }),
+    submitOnce<WritingPairEvaluation>("/api/writing/evaluate-pair", payload, { ...payload, time_spent_seconds: 0 }),
   getWritingSubmissions: () => request<Array<{ id: number; prompt_title: string; task_type: string; word_count: number; overall_band: number; created_at: string }>>("/api/writing/submissions"),
   getSpeakingTopics: (pool?: "full_mock" | "practice_bank" | "all") =>
     request<SpeakingTopic[]>(
@@ -1530,9 +1540,9 @@ export const api = {
       input_mode: "audio" | "text";
     }
   ) =>
-    request<SpeakingTurnResult>(`/api/speaking/sessions/${sessionId}/turns`, {
-      method: "POST",
-      body: JSON.stringify(payload),
+    submitOnce<SpeakingTurnResult>(`/api/speaking/sessions/${sessionId}/turns`, payload, {
+      ...payload,
+      duration_seconds: null,
     }),
   getReadingTests: (pool?: ReadingPoolType | "all") =>
     request<ReadingTestSummary[]>(
@@ -1545,10 +1555,11 @@ export const api = {
     time_spent_seconds: number,
     part_index?: number | null
   ) =>
-    request<ObjectiveSubmitResult>(`/api/reading/tests/${id}/submit`, {
-      method: "POST",
-      body: JSON.stringify({ answers, time_spent_seconds, part_index: part_index ?? null }),
-    }),
+    submitOnce<ObjectiveSubmitResult>(
+      `/api/reading/tests/${id}/submit`,
+      { answers, time_spent_seconds, part_index: part_index ?? null },
+      { answers, part_index: part_index ?? null }
+    ),
   getListeningTests: (pool?: ListeningPoolType | "all") =>
     request<ListeningTestSummary[]>(
       pool ? `/api/listening/tests?pool=${encodeURIComponent(pool)}` : "/api/listening/tests"
@@ -1567,10 +1578,11 @@ export const api = {
     time_spent_seconds: number,
     part_index?: number | null
   ) =>
-    request<ObjectiveSubmitResult>(`/api/listening/tests/${id}/submit`, {
-      method: "POST",
-      body: JSON.stringify({ answers, time_spent_seconds, part_index: part_index ?? null }),
-    }),
+    submitOnce<ObjectiveSubmitResult>(
+      `/api/listening/tests/${id}/submit`,
+      { answers, time_spent_seconds, part_index: part_index ?? null },
+      { answers, part_index: part_index ?? null }
+    ),
   getFactoryStats: () => request<FactoryStats>("/api/factory/stats"),
   importFactoryContent: (module: "reading" | "listening" | "writing" | "speaking", data: Record<string, unknown>) =>
     request<{ id: number; module: string; title: string; questions_imported: number }>("/api/factory/import", {
@@ -1660,7 +1672,7 @@ export const api = {
     reading_band?: number | null;
     writing_band?: number | null;
     speaking_band?: number | null;
-  }) => request<FullMockExam>("/api/mock-exams", { method: "POST", body: JSON.stringify(payload) }),
+  }) => submitOnce<FullMockExam>("/api/mock-exams", payload),
   getVocabStats: () => request<VocabStats>("/api/vocab/stats"),
   getVocabItems: (params: {
     entry_type?: string;
@@ -1714,10 +1726,7 @@ export const api = {
     topic: string;
     answers: Array<{ vocab_id: number; selected_answer: string }>;
   }) =>
-    request<VocabTestSubmitResult>("/api/vocab/test/submit", {
-      method: "POST",
-      body: JSON.stringify(payload),
-    }),
+    submitOnce<VocabTestSubmitResult>("/api/vocab/test/submit", payload),
   activeCheckVocab: (vocab_id: number, user_sentence: string) =>
     request<VocabActiveCheckResult>("/api/vocab/active-check", {
       method: "POST",
@@ -1764,10 +1773,7 @@ export const api = {
     speaking_band: number;
     checkpoint_type?: "diagnostic" | "phase_checkpoint";
   }) =>
-    request<CheckpointRecordResponse>("/api/planner/checkpoint/record", {
-      method: "POST",
-      body: JSON.stringify(payload),
-    }),
+    submitOnce<CheckpointRecordResponse>("/api/planner/checkpoint/record", payload),
   getMistakes: (
     params?: {
       module?: "all" | MistakeModule;
@@ -1864,10 +1870,7 @@ export const api = {
       body: JSON.stringify({ set_count, include_pos_hints }),
     }),
   submitVocabCourseCloze: (day: number, cloze_set_id: number, answers: Record<string, string>) =>
-    request<VocabCourseClozeResult>(`/api/vocab-course/day/${day}/cloze/submit`, {
-      method: "POST",
-      body: JSON.stringify({ cloze_set_id, answers }),
-    }),
+    submitOnce<VocabCourseClozeResult>(`/api/vocab-course/day/${day}/cloze/submit`, { cloze_set_id, answers }),
   getVocabCourseReviewQueue: (day: number) =>
     request<VocabCourseReviewQueue>(`/api/vocab-course/day/${day}/review-queue`),
   evaluateVocabCourseParagraph: (payload: {
@@ -1876,10 +1879,7 @@ export const api = {
     target_vocab_ids: number[];
     user_paragraph: string;
   }) =>
-    request<VocabCourseParagraphEvaluation>("/api/vocab-course/paragraph/evaluate", {
-      method: "POST",
-      body: JSON.stringify(payload),
-    }),
+    submitOnce<VocabCourseParagraphEvaluation>("/api/vocab-course/paragraph/evaluate", payload),
   getScalerStatus: (signal?: AbortSignal) =>
     request<ScalerStatusResponse>("/api/factory/scaler/status", signal ? { signal } : undefined),
   startScalerJob: (payload: {

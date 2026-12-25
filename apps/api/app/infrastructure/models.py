@@ -314,4 +314,12 @@ class ResolvedMistake(Base):
     retry_attempts: Mapped[int] = mapped_column(Integer, default=0)
 
 
+class SavedSubmission(Base):
+    """The reply to a submission, kept for a short time so a repeat of it is not saved twice."""
 
+    __tablename__ = "saved_submissions"
+
+    submission: Mapped[str] = mapped_column(String(300), primary_key=True)  # path and Idempotency-Key
+    status_code: Mapped[int] = mapped_column(Integer)
+    body: Mapped[str] = mapped_column(Text)
+    created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), default=_utcnow, index=True)

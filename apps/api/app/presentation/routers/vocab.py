@@ -41,7 +41,7 @@ class VocabEnqueueRequest(BaseModel):
 
 class VocabTestGenerateRequest(BaseModel):
     entry_type: str | None = Field(default=None, pattern="^(word|phrase)$")
-    topic: str | None = None
+    topic: str | None = Field(default=None, max_length=64)
     module_focus: str | None = Field(default=None, pattern="^(writing|speaking|both)$")
     mode: str = Field(default="mixed", pattern="^(cloze|band_upgrade|bn_to_en|mixed)$")
     count: int = Field(default=10, ge=1, le=40)
@@ -49,13 +49,13 @@ class VocabTestGenerateRequest(BaseModel):
 
 class VocabTestAnswerItem(BaseModel):
     vocab_id: int = Field(ge=1)
-    selected_answer: str = ""
+    selected_answer: str = Field(default="", max_length=500)
 
 
 class VocabTestSubmitRequest(BaseModel):
     user_id: str = Field(default="default", min_length=1, max_length=64)
     mode: str = Field(default="mixed", pattern="^(cloze|band_upgrade|bn_to_en|mixed)$")
-    topic: str = Field(default="all")
+    topic: str = Field(default="all", max_length=64)
     answers: list[VocabTestAnswerItem] = Field(min_length=1, max_length=40)
 
 

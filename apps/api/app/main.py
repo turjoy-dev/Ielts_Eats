@@ -4,14 +4,16 @@ import logging
 import uuid
 from contextlib import asynccontextmanager
 
-from fastapi import FastAPI, Request
+from fastapi import Depends, FastAPI, Request
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import JSONResponse
+from sqlalchemy import text
+from sqlalchemy.orm import Session
 
 from app.application.content_factory import ContentFactoryService
 from app.application.job_runner_service import get_job_runner
 from app.config import settings
-from app.infrastructure.db import Base, SessionLocal, engine, ensure_indexes
+from app.infrastructure.db import Base, SessionLocal, engine, ensure_indexes, get_db
 from app.infrastructure.seed_data import seed_database
 from app.presentation.request_guard import guard_requests
 from app.presentation.routers.api import router
@@ -51,8 +53,13 @@ app.add_middleware(
 
 
 @app.get("/health", tags=["ops"])
-def root_health() -> dict[str, str]:
-    """Lightweight top-level liveness probe (full diagnostics at /api/health)."""
+def root_health(db: Session = Depends(get_db)):
+    """Lightweight health probe: the process is up and the database answers (full diagnostics at /api/health)."""
+    try:
+        db.execute(text("SELECT 1"))
+    except Exception:
+        logger.exception("Health check could not query the database")
+        return JSONResponse(status_code=503, content={"status": "error", "service": settings.app_name})
     return {"status": "ok", "service": settings.app_name}
 
 

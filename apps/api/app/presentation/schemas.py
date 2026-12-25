@@ -2,6 +2,8 @@
 
 from __future__ import annotations
 
+import json
+
 from datetime import date
 import ipaddress
 import re
@@ -9,6 +11,8 @@ from typing import Literal
 import urllib.parse
 
 from pydantic import BaseModel, Field, field_validator
+
+from app.infrastructure.local_file_parser import MAX_IMPORT_FILE_BYTES
 
 _SAFE_MODEL_ID_RE = re.compile(r"^[A-Za-z0-9._:/-]{1,120}$")
 
@@ -146,6 +150,13 @@ class FactoryImportRequest(BaseModel):
     module: str = Field(pattern="^(reading|listening|writing|speaking)$")
     data: dict
 
+    @field_validator("data")
+    @classmethod
+    def _check_data_size(cls, v: dict) -> dict:
+        if len(json.dumps(v)) > MAX_IMPORT_FILE_BYTES:
+            raise ValueError("Import data is larger than the 5 MB limit.")
+        return v
+
 
 class FactoryGenerateRequest(BaseModel):
     module: str = Field(pattern="^(reading|listening|writing|speaking)$")
@@ -226,7 +237,7 @@ class OpenSourceBuildRequest(BaseModel):
     difficulty: str = Field(default="Band 7-8", pattern="^(Band 7-8|Band 8-9)$")
     writing_task_type: str = Field(default="TASK_1", pattern="^(TASK_1|TASK_2)$")
     listening_section_part: int = Field(default=1, ge=1, le=4)
-    model_override: str | None = None
+    model_override: str | None = Field(default=None, max_length=200)
 
 
 class MockBundleCreateRequest(BaseModel):

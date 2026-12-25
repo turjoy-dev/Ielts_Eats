@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import asyncio
 from sqlalchemy.orm import Session
 
 from app.application.ports import AIProviderUnavailableError, LineAnnotation, LLMGraderPort, SpeakingGradeResult, SpeechToTextPort
@@ -50,7 +51,8 @@ class SpeakingService:
 
         # If audio file was uploaded and no live transcript was supplied, transcribe locally
         if audio_path and not final_transcript and self.stt and self.stt.is_available():
-            stt_res = self.stt.transcribe_file(audio_path)
+            # Whisper is CPU-bound and synchronous: run it in a thread so other requests keep being served.
+            stt_res = await asyncio.to_thread(self.stt.transcribe_file, audio_path)
             final_transcript = (stt_res.transcript or "").strip()
             word_timestamps = stt_res.word_timestamps
             if stt_res.duration_seconds:

@@ -550,7 +550,7 @@ export default function ReadingCbtPage() {
               </button>
 
               {selectorOpen && (
-                <div className="absolute left-0 z-30 mt-2 w-[min(380px,calc(100vw-2rem))] sm:w-[465px] rounded-2xl border border-slate-200 bg-white shadow-xl overflow-hidden">
+                <div className="menu-pop absolute left-0 z-30 mt-2 w-[min(380px,calc(100vw-2rem))] sm:w-[465px] rounded-2xl border border-slate-200 bg-white shadow-xl overflow-hidden">
                   <div className="p-3 border-b border-slate-100 space-y-2 bg-slate-50/70">
                     <div className="flex items-center justify-between text-xs font-semibold text-slate-600">
                       <span>

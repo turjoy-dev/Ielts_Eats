@@ -5,30 +5,30 @@
 @custom-variant dark (&:is(.dark *));
 
 @theme {
-  /* Steel: the neutral ramp */
-  --color-slate-50: #f4f6f7;
-  --color-slate-100: #eaeef0;
-  --color-slate-200: #dae0e4;
-  --color-slate-300: #bfc8ce;
-  --color-slate-400: #8e9aa3;
-  --color-slate-500: #5b6872;
-  --color-slate-600: #47535d;
-  --color-slate-700: #35404a;
-  --color-slate-800: #232d36;
-  --color-slate-900: #151e27;
-  --color-slate-950: #0c131a;
-  /* Cobalt enamel: primary actions and Writing */
-  --color-indigo-50: #edf3fc;
-  --color-indigo-100: #d9e6f9;
-  --color-indigo-200: #b5cdf2;
-  --color-indigo-300: #85abe6;
-  --color-indigo-400: #4f82d4;
-  --color-indigo-500: #2c64bf;
-  --color-indigo-600: #1a4fa3;
-  --color-indigo-700: #153f84;
-  --color-indigo-800: #12346b;
-  --color-indigo-900: #102a54;
-  --color-indigo-950: #0a1b38;
+  /* Porcelain to deep ink, leaning green: the neutral ramp */
+  --color-slate-50: #f4f5f2;
+  --color-slate-100: #eaece7;
+  --color-slate-200: #dcdfd8;
+  --color-slate-300: #c2c7bf;
+  --color-slate-400: #929a93;
+  --color-slate-500: #5c665f;
+  --color-slate-600: #47524c;
+  --color-slate-700: #343f3a;
+  --color-slate-800: #222c28;
+  --color-slate-900: #141d1a;
+  --color-slate-950: #0b1210;
+  /* Peacock teal: primary actions and dark surfaces */
+  --color-indigo-50: #ecf5f5;
+  --color-indigo-100: #d4e9ea;
+  --color-indigo-200: #aad3d6;
+  --color-indigo-300: #74b5bb;
+  --color-indigo-400: #3f939c;
+  --color-indigo-500: #1c7b86;
+  --color-indigo-600: #0f6470;
+  --color-indigo-700: #0d515b;
+  --color-indigo-800: #0d434b;
+  --color-indigo-900: #0b363d;
+  --color-indigo-950: #062429;
   --color-violet-50: var(--color-indigo-50);
   --color-violet-100: var(--color-indigo-100);
   --color-violet-200: var(--color-indigo-200);
@@ -74,29 +74,29 @@
   --color-blue-900: var(--color-indigo-900);
   --color-blue-950: var(--color-indigo-950);
   /* Leaf enamel: correct answers and Reading */
-  --color-emerald-50: #eef7f0;
-  --color-emerald-100: #d8eddd;
-  --color-emerald-200: #b2dbbc;
-  --color-emerald-300: #82c292;
-  --color-emerald-400: #4fa366;
-  --color-emerald-500: #35884d;
-  --color-emerald-600: #27713d;
-  --color-emerald-700: #1f5b32;
-  --color-emerald-800: #1a4929;
-  --color-emerald-900: #153b22;
-  --color-emerald-950: #0b2213;
+  --color-emerald-50: #f0f7ea;
+  --color-emerald-100: #ddefcf;
+  --color-emerald-200: #bcdfa2;
+  --color-emerald-300: #93c96f;
+  --color-emerald-400: #6aae45;
+  --color-emerald-500: #4c9230;
+  --color-emerald-600: #3a7724;
+  --color-emerald-700: #2f5f1f;
+  --color-emerald-800: #274c1c;
+  --color-emerald-900: #213f1a;
+  --color-emerald-950: #0f230b;
   /* Mustard enamel: attention and Listening */
-  --color-amber-50: #fef8e7;
-  --color-amber-100: #fcecc0;
-  --color-amber-200: #f8da88;
-  --color-amber-300: #f2c24b;
-  --color-amber-400: #e9a820;
-  --color-amber-500: #cc8a0e;
-  --color-amber-600: #a56a08;
-  --color-amber-700: #81520a;
-  --color-amber-800: #66410d;
-  --color-amber-900: #50340e;
-  --color-amber-950: #2e1d06;
+  --color-amber-50: #fdf6e6;
+  --color-amber-100: #fae8bd;
+  --color-amber-200: #f5d582;
+  --color-amber-300: #eebd45;
+  --color-amber-400: #e2a12c;
+  --color-amber-500: #c58417;
+  --color-amber-600: #9f650f;
+  --color-amber-700: #7d4f10;
+  --color-amber-800: #653f13;
+  --color-amber-900: #533413;
+  --color-amber-950: #2f1c07;
   --color-orange-50: var(--color-amber-50);
   --color-orange-100: var(--color-amber-100);
   --color-orange-200: var(--color-amber-200);
@@ -109,17 +109,17 @@
   --color-orange-900: var(--color-amber-900);
   --color-orange-950: var(--color-amber-950);
   /* Chilli enamel: errors and Speaking */
-  --color-rose-50: #fdf1ef;
-  --color-rose-100: #fadfdb;
-  --color-rose-200: #f4bfb8;
-  --color-rose-300: #ea9388;
-  --color-rose-400: #db6557;
-  --color-rose-500: #c8443a;
-  --color-rose-600: #ae352d;
-  --color-rose-700: #8e2a24;
-  --color-rose-800: #73241f;
-  --color-rose-900: #5d201c;
-  --color-rose-950: #330e0c;
+  --color-rose-50: #fdf0ed;
+  --color-rose-100: #fbddd7;
+  --color-rose-200: #f6bcb1;
+  --color-rose-300: #ed9082;
+  --color-rose-400: #df604f;
+  --color-rose-500: #c6412f;
+  --color-rose-600: #ab3324;
+  --color-rose-700: #8c2a1f;
+  --color-rose-800: #73251d;
+  --color-rose-900: #5f211b;
+  --color-rose-950: #340e0b;
   --color-red-50: var(--color-rose-50);
   --color-red-100: var(--color-rose-100);
   --color-red-200: var(--color-rose-200);
@@ -131,6 +131,19 @@
   --color-red-800: var(--color-rose-800);
   --color-red-900: var(--color-rose-900);
   --color-red-950: var(--color-rose-950);
+
+  /* Brass: the tiffin metal and the "you are here" mark */
+  --color-brass-50: #fbf6ea;
+  --color-brass-100: #f4e9c9;
+  --color-brass-200: #e9d294;
+  --color-brass-300: #ddb865;
+  --color-brass-400: #cc9e44;
+  --color-brass-500: #b38332;
+  --color-brass-600: #92682a;
+  --color-brass-700: #744f25;
+  --color-brass-800: #604224;
+  --color-brass-900: #513821;
+  --color-brass-950: #2d1d0f;
 
   --font-sans: "Anek Latin Variable", "Anek Bangla Variable", "Noto Sans Bengali", "Nirmala UI", system-ui, "Segoe UI", sans-serif;
 
@@ -150,11 +163,11 @@
 
   --shadow-2xs: none;
   --shadow-xs: none;
-  --shadow-sm: 0 1px 2px rgb(21 30 39 / 0.06);
-  --shadow-md: 0 2px 6px -1px rgb(21 30 39 / 0.08);
-  --shadow-lg: 0 10px 24px -8px rgb(21 30 39 / 0.18);
-  --shadow-xl: 0 16px 36px -12px rgb(21 30 39 / 0.22);
-  --shadow-2xl: 0 24px 56px -16px rgb(21 30 39 / 0.28);
+  --shadow-sm: 0 1px 2px rgb(11 54 61 / 0.06);
+  --shadow-md: 0 2px 6px -1px rgb(11 54 61 / 0.08);
+  --shadow-lg: 0 10px 24px -8px rgb(11 54 61 / 0.18);
+  --shadow-xl: 0 16px 36px -12px rgb(11 54 61 / 0.22);
+  --shadow-2xl: 0 24px 56px -16px rgb(11 54 61 / 0.28);
 
   --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
 }
@@ -174,31 +187,31 @@
   /* One enamel colour per exam skill, used everywhere the skill appears */
   --skill-listening: var(--color-amber-400);
   --skill-reading: var(--color-emerald-500);
-  --skill-writing: var(--color-indigo-600);
+  --skill-writing: #3553a4;
   --skill-speaking: var(--color-rose-500);
 
-  --chart-1: #1a4fa3;
-  --chart-2: #e9a820;
-  --chart-3: #35884d;
-  --chart-4: #c8443a;
-  --chart-5: #5b6872;
-  --chart-positive: #27713d;
-  --chart-negative: #ae352d;
+  --chart-1: #0f6470;
+  --chart-2: #e2a12c;
+  --chart-3: #4c9230;
+  --chart-4: #c6412f;
+  --chart-5: #5c665f;
+  --chart-positive: #3a7724;
+  --chart-negative: #ab3324;
   --chart-background: oklch(1 0 0);
-  --chart-foreground: #151e27;
-  --chart-foreground-muted: #5b6872;
+  --chart-foreground: #141d1a;
+  --chart-foreground-muted: #5c665f;
   --chart-line-primary: var(--chart-1);
   --chart-line-secondary: var(--chart-2);
-  --chart-crosshair: #8e9aa3;
-  --chart-grid: #dae0e4;
+  --chart-crosshair: #929a93;
+  --chart-grid: #dcdfd8;
   --chart-brush-border: var(--chart-grid);
-  --chart-tooltip-background: #151e27;
+  --chart-tooltip-background: #141d1a;
   --chart-tooltip-foreground: #ffffff;
-  --chart-tooltip-muted: #bfc8ce;
+  --chart-tooltip-muted: #c2c7bf;
   --chart-marker-background: oklch(0.97 0.005 260);
   --chart-marker-border: oklch(0.85 0.01 260);
   --chart-marker-foreground: oklch(0.3 0.01 260);
-  --chart-label: #5b6872;
+  --chart-label: #5c665f;
   --chart-scale-mix: oklch(1 0 0);
   --chart-scale-01: oklch(0.922 0 0);
   --chart-scale-02: color-mix(in oklab, var(--chart-1) 35%, var(--chart-scale-mix));
@@ -206,7 +219,7 @@
   --chart-scale-04: color-mix(in oklab, var(--chart-1) 78%, var(--chart-scale-mix));
   --chart-scale-05: var(--chart-1);
   --chart-scale-pattern-color: oklch(1 0 0);
-  --chart-indicator-color: #151e27;
+  --chart-indicator-color: #141d1a;
   --chart-indicator-secondary-color: oklch(0.913 0 0);
   --chart-marker-badge-background: oklch(0 0 0);
   --chart-marker-badge-foreground: oklch(0.84 0 0);
@@ -288,9 +301,56 @@ body {
   outline-offset: 2px;
 }
 
-/* Subtle GPU-safe tactile press feedback for enabled buttons */
+::selection {
+  background: var(--color-brass-200);
+  color: var(--color-slate-950);
+}
+
+/* Press / tap feedback */
+button {
+  transition: color 0.15s, background-color 0.15s, border-color 0.15s, opacity 0.15s, scale 0.12s var(--ease-out);
+}
 button:not(:disabled):active {
-  transform: translateY(0.5px);
+  scale: 0.97;
+}
+
+/* Origin-aware pop in for menus that open from a button */
+.menu-pop {
+  transform-origin: top left;
+  animation: menu-pop 0.22s var(--ease-out) backwards;
+}
+@keyframes menu-pop {
+  from { opacity: 0; scale: 0.95; translate: 0 -6px; }
+}
+
+/* Feedback panels and progress fills */
+[role="alert"] {
+  animation: menu-pop 0.28s var(--ease-out) backwards;
+}
+[role="progressbar"] > *,
+.rounded-full > [style*="width"] {
+  transform-origin: left;
+  animation: grow-x 0.9s var(--ease-out) backwards;
+}
+@keyframes grow-x {
+  from { scale: 0 1; }
+}
+
+/* Icons answer the pointer */
+a svg, button svg {
+  transition: translate 0.2s var(--ease-out), rotate 0.2s var(--ease-out);
+}
+@media (hover: hover) {
+  nav a:hover svg { rotate: -8deg; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-delay: 0ms !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
 }
 
 /* 3D Animated Premium Design System (GPU-accelerated, SSR-safe) */

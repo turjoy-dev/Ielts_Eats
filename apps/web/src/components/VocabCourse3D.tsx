@@ -117,13 +117,13 @@ export function OrbitalProgressRing3D({
           transform="rotate(-90 70 70)"
           style={{ transition: "stroke-dashoffset 0.7s cubic-bezier(0.22, 1, 0.36, 1)" }}
         />
-        <text x="70" y="53" textAnchor="middle" fontSize="13" fill="#d9e6f9">
+        <text x="70" y="53" textAnchor="middle" fontSize="13" fill="#d4e9ea">
           Day {currentDay} of {durationDays}
         </text>
         <text x="70" y="77" textAnchor="middle" fontSize="22" fontWeight="600" fill="#ffffff" className="tabular-nums">
           {pct}%
         </text>
-        <text x="70" y="96" textAnchor="middle" fontSize="13" fill="#d9e6f9">
+        <text x="70" y="96" textAnchor="middle" fontSize="13" fill="#d4e9ea">
           Goal {targetBand.toFixed(1)}
         </text>
       </svg>

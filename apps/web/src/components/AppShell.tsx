@@ -19,6 +19,7 @@ import {
 } from "lucide-react";
 import { api, type HealthResponse } from "@/lib/api";
 import { SKILLS } from "@/lib/skills";
+import { PageMotion } from "@/components/PageMotion";
 
 interface NavItem {
   href: string;
@@ -67,7 +68,7 @@ const NAV_GROUPS: { label: string; items: NavItem[] }[] = [
 function TiffinMark({ className }: { className?: string }) {
   return (
     <svg viewBox="0 0 32 36" className={className} aria-hidden="true">
-      <path d="M4 33V9q0-6 6-6h12q6 0 6 6v24" fill="none" stroke="var(--color-slate-700)" strokeWidth="2.5" />
+      <path d="M4 33V9q0-6 6-6h12q6 0 6 6v24" fill="none" stroke="var(--color-brass-400)" strokeWidth="2.5" />
       {SKILLS.map((s, i) => (
         <rect key={s.key} x="7" y={9 + i * 6.25} width="18" height="5" rx="1.25" fill={s.color} />
       ))}
@@ -149,7 +150,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
       <div className="flex items-center justify-between px-5 pb-2 pt-5">
         <Link href="/" className="flex min-h-10 items-center gap-3 rounded-lg">
           <TiffinMark className="h-9 w-8" />
-          <span className="text-lg font-semibold text-slate-900">IELTS Eats</span>
+          <span className="text-lg font-semibold text-white">IELTS Eats</span>
         </Link>
         {drawer && (
           <button
@@ -157,7 +158,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
             type="button"
             onClick={() => setMobileMenuOpen(false)}
             aria-label="Close navigation menu"
-            className="flex h-11 w-11 items-center justify-center rounded-lg text-slate-600 hover:bg-slate-100 cursor-pointer"
+            className="flex h-11 w-11 items-center justify-center rounded-lg text-indigo-100 hover:bg-white/10 cursor-pointer"
           >
             <X className="h-5 w-5" />
           </button>
@@ -167,7 +168,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
       <nav className="min-h-0 flex-1 overflow-y-auto px-3 pb-4" aria-label="Main navigation">
         {NAV_GROUPS.map((group) => (
           <div key={group.label} className="pt-4">
-            <div className="px-3 pb-1 text-xs text-slate-500">{group.label}</div>
+            <div className="px-3 pb-1 text-xs text-indigo-300">{group.label}</div>
             <ul className="space-y-0.5">
               {group.items.map((item) => {
                 const Icon = item.icon;
@@ -184,19 +185,19 @@ export function AppShell({ children }: { children: React.ReactNode }) {
                         drawer ? "min-h-11" : "min-h-9"
                       } ${
                         isActive
-                          ? "font-semibold text-slate-900"
-                          : "text-slate-700 hover:bg-slate-100 hover:text-slate-900"
+                          ? "font-semibold text-white"
+                          : "text-indigo-100 hover:bg-white/5 hover:text-white"
                       }`}
                     >
                       {isActive && (
                         <motion.span
                           layoutId="nav-active"
-                          className="absolute inset-0 rounded-lg bg-indigo-50"
+                          className="absolute inset-0 rounded-lg bg-white/10 ring-1 ring-inset ring-brass-300/40"
                           transition={{ type: "spring", duration: 0.35, bounce: 0.12 }}
                         />
                       )}
                       <Icon
-                        className={`relative h-[18px] w-[18px] shrink-0 ${isActive ? "text-indigo-600" : "text-slate-500"}`}
+                        className={`relative h-[18px] w-[18px] shrink-0 ${isActive ? "text-brass-300" : "text-indigo-300"}`}
                         strokeWidth={1.75}
                       />
                       <span className="relative flex-1 truncate">{item.label}</span>
@@ -218,14 +219,14 @@ export function AppShell({ children }: { children: React.ReactNode }) {
 
       <Link
         href="/settings"
-        className="block border-t border-slate-200 px-6 py-3.5 text-sm transition-colors hover:bg-slate-50"
+        className="block border-t border-white/10 px-6 py-3.5 text-sm transition-colors hover:bg-white/5"
         title="Change the AI provider"
       >
-        <span className="flex items-center gap-2 font-medium text-slate-900">
+        <span className="flex items-center gap-2 font-medium text-white">
           <span aria-hidden="true" className={`h-2 w-2 shrink-0 rounded-full ${aiStatus.dot}`} />
           {aiStatus.label}
         </span>
-        <span className="mt-0.5 block truncate text-xs text-slate-600">
+        <span className="mt-0.5 block truncate text-xs text-indigo-200">
           {health ? [health.active_provider_label, health.active_model].filter(Boolean).join(", ") : "Open AI settings"}
         </span>
       </Link>
@@ -275,14 +276,14 @@ export function AppShell({ children }: { children: React.ReactNode }) {
               initial={{ x: "-100%" }}
               animate={{ x: 0 }}
               transition={{ type: "spring", duration: 0.35, bounce: 0 }}
-              className="relative flex h-full w-72 max-w-[84vw] flex-col bg-white"
+              className="relative flex h-full w-72 max-w-[84vw] flex-col bg-indigo-950"
             >
               {renderSidebarBody(true)}
             </motion.aside>
           </div>
         )}
 
-        <aside className="no-print sticky top-0 hidden h-dvh w-60 shrink-0 flex-col border-r border-slate-200 bg-white md:flex">
+        <aside className="no-print sticky top-0 hidden h-dvh w-60 shrink-0 flex-col bg-indigo-950 md:flex">
           {renderSidebarBody(false)}
         </aside>
 
@@ -298,7 +299,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
               <span className="font-semibold">Start-IELTS-Prep.bat</span> to start it. This page reconnects by itself.
             </div>
           )}
-          <div className="mx-auto max-w-7xl px-4 py-6 sm:px-8 sm:py-8">{children}</div>
+          <PageMotion>{children}</PageMotion>
         </main>
       </div>
     </MotionConfig>

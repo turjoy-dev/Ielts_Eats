@@ -4,11 +4,11 @@ import { ArrowDown, Compass, RefreshCw } from "lucide-react";
 import type { Task1VisualData } from "@/lib/api";
 
 const PALETTE = [
-  "#1a4fa3", // indigo-600
-  "#e9a820", // sky-500
-  "#35884d", // emerald-500
-  "#c8443a", // amber-500
-  "#5b6872", // pink-500
+  "#0f6470", // indigo-600
+  "#e2a12c", // sky-500
+  "#4c9230", // emerald-500
+  "#c6412f", // amber-500
+  "#5c665f", // pink-500
   "#8a6bb0", // violet-500
 ];
 

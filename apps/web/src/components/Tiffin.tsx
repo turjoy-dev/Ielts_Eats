@@ -84,28 +84,28 @@ export function Tiffin({ bands, attempts, targetBand }: TiffinProps) {
         aria-hidden="true"
       >
         <defs>
-          <linearGradient id="tiffin-steel" x1="0" x2="1">
-            <stop offset="0" stopColor="#aab5bc" />
-            <stop offset="0.16" stopColor="#eef2f4" />
-            <stop offset="0.34" stopColor="#d3dbe0" />
-            <stop offset="0.72" stopColor="#c3cdd3" />
-            <stop offset="1" stopColor="#8f9ca5" />
+          <linearGradient id="tiffin-brass" x1="0" x2="1">
+            <stop offset="0" stopColor="#8a6a2e" />
+            <stop offset="0.16" stopColor="#fbeec4" />
+            <stop offset="0.34" stopColor="#e0bd6e" />
+            <stop offset="0.72" stopColor="#c9a154" />
+            <stop offset="1" stopColor="#6f5220" />
           </linearGradient>
           {/* Same light on every tier, laid over the enamel */}
           <linearGradient id="tiffin-light" x1="0" x2="1">
-            <stop offset="0" stopColor="#0c131a" stopOpacity="0.26" />
+            <stop offset="0" stopColor="#2d1d0f" stopOpacity="0.26" />
             <stop offset="0.12" stopColor="#ffffff" stopOpacity="0.12" />
             <stop offset="0.2" stopColor="#ffffff" stopOpacity="0.5" />
             <stop offset="0.3" stopColor="#ffffff" stopOpacity="0.06" />
-            <stop offset="0.7" stopColor="#0c131a" stopOpacity="0" />
-            <stop offset="1" stopColor="#0c131a" stopOpacity="0.3" />
+            <stop offset="0.7" stopColor="#2d1d0f" stopOpacity="0" />
+            <stop offset="1" stopColor="#2d1d0f" stopOpacity="0.3" />
           </linearGradient>
           <clipPath id="tiffin-tier-clip">
             <path d={tierPath(0, TIER)} />
           </clipPath>
         </defs>
 
-        <ellipse cx={MID} cy={HEIGHT - 5} rx={92} ry={5} fill="#151e27" opacity="0.12" />
+        <ellipse cx={MID} cy={HEIGHT - 5} rx={92} ry={5} fill="#141d1a" opacity="0.12" />
 
         {/* Tiers are drawn bottom to top so each one sits on the tier below */}
         {[...SKILLS.keys()].reverse().map((i) => {
@@ -115,7 +115,7 @@ export function Tiffin({ bands, attempts, targetBand }: TiffinProps) {
             <g key={skill.key} transform={`translate(0 ${LID + i * TIER})`}>
               <g className="tiffin-tier">
                 <g className="tiffin-tier-nudge" data-tier={i}>
-                  <path d={tierPath(0, TIER)} fill="url(#tiffin-steel)" />
+                  <path d={tierPath(0, TIER)} fill="url(#tiffin-brass)" />
                   <g clipPath="url(#tiffin-tier-clip)">
                     {band !== null && (
                       <g className="tiffin-level">
@@ -128,7 +128,7 @@ export function Tiffin({ bands, attempts, targetBand }: TiffinProps) {
                     <path
                       d={arc(levelY(targetBand))}
                       fill="none"
-                      stroke="#151e27"
+                      stroke="#141d1a"
                       strokeOpacity="0.55"
                       strokeWidth="1.5"
                       strokeDasharray="4 4"
@@ -141,7 +141,7 @@ export function Tiffin({ bands, attempts, targetBand }: TiffinProps) {
                   <path
                     d={arc(TIER - 1)}
                     fill="none"
-                    stroke="#0c131a"
+                    stroke="#2d1d0f"
                     strokeOpacity="0.22"
                     strokeWidth="1.5"
                     vectorEffect="non-scaling-stroke"
@@ -155,7 +155,7 @@ export function Tiffin({ bands, attempts, targetBand }: TiffinProps) {
         <g className="tiffin-lid">
           <path
             d={`M${LEFT} ${LID} V${LID - 10} C${LEFT + 6} ${LID - 30} ${RIGHT - 6} ${LID - 30} ${RIGHT} ${LID - 10} V${LID} Q${MID} ${LID + CURVE * 2} ${LEFT} ${LID} Z`}
-            fill="url(#tiffin-steel)"
+            fill="url(#tiffin-brass)"
           />
           <path
             d={`M${LEFT} ${LID - 10} Q${MID} ${LID + 8} ${RIGHT} ${LID - 10}`}
@@ -171,7 +171,7 @@ export function Tiffin({ bands, attempts, targetBand }: TiffinProps) {
         <g className="tiffin-handle" fill="none" vectorEffect="non-scaling-stroke">
           <path
             d={`M19 ${HEIGHT - 12} V34 Q19 8 48 8 H172 Q201 8 201 34 V${HEIGHT - 12}`}
-            stroke="#77858f"
+            stroke="#8d6c30"
             strokeWidth="6"
             strokeLinejoin="round"
             strokeLinecap="round"
@@ -179,11 +179,11 @@ export function Tiffin({ bands, attempts, targetBand }: TiffinProps) {
           />
           <path
             d={`M18 ${HEIGHT - 14} V34 Q18 7 48 7 H172`}
-            stroke="#e3e9ec"
+            stroke="#f6e3ab"
             strokeWidth="1.5"
             vectorEffect="non-scaling-stroke"
           />
-          <path d="M78 8 H142" stroke="#232d36" strokeWidth="11" strokeLinecap="round" vectorEffect="non-scaling-stroke" />
+          <path d="M78 8 H142" stroke="#0b363d" strokeWidth="11" strokeLinecap="round" vectorEffect="non-scaling-stroke" />
         </g>
       </svg>
 

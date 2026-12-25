@@ -12,6 +12,7 @@ from pathlib import Path
 from typing import Any
 from uuid import uuid4
 
+from app.domain.local_day import local_date, local_today
 from app.application.ports import AIProviderUnavailableError
 from app.config import DATA_DIR, STATE_DIR
 from app.domain.sm2 import compute_sm2, deterministic_active_check, estimate_vocab_band
@@ -333,21 +334,20 @@ class VocabBank:
                 (user_id,),
             ).fetchone()[0]
 
-            # Real active study days streak (distinct UTC dates with reviews or tests)
-            date_rows = conn.execute(
+            # Real active study days streak (the learner's local dates with reviews or tests)
+            stamp_rows = conn.execute(
                 """
-                SELECT DISTINCT substr(updated_at, 1, 10) AS d FROM user_vocab_progress WHERE user_id = ?
+                SELECT updated_at AS t FROM user_vocab_progress WHERE user_id = ?
                 UNION
-                SELECT DISTINCT substr(created_at, 1, 10) AS d FROM vocab_test_sessions WHERE user_id = ?
-                ORDER BY d DESC
+                SELECT created_at AS t FROM vocab_test_sessions WHERE user_id = ?
                 """,
                 (user_id, user_id),
             ).fetchall()
 
-        active_days = [r["d"] for r in date_rows if r["d"]]
+        active_days = [local_date(datetime.fromisoformat(r["t"])).isoformat() for r in stamp_rows if r["t"]]
         streak = 0
         if active_days:
-            today = datetime.now(timezone.utc).date()
+            today = local_today()
             cursor = today
             day_set = set(active_days)
             if cursor.isoformat() not in day_set:

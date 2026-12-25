@@ -9,6 +9,7 @@ from typing import Any
 from sqlalchemy import func
 from sqlalchemy.orm import Session
 
+from app.domain.local_day import local_today, utc_start_of
 from app.application.analytics_service import AnalyticsService
 from app.domain.scoring import compute_overall_band, round_ielts_band
 from app.infrastructure.content.vocab_bank import VocabBank
@@ -108,7 +109,7 @@ class PlannerService:
             return None
         try:
             target = date.fromisoformat(exam_date_str[:10])
-            delta = (target - datetime.now(timezone.utc).date()).days
+            delta = (target - local_today()).days
             return max(0, delta)
         except ValueError:
             return None
@@ -117,7 +118,7 @@ class PlannerService:
         """Build & persist an adaptive Week-by-Week IELTS Roadmap weighted by real Analytics weak areas."""
         sp = self.analytics.get_or_create_study_profile(db)
         overview = self.analytics.get_overview(db, vocab_bank=vocab_bank)
-        today = datetime.now(timezone.utc).date()
+        today = local_today()
 
         days_left = self._days_until_exam(sp.exam_date)
         total_weeks = 4 if days_left is None else max(2, min(8, (days_left + 6) // 7))
@@ -237,7 +238,7 @@ class PlannerService:
             .order_by(PlannerTask.week_number.asc(), PlannerTask.scheduled_date.asc(), PlannerTask.id.asc())
             .all()
         )
-        today_str = datetime.now(timezone.utc).date().isoformat()
+        today_str = local_today().isoformat()
 
         # Live due SM-2 vocab card count via lightweight indexed COUNT(*)
         due_vocab_count = 0
@@ -492,10 +493,9 @@ class PlannerService:
         vocab_bank: VocabBank | None = None,
     ) -> dict[str, int]:
         """Auto-credit real self-directed practices logged in SQLite within [start_date, end_date]."""
-        start_dt = datetime.fromisoformat(start_date_str[:10]).replace(tzinfo=timezone.utc)
-        end_exclusive_dt = (datetime.fromisoformat(end_date_str[:10]) + timedelta(days=1)).replace(tzinfo=timezone.utc)
-        start_naive = start_dt.replace(tzinfo=None)
-        end_naive = end_exclusive_dt.replace(tzinfo=None)
+        # The window is whole local days; stored timestamps are UTC.
+        start_naive = utc_start_of(date.fromisoformat(start_date_str[:10]))
+        end_naive = utc_start_of(date.fromisoformat(end_date_str[:10]) + timedelta(days=1))
 
         def _count_model(model_cls) -> int:
             rows = db.query(model_cls.created_at).all()
@@ -515,8 +515,8 @@ class PlannerService:
 
         vocab_cnt = 0
         if vocab_bank is not None and getattr(vocab_bank, "db_path", None) and vocab_bank.db_path.exists():
-            start_iso = start_dt.date().isoformat()
-            end_iso = end_exclusive_dt.date().isoformat()
+            start_iso = start_naive.isoformat()
+            end_iso = end_naive.isoformat()
             try:
                 conn = sqlite3.connect(vocab_bank.db_path, timeout=5.0)
                 try:
@@ -527,21 +527,21 @@ class PlannerService:
                     if "vocab_test_sessions" in tables:
                         vocab_cnt += int(
                             conn.execute(
-                                "SELECT COUNT(*) FROM vocab_test_sessions WHERE substr(created_at, 1, 10) >= ? AND substr(created_at, 1, 10) < ?",
+                                "SELECT COUNT(*) FROM vocab_test_sessions WHERE substr(created_at, 1, 19) >= ? AND substr(created_at, 1, 19) < ?",
                                 (start_iso, end_iso),
                             ).fetchone()[0]
                         )
                     if "vocab_cloze_sets" in tables:
                         vocab_cnt += int(
                             conn.execute(
-                                "SELECT COUNT(*) FROM vocab_cloze_sets WHERE status = 'submitted' AND substr(submitted_at, 1, 10) >= ? AND substr(submitted_at, 1, 10) < ?",
+                                "SELECT COUNT(*) FROM vocab_cloze_sets WHERE status = 'submitted' AND substr(submitted_at, 1, 19) >= ? AND substr(submitted_at, 1, 19) < ?",
                                 (start_iso, end_iso),
                             ).fetchone()[0]
                         )
                     if "vocab_paragraph_submissions" in tables:
                         vocab_cnt += int(
                             conn.execute(
-                                "SELECT COUNT(*) FROM vocab_paragraph_submissions WHERE substr(created_at, 1, 10) >= ? AND substr(created_at, 1, 10) < ?",
+                                "SELECT COUNT(*) FROM vocab_paragraph_submissions WHERE substr(created_at, 1, 19) >= ? AND substr(created_at, 1, 19) < ?",
                                 (start_iso, end_iso),
                             ).fetchone()[0]
                         )
@@ -734,7 +734,7 @@ class PlannerService:
         today_override: date | None = None,
     ) -> dict[str, Any]:
         """Return complete Diagnostic -> Phased Coaching -> Checkpoint Growth overview."""
-        today = today_override or datetime.now(timezone.utc).date()
+        today = today_override or local_today()
         diag = self._resolve_diagnostic_and_current(db)
         phases_rows = (
             db.query(StudyPhase)
@@ -836,7 +836,7 @@ class PlannerService:
         start_date_override: date | None = None,
     ) -> dict[str, Any]:
         """Generate (or recalibrate) the active 2-week StudyPhase heavily weighted toward the 2 weakest modules."""
-        today = start_date_override or datetime.now(timezone.utc).date()
+        today = start_date_override or local_today()
         diag = self._resolve_diagnostic_and_current(db)
 
         if diag["diagnostic_status"] == "completed" and diag["diagnostic_row"] is None:
@@ -922,7 +922,7 @@ class PlannerService:
         today_override: date | None = None,
     ) -> dict[str, Any]:
         """Record a 4-module Full Mock as Diagnostic or Phase Checkpoint, compute deltas, and auto-recalibrate next phase."""
-        today = today_override or datetime.now(timezone.utc).date()
+        today = today_override or local_today()
         l_b = round_ielts_band(listening_band)
         r_b = round_ielts_band(reading_band)
         w_b = round_ielts_band(writing_band)

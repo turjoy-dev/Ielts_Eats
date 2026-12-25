@@ -10,6 +10,7 @@ from sqlalchemy import create_engine
 from sqlalchemy.orm import sessionmaker
 from sqlalchemy.pool import StaticPool
 
+from app.domain.local_day import local_today
 from app.application.analytics_service import compute_consecutive_streak
 from app.application.ports import AIProviderUnavailableError
 from app.application.speaking_service import SpeakingService
@@ -193,7 +194,7 @@ def test_analytics_reports_and_adaptive_planner_end_to_end(tmp_path: Path):
         assert ov["weakest_area"]["current_band"] is not None
 
         # 6. Adaptive Planner Profile + Generate Roadmap + Toggle Task Persistence
-        future_date = (datetime.now(timezone.utc).date() + timedelta(days=21)).isoformat()
+        future_date = (local_today() + timedelta(days=21)).isoformat()
         prof = client.put(
             "/api/planner/profile",
             json={"target_band": 8.0, "exam_date": future_date, "daily_minutes": 60},

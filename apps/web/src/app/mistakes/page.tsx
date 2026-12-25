@@ -28,6 +28,7 @@ import {
   type MistakeRetryResponse,
   type MistakesListResponse,
 } from "@/lib/api";
+import { localDay } from "@/lib/localDay";
 
 const MODULE_TABS: Array<{ id: "all" | MistakeModule; label: string }> = [
   { id: "all", label: "All Modules" },
@@ -674,7 +675,7 @@ export default function SmartMistakeBankPage() {
 
                 {/* Card Footer */}
                 <div className="pt-2 border-t border-slate-100 flex flex-wrap items-center justify-between gap-2 text-xs text-slate-500">
-                  <span>{item.created_at ? `Logged ${item.created_at.slice(0, 10)}` : "Saved"}</span>
+                  <span>{item.created_at ? `Logged ${localDay(item.created_at)}` : "Saved"}</span>
                   <Link
                     href={item.practice_href}
                     className="inline-flex items-center gap-1 font-bold text-indigo-600 hover:text-indigo-800"

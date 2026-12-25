@@ -19,6 +19,7 @@ from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 from typing import Any
 
+from app.domain.local_day import local_today
 from app.application.ports import AIProviderUnavailableError
 from app.domain.grading import normalize_answer
 from app.domain.scoring import round_ielts_band
@@ -240,6 +241,10 @@ def _safe_blank_sentence(
 class VocabCourseService:
     """SQLite-backed 1-3-7 Active Recall Vocabulary & Paragraph Writing Course Engine."""
 
+    @staticmethod
+    def default_start_date() -> str:
+        return local_today().isoformat()
+
     def __init__(self, db_path: Path | str | None = None):
         self.db_path = Path(db_path) if db_path else VOCAB_DB_PATH
         self.db_path.parent.mkdir(parents=True, exist_ok=True)
@@ -328,7 +333,7 @@ class VocabCourseService:
             except ValueError as exc:
                 raise ValueError("start_date must be a valid ISO date (YYYY-MM-DD).") from exc
         else:
-            plan_start = _utcnow().date().isoformat()
+            plan_start = self.default_start_date()
         now_iso = _utcnow_iso()
 
         with self._connect() as conn:
@@ -414,7 +419,7 @@ class VocabCourseService:
             try:
                 start_dt = date.fromisoformat(str(plan["start_date"])[:10])
             except ValueError:
-                start_dt = _utcnow().date()
+                start_dt = local_today()
 
             # Single aggregated query per day (zero N+1!)
             day_stats_rows = conn.execute(

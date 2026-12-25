@@ -378,9 +378,9 @@ def test_checkpoint_gate_early_80_pct_and_api_routes(tmp_path: Path):
     tmp_vdb = tmp_path / "vocab.db"
     conn = sqlite3.connect(tmp_vdb)
     conn.execute("CREATE TABLE vocab_test_sessions (id INTEGER PRIMARY KEY, created_at TEXT NOT NULL)")
-    today_iso = datetime.now(timezone.utc).date().isoformat()
+    practised_at = datetime.now(timezone.utc).isoformat()
     for _ in range(10):
-        conn.execute("INSERT INTO vocab_test_sessions (created_at) VALUES (?)", (f"{today_iso}T09:00:00+00:00",))
+        conn.execute("INSERT INTO vocab_test_sessions (created_at) VALUES (?)", (practised_at,))
     conn.commit()
     conn.close()
 

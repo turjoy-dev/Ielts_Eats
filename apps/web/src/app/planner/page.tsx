@@ -29,6 +29,7 @@ import {
   type PlannerTodayResponse,
   type StudyPhaseItem,
 } from "@/lib/api";
+import { localDay } from "@/lib/localDay";
 
 const FOUR_MODS = [
   { key: "listening" as const, label: "Listening", href: "/listening" },
@@ -768,7 +769,7 @@ export default function StudyPlannerPage() {
                       <td className="py-2.5 pr-3 font-bold text-slate-900">
                         {row.label}
                         {row.created_at && (
-                          <div className="text-xs font-normal text-slate-500">{row.created_at.slice(0, 10)}</div>
+                          <div className="text-xs font-normal text-slate-500">{localDay(row.created_at)}</div>
                         )}
                       </td>
                       {(["listening", "reading", "writing", "speaking"] as const).map((m) => {

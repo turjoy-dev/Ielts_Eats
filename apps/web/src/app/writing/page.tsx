@@ -29,6 +29,7 @@ import {
   type WritingPairEvaluation,
   type WritingPrompt,
 } from "@/lib/api";
+import { localDay } from "@/lib/localDay";
 
 const DRAFT_PREFIX = "ielts_eats_writing_draft_v1_";
 
@@ -766,7 +767,7 @@ export default function WritingLabPage() {
                   <div className="min-w-0">
                     <div className="text-xs font-bold text-slate-900 truncate">{rep.title}</div>
                     <div className="text-xs text-slate-500">
-                      {rep.task_label}, {rep.word_count} words, {rep.created_at?.slice(0, 10)}
+                      {rep.task_label}, {rep.word_count} words, {localDay(rep.created_at)}
                     </div>
                   </div>
                   <span className="px-2 py-0.5 rounded-full bg-indigo-50 text-indigo-700 text-xs font-bold tabular-nums shrink-0">

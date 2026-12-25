@@ -8,6 +8,7 @@ from typing import Any
 from sqlalchemy import desc
 from sqlalchemy.orm import Session, joinedload, load_only, selectinload
 
+from app.domain.local_day import local_date, local_today
 from app.domain.scoring import compute_overall_band, round_ielts_band
 from app.infrastructure.content.vocab_bank import VocabBank
 from app.infrastructure.models import (
@@ -26,11 +27,7 @@ from app.infrastructure.models import (
 
 
 def _date_iso(dt: datetime | None) -> str | None:
-    if dt is None:
-        return None
-    if dt.tzinfo is None:
-        return dt.date().isoformat()
-    return dt.astimezone(timezone.utc).date().isoformat()
+    return None if dt is None else local_date(dt).isoformat()
 
 
 def _ts_iso(dt: datetime | None) -> str:
@@ -45,7 +42,7 @@ def compute_consecutive_streak(active_dates: set[str], today: date | None = None
     """Compute real consecutive active study days ending today (or yesterday if not yet studied today)."""
     if not active_dates:
         return 0
-    cursor = today or datetime.now(timezone.utc).date()
+    cursor = today or local_today()
     if cursor.isoformat() not in active_dates:
         cursor = date.fromordinal(cursor.toordinal() - 1)
     streak = 0
@@ -113,7 +110,7 @@ class AnalyticsService:
 
     def get_overview(self, db: Session, vocab_bank: VocabBank | None = None) -> dict[str, Any]:
         sp = self.get_or_create_study_profile(db)
-        today_str = datetime.now(timezone.utc).date().isoformat()
+        today_str = local_today().isoformat()
 
         reading_rows = (
             db.query(ReadingAttempt)

@@ -29,7 +29,7 @@ from typing import Any
 
 from sqlalchemy.engine import Engine
 
-from app.config import BACKUP_DIR, DATA_DIR
+from app.config import BACKUP_DIR, STATE_DIR
 from app.infrastructure.db import engine as default_engine
 
 
@@ -199,7 +199,7 @@ class BackupService:
     def __init__(
         self,
         *,
-        data_dir: Path = DATA_DIR,
+        data_dir: Path = STATE_DIR,
         backup_dir: Path = BACKUP_DIR,
         db_engine: Engine | None = default_engine,
     ):

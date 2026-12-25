@@ -13,12 +13,12 @@ from typing import Any
 from uuid import uuid4
 
 from app.application.ports import AIProviderUnavailableError
-from app.config import DATA_DIR
+from app.config import DATA_DIR, STATE_DIR
 from app.domain.sm2 import compute_sm2, deterministic_active_check, estimate_vocab_band
 from app.infrastructure.ollama_adapter import OllamaGraderAdapter
 
 
-VOCAB_DB_PATH = DATA_DIR / "vocab.db"
+VOCAB_DB_PATH = STATE_DIR / "vocab.db"
 VOCAB_SHARDS_DIR = DATA_DIR / "vocab"
 
 TOPICS_20: tuple[str, ...] = (

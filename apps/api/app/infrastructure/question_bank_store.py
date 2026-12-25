@@ -13,7 +13,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
 
-from app.config import DATA_DIR
+from app.config import DATA_DIR, STATE_DIR
 from app.domain.scoring import compute_overall_band
 from app.infrastructure.content.listening_loader import load_listening_mocks, load_listening_practice
 from app.infrastructure.content.reading_loader import load_reading_mocks, load_reading_practice
@@ -25,7 +25,7 @@ from app.infrastructure.content.writing_loader import (
 )
 
 
-QUESTION_BANK_DB_PATH = DATA_DIR / "question_bank.db"
+QUESTION_BANK_DB_PATH = STATE_DIR / "question_bank.db"
 
 _CONTENT_TABLES = ("reading_tests", "listening_tests", "writing_prompts", "speaking_sets")
 _AUTH_MIGRATION_COLUMNS = (

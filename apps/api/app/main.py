@@ -13,6 +13,7 @@ from app.application.job_runner_service import get_job_runner
 from app.config import settings
 from app.infrastructure.db import Base, SessionLocal, engine, ensure_indexes
 from app.infrastructure.seed_data import seed_database
+from app.presentation.request_guard import guard_requests
 from app.presentation.routers.api import router
 from app.presentation.routers.vocab import vocab_router
 from app.presentation.routers.vocab_course import vocab_course_router
@@ -38,6 +39,8 @@ async def lifespan(_app: FastAPI):
 
 app = FastAPI(title=settings.app_name, version="0.1.0", lifespan=lifespan)
 
+# Registered before CORS so that CORS stays outermost and preflights are answered by it.
+app.middleware("http")(guard_requests)
 app.add_middleware(
     CORSMiddleware,
     allow_origins=settings.cors_origins,

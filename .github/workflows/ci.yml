@@ -36,6 +36,7 @@ jobs:
           cache-dependency-path: apps/web/package-lock.json
       - run: npm ci
       - run: npm test
-      - run: npx tsc --noEmit
+      # Build first: next-env.d.ts refers to types that the build generates.
       - run: npm run build
+      - run: npx tsc --noEmit
       - run: npm audit --audit-level=high

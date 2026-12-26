@@ -10,6 +10,7 @@ from fastapi.responses import JSONResponse
 from sqlalchemy import text
 from sqlalchemy.orm import Session
 
+from app.application.backup_service import DailyBackupThread, get_backup_service
 from app.application.content_factory import ContentFactoryService
 from app.application.job_runner_service import get_job_runner
 from app.config import settings
@@ -34,9 +35,12 @@ async def lifespan(_app: FastAPI):
         ContentFactoryService().sync_app_db_ids(db)
     finally:
         db.close()
+    daily_backup = DailyBackupThread(get_backup_service())
+    daily_backup.start()
     try:
         yield
     finally:
+        daily_backup.stop()
         get_job_runner().shutdown()
 
 

@@ -1425,7 +1425,7 @@ export interface BackupRestoreResponse {
   preview_only: boolean;
   checksums_verified: boolean;
   integrity_verified: boolean;
-  safety_backup_file?: string;
+  safety_backup_file?: string | null;
   manifest: {
     app: string;
     format_version: number;

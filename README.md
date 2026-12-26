@@ -458,19 +458,21 @@ npm run build
 
 ## 💾 Backup & Restore
 
-Your progress lives in three SQLite files in `data/`. Back them up with:
+Your progress lives in three SQLite files in `data/`. The app backs them up once a day while it is open. To make an extra backup:
 
 ```powershell
 .\scripts\backup_data.ps1
 ```
 
-Snapshots are saved to `data/backups/` (the latest 10 are kept). To restore one, open **Settings** in the app, choose the `.zip`, review the preview and confirm. A safety snapshot is taken before anything is replaced.
+Backups are saved to `data/backups/` (the latest 10 of each kind are kept). To restore one, open **Settings** in the app, choose the `.zip`, review the preview and confirm. Your current data is copied to `data/backups/` before anything is replaced.
 
-To back up every day at 9 pm, run this once from the project folder:
+If the app won't start because a database file is damaged, close it and restore the newest backup from the project folder:
 
 ```powershell
-schtasks /Create /SC DAILY /ST 21:00 /TN "IELTS Eats backup" /TR "powershell -ExecutionPolicy Bypass -File '$PWD\scripts\backup_data.ps1'"
+.\apps\api\.venv\Scripts\python.exe scripts\restore_backup.py
 ```
+
+Add the path of a `.zip` to the end of the command to choose another backup.
 
 ---
 

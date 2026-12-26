@@ -373,7 +373,7 @@ export default function SettingsPage() {
       setRestorePreview(null);
       setRestoreFile(null);
       setBackupMsg(
-        `Restore finished. A copy of your old data is in ${res.safety_backup_file || "data/backups/pre_restore_*.zip"}`
+        `Restore finished. A copy of your old data is in data/backups/${res.safety_backup_file ?? ""}`
       );
       if (typeof window !== "undefined") {
         window.dispatchEvent(new Event("ielts:health-refresh"));
@@ -932,7 +932,8 @@ export default function SettingsPage() {
               <h2 className="text-lg font-bold text-slate-900">Back up and restore</h2>
             </div>
             <p className="text-xs text-slate-600">
-              Saves your progress, vocabulary and tests in one file.{" "}
+              Saves your progress, vocabulary and tests in one file. The app also does this by itself once a day and
+              keeps the last 10 in <code className="font-mono">data/backups/</code>.{" "}
               <strong className="text-slate-800">API keys are never included in backups.</strong>
             </p>
           </div>

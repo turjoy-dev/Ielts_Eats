@@ -632,6 +632,14 @@ class PlannerService:
             pass
         return deterministic_note
 
+    async def _note_before_writing(self, db: Session, **note_args: Any) -> str:
+        """Get the coach note with the database free: the AI can take minutes, and SQLite has one writer.
+
+        Rows read before this call are stale afterwards, so callers read them again before saving.
+        """
+        db.rollback()
+        return await self._build_coach_note(**note_args)
+
     def _serialize_phase(
         self,
         db: Session,
@@ -829,6 +837,17 @@ class PlannerService:
             "progress_history": progress_history,
         }
 
+    def _active_phase_row(self, db: Session) -> StudyPhase | None:
+        return (
+            db.query(StudyPhase)
+            .filter(StudyPhase.status.in_(("active", "checkpoint_due")))
+            .order_by(StudyPhase.phase_number.desc())
+            .first()
+        )
+
+    def _next_phase_number(self, db: Session) -> int:
+        return int(db.query(func.max(StudyPhase.phase_number)).scalar() or 0) + 1
+
     async def generate_phased_plan(
         self,
         db: Session,
@@ -840,7 +859,19 @@ class PlannerService:
         """Generate (or recalibrate) the active 2-week StudyPhase heavily weighted toward the 2 weakest modules."""
         today = start_date_override or local_today()
         diag = self._resolve_diagnostic_and_current(db)
+        focus_modules, weekly_quotas = self._compute_weighted_quotas(diag["current_bands"])
+        active = self._active_phase_row(db)
+        phase_num = active.phase_number if active is not None else self._next_phase_number(db)
+        coach_note = await self._note_before_writing(
+            db,
+            phase_code=f"Phase-{phase_num:02d}",
+            focus_modules=focus_modules,
+            current_bands=diag["current_bands"],
+            target_band=diag["target_band"],
+            grader=grader,
+        )
 
+        diag = self._resolve_diagnostic_and_current(db)
         if diag["diagnostic_status"] == "completed" and diag["diagnostic_row"] is None:
             b = diag["baseline_bands"]
             db.add(
@@ -857,24 +888,10 @@ class PlannerService:
             )
             db.flush()
 
-        focus_modules, weekly_quotas = self._compute_weighted_quotas(diag["current_bands"])
-
-        existing_active = (
-            db.query(StudyPhase)
-            .filter(StudyPhase.status.in_(("active", "checkpoint_due")))
-            .order_by(StudyPhase.phase_number.desc())
-            .first()
-        )
+        existing_active = self._active_phase_row(db)
         if existing_active is not None:
             phase_num = existing_active.phase_number
             phase_code = f"Phase-{phase_num:02d}"
-            coach_note = await self._build_coach_note(
-                phase_code=phase_code,
-                focus_modules=focus_modules,
-                current_bands=diag["current_bands"],
-                target_band=diag["target_band"],
-                grader=grader,
-            )
             existing_active.title = f"{phase_code}: {' & '.join(m.title() for m in focus_modules)} Acceleration"
             existing_active.start_date = today.isoformat()
             existing_active.end_date = (today + timedelta(days=13)).isoformat()
@@ -884,16 +901,8 @@ class PlannerService:
             existing_active.status = "active"
             db.add(existing_active)
         else:
-            max_num = db.query(func.max(StudyPhase.phase_number)).scalar() or 0
-            phase_num = int(max_num) + 1
+            phase_num = self._next_phase_number(db)
             phase_code = f"Phase-{phase_num:02d}"
-            coach_note = await self._build_coach_note(
-                phase_code=phase_code,
-                focus_modules=focus_modules,
-                current_bands=diag["current_bands"],
-                target_band=diag["target_band"],
-                grader=grader,
-            )
             db.add(
                 StudyPhase(
                     phase_number=phase_num,
@@ -930,14 +939,31 @@ class PlannerService:
         w_b = round_ielts_band(writing_band)
         s_b = round_ielts_band(speaking_band)
         overall_b = compute_overall_band([l_b, r_b, w_b, s_b])
+        new_bands: dict[str, float | None] = {
+            "listening": l_b,
+            "reading": r_b,
+            "writing": w_b,
+            "speaking": s_b,
+            "overall": overall_b,
+        }
+        focus_modules, weekly_quotas = self._compute_weighted_quotas(new_bands)
+
+        active_phase = self._active_phase_row(db)
+        if checkpoint_type == "diagnostic" and active_phase is not None:
+            upcoming_code = active_phase.phase_code
+        else:
+            upcoming_code = f"Phase-{self._next_phase_number(db):02d}"
+        coach_note = await self._note_before_writing(
+            db,
+            phase_code=upcoming_code,
+            focus_modules=focus_modules,
+            current_bands=new_bands,
+            target_band=float(self.analytics.get_or_create_study_profile(db).target_band),
+            grader=grader,
+        )
 
         diag = self._resolve_diagnostic_and_current(db)
-        active_phase = (
-            db.query(StudyPhase)
-            .filter(StudyPhase.status.in_(("active", "checkpoint_due")))
-            .order_by(StudyPhase.phase_number.desc())
-            .first()
-        )
+        active_phase = self._active_phase_row(db)
         diag_row = diag["diagnostic_row"]
 
         is_diagnostic = (checkpoint_type == "diagnostic") or (diag_row is None and active_phase is None)
@@ -1028,23 +1054,8 @@ class PlannerService:
             )
         )
 
-        new_bands: dict[str, float | None] = {
-            "listening": l_b,
-            "reading": r_b,
-            "writing": w_b,
-            "speaking": s_b,
-            "overall": overall_b,
-        }
-        focus_modules, weekly_quotas = self._compute_weighted_quotas(new_bands)
         if is_diagnostic and active_phase is not None:
             next_code = active_phase.phase_code
-            coach_note = await self._build_coach_note(
-                phase_code=next_code,
-                focus_modules=focus_modules,
-                current_bands=new_bands,
-                target_band=diag["target_band"],
-                grader=grader,
-            )
             active_phase.title = f"{next_code}: {' & '.join(m.title() for m in focus_modules)} Acceleration"
             active_phase.start_date = today.isoformat()
             active_phase.end_date = (today + timedelta(days=13)).isoformat()
@@ -1054,16 +1065,8 @@ class PlannerService:
             active_phase.status = "active"
             next_phase = active_phase
         else:
-            max_num = db.query(func.max(StudyPhase.phase_number)).scalar() or 0
-            next_num = int(max_num) + 1
+            next_num = self._next_phase_number(db)
             next_code = f"Phase-{next_num:02d}"
-            coach_note = await self._build_coach_note(
-                phase_code=next_code,
-                focus_modules=focus_modules,
-                current_bands=new_bands,
-                target_band=diag["target_band"],
-                grader=grader,
-            )
             next_phase = StudyPhase(
                 phase_number=next_num,
                 phase_code=next_code,

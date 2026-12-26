@@ -1,7 +1,7 @@
 """Zero-corruption SQLite Online Backup & Safe Restore Engine for IELTS Eats.
 
 Guarantees:
-- Uses `sqlite3.Connection.backup(...)` ONLY (never raw file copies of live WAL DBs).
+- Uses `sqlite3.Connection.backup(...)` (never raw file copies of healthy live WAL DBs).
 - Zero secret leakage: packages ONLY `ielts_prep.db`, `vocab.db`, `question_bank.db`, and `manifest.json`.
 - Zip-Slip, Zip-Bomb (header + streaming byte caps), symlink, and corruption defenses.
 - Verifies SHA-256 checksums, `PRAGMA integrity_check == 'ok'`, and required schema tables
@@ -9,6 +9,9 @@ Guarantees:
 - Automatically writes a pre-restore safety snapshot to `data/backups/pre_restore_<UTC>.zip`,
   disposes active SQLAlchemy connections, removes stale `-wal`/`-shm` sidecars, swaps
   atomically, re-verifies live integrity, and automatically rolls back on any error.
+- A damaged live database does not block a restore: its files are first copied unchanged to
+  `data/backups/damaged_<UTC>/`.
+- Writes `data/backups/auto_<UTC>.zip` once a day while the app is running.
 """
 
 from __future__ import annotations
@@ -17,10 +20,13 @@ import hashlib
 import hmac
 import io
 import json
+import logging
 import os
-import stat
+import shutil
 import sqlite3
+import stat
 import tempfile
+import threading
 import uuid
 import zipfile
 from datetime import datetime, timezone
@@ -30,8 +36,10 @@ from typing import Any
 from sqlalchemy.engine import Engine
 
 from app.config import BACKUP_DIR, STATE_DIR
+from app.domain.local_day import local_date, local_today
 from app.infrastructure.db import engine as default_engine, ensure_schema_migrations
 
+logger = logging.getLogger("ielts_eats.api")
 
 APP_IDENTIFIER = "Ielts_Eats"
 BACKUP_FORMAT_VERSION = 1
@@ -44,6 +52,12 @@ DB_FILENAMES: tuple[str, ...] = (
     "vocab.db",
     "question_bank.db",
 )
+DAILY_BACKUPS_KEPT = 10
+DAILY_BACKUP_CHECK_SECONDS = 3600
+
+# A daily backup must never read the databases while a restore is replacing them.
+_backup_lock = threading.RLock()
+
 ALLOWED_ARCHIVE_FILES: frozenset[str] = frozenset({"manifest.json", *DB_FILENAMES})
 SQLITE_MAGIC_HEADER = b"SQLite format 3\x00"
 
@@ -182,6 +196,31 @@ def _inspect_sqlite_db(db_path: Path, db_name: str, *, verify_integrity: bool = 
         conn.close()
 
 
+def _copy_database(db_path: Path, dest: Path) -> bool:
+    """Copy a live database to `dest`. A damaged one is copied byte for byte; returns False for those."""
+    # Copy the raw files first: SQLite can delete the -wal file of a damaged database just by opening it.
+    raw_copies: list[Path] = []
+    for suffix in ("", "-wal", "-journal"):
+        source = Path(f"{db_path}{suffix}")
+        if source.is_file():
+            raw_copies.append(Path(f"{dest}{suffix}"))
+            shutil.copyfile(source, raw_copies[-1])
+
+    snapshot = dest.with_name(f"{dest.name}.snapshot")
+    try:
+        _sqlite_online_backup(db_path, snapshot)
+        _inspect_sqlite_db(snapshot, db_path.name, verify_integrity=True)
+    except (sqlite3.DatabaseError, BackupValidationError) as exc:
+        if isinstance(exc, sqlite3.OperationalError) and "locked" in str(exc):
+            raise  # busy, not damaged
+        snapshot.unlink(missing_ok=True)
+        return False
+    for path in raw_copies:
+        path.unlink()
+    snapshot.replace(dest)
+    return True
+
+
 def _cleanup_sqlite_sidecars(db_path: Path) -> None:
     """Remove stale WAL/SHM/journal sidecar files before replacing a SQLite database file."""
     for suffix in ("-wal", "-shm", "-journal"):
@@ -292,7 +331,8 @@ class BackupService:
     def write_local_backup(self, *, prefix: str = "ielts_eats_backup", keep_latest: int | None = None) -> dict[str, Any]:
         """Write an Online Backup snapshot into `data/backups/` and optionally prune older ones."""
         self.backup_dir.mkdir(parents=True, exist_ok=True)
-        zip_bytes, default_name, manifest = self.create_backup_zip()
+        with _backup_lock:
+            zip_bytes, default_name, manifest = self.create_backup_zip()
         stamp = _utc_now().strftime("%Y%m%d_%H%M%S")
         out_name = f"{prefix}_{stamp}.zip" if prefix != "ielts_eats_backup" else default_name
         out_path = self.backup_dir / out_name
@@ -319,6 +359,13 @@ class BackupService:
             "pruned_count": pruned,
             "manifest": manifest,
         }
+
+    def write_daily_backup(self) -> dict[str, Any] | None:
+        """Back up unless today already has an automatic backup. Old ones go only after a new one is saved."""
+        for path in self.backup_dir.glob("auto_*.zip"):
+            if local_date(datetime.fromtimestamp(path.stat().st_mtime, tz=timezone.utc)) == local_today():
+                return None
+        return self.write_local_backup(prefix="auto", keep_latest=DAILY_BACKUPS_KEPT)
 
     def prune_old_backups(self, *, keep: int = 10, prefix: str | None = None) -> int:
         """Retain only the newest `keep` zip snapshots in `data/backups/`."""
@@ -460,6 +507,20 @@ class BackupService:
         preview_only: bool = True,
     ) -> dict[str, Any]:
         """Validate a backup ZIP archive and either preview diff counts or perform an atomic restore."""
+        with _backup_lock:
+            return self._validate_and_restore_zip(zip_bytes, preview_only=preview_only)
+
+    def _keep_current_data(self, copies_dir: Path, *, all_healthy: bool) -> str | None:
+        """Save today's data before a restore replaces it; returns the name to look for in `data/backups/`."""
+        if all_healthy:
+            return self.write_local_backup(prefix="pre_restore", keep_latest=10)["filename"]
+        if not any(copies_dir.iterdir()):
+            return None  # every database was missing: nothing to keep
+        kept = self.backup_dir / f"damaged_{_utc_now().strftime('%Y%m%d_%H%M%S')}"
+        shutil.copytree(copies_dir, kept)
+        return kept.name
+
+    def _validate_and_restore_zip(self, zip_bytes: bytes, *, preview_only: bool) -> dict[str, Any]:
         current_status = self.get_backup_status()
 
         with tempfile.TemporaryDirectory(prefix="ielts_restore_") as tmp_str:
@@ -494,18 +555,18 @@ class BackupService:
                     "comparison": comparison,
                 }
 
-            # 1. Create automatic pre-restore safety snapshot before touching any live DB
-            safety_info = self.write_local_backup(prefix="pre_restore", keep_latest=10)
+            # 1. Dispose active SQLAlchemy pool so Windows releases file handles cleanly
+            if self.db_engine is not None:
+                self.db_engine.dispose()
 
-            # 2. Save clean rollback copies inside tmp_dir in case atomic swap fails mid-way
+            # 2. Copy the live DBs inside tmp_dir, to put back if the swap fails mid-way
             rollback_dir = tmp_dir / "_rollback"
             rollback_dir.mkdir(parents=True, exist_ok=True)
             db_paths = self._db_paths()
-            for name, live_path in db_paths.items():
-                if live_path.is_file():
-                    _sqlite_online_backup(live_path, rollback_dir / name)
+            healthy = [path.is_file() and _copy_database(path, rollback_dir / name) for name, path in db_paths.items()]
 
-            # 3. Dispose active SQLAlchemy pool so Windows releases file handles cleanly
+            # 3. Keep the current data in the backups folder before touching any live DB
+            safety_name = self._keep_current_data(rollback_dir, all_healthy=all(healthy))
             if self.db_engine is not None:
                 self.db_engine.dispose()
 
@@ -543,6 +604,9 @@ class BackupService:
                         rb_tmp = self.data_dir / f".{name}.rb.{uuid.uuid4().hex[:8]}.tmp"
                         rb_tmp.write_bytes(rb_src.read_bytes())
                         os.replace(rb_tmp, db_paths[name])
+                        for suffix in ("-wal", "-journal"):  # only a damaged database has these copies
+                            if Path(f"{rb_src}{suffix}").is_file():
+                                shutil.copyfile(f"{rb_src}{suffix}", f"{db_paths[name]}{suffix}")
                 raise RuntimeError(f"Restore failed and was automatically rolled back cleanly: {exc}") from exc
             finally:
                 for sp in staged_paths.values():
@@ -557,7 +621,7 @@ class BackupService:
                 "preview_only": False,
                 "checksums_verified": True,
                 "integrity_verified": True,
-                "safety_backup_file": safety_info["filename"],
+                "safety_backup_file": safety_name,
                 "manifest": {
                     "app": manifest["app"],
                     "format_version": manifest["format_version"],
@@ -574,3 +638,27 @@ _default_backup_service = BackupService()
 
 def get_backup_service() -> BackupService:
     return _default_backup_service
+
+
+class DailyBackupThread(threading.Thread):
+    """Backs up at startup, then looks again every hour in case the app stays open past midnight."""
+
+    def __init__(self, service: BackupService):
+        super().__init__(name="daily-backup", daemon=True)
+        self._service = service
+        self._stopping = threading.Event()
+
+    def run(self) -> None:
+        while True:
+            try:
+                saved = self._service.write_daily_backup()
+                if saved:
+                    logger.info("Daily backup saved: %s", saved["filename"])
+            except Exception:
+                logger.exception("Daily backup failed; the app keeps running")
+            if self._stopping.wait(DAILY_BACKUP_CHECK_SECONDS):
+                return
+
+    def stop(self) -> None:
+        self._stopping.set()
+        self.join(timeout=15)

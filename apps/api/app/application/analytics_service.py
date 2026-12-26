@@ -6,6 +6,7 @@ from datetime import date, datetime, timezone
 from typing import Any
 
 from sqlalchemy import desc
+from sqlalchemy.dialects.sqlite import insert
 from sqlalchemy.orm import Session, joinedload, load_only, selectinload
 
 from app.domain.local_day import local_date, local_today
@@ -58,17 +59,20 @@ class AnalyticsService:
         if sp:
             return sp
         up = db.get(UserProfile, 1)
-        sp = StudyProfile(
-            id=1,
-            target_band=up.target_band if up else 7.5,
-            exam_date=up.exam_date if up else None,
-            daily_minutes=45,
-            daily_goal_sessions=2,
+        # The first page load sends several requests at once; whichever creates the row first wins.
+        db.execute(
+            insert(StudyProfile)
+            .values(
+                id=1,
+                target_band=up.target_band if up else 7.5,
+                exam_date=up.exam_date if up else None,
+                daily_minutes=45,
+                daily_goal_sessions=2,
+            )
+            .on_conflict_do_nothing()
         )
-        db.add(sp)
         db.commit()
-        db.refresh(sp)
-        return sp
+        return db.get_one(StudyProfile, 1)
 
     def update_goal(
         self,

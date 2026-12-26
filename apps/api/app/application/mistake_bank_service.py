@@ -601,6 +601,8 @@ class MistakeBankService:
         module: str | None = None,
         error_type: str | None = None,
         status: str = "open",
+        limit: int | None = None,
+        offset: int = 0,
     ) -> dict[str, Any]:
         all_items = self._collect_all(db, vocab_bank=vocab_bank)
 
@@ -660,7 +662,8 @@ class MistakeBankService:
                 "error_type": error_type or None,
                 "status": st_filter,
             },
-            "items": filtered,
+            "total_filtered": len(filtered),
+            "items": filtered[offset:] if limit is None else filtered[offset : offset + limit],
         }
 
     def retry_mistake(

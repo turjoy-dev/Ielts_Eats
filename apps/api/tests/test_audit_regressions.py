@@ -145,10 +145,10 @@ def test_security_upload_ssrf_and_db_index_regressions(tmp_path: Path):
 def test_global_unhandled_exception_handler_hides_raw_tracebacks():
     # Agent 08 hardening: unhandled exceptions return clean JSON 500 with error_id and NO traceback
     from fastapi import FastAPI
-    from app.main import unhandled_exception_handler
+    from app.presentation.errors import catch_errors
 
     probe = FastAPI()
-    probe.add_exception_handler(Exception, unhandled_exception_handler)
+    probe.middleware("http")(catch_errors)
 
     @probe.get("/boom")
     def boom():

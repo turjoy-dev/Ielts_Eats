@@ -74,11 +74,15 @@ class NeuralAudioService:
         synthesizer: SynthesizerFn | None = None,
         availability_check: Callable[[], bool] | None = None,
         max_concurrency: int = 4,
+        timeout_seconds: float = 30.0,
+        max_cache_bytes: int = 300 * 1024 * 1024,
     ):
         self.cache_dir = cache_dir
         self._synthesizer = synthesizer
         self._availability_check = availability_check or is_edge_tts_installed
         self._max_concurrency = max(1, int(max_concurrency))
+        self._timeout_seconds = timeout_seconds
+        self._max_cache_bytes = max_cache_bytes
 
     def is_neural_available(self) -> bool:
         if self._synthesizer is not None:
@@ -118,6 +122,20 @@ class NeuralAudioService:
             raise FileNotFoundError(f"Cached audio clip '{clean_key}.mp3' not found.")
         return target
 
+    def _remove_oldest_clips(self, *, keep: set[str]) -> None:
+        """Delete the oldest clips once the cache is over its size limit (they can be made again)."""
+        try:
+            clips = [(p.stat(), p) for p in self.cache_dir.glob("*.mp3") if CACHE_KEY_RE.fullmatch(p.stem)]
+            total = sum(stat.st_size for stat, _ in clips)
+            for stat, path in sorted(clips, key=lambda clip: clip[0].st_mtime):
+                if total <= self._max_cache_bytes:
+                    break
+                if path.stem not in keep:
+                    path.unlink()
+                    total -= stat.st_size
+        except OSError:
+            pass  # a clip in use right now; it goes next time
+
     async def _ensure_turn_mp3(
         self,
         *,
@@ -139,7 +157,7 @@ class NeuralAudioService:
             if final_path.is_file() and final_path.stat().st_size > 0:
                 return True
             try:
-                await synth(text, voice, tmp_path)
+                await asyncio.wait_for(synth(text, voice, tmp_path), self._timeout_seconds)
                 if not tmp_path.is_file() or tmp_path.stat().st_size == 0:
                     raise RuntimeError("Neural TTS produced an empty audio file.")
                 tmp_path.replace(final_path)
@@ -224,6 +242,7 @@ class NeuralAudioService:
                 "turns": [],
             }
 
+        self._remove_oldest_clips(keep={spec["cache_key"] for spec in turn_specs})
         cached_hits = sum(1 for hit in cache_flags if hit)
         synthesized_now = len(cache_flags) - cached_hits
         return {

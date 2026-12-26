@@ -67,3 +67,15 @@ def test_word_bank_streak_uses_local_days(tmp_path):
             )
 
     assert bank.get_stats()["active_streak_days"] == 2
+
+
+def test_dashboard_counts_vocabulary_on_the_local_day(tmp_path):
+    bank = VocabBank(db_path=tmp_path / "v.db")
+    with bank._connect() as conn:
+        conn.execute(
+            "INSERT INTO vocab_test_sessions (session_id, user_id, mode, topic, total_questions, correct_count,"
+            " band_estimate, answers_json, created_at) VALUES ('s', 'default', 'mixed', 'all', 1, 1, 6.0, '[]', ?)",
+            ("2026-05-04T20:00:00+00:00",),  # 5 May in Dhaka
+        )
+
+    assert bank.get_analytics_snapshot()["active_dates"] == ["2026-05-05"]

@@ -70,7 +70,15 @@ export function PageMotion({ children }: { children: React.ReactNode }) {
     const mutations = new MutationObserver(scan);
     mutations.observe(root, { childList: true, subtree: true });
 
+    // Blocks still waiting to appear would print as blank space.
+    const showAll = () => {
+      waiting.forEach((animation) => animation.cancel());
+      waiting.clear();
+    };
+    window.addEventListener("beforeprint", showAll);
+
     return () => {
+      window.removeEventListener("beforeprint", showAll);
       mutations.disconnect();
       observer.disconnect();
       waiting.forEach((animation) => animation.cancel());

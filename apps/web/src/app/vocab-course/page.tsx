@@ -424,7 +424,7 @@ export default function VocabCoursePage() {
           {graded && !graded.is_correct && (
             <span className="inline-flex flex-wrap items-center gap-1 rounded-md bg-emerald-100 border border-emerald-300 px-2 py-0.5 text-xs font-bold text-emerald-900 break-words max-w-full">
               {graded.expected_term}
-              <span className="font-normal text-emerald-800">({graded.bn_meaning})</span>
+              <span className="font-normal text-emerald-800">(<span lang="bn">{graded.bn_meaning}</span>)</span>
             </span>
           )}
         </span>
@@ -565,6 +565,7 @@ export default function VocabCoursePage() {
                 </div>
                 <input
                   type="range"
+                  aria-label="Course length in days"
                   min={7}
                   max={30}
                   step={1}
@@ -624,7 +625,7 @@ export default function VocabCoursePage() {
       )}
 
       {error && (
-        <div className="rounded-xl border border-rose-200 bg-rose-50 px-4 py-3 text-sm text-rose-800 flex items-center gap-2">
+        <div role="alert" className="rounded-xl border border-rose-200 bg-rose-50 px-4 py-3 text-sm text-rose-800 flex items-center gap-2">
           <AlertCircle className="h-4 w-4 shrink-0" />
           <span>{error}</span>
         </div>
@@ -872,7 +873,7 @@ export default function VocabCoursePage() {
                           <div className="min-w-0">
                             <div className="text-xs font-bold text-slate-900 truncate">{w.term}</div>
                             {showBangla && (
-                              <div className="text-xs text-slate-500 truncate">{w.bn_meaning}</div>
+                              <div className="text-xs text-slate-500 truncate"><span lang="bn">{w.bn_meaning}</span></div>
                             )}
                           </div>
                           {w.learned ? (
@@ -1057,7 +1058,7 @@ export default function VocabCoursePage() {
                                 </span>
                               )}
                             </div>
-                            <div className="text-slate-700 font-semibold">{r.bn_meaning}</div>
+                            <div className="text-slate-700 font-semibold"><span lang="bn">{r.bn_meaning}</span></div>
                             <div className="text-slate-500">{r.en_meaning}</div>
                           </div>
                         ))}
@@ -1199,7 +1200,7 @@ export default function VocabCoursePage() {
                                   <Flame className="h-3 w-3" /> Missed in Cloze — Priority
                                 </span>
                               )}
-                              <div className="text-xs font-bold text-indigo-900">{w.bn_meaning}</div>
+                              <div className="text-xs font-bold text-indigo-900"><span lang="bn">{w.bn_meaning}</span></div>
                               <div className="text-xs text-slate-600 line-clamp-2">{w.en_meaning}</div>
                             </div>
                           </Tilt3DCard>
@@ -1257,6 +1258,7 @@ export default function VocabCoursePage() {
 
                     <textarea
                       rows={6}
+                      aria-label="Your paragraph"
                       value={userParagraph}
                       onChange={(e) => setUserParagraph(e.target.value)}
                       placeholder="Write a cohesive IELTS Band 8–9 academic paragraph weaving in the target vocabulary words above..."
@@ -1338,7 +1340,7 @@ export default function VocabCoursePage() {
                                 <div className="flex items-center justify-between gap-2">
                                   <div>
                                     <span className="text-sm font-extrabold text-slate-900">{item.term}</span>
-                                    <span className="ml-2 text-slate-600 font-semibold">{item.bn_meaning}</span>
+                                    <span className="ml-2 text-slate-600 font-semibold"><span lang="bn">{item.bn_meaning}</span></span>
                                   </div>
                                   <span
                                     className={`inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full font-extrabold text-xs ${

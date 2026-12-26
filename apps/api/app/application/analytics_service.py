@@ -7,7 +7,7 @@ from typing import Any
 
 from sqlalchemy import desc
 from sqlalchemy.dialects.sqlite import insert
-from sqlalchemy.orm import Session, joinedload, load_only, selectinload
+from sqlalchemy.orm import Session, defer, joinedload, load_only, selectinload
 
 from app.domain.local_day import local_date, local_today
 from app.domain.scoring import compute_overall_band, round_ielts_band
@@ -116,21 +116,38 @@ class AnalyticsService:
         sp = self.get_or_create_study_profile(db)
         today_str = local_today().isoformat()
 
+        # Essays, answer sheets and feedback are large and not shown here, so they are not read.
         reading_rows = (
             db.query(ReadingAttempt)
-            .options(joinedload(ReadingAttempt.test).load_only(ReadingTest.id, ReadingTest.title))
+            .options(
+                joinedload(ReadingAttempt.test).load_only(ReadingTest.id, ReadingTest.title),
+                defer(ReadingAttempt.answers_json),
+                defer(ReadingAttempt.results_json),
+            )
             .order_by(desc(ReadingAttempt.created_at), desc(ReadingAttempt.id))
             .all()
         )
         listening_rows = (
             db.query(ListeningAttempt)
-            .options(joinedload(ListeningAttempt.test).load_only(ListeningTest.id, ListeningTest.title))
+            .options(
+                joinedload(ListeningAttempt.test).load_only(ListeningTest.id, ListeningTest.title),
+                defer(ListeningAttempt.answers_json),
+                defer(ListeningAttempt.results_json),
+            )
             .order_by(desc(ListeningAttempt.created_at), desc(ListeningAttempt.id))
             .all()
         )
         writing_rows = (
             db.query(WritingSubmission)
-            .options(joinedload(WritingSubmission.prompt).load_only(WritingPrompt.id, WritingPrompt.title))
+            .options(
+                joinedload(WritingSubmission.prompt).load_only(WritingPrompt.id, WritingPrompt.title),
+                defer(WritingSubmission.essay_text),
+                defer(WritingSubmission.summary_feedback),
+                defer(WritingSubmission.strengths_json),
+                defer(WritingSubmission.improvements_json),
+                defer(WritingSubmission.annotations_json),
+                defer(WritingSubmission.band8_rewrite),
+            )
             .order_by(desc(WritingSubmission.created_at), desc(WritingSubmission.id))
             .all()
         )
@@ -139,6 +156,7 @@ class AnalyticsService:
             .options(
                 joinedload(SpeakingSession.topic).load_only(SpeakingTopic.id, SpeakingTopic.title),
                 selectinload(SpeakingSession.turns).load_only(SpeakingTurn.id, SpeakingTurn.session_id),
+                defer(SpeakingSession.overall_feedback),
             )
             .filter(SpeakingSession.overall_band.is_not(None))
             .order_by(desc(SpeakingSession.created_at), desc(SpeakingSession.id))

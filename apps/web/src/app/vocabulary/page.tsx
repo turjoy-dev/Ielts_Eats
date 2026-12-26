@@ -455,7 +455,7 @@ export default function VocabularyPage() {
                   &ldquo;{currentCard.band6_equivalent}&rdquo;
                 </div>
                 <div className="text-lg font-semibold text-indigo-700 leading-relaxed">
-                  বাংলা অর্থ: {currentCard.bn_meaning}
+                  <span lang="bn">বাংলা অর্থ</span>: <span lang="bn">{currentCard.bn_meaning}</span>
                 </div>
                 <div className="text-xs text-slate-600">Hint: {currentCard.en_meaning}</div>
 
@@ -774,7 +774,7 @@ export default function VocabularyPage() {
                   {!r.is_correct && (
                     <div className="text-xs text-rose-700">Your answer: {r.selected_answer || "(blank)"}</div>
                   )}
-                  <div className="text-xs font-semibold text-indigo-700">বাংলা: {r.bn_meaning}</div>
+                  <div className="text-xs font-semibold text-indigo-700"><span lang="bn">বাংলা</span>: <span lang="bn">{r.bn_meaning}</span></div>
                   <div className="text-xs text-slate-600">
                     Upgrades &ldquo;{r.band6_equivalent}&rdquo; — {r.en_meaning}
                   </div>
@@ -813,7 +813,7 @@ export default function VocabularyPage() {
                     </button>
                   </div>
                   <p className="text-sm text-indigo-700 font-semibold mt-1">
-                    বাংলা অর্থ: {prodItem.bn_meaning} <span className="text-slate-500 font-normal">({prodItem.en_meaning})</span>
+                    <span lang="bn">বাংলা অর্থ</span>: <span lang="bn">{prodItem.bn_meaning}</span> <span className="text-slate-500 font-normal">({prodItem.en_meaning})</span>
                   </p>
                 </div>
                 <button
@@ -890,8 +890,8 @@ export default function VocabularyPage() {
                     {prodResult.band9_polish}
                   </div>
                   <div className="rounded-xl bg-emerald-50 border border-emerald-200 p-3.5 text-sm text-emerald-950">
-                    <div className="text-xs font-bold text-emerald-700 mb-1">বাংলা টিপস</div>
-                    {prodResult.bn_tip}
+                    <div className="text-xs font-bold text-emerald-700 mb-1"><span lang="bn">বাংলা টিপস</span></div>
+                    <span lang="bn">{prodResult.bn_tip}</span>
                   </div>
                 </div>
               )}
@@ -971,12 +971,12 @@ export default function VocabularyPage() {
               onClick={() => setShowBangla((v) => !v)}
               className="rounded-lg border border-slate-300 bg-slate-50 px-3 py-2 text-xs font-semibold text-slate-700 hover:bg-slate-100 cursor-pointer"
             >
-              {showBangla ? "Hide বাংলা" : "Show বাংলা"}
+              {showBangla ? "Hide" : "Show"} <span lang="bn">বাংলা</span>
             </button>
           </div>
 
           {expError && (
-            <div className="rounded-xl border border-rose-200 bg-rose-50 px-4 py-3 text-sm text-rose-800 flex items-center justify-between gap-2">
+            <div role="alert" className="rounded-xl border border-rose-200 bg-rose-50 px-4 py-3 text-sm text-rose-800 flex items-center justify-between gap-2">
               <span className="flex items-center gap-2">
                 <AlertCircle className="h-4 w-4 shrink-0" />
                 {expError}
@@ -1035,7 +1035,7 @@ export default function VocabularyPage() {
                     </button>
                   </div>
 
-                  {showBangla && <div className="text-sm font-semibold text-indigo-700">{it.bn_meaning}</div>}
+                  {showBangla && <div className="text-sm font-semibold text-indigo-700"><span lang="bn">{it.bn_meaning}</span></div>}
                   <div className="text-xs text-slate-700">
                     <strong>Upgrades &ldquo;{it.band6_equivalent}&rdquo;:</strong> {it.en_meaning}
                   </div>

@@ -18,7 +18,8 @@ from app.infrastructure.llm_factory import AISettingsStore
 from app.infrastructure.local_file_parser import MAX_IMPORT_FILE_BYTES
 from app.infrastructure.openai_compat_adapter import _scrub_secret as scrub_openai
 from app.infrastructure.seed_data import seed_database
-from app.main import app, unhandled_exception_handler
+from app.main import app
+from app.presentation.errors import catch_errors
 from app.presentation.routers.api import MAX_AUDIO_UPLOAD_BYTES, get_ai_store
 from app.presentation.routers.vocab_course import (
     get_vocab_course_grader,
@@ -132,7 +133,7 @@ def test_masked_api_keys_and_upstream_error_secret_scrubbing(tmp_path: Path):
 
 def test_global_exception_shield_returns_structured_internal_error_without_traceback():
     probe = FastAPI()
-    probe.add_exception_handler(Exception, unhandled_exception_handler)
+    probe.middleware("http")(catch_errors)
 
     @probe.get("/trigger-500")
     def trigger_500():

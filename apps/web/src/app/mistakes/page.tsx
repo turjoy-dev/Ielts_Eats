@@ -30,6 +30,8 @@ import {
 } from "@/lib/api";
 import { localDay } from "@/lib/localDay";
 
+const PAGE_SIZE = 40;
+
 const MODULE_TABS: Array<{ id: "all" | MistakeModule; label: string }> = [
   { id: "all", label: "All Modules" },
   { id: "reading", label: "Reading" },
@@ -59,6 +61,10 @@ export default function SmartMistakeBankPage() {
   const [moduleFilter, setModuleFilter] = useState<"all" | MistakeModule>("all");
   const [statusFilter, setStatusFilter] = useState<"open" | "resolved">("open");
   const [errorTypeFilter, setErrorTypeFilter] = useState<string | null>(null);
+  // How many cards are on screen; a change of filter starts from the first page again.
+  const filterKey = `${moduleFilter}|${errorTypeFilter}|${statusFilter}`;
+  const [shown, setShown] = useState({ key: "", size: PAGE_SIZE });
+  const limit = shown.key === filterKey ? shown.size : PAGE_SIZE;
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
 
@@ -84,6 +90,7 @@ export default function SmartMistakeBankPage() {
           module: moduleFilter,
           error_type: errorTypeFilter,
           status: statusFilter,
+          limit,
         },
         controller.signal
       );
@@ -96,7 +103,7 @@ export default function SmartMistakeBankPage() {
     } finally {
       if (mountedRef.current && seq === loadSeqRef.current) setLoading(false);
     }
-  }, [moduleFilter, errorTypeFilter, statusFilter]);
+  }, [moduleFilter, errorTypeFilter, statusFilter, limit]);
 
   useEffect(() => {
     mountedRef.current = true;
@@ -215,7 +222,7 @@ export default function SmartMistakeBankPage() {
       </div>
 
       {error && (
-        <div className="rounded-xl border border-rose-200 bg-rose-50 px-4 py-3 text-sm text-rose-800 flex items-center gap-2">
+        <div role="alert" className="rounded-xl border border-rose-200 bg-rose-50 px-4 py-3 text-sm text-rose-800 flex items-center gap-2">
           <AlertCircle className="h-4 w-4 shrink-0" />
           <span>{error}</span>
         </div>
@@ -513,7 +520,7 @@ export default function SmartMistakeBankPage() {
                       {item.en_meaning && <span>Meaning: <strong>{item.en_meaning}</strong></span>}
                       {item.bn_meaning && (
                         <span className="px-2 py-0.5 rounded bg-violet-100 text-violet-900 font-semibold">
-                          বাংলা: {item.bn_meaning}
+                          <span lang="bn">বাংলা</span>: <span lang="bn">{item.bn_meaning}</span>
                         </span>
                       )}
                     </div>
@@ -686,6 +693,15 @@ export default function SmartMistakeBankPage() {
               </article>
             );
           })}
+          {data && data.total_filtered > data.items.length && limit < 1000 && (
+            <button
+              type="button"
+              onClick={() => setShown({ key: filterKey, size: Math.min(1000, limit + PAGE_SIZE) })}
+              className="mx-auto block min-h-11 rounded-xl border border-slate-300 bg-white px-4 text-sm font-semibold text-slate-700 hover:bg-slate-50 cursor-pointer"
+            >
+              Show more ({data.total_filtered - data.items.length} left)
+            </button>
+          )}
         </section>
       )}
     </div>

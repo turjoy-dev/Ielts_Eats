@@ -34,7 +34,7 @@ import {
   type ObjectiveSubmitResult,
 } from "@/lib/api";
 import { ANSWER_SHEET_ID, TestStartCard } from "@/components/TestStartCard";
-import { clearAttempt, lastAttempt, loadAttempt, resumeSeconds, saveAttempt } from "@/lib/attemptDraft";
+import { clearAttempt, attemptToReopen, loadAttempt, resumeSeconds, saveAttempt } from "@/lib/attemptDraft";
 
 const REVIEW_WINDOW_SECONDS = 120; // Official 2026 CD-IELTS 2-minute final answer check
 
@@ -117,6 +117,11 @@ export default function ListeningCbtPage() {
   const [selectorOpen, setSelectorOpen] = useState(false);
   const [searchQuery, setSearchQuery] = useState("");
   const selectorRef = useRef<HTMLDivElement | null>(null);
+  const selectorButtonRef = useRef<HTMLButtonElement | null>(null);
+  /** Closing the list removes what had the focus, so hand it back to the button that opened it. */
+  const refocusSelector = () => {
+    if (selectorRef.current?.contains(document.activeElement)) selectorButtonRef.current?.focus();
+  };
 
   // Audio Engine State
   const [isPlaying, setIsPlaying] = useState(false);
@@ -201,6 +206,7 @@ export default function ListeningCbtPage() {
   const loadTest = (id: number, targetMode: "full" | "part" = mode, targetPartIdx = 0) => {
     const seq = ++loadSeqRef.current;
     stopAudio();
+    refocusSelector();
     setSelectorOpen(false);
     setError(null);
     api
@@ -281,7 +287,9 @@ export default function ListeningCbtPage() {
     };
     document.addEventListener("mousedown", onDocClick);
     const onEscape = (ev: KeyboardEvent) => {
-      if (ev.key === "Escape") setSelectorOpen(false);
+      if (ev.key !== "Escape") return;
+      refocusSelector();
+      setSelectorOpen(false);
     };
     document.addEventListener("keydown", onEscape);
     return () => {
@@ -307,9 +315,8 @@ export default function ListeningCbtPage() {
       const params = new URLSearchParams(window.location.search);
       const requestedPoolParam = params.get("pool") === "practice_bank" ? "practice_bank" : "full_mock";
       const partParam = Number(params.get("part"));
-      // A plain visit (no test asked for in the URL) reopens whatever was last on screen.
-      const asked = ["pool", "testId", "mockNumber", "mode", "part"].some((k) => params.has(k));
-      const open = asked ? null : lastAttempt("listening");
+      // A plain visit, or a reload, reopens where the learner was.
+      const open = attemptToReopen("listening", params);
       const urlPartIdx = Number.isInteger(partParam) && partParam >= 1 && partParam <= 4 ? partParam - 1 : null;
       const requestedPartIdx = open ? open.part : urlPartIdx;
       const initialMode = open ? open.mode : params.get("mode") === "part" || urlPartIdx !== null ? "part" : "full";
@@ -362,6 +369,14 @@ export default function ListeningCbtPage() {
   }, []);
 
   // Main audio exam countdown (pauses once 2-minute final review takes over)
+  // The address names what is on screen, so a reload or a bookmark opens the same test.
+  useEffect(() => {
+    if (!test) return;
+    const params = new URLSearchParams({ pool: activePool, testId: String(test.id), mode });
+    if (mode === "part") params.set("part", String(activePart + 1));
+    window.history.replaceState(null, "", `?${params}`);
+  }, [test, activePool, mode, activePart]);
+
   const hasTimeLeft = secondsLeft > 0;
   useEffect(() => {
     if (!test || !started || result || inFinalReview || !hasTimeLeft) return;
@@ -440,7 +455,7 @@ export default function ListeningCbtPage() {
     if (error) {
       return (
         <div className="p-8 max-w-xl mx-auto">
-          <div className="rounded-2xl border border-rose-200 bg-rose-50 p-6 space-y-3 text-sm text-rose-800">
+          <div role="alert" className="rounded-2xl border border-rose-200 bg-rose-50 p-6 space-y-3 text-sm text-rose-800">
             <div className="font-bold">Could not load Listening CBT Mock Test</div>
             <p className="text-xs leading-relaxed">{error}</p>
             <button
@@ -799,7 +814,7 @@ export default function ListeningCbtPage() {
     activePool === "practice_bank";
 
   return (
-    <div className="space-y-5">
+    <div className="space-y-5 max-lg:pb-20">
       <header className="no-print">
         <h1 className="text-3xl font-semibold text-slate-900">Listening</h1>
         <p className="mt-1 max-w-2xl text-base text-slate-600">
@@ -907,8 +922,11 @@ export default function ListeningCbtPage() {
             {/* Searchable & Grouped Dual-Pool Test Selector */}
             <div ref={selectorRef} className="relative min-w-0 max-w-full">
               <button
+                ref={selectorButtonRef}
                 type="button"
                 aria-label="Select Listening Test"
+                aria-haspopup="true"
+                aria-expanded={selectorOpen}
                 onClick={() => setSelectorOpen((o) => !o)}
                 className="inline-flex items-center justify-between gap-3 w-full max-w-[490px] sm:min-w-[280px] rounded-xl border border-slate-300 bg-white px-3.5 py-2 text-left text-sm font-semibold text-slate-900 hover:bg-slate-50 cursor-pointer"
               >
@@ -1048,7 +1066,7 @@ export default function ListeningCbtPage() {
             </div>
           </div>
 
-          <div className="flex items-center gap-3">
+          <div className="flex items-center gap-3 max-lg:fixed max-lg:inset-x-0 max-lg:bottom-0 max-lg:z-20 max-lg:justify-between max-lg:border-t max-lg:border-slate-200 max-lg:bg-white max-lg:px-4 max-lg:py-2 md:max-lg:left-60">
             <div
               className={`inline-flex items-center gap-1.5 rounded-lg px-3 py-1.5 font-mono text-sm font-bold tabular-nums ${
                 inFinalReview
@@ -1121,7 +1139,7 @@ export default function ListeningCbtPage() {
       )}
 
       {error && (
-        <div className="rounded-xl border border-rose-200 bg-rose-50 px-4 py-3 text-sm text-rose-800 flex items-center gap-2">
+        <div role="alert" className="rounded-xl border border-rose-200 bg-rose-50 px-4 py-3 text-sm text-rose-800 flex items-center gap-2">
           <AlertCircle className="h-4 w-4 shrink-0" />
           <span>{error}</span>
         </div>
@@ -1348,7 +1366,7 @@ export default function ListeningCbtPage() {
                       <button
                         type="button"
                         onClick={() => setFlagged((f) => ({ ...f, [q.number]: !f[q.number] }))}
-                        className={`inline-flex items-center gap-1 px-2 py-0.5 rounded text-xs font-semibold cursor-pointer ${
+                        className={`inline-flex items-center gap-1 px-2 py-0.5 pointer-coarse:min-h-11 pointer-coarse:px-3 rounded text-xs font-semibold cursor-pointer ${
                           isFlagged
                             ? "bg-amber-100 text-amber-800"
                             : "text-slate-500 hover:text-slate-700 hover:bg-slate-100"
@@ -1366,7 +1384,7 @@ export default function ListeningCbtPage() {
                       {q.options.map((opt) => (
                         <label
                           key={opt}
-                          className={`flex items-center gap-2 rounded-lg border px-3 py-2 text-xs cursor-pointer transition-colors ${
+                          className={`flex items-center gap-2 pointer-coarse:min-h-11 rounded-lg border px-3 py-2 text-xs cursor-pointer transition-colors ${
                             val === opt
                               ? "border-indigo-500 bg-indigo-50 text-indigo-900 font-semibold"
                               : "border-slate-200 hover:bg-slate-50"
@@ -1390,10 +1408,14 @@ export default function ListeningCbtPage() {
                       type="text"
                       disabled={!!result}
                       aria-label={`Answer to question ${q.number}`}
+                      autoComplete="off"
+                      autoCorrect="off"
+                      autoCapitalize="off"
+                      spellCheck={false}
                       value={val}
                       onChange={(e) => setAnswers((a) => ({ ...a, [String(q.number)]: e.target.value }))}
                       placeholder="Type your exact answer..."
-                      className="w-full rounded-lg border border-slate-300 px-3 py-2 text-sm text-slate-900 focus:outline-none focus:ring-2 focus:ring-indigo-600"
+                      className="w-full rounded-lg border border-slate-300 px-3 py-2 text-base text-slate-900 focus:outline-none focus:ring-2 focus:ring-indigo-600"
                     />
                   )}
 
@@ -1445,7 +1467,7 @@ export default function ListeningCbtPage() {
                     key={q.number}
                     type="button"
                     onClick={() => handleJumpToQuestion(q.number)}
-                    className={`relative h-7 w-7 rounded-md text-xs font-bold flex items-center justify-center tabular-nums cursor-pointer transition-transform ${
+                    className={`relative h-7 w-7 pointer-coarse:h-11 pointer-coarse:w-11 rounded-md text-xs font-bold flex items-center justify-center tabular-nums cursor-pointer transition-transform ${
                       graded
                         ? graded.is_correct
                           ? "bg-emerald-600 text-white"

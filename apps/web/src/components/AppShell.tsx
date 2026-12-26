@@ -97,6 +97,10 @@ export function AppShell({ children }: { children: React.ReactNode }) {
       if (e.key === "Escape") setMobileMenuOpen(false);
     };
     window.addEventListener("keydown", onKeyDown);
+    // The page behind the drawer stays where it is.
+    const root = document.documentElement;
+    const overflowBefore = root.style.overflow;
+    root.style.overflow = "hidden";
     // Turning the phone can reach the desktop layout, which hides the drawer but would leave the page behind it locked.
     const desktop = window.matchMedia("(min-width: 768px)");
     const onDesktop = () => {
@@ -105,6 +109,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
     desktop.addEventListener("change", onDesktop);
     return () => {
       window.removeEventListener("keydown", onKeyDown);
+      root.style.overflow = overflowBefore;
       desktop.removeEventListener("change", onDesktop);
       // Wait for the page behind the drawer to stop being inert
       requestAnimationFrame(() => menuButton?.focus());
@@ -284,6 +289,10 @@ export function AppShell({ children }: { children: React.ReactNode }) {
               animate={{ x: 0 }}
               transition={{ type: "spring", duration: 0.35, bounce: 0 }}
               className="relative flex h-full w-72 max-w-[84vw] flex-col bg-indigo-950"
+              // Any link closes the menu, including the one for the page already open.
+              onClick={(e) => {
+                if ((e.target as Element).closest("a")) setMobileMenuOpen(false);
+              }}
             >
               {renderSidebarBody(true)}
             </motion.aside>

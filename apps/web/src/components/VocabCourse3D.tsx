@@ -323,7 +323,7 @@ export function FlipFlashcard3D({
 
             {showBangla && (
               <div className="text-2xl sm:text-3xl font-bold text-slate-900 leading-snug">
-                {card.bn_meaning}
+                <span lang="bn">{card.bn_meaning}</span>
               </div>
             )}
 

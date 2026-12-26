@@ -69,6 +69,19 @@ export function lastAttempt(module: AttemptModule, storage?: DraftStorage): Open
   return o && Number.isInteger(o.testId) ? (o as OpenAttempt) : null;
 }
 
+/**
+ * The saved place to go back to for this address: the last one on a plain visit, or when the address
+ * names that same sitting without saying which passage or part (as it does during a full test).
+ */
+export function attemptToReopen(module: AttemptModule, address: URLSearchParams, storage?: DraftStorage): OpenAttempt | null {
+  const saved = lastAttempt(module, storage);
+  const partKey = module === "reading" ? "passage" : "part";
+  if (!["pool", "testId", "mockNumber", "mode", partKey].some((k) => address.has(k))) return saved;
+  const same =
+    !address.has(partKey) && Number(address.get("testId")) === saved?.testId && address.get("mode") === saved?.mode;
+  return same ? saved : null;
+}
+
 export function clearAttempt(module: AttemptModule, testId: number, storage?: DraftStorage): void {
   quietly(
     storage,
@@ -91,6 +104,8 @@ export interface SpeakingDraft {
   answers: Record<string, string>;
   /** Part 2 preparation notes. */
   notes: string;
+  /** Time spent speaking each answer, keyed like `answers`. */
+  seconds?: Record<string, number>;
   part: 1 | 2 | 3;
   question: number;
 }

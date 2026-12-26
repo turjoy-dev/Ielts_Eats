@@ -22,6 +22,7 @@ import {
   VolumeX,
   X,
 } from "lucide-react";
+import { NoMatches } from "@/components/NoMatches";
 import { AnnotatedFeedbackView } from "@/components/AnnotatedFeedbackView";
 import { ConfirmButton } from "@/components/ConfirmButton";
 import { api, type ReportHistoryItem, type SpeakingTopic, type SpeakingTurnResult } from "@/lib/api";
@@ -172,6 +173,7 @@ export default function SpeakingStudioPage() {
 
   // Searchable 50-Mock selector filters
   const [topicSearch, setTopicSearch] = useState("");
+  const [listsLoading, setListsLoading] = useState(true);
   const [topicRange, setTopicRange] = useState<string>("ALL");
 
   // Examiner audio & Full Exam clock (14 min = 840s)
@@ -181,7 +183,6 @@ export default function SpeakingStudioPage() {
   // Voice capture + Part 2 Prep & 2-min Speaking timers + Scratchpad
   const [interimText, setInterimText] = useState("");
   const [isRecording, setIsRecording] = useState(false);
-  const [recSeconds, setRecSeconds] = useState(0);
   const [prepSeconds, setPrepSeconds] = useState(0);
   const [part2AutoSpeakActive, setPart2AutoSpeakActive] = useState(false);
   const [part2SpeakSeconds, setPart2SpeakSeconds] = useState(0);
@@ -204,6 +205,8 @@ export default function SpeakingStudioPage() {
   const answerKey = `${activePart}-${qIndex}`;
   const transcript = draft.answers[answerKey] ?? "";
   const part2Notes = draft.notes;
+  // Recording time belongs to the answer: it adds up across restarts, so words per minute stays true.
+  const recSeconds = draft.seconds?.[answerKey] ?? 0;
 
   const updateDraft = (change: (current: SpeakingDraft) => SpeakingDraft) => {
     if (topicId === null) return;
@@ -213,6 +216,14 @@ export default function SpeakingStudioPage() {
     updateDraft((d) => ({
       ...d,
       answers: { ...d.answers, [answerKey]: typeof next === "string" ? next : next(d.answers[answerKey] ?? "") },
+    }));
+  const setRecSeconds = (next: number | ((previous: number) => number)) =>
+    updateDraft((d) => ({
+      ...d,
+      seconds: {
+        ...d.seconds,
+        [answerKey]: typeof next === "number" ? next : next(d.seconds?.[answerKey] ?? 0),
+      },
     }));
 
   useEffect(() => {
@@ -394,7 +405,8 @@ export default function SpeakingStudioPage() {
           }
         }
       })
-      .catch((err) => setError(err instanceof Error ? err.message : "Could not load Speaking topics"));
+      .catch((err) => setError(err instanceof Error ? err.message : "Could not load Speaking topics"))
+      .finally(() => setListsLoading(false));
 
     return () => {
       stopRecording({ abort: true });
@@ -468,7 +480,8 @@ export default function SpeakingStudioPage() {
 
   // Stop recording automatically at 120s during Part 2 main talk
   useEffect(() => {
-    if (activePart === 2 && qIndex === 0 && isRecording && recSeconds >= 120) {
+    // Only on reaching two minutes, so a talk restarted after that isn't cut off at once.
+    if (activePart === 2 && qIndex === 0 && isRecording && recSeconds === 120) {
       stopRecording({ flushInterim: true });
       setPart2TalkFinished(true);
     }
@@ -554,7 +567,6 @@ export default function SpeakingStudioPage() {
     setPart2AutoSpeakActive(false);
     setPart2SpeakSeconds(0);
     setPart2TalkFinished(false);
-    setRecSeconds(0);
     setExamSecondsLeft(840);
     setTurnResults([]);
     setError(null);
@@ -638,7 +650,7 @@ export default function SpeakingStudioPage() {
     };
 
     recRef.current = recognition;
-    setRecSeconds(0);
+    if (!transcript.trim()) setRecSeconds(0);
     setPrepSeconds(0);
     try {
       recognition.start();
@@ -654,7 +666,6 @@ export default function SpeakingStudioPage() {
     if (!selectedTopic) return;
     stopRecording({ abort: true, flushInterim: true });
     setInterimText("");
-    setRecSeconds(0);
     setPrepSeconds(0);
     setPart2AutoSpeakActive(false);
     setPart2SpeakSeconds(0);
@@ -962,6 +973,16 @@ export default function SpeakingStudioPage() {
         </div>
 
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-2 max-h-48 overflow-y-auto pr-1">
+          {/* Holds the list's height while it loads, so the page below does not jump. */}
+          {listsLoading && <div className="col-span-full h-48" />}
+          {!listsLoading && topics.length > 0 && filteredTopics.length === 0 && (
+            <NoMatches
+              onClear={() => {
+                setTopicSearch("");
+                setTopicRange("ALL");
+              }}
+            />
+          )}
           {filteredTopics.map(({ topic: t, displayNum: num }) => {
             const isSelected = selectedTopic?.id === t.id;
             const isHard = t.difficulty_tier === "hard_band9";
@@ -1060,7 +1081,7 @@ export default function SpeakingStudioPage() {
       )}
 
       {error && (
-        <div className="rounded-xl border border-rose-200 bg-rose-50 px-4 py-3 text-sm text-rose-800 flex items-center gap-2">
+        <div role="alert" className="rounded-xl border border-rose-200 bg-rose-50 px-4 py-3 text-sm text-rose-800 flex items-center gap-2">
           <AlertCircle className="h-4 w-4 shrink-0" />
           <span>{error}</span>
         </div>
@@ -1076,7 +1097,6 @@ export default function SpeakingStudioPage() {
               stopRecording({ abort: true, flushInterim: true });
               setActivePart(part);
               setQIndex(0);
-              setRecSeconds(0);
               setPrepSeconds(0);
               setPart2AutoSpeakActive(false);
               setPart2SpeakSeconds(0);
@@ -1180,7 +1200,6 @@ export default function SpeakingStudioPage() {
                       onClick={() => {
                         stopRecording({ abort: true, flushInterim: true });
                         setQIndex(0);
-                        setRecSeconds(0);
                       }}
                       className={`px-3 py-1.5 rounded-md text-xs font-semibold cursor-pointer ${
                         qIndex === 0 ? "bg-indigo-600 text-white" : "bg-slate-100 text-slate-700 hover:bg-slate-200"
@@ -1195,7 +1214,6 @@ export default function SpeakingStudioPage() {
                         onClick={() => {
                           stopRecording({ abort: true, flushInterim: true });
                           setQIndex(idx + 1);
-                          setRecSeconds(0);
                           setPrepSeconds(0);
                           setPart2AutoSpeakActive(false);
                           setPart2SpeakSeconds(0);
@@ -1227,7 +1245,6 @@ export default function SpeakingStudioPage() {
                     onClick={() => {
                       stopRecording({ abort: true, flushInterim: true });
                       setQIndex(idx);
-                      setRecSeconds(0);
                     }}
                     className={`px-3 py-1 rounded-md text-xs font-semibold cursor-pointer ${
                       qIndex === idx ? "bg-indigo-600 text-white" : "bg-slate-100 text-slate-600 hover:bg-slate-200"

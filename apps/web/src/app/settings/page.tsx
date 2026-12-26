@@ -663,7 +663,7 @@ export default function SettingsPage() {
           )}
 
           {aiError && (
-            <div className="rounded-xl border border-rose-200 bg-rose-50 px-4 py-3 text-xs text-rose-800 flex items-center gap-2">
+            <div role="alert" className="rounded-xl border border-rose-200 bg-rose-50 px-4 py-3 text-xs text-rose-800 flex items-center gap-2">
               <AlertCircle className="h-4 w-4 shrink-0" />
               <span>{aiError}</span>
             </div>
@@ -843,7 +843,7 @@ export default function SettingsPage() {
         )}
 
         {failoverError && (
-          <div className="rounded-xl border border-rose-200 bg-rose-50 px-4 py-2.5 text-xs text-rose-800 flex items-center gap-2">
+          <div role="alert" className="rounded-xl border border-rose-200 bg-rose-50 px-4 py-2.5 text-xs text-rose-800 flex items-center gap-2">
             <AlertCircle className="h-4 w-4 shrink-0" />
             <span>{failoverError}</span>
           </div>
@@ -1045,7 +1045,7 @@ export default function SettingsPage() {
         </div>
 
         {backupError && (
-          <div className="rounded-xl border border-rose-200 bg-rose-50 px-4 py-3 text-xs font-medium text-rose-800 flex items-center gap-2">
+          <div role="alert" className="rounded-xl border border-rose-200 bg-rose-50 px-4 py-3 text-xs font-medium text-rose-800 flex items-center gap-2">
             <AlertCircle className="h-4 w-4 shrink-0" />
             <span>{backupError}</span>
           </div>

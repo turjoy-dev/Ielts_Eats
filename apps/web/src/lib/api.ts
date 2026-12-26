@@ -1,3 +1,4 @@
+import { timeoutFor } from "@/lib/requestTimeout";
 import { forgetSubmitKey, submitKey } from "@/lib/submitKey";
 
 export const API_BASE = process.env.NEXT_PUBLIC_API_URL || "http://127.0.0.1:8000";
@@ -57,22 +58,40 @@ function extractErrorDetail(body: unknown, rawText: string, status: number): str
 
 async function request<T>(path: string, init?: RequestInit): Promise<T> {
   let res: Response;
+  let rawText: string;
+  // Give up on a server that never answers, while still honouring the caller's own cancel.
+  const giveUp = new AbortController();
+  let timedOut = false;
+  const timer = setTimeout(() => {
+    timedOut = true;
+    giveUp.abort();
+  }, timeoutFor(path, init?.method));
+  const cancel = () => giveUp.abort();
+  if (init?.signal?.aborted) cancel();
+  else init?.signal?.addEventListener("abort", cancel);
   try {
     res = await fetch(`${API_BASE}${path}`, {
       ...init,
+      signal: giveUp.signal,
       headers: {
         ...(init?.body instanceof FormData ? {} : { "Content-Type": "application/json" }),
         ...(init?.headers || {}),
       },
       cache: "no-store",
     });
+    rawText = await res.text();
   } catch (err) {
+    if (timedOut) {
+      throw new Error("The server took too long to answer. Check that the app's window is still running, then try again.");
+    }
     if (err instanceof DOMException && err.name === "AbortError") {
       throw err;
     }
     throw new Error(`Cannot reach IELTS Eats API (${API_BASE}). Ensure the local backend server is running.`);
+  } finally {
+    clearTimeout(timer);
+    init?.signal?.removeEventListener("abort", cancel);
   }
-  const rawText = await res.text();
   let parsed: unknown = null;
   if (rawText) {
     try {
@@ -1357,6 +1376,8 @@ export interface MistakesListResponse {
   resolved_counts_by_module: Record<MistakeModule, number>;
   top_weak_patterns: MistakePatternStat[];
   available_error_types: string[];
+  /** How many match the current filters; `items` may hold only the first page of them. */
+  total_filtered: number;
   filters: {
     module: string;
     error_type: string | null;
@@ -1786,10 +1807,12 @@ export const api = {
       module?: "all" | MistakeModule;
       error_type?: string | null;
       status?: "open" | "resolved" | "all";
+      limit?: number;
     },
     signal?: AbortSignal
   ) => {
     const sp = new URLSearchParams();
+    if (params?.limit) sp.set("limit", String(params.limit));
     if (params?.module && params.module !== "all") sp.set("module", params.module);
     if (params?.error_type) sp.set("error_type", params.error_type);
     if (params?.status) sp.set("status", params.status);

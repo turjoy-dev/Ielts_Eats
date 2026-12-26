@@ -7,6 +7,7 @@ import json
 from datetime import date
 import ipaddress
 import re
+import socket
 from typing import Literal
 import urllib.parse
 
@@ -43,6 +44,22 @@ def _validate_model_id(v: str | None) -> str | None:
     return cleaned
 
 
+def _is_blocked_target(host: str, ip: ipaddress.IPv4Address | ipaddress.IPv6Address | None) -> bool:
+    """Link-local (cloud metadata lives there), multicast or unspecified, written out or behind a name."""
+
+    def blocked(address) -> bool:
+        return address.is_link_local or address.is_multicast or address.is_unspecified
+
+    if ip is not None:
+        return blocked(ip)
+    try:
+        found = {ipaddress.ip_address(info[4][0].split("%")[0]) for info in socket.getaddrinfo(host, None)}
+    except (OSError, ValueError):
+        return False  # can't be looked up right now, so nothing can be reached either
+    # A home computer's name often has a link-local IPv6 address next to its real one, so that alone is fine.
+    return bool(found) and (all(map(blocked, found)) or any(blocked(a) for a in found if a.version == 4))
+
+
 def _validate_http_base_url(v: str | None) -> str | None:
     if v is None:
         return None
@@ -68,7 +85,7 @@ def _validate_http_base_url(v: str | None) -> str | None:
         ip = ipaddress.ip_address(host)
     except ValueError:
         ip = None
-    if ip is not None and (ip.is_link_local or ip.is_multicast or ip.is_unspecified):
+    if _is_blocked_target(host, ip):
         raise ValueError("ollama_base_url cannot target link-local, metadata, multicast, or unspecified IP addresses.")
     return cleaned
 

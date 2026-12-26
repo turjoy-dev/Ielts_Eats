@@ -1,6 +1,7 @@
 import assert from "node:assert/strict";
 import { beforeEach, test } from "node:test";
 import {
+  attemptToReopen,
   clearAttempt,
   lastAttempt,
   lastSpeakingTopic,
@@ -129,4 +130,13 @@ test("damaged speaking drafts are ignored", () => {
   assert.equal(loadSpeaking(4, store), null);
   store.setItem("ielts_eats_speaking_v1_4", '{"answers":{},"notes":"x","part":7,"question":0}');
   assert.equal(loadSpeaking(4, store), null);
+});
+
+test("reloading a full test returns to the passage that was open", () => {
+  saveAttempt("reading", 7, attempt({ part: 2 }), store);
+  const at = (address) => attemptToReopen("reading", new URLSearchParams(address), store);
+  assert.equal(at("").part, 2);
+  assert.equal(at("pool=full_mock&testId=7&mode=full").part, 2);
+  assert.equal(at("pool=full_mock&testId=8&mode=full"), null); // another test
+  assert.equal(at("testId=7&mode=part&passage=1"), null); // the address says where to go
 });

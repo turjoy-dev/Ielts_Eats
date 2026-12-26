@@ -348,6 +348,11 @@ def grade_objective_question(
     if _time_variant(norm_user) in {_time_variant(a) for a in accepted_norm}:
         return True
 
+    # One side is written as a time: swap the separator before normalizing, or '7.00' is first read as the number 7.
+    if any(":" in text for text in (user_answer, *accepted_answers)):
+        if normalize_answer(_time_variant(user_answer)) in {normalize_answer(_time_variant(a)) for a in accepted_answers}:
+            return True
+
     # Allow optional leading article ('a padlock' == 'padlock') and compact postcode ('GF48LR' == 'GF4 8LR')
     user_no_art = _strip_leading_article(norm_user)
     accepted_no_art = {_strip_leading_article(a) for a in accepted_norm}

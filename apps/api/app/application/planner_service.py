@@ -500,15 +500,8 @@ class PlannerService:
         end_naive = utc_start_of(date.fromisoformat(end_date_str[:10]) + timedelta(days=1))
 
         def _count_model(model_cls) -> int:
-            rows = db.query(model_cls.created_at).all()
-            cnt = 0
-            for (dt,) in rows:
-                if dt is None:
-                    continue
-                norm = dt.replace(tzinfo=None) if dt.tzinfo is not None else dt
-                if start_naive <= norm < end_naive:
-                    cnt += 1
-            return cnt
+            in_window = (model_cls.created_at >= start_naive, model_cls.created_at < end_naive)
+            return db.query(func.count(model_cls.id)).filter(*in_window).scalar() or 0
 
         reading_cnt = _count_model(ReadingAttempt)
         listening_cnt = _count_model(ListeningAttempt)

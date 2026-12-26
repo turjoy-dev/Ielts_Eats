@@ -125,6 +125,16 @@ def _scrub_secret_detail(detail: str | None, secret: str | None) -> str | None:
     cleaned = _API_QUERY_KEY_RE.sub(r"\1[REDACTED]", cleaned)
     return _API_SECRET_PATTERN_RE.sub("[REDACTED]", cleaned)
 
+def _looks_like_audio(content: bytes) -> bool:
+    """The first bytes of the formats a recording can arrive in: WebM, Ogg, WAV, MP3 and MP4/M4A."""
+    return (
+        content.startswith((b"\x1a\x45\xdf\xa3", b"OggS", b"ID3"))
+        or (content.startswith(b"RIFF") and content[8:12] == b"WAVE")
+        or content[4:8] == b"ftyp"
+        or (len(content) > 1 and content[0] == 0xFF and content[1] & 0xE0 == 0xE0)
+    )
+
+
 _whisper = FasterWhisperAdapter()
 _mock_service = MockTestService()
 _analytics_service = AnalyticsService()
@@ -713,6 +723,8 @@ async def submit_speaking_audio_turn(
                 status_code=413,
                 detail=f"Audio upload exceeds maximum allowed size of {MAX_AUDIO_UPLOAD_BYTES // (1024 * 1024)} MB.",
             )
+        if content and not _looks_like_audio(content):
+            raise HTTPException(status_code=400, detail="That file is not an audio recording.")
         if content:
             audio_root = AUDIO_DIR.resolve()
             target = (audio_root / f"s{session_id}_p{part}_{uuid4().hex[:8]}{ext}").resolve()
@@ -1157,7 +1169,7 @@ async def build_factory_from_open_source(
             model_override=payload.model_override,
         )
     except ValidationFailedError as exc:
-        raise HTTPException(status_code=422, detail={"message": str(exc), "validation": exc.report.to_dict()}) from exc
+        return JSONResponse(status_code=422, content={"detail": str(exc), "validation": exc.report.to_dict()})
     except OpenSourceFetchError as exc:
         raise HTTPException(status_code=502, detail=str(exc)) from exc
     except ValueError as exc:
@@ -1194,7 +1206,7 @@ async def import_factory_local_file(
             preview_only=preview_only,
         )
     except ValidationFailedError as exc:
-        raise HTTPException(status_code=422, detail={"message": str(exc), "validation": exc.report.to_dict()}) from exc
+        return JSONResponse(status_code=422, content={"detail": str(exc), "validation": exc.report.to_dict()})
     except ValueError as exc:
         raise HTTPException(status_code=400, detail=str(exc)) from exc
 
@@ -1712,6 +1724,8 @@ def list_mistakes(
     module: str = Query(default="all", pattern="^(all|reading|listening|writing|speaking|vocabulary)$"),
     error_type: str | None = Query(default=None, max_length=64),
     status: str = Query(default="open", pattern="^(open|resolved|all)$"),
+    limit: int = Query(default=200, ge=1, le=1000),
+    offset: int = Query(default=0, ge=0),
     db: Session = Depends(get_db),
     vocab_bank: VocabBank = Depends(get_vocab_bank),
 ):
@@ -1721,6 +1735,8 @@ def list_mistakes(
         module=module,
         error_type=error_type,
         status=status,
+        limit=limit,
+        offset=offset,
     )
 
 

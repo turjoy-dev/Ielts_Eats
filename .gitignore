@@ -41,6 +41,8 @@ data/vocab/.checkpoints/
 .env.*
 !.env.example
 data/ai_settings.json
+data/logs/
+data/.scaler_job.lock
 *.pem
 *.key
 

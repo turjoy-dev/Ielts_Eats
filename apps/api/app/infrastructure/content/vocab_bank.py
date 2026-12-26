@@ -281,11 +281,11 @@ class VocabBank:
                     (user_id,),
                 ).fetchone()[0]
             )
-            date_rows = conn.execute(
+            stamp_rows = conn.execute(
                 """
-                SELECT DISTINCT substr(updated_at, 1, 10) AS d FROM user_vocab_progress WHERE user_id = ?
+                SELECT updated_at AS t FROM user_vocab_progress WHERE user_id = ?
                 UNION
-                SELECT DISTINCT substr(created_at, 1, 10) AS d FROM vocab_test_sessions WHERE user_id = ?
+                SELECT created_at AS t FROM vocab_test_sessions WHERE user_id = ?
                 """,
                 (user_id, user_id),
             ).fetchall()
@@ -296,7 +296,10 @@ class VocabBank:
             "learning_count": int(prog["learning_count"]),
             "due_reviews": int(prog["due_reviews"]),
             "tests_taken": tests_taken,
-            "active_dates": [r["d"] for r in date_rows if r["d"]],
+            # The learner's calendar days, not UTC days.
+            "active_dates": sorted(
+                {local_date(datetime.fromisoformat(r["t"])).isoformat() for r in stamp_rows if r["t"]}
+            ),
         }
 
     def get_stats(self, user_id: str = "default") -> dict[str, Any]:

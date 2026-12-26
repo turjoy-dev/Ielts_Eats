@@ -19,6 +19,7 @@ import {
   Sparkles,
   X,
 } from "lucide-react";
+import { NoMatches } from "@/components/NoMatches";
 import { AnnotatedFeedbackView } from "@/components/AnnotatedFeedbackView";
 import { ConfirmButton } from "@/components/ConfirmButton";
 import { Task1VisualRenderer } from "@/components/Task1VisualRenderer";
@@ -216,6 +217,7 @@ export default function WritingLabPage() {
   const [fullMocks, setFullMocks] = useState<WritingMockSummary[]>([]);
   const [practiceMocks, setPracticeMocks] = useState<WritingMockSummary[]>([]);
   const [prompts, setPrompts] = useState<WritingPrompt[]>([]);
+  const [listsLoading, setListsLoading] = useState(true);
   const [mode, setMode] = useState<StudioMode>("full_mock");
 
   // Paired Academic Writing (Full Mock Pool A + Hard Practice Pool B) state
@@ -414,7 +416,8 @@ export default function WritingLabPage() {
           }
         }
       })
-      .catch((err) => setError(err instanceof Error ? err.message : "Could not load Writing bank"));
+      .catch((err) => setError(err instanceof Error ? err.message : "Could not load Writing bank"))
+      .finally(() => setListsLoading(false));
   }, []);
 
   const isPairedMode = mode === "full_mock" || mode === "practice_bank";
@@ -862,6 +865,18 @@ export default function WritingLabPage() {
           </div>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-2 max-h-52 overflow-y-auto pr-1">
+            {/* Holds the list's height while it loads, so the page below does not jump. */}
+            {listsLoading && <div className="col-span-full h-52" />}
+            {!listsLoading && activePoolMocks.length > 0 && filteredMocks.length === 0 && (
+              <NoMatches
+                onClear={() => {
+                  setMockSearch("");
+                  setMockRange("ALL");
+                  setVisualFilter("ALL");
+                  setCategoryFilter("ALL");
+                }}
+              />
+            )}
             {filteredMocks.map((m) => {
               const isSelected = selectedMock?.slug === m.slug;
               const isHard = m.difficulty_tier === "hard_band9";
@@ -963,6 +978,9 @@ export default function WritingLabPage() {
         </section>
       )}
 
+      {/* Holds the place of the bar below while the tests load (it wraps taller on narrow screens). */}
+      {isPairedMode && !selectedMock && listsLoading && <div className="h-48 md:h-[138px] lg:h-[94px] xl:h-[63px]" />}
+
       {/* Paired Academic Writing Part 1 <-> Part 2 Bar */}
       {isPairedMode && selectedMock && (
         <div className={`rounded-xl border px-4 py-3 flex flex-wrap items-center justify-between gap-3 text-xs ${
@@ -995,9 +1013,9 @@ export default function WritingLabPage() {
               <span
                 className={`px-1.5 py-0.5 rounded-full text-xs tabular-nums ${
                   t1Words >= 150
-                    ? "bg-emerald-500 text-white"
+                    ? "bg-emerald-700 text-white"
                     : activePart === "TASK_1"
-                    ? "bg-indigo-500 text-white"
+                    ? "bg-white text-indigo-800"
                     : "bg-slate-100 text-slate-700"
                 }`}
               >
@@ -1017,9 +1035,9 @@ export default function WritingLabPage() {
               <span
                 className={`px-1.5 py-0.5 rounded-full text-xs tabular-nums ${
                   t2Words >= 250
-                    ? "bg-emerald-500 text-white"
+                    ? "bg-emerald-700 text-white"
                     : activePart === "TASK_2"
-                    ? "bg-indigo-500 text-white"
+                    ? "bg-white text-indigo-800"
                     : "bg-slate-100 text-slate-700"
                 }`}
               >
@@ -1031,7 +1049,7 @@ export default function WritingLabPage() {
       )}
 
       {error && (
-        <div className="rounded-xl border border-rose-200 bg-rose-50 px-4 py-3 text-sm text-rose-800 flex items-center gap-2">
+        <div role="alert" className="rounded-xl border border-rose-200 bg-rose-50 px-4 py-3 text-sm text-rose-800 flex items-center gap-2">
           <AlertCircle className="h-4 w-4 shrink-0" />
           <span>{error}</span>
         </div>

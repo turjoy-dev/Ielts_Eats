@@ -1,12 +1,18 @@
 "use client";
 
 import Link from "next/link";
+import dynamic from "next/dynamic";
 import { useCallback, useEffect, useRef, useState } from "react";
 import { AlertCircle, ArrowRight, RefreshCw } from "lucide-react";
-import { BandTrendChart } from "@/components/BandTrendChart";
 import { Tiffin } from "@/components/Tiffin";
 import { api, type AnalyticsOverview, type DashboardResponse, type PhasedOverviewResponse } from "@/lib/api";
 import { SKILLS, SKILL_BY_KEY, type Skill, type SkillKey } from "@/lib/skills";
+
+// The chart library is the largest part of this page, so it loads after the rest. The blank box is its size.
+const BandTrendChart = dynamic(() => import("@/components/BandTrendChart").then((m) => m.BandTrendChart), {
+  ssr: false,
+  loading: () => <div className="h-64" />,
+});
 
 interface NextStep {
   skill: Skill;

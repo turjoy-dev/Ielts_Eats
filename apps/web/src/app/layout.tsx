@@ -3,7 +3,7 @@ import "./globals.css";
 import { AppShell } from "@/components/AppShell";
 
 export const metadata: Metadata = {
-  title: "IELTS Eats: free IELTS practice",
+  title: { default: "IELTS Eats: free IELTS practice", template: "%s | IELTS Eats" },
   description:
     "Free practice tests for IELTS Listening, Reading, Writing and Speaking, with instant band scores and vocabulary in English and Bangla.",
 };

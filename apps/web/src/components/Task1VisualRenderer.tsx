@@ -110,54 +110,57 @@ function LineGraphSvg({
             </span>
           ))}
         </div>
-        <svg viewBox={`0 0 ${width} ${height}`} className="w-full h-auto" role="img" aria-label={data.caption}>
-          {yTicks.map((tv, tIdx) => {
-            const y = yPos(tv);
-            return (
-              <g key={`yt-${tIdx}`}>
-                <line x1={pad.left} y1={y} x2={width - pad.right} y2={y} stroke="#e2e8f0" strokeDasharray="3 3" />
-                <text x={pad.left - 7} y={y + 3} textAnchor="end" fontSize="12" fill="#64748b">
-                  {formatTick(tv)}
-                </text>
-              </g>
-            );
-          })}
-          <line x1={pad.left} y1={pad.top} x2={pad.left} y2={height - pad.bottom} stroke="#94a3b8" />
-          <line x1={pad.left} y1={zeroY} x2={width - pad.right} y2={zeroY} stroke="#94a3b8" />
-
-          {xLabels.map((lbl, idx) => (
-            <text
-              key={`${lbl}-${idx}`}
-              x={xPos(idx)}
-              y={height - 12}
-              textAnchor="middle"
-              fontSize="12"
-              fontWeight="600"
-              fill="#475569"
-            >
-              {lbl}
-            </text>
-          ))}
-
-          {series.map((s, sIdx) => {
-            const color = PALETTE[sIdx % PALETTE.length];
-            const pts = s.values.map((v, i) => `${xPos(i).toFixed(1)},${yPos(v).toFixed(1)}`).join(" ");
-            return (
-              <g key={`${s.name}-${sIdx}`}>
-                {s.values.length >= 2 && (
-                  <polyline fill="none" stroke={color} strokeWidth="2.4" points={pts} strokeLinejoin="round" />
-                )}
-                {s.values.map((v, i) => (
-                  <g key={`${s.name}-${sIdx}-${i}`}>
-                    <circle cx={xPos(i)} cy={yPos(v)} r="3.6" fill="#ffffff" stroke={color} strokeWidth="2">
-                      <title>{`${s.name} (${xLabels[i] ?? `#${i + 1}`}): ${v}${data.unit ? ` ${data.unit}` : ""}`}</title>
-                    </circle>
-                  </g>
-                ))}
-              </g>
-            );
-          })}
-        </svg>
+        {/* On a narrow phone the chart scrolls sideways so its labels stay readable. */}
+        <div className="overflow-x-auto">
+          <svg viewBox={`0 0 ${width} ${height}`} className="w-full h-auto min-w-[520px]" role="img" aria-label={data.caption}>
+            {yTicks.map((tv, tIdx) => {
+              const y = yPos(tv);
+              return (
+                <g key={`yt-${tIdx}`}>
+                  <line x1={pad.left} y1={y} x2={width - pad.right} y2={y} stroke="#e2e8f0" strokeDasharray="3 3" />
+                  <text x={pad.left - 7} y={y + 3} textAnchor="end" fontSize="12" fill="#64748b">
+                    {formatTick(tv)}
+                  </text>
+                </g>
+              );
+            })}
+            <line x1={pad.left} y1={pad.top} x2={pad.left} y2={height - pad.bottom} stroke="#94a3b8" />
+            <line x1={pad.left} y1={zeroY} x2={width - pad.right} y2={zeroY} stroke="#94a3b8" />
+  
+            {xLabels.map((lbl, idx) => (
+              <text
+                key={`${lbl}-${idx}`}
+                x={xPos(idx)}
+                y={height - 12}
+                textAnchor="middle"
+                fontSize="12"
+                fontWeight="600"
+                fill="#475569"
+              >
+                {lbl}
+              </text>
+            ))}
+  
+            {series.map((s, sIdx) => {
+              const color = PALETTE[sIdx % PALETTE.length];
+              const pts = s.values.map((v, i) => `${xPos(i).toFixed(1)},${yPos(v).toFixed(1)}`).join(" ");
+              return (
+                <g key={`${s.name}-${sIdx}`}>
+                  {s.values.length >= 2 && (
+                    <polyline fill="none" stroke={color} strokeWidth="2.4" points={pts} strokeLinejoin="round" />
+                  )}
+                  {s.values.map((v, i) => (
+                    <g key={`${s.name}-${sIdx}-${i}`}>
+                      <circle cx={xPos(i)} cy={yPos(v)} r="3.6" fill="#ffffff" stroke={color} strokeWidth="2">
+                        <title>{`${s.name} (${xLabels[i] ?? `#${i + 1}`}): ${v}${data.unit ? ` ${data.unit}` : ""}`}</title>
+                      </circle>
+                    </g>
+                  ))}
+                </g>
+              );
+            })}
+          </svg>
+        </div>
         <div className="overflow-x-auto border-t border-slate-100 pt-2">
           <table className="w-full text-xs text-left">
             <thead>
@@ -256,61 +259,64 @@ function BarChartSvg({
             </span>
           ))}
         </div>
-        <svg viewBox={`0 0 ${width} ${height}`} className="w-full h-auto" role="img" aria-label={data.caption}>
-          {yTicks.map((tv, tIdx) => {
-            const y = yPos(tv);
-            return (
-              <g key={`yt-${tIdx}`}>
-                <line x1={pad.left} y1={y} x2={width - pad.right} y2={y} stroke="#e2e8f0" strokeDasharray="3 3" />
-                <text x={pad.left - 7} y={y + 3} textAnchor="end" fontSize="12" fill="#64748b">
-                  {formatTick(tv)}
-                </text>
-              </g>
-            );
-          })}
-          <line x1={pad.left} y1={pad.top} x2={pad.left} y2={height - pad.bottom} stroke="#94a3b8" />
-          <line x1={pad.left} y1={zeroY} x2={width - pad.right} y2={zeroY} stroke="#94a3b8" />
-
-          {categories.map((cat, cIdx) => {
-            const catText = String(cat ?? "");
-            const gx = pad.left + cIdx * groupW + (groupW - innerGroupW) / 2;
-            const labelText = catText.length > 14 ? `${catText.slice(0, 13)}…` : catText;
-            return (
-              <g key={`${catText}-${cIdx}`}>
-                {series.map((s, sIdx) => {
-                  const val = toFiniteNumber(s.values[cIdx], 0);
-                  const bx = gx + sIdx * (barW + barGap);
-                  const valY = yPos(val);
-                  const by = Math.min(valY, zeroY);
-                  const bh = Math.max(1, Math.abs(zeroY - valY));
-                  return (
-                    <rect
-                      key={`${catText}-${cIdx}-${s.name}-${sIdx}`}
-                      x={bx}
-                      y={by}
-                      width={barW}
-                      height={bh}
-                      rx="2"
-                      fill={PALETTE[sIdx % PALETTE.length]}
-                    >
-                      <title>{`${catText} — ${s.name}: ${val}${data.unit ? ` ${data.unit}` : ""}`}</title>
-                    </rect>
-                  );
-                })}
-                <text
-                  x={pad.left + cIdx * groupW + groupW / 2}
-                  y={height - 18}
-                  textAnchor="middle"
-                  fontSize="11"
-                  fontWeight="600"
-                  fill="#334155"
-                >
-                  {labelText}
-                </text>
-              </g>
-            );
-          })}
-        </svg>
+        {/* On a narrow phone the chart scrolls sideways so its labels stay readable. */}
+        <div className="overflow-x-auto">
+          <svg viewBox={`0 0 ${width} ${height}`} className="w-full h-auto min-w-[520px]" role="img" aria-label={data.caption}>
+            {yTicks.map((tv, tIdx) => {
+              const y = yPos(tv);
+              return (
+                <g key={`yt-${tIdx}`}>
+                  <line x1={pad.left} y1={y} x2={width - pad.right} y2={y} stroke="#e2e8f0" strokeDasharray="3 3" />
+                  <text x={pad.left - 7} y={y + 3} textAnchor="end" fontSize="12" fill="#64748b">
+                    {formatTick(tv)}
+                  </text>
+                </g>
+              );
+            })}
+            <line x1={pad.left} y1={pad.top} x2={pad.left} y2={height - pad.bottom} stroke="#94a3b8" />
+            <line x1={pad.left} y1={zeroY} x2={width - pad.right} y2={zeroY} stroke="#94a3b8" />
+  
+            {categories.map((cat, cIdx) => {
+              const catText = String(cat ?? "");
+              const gx = pad.left + cIdx * groupW + (groupW - innerGroupW) / 2;
+              const labelText = catText.length > 14 ? `${catText.slice(0, 13)}…` : catText;
+              return (
+                <g key={`${catText}-${cIdx}`}>
+                  {series.map((s, sIdx) => {
+                    const val = toFiniteNumber(s.values[cIdx], 0);
+                    const bx = gx + sIdx * (barW + barGap);
+                    const valY = yPos(val);
+                    const by = Math.min(valY, zeroY);
+                    const bh = Math.max(1, Math.abs(zeroY - valY));
+                    return (
+                      <rect
+                        key={`${catText}-${cIdx}-${s.name}-${sIdx}`}
+                        x={bx}
+                        y={by}
+                        width={barW}
+                        height={bh}
+                        rx="2"
+                        fill={PALETTE[sIdx % PALETTE.length]}
+                      >
+                        <title>{`${catText} — ${s.name}: ${val}${data.unit ? ` ${data.unit}` : ""}`}</title>
+                      </rect>
+                    );
+                  })}
+                  <text
+                    x={pad.left + cIdx * groupW + groupW / 2}
+                    y={height - 18}
+                    textAnchor="middle"
+                    fontSize="11"
+                    fontWeight="600"
+                    fill="#334155"
+                  >
+                    {labelText}
+                  </text>
+                </g>
+              );
+            })}
+          </svg>
+        </div>
         <div className="overflow-x-auto border-t border-slate-100 pt-2">
           <table className="w-full text-xs text-left">
             <thead>

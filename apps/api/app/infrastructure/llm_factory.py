@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import asyncio
 import json
 import os
 from dataclasses import dataclass, replace
@@ -206,6 +207,13 @@ class AISettingsStore:
                 except OSError:
                     pass
 
+    def _providers_with_saved_key(self) -> set[str]:
+        try:
+            providers = json.loads(self.settings_path.read_text(encoding="utf-8"))["providers"]
+            return {p_id for p_id, entry in providers.items() if entry.get("api_key")}
+        except Exception:
+            return set()
+
     def get_public_settings(self) -> dict[str, Any]:
         """Return safe settings payload with has_api_key + masked_api_key (never raw keys)."""
         raw = self.load_raw()
@@ -291,6 +299,14 @@ class AISettingsStore:
                 )
             raw["failover_order"] = normalize_failover_order(failover_order)
 
+        # Keys from `.env` stay in `.env`: only keys typed into the app are written to its settings file.
+        kept = self._providers_with_saved_key()
+        if api_key is not None and api_key.strip():
+            kept.add(prov)
+        for p_id, entry in raw["providers"].items():
+            if p_id not in kept and not entry.get("api_key_cleared"):
+                entry.pop("api_key", None)
+
         self._save_raw(raw)
         return self.get_public_settings()
 
@@ -368,6 +384,11 @@ class LLMFactory:
         )
 
 
+# The longest one grading request may take across all providers, and the pause before a retry.
+AI_DEADLINE_SECONDS = 180.0
+RETRY_DELAY_SECONDS = 1.5
+
+
 class FailoverLLMAdapter:
     """Zero-cost Auto-Failover LLM wrapper implementing LLMGraderPort.
 
@@ -409,6 +430,16 @@ class FailoverLLMAdapter:
     ) -> tuple[Any, ResolvedLLM, list[str]]:
         enabled, chain, skipped = self._build_chain(model_override=model_override)
         failures: list[tuple[ResolvedLLM, AIProviderUnavailableError]] = []
+        loop = asyncio.get_running_loop()
+        deadline = loop.time() + AI_DEADLINE_SECONDS
+
+        async def attempt(cand: ResolvedLLM):
+            try:
+                return await asyncio.wait_for(call_fn(cand), max(0.001, deadline - loop.time()))
+            except asyncio.TimeoutError:
+                raise AIProviderUnavailableError(
+                    f"{cand.provider_label} did not answer in time.", provider=cand.provider, retryable=False
+                ) from None
 
         for idx, cand in enumerate(chain):
             # If primary is an unconfigured cloud provider and failover has configured backups, skip cleanly
@@ -424,7 +455,14 @@ class FailoverLLMAdapter:
                 )
                 continue
             try:
-                result = await call_fn(cand)
+                try:
+                    result = await attempt(cand)
+                except AIProviderUnavailableError as exc:
+                    # With no other provider to move to, a brief hiccup is worth one more try.
+                    if len(chain) > 1 or not exc.retryable or int(exc.status_code) != 503:
+                        raise
+                    await asyncio.sleep(RETRY_DELAY_SECONDS)
+                    result = await attempt(cand)
                 events: list[str] = []
                 if failures:
                     fail_trace = " -> ".join(

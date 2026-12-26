@@ -410,7 +410,7 @@ erDiagram
 ```powershell
 cd apps\api
 python -m venv .venv
-.\.venv\Scripts\python.exe -m pip install -e ".[dev]"
+.\.venv\Scripts\python.exe -m pip install -e ".[dev]" -c constraints.txt
 # Optional: free British/Australian/Canadian neural Listening voices (zero API key)
 .\.venv\Scripts\python.exe -m pip install edge-tts
 .\.venv\Scripts\python.exe -m uvicorn app.main:app --host 127.0.0.1 --port 8000 --reload
@@ -431,6 +431,8 @@ Open **`http://127.0.0.1:3000/settings`** to choose your provider & auto-failove
 - **OpenRouter Free Models** (`openrouter.ai`)
 
 Keys are saved locally to gitignored `data/ai_settings.json` (or configured via `.env` copied from `.env.example`).
+
+If something goes wrong, the server's errors are kept in `data/logs/api.log`.
 
 ---
 

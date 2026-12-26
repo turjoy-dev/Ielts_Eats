@@ -79,3 +79,12 @@ def test_objective_question_grading_and_uk_us_spelling():
     assert grade_objective_question("4.30", ["4:30"], "FILL_BLANK") is True
     assert grade_objective_question("1,400", ["1400"], "FILL_BLANK") is True
     assert grade_objective_question("", ["TRUE"], "TFNG") is False
+
+
+def test_a_time_written_with_a_dot_matches_a_time_key_even_on_the_hour():
+    from app.domain.grading import grade_objective_question
+
+    for typed, key in (("7.00", "7:00"), ("7:00", "7.00"), ("4.30", "4:30"), ("7.00 pm", "7:00 pm")):
+        assert grade_objective_question(typed, [key]), (typed, key)
+    for typed, key in (("7.50", "7:00"), ("7", "7:30"), ("35", "3.5")):
+        assert not grade_objective_question(typed, [key]), (typed, key)

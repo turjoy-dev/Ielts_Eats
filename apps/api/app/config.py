@@ -13,6 +13,7 @@ AUDIO_DIR = STATE_DIR / "audio"
 AUDIO_CACHE_DIR = STATE_DIR / "audio_cache"
 BACKUP_DIR = STATE_DIR / "backups"
 AI_SETTINGS_PATH = STATE_DIR / "ai_settings.json"
+LOG_PATH = STATE_DIR / "logs" / "api.log"
 
 
 class Settings(BaseSettings):

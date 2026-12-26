@@ -115,6 +115,16 @@ export default function FullMockExamPage() {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
+  // The address names the chosen mock, so a reload opens the same one.
+  const skippedFirstAddress = useRef(false);
+  useEffect(() => {
+    if (!skippedFirstAddress.current) {
+      skippedFirstAddress.current = true; // the first value is the default, not a choice
+      return;
+    }
+    window.history.replaceState(null, "", `?mockNumber=${selectedSlotNum}`);
+  }, [selectedSlotNum]);
+
   const slots = catalog?.slots || [];
   const customBundles = catalog?.custom_bundles || [];
 
@@ -433,7 +443,7 @@ export default function FullMockExamPage() {
       </section>
 
       {error && (
-        <div className="rounded-xl border border-rose-200 bg-rose-50 px-4 py-3 text-sm text-rose-800 flex items-center gap-2">
+        <div role="alert" className="rounded-xl border border-rose-200 bg-rose-50 px-4 py-3 text-sm text-rose-800 flex items-center gap-2">
           <AlertCircle className="h-4 w-4 shrink-0" />
           <span>{error}</span>
         </div>

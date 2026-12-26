@@ -50,19 +50,22 @@ export function Tiffin({ bands, attempts, targetBand }: TiffinProps) {
     if (!root || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
 
     scopeRef.current = createScope({ root }).add(() => {
-      createTimeline({ defaults: { ease: "outExpo", duration: 620 } })
+      const timeline = createTimeline({ defaults: { ease: "outExpo", duration: 620 } })
         .add(".tiffin-tier", {
           translateY: [-46, 0],
           opacity: [0, 1],
           delay: stagger(85, { reversed: true }),
         })
         .add(".tiffin-lid", { translateY: [-54, 0], opacity: [0, 1] }, "-=420")
-        .add(".tiffin-handle", { translateY: [-26, 0], opacity: [0, 1], duration: 460 }, "-=430")
-        .add(
+        .add(".tiffin-handle", { translateY: [-26, 0], opacity: [0, 1], duration: 460 }, "-=430");
+      // A new learner has no bands yet, so there are no levels to fill.
+      if (root.querySelector(".tiffin-level")) {
+        timeline.add(
           ".tiffin-level",
           { translateY: [TIER, 0], duration: 1100, ease: "outQuart", delay: stagger(110, { reversed: true }) },
           "-=300",
         );
+      }
     });
 
     return () => scopeRef.current?.revert();

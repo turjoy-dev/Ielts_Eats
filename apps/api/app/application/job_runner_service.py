@@ -57,6 +57,32 @@ _MOCK_NUM_RE = re.compile(r"^mock_(\d{2})\.json$")
 _PRACTICE_NUM_RE = re.compile(r"^practice_(\d{2})\.json$")
 
 
+MAX_JOB_SECONDS = 6 * 60 * 60  # a job older than this is stopped, and its lock file ignored
+
+
+def _process_is_alive(pid: int) -> bool:
+    if os.name == "nt":
+        # os.kill(pid, 0) is not a harmless probe on Windows, so ask the system directly.
+        import ctypes
+
+        kernel32 = ctypes.windll.kernel32
+        handle = kernel32.OpenProcess(0x1000, False, pid)  # PROCESS_QUERY_LIMITED_INFORMATION
+        if not handle:
+            return False
+        try:
+            code = ctypes.c_ulong()
+            return bool(kernel32.GetExitCodeProcess(handle, ctypes.byref(code))) and code.value == 259  # STILL_ACTIVE
+        finally:
+            kernel32.CloseHandle(handle)
+    try:
+        os.kill(pid, 0)
+    except PermissionError:
+        return True
+    except OSError:
+        return False
+    return True
+
+
 class JobAlreadyRunningError(RuntimeError):
     """Raised when a second scaler job is requested while one is already active."""
 
@@ -141,6 +167,9 @@ class DatasetScalerJobRunner:
         self._logs: collections.deque[str] = collections.deque(maxlen=max(10, log_maxlen))
         self._process: subprocess.Popen[str] | None = None
         self._reader_thread: threading.Thread | None = None
+        # Survives a restart of the API, unlike the fields above: the job itself may still be running.
+        self._lock_path = self.data_dir / ".scaler_job.lock"
+        self._timer: threading.Timer | None = None
 
         self._state: str = "idle"  # idle | running | completed | cancelled | failed
         self._job_type: str | None = None
@@ -400,6 +429,44 @@ class DatasetScalerJobRunner:
                         self._last_error = f"Job exited with code {exit_code}"
                         self._append_log_unlocked(f"[SCALER] Build exited with code {exit_code}.")
                     self._process = None
+                    self._forget_job_unlocked(proc)
+
+    def _left_over_job_running(self) -> bool:
+        try:
+            held = json.loads(self._lock_path.read_text(encoding="utf-8"))
+            recent = time.time() - float(held["started"]) < MAX_JOB_SECONDS
+            return recent and _process_is_alive(int(held["pid"]))
+        except (OSError, ValueError, KeyError, TypeError):
+            return False
+
+    def _remember_job_unlocked(self, proc: subprocess.Popen[str]) -> None:
+        pid = getattr(proc, "pid", None)
+        if isinstance(pid, int):
+            try:
+                self._lock_path.parent.mkdir(parents=True, exist_ok=True)
+                self._lock_path.write_text(json.dumps({"pid": pid, "started": time.time()}), encoding="utf-8")
+            except OSError:
+                pass
+        self._timer = threading.Timer(MAX_JOB_SECONDS, self._stop_overdue, args=(proc,))
+        self._timer.daemon = True
+        self._timer.start()
+
+    def _forget_job_unlocked(self, proc: subprocess.Popen[str]) -> None:
+        if self._timer is not None:
+            self._timer.cancel()
+            self._timer = None
+        try:
+            if json.loads(self._lock_path.read_text(encoding="utf-8"))["pid"] == getattr(proc, "pid", None):
+                self._lock_path.unlink()
+        except (OSError, ValueError, KeyError, TypeError):
+            pass
+
+    def _stop_overdue(self, proc: subprocess.Popen[str]) -> None:
+        with self._lock:
+            if self._process is not proc:
+                return
+            self._append_log_unlocked("[SCALER] The job ran too long and is being stopped.")
+        self.stop_job()
 
     def start_job(
         self,
@@ -413,6 +480,11 @@ class DatasetScalerJobRunner:
             if self._process is not None and self._process.poll() is None:
                 raise JobAlreadyRunningError(
                     f"A dataset scaler job ('{self._job_type}') is already running. Pause or stop it before starting another."
+                )
+            if self._left_over_job_running():
+                raise JobAlreadyRunningError(
+                    "A dataset scaler job started earlier is still running. Wait for it to finish, "
+                    "or restart the computer."
                 )
 
             argv, effective_provider = self._build_command(
@@ -467,6 +539,7 @@ class DatasetScalerJobRunner:
                 raise JobValidationError(f"Failed to launch scaler process: {exc}") from exc
 
             self._process = proc
+            self._remember_job_unlocked(proc)
             reader = threading.Thread(
                 target=self._reader_loop,
                 args=(proc,),
@@ -513,6 +586,7 @@ class DatasetScalerJobRunner:
             if self._process is proc:
                 self._exit_code = proc.poll()
                 self._process = None
+                self._forget_job_unlocked(proc)
             self._state = "cancelled"
             if self._finished_at is None:
                 self._finished_at = _utcnow_iso()

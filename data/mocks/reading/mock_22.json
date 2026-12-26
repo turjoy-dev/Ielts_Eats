@@ -1,0 +1,677 @@
+{
+  "mock_number": 22,
+  "exam_standard": "2026 CD-IELTS",
+  "pool_type": "full_mock",
+  "difficulty_tier": "hard_band9",
+  "slug": "academic-full-mock-22",
+  "title": "Reading Mock 22 — Bacteria and Stomach Ulcers, the Atlantic Telegraph & the Limits of GDP",
+  "exam_track": "Academic",
+  "duration_minutes": 60,
+  "passages_json": [
+    {
+      "id": "p1",
+      "title": "Passage 1: A Germ in the Stomach: Rethinking the Cause of Ulcers (Q1–13)",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "For most of the twentieth century a patient with a peptic ulcer could expect to be told that the cause was excess acid, encouraged by worry, hurried meals, spicy food or tobacco. Treatment followed logically from this belief. It included bland diets, bed rest, antacids and, in persistent cases, surgery to remove part of the stomach or to cut the nerves that stimulate acid secretion. When drugs that sharply reduced acid production arrived in the 1970s, they healed ulcers impressively and became some of the best-selling medicines in the world. The sores, however, very often returned once the tablets were stopped, so that many people took them for years on end without ever being regarded as cured. An entire specialised industry of clinics, operations and long-term prescriptions had grown up around this understanding, and few people inside it saw any reason to question its foundations."
+        },
+        {
+          "label": "B",
+          "text": "The idea that bacteria might be involved faced an obvious objection: the stomach is a bath of hydrochloric acid, and was widely held to be effectively sterile. Scattered observers since the nineteenth century had in fact reported spiral organisms in stomach tissue, but these accounts were usually dismissed as contamination or as germs that had arrived after death. In 1979 Robin Warren, a pathologist at the Royal Perth Hospital in Western Australia, noticed curved bacteria on a biopsy and went on to find them repeatedly, lying beneath the layer of mucus that protects the stomach lining. Wherever they appeared, the tissue around them was inflamed, a pattern that Warren recorded patiently although few colleagues showed much interest."
+        },
+        {
+          "label": "C",
+          "text": "In 1981 Warren was joined by Barry Marshall, a young doctor in training who was looking for a research project. They studied biopsies from a series of patients and tried to grow the organism in the laboratory, at first without success, since the culture plates were discarded after two days, as was usual for throat swabs. The breakthrough came by accident over the Easter holiday of 1982, when plates were left in the incubator for five days and colonies appeared. The bacterium, now named Helicobacter pylori, survives in its hostile home partly by producing urease, an enzyme that generates ammonia and so neutralises the acid in its immediate surroundings. It also uses whip-like threads to burrow into the mucus, where conditions are far milder."
+        },
+        {
+          "label": "D",
+          "text": "Association did not prove causation. The germ might simply have been colonising tissue that was already damaged, and many infected people never develop an ulcer at all. Attempts to infect laboratory pigs failed. In 1984 Marshall therefore drank a culture of the organism, having first had an examination which showed a healthy stomach. Within about a week nausea and vomiting set in, and a further biopsy revealed gastritis with the bacteria present. No ulcer formed, and Marshall afterwards took antibiotics. The experiment showed that the microbe could establish itself in a healthy person and cause inflammation, which is the condition from which ulcers develop, but it was a demonstration involving a single subject rather than a proof."
+        },
+        {
+          "label": "E",
+          "text": "The more persuasive evidence came from treatment trials. If bacteria were responsible, then eliminating them should not merely heal an ulcer but stop it recurring. Studies in Australia and elsewhere found exactly this. Patients given a combination including antibiotics relapsed far less often than those whose acid was merely suppressed, and many who had suffered for years remained free of symptoms. In 1994 an expert panel convened by the United States National Institutes of Health recommended antibiotic treatment for ulcer patients found to carry the infection. Changes in everyday prescribing lagged behind, partly because doctors were slow to alter familiar habits and partly because acid-suppressing drugs still brought rapid relief. Such trials were more convincing than any single experiment because they involved many patients, compared one treatment with another and could be repeated independently by sceptical teams."
+        },
+        {
+          "label": "F",
+          "text": "The story is not quite one of a single cause replacing a mistaken one. A substantial share of ulcers occurs in people without the infection, many of them regular users of aspirin and similar painkillers, which weaken the stomach's defences. Acid remains necessary for most ulcers to form, and suppressing it is still part of treatment. Nor is the organism a simple villain. It has accompanied human beings for tens of thousands of years, and some researchers suspect that its recent disappearance from wealthy populations may be connected with changes in other disorders, though that question is unsettled. Long-standing infection does, on the other hand, raise the risk of stomach cancer considerably."
+        },
+        {
+          "label": "G",
+          "text": "Marshall and Warren received the Nobel Prize in Physiology or Medicine in 2005. Their work is often cited as a warning against dogma, and it prompted investigators to ask whether other long-lasting illnesses previously attributed to lifestyle might have an infectious element. It also illustrates how much depended on modest circumstances: a pathologist willing to take seriously something that textbooks said should not exist, a junior colleague prepared to pursue it, and a set of plates that happened to be left alone for a few extra days. None of these would have mattered, however, without the unglamorous trials that showed patients getting better and staying better."
+        }
+      ],
+      "questions": [
+        {
+          "number": 1,
+          "type": "TFNG",
+          "prompt": "Drugs that reduced acid usually produced a permanent cure.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "FALSE"
+          ],
+          "explanation": "Paragraph A: The sores very often returned once tablets stopped."
+        },
+        {
+          "number": 2,
+          "type": "TFNG",
+          "prompt": "Nobody before Warren had ever reported seeing bacteria in the stomach.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "FALSE"
+          ],
+          "explanation": "Paragraph B: Scattered observers since the nineteenth century had reported spiral organisms."
+        },
+        {
+          "number": 3,
+          "type": "TFNG",
+          "prompt": "Warren had trained as a surgeon before becoming a pathologist.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "NOT GIVEN"
+          ],
+          "explanation": "Paragraph B: No earlier training is mentioned."
+        },
+        {
+          "number": 4,
+          "type": "TFNG",
+          "prompt": "Early culture plates were thrown away too soon for colonies to appear.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "TRUE"
+          ],
+          "explanation": "Paragraph C: They were discarded after two days, but colonies needed five."
+        },
+        {
+          "number": 5,
+          "type": "TFNG",
+          "prompt": "Marshall's self-experiment resulted in an ulcer.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "FALSE"
+          ],
+          "explanation": "Paragraph D: No ulcer formed."
+        },
+        {
+          "number": 6,
+          "type": "FILL_BLANK",
+          "prompt": "The bacterium makes an ______ called urease. (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "enzyme"
+          ],
+          "explanation": "Paragraph C: Urease is an enzyme that generates ammonia."
+        },
+        {
+          "number": 7,
+          "type": "FILL_BLANK",
+          "prompt": "Attempts to infect laboratory ______ were unsuccessful. (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "pigs"
+          ],
+          "explanation": "Paragraph D: Infecting pigs failed."
+        },
+        {
+          "number": 8,
+          "type": "FILL_BLANK",
+          "prompt": "Many ulcer patients without the infection regularly take ______ or similar drugs. (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "aspirin"
+          ],
+          "explanation": "Paragraph F: They are regular users of aspirin and similar painkillers."
+        },
+        {
+          "number": 9,
+          "type": "FILL_BLANK",
+          "prompt": "Persistent infection considerably increases the danger of stomach ______. (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "cancer"
+          ],
+          "explanation": "Paragraph F: It raises the risk of stomach cancer."
+        },
+        {
+          "number": 10,
+          "type": "MCQ",
+          "prompt": "Why was the idea of stomach bacteria initially doubted?",
+          "options": [
+            "A. Ulcers were known to be inherited.",
+            "B. Antibiotics had already failed to help.",
+            "C. No microscope could detect them.",
+            "D. The environment was thought too acidic to support them."
+          ],
+          "accepted_answers": [
+            "D",
+            "D. The environment was thought too acidic to support them."
+          ],
+          "explanation": "Paragraph B: The stomach was held to be sterile."
+        },
+        {
+          "number": 11,
+          "type": "MCQ",
+          "prompt": "What was the main limitation of Marshall's experiment?",
+          "options": [
+            "A. It rested on only one person.",
+            "B. It was carried out on an unhealthy stomach.",
+            "C. No bacteria could be found afterwards.",
+            "D. It was conducted without any biopsy."
+          ],
+          "accepted_answers": [
+            "A",
+            "A. It rested on only one person."
+          ],
+          "explanation": "Paragraph D: A demonstration with a single subject."
+        },
+        {
+          "number": 12,
+          "type": "MCQ",
+          "prompt": "Which finding did most to convince others?",
+          "options": [
+            "A. Acid-suppressing drugs healed ulcers quickly.",
+            "B. Warren saw inflamed tissue.",
+            "C. Removing the bacteria greatly reduced relapse.",
+            "D. Marshall became ill within a week."
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Removing the bacteria greatly reduced relapse."
+          ],
+          "explanation": "Paragraph E: Antibiotic patients relapsed far less often."
+        },
+        {
+          "number": 13,
+          "type": "MCQ",
+          "prompt": "What point does the writer make in the final paragraph?",
+          "options": [
+            "A. Textbooks are usually reliable guides.",
+            "B. Fortunate circumstances mattered, but clinical trials were essential.",
+            "C. Lifestyle causes no illness.",
+            "D. The discovery was entirely the result of luck."
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Fortunate circumstances mattered, but clinical trials were essential."
+          ],
+          "explanation": "Paragraph G: None of these would have mattered without trials."
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "title": "Passage 2: A Cable Beneath the Ocean: The First Atlantic Telegraph (Q14–26)",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "By the middle of the nineteenth century the electric telegraph had transformed communication across Europe and eastern North America, and a short submarine line had linked Britain with France since the early 1850s. The Atlantic remained the great gap. News and commercial prices travelled between London and New York only as fast as a ship could carry them, which meant ten days or more. An American businessman, Cyrus Field, took up the project of closing the gap with little technical knowledge but remarkable persistence, raising money in Britain and the United States and securing the loan of naval vessels from both governments. The undertaking was enormous: no one had laid a line of comparable length, or in water of comparable depth, and the behaviour of electricity in such a cable was poorly understood. Many experienced observers thought the scheme reckless, and some doubted that a signal could be detected at all after travelling more than two thousand miles along a wire lying on the sea bed."
+        },
+        {
+          "label": "B",
+          "text": "A copper conductor was insulated with gutta-percha, the dried latex of a Malaysian tree, which resisted seawater far better than rubber, and the whole was armoured with iron wire. The finished cable was too heavy and bulky for any one ship of the day, so two were used. The first attempt, in 1857, ended when the line snapped a few hundred miles from Ireland. In 1858 the ships tried a new plan, meeting in mid-ocean, splicing their halves together and steaming apart towards opposite shores. After further breaks and a violent storm, the ends were landed in Ireland and Newfoundland in August of that year."
+        },
+        {
+          "label": "C",
+          "text": "The celebrations were extravagant. Queen Victoria and President James Buchanan exchanged greetings, although the Queen's message of under a hundred words took many hours to transmit, and fireworks in New York set the roof of City Hall alight. The triumph lasted only weeks. Signals, faint from the beginning, grew steadily worse, and by early September the line was dead. The chief electrician of the company, Wildman Whitehouse, a surgeon by training, had applied very high voltages in an effort to force messages through, which almost certainly damaged insulation that was already flawed by poor manufacture and by long storage in the open air."
+        },
+        {
+          "label": "D",
+          "text": "The failure led some members of the public to suspect that the whole affair had been a fraud, and investors were not eager to try again. A joint inquiry by the British government and the cable company nevertheless concluded that a durable line was entirely possible, provided that it was designed and tested on scientific principles. William Thomson, the Glasgow physicist later known as Lord Kelvin, had argued from the start that the cable should have a thicker core of purer copper and that receivers should detect very weak currents rather than rely on brute force. Thomson's mirror galvanometer, which reflected a spot of light along a scale as a tiny magnet turned, made such delicate reception practicable."
+        },
+        {
+          "label": "E",
+          "text": "Renewal was delayed by the American Civil War. When work resumed, the new cable was far more substantial, and the company was able to charter a single vessel capable of carrying the entire length: the Great Eastern, a gigantic iron steamship designed by Isambard Kingdom Brunel that had proved a commercial failure as a passenger liner. Its size and steadiness suited the new task admirably. In 1865 the cable nevertheless parted about two-thirds of the way across and sank to a depth of more than two miles, where repeated attempts to hook it failed for want of strong enough grappling gear. Field, who had by then crossed the Atlantic dozens of times in pursuit of the scheme, had to raise fresh capital after each setback."
+        },
+        {
+          "label": "F",
+          "text": "Success came in 1866. The Great Eastern laid a complete new line from Ireland to Newfoundland without serious mishap, and then returned to the position of the previous year's loss, raised the broken end, spliced it and completed a second working connection. Transmission was many times faster than in 1858. Messages remained costly, initially many pounds for a short telegram, so that early users were chiefly governments, newspapers and merchants, who compressed their words into elaborate private codes. Rates fell as further cables were laid and competition increased."
+        },
+        {
+          "label": "G",
+          "text": "The effects on commerce were considerable. Economic historians have found that differences between the price of cotton in Liverpool and in New York narrowed once the link was established and fluctuated less, because traders could respond to conditions across the ocean within a day instead of a fortnight. The episode also left a scientific legacy. The troubles of 1858 showed that engineering could not safely run ahead of theory and measurement, and they encouraged the effort to agree standard electrical units, an effort in which Thomson played a leading part. The ohm, in its early form, was among the results."
+        }
+      ],
+      "questions": [
+        {
+          "number": 14,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the correct heading for Paragraph A:",
+          "options": [
+            "i. A brief triumph followed by silence",
+            "ii. The role of the telegraph in ending the Civil War",
+            "iii. Success and its early customers",
+            "iv. Brunel's career as a designer of passenger ships",
+            "v. The challenge of bridging the last great gap",
+            "vi. Lessons drawn and a more delicate approach"
+          ],
+          "accepted_answers": [
+            "v",
+            "v. The challenge of bridging the last great gap"
+          ],
+          "explanation": "Paragraph A: The Atlantic remained unlinked and the project was vast."
+        },
+        {
+          "number": 15,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the correct heading for Paragraph C:",
+          "options": [
+            "i. A brief triumph followed by silence",
+            "ii. The role of the telegraph in ending the Civil War",
+            "iii. Success and its early customers",
+            "iv. Brunel's career as a designer of passenger ships",
+            "v. The challenge of bridging the last great gap",
+            "vi. Lessons drawn and a more delicate approach"
+          ],
+          "accepted_answers": [
+            "i",
+            "i. A brief triumph followed by silence"
+          ],
+          "explanation": "Paragraph C: Celebrations preceded the failure within weeks."
+        },
+        {
+          "number": 16,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the correct heading for Paragraph D:",
+          "options": [
+            "i. A brief triumph followed by silence",
+            "ii. The role of the telegraph in ending the Civil War",
+            "iii. Success and its early customers",
+            "iv. Brunel's career as a designer of passenger ships",
+            "v. The challenge of bridging the last great gap",
+            "vi. Lessons drawn and a more delicate approach"
+          ],
+          "accepted_answers": [
+            "vi",
+            "vi. Lessons drawn and a more delicate approach"
+          ],
+          "explanation": "Paragraph D: The inquiry and Thomson's methods pointed the way."
+        },
+        {
+          "number": 17,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the correct heading for Paragraph F:",
+          "options": [
+            "i. A brief triumph followed by silence",
+            "ii. The role of the telegraph in ending the Civil War",
+            "iii. Success and its early customers",
+            "iv. Brunel's career as a designer of passenger ships",
+            "v. The challenge of bridging the last great gap",
+            "vi. Lessons drawn and a more delicate approach"
+          ],
+          "accepted_answers": [
+            "iii",
+            "iii. Success and its early customers"
+          ],
+          "explanation": "Paragraph F: The 1866 line worked and early users are described."
+        },
+        {
+          "number": 18,
+          "type": "TFNG",
+          "prompt": "The 1857 cable broke before it had reached halfway across the ocean.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "TRUE"
+          ],
+          "explanation": "Paragraph B: It snapped a few hundred miles from Ireland."
+        },
+        {
+          "number": 19,
+          "type": "TFNG",
+          "prompt": "Whitehouse's high voltages are believed to have harmed the insulation.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "TRUE"
+          ],
+          "explanation": "Paragraph C: They almost certainly damaged flawed insulation."
+        },
+        {
+          "number": 20,
+          "type": "TFNG",
+          "prompt": "Field invested more of his own money than any other backer.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "NOT GIVEN"
+          ],
+          "explanation": "Paragraph A: He raised money, but relative shares are not given."
+        },
+        {
+          "number": 21,
+          "type": "FILL_BLANK",
+          "prompt": "The conductor was insulated with a tree latex called ______. (NO MORE THAN TWO WORDS)",
+          "options": [],
+          "accepted_answers": [
+            "gutta-percha",
+            "gutta percha"
+          ],
+          "explanation": "Paragraph B: Gutta-percha resisted seawater."
+        },
+        {
+          "number": 22,
+          "type": "FILL_BLANK",
+          "prompt": "Thomson's instrument used a moving spot of ______ to reveal weak currents. (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "light"
+          ],
+          "explanation": "Paragraph D: The mirror galvanometer reflected a spot of light."
+        },
+        {
+          "number": 23,
+          "type": "FILL_BLANK",
+          "prompt": "Price differences for ______ between two ports became smaller after the link. (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "cotton"
+          ],
+          "explanation": "Paragraph G: Cotton prices in Liverpool and New York converged."
+        },
+        {
+          "number": 24,
+          "type": "MCQ",
+          "prompt": "What change of method was adopted in 1858?",
+          "options": [
+            "A. The cable was left without armour.",
+            "B. Laying began from France.",
+            "C. The ships began laying from the middle of the ocean.",
+            "D. A single ship carried the whole cable."
+          ],
+          "accepted_answers": [
+            "C",
+            "C. The ships began laying from the middle of the ocean."
+          ],
+          "explanation": "Paragraph B: They met in mid-ocean and steamed apart."
+        },
+        {
+          "number": 25,
+          "type": "MCQ",
+          "prompt": "Why was the Great Eastern suitable?",
+          "options": [
+            "A. It could work only in shallow water.",
+            "B. It could hold the whole cable and was stable.",
+            "C. It was the fastest passenger liner.",
+            "D. It had been built specially for cable laying."
+          ],
+          "accepted_answers": [
+            "B",
+            "B. It could hold the whole cable and was stable."
+          ],
+          "explanation": "Paragraph E: It could carry the entire length and was steady."
+        },
+        {
+          "number": 26,
+          "type": "MCQ",
+          "prompt": "What happened in 1866?",
+          "options": [
+            "A. Two working connections were eventually obtained.",
+            "B. The 1865 cable was abandoned for ever.",
+            "C. Messages became free to newspapers.",
+            "D. The cable broke two-thirds of the way."
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Two working connections were eventually obtained."
+          ],
+          "explanation": "Paragraph F: A new line was laid and the old one completed."
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "title": "Passage 3: Counting What Counts: The Case For and Against GDP (Q27–40)",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Few numbers receive as much attention as gross domestic product. A change of a few tenths of a percentage point can dominate the news, unsettle markets and decide the reputation of a government. GDP measures the market value of the final goods and services produced within an economy over a period, and as a measure of that particular thing it is a considerable achievement of statistics. Developed in its modern form during the 1930s and 1940s, it gave governments for the first time a coherent view of whether an economy was contracting and by how much. My quarrel is not with the calculation. It is with the habit of treating the result as a verdict on whether a society is doing well. It is quoted by finance ministers as though it settled whether their policies had worked, and by their opponents as though it settled the opposite."
+        },
+        {
+          "label": "B",
+          "text": "The omissions are familiar. A parent who cares for a child at home adds nothing to GDP, whereas the same work performed by a paid childminder does. A forest contributes when its timber is sold, but its loss as a store of carbon or a shelter for wildlife is not deducted. Money spent cleaning up an oil spill counts as output. So does spending on locks and alarms that would be unnecessary in a safer town. Simon Kuznets, who did more than anyone to construct the early national accounts, cautioned that the welfare of a nation could scarcely be inferred from a measurement of its income. The warning has been quoted often and heeded rarely."
+        },
+        {
+          "label": "C",
+          "text": "Averages conceal as well. An economy can grow while most households stand still, if the gains accrue to a small group at the top. Median income, the figure for the household in the middle, often tells a quite different story from output per head. Nor does GDP readily capture improvements that cost little or nothing. A great many services that people value highly are now provided free at the point of use, and their contribution to living standards appears faintly, if at all. In this respect the measure may understate progress just as in others it overstates it, a point that its fiercest critics are reluctant to concede."
+        },
+        {
+          "label": "D",
+          "text": "The most common proposal is to replace GDP with a single broader index combining income with health, education, environmental quality and perhaps reported happiness. I understand the appeal, but I think it mistaken. Any such index must decide how much a year of life expectancy is worth against a tonne of emissions or a point of life satisfaction. These weights are not technical facts awaiting discovery; they are political judgements, and burying them inside one number hides them from the people entitled to argue about them. A government could improve its score while something its citizens cared about deeply grew worse, and the headline would never show it."
+        },
+        {
+          "label": "E",
+          "text": "A better course is a small set of indicators reported side by side and given equal prominence. I would include median disposable income, healthy life expectancy, the share of people living in poverty, a measure of the condition of natural assets and net saving, which shows whether present consumption is running down what future generations will inherit. The list could be debated, and should be, but it must be short, for a dashboard with sixty dials informs no one. New Zealand and several other countries have experimented with frameworks of this kind in setting budgets, with results that are promising in places though too recent to be judged. Several of these are already produced by national statistical offices, so that the chief task is to publish them together and to treat a fall in any one of them as news."
+        },
+        {
+          "label": "F",
+          "text": "The objection from practical people is that attention is scarce and that markets and ministers will always gravitate to one figure. This may be true. Yet statistical habits are not laws of nature. Unemployment and inflation already share the stage with growth, and no one finds three numbers impossibly confusing. What gives a figure its authority is regular, timely and trusted publication. Much environmental and social data appears years late, which guarantees that it arrives after decisions have been made. Investment in faster collection would do more for good policy than any number of new indices announced with fanfare and then forgotten."
+        },
+        {
+          "label": "G",
+          "text": "None of this requires hostility to economic growth. Higher output has financed hospitals, shortened working hours and lifted hundreds of millions out of destitution, and those who speak lightly of it have usually not had to live without it. The purpose of looking beyond GDP is not to deny its usefulness but to restore it to its proper place, as one important measure of activity among several measures of how lives are going. A thermometer is indispensable to a doctor. A doctor who consulted nothing else would still be a poor one, and no patient would think that an argument against thermometers."
+        }
+      ],
+      "questions": [
+        {
+          "number": 27,
+          "type": "YNNG",
+          "prompt": "The way GDP is calculated is the writer's main complaint.",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "NO"
+          ],
+          "explanation": "Paragraph A: The quarrel is not with the calculation."
+        },
+        {
+          "number": 28,
+          "type": "YNNG",
+          "prompt": "Kuznets's warning has had little practical influence.",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "YES"
+          ],
+          "explanation": "Paragraph B: It has been heeded rarely."
+        },
+        {
+          "number": 29,
+          "type": "YNNG",
+          "prompt": "In some respects GDP may make progress look smaller than it is.",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "YES"
+          ],
+          "explanation": "Paragraph C: It may understate progress."
+        },
+        {
+          "number": 30,
+          "type": "YNNG",
+          "prompt": "New Zealand's budget framework has clearly succeeded.",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "NO"
+          ],
+          "explanation": "Paragraph E: Results are too recent to be judged."
+        },
+        {
+          "number": 31,
+          "type": "YNNG",
+          "prompt": "Economists are more attached to GDP than politicians are.",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "NOT GIVEN"
+          ],
+          "explanation": "Paragraph F: Markets and ministers are mentioned without this comparison."
+        },
+        {
+          "number": 32,
+          "type": "FILL_BLANK",
+          "prompt": "GDP rises when childcare is done by a paid ______ but not by a parent. (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "childminder"
+          ],
+          "explanation": "Paragraph B: Paid work by a childminder counts."
+        },
+        {
+          "number": 33,
+          "type": "FILL_BLANK",
+          "prompt": "The income of the household in the middle is called ______ income. (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "median"
+          ],
+          "explanation": "Paragraph C: Median income is the middle household."
+        },
+        {
+          "number": 34,
+          "type": "FILL_BLANK",
+          "prompt": "Net ______ indicates whether current consumption is depleting future inheritance. (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "saving"
+          ],
+          "explanation": "Paragraph E: Net saving shows this."
+        },
+        {
+          "number": 35,
+          "type": "FILL_BLANK",
+          "prompt": "A dashboard must be ______ in order to inform anyone. (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "short"
+          ],
+          "explanation": "Paragraph E: It must be short."
+        },
+        {
+          "number": 36,
+          "type": "MCQ",
+          "prompt": "What do the examples of the oil spill and alarms illustrate?",
+          "options": [
+            "A. Environmental damage is deducted from GDP.",
+            "B. Unpaid work is counted as production.",
+            "C. Safety is excluded from all statistics.",
+            "D. Spending caused by harm can raise measured output."
+          ],
+          "accepted_answers": [
+            "D",
+            "D. Spending caused by harm can raise measured output."
+          ],
+          "explanation": "Paragraph B: Such spending counts as output."
+        },
+        {
+          "number": 37,
+          "type": "MCQ",
+          "prompt": "Why does the writer reject a single composite index?",
+          "options": [
+            "A. It would ignore health entirely.",
+            "B. It would be published too often.",
+            "C. It would conceal disputed value judgements.",
+            "D. It would be too difficult to calculate."
+          ],
+          "accepted_answers": [
+            "C",
+            "C. It would conceal disputed value judgements."
+          ],
+          "explanation": "Paragraph D: Weights are political judgements buried in one number."
+        },
+        {
+          "number": 38,
+          "type": "MCQ",
+          "prompt": "What does the writer say gives a statistic its influence?",
+          "options": [
+            "A. being released regularly, promptly and reliably",
+            "B. being announced with great publicity",
+            "C. being chosen by markets",
+            "D. combining many different fields"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. being released regularly, promptly and reliably"
+          ],
+          "explanation": "Paragraph F: Regular, timely and trusted publication."
+        },
+        {
+          "number": 39,
+          "type": "MCQ",
+          "prompt": "What is the writer's attitude to growth?",
+          "options": [
+            "A. It has mainly increased destitution.",
+            "B. It has brought real benefits and should not be dismissed.",
+            "C. It should be halted to protect nature.",
+            "D. It is the only worthwhile aim."
+          ],
+          "accepted_answers": [
+            "B",
+            "B. It has brought real benefits and should not be dismissed."
+          ],
+          "explanation": "Paragraph G: Higher output has financed hospitals and reduced poverty."
+        },
+        {
+          "number": 40,
+          "type": "MCQ",
+          "prompt": "What is the purpose of the comparison with a thermometer?",
+          "options": [
+            "A. to claim that one indicator is enough",
+            "B. to argue that GDP should be abandoned",
+            "C. to suggest that medicine is better measured than the economy",
+            "D. to show that a useful measure can still be insufficient alone"
+          ],
+          "accepted_answers": [
+            "D",
+            "D. to show that a useful measure can still be insufficient alone"
+          ],
+          "explanation": "Paragraph G: Indispensable but not sufficient."
+        }
+      ]
+    }
+  ]
+}

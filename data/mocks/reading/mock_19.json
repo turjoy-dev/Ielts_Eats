@@ -1,0 +1,677 @@
+{
+  "mock_number": 19,
+  "exam_standard": "2026 CD-IELTS",
+  "pool_type": "full_mock",
+  "difficulty_tier": "hard_band9",
+  "slug": "academic-full-mock-19",
+  "title": "Reading Mock 19 — Svalbard Seed Vault, Linear B Decipherment & the Case for De-Extinction",
+  "exam_track": "Academic",
+  "duration_minutes": 60,
+  "passages_json": [
+    {
+      "id": "p1",
+      "title": "Passage 1: Deep-Frozen Insurance at the Svalbard Global Seed Vault (Q1–13)",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "On the Arctic island of Spitsbergen, a concrete portal protrudes from a mountainside above the settlement of Longyearbyen. Behind it, a tunnel of more than one hundred metres leads to storage chambers cut into sandstone, where sealed foil packets of seed are held at minus eighteen degrees Celsius. The Global Seed Vault opened in February 2008. It is frequently portrayed as a refuge from which humanity would replant the world after some planetary catastrophe, yet its everyday purpose is far more prosaic. National and international gene banks, which carry out the actual work of conserving crop diversity, are vulnerable to equipment failure, funding cuts, flooding, fire and war. The vault exists to hold duplicates of their collections, so that a local accident need not become a permanent loss."
+        },
+        {
+          "label": "B",
+          "text": "The legal arrangement behind the facility resembles a safe-deposit box more than a museum or library. Depositing institutions retain ownership of everything they send. Norway owns the building and the Nordic Genetic Resource Center manages its operation, while the Crop Trust, an international organisation, helps to finance running costs and assists poorer gene banks in preparing shipments. Staff do not open the boxes, and no scientist conducts breeding or germination work inside the mountain. Only the institution that deposited a box may withdraw it. This so-called black box system reassured governments that handing over samples would not mean surrendering control of nationally important genetic material, a concern that had complicated earlier efforts at international cooperation."
+        },
+        {
+          "label": "C",
+          "text": "The site was chosen for several reasons. Surrounding permafrost keeps the rock well below freezing, so that even if the refrigeration plant failed, temperatures inside would rise only slowly. The chambers lie high enough above sea level to remain dry under pessimistic projections of future ocean rise, and the region is geologically stable. Svalbard is remote, but it is served by scheduled flights, which makes delivery practicable. Remoteness has not eliminated every problem. In 2017 unusually warm weather and heavy rain sent water into the entrance section of the access tunnel. The seeds were not affected, but the episode prompted improvements to drainage and waterproofing that cast doubt on the assumption that the landscape would protect itself indefinitely."
+        },
+        {
+          "label": "D",
+          "text": "Cold storage slows the ageing of seed without stopping it. Each species loses viability at its own rate, governed largely by moisture content and temperature. Seeds are therefore dried carefully before being sealed. Some cereals may remain capable of germination for centuries or longer under such conditions, whereas others, including certain vegetables, decline within decades. Responsibility for monitoring this decline rests with the depositors, who test their own reference stocks and, when germination falls, grow fresh plants, harvest new seed and send replacements. A deposit is consequently not a single act but the start of a continuing obligation, and an underfunded gene bank may struggle to meet it."
+        },
+        {
+          "label": "E",
+          "text": "The value of the arrangement was demonstrated sooner than its designers had anticipated. The International Center for Agricultural Research in the Dry Areas had maintained an important collection of wheat, barley, lentil and chickpea near Aleppo. As the Syrian conflict made normal work there impossible, the centre requested the return of material it had deposited at Svalbard, and the first withdrawal took place in 2015. Researchers used the samples to rebuild working collections at facilities in Morocco and Lebanon, and later deposited newly multiplied seed back in the vault. Many of the varieties involved are adapted to heat and drought, traits that plant breeders increasingly seek."
+        },
+        {
+          "label": "F",
+          "text": "Critics note that the vault cannot safeguard all agricultural diversity. Crops such as banana, cassava and potato are often propagated from cuttings or tubers rather than true seed, and many tropical trees produce seed that dies when dried. These must be conserved as living plants, as tissue cultures or frozen in liquid nitrogen. Others argue that storing seed apart from the fields in which it evolved halts its adaptation to changing pests and climates, and that support for farmers who continue to grow traditional varieties deserves equal attention. The vault's defenders rarely dispute either point. They maintain instead that it was never intended to be a complete solution, merely an inexpensive safeguard within a much larger system."
+        },
+        {
+          "label": "G",
+          "text": "Running the facility is comparatively cheap, which is part of its appeal to governments and donors. No permanent staff need to be stationed inside, and the doors are opened for incoming deposits only on a small number of occasions each year. Boxes are scanned on arrival, much as luggage is at an airport, and are then stacked on metal shelving according to the institution that sent them. Over the years, deposits have arrived from genebanks on every inhabited continent, ranging from large international research centres to modest national collections and, more recently, indigenous communities. The vault has room for several million samples, considerably more than it currently holds. Capacity, then, is not the factor likely to limit its usefulness; the harder task is persuading and enabling more institutions to prepare duplicates worth sending."
+        }
+      ],
+      "questions": [
+        {
+          "number": 1,
+          "type": "TFNG",
+          "prompt": "The vault's main day-to-day function is to back up collections held by gene banks elsewhere.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "TRUE"
+          ],
+          "explanation": "Paragraph A: The vault holds duplicates of gene-bank collections so that a local accident need not become a permanent loss."
+        },
+        {
+          "number": 2,
+          "type": "TFNG",
+          "prompt": "Ownership of deposited samples passes to Norway once they are stored in the mountain.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "FALSE"
+          ],
+          "explanation": "Paragraph B: Depositing institutions retain ownership of everything they send."
+        },
+        {
+          "number": 3,
+          "type": "TFNG",
+          "prompt": "The Crop Trust pays the whole of the vault's annual running costs.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "NOT GIVEN"
+          ],
+          "explanation": "Paragraph B: The Crop Trust helps to finance running costs, but no share is stated."
+        },
+        {
+          "number": 4,
+          "type": "TFNG",
+          "prompt": "The water that entered the tunnel in 2017 damaged a number of seed samples.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "FALSE"
+          ],
+          "explanation": "Paragraph C: The seeds were not affected."
+        },
+        {
+          "number": 5,
+          "type": "TFNG",
+          "prompt": "Vegetable seeds are tested for germination more often than cereal seeds are.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "NOT GIVEN"
+          ],
+          "explanation": "Paragraph D: Rates of decline differ, but no testing frequency is compared."
+        },
+        {
+          "number": 6,
+          "type": "FILL_BLANK",
+          "prompt": "If cooling equipment broke down, the ______ around the chambers would slow any warming. (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "permafrost"
+          ],
+          "explanation": "Paragraph C: Surrounding permafrost keeps the rock well below freezing."
+        },
+        {
+          "number": 7,
+          "type": "FILL_BLANK",
+          "prompt": "Before being sealed, seeds are carefully ______. (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "dried"
+          ],
+          "explanation": "Paragraph D: Seeds are dried carefully before being sealed."
+        },
+        {
+          "number": 8,
+          "type": "FILL_BLANK",
+          "prompt": "The arrangement under which boxes stay unopened is known as the ______ system. (NO MORE THAN TWO WORDS)",
+          "options": [],
+          "accepted_answers": [
+            "black box"
+          ],
+          "explanation": "Paragraph B: It is called the black box system."
+        },
+        {
+          "number": 9,
+          "type": "FILL_BLANK",
+          "prompt": "Crops multiplied from cuttings or ______ cannot easily be stored in the vault. (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "tubers"
+          ],
+          "explanation": "Paragraph F: Banana, cassava and potato are often propagated from cuttings or tubers."
+        },
+        {
+          "number": 10,
+          "type": "MCQ",
+          "prompt": "Why does the writer compare the vault to a safe-deposit box?",
+          "options": [
+            "A. A fee is charged for every withdrawal.",
+            "B. Those who place material there keep control over it.",
+            "C. Visitors may inspect the contents by appointment.",
+            "D. The building is guarded by armed staff."
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Those who place material there keep control over it."
+          ],
+          "explanation": "Paragraph B: Ownership and the right of withdrawal remain with the depositor."
+        },
+        {
+          "number": 11,
+          "type": "MCQ",
+          "prompt": "What does the writer suggest about a deposit of seed?",
+          "options": [
+            "A. It removes the need for a reference collection.",
+            "B. It is checked regularly by staff inside the mountain.",
+            "C. It guarantees germination for several centuries.",
+            "D. It creates a commitment that continues over time."
+          ],
+          "accepted_answers": [
+            "D",
+            "D. It creates a commitment that continues over time."
+          ],
+          "explanation": "Paragraph D: A deposit is the start of a continuing obligation."
+        },
+        {
+          "number": 12,
+          "type": "MCQ",
+          "prompt": "What happened after material was withdrawn in 2015?",
+          "options": [
+            "A. Breeders found that the seed could no longer germinate.",
+            "B. The collection was taken back to its original site near Aleppo.",
+            "C. Fresh seed grown from it was eventually returned to the vault.",
+            "D. Morocco assumed legal ownership of the samples."
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Fresh seed grown from it was eventually returned to the vault."
+          ],
+          "explanation": "Paragraph E: Newly multiplied seed was later deposited back in the vault."
+        },
+        {
+          "number": 13,
+          "type": "MCQ",
+          "prompt": "How do supporters of the vault respond to its critics?",
+          "options": [
+            "A. They accept the limitations but stress that it was designed to play a modest role.",
+            "B. They claim that farmers' fields are a poor place to conserve varieties.",
+            "C. They argue that tissue culture is unnecessary.",
+            "D. They deny that stored seed stops adapting."
+          ],
+          "accepted_answers": [
+            "A",
+            "A. They accept the limitations but stress that it was designed to play a modest role."
+          ],
+          "explanation": "Paragraph F: Defenders rarely dispute either point and call it an inexpensive safeguard."
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "title": "Passage 2: Reading the Tablets: How Linear B Was Deciphered (Q14–26)",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "When the British archaeologist Arthur Evans began excavating at Knossos on Crete in 1900, he soon uncovered clay tablets incised with unfamiliar signs. He distinguished two related systems, which he called Linear A and Linear B. Evans was convinced that the civilisation he had revealed, which he named Minoan, had been culturally independent of mainland Greece and indeed dominant over it. It followed, in his view, that the language of the tablets could not be Greek. So great was his authority that this assumption shaped scholarship for decades, even after large numbers of Linear B tablets were found on the mainland at Pylos in 1939. Evans published only part of the Knossos material in his lifetime, which further restricted what others could attempt."
+        },
+        {
+          "label": "B",
+          "text": "Decipherment faced an unusually severe obstacle, for neither the script nor the language was known, and there was no bilingual text of the kind that had assisted the reading of Egyptian hieroglyphs. What investigators did have were internal clues. The number of distinct signs, roughly eighty-seven, was too large for an alphabet but far too small for a system in which each sign stood for a whole word. The most economical explanation was a syllabary, in which each sign represents a syllable. Short vertical strokes evidently separated words, and accompanying pictorial symbols and numerals showed that many tablets were inventories of goods, animals and people. Such observations revealed nothing about pronunciation, but they defined the kind of puzzle that had to be solved."
+        },
+        {
+          "label": "C",
+          "text": "The crucial groundwork was laid by Alice Kober, a classicist at Brooklyn College in New York. Refusing to guess at the underlying language, Kober recorded sign frequencies and positions on tens of thousands of hand-cut index cards, some made from church bulletins and library checkout slips during wartime paper shortages. Kober showed that certain words appeared in sets of three related forms, which indicated that the language was inflected, changing its word endings according to grammatical function. From these sets, later nicknamed Kober's triplets, it could be inferred that particular pairs of signs shared a consonant but differed in vowel, while others shared a vowel. Kober died in 1950, two years before the solution was found."
+        },
+        {
+          "label": "D",
+          "text": "Michael Ventris, an architect by profession who had been fascinated by the problem since hearing Evans lecture when still a schoolboy, extended this method. He arranged the signs in a grid whose rows and columns grouped those that appeared to share consonants or vowels, without assigning any actual sounds. He circulated his reasoning to other researchers in a series of working notes. In 1952, as an experiment, he tried giving a few values to the grid on the supposition that some frequent words on Cretan tablets were local place names. Names such as that of Knossos itself emerged. Once those values were entered, the grid constrained many others, and recognisable words began to appear. Ventris had expected the language to be related to Etruscan; to his own surprise, it proved to be an early form of Greek."
+        },
+        {
+          "label": "E",
+          "text": "Ventris announced the result in a radio broadcast and subsequently collaborated with John Chadwick, a Cambridge philologist with expertise in early Greek dialects, who could explain why the forms differed so much from classical spelling. The script was an awkward instrument for Greek: it frequently omitted consonants at the ends of syllables, so that a single written form could be read in several ways. Sceptics objected that such latitude allowed almost any reading to be manufactured. Their doubts were substantially answered in 1953, when a newly cleaned tablet from Pylos was found to list vessels with differing numbers of handles. Read with Ventris's values, the word beside each drawing matched the number of handles depicted."
+        },
+        {
+          "label": "F",
+          "text": "The decipherment altered the history of the Aegean. It demonstrated that Greek speakers administered Knossos in its later phase and pushed the written record of the language back by several centuries before Homer. The content of the tablets, however, disappointed anyone hoping for poetry or royal chronicles. They record rations, flocks, chariot parts and offerings, kept by palace scribes apparently for no longer than a single year. Their survival is accidental, since the fires that destroyed the buildings baked the unfired clay. Linear A, written in many of the same signs, can be partly sounded out by borrowing Linear B values, but the language it conveys remains unidentified."
+        },
+        {
+          "label": "G",
+          "text": "The episode also illustrates how discoveries of this kind are rarely the work of one mind, although popular accounts long suggested otherwise. Ventris was generous in circulating his ideas, yet Kober's contribution was for many years mentioned only briefly, if at all, and only later did historians working through her surviving papers make clear how far she had advanced. Emmett Bennett, an American scholar, had meanwhile performed the unglamorous but essential task of establishing which marks were genuinely different signs and which were merely variations in handwriting. Without a reliable sign list, neither frequency counts nor grids could have been trusted. Ventris himself did not live to see the field he had opened mature: he was killed in a road accident in 1956, at the age of thirty-four, shortly before the major account he had written with Chadwick was published."
+        }
+      ],
+      "questions": [
+        {
+          "number": 14,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the correct heading for Paragraph A:",
+          "options": [
+            "i. An influential assumption that held back progress",
+            "ii. Doubts overcome by an independent test",
+            "iii. Clues available from the writing itself",
+            "iv. Patient analysis that avoided guesswork",
+            "v. The role of bilingual inscriptions in the breakthrough",
+            "vi. Why the excavation at Knossos was abandoned"
+          ],
+          "accepted_answers": [
+            "i",
+            "i. An influential assumption that held back progress"
+          ],
+          "explanation": "Paragraph A: Evans's belief that the language could not be Greek shaped scholarship for decades."
+        },
+        {
+          "number": 15,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the correct heading for Paragraph B:",
+          "options": [
+            "i. An influential assumption that held back progress",
+            "ii. Doubts overcome by an independent test",
+            "iii. Clues available from the writing itself",
+            "iv. Patient analysis that avoided guesswork",
+            "v. The role of bilingual inscriptions in the breakthrough",
+            "vi. Why the excavation at Knossos was abandoned"
+          ],
+          "accepted_answers": [
+            "iii",
+            "iii. Clues available from the writing itself"
+          ],
+          "explanation": "Paragraph B: Sign totals, word dividers and numerals were internal evidence."
+        },
+        {
+          "number": 16,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the correct heading for Paragraph C:",
+          "options": [
+            "i. An influential assumption that held back progress",
+            "ii. Doubts overcome by an independent test",
+            "iii. Clues available from the writing itself",
+            "iv. Patient analysis that avoided guesswork",
+            "v. The role of bilingual inscriptions in the breakthrough",
+            "vi. Why the excavation at Knossos was abandoned"
+          ],
+          "accepted_answers": [
+            "iv",
+            "iv. Patient analysis that avoided guesswork"
+          ],
+          "explanation": "Paragraph C: Kober recorded patterns without guessing the language."
+        },
+        {
+          "number": 17,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the correct heading for Paragraph E:",
+          "options": [
+            "i. An influential assumption that held back progress",
+            "ii. Doubts overcome by an independent test",
+            "iii. Clues available from the writing itself",
+            "iv. Patient analysis that avoided guesswork",
+            "v. The role of bilingual inscriptions in the breakthrough",
+            "vi. Why the excavation at Knossos was abandoned"
+          ],
+          "accepted_answers": [
+            "ii",
+            "ii. Doubts overcome by an independent test"
+          ],
+          "explanation": "Paragraph E: The vessel tablet confirmed values derived beforehand."
+        },
+        {
+          "number": 18,
+          "type": "TFNG",
+          "prompt": "The Linear B tablets found at Pylos quickly persuaded most scholars that the language was Greek.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "FALSE"
+          ],
+          "explanation": "Paragraph A: The assumption shaped scholarship for decades even after the 1939 finds."
+        },
+        {
+          "number": 19,
+          "type": "TFNG",
+          "prompt": "Kober travelled to Crete to study the original tablets.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "NOT GIVEN"
+          ],
+          "explanation": "Paragraph C: Kober's card analysis is described but no travel is mentioned."
+        },
+        {
+          "number": 20,
+          "type": "TFNG",
+          "prompt": "Ventris began his work on the script expecting to discover Greek.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "FALSE"
+          ],
+          "explanation": "Paragraph D: He expected a language related to Etruscan."
+        },
+        {
+          "number": 21,
+          "type": "FILL_BLANK",
+          "prompt": "Because there were about eighty-seven signs, the script was most probably a ______. (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "syllabary"
+          ],
+          "explanation": "Paragraph B: The sign count pointed to a syllabary."
+        },
+        {
+          "number": 22,
+          "type": "FILL_BLANK",
+          "prompt": "Kober's sets of three forms showed that the language was ______. (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "inflected"
+          ],
+          "explanation": "Paragraph C: The triplets indicated that the language changed word endings."
+        },
+        {
+          "number": 23,
+          "type": "FILL_BLANK",
+          "prompt": "Ventris's first experimental values were based on the idea that some common words were ______. (NO MORE THAN TWO WORDS)",
+          "options": [],
+          "accepted_answers": [
+            "place names"
+          ],
+          "explanation": "Paragraph D: He supposed frequent words were local place names."
+        },
+        {
+          "number": 24,
+          "type": "MCQ",
+          "prompt": "What was significant about the grid that Ventris constructed?",
+          "options": [
+            "A. It listed the Greek equivalent of every sign.",
+            "B. It separated Linear A signs from Linear B signs.",
+            "C. It recorded relationships between signs before any sounds were attached to them.",
+            "D. It was copied directly from a bilingual inscription."
+          ],
+          "accepted_answers": [
+            "C",
+            "C. It recorded relationships between signs before any sounds were attached to them."
+          ],
+          "explanation": "Paragraph D: The grid grouped signs without assigning actual sounds."
+        },
+        {
+          "number": 25,
+          "type": "MCQ",
+          "prompt": "Why were some scholars initially unconvinced?",
+          "options": [
+            "A. Ventris refused to publish his reasoning.",
+            "B. The spelling rules left so much room for interpretation.",
+            "C. The Pylos tablets appeared to use a different script.",
+            "D. Chadwick disagreed with the proposed values."
+          ],
+          "accepted_answers": [
+            "B",
+            "B. The spelling rules left so much room for interpretation."
+          ],
+          "explanation": "Paragraph E: Omitted consonants allowed several readings."
+        },
+        {
+          "number": 26,
+          "type": "MCQ",
+          "prompt": "What does the writer say about the surviving tablets?",
+          "options": [
+            "A. They were deliberately fired to create a permanent archive.",
+            "B. They record events across many generations.",
+            "C. They contain the earliest known Greek poetry.",
+            "D. They were preserved only because of destructive fires."
+          ],
+          "accepted_answers": [
+            "D",
+            "D. They were preserved only because of destructive fires."
+          ],
+          "explanation": "Paragraph F: The fires baked the unfired clay by accident."
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "title": "Passage 3: Should We Bring Back the Vanished? The Argument over De-Extinction (Q27–40)",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Few scientific proposals attract such instant enthusiasm as the idea of reviving extinct animals. Advances in the recovery of ancient DNA and in gene editing have moved the subject from fiction into laboratory planning, with the woolly mammoth, the passenger pigeon and the Tasmanian tiger as favoured candidates. I do not regard the ambition as absurd, and I find some of the research it has stimulated valuable. My objection is to the way it is commonly described. What is on offer is not resurrection, and the difference is more than a matter of wording, since it determines what we are entitled to expect from the money spent."
+        },
+        {
+          "label": "B",
+          "text": "The technical position is frequently misunderstood. DNA begins to degrade at death, and what survives in a frozen or museum specimen is broken into very short fragments. Researchers can assemble these by comparing them with the genome of a living relative, in the mammoth's case the Asian elephant, but gaps and uncertainties remain. The practical route is therefore to edit the cells of the living species so that they carry selected variants associated with traits such as dense hair or cold tolerance. The result would be a modified elephant. It might look convincingly shaggy, but most of its genome, its gut microbes and whatever its mother teaches it would belong to the present."
+        },
+        {
+          "label": "C",
+          "text": "Advocates reply that appearance and ecological function are what matter, and that a proxy able to do the mammoth's work would be a worthwhile achievement. The boldest version of this case holds that large grazers once maintained Arctic grasslands, and that restoring them would trample insulating snow, allowing winter cold to penetrate the soil and slow the thawing of carbon-rich permafrost. The hypothesis deserves to be tested, and small experiments with existing herbivores are a sensible way to begin. It does not follow that engineered elephants are needed. A population large enough to influence a landscape would take many decades to accumulate from an animal whose pregnancy lasts nearly two years, whereas the climate problem it is meant to address will not wait."
+        },
+        {
+          "label": "D",
+          "text": "Then there is the question of welfare, which enthusiasts tend to treat as a detail to be settled later. Cloning and related techniques have high failure rates, with many pregnancies lost and some offspring born with serious defects. Elephants are intelligent, long-lived and intensely social, and using endangered ones as surrogate mothers would be difficult to justify. Artificial wombs are sometimes offered as the answer, but no device capable of carrying a mammal of that size from embryo to birth exists. I am not convinced that a calf raised without a herd of its own kind could be said to be living well, however carefully its keepers behaved."
+        },
+        {
+          "label": "E",
+          "text": "The argument I take most seriously concerns opportunity cost. Conservation budgets are small, and each programme to create a proxy, once it moves beyond the laboratory, would require habitat, monitoring and legal protection indefinitely. Supporters answer that private investors who fund de-extinction would not otherwise have given their money to saving frogs or freshwater mussels. That may well be true of the initial research. It is much less plausible for the decades of management that follow, a burden likely to fall on public agencies already unable to protect the species in their care. The same supporters are on firmer ground when they point to spin-off benefits: genetic methods developed for these projects could help to restore lost diversity in small, inbred populations of living animals."
+        },
+        {
+          "label": "F",
+          "text": "What, then, should be done? A ban would be both unenforceable and foolish, given the usefulness of the underlying science. I would instead ask that proposals be judged as introductions of new organisms rather than as the return of old ones. That framing obliges their sponsors to say where the animals will live, who will pay for them in fifty years, what happens if they damage crops or spread disease, and why a living species could not perform the same role. A project that can answer these questions should proceed. One that relies on the glamour of undoing extinction deserves far more sceptical scrutiny than it has so far received, especially from journalists, who have too often repeated its promises without examining them."
+        },
+        {
+          "label": "G",
+          "text": "Language shapes this debate more than participants tend to admit. A company that announces the return of a lost animal will attract attention that one announcing a genetically modified version of a living animal would not, and the temptation to prefer the first description is obvious. The cost is that the public may come to believe extinction is reversible, and therefore less serious than it is. A politician weighing whether to protect a threatened wetland should not be left with the impression that anything lost there could be manufactured again later. It could not. Whatever laboratories eventually produce, the relationships a species had with its parasites, prey, competitors and landscape will not be stored in a freezer. Prevention remains far cheaper and more reliable than any attempt at reconstruction, and no announcement, however thrilling, should be allowed to obscure that."
+        }
+      ],
+      "questions": [
+        {
+          "number": 27,
+          "type": "YNNG",
+          "prompt": "The writer considers all research connected with de-extinction to be worthless.",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "NO"
+          ],
+          "explanation": "Paragraph A: Some of the research it has stimulated is called valuable."
+        },
+        {
+          "number": 28,
+          "type": "YNNG",
+          "prompt": "The word resurrection gives a misleading idea of what gene editing can deliver.",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "YES"
+          ],
+          "explanation": "Paragraph A: What is on offer is not resurrection, and the difference matters."
+        },
+        {
+          "number": 29,
+          "type": "YNNG",
+          "prompt": "The passenger pigeon would be easier to recreate than the mammoth.",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "NOT GIVEN"
+          ],
+          "explanation": "Paragraph A: Both are listed as candidates without comparison of difficulty."
+        },
+        {
+          "number": 30,
+          "type": "YNNG",
+          "prompt": "It is reasonable to begin testing the Arctic grassland idea with animals that already exist.",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "YES"
+          ],
+          "explanation": "Paragraph C: Small experiments with existing herbivores are a sensible way to begin."
+        },
+        {
+          "number": 31,
+          "type": "YNNG",
+          "prompt": "Private investors in de-extinction can be relied upon to pay for long-term management.",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "NO"
+          ],
+          "explanation": "Paragraph E: This is called much less plausible."
+        },
+        {
+          "number": 32,
+          "type": "FILL_BLANK",
+          "prompt": "A complete mammoth genome cannot simply be read from remains, because the DNA survives only as short ______. (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "fragments"
+          ],
+          "explanation": "Paragraph B: What survives is broken into very short fragments."
+        },
+        {
+          "number": 33,
+          "type": "FILL_BLANK",
+          "prompt": "Compacting ______ could let winter cold reach further into Arctic soil. (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "snow"
+          ],
+          "explanation": "Paragraph C: Trampling insulating snow lets cold penetrate."
+        },
+        {
+          "number": 34,
+          "type": "FILL_BLANK",
+          "prompt": "No artificial ______ yet exists that could carry an elephant-sized animal to birth. (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "womb",
+            "wombs"
+          ],
+          "explanation": "Paragraph D: No device of that kind exists for so large a mammal."
+        },
+        {
+          "number": 35,
+          "type": "FILL_BLANK",
+          "prompt": "Techniques from these projects might benefit small and ______ populations of living species. (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "inbred"
+          ],
+          "explanation": "Paragraph E: They could restore diversity in small, inbred populations."
+        },
+        {
+          "number": 36,
+          "type": "MCQ",
+          "prompt": "What would the edited animal most accurately be?",
+          "options": [
+            "A. an elephant altered to show certain mammoth traits",
+            "B. a mammoth carrying a few elephant genes",
+            "C. a hybrid bred naturally from two living species",
+            "D. a genetically exact copy of an extinct mammoth"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. an elephant altered to show certain mammoth traits"
+          ],
+          "explanation": "Paragraph B: The result would be a modified elephant."
+        },
+        {
+          "number": 37,
+          "type": "MCQ",
+          "prompt": "Why does the writer mention the length of elephant pregnancy?",
+          "options": [
+            "A. to compare elephants with other grazers",
+            "B. to show that an ecological effect would arrive too slowly",
+            "C. to explain why cloning often fails",
+            "D. to argue that surrogates are easy to find"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. to show that an ecological effect would arrive too slowly"
+          ],
+          "explanation": "Paragraph C: A population large enough would take many decades to build."
+        },
+        {
+          "number": 38,
+          "type": "MCQ",
+          "prompt": "What is the writer's view of concerns for animal welfare?",
+          "options": [
+            "A. They are fully answered by artificial wombs.",
+            "B. They apply only to the surrogate mothers.",
+            "C. Supporters have not given them enough weight.",
+            "D. They matter less than climate benefits."
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Supporters have not given them enough weight."
+          ],
+          "explanation": "Paragraph D: Enthusiasts treat welfare as a detail for later."
+        },
+        {
+          "number": 39,
+          "type": "MCQ",
+          "prompt": "What does the writer recommend?",
+          "options": [
+            "A. Proposals should be assessed as releases of new organisms.",
+            "B. Journalists should decide which projects proceed.",
+            "C. Governments should prohibit the research.",
+            "D. Only privately funded projects should be allowed."
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Proposals should be assessed as releases of new organisms."
+          ],
+          "explanation": "Paragraph F: Proposals should be judged as introductions of new organisms."
+        },
+        {
+          "number": 40,
+          "type": "MCQ",
+          "prompt": "Which of the following best sums up the writer's position?",
+          "options": [
+            "A. indifference, since the technology will never work",
+            "B. wholehearted support for reviving lost species",
+            "C. total opposition on moral grounds",
+            "D. qualified acceptance on condition that hard practical questions are answered"
+          ],
+          "accepted_answers": [
+            "D",
+            "D. qualified acceptance on condition that hard practical questions are answered"
+          ],
+          "explanation": "Paragraph F: A project that can answer the questions should proceed."
+        }
+      ]
+    }
+  ]
+}

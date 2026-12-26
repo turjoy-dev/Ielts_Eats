@@ -1,0 +1,676 @@
+{
+  "mock_number": 21,
+  "exam_standard": "2026 CD-IELTS",
+  "pool_type": "full_mock",
+  "difficulty_tier": "hard_band9",
+  "slug": "academic-full-mock-21",
+  "title": "Reading Mock 21 — Wegener's Drifting Continents, Fixing Nitrogen & Where Museum Objects Belong",
+  "exam_track": "Academic",
+  "duration_minutes": 60,
+  "passages_json": [
+    {
+      "id": "p1",
+      "title": "Passage 1: A Theory Ahead of Its Proof: Wegener and Continental Drift (Q1–13)",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "In January 1912 a German scientist named Alfred Wegener told a meeting of geologists in Frankfurt that the continents had not always occupied their present positions. They had once, he proposed, formed a single landmass, later called Pangaea, which had broken apart, the fragments moving slowly to where they now lie. Wegener was not the first to notice that the coasts of South America and Africa seemed to fit together. His distinction was to assemble evidence from several unrelated sciences and to argue that no other hypothesis could explain all of it at once. He set out the case at length in a book, The Origin of Continents and Oceans, first published in 1915 and revised several times. The idea struck most of those who heard it as extraordinary, for the prevailing view held that the Earth's major features had moved mainly up and down, through cooling and contraction, and that continents and ocean basins were permanent."
+        },
+        {
+          "label": "B",
+          "text": "The evidence was varied. Rock formations and mountain belts that ended abruptly at one coastline appeared to resume on the far side of an ocean. Fossils of the same land plants and freshwater reptiles occurred on continents now separated by thousands of kilometres of salt water, which such organisms could hardly have crossed. There were also traces of climate that seemed to be in the wrong places: coal formed from lush vegetation in Antarctica, and scratches left by ancient ice sheets in regions that are now tropical. All of this became intelligible if the lands had once been joined and had since travelled through different climatic zones."
+        },
+        {
+          "label": "C",
+          "text": "Geologists had their own explanations for some of these facts. Narrow land bridges, it was suggested, had once linked the continents and had subsequently sunk beneath the sea. Wegener objected that continental rock is less dense than the rock of the ocean floor and could no more founder into it than a block of wood could sink permanently in water. The argument was a strong one, but it did not win over his audience. Many specialists considered that a meteorologist, which was Wegener's principal occupation, had strayed into fields where he lacked training, and picked out whatever suited his case."
+        },
+        {
+          "label": "D",
+          "text": "The most serious objection concerned mechanism. Wegener imagined the continents ploughing through the ocean floor, driven perhaps by forces arising from the Earth's rotation or by the tidal pull of the Sun and Moon. Physicists, notably Harold Jeffreys in Britain, calculated that these forces were far too weak, and that a continent pushed through solid oceanic rock would crumble long before it had travelled any distance. These criticisms were correct. The error was to suppose that because the proposed engine could not work, the movement it was meant to explain had not occurred. In North America especially, drift came to be regarded as a somewhat disreputable idea. Jeffreys was a formidable figure whose textbook on the physics of the Earth was widely read, and his verdict that the outer shell was far too rigid to permit such wandering carried great weight for a generation."
+        },
+        {
+          "label": "E",
+          "text": "Not everyone abandoned it. Geologists working in the southern hemisphere, where the matching formations are particularly clear, remained sympathetic; the South African Alexander du Toit compiled detailed comparisons between Africa and South America. In Britain, Arthur Holmes suggested as early as the late 1920s that heat from radioactive decay might set up slow convection currents within the mantle, capable of carrying continents along. Holmes presented this as speculation, acknowledging that there was no independent way to test it, and it attracted limited attention. Wegener himself did not live to see the matter resolved, dying in 1930 during an expedition to the Greenland ice sheet."
+        },
+        {
+          "label": "F",
+          "text": "Proof eventually came from a place that neither side had been able to examine. After the Second World War, surveys using echo sounding and magnetometers mapped a chain of mountains running along the ocean floors, with a rift at its crest. In the early 1960s Harry Hess proposed that new crust was created there and spread outwards. Fred Vine and Drummond Matthews, and independently Lawrence Morley, saw how this could be tested. Lava records the direction of the Earth's magnetic field as it cools, and that field has reversed many times. A spreading floor should therefore carry parallel stripes of alternating magnetism, matching on either side of the ridge. It did. The age of the sea floor provided a further check, since rocks dredged and later drilled from it proved to be youngest near the ridges and progressively older farther away, and nowhere nearly as old as the most ancient rocks found on land."
+        },
+        {
+          "label": "G",
+          "text": "Within a few years the theory of plate tectonics had been accepted by most earth scientists. It vindicated Wegener's central claim while rejecting his account of how it happened: continents do not plough through the ocean floor but ride as passengers on larger plates that include it. The episode is sometimes cited as an example of prejudice delaying the truth, and there was certainly some. Yet the sceptics were not simply obstinate. They asked for a workable cause and decisive evidence, and when both were substantially supplied, opinion shifted with remarkable speed. Measurements from satellites now record the plates moving apart or together at rates of a few centimetres a year, roughly the speed at which fingernails grow, a confirmation that Wegener could scarcely have imagined."
+        }
+      ],
+      "questions": [
+        {
+          "number": 1,
+          "type": "TFNG",
+          "prompt": "Wegener was the first person to observe that the African and South American coastlines appear to match.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "FALSE"
+          ],
+          "explanation": "Paragraph A: He was not the first to notice the fit."
+        },
+        {
+          "number": 2,
+          "type": "TFNG",
+          "prompt": "The fossils Wegener cited included organisms unable to cross wide oceans.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "TRUE"
+          ],
+          "explanation": "Paragraph B: Land plants and freshwater reptiles could hardly have crossed salt water."
+        },
+        {
+          "number": 3,
+          "type": "TFNG",
+          "prompt": "Wegener's book was translated into English before 1920.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "NOT GIVEN"
+          ],
+          "explanation": "Paragraph A: Publication and revision are mentioned, not translation."
+        },
+        {
+          "number": 4,
+          "type": "TFNG",
+          "prompt": "Jeffreys's calculations about the forces Wegener proposed were mistaken.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "FALSE"
+          ],
+          "explanation": "Paragraph D: The criticisms were correct."
+        },
+        {
+          "number": 5,
+          "type": "TFNG",
+          "prompt": "Du Toit visited South America several times to gather material.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "NOT GIVEN"
+          ],
+          "explanation": "Paragraph E: Du Toit compiled comparisons, with no mention of visits."
+        },
+        {
+          "number": 6,
+          "type": "FILL_BLANK",
+          "prompt": "Some geologists argued that sunken land ______ had once connected the continents. (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "bridges"
+          ],
+          "explanation": "Paragraph C: Narrow land bridges had later sunk."
+        },
+        {
+          "number": 7,
+          "type": "FILL_BLANK",
+          "prompt": "Wegener replied that continental rock is less ______ than the ocean floor. (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "dense"
+          ],
+          "explanation": "Paragraph C: So it could not founder into it."
+        },
+        {
+          "number": 8,
+          "type": "FILL_BLANK",
+          "prompt": "Holmes proposed that ______ currents in the mantle could move continents. (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "convection"
+          ],
+          "explanation": "Paragraph E: Heat from radioactive decay might set up convection currents."
+        },
+        {
+          "number": 9,
+          "type": "FILL_BLANK",
+          "prompt": "Wegener died during an expedition to ______. (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "Greenland"
+          ],
+          "explanation": "Paragraph E: He died on the Greenland ice sheet."
+        },
+        {
+          "number": 10,
+          "type": "MCQ",
+          "prompt": "What was new about Wegener's approach?",
+          "options": [
+            "A. He combined findings from a number of different disciplines.",
+            "B. He discovered the first fossil evidence.",
+            "C. He studied only the shapes of coastlines.",
+            "D. He measured the movement of continents directly."
+          ],
+          "accepted_answers": [
+            "A",
+            "A. He combined findings from a number of different disciplines."
+          ],
+          "explanation": "Paragraph A: He assembled evidence from several unrelated sciences."
+        },
+        {
+          "number": 11,
+          "type": "MCQ",
+          "prompt": "Why did many specialists distrust Wegener?",
+          "options": [
+            "A. He denied that continental rock was light.",
+            "B. He had refused to publish the theory.",
+            "C. He was seen as an outsider who chose evidence selectively.",
+            "D. He relied on the work of physicists."
+          ],
+          "accepted_answers": [
+            "C",
+            "C. He was seen as an outsider who chose evidence selectively."
+          ],
+          "explanation": "Paragraph C: A meteorologist straying and picking what suited him."
+        },
+        {
+          "number": 12,
+          "type": "MCQ",
+          "prompt": "What does the writer identify as a mistake by the critics?",
+          "options": [
+            "A. ignoring the calculations of physicists",
+            "B. dismissing the movement because the suggested cause was impossible",
+            "C. assuming the Earth does not rotate",
+            "D. accepting land bridges without question"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. dismissing the movement because the suggested cause was impossible"
+          ],
+          "explanation": "Paragraph D: The engine failing did not disprove movement."
+        },
+        {
+          "number": 13,
+          "type": "MCQ",
+          "prompt": "What did the pattern of magnetic stripes demonstrate?",
+          "options": [
+            "A. that echo sounding was inaccurate",
+            "B. that continents push through the seabed",
+            "C. that the magnetic field has never changed",
+            "D. that new ocean floor had been spreading from the ridges"
+          ],
+          "accepted_answers": [
+            "D",
+            "D. that new ocean floor had been spreading from the ridges"
+          ],
+          "explanation": "Paragraph F: Matching stripes confirmed spreading."
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "title": "Passage 2: Bread from Air: The Fixation of Nitrogen (Q14–26)",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Nitrogen makes up most of the atmosphere, and every living thing requires it to build proteins and genetic material. Yet the gas is almost useless to plants and animals in the form in which it surrounds them, because its two atoms are held together by one of the strongest bonds in chemistry. Before the twentieth century, breaking that bond on any significant scale was the work of certain bacteria, some living in the root nodules of peas, beans and clover, with a small contribution from lightning. The supply of usable nitrogen in soil therefore set a limit on harvests, and farmers managed it by rotating crops and returning manure to the fields. Agricultural chemists of the nineteenth century, among them Justus von Liebig, had made clear that a shortage of any one essential element would restrict growth however plentiful the others might be, and nitrogen was very often the one in shortest supply."
+        },
+        {
+          "label": "B",
+          "text": "By the late nineteenth century that limit was causing alarm. Industrial nations depended heavily on imports of sodium nitrate mined in the Atacama Desert of Chile, supplemented by guano scraped from seabird colonies. These deposits were finite, and the same nitrates were essential for explosives. In an address of 1898 the British chemist William Crookes warned that the wheat-eating peoples faced eventual shortage unless chemists found a way to capture nitrogen from the air. He presented this not as a reason for despair but as a problem that the laboratory must solve."
+        },
+        {
+          "label": "C",
+          "text": "The solution came from Fritz Haber, working in Karlsruhe. The reaction of nitrogen with hydrogen to form ammonia presents an awkward dilemma. It releases heat, so that a low temperature favours the product, but at low temperatures it proceeds too slowly to be of any use. Haber's answer was to combine high pressure, which pushes the balance towards ammonia, with a moderately high temperature and a catalyst, and to remove the product by cooling while sending the unreacted gases round again. In 1909 he demonstrated an apparatus on a bench that produced a steady trickle of liquid ammonia. Other chemists had tried and concluded that the yields were too small to matter, and Haber's success owed much to the skill of his assistant Robert Le Rossignol, who built valves and seals able to withstand unprecedented pressures."
+        },
+        {
+          "label": "D",
+          "text": "Turning a bench demonstration into an industry fell to Carl Bosch and his colleagues at the chemical firm BASF. The difficulties were formidable. Hydrogen at high pressure and temperature attacked the steel of the reaction vessels, which became brittle and burst. Bosch's remedy was to line the pressure-bearing shell with softer iron that could be sacrificed. Meanwhile Alwin Mittasch's team carried out thousands of trials in search of a cheaper catalyst than the rare metals Haber had used, and settled on iron containing small amounts of other substances. The first full-scale plant began operating at Oppau in 1913. The work demanded compressors, instruments and materials of a kind that industry had not previously required, and many of the techniques developed at this time were later applied to the manufacture of synthetic fuels and other chemicals."
+        },
+        {
+          "label": "E",
+          "text": "The consequences were mixed from the outset. During the First World War, when a naval blockade cut Germany off from Chilean supplies, the process allowed the country to continue manufacturing explosives, and it is likely that the fighting would otherwise have ended sooner. Haber, a fervent patriot, also directed the development of poison gas. The award to him of the Nobel Prize in Chemistry for the synthesis of ammonia was for this reason received with indignation in several countries. Bosch received a share of a later Nobel Prize for high-pressure chemistry. His wife, Clara Immerwahr, herself a trained chemist, took her own life in 1915, and biographers continue to disagree about how far her death was connected with her husband's military work."
+        },
+        {
+          "label": "F",
+          "text": "The peaceful use of the process transformed agriculture, especially after 1950, when synthetic fertiliser spread alongside new cereal varieties bred to respond to it. Estimates suggest that something approaching half of the people now alive depend on food that could not have been grown without manufactured nitrogen. The cost is considerable. Making ammonia consumes on the order of one to two per cent of the world's energy, chiefly because the hydrogen is usually obtained from natural gas, a method that releases large quantities of carbon dioxide. The benefits have been unevenly spread. In parts of sub-Saharan Africa farmers can afford very little fertiliser and yields remain low, while in some regions of Europe, North America and East Asia far more is applied than crops can use."
+        },
+        {
+          "label": "G",
+          "text": "Nor does the nitrogen stay where it is put. Crops commonly absorb only around half of what is applied. The remainder washes into rivers and coastal seas, where it feeds blooms of algae whose decay strips the water of oxygen, or escapes into the air, partly as nitrous oxide, a potent greenhouse gas. Researchers are pursuing several remedies, from producing hydrogen with renewable electricity to timing applications more precisely and persuading cereals to form partnerships with nitrogen-fixing microbes. None yet offers a complete substitute for a century-old reaction. The difficulty is that the damage is diffuse and largely invisible to the individual farmer, for whom a little extra fertiliser is often a cheap insurance against a poor harvest."
+        }
+      ],
+      "questions": [
+        {
+          "number": 14,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the correct heading for Paragraph A:",
+          "options": [
+            "i. How fertiliser prices have changed since 1950",
+            "ii. The early farmers who first rotated their crops",
+            "iii. Engineering obstacles to large-scale production",
+            "iv. An abundant element that most life cannot use",
+            "v. Fears that natural sources would run out",
+            "vi. Reconciling speed with yield in the laboratory"
+          ],
+          "accepted_answers": [
+            "iv",
+            "iv. An abundant element that most life cannot use"
+          ],
+          "explanation": "Paragraph A: Atmospheric nitrogen is plentiful but unusable."
+        },
+        {
+          "number": 15,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the correct heading for Paragraph B:",
+          "options": [
+            "i. How fertiliser prices have changed since 1950",
+            "ii. The early farmers who first rotated their crops",
+            "iii. Engineering obstacles to large-scale production",
+            "iv. An abundant element that most life cannot use",
+            "v. Fears that natural sources would run out",
+            "vi. Reconciling speed with yield in the laboratory"
+          ],
+          "accepted_answers": [
+            "v",
+            "v. Fears that natural sources would run out"
+          ],
+          "explanation": "Paragraph B: Deposits were finite and Crookes warned of shortage."
+        },
+        {
+          "number": 16,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the correct heading for Paragraph C:",
+          "options": [
+            "i. How fertiliser prices have changed since 1950",
+            "ii. The early farmers who first rotated their crops",
+            "iii. Engineering obstacles to large-scale production",
+            "iv. An abundant element that most life cannot use",
+            "v. Fears that natural sources would run out",
+            "vi. Reconciling speed with yield in the laboratory"
+          ],
+          "accepted_answers": [
+            "vi",
+            "vi. Reconciling speed with yield in the laboratory"
+          ],
+          "explanation": "Paragraph C: Haber balanced temperature, pressure and catalyst."
+        },
+        {
+          "number": 17,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the correct heading for Paragraph D:",
+          "options": [
+            "i. How fertiliser prices have changed since 1950",
+            "ii. The early farmers who first rotated their crops",
+            "iii. Engineering obstacles to large-scale production",
+            "iv. An abundant element that most life cannot use",
+            "v. Fears that natural sources would run out",
+            "vi. Reconciling speed with yield in the laboratory"
+          ],
+          "accepted_answers": [
+            "iii",
+            "iii. Engineering obstacles to large-scale production"
+          ],
+          "explanation": "Paragraph D: Bosch and colleagues overcame bursting vessels and catalyst cost."
+        },
+        {
+          "number": 18,
+          "type": "TFNG",
+          "prompt": "Crookes believed that the coming shortage could not be prevented.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "FALSE"
+          ],
+          "explanation": "Paragraph B: He presented it as a problem the laboratory must solve."
+        },
+        {
+          "number": 19,
+          "type": "TFNG",
+          "prompt": "Bosch and Haber had studied at the same university.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "NOT GIVEN"
+          ],
+          "explanation": "Paragraph D: No information about their studies is given."
+        },
+        {
+          "number": 20,
+          "type": "TFNG",
+          "prompt": "Haber's Nobel Prize was welcomed internationally.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "FALSE"
+          ],
+          "explanation": "Paragraph E: It was received with indignation in several countries."
+        },
+        {
+          "number": 21,
+          "type": "FILL_BLANK",
+          "prompt": "Some nitrogen-fixing bacteria live in ______ on the roots of certain crops. (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "nodules"
+          ],
+          "explanation": "Paragraph A: They live in root nodules."
+        },
+        {
+          "number": 22,
+          "type": "FILL_BLANK",
+          "prompt": "Bosch protected the steel vessels with a lining of softer ______. (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "iron"
+          ],
+          "explanation": "Paragraph D: Softer iron could be sacrificed."
+        },
+        {
+          "number": 23,
+          "type": "FILL_BLANK",
+          "prompt": "A wartime naval ______ prevented Germany from importing nitrates. (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "blockade"
+          ],
+          "explanation": "Paragraph E: The blockade cut off Chilean supplies."
+        },
+        {
+          "number": 24,
+          "type": "MCQ",
+          "prompt": "Why is the ammonia reaction awkward?",
+          "options": [
+            "A. It absorbs heat and therefore stops.",
+            "B. Hydrogen cannot be obtained cheaply.",
+            "C. Conditions that favour the product make it form too slowly.",
+            "D. It works only with rare metals."
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Conditions that favour the product make it form too slowly."
+          ],
+          "explanation": "Paragraph C: Low temperature favours product but is too slow."
+        },
+        {
+          "number": 25,
+          "type": "MCQ",
+          "prompt": "What did Mittasch's team achieve?",
+          "options": [
+            "A. They discovered nitrates in Germany.",
+            "B. They found a less expensive catalyst.",
+            "C. They eliminated the need for high pressure.",
+            "D. They built the first bench apparatus."
+          ],
+          "accepted_answers": [
+            "B",
+            "B. They found a less expensive catalyst."
+          ],
+          "explanation": "Paragraph D: They settled on doped iron."
+        },
+        {
+          "number": 26,
+          "type": "MCQ",
+          "prompt": "What is said about applied fertiliser?",
+          "options": [
+            "A. It increases oxygen in coastal water.",
+            "B. It all eventually returns to the soil.",
+            "C. It reduces emissions of nitrous oxide.",
+            "D. Roughly half of it is commonly not taken up by crops."
+          ],
+          "accepted_answers": [
+            "D",
+            "D. Roughly half of it is commonly not taken up by crops."
+          ],
+          "explanation": "Paragraph G: Crops absorb only around half."
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "title": "Passage 3: Where Should They Rest? Museums and the Question of Return (Q27–40)",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Arguments over whether museums should return objects to their places of origin are usually conducted as a contest between two slogans. On one side it is said that great collections belong to all humanity and allow visitors to compare civilisations under one roof. On the other it is said that stolen goods should be given back, and that this settles the matter. Each contains something true. Neither helps much with the thousands of cases that are less clear than either assumes, and it is those cases that I wish to consider. I write as a frequent visitor to such museums who has gained a great deal from them and would be sorry to see them diminished, but who does not think that my enjoyment settles anything."
+        },
+        {
+          "label": "B",
+          "text": "Some things should not be in dispute. Objects seized in military raids, removed from graves or extracted under threat were not acquired in any sense that deserves respect, and the passage of a century does not launder them. The same applies with even greater force to human remains. Where a community asks for the bones of its ancestors, a museum's interest in studying them cannot outweigh that request. It is to the credit of many institutions that they now accept this, although it took far too long. Nor is it an answer that the taking was lawful under rules written by those who did the taking, for such rules tell us about the balance of power at the time and very little about consent."
+        },
+        {
+          "label": "C",
+          "text": "The universalist argument is weakest when it pretends to be disinterested. A collection in a wealthy capital may be free to enter, but it is not free to reach. Someone living near the place where an object was made may never afford the journey or obtain the visa needed to see it. To call this arrangement a service to humanity is to define humanity rather narrowly. Nor is the old claim that other countries cannot care for their heritage persuasive today; it was often an excuse, and several museums that once advanced it have themselves suffered thefts and leaks. The argument also assumes that the best place to compare civilisations happens to be in the countries that once had the means to gather them, an assumption that deserves more examination than it usually receives."
+        },
+        {
+          "label": "D",
+          "text": "Yet I cannot accept that geography alone determines rightful ownership. Objects have always travelled by trade, gift and marriage, and many were made precisely to be sent elsewhere. Modern states frequently have borders that the makers would not have recognised, so that two governments, or a government and a descendant community, may each claim to be the proper heir. A museum that hands an object to whoever asks first has not discharged its duty; it may merely have exchanged one injustice for another. Careful research into provenance is therefore not a delaying tactic, provided that it is properly funded and given a timetable."
+        },
+        {
+          "label": "E",
+          "text": "Ownership and location, moreover, need not be decided together. Title can be transferred while an object remains on loan where it is, if the new owners so wish. Objects can circulate among institutions, and some returns have been accompanied by training, joint exhibitions and shared research. The Nigerian and European discussions over the bronzes taken from Benin City in 1897 have shown how varied such arrangements can be. The important point is that the choice belongs to the rightful owner. A loan offered as a substitute for admitting ownership is quite different from a loan freely agreed after ownership has been conceded. Too often the debate is conducted as though the only possible outcomes were that an object stays for ever or vanishes into a crate, when the range of workable agreements is in fact very wide."
+        },
+        {
+          "label": "F",
+          "text": "Digital reproduction is sometimes proposed as a way out: scan the object, give the files or a replica to one party and keep the original. I think scans are a fine supplement and a poor settlement. If a copy were just as good, the holding museum would presumably be content to display it and send the original home. That it rarely offers to do so tells us what everyone involved already believes about the difference."
+        },
+        {
+          "label": "G",
+          "text": "What would a reasonable policy look like? Institutions should publish what they hold and how it was obtained, without waiting to be asked, since claimants cannot request what they do not know exists. Disputes should be heard by panels that include people independent of the museum, which ought not to be judge in its own cause. And the default burden should shift where the record shows that an object left during conquest or occupation: it should then be for the holder to show that the transfer was freely made. Such measures will not empty the galleries, as some fear. They would, however, change what it means for a museum to say that it holds something in trust. Museums have reinvented their purpose before, moving from private cabinets for the few to public institutions for the many, and there is no reason why candour about their own holdings should be beyond them."
+        }
+      ],
+      "questions": [
+        {
+          "number": 27,
+          "type": "YNNG",
+          "prompt": "The two common slogans are sufficient to resolve most disputes.",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "NO"
+          ],
+          "explanation": "Paragraph A: Neither helps much with the less clear cases."
+        },
+        {
+          "number": 28,
+          "type": "YNNG",
+          "prompt": "The passage of time can make a violent seizure acceptable.",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "NO"
+          ],
+          "explanation": "Paragraph B: A century does not launder them."
+        },
+        {
+          "number": 29,
+          "type": "YNNG",
+          "prompt": "Some returns of human remains have led to new scientific discoveries.",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "NOT GIVEN"
+          ],
+          "explanation": "Paragraph B: No discoveries resulting from returns are mentioned."
+        },
+        {
+          "number": 30,
+          "type": "YNNG",
+          "prompt": "Objects should not automatically go to whichever country now contains their place of manufacture.",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "YES"
+          ],
+          "explanation": "Paragraph D: Geography alone does not determine ownership."
+        },
+        {
+          "number": 31,
+          "type": "YNNG",
+          "prompt": "A digital copy is an adequate replacement for returning an original.",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "NO"
+          ],
+          "explanation": "Paragraph F: Scans are a poor settlement."
+        },
+        {
+          "number": 32,
+          "type": "FILL_BLANK",
+          "prompt": "For many people living where objects were made, obtaining a ______ may be an obstacle to seeing them abroad. (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "visa"
+          ],
+          "explanation": "Paragraph C: They may never obtain the visa needed."
+        },
+        {
+          "number": 33,
+          "type": "FILL_BLANK",
+          "prompt": "Research into ______ is legitimate if it has funding and a timetable. (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "provenance"
+          ],
+          "explanation": "Paragraph D: Such research is not a delaying tactic."
+        },
+        {
+          "number": 34,
+          "type": "FILL_BLANK",
+          "prompt": "Legal ______ to an object can pass to a new owner while it stays on loan. (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "title"
+          ],
+          "explanation": "Paragraph E: Title can be transferred."
+        },
+        {
+          "number": 35,
+          "type": "FILL_BLANK",
+          "prompt": "Claims should be judged by panels containing people ______ of the museum. (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "independent"
+          ],
+          "explanation": "Paragraph G: Panels should include independent members."
+        },
+        {
+          "number": 36,
+          "type": "MCQ",
+          "prompt": "What does the writer say about the claim that some countries cannot look after heritage?",
+          "options": [
+            "A. It no longer convinces and was frequently a pretext.",
+            "B. It was never actually made by museums.",
+            "C. It applies only to human remains.",
+            "D. It remains the strongest argument for retention."
+          ],
+          "accepted_answers": [
+            "A",
+            "A. It no longer convinces and was frequently a pretext."
+          ],
+          "explanation": "Paragraph C: It was often an excuse."
+        },
+        {
+          "number": 37,
+          "type": "MCQ",
+          "prompt": "Why might immediate return to the first claimant be wrong?",
+          "options": [
+            "A. Several parties may have competing claims to be heirs.",
+            "B. Claimants usually prefer a loan.",
+            "C. The object might be a replica.",
+            "D. Museums are unable to transport fragile items."
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Several parties may have competing claims to be heirs."
+          ],
+          "explanation": "Paragraph D: Exchange one injustice for another."
+        },
+        {
+          "number": 38,
+          "type": "MCQ",
+          "prompt": "What condition does the writer place on loan arrangements?",
+          "options": [
+            "A. They should always be permanent.",
+            "B. The rightful owner must be the one who decides on them.",
+            "C. They must replace any transfer of ownership.",
+            "D. They must include a digital copy."
+          ],
+          "accepted_answers": [
+            "B",
+            "B. The rightful owner must be the one who decides on them."
+          ],
+          "explanation": "Paragraph E: The choice belongs to the rightful owner."
+        },
+        {
+          "number": 39,
+          "type": "MCQ",
+          "prompt": "Why does the writer mention that museums seldom offer to keep a replica?",
+          "options": [
+            "A. to suggest replicas are too costly",
+            "B. to prove that scanning technology is unreliable",
+            "C. to show that they too value the original more highly",
+            "D. to argue that originals are badly displayed"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. to show that they too value the original more highly"
+          ],
+          "explanation": "Paragraph F: It reveals what everyone believes."
+        },
+        {
+          "number": 40,
+          "type": "MCQ",
+          "prompt": "What change does the writer propose for objects removed during occupation?",
+          "options": [
+            "A. They should be removed from display.",
+            "B. Claimants should pay for the research.",
+            "C. They should be returned without any inquiry.",
+            "D. The museum should have to prove that the transfer was voluntary."
+          ],
+          "accepted_answers": [
+            "D",
+            "D. The museum should have to prove that the transfer was voluntary."
+          ],
+          "explanation": "Paragraph G: The burden shifts to the holder."
+        }
+      ]
+    }
+  ]
+}

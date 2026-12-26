@@ -1,0 +1,676 @@
+{
+  "mock_number": 20,
+  "exam_standard": "2026 CD-IELTS",
+  "pool_type": "full_mock",
+  "difficulty_tier": "hard_band9",
+  "slug": "academic-full-mock-20",
+  "title": "Reading Mock 20 — The Antikythera Mechanism, Semmelweis and Handwashing & Explaining Machine Decisions",
+  "exam_track": "Academic",
+  "duration_minutes": 60,
+  "passages_json": [
+    {
+      "id": "p1",
+      "title": "Passage 1: Gears from the Sea: The Antikythera Mechanism (Q1–13)",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "In 1900 a party of Greek sponge divers, sheltering from rough weather off the small island of Antikythera, came upon the wreck of a large Roman-era cargo ship. The salvage operation that followed recovered bronze and marble statues, glassware and coins, objects whose value was immediately obvious. Among them was an unpromising lump of corroded metal and wood that received little attention until it split apart some months later, revealing the outline of a toothed wheel. Nothing in the surviving literature had led scholars to expect that an ancient object could contain precision gearing of this kind, and for a time some argued that it must be a later intrusion that had fallen onto the wreck by chance. The divers were working in deep water with little more than canvas suits and copper helmets, and the recovery, undertaken with the support of the Greek navy, cost one of them his life."
+        },
+        {
+          "label": "B",
+          "text": "Progress in understanding the fragments was slow. Seawater had turned much of the bronze into brittle compounds, and the pieces were fused together so that inner components could not be seen. The decisive advances came from imaging. Derek de Solla Price, a historian of science, used X-ray and gamma-ray images to count teeth on hidden wheels and published a substantial study in 1974. Three decades later an international research team brought a powerful X-ray tomography machine to Athens, allowing the interior to be examined slice by slice. The scans exposed not only further gearing but thousands of characters of Greek text engraved on surfaces that no one had read for two thousand years."
+        },
+        {
+          "label": "C",
+          "text": "The reconstructed device was a hand-operated calculator of astronomical cycles, housed in a wooden case roughly the size of a large book. Turning a knob on the side advanced pointers across dials on the front and back. The front dial displayed the positions of the Sun and Moon against the zodiac, together with a calendar of the year, and a small half-silvered ball rotated to show the phase of the Moon. On the back, spiral dials tracked longer periods, including the nineteen-year cycle that reconciles lunar months with solar years and the cycle of two hundred and twenty-three months used to predict when eclipses might occur. A user needed no knowledge of the underlying arithmetic, because the ratios of the wheels performed the calculation automatically each time the knob was turned."
+        },
+        {
+          "label": "D",
+          "text": "One feature has drawn particular admiration. The Moon does not travel across the sky at a constant speed, because its orbit is not a perfect circle. Greek astronomers had described this irregularity geometrically, and the maker reproduced it mechanically by mounting one gear slightly off the centre of another, with a pin in the first engaging a slot in the second. As the pair turned, the driven wheel alternately ran faster and slower. The arrangement is a striking instance of an abstract theory translated into metal, and it was achieved with teeth that appear to have been cut by hand."
+        },
+        {
+          "label": "E",
+          "text": "The inscriptions have helped to establish what the object was for. Portions read like a user's guide, describing what the pointers and dials represent, while others list the dates of athletic festivals, among them the games held at Olympia. References to the planets indicate that the front once carried an elaborate display of their motions, although the gearing responsible is largely lost and modern reconstructions of it differ considerably. Errors in the mechanism's predictions, arising partly from the astronomical theory of the period and partly from the irregular spacing of the teeth, suggest that it would have served better for teaching or demonstration than for exact observation."
+        },
+        {
+          "label": "F",
+          "text": "Where and when it was made remain open to debate. The ship appears to have sunk in the first half of the first century BC, but the mechanism may have been decades older by then. The month names on one dial point to a Greek community connected with Corinth, a clue that some researchers link to Syracuse, the city of Archimedes, although Archimedes himself died well before the likely date of manufacture. Cicero wrote of bronze spheres that imitated the movements of the heavens, which indicates that such devices were known to educated Romans."
+        },
+        {
+          "label": "G",
+          "text": "The greater puzzle is why nothing comparable survives. A workshop capable of producing so refined an instrument presumably made earlier and simpler ones, and there may well have been successors. Bronze, however, was valuable and easily recycled, and an obsolete or broken device would probably have been melted down. The Antikythera mechanism may be exceptional only in having sunk beyond the reach of the furnace. Geared calendrical devices do appear later in the Byzantine and Islamic worlds, though considerably simpler ones, and whether any line of transmission connects them to this object is a question the present evidence cannot settle. Ancient writers rarely described the practical methods of craftsmen, and much technical knowledge seems to have passed directly from master to apprentice without ever being written down, so that silence in the texts is weak evidence that such skills did not exist."
+        }
+      ],
+      "questions": [
+        {
+          "number": 1,
+          "type": "TFNG",
+          "prompt": "The importance of the mechanism was recognised as soon as it was brought ashore.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "FALSE"
+          ],
+          "explanation": "Paragraph A: It received little attention until it split apart months later."
+        },
+        {
+          "number": 2,
+          "type": "TFNG",
+          "prompt": "The tomography scans revealed writing that had not previously been legible.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "TRUE"
+          ],
+          "explanation": "Paragraph B: They exposed text no one had read for two thousand years."
+        },
+        {
+          "number": 3,
+          "type": "TFNG",
+          "prompt": "Price paid for the X-ray work out of personal funds.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "NOT GIVEN"
+          ],
+          "explanation": "Paragraph B: Price's imaging is described, with no mention of funding."
+        },
+        {
+          "number": 4,
+          "type": "TFNG",
+          "prompt": "The gear teeth seem to have been produced without the aid of machinery.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "TRUE"
+          ],
+          "explanation": "Paragraph D: The teeth appear to have been cut by hand."
+        },
+        {
+          "number": 5,
+          "type": "TFNG",
+          "prompt": "The mechanism was accurate enough to be relied upon for precise astronomical observation.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "FALSE"
+          ],
+          "explanation": "Paragraph E: It would have served better for teaching or demonstration."
+        },
+        {
+          "number": 6,
+          "type": "FILL_BLANK",
+          "prompt": "The Moon's ______ was indicated by a small rotating ball. (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "phase"
+          ],
+          "explanation": "Paragraph C: A half-silvered ball showed the phase of the Moon."
+        },
+        {
+          "number": 7,
+          "type": "FILL_BLANK",
+          "prompt": "One back dial followed a cycle used to forecast ______. (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "eclipses"
+          ],
+          "explanation": "Paragraph C: The 223-month cycle predicted eclipses."
+        },
+        {
+          "number": 8,
+          "type": "FILL_BLANK",
+          "prompt": "The changing speed of the Moon was copied using a pin that moved within a ______. (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "slot"
+          ],
+          "explanation": "Paragraph D: A pin in one gear engaged a slot in the other."
+        },
+        {
+          "number": 9,
+          "type": "FILL_BLANK",
+          "prompt": "Some inscriptions give the dates of sporting ______. (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "festivals"
+          ],
+          "explanation": "Paragraph E: They list dates of athletic festivals."
+        },
+        {
+          "number": 10,
+          "type": "MCQ",
+          "prompt": "Why did some early commentators doubt that the object was ancient?",
+          "options": [
+            "A. It was found far from the other cargo.",
+            "B. Its inscriptions were in a modern language.",
+            "C. No written source had prepared them for gearing of such precision.",
+            "D. It was made of a metal unknown to the Greeks."
+          ],
+          "accepted_answers": [
+            "C",
+            "C. No written source had prepared them for gearing of such precision."
+          ],
+          "explanation": "Paragraph A: Nothing in the literature had led scholars to expect it."
+        },
+        {
+          "number": 11,
+          "type": "MCQ",
+          "prompt": "What does the writer say about the planetary display?",
+          "options": [
+            "A. Its original workings cannot be reconstructed with certainty.",
+            "B. It showed only the Sun and Moon.",
+            "C. It was the best preserved part of the device.",
+            "D. It was added after the ship sank."
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Its original workings cannot be reconstructed with certainty."
+          ],
+          "explanation": "Paragraph E: The gearing is largely lost and reconstructions differ."
+        },
+        {
+          "number": 12,
+          "type": "MCQ",
+          "prompt": "What is the significance of the month names?",
+          "options": [
+            "A. They date the wreck precisely.",
+            "B. They suggest a link with a particular Greek community.",
+            "C. They show that it was made in Rome.",
+            "D. They prove that Archimedes built the device."
+          ],
+          "accepted_answers": [
+            "B",
+            "B. They suggest a link with a particular Greek community."
+          ],
+          "explanation": "Paragraph F: They point to a community connected with Corinth."
+        },
+        {
+          "number": 13,
+          "type": "MCQ",
+          "prompt": "How does the writer account for the lack of similar objects?",
+          "options": [
+            "A. Wood cases decayed and left no trace of the gears.",
+            "B. They were deliberately destroyed by Romans.",
+            "C. The workshop made only one.",
+            "D. Their material was likely to be reused."
+          ],
+          "accepted_answers": [
+            "D",
+            "D. Their material was likely to be reused."
+          ],
+          "explanation": "Paragraph G: Bronze was valuable and easily melted down."
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "title": "Passage 2: Semmelweis and the Resistance to Clean Hands (Q14–26)",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "In the 1840s the General Hospital in Vienna ran two maternity clinics side by side. Women were admitted to them on alternate days, yet their fates differed sharply. In the First Clinic, where medical students received their training, the proportion of mothers dying from childbed fever was commonly several times that in the Second Clinic, staffed by midwives. The difference was well known in the city, and expectant women were reported to beg not to be taken into the First. Some preferred to give birth in the street on the way, after which they could still claim the benefits offered by the hospital. Childbed fever, now understood to be a bacterial infection, usually set in within days of delivery and progressed with frightening speed, and the hospitals of the period, which served mainly poorer women, were places where it flourished."
+        },
+        {
+          "label": "B",
+          "text": "Ignaz Semmelweis, a young Hungarian-born physician appointed as assistant in the First Clinic, set about eliminating possible explanations one at a time. Overcrowding could not be responsible, since the midwives' clinic was if anything more crowded. Climate and atmospheric influences, then popular explanations of epidemic disease, ought to have affected both wards equally. He altered the position in which women delivered, to no effect. He even rerouted a priest whose bell, rung on the way to administer last rites, was suspected of frightening patients into illness. None of these changes made any appreciable difference to the death rate. His method was in essence a comparative one, since the two wards offered something close to a natural experiment, with similar patients, the same building and very different outcomes, and he kept careful tables of admissions and deaths."
+        },
+        {
+          "label": "C",
+          "text": "The clue he needed came from a personal loss. In 1847 his colleague Jakob Kolletschka died after being accidentally cut with a scalpel during a post-mortem examination. Reading the report of Kolletschka's autopsy, Semmelweis recognised changes resembling those he had seen in the dead mothers. Students and doctors, unlike midwives, routinely moved from dissecting corpses to examining women in labour. He concluded that material from the dead was being carried on their hands. Washing with soap evidently did not remove it, since a smell lingered, so he required staff to scrub with a solution of chlorinated lime."
+        },
+        {
+          "label": "D",
+          "text": "The effect was dramatic. Mortality in the First Clinic fell from around ten per cent in the worst months to between one and two per cent, comparable with that of the midwives. Subsequent experience led Semmelweis to widen his theory, for an outbreak traced to a patient with a discharging ulcer indicated that infectious matter could also pass from the living. The regime was extended accordingly to hands and instruments between patients. Here was a simple measure, supported by figures collected before and after its introduction, that saved lives at negligible expense. The observation mattered, for it meant that avoiding the dissecting room was not in itself sufficient, and that cleanliness had to be maintained throughout the working day."
+        },
+        {
+          "label": "E",
+          "text": "Its reception was nevertheless largely hostile or indifferent. The proposal implied that physicians had themselves been killing their patients, an accusation many found intolerable. It also conflicted with prevailing doctrine, according to which disease arose from an imbalance within the individual or from foul air, not from a particle transferred by touch. Semmelweis could offer no account of what the harmful material actually was. Nor did he help his case. He delayed publishing a full account until 1861, and when critics remained unmoved he responded with open letters denouncing prominent obstetricians as murderers."
+        },
+        {
+          "label": "F",
+          "text": "His later career was unhappy. Political tensions and professional disputes contributed to his departure from Vienna in 1850, and although he introduced the same precautions successfully at a hospital in Pest, wider acceptance did not follow. In 1865, his behaviour having become increasingly erratic, he was committed to an asylum, where he died within weeks, apparently of an infected wound. Only in the following decades did the work of Louis Pasteur on microorganisms and of Joseph Lister on antiseptic surgery supply the explanation that made hand disinfection appear obviously necessary. Some individuals did support him, including a few of the younger doctors in Vienna, but they lacked the seniority to change hospital routine, and their reports were sometimes garbled, so that readers abroad took the theory to concern corpses alone."
+        },
+        {
+          "label": "G",
+          "text": "The story is now often told as a parable of a lone genius rejected by closed minds, and the phrase Semmelweis reflex has been coined for the automatic dismissal of evidence that contradicts established belief. The moral is reasonable but incomplete. Evidence does not interpret itself, and a correct finding presented without a plausible mechanism, or delivered in a manner that humiliates its audience, faces obstacles that have little to do with its truth. Persuasion, it appears, is a task distinct from discovery, and one that Semmelweis never mastered. Those who invoke it today might usefully ask not only whether they are resisting good evidence, but also whether they are presenting their own findings in a form that others can examine and accept."
+        }
+      ],
+      "questions": [
+        {
+          "number": 14,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the correct heading for Paragraph A:",
+          "options": [
+            "i. How midwives came to adopt chlorine washing",
+            "ii. A colleague's death points to the answer",
+            "iii. The invention of antiseptic surgical instruments",
+            "iv. A puzzling contrast that patients themselves feared",
+            "v. Ruling out one explanation after another",
+            "vi. Why a sound remedy met with rejection"
+          ],
+          "accepted_answers": [
+            "iv",
+            "iv. A puzzling contrast that patients themselves feared"
+          ],
+          "explanation": "Paragraph A: The two clinics differed and women begged to avoid the First."
+        },
+        {
+          "number": 15,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the correct heading for Paragraph B:",
+          "options": [
+            "i. How midwives came to adopt chlorine washing",
+            "ii. A colleague's death points to the answer",
+            "iii. The invention of antiseptic surgical instruments",
+            "iv. A puzzling contrast that patients themselves feared",
+            "v. Ruling out one explanation after another",
+            "vi. Why a sound remedy met with rejection"
+          ],
+          "accepted_answers": [
+            "v",
+            "v. Ruling out one explanation after another"
+          ],
+          "explanation": "Paragraph B: Semmelweis eliminated possible causes one at a time."
+        },
+        {
+          "number": 16,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the correct heading for Paragraph C:",
+          "options": [
+            "i. How midwives came to adopt chlorine washing",
+            "ii. A colleague's death points to the answer",
+            "iii. The invention of antiseptic surgical instruments",
+            "iv. A puzzling contrast that patients themselves feared",
+            "v. Ruling out one explanation after another",
+            "vi. Why a sound remedy met with rejection"
+          ],
+          "accepted_answers": [
+            "ii",
+            "ii. A colleague's death points to the answer"
+          ],
+          "explanation": "Paragraph C: Kolletschka's autopsy gave the clue."
+        },
+        {
+          "number": 17,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the correct heading for Paragraph E:",
+          "options": [
+            "i. How midwives came to adopt chlorine washing",
+            "ii. A colleague's death points to the answer",
+            "iii. The invention of antiseptic surgical instruments",
+            "iv. A puzzling contrast that patients themselves feared",
+            "v. Ruling out one explanation after another",
+            "vi. Why a sound remedy met with rejection"
+          ],
+          "accepted_answers": [
+            "vi",
+            "vi. Why a sound remedy met with rejection"
+          ],
+          "explanation": "Paragraph E: Professional pride, doctrine and lack of mechanism caused hostility."
+        },
+        {
+          "number": 18,
+          "type": "TFNG",
+          "prompt": "Women in the two clinics were assigned according to the seriousness of their condition.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "FALSE"
+          ],
+          "explanation": "Paragraph A: They were admitted on alternate days."
+        },
+        {
+          "number": 19,
+          "type": "TFNG",
+          "prompt": "Semmelweis found that the midwives' ward was less crowded than the First Clinic.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "FALSE"
+          ],
+          "explanation": "Paragraph B: The midwives' clinic was if anything more crowded."
+        },
+        {
+          "number": 20,
+          "type": "TFNG",
+          "prompt": "Kolletschka had supported Semmelweis's investigation before the accident.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "NOT GIVEN"
+          ],
+          "explanation": "Paragraph C: Kolletschka is described only as a colleague who died."
+        },
+        {
+          "number": 21,
+          "type": "FILL_BLANK",
+          "prompt": "The priest's ______ was thought to alarm patients. (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "bell"
+          ],
+          "explanation": "Paragraph B: His bell was suspected of frightening women."
+        },
+        {
+          "number": 22,
+          "type": "FILL_BLANK",
+          "prompt": "Staff were required to clean their hands with chlorinated ______. (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "lime"
+          ],
+          "explanation": "Paragraph C: They scrubbed with chlorinated lime."
+        },
+        {
+          "number": 23,
+          "type": "FILL_BLANK",
+          "prompt": "A patient with a discharging ______ showed that infection could come from the living. (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "ulcer"
+          ],
+          "explanation": "Paragraph D: The outbreak was traced to such a patient."
+        },
+        {
+          "number": 24,
+          "type": "MCQ",
+          "prompt": "What led Semmelweis to suspect that ordinary washing was inadequate?",
+          "options": [
+            "A. Mortality rose when soap was used.",
+            "B. An odour remained on the hands afterwards.",
+            "C. Kolletschka had washed before the accident.",
+            "D. Midwives refused to use soap."
+          ],
+          "accepted_answers": [
+            "B",
+            "B. An odour remained on the hands afterwards."
+          ],
+          "explanation": "Paragraph C: A smell lingered."
+        },
+        {
+          "number": 25,
+          "type": "MCQ",
+          "prompt": "What does the writer say about Semmelweis's own conduct?",
+          "options": [
+            "A. It made acceptance of his ideas less likely.",
+            "B. It improved once he moved to Pest.",
+            "C. It consisted mainly of prompt publication.",
+            "D. It was entirely beyond criticism."
+          ],
+          "accepted_answers": [
+            "A",
+            "A. It made acceptance of his ideas less likely."
+          ],
+          "explanation": "Paragraph E: He did not help his case."
+        },
+        {
+          "number": 26,
+          "type": "MCQ",
+          "prompt": "What is the writer's view of the popular version of the story?",
+          "options": [
+            "A. It ignores the role of Kolletschka.",
+            "B. It is completely false.",
+            "C. It exaggerates the fall in mortality.",
+            "D. It contains truth but leaves important factors out."
+          ],
+          "accepted_answers": [
+            "D",
+            "D. It contains truth but leaves important factors out."
+          ],
+          "explanation": "Paragraph G: The moral is reasonable but incomplete."
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "title": "Passage 3: Must a Machine Explain Itself? (Q27–40)",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Automated systems now help to decide who is offered a loan, which job applications are read and which patients are flagged for urgent attention. Many of the most accurate are also the least transparent: their output emerges from millions of numerical adjustments that even their designers cannot narrate as a chain of reasons. A common response is to demand that every consequential decision made by such a system be accompanied by an explanation. I share the concern behind this demand. I doubt, however, that explanation, as usually conceived, can bear the weight being placed upon it, and I fear that a poorly designed requirement may leave people less protected than they suppose. The systems in question learn from large collections of past examples and do not follow rules that a person has written down, which is the source both of their power and of the difficulty."
+        },
+        {
+          "label": "B",
+          "text": "The difficulty begins with what counts as explaining. One may show which inputs most influenced a particular result, or construct a simpler model that imitates the complex one in the neighbourhood of a given case. These techniques are useful to engineers hunting for faults. They are approximations nonetheless, and different methods applied to the same decision can disagree. An applicant told that a refusal turned chiefly on length of employment has no way of knowing whether this is an accurate description or merely a plausible one. A fluent account that is wrong is worse than silence, because it invites confidence where none is warranted."
+        },
+        {
+          "label": "C",
+          "text": "It is sometimes replied that human decision-makers are opaque too. There is force in this. Experiments in psychology have repeatedly shown that people offer sincere reasons for choices that were in fact shaped by factors they did not notice. A loan officer's account of a refusal is not a window onto the officer's brain. Yet the comparison should not reassure us as much as some developers hope. We have long experience of human error and institutions for challenging it, and one biased officer affects a limited number of cases, while one flawed program may apply the same mistake to every applicant in a country. Nor is scale the only difference, for a colleague can be asked follow-up questions, can be observed over months and can be moved by argument, none of which is straightforwardly true of a program."
+        },
+        {
+          "label": "D",
+          "text": "What, then, should people be owed? I suggest that the more valuable rights are practical ones. A person should be told that an automated system was used; should be able to see and correct the data about them; should learn what they could realistically change to obtain a different result; and should have access to a human reviewer with genuine authority to overturn the outcome. The last condition matters most and is the easiest to fake. A reviewer who is given a few seconds per case, or who is reprimanded for disagreeing with the software, provides only the appearance of oversight. These entitlements have the merit that a person can act on them. They do not require anyone to understand the mathematics, only to be honest about what data were used and to keep a door open for correction."
+        },
+        {
+          "label": "E",
+          "text": "We should also ask for evidence about systems as a whole, which no individual explanation can supply. Before deployment and at intervals afterwards, independent auditors ought to measure how often a system errs and whether its errors fall disproportionately on particular groups. Medicine offers a suggestive precedent. Doctors prescribed certain drugs for years before anyone understood how they worked, and patients were protected not by an explanation of the mechanism but by trials establishing benefit and harm. The analogy is imperfect, since a drug does not change its behaviour when fed new data, but that difference argues for repeating the tests, not for abandoning them. The auditors should have access to the system itself and not merely to summaries supplied by its vendor, and their findings ought to be published, including the unflattering ones."
+        },
+        {
+          "label": "F",
+          "text": "Some researchers propose a different solution: where stakes are high, use only models simple enough to be understood directly, such as short lists of weighted factors. They point out that on structured data of the sort found in many administrative settings, such models often perform about as well as elaborate ones. Where that is so, I can see no good reason to prefer the obscure option, and the burden of proof should lie on those who do. It would be a mistake to turn this into an absolute rule, for there are tasks, the reading of medical images among them, where simplicity currently carries a real cost in missed disease."
+        },
+        {
+          "label": "G",
+          "text": "My conclusion is therefore not that explanation is worthless. It is that explanation is one instrument among several and not the most powerful. Legislators are attracted to it because it sounds like accountability and costs relatively little to mandate. Organisations can comply by generating a tidy paragraph for each decision, and everyone can feel that something has been done. Accountability, properly understood, is more demanding: it requires that someone be answerable for the result, that errors can be discovered and that they can be put right. A paragraph produced by the same machinery that produced the decision supplies none of these things by itself. It may even discourage complaint, since a confident statement of reasons tends to sound final to the person who receives it."
+        }
+      ],
+      "questions": [
+        {
+          "number": 27,
+          "type": "YNNG",
+          "prompt": "The writer is unsympathetic to the worries that lie behind calls for explanations.",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "NO"
+          ],
+          "explanation": "Paragraph A: The writer shares the concern behind the demand."
+        },
+        {
+          "number": 28,
+          "type": "YNNG",
+          "prompt": "An inaccurate but convincing explanation can be more harmful than none.",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "YES"
+          ],
+          "explanation": "Paragraph B: A fluent wrong account is worse than silence."
+        },
+        {
+          "number": 29,
+          "type": "YNNG",
+          "prompt": "Banks are more likely than hospitals to use opaque systems.",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "NOT GIVEN"
+          ],
+          "explanation": "Paragraph A: Both uses are mentioned with no comparison."
+        },
+        {
+          "number": 30,
+          "type": "YNNG",
+          "prompt": "Because people also give unreliable reasons, automated decisions pose no special problem.",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "NO"
+          ],
+          "explanation": "Paragraph C: The comparison should not reassure us as much as hoped."
+        },
+        {
+          "number": 31,
+          "type": "YNNG",
+          "prompt": "Where a simple model performs as well as a complex one, the simple one should normally be chosen.",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "YES"
+          ],
+          "explanation": "Paragraph F: There is no good reason to prefer the obscure option."
+        },
+        {
+          "number": 32,
+          "type": "FILL_BLANK",
+          "prompt": "Psychologists have found that the reasons people give may ignore influences they did not ______. (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "notice"
+          ],
+          "explanation": "Paragraph C: Choices were shaped by factors they did not notice."
+        },
+        {
+          "number": 33,
+          "type": "FILL_BLANK",
+          "prompt": "Human review is meaningless if the reviewer cannot genuinely ______ a result. (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "overturn"
+          ],
+          "explanation": "Paragraph D: The reviewer needs authority to overturn the outcome."
+        },
+        {
+          "number": 34,
+          "type": "FILL_BLANK",
+          "prompt": "Independent ______ should check whether errors affect some groups more than others. (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "auditors"
+          ],
+          "explanation": "Paragraph E: Auditors ought to measure errors."
+        },
+        {
+          "number": 35,
+          "type": "FILL_BLANK",
+          "prompt": "Patients taking poorly understood drugs were protected by ______ of their effects. (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "trials"
+          ],
+          "explanation": "Paragraph E: Trials established benefit and harm."
+        },
+        {
+          "number": 36,
+          "type": "MCQ",
+          "prompt": "What point is made about techniques that identify influential inputs?",
+          "options": [
+            "A. They make complex models unnecessary.",
+            "B. They are too expensive to use on loans.",
+            "C. They help developers but may not describe a decision accurately.",
+            "D. They always agree with one another."
+          ],
+          "accepted_answers": [
+            "C",
+            "C. They help developers but may not describe a decision accurately."
+          ],
+          "explanation": "Paragraph B: Useful for engineers but only approximations."
+        },
+        {
+          "number": 37,
+          "type": "MCQ",
+          "prompt": "Why does a flawed program differ from a biased official?",
+          "options": [
+            "A. It cannot give any reasons.",
+            "B. It is harder to install.",
+            "C. It makes errors only about loans.",
+            "D. Its mistake can be repeated on a vast scale."
+          ],
+          "accepted_answers": [
+            "D",
+            "D. Its mistake can be repeated on a vast scale."
+          ],
+          "explanation": "Paragraph C: One program may affect every applicant."
+        },
+        {
+          "number": 38,
+          "type": "MCQ",
+          "prompt": "Why does the writer discuss medicines?",
+          "options": [
+            "A. to suggest that drugs and programs behave identically",
+            "B. to show that safety can be established without knowing the mechanism",
+            "C. to claim that doctors distrust automation",
+            "D. to argue that software should be tested only once"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. to show that safety can be established without knowing the mechanism"
+          ],
+          "explanation": "Paragraph E: Trials protected patients without mechanistic explanation."
+        },
+        {
+          "number": 39,
+          "type": "MCQ",
+          "prompt": "What is said about the reading of medical images?",
+          "options": [
+            "A. Simple models already outperform complex ones.",
+            "B. It should never be automated.",
+            "C. A rule requiring simple models could currently lead to illness being missed.",
+            "D. It involves highly structured administrative data."
+          ],
+          "accepted_answers": [
+            "C",
+            "C. A rule requiring simple models could currently lead to illness being missed."
+          ],
+          "explanation": "Paragraph F: Simplicity carries a real cost in missed disease."
+        },
+        {
+          "number": 40,
+          "type": "MCQ",
+          "prompt": "According to the final paragraph, why do lawmakers favour explanation requirements?",
+          "options": [
+            "A. They appear to deliver accountability at little cost.",
+            "B. They guarantee that errors are corrected.",
+            "C. Organisations find them impossible to satisfy.",
+            "D. The public has rejected other measures."
+          ],
+          "accepted_answers": [
+            "A",
+            "A. They appear to deliver accountability at little cost."
+          ],
+          "explanation": "Paragraph G: It sounds like accountability and is cheap to mandate."
+        }
+      ]
+    }
+  ]
+}

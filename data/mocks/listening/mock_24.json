@@ -1,0 +1,1098 @@
+{
+  "mock_number": 24,
+  "exam_standard": "2026 CD-IELTS",
+  "pool_type": "full_mock",
+  "difficulty_tier": "hard_band9",
+  "slug": "listening-full-mock-24",
+  "title": "Listening Mock 24 — Stained-Glass Commission, Estuary Bird Reserve & Urban Soil Sealing",
+  "duration_minutes": 30,
+  "sections_json": [
+    {
+      "part": 1,
+      "title": "Part 1: Commissioning a Stained-Glass Window Repair (Q1–10)",
+      "context": "You will hear a telephone conversation between a homeowner and the manager of a stained-glass workshop about repairing a damaged window.",
+      "script_turns": [
+        {
+          "speaker": "Manager",
+          "text": "Good afternoon, Larkspur Glass Studio, Denise speaking."
+        },
+        {
+          "speaker": "Caller",
+          "text": "Hello, I'm ringing about a leaded window on our staircase. A branch came through it in the storm last week and I'd like to have it repaired."
+        },
+        {
+          "speaker": "Manager",
+          "text": "Oh dear. Let me open an enquiry. Could I have your surname?"
+        },
+        {
+          "speaker": "Caller",
+          "text": "Actually, can I ask first whether you take on domestic work? Your website shows mostly churches."
+        },
+        {
+          "speaker": "Manager",
+          "text": "We do both. Churches make the better photographs, I suppose, but about half our jobs are front doors and stair windows in ordinary houses."
+        },
+        {
+          "speaker": "Caller",
+          "text": "That's reassuring. I was worried it would be too small to interest you."
+        },
+        {
+          "speaker": "Manager",
+          "text": "Not at all. Small jobs fill the gaps nicely between the big ones."
+        },
+        {
+          "speaker": "Caller",
+          "text": "It's Ashgrove. I'm afraid people usually hear Ashcroft, but it's grove, G-R-O-V-E."
+        },
+        {
+          "speaker": "Manager",
+          "text": "Ashgrove, thank you. And the address?"
+        },
+        {
+          "speaker": "Caller",
+          "text": "47 Wellow Terrace. That's W-E-L-L-O-W. It's 47, not 74, which is the house that gets our post."
+        },
+        {
+          "speaker": "Manager",
+          "text": "Noted. Do you know roughly when the window was made?"
+        },
+        {
+          "speaker": "Caller",
+          "text": "The house dates from 1888, but according to the previous owner the window was added during alterations in 1904, so that's the date I'd go by."
+        },
+        {
+          "speaker": "Manager",
+          "text": "Old owners aren't always right, but builders' alterations of that period often brought in coloured glass. Is there any signature or maker's mark in a corner?"
+        },
+        {
+          "speaker": "Caller",
+          "text": "I looked. There's a scratch that might be initials, but I couldn't swear to it, so please don't write anything down for that."
+        },
+        {
+          "speaker": "Manager",
+          "text": "That fits, if it has flowing plant shapes. Is there a main motif?"
+        },
+        {
+          "speaker": "Caller",
+          "text": "Yes. I always thought it was a tulip, but my neighbour, who paints, insists it's an iris. Looking at an old photograph I have to agree with her: it's definitely an iris."
+        },
+        {
+          "speaker": "Manager",
+          "text": "Lovely. How many of the pieces are broken?"
+        },
+        {
+          "speaker": "Caller",
+          "text": "I counted nine at first. Then I found two more cracked near the bottom corner, so eleven altogether."
+        },
+        {
+          "speaker": "Manager",
+          "text": "Eleven. And the lead strips between them, are they bent?"
+        },
+        {
+          "speaker": "Caller",
+          "text": "Bent, and in places the whole panel is bulging outwards."
+        },
+        {
+          "speaker": "Manager",
+          "text": "In that case we shouldn't try to repair it where it is. We'd normally remove the panel and put a temporary sheet in the opening. We don't use plywood, because it makes a stairwell very dark. We fit polycarbonate, which lets the light through and is much harder to break."
+        },
+        {
+          "speaker": "Caller",
+          "text": "Will the temporary sheet keep the draughts out? It gets very cold on those stairs."
+        },
+        {
+          "speaker": "Manager",
+          "text": "It's sealed round the edges, so it should be no worse than now, and probably rather better, given the hole."
+        },
+        {
+          "speaker": "Caller",
+          "text": "And if we have a heatwave, will it warp?"
+        },
+        {
+          "speaker": "Manager",
+          "text": "Not in the time we're talking about. We've left them in for a whole year on some jobs where the client was saving up."
+        },
+        {
+          "speaker": "Caller",
+          "text": "That sounds sensible. What would all this cost? I was told these things start at about 300 pounds."
+        },
+        {
+          "speaker": "Manager",
+          "text": "A small patch repair might. Removal and re-leading of a panel that size usually comes to 850 pounds, and that includes the temporary glazing. Matching the hand-made glass is the one extra, typically another 120."
+        },
+        {
+          "speaker": "Caller",
+          "text": "All right. Would my insurer need anything from you?"
+        },
+        {
+          "speaker": "Manager",
+          "text": "Most ask for a written report as well as the quotation. We charge a fee for it, which we take off the final bill if you go ahead."
+        },
+        {
+          "speaker": "Caller",
+          "text": "Good. How long would the work take?"
+        },
+        {
+          "speaker": "Manager",
+          "text": "The bench work is about three weeks, but the kiln firing for any painted pieces has to be booked, so I'd allow six weeks from the day we collect it."
+        },
+        {
+          "speaker": "Caller",
+          "text": "Is there any way of speeding that up? Could you replace the painted pieces with plain coloured glass, for instance?"
+        },
+        {
+          "speaker": "Manager",
+          "text": "We could, and some people ask for it, but I'd advise against it. The painted shading is what gives the petals their shape, and a plain piece would stand out every time the sun came through. We can also keep your cracked originals, boxed and labelled, in case anyone wants to see them later."
+        },
+        {
+          "speaker": "Caller",
+          "text": "No, you're right. Let's do it properly. I'd like the old pieces back too."
+        },
+        {
+          "speaker": "Caller",
+          "text": "We've got family coming on the 20th of June. Could it be back before then?"
+        },
+        {
+          "speaker": "Manager",
+          "text": "If we collect next week it should be. Our fitter is free on Monday, but I see he's only free in the afternoon that day. Thursday morning is better."
+        },
+        {
+          "speaker": "Caller",
+          "text": "Monday's no good for me anyway. Thursday it is."
+        },
+        {
+          "speaker": "Manager",
+          "text": "One last thing. Before we come, please don't try to tape the cracked pieces. The adhesive is very hard to clean off old paint. Just hang a curtain or a blanket in front to keep people away."
+        },
+        {
+          "speaker": "Caller",
+          "text": "I'd already bought some tape, so I'm glad you said. Oh, and do you need to park close to the door?"
+        },
+        {
+          "speaker": "Manager",
+          "text": "People mean well. Also, if you find any fragments on the stairs, don't throw them away, even tiny ones. Put them in an envelope and write on it where you found them."
+        },
+        {
+          "speaker": "Caller",
+          "text": "I swept some up already, but they're still in the dustpan."
+        },
+        {
+          "speaker": "Manager",
+          "text": "Perfect. Just tip the lot into a box. We'd rather sort through some dirt than lose a piece of a petal."
+        },
+        {
+          "speaker": "Manager",
+          "text": "Yes, the panel is fragile to carry. If there are restrictions, could you get us a visitor's permit?"
+        },
+        {
+          "speaker": "Caller",
+          "text": "No problem. I'll ask the council tomorrow."
+        }
+      ],
+      "questions": [
+        {
+          "number": 1,
+          "type": "FILL_BLANK",
+          "prompt": "Customer's surname: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "Ashgrove"
+          ],
+          "explanation": "The caller spells out grove and rejects Ashcroft."
+        },
+        {
+          "number": 2,
+          "type": "FILL_BLANK",
+          "prompt": "Address: 47 ______ Terrace (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "Wellow"
+          ],
+          "explanation": "The street is spelled W-E-L-L-O-W."
+        },
+        {
+          "number": 3,
+          "type": "FILL_BLANK",
+          "prompt": "Year the window was added: ______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "1904"
+          ],
+          "explanation": "1888 is the date of the house; the window came in 1904."
+        },
+        {
+          "number": 4,
+          "type": "FILL_BLANK",
+          "prompt": "Main motif in the design: an ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "iris"
+          ],
+          "explanation": "The caller first thought tulip, then agrees it is an iris."
+        },
+        {
+          "number": 5,
+          "type": "FILL_BLANK",
+          "prompt": "Total number of damaged pieces: ______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "11",
+            "eleven"
+          ],
+          "explanation": "Nine at first, plus two more."
+        },
+        {
+          "number": 6,
+          "type": "FILL_BLANK",
+          "prompt": "Temporary covering material: ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "polycarbonate"
+          ],
+          "explanation": "Plywood is rejected as too dark."
+        },
+        {
+          "number": 7,
+          "type": "FILL_BLANK",
+          "prompt": "Usual cost of removal and re-leading: £______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "850"
+          ],
+          "explanation": "300 is for a small patch; 120 is the glass extra."
+        },
+        {
+          "number": 8,
+          "type": "MCQ",
+          "prompt": "What does Denise say about the written report?",
+          "options": [
+            "A. It is free for all customers.",
+            "B. Its cost is deducted if the repair goes ahead.",
+            "C. The fee is charged in addition and never refunded.",
+            "D. Insurers prepare it themselves."
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Its cost is deducted if the repair goes ahead."
+          ],
+          "explanation": "The fee comes off the final bill."
+        },
+        {
+          "number": 9,
+          "type": "MCQ",
+          "prompt": "When will the fitter collect the panel?",
+          "options": [
+            "A. Monday afternoon",
+            "B. six weeks from now",
+            "C. Thursday morning",
+            "D. the 20th of June"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Thursday morning"
+          ],
+          "explanation": "Monday is rejected and Thursday morning agreed."
+        },
+        {
+          "number": 10,
+          "type": "MCQ",
+          "prompt": "What is the caller advised not to do?",
+          "options": [
+            "A. hang anything in front of the window",
+            "B. ask the council for a permit",
+            "C. use the staircase",
+            "D. put tape on the broken glass"
+          ],
+          "accepted_answers": [
+            "D",
+            "D. put tape on the broken glass"
+          ],
+          "explanation": "Adhesive is hard to remove from old paint."
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "title": "Part 2: Induction for Volunteers at Saltings Estuary Reserve (Q11–20)",
+      "context": "You will hear the warden of an estuary nature reserve speaking to a group of new volunteers.",
+      "script_turns": [
+        {
+          "speaker": "Warden",
+          "text": "Good morning, and thank you for giving up your Saturdays. I'm Joanne, the warden. Before we walk round, a little background and then the layout, because you'll be giving directions to visitors within a fortnight."
+        },
+        {
+          "speaker": "Warden",
+          "text": "You should each have a plan of the site, a high-visibility jacket and a form with an emergency contact on it. Please hand the form back before lunch. The jackets stay here overnight; people who take them home tend to forget them, and then the next volunteer goes without."
+        },
+        {
+          "speaker": "Warden",
+          "text": "Today is mostly listening, I'm afraid. You'll shadow an experienced volunteer for your first two sessions, and nobody will expect you to answer questions on your own until you feel ready."
+        },
+        {
+          "speaker": "Warden",
+          "text": "People assume this has always been wild marsh. In fact, until the 1990s most of it was arable farmland behind a sea wall. When the cost of maintaining the wall became too high, a breach was deliberately cut in it, and the tide came back. The aim was flood protection first; the birds were, if you like, a very welcome consequence."
+        },
+        {
+          "speaker": "Warden",
+          "text": "I should say that not everyone in the village was pleased. A few families had farmed that land for generations, and there were some heated meetings. You may still meet visitors who remember it as fields, and the best thing is to listen. There's no need to win the argument."
+        },
+        {
+          "speaker": "Warden",
+          "text": "The change to the landscape was quicker than the scientists predicted. Mud built up within a couple of winters, the first salt-loving plants appeared soon after, and worms and small snails arrived in enormous numbers, which is what feeds nearly everything you'll see with feathers."
+        },
+        {
+          "speaker": "Warden",
+          "text": "Our most important visitors are the wintering brent geese. They're not our most numerous bird, that's the dunlin, but the geese are the reason the site has legal protection, and they are what you must be most careful not to disturb."
+        },
+        {
+          "speaker": "Warden",
+          "text": "Disturbance is something the public often misunderstands. A single person walking on the shore may not look like much, but every time a flock takes off it burns energy it may not be able to replace on a short winter day. So our one firm rule concerns dogs: they're welcome on the top path, but on a lead at all times, and not at all on the shore."
+        },
+        {
+          "speaker": "Warden",
+          "text": "If you see someone breaking that rule, please don't march up and tell them off. Say good morning, explain about the geese, and point out where they can walk instead. Most people simply didn't know. If someone becomes unpleasant, walk away and radio me. That's my job, not yours."
+        },
+        {
+          "speaker": "Warden",
+          "text": "Photographers can be trickier than dog owners, because they often know the rules and creep a little closer anyway. Again, tell me rather than tackling it yourself."
+        },
+        {
+          "speaker": "Warden",
+          "text": "Volunteers help in several ways. The monthly bird count is done by experienced people only, so don't expect to join that straight away. What we really lack this year is help with the school visits, so if you enjoy children, please tell me."
+        },
+        {
+          "speaker": "Warden",
+          "text": "We also run work parties on the first Sunday of the month, cutting back scrub and clearing litter from the strandline. They're sociable and there's usually cake. Nobody is obliged to come, and if you have a bad back there are gentler jobs, such as keeping the sightings book tidy."
+        },
+        {
+          "speaker": "Warden",
+          "text": "Now the map. You're standing at the Visitor Centre, at the southern end by the car park. From our front door the main path runs north. Ignore the first turning on the left, which is a farm track and private. The second turning left takes you to the Tern Hide, which you'll find right at the end of that spur, overlooking the lagoon. That's area A on your plans."
+        },
+        {
+          "speaker": "Warden",
+          "text": "Carry straight on and you reach a fork. The right-hand branch follows the old field boundary to the Wet Meadow, the large open area in the north-east corner, marked D. It floods in winter, so boots are essential."
+        },
+        {
+          "speaker": "Warden",
+          "text": "You'll often see cattle out there in summer. They belong to a neighbouring farmer and are there to keep the grass short, which wading birds like in spring. Please shut the gate behind you, every single time."
+        },
+        {
+          "speaker": "Warden",
+          "text": "The left branch climbs on to the remains of the sea wall. Where the path meets the breach you can't go further, and just there is the Viewing Platform, area C. It's the best place to watch the tide come in, but it's exposed."
+        },
+        {
+          "speaker": "Warden",
+          "text": "Visitors often ask whether they can climb down from the wall to get closer. The answer is no, even at low tide. The mud looks firm and isn't, and we had to fetch the fire brigade for a gentleman two winters ago."
+        },
+        {
+          "speaker": "Warden",
+          "text": "The Ringing Station, where licensed ringers work, is not on the wall, although older maps show it there. It's now in the small copse between the two branches of the fork, marked B. Please don't take visitors into it during a session."
+        },
+        {
+          "speaker": "Warden",
+          "text": "Finally, the toilets. They're not at the Visitor Centre, to everyone's surprise. They're across the car park in the converted grain store, marked E."
+        },
+        {
+          "speaker": "Warden",
+          "text": "One practical point. Check the tide table pinned by the door every time you come in. It isn't the height of high water that catches people out, it's how quickly the creeks behind the shore fill, sometimes well before high water. If in doubt, stay on the wall."
+        }
+      ],
+      "questions": [
+        {
+          "number": 11,
+          "type": "MCQ",
+          "prompt": "What was the main purpose of breaching the sea wall?",
+          "options": [
+            "A. to return land to farming",
+            "B. to reduce the risk of flooding",
+            "C. to create a refuge for birds"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. to reduce the risk of flooding"
+          ],
+          "explanation": "Flood protection came first; birds were a consequence."
+        },
+        {
+          "number": 12,
+          "type": "MCQ",
+          "prompt": "Why does the reserve have legal protection?",
+          "options": [
+            "A. because of the brent geese",
+            "B. because of its old sea wall",
+            "C. because of the large numbers of dunlin"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. because of the brent geese"
+          ],
+          "explanation": "The geese are the reason."
+        },
+        {
+          "number": 13,
+          "type": "MCQ",
+          "prompt": "Which rule about dogs does the warden give?",
+          "options": [
+            "A. They are banned from the whole reserve.",
+            "B. They may run free on the top path.",
+            "C. They must be on a lead and kept off the shore."
+          ],
+          "accepted_answers": [
+            "C",
+            "C. They must be on a lead and kept off the shore."
+          ],
+          "explanation": "Lead on the top path, not at all on the shore."
+        },
+        {
+          "number": 14,
+          "type": "MCQ",
+          "prompt": "What kind of help is most needed this year?",
+          "options": [
+            "A. assisting with visits by schools",
+            "B. counting birds each month",
+            "C. repairing the paths"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. assisting with visits by schools"
+          ],
+          "explanation": "School visits are what they lack."
+        },
+        {
+          "number": 15,
+          "type": "FILL_BLANK",
+          "prompt": "Volunteers should read the tide table pinned by the ______. (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "door"
+          ],
+          "explanation": "It is pinned by the door."
+        },
+        {
+          "number": 16,
+          "type": "MAP_LABEL",
+          "prompt": "Where is the Tern Hide?",
+          "options": [
+            "A. Area A, end of the second left-hand spur",
+            "B. Area B, copse inside the fork",
+            "C. Area C, on the sea wall beside the breach",
+            "D. Area D, north-east corner",
+            "E. Area E, across the car park",
+            "F. Area F, beside the private farm track"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Area A, end of the second left-hand spur"
+          ],
+          "explanation": "At the end of the second left turning."
+        },
+        {
+          "number": 17,
+          "type": "MAP_LABEL",
+          "prompt": "Where is the Wet Meadow?",
+          "options": [
+            "A. Area A, end of the second left-hand spur",
+            "B. Area B, copse inside the fork",
+            "C. Area C, on the sea wall beside the breach",
+            "D. Area D, north-east corner",
+            "E. Area E, across the car park",
+            "F. Area F, beside the private farm track"
+          ],
+          "accepted_answers": [
+            "D",
+            "D. Area D, north-east corner"
+          ],
+          "explanation": "The right-hand branch leads to the north-east corner."
+        },
+        {
+          "number": 18,
+          "type": "MAP_LABEL",
+          "prompt": "Where is the Viewing Platform?",
+          "options": [
+            "A. Area A, end of the second left-hand spur",
+            "B. Area B, copse inside the fork",
+            "C. Area C, on the sea wall beside the breach",
+            "D. Area D, north-east corner",
+            "E. Area E, across the car park",
+            "F. Area F, beside the private farm track"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Area C, on the sea wall beside the breach"
+          ],
+          "explanation": "Where the path meets the breach."
+        },
+        {
+          "number": 19,
+          "type": "MAP_LABEL",
+          "prompt": "Where is the Ringing Station?",
+          "options": [
+            "A. Area A, end of the second left-hand spur",
+            "B. Area B, copse inside the fork",
+            "C. Area C, on the sea wall beside the breach",
+            "D. Area D, north-east corner",
+            "E. Area E, across the car park",
+            "F. Area F, beside the private farm track"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Area B, copse inside the fork"
+          ],
+          "explanation": "Moved from the wall to the copse."
+        },
+        {
+          "number": 20,
+          "type": "MAP_LABEL",
+          "prompt": "Where are the toilets?",
+          "options": [
+            "A. Area A, end of the second left-hand spur",
+            "B. Area B, copse inside the fork",
+            "C. Area C, on the sea wall beside the breach",
+            "D. Area D, north-east corner",
+            "E. Area E, across the car park",
+            "F. Area F, beside the private farm track"
+          ],
+          "accepted_answers": [
+            "E",
+            "E. Area E, across the car park"
+          ],
+          "explanation": "In the grain store across the car park."
+        }
+      ]
+    },
+    {
+      "part": 3,
+      "title": "Part 3: Planning a Field Study on Sealed Urban Soils (Q21–30)",
+      "context": "You will hear two students, Kofi and Ingrid, discussing their geography field project with their tutor, Dr. Raman.",
+      "script_turns": [
+        {
+          "speaker": "Tutor",
+          "text": "So, sealed soils. Where have you got to?"
+        },
+        {
+          "speaker": "Ingrid",
+          "text": "We've done the reading and a short pilot, and we've rewritten the proposal twice."
+        },
+        {
+          "speaker": "Tutor",
+          "text": "Twice is normal. I'd be more worried if you hadn't changed anything."
+        },
+        {
+          "speaker": "Kofi",
+          "text": "We started off wanting to measure flooding, Dr. Raman, but we'd never get enough storms in one term."
+        },
+        {
+          "speaker": "Tutor",
+          "text": "Very likely not. So what is the question now?"
+        },
+        {
+          "speaker": "Ingrid",
+          "text": "Whether soil under paving differs from soil next to it. I was keen on temperature, but what we've settled on is how quickly water soaks in once the slabs are lifted."
+        },
+        {
+          "speaker": "Tutor",
+          "text": "Infiltration. Good, it can be measured in an afternoon. What drew you to it?"
+        },
+        {
+          "speaker": "Kofi",
+          "text": "Honestly, the reading was mostly about new developments. What caught my attention was that almost nobody has looked at what happens after paving is taken up again."
+        },
+        {
+          "speaker": "Tutor",
+          "text": "That gap is a sound reason. Now, sites. You had a school playground in mind?"
+        },
+        {
+          "speaker": "Tutor",
+          "text": "Be careful how you phrase it, though. Say that you found little published work, not that none exists. You've had a few weeks in one library."
+        },
+        {
+          "speaker": "Kofi",
+          "text": "So, \"limited research\" rather than \"no research\"."
+        },
+        {
+          "speaker": "Tutor",
+          "text": "Precisely. And keep a note of the search terms you used, so that a reader can judge how thorough you were."
+        },
+        {
+          "speaker": "Ingrid",
+          "text": "We did, but the school can only let us in during the holidays. The car park behind the library is out too, because there are cables underneath. So it's the old market yard, which the council is already digging up."
+        },
+        {
+          "speaker": "Tutor",
+          "text": "Have you thought about contamination?"
+        },
+        {
+          "speaker": "Kofi",
+          "text": "We asked. The council's records show no industrial use, but the officer still wants us to wear gloves and not take samples home."
+        },
+        {
+          "speaker": "Tutor",
+          "text": "Quite right. Now tell me about method."
+        },
+        {
+          "speaker": "Ingrid",
+          "text": "A ring infiltrometer. We push a metal cylinder into the ground, keep the water at a constant level, and record how much we add."
+        },
+        {
+          "speaker": "Tutor",
+          "text": "Have you practised with it?"
+        },
+        {
+          "speaker": "Kofi",
+          "text": "On the grass behind the science block. The first go was hopeless, because water leaked out under the rim."
+        },
+        {
+          "speaker": "Ingrid",
+          "text": "We learned to twist the cylinder in and press the soil against the outside edge before pouring."
+        },
+        {
+          "speaker": "Tutor",
+          "text": "Write that down as part of your procedure. Anyone repeating the work needs to know it. How long will you run each test?"
+        },
+        {
+          "speaker": "Kofi",
+          "text": "Until the rate stops changing much, or for forty minutes, whichever comes first."
+        },
+        {
+          "speaker": "Tutor",
+          "text": "What will you do about variation from point to point?"
+        },
+        {
+          "speaker": "Kofi",
+          "text": "I'd planned three readings per plot, but the pilot showed such scatter that we'll take eight."
+        },
+        {
+          "speaker": "Tutor",
+          "text": "Sensible. Let's check you understand the factors. Start with compaction."
+        },
+        {
+          "speaker": "Ingrid",
+          "text": "That was the big one. Heavy rollers squeeze out the large pores, so water has few routes down, and that can last for decades."
+        },
+        {
+          "speaker": "Tutor",
+          "text": "Organic matter?"
+        },
+        {
+          "speaker": "Kofi",
+          "text": "Under paving no leaves or roots are added, so it gradually gets used up and the crumbs fall apart."
+        },
+        {
+          "speaker": "Tutor",
+          "text": "Earthworms?"
+        },
+        {
+          "speaker": "Ingrid",
+          "text": "I expected them to be gone for good, but the studies say they recolonise from the edges, so recovery depends on how close there's undisturbed ground."
+        },
+        {
+          "speaker": "Tutor",
+          "text": "Are you counting them?"
+        },
+        {
+          "speaker": "Kofi",
+          "text": "We thought about it, but sorting worms properly would double the time on site, and it isn't what we're asking."
+        },
+        {
+          "speaker": "Tutor",
+          "text": "Agreed. Resist the temptation to measure everything."
+        },
+        {
+          "speaker": "Tutor",
+          "text": "Antecedent moisture?"
+        },
+        {
+          "speaker": "Kofi",
+          "text": "If it rained the day before, readings come out lower, so we must test all plots on the same day."
+        },
+        {
+          "speaker": "Tutor",
+          "text": "And building rubble?"
+        },
+        {
+          "speaker": "Ingrid",
+          "text": "Oddly, it can speed water up, because of the gaps around the fragments, which would give a misleading impression of healthy soil."
+        },
+        {
+          "speaker": "Tutor",
+          "text": "Exactly. How will you present it?"
+        },
+        {
+          "speaker": "Kofi",
+          "text": "I wanted a map, but with two sites close together it would show nothing. We'll use box plots, so the spread is visible as well as the average."
+        },
+        {
+          "speaker": "Ingrid",
+          "text": "We'll put a photograph of each plot beside it, taken from the same height, so that a reader can see the rubble and the surface for themselves."
+        },
+        {
+          "speaker": "Tutor",
+          "text": "Good idea, as long as the photographs don't replace a proper description. When is your draft due?"
+        },
+        {
+          "speaker": "Kofi",
+          "text": "The twelfth of March."
+        },
+        {
+          "speaker": "Tutor",
+          "text": "Then send me the methods section by the end of February. It's the part people leave until last and then write from memory."
+        },
+        {
+          "speaker": "Tutor",
+          "text": "Good. And the weakest part of the design?"
+        },
+        {
+          "speaker": "Ingrid",
+          "text": "The small number of sites, I'd say."
+        },
+        {
+          "speaker": "Tutor",
+          "text": "That's a limit, certainly. But to me the bigger problem is that you have no information about the soil before it was paved. Say so plainly, and don't claim that paving caused every difference you find."
+        }
+      ],
+      "questions": [
+        {
+          "number": 21,
+          "type": "MCQ",
+          "prompt": "Why did the students give up studying flooding?",
+          "options": [
+            "A. Their tutor had forbidden it.",
+            "B. There would be too few storms during the term.",
+            "C. The equipment was too expensive."
+          ],
+          "accepted_answers": [
+            "B",
+            "B. There would be too few storms during the term."
+          ],
+          "explanation": "Not enough storms in one term."
+        },
+        {
+          "number": 22,
+          "type": "MCQ",
+          "prompt": "What will the students measure?",
+          "options": [
+            "A. the temperature beneath paving",
+            "B. the depth of floodwater",
+            "C. the rate at which water soaks into the ground"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. the rate at which water soaks into the ground"
+          ],
+          "explanation": "They settled on infiltration."
+        },
+        {
+          "number": 23,
+          "type": "MCQ",
+          "prompt": "Why is Kofi interested in the topic?",
+          "options": [
+            "A. New developments are rarely studied.",
+            "B. Little is known about soil after paving is removed.",
+            "C. Most research concerns old paving."
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Little is known about soil after paving is removed."
+          ],
+          "explanation": "Almost nobody has looked at it."
+        },
+        {
+          "number": 24,
+          "type": "MCQ",
+          "prompt": "Which site will they use?",
+          "options": [
+            "A. the school playground",
+            "B. the library car park",
+            "C. the old market yard"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. the old market yard"
+          ],
+          "explanation": "The council is already digging it up."
+        },
+        {
+          "number": 25,
+          "type": "FILL_BLANK",
+          "prompt": "Number of readings now planned per plot: ______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "8",
+            "eight"
+          ],
+          "explanation": "Three were planned, eight after the pilot."
+        },
+        {
+          "number": 26,
+          "type": "MATCHING",
+          "prompt": "What is said about compaction?",
+          "options": [
+            "A. loses its supply and structure breaks down",
+            "B. may return from neighbouring land",
+            "C. reduces the large pores for a long time",
+            "D. can make results look better than the soil really is",
+            "E. affects readings according to recent weather",
+            "F. makes samples unsafe to take home"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. reduces the large pores for a long time"
+          ],
+          "explanation": "Rollers squeeze out large pores for decades."
+        },
+        {
+          "number": 27,
+          "type": "MATCHING",
+          "prompt": "What is said about organic matter?",
+          "options": [
+            "A. loses its supply and structure breaks down",
+            "B. may return from neighbouring land",
+            "C. reduces the large pores for a long time",
+            "D. can make results look better than the soil really is",
+            "E. affects readings according to recent weather",
+            "F. makes samples unsafe to take home"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. loses its supply and structure breaks down"
+          ],
+          "explanation": "Nothing is added, so crumbs fall apart."
+        },
+        {
+          "number": 28,
+          "type": "MATCHING",
+          "prompt": "What is said about earthworms?",
+          "options": [
+            "A. loses its supply and structure breaks down",
+            "B. may return from neighbouring land",
+            "C. reduces the large pores for a long time",
+            "D. can make results look better than the soil really is",
+            "E. affects readings according to recent weather",
+            "F. makes samples unsafe to take home"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. may return from neighbouring land"
+          ],
+          "explanation": "They recolonise from the edges."
+        },
+        {
+          "number": 29,
+          "type": "MATCHING",
+          "prompt": "What is said about moisture from earlier rain?",
+          "options": [
+            "A. loses its supply and structure breaks down",
+            "B. may return from neighbouring land",
+            "C. reduces the large pores for a long time",
+            "D. can make results look better than the soil really is",
+            "E. affects readings according to recent weather",
+            "F. makes samples unsafe to take home"
+          ],
+          "accepted_answers": [
+            "E",
+            "E. affects readings according to recent weather"
+          ],
+          "explanation": "Readings come out lower after rain."
+        },
+        {
+          "number": 30,
+          "type": "MATCHING",
+          "prompt": "What is said about building rubble?",
+          "options": [
+            "A. loses its supply and structure breaks down",
+            "B. may return from neighbouring land",
+            "C. reduces the large pores for a long time",
+            "D. can make results look better than the soil really is",
+            "E. affects readings according to recent weather",
+            "F. makes samples unsafe to take home"
+          ],
+          "accepted_answers": [
+            "D",
+            "D. can make results look better than the soil really is"
+          ],
+          "explanation": "Gaps speed water and mislead."
+        }
+      ]
+    },
+    {
+      "part": 4,
+      "title": "Part 4: Lecture: How Cities Seal Their Soils (Q31–40)",
+      "context": "You will hear part of a university lecture on the sealing of urban soils and attempts to reverse it.",
+      "script_turns": [
+        {
+          "speaker": "Lecturer",
+          "text": "Today I want to talk about something we walk on every day and seldom think about: soil sealing, the covering of ground with materials that water and air can't pass through, chiefly asphalt and concrete."
+        },
+        {
+          "speaker": "Lecturer",
+          "text": "The process is so familiar that it barely registers. A new supermarket with its car park, a road widening, a patio behind a house: each is reasonable on its own terms. But soil forms at a rate of perhaps a few centimetres over many centuries, so from a human point of view it's not a renewable resource, and what we cover today we are unlikely to get back in the same condition within our lifetimes."
+        },
+        {
+          "speaker": "Lecturer",
+          "text": "I'll take the effects in turn, then look at remedies, and finish with a problem of measurement."
+        },
+        {
+          "speaker": "Lecturer",
+          "text": "The obvious effect is on water. In a woodland, very little rain runs off the surface; most soaks in or is taken up by plants. In a densely built district, more than half may leave as runoff. It reaches drains fast, so that the peak of a flood arrives sooner and is higher. In many older cities rainwater shares pipes with sewage, and when these are overwhelmed, the mixture is released into rivers."
+        },
+        {
+          "speaker": "Lecturer",
+          "text": "Engineers have traditionally answered with bigger pipes and storage tanks. These work, but they're expensive, and they deal with the water only after it has been collected. A further loss is often overlooked: water that runs straight to a drain doesn't replenish the ground, so in dry spells street trees and urban streams may have less to draw on."
+        },
+        {
+          "speaker": "Lecturer",
+          "text": "The second effect is heat. Dark, dry surfaces absorb energy by day and give it back slowly. Just as important, and often forgotten, is that sealed ground can't supply water for evaporation, which is one of the main ways a landscape cools itself. The difference between a city and its surroundings is usually greatest at night."
+        },
+        {
+          "speaker": "Lecturer",
+          "text": "This matters for health. During a heatwave, warm nights give the body no chance to recover, and it's often older people in upper-floor flats who are most at risk. Parks help, but their cooling effect fades quite quickly as you move away from them, so many small green patches may serve a neighbourhood better than one large one."
+        },
+        {
+          "speaker": "Lecturer",
+          "text": "Third, the soil itself. We tend to imagine that paving simply preserves what's underneath, like a lid on a jar. It doesn't. The supply of organic carbon is cut off, the community of microbes becomes smaller and less varied, and nitrogen cycling slows almost to a halt. Trees suffer too: their roots, starved of oxygen, grow along trenches and cracks, and that's why you see pavements heaved up."
+        },
+        {
+          "speaker": "Lecturer",
+          "text": "What can be done? Prevention is by far the cheapest. Some planning authorities now ask developers to build on land that has already been used before touching fields. Where hard surfaces are needed, permeable paving lets water through the joints or the material itself. It works well, but it has a weakness: the pores clog with fine sediment, so without regular vacuum sweeping its performance can fall sharply within a few years."
+        },
+        {
+          "speaker": "Lecturer",
+          "text": "I've visited sites where nobody had been told that maintenance was needed. The paving looked perfectly good and let through almost nothing. So when you read that a development uses permeable surfaces, ask who's responsible for cleaning them in year five."
+        },
+        {
+          "speaker": "Lecturer",
+          "text": "Then there is de-sealing, taking the surface away. Schoolyards have been a popular place to start, and the Paris programme of so-called oasis yards is one example. But lifting the asphalt is only the beginning. The ground beneath is often compacted and full of rubble. It may need to be loosened to a considerable depth and mixed with compost. Simply laying turf on top gives something that looks green and behaves rather like the car park it replaced."
+        },
+        {
+          "speaker": "Lecturer",
+          "text": "These projects add planting, shade and softer materials to yards that were previously bare asphalt, and in some cases open them to local residents outside school hours. Teachers commonly report that play changes too, although that's harder to measure than temperature."
+        },
+        {
+          "speaker": "Lecturer",
+          "text": "How long does recovery take? Some functions come back quickly. Infiltration can improve within a single season if compaction is relieved. Soil organisms take some years. The stock of carbon, which built up over centuries, may take decades, and that is why I would resist the idea that sealing can be offset simply by de-sealing an equal area elsewhere."
+        },
+        {
+          "speaker": "Lecturer",
+          "text": "Finally, a word on measurement. Satellites tell us how much land is sealed, but small patches, a paved front garden here, a driveway there, fall below their resolution. In Britain the gradual paving of front gardens for parking has been considerable, and it happens one household at a time, largely unrecorded. That's the challenge for policy: the large developments are visible and regulated, while the accumulation of small decisions is neither."
+        }
+      ],
+      "questions": [
+        {
+          "number": 31,
+          "type": "FILL_BLANK",
+          "prompt": "In dense urban areas, over half of the rain may become ______. (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "runoff"
+          ],
+          "explanation": "More than half may leave as runoff."
+        },
+        {
+          "number": 32,
+          "type": "FILL_BLANK",
+          "prompt": "Where pipes are shared, rainwater combines with ______ and may reach rivers. (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "sewage"
+          ],
+          "explanation": "The mixture is released."
+        },
+        {
+          "number": 33,
+          "type": "FILL_BLANK",
+          "prompt": "Sealed ground cannot provide water for ______, a key cooling process. (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "evaporation"
+          ],
+          "explanation": "Often forgotten effect."
+        },
+        {
+          "number": 34,
+          "type": "FILL_BLANK",
+          "prompt": "Beneath paving, the cycling of ______ almost stops. (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "nitrogen"
+          ],
+          "explanation": "Nitrogen cycling slows almost to a halt."
+        },
+        {
+          "number": 35,
+          "type": "FILL_BLANK",
+          "prompt": "Tree roots lack ______ and follow cracks. (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "oxygen"
+          ],
+          "explanation": "Starved of oxygen."
+        },
+        {
+          "number": 36,
+          "type": "FILL_BLANK",
+          "prompt": "Permeable paving becomes blocked by fine ______. (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "sediment"
+          ],
+          "explanation": "Pores clog with sediment."
+        },
+        {
+          "number": 37,
+          "type": "FILL_BLANK",
+          "prompt": "After asphalt is lifted, the ground may need loosening and mixing with ______. (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "compost"
+          ],
+          "explanation": "Mixed with compost."
+        },
+        {
+          "number": 38,
+          "type": "MCQ",
+          "prompt": "Which recovers first after de-sealing?",
+          "options": [
+            "A. the ability of water to soak in",
+            "B. the store of soil carbon",
+            "C. the community of soil organisms"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. the ability of water to soak in"
+          ],
+          "explanation": "Infiltration can improve within a season."
+        },
+        {
+          "number": 39,
+          "type": "MCQ",
+          "prompt": "Why does the lecturer doubt that de-sealing elsewhere can make up for new sealing?",
+          "options": [
+            "A. De-sealing never improves infiltration.",
+            "B. Stored carbon takes a very long time to rebuild.",
+            "C. Satellites cannot find suitable sites."
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Stored carbon takes a very long time to rebuild."
+          ],
+          "explanation": "Carbon may take decades."
+        },
+        {
+          "number": 40,
+          "type": "MCQ",
+          "prompt": "What problem do small paved gardens present?",
+          "options": [
+            "A. They are more strictly regulated than large sites.",
+            "B. Satellites measure them too often.",
+            "C. They add up while going largely unrecorded."
+          ],
+          "accepted_answers": [
+            "C",
+            "C. They add up while going largely unrecorded."
+          ],
+          "explanation": "They fall below resolution and accumulate."
+        }
+      ]
+    }
+  ]
+}

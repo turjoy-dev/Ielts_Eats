@@ -1,0 +1,678 @@
+{
+  "mock_number": 25,
+  "exam_standard": "2026 CD-IELTS",
+  "pool_type": "full_mock",
+  "difficulty_tier": "hard_band9",
+  "slug": "academic-full-mock-25",
+  "title": "Reading Mock 25 — Mass-Producing Penicillin, Redefining the Metre & the Value of Handwriting",
+  "exam_track": "Academic",
+  "duration_minutes": 60,
+  "passages_json": [
+    {
+      "id": "p1",
+      "title": "Passage 1: From Mould to Medicine: The Making of Penicillin (Q1–13)",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Few discoveries have been told as simply as that of penicillin. In September 1928 Alexander Fleming, a bacteriologist at St Mary's Hospital in London, returned from holiday to find that a mould had contaminated one of the culture plates on the bench, and that around it the colonies of staphylococci had dissolved. Fleming identified the mould as a species of Penicillium, showed that a filtrate of its broth stopped the growth of several dangerous bacteria while leaving white blood cells unharmed, and published the results in 1929. The active substance, however, proved unstable and exceedingly difficult to extract, and Fleming, who was not a chemist, did not pursue it as a drug for treating infections within the body. For about ten years it remained chiefly a laboratory tool. Others in Britain and elsewhere made occasional attempts to use crude preparations on wounds and eye infections, with mixed and poorly documented results."
+        },
+        {
+          "label": "B",
+          "text": "The transformation began at the Sir William Dunn School of Pathology in Oxford. Howard Florey, an Australian-born professor, and Ernst Chain, a biochemist who had fled Germany, set out in 1938 to study antibacterial substances made by living organisms and came across Fleming's paper. Their colleague Norman Heatley devised the method that made extraction practicable, transferring penicillin from the culture liquid into a solvent and then back into water, and built apparatus from whatever wartime Britain could provide, including milk churns, a bath and ceramic vessels resembling bedpans in which the mould was grown. In May 1940 the team infected eight mice with streptococci and gave the drug to four of them. By the next morning the untreated animals were dead and the treated ones alive."
+        },
+        {
+          "label": "C",
+          "text": "Human trials revealed both the promise and the problem. In February 1941 a police constable, Albert Alexander, gravely ill with an infection that had spread from a scratch on the face, began to receive injections. Within days the improvement was remarkable. But the supply was tiny, although penicillin was painstakingly recovered from the patient's urine to be used again. When it ran out the infection returned, and Alexander died. Because a human being is thousands of times heavier than a mouse, quantities that had seemed large in the laboratory were hopelessly inadequate at the bedside. Later patients, several of them children who needed smaller doses, recovered."
+        },
+        {
+          "label": "D",
+          "text": "British industry, under bombardment and fully occupied, could not produce the drug on the scale required, and in the summer of 1941 Florey and Heatley travelled to the United States. At a government research laboratory in Peoria, Illinois, specialists in fermentation made two crucial changes. They fed the mould on corn steep liquor, a syrupy by-product of maize processing, which increased the yield many times over. And they sought more productive strains, growing the organism not merely on the surface of the liquid but submerged throughout great stirred tanks with air bubbled through them. The most fruitful strain of all was isolated from a mouldy cantaloupe melon bought in a local market."
+        },
+        {
+          "label": "E",
+          "text": "Drug companies, encouraged by government coordination, built plants at speed. The firm of Pfizer adapted deep-tank fermentation that it had developed for making citric acid. Output, barely enough for a handful of patients at the start of 1943, reached a level that by the Allied landings in Normandy in June 1944 allowed the wounded to be treated routinely. Infections that had killed many soldiers in earlier wars could now frequently be cured. After the war the drug became available to civilians, and its price fell steeply. Firms that were normally rivals were permitted to exchange technical information, an arrangement that would have been hard to imagine in peacetime."
+        },
+        {
+          "label": "F",
+          "text": "Credit was distributed unevenly in the public mind. Newspapers found in Fleming an appealing story of a chance observation by a modest individual, while Florey was reluctant to speak to the press. The Nobel Prize of 1945 went jointly to Fleming, Florey and Chain; Heatley, whose practical ingenuity had been indispensable, was not included, the rules allowing no more than three recipients. Oxford later awarded Heatley an honorary doctorate of medicine, the first given to a person without medical training. Fleming, for their part, used the Nobel lecture to warn that taking too little of the drug might encourage bacteria to become resistant."
+        },
+        {
+          "label": "G",
+          "text": "That warning proved well founded. Strains of staphylococcus producing an enzyme that destroys penicillin spread in hospitals within a few years, and chemists responded by modifying the molecule, work aided by Dorothy Hodgkin's determination of its structure by X-ray crystallography in 1945. Resistance to the newer versions followed in turn. The history of penicillin is therefore instructive twice over. It shows that a discovery becomes a medicine only through the labour of many people with different skills, and that the usefulness of such a medicine is not permanent but depends on how carefully it is used."
+        }
+      ],
+      "questions": [
+        {
+          "number": 1,
+          "type": "TFNG",
+          "prompt": "Fleming found that the mould filtrate damaged white blood cells.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "FALSE"
+          ],
+          "explanation": "Paragraph A: It left white blood cells unharmed."
+        },
+        {
+          "number": 2,
+          "type": "TFNG",
+          "prompt": "Chain had left Germany before joining the Oxford work.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "TRUE"
+          ],
+          "explanation": "Paragraph B: Chain had fled Germany."
+        },
+        {
+          "number": 3,
+          "type": "TFNG",
+          "prompt": "All eight mice in the 1940 experiment received penicillin.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "FALSE"
+          ],
+          "explanation": "Paragraph B: Only four were given the drug."
+        },
+        {
+          "number": 4,
+          "type": "TFNG",
+          "prompt": "Alexander's doctors expected the drug supply to last.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "NOT GIVEN"
+          ],
+          "explanation": "Paragraph C: Their expectations are not described."
+        },
+        {
+          "number": 5,
+          "type": "TFNG",
+          "prompt": "The most productive strain came from a piece of fruit.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "TRUE"
+          ],
+          "explanation": "Paragraph D: It came from a mouldy cantaloupe melon."
+        },
+        {
+          "number": 6,
+          "type": "FILL_BLANK",
+          "prompt": "Heatley moved penicillin from the culture liquid into a ______ and then back into water. (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "solvent"
+          ],
+          "explanation": "Paragraph B: It was transferred into a solvent."
+        },
+        {
+          "number": 7,
+          "type": "FILL_BLANK",
+          "prompt": "In the first human trial, the drug was recovered from the patient's ______. (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "urine"
+          ],
+          "explanation": "Paragraph C: It was recovered from urine."
+        },
+        {
+          "number": 8,
+          "type": "FILL_BLANK",
+          "prompt": "Yields rose when the mould was fed corn steep ______. (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "liquor"
+          ],
+          "explanation": "Paragraph D: Corn steep liquor increased the yield."
+        },
+        {
+          "number": 9,
+          "type": "FILL_BLANK",
+          "prompt": "Pfizer adapted methods it had used to produce ______ acid. (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "citric"
+          ],
+          "explanation": "Paragraph E: Deep-tank fermentation for citric acid."
+        },
+        {
+          "number": 10,
+          "type": "MCQ",
+          "prompt": "Why did Fleming not develop the substance into an internal medicine?",
+          "options": [
+            "A. Another laboratory had patented it.",
+            "B. No journal would publish the findings.",
+            "C. It was hard to isolate and did not remain stable.",
+            "D. It harmed white blood cells."
+          ],
+          "accepted_answers": [
+            "C",
+            "C. It was hard to isolate and did not remain stable."
+          ],
+          "explanation": "Paragraph A: Unstable and hard to extract."
+        },
+        {
+          "number": 11,
+          "type": "MCQ",
+          "prompt": "What did the case of the police constable show?",
+          "options": [
+            "A. The drug did not work in humans.",
+            "B. Much larger quantities were needed for adults.",
+            "C. Children could not be treated.",
+            "D. Mice and people need identical doses."
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Much larger quantities were needed for adults."
+          ],
+          "explanation": "Paragraph C: Supplies were hopelessly inadequate."
+        },
+        {
+          "number": 12,
+          "type": "MCQ",
+          "prompt": "Why did Florey and Heatley go to America?",
+          "options": [
+            "A. Britain was unable to manufacture enough.",
+            "B. American law required it.",
+            "C. The Oxford laboratory had been destroyed.",
+            "D. Chain had moved there."
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Britain was unable to manufacture enough."
+          ],
+          "explanation": "Paragraph D: British industry could not produce at scale."
+        },
+        {
+          "number": 13,
+          "type": "MCQ",
+          "prompt": "Why was Heatley not among the prize winners?",
+          "options": [
+            "A. Heatley had no part in the extraction.",
+            "B. Heatley lacked a medical degree.",
+            "C. Heatley declined the honour.",
+            "D. No more than three people could receive the prize."
+          ],
+          "accepted_answers": [
+            "D",
+            "D. No more than three people could receive the prize."
+          ],
+          "explanation": "Paragraph F: Rules allow only three."
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "title": "Passage 2: The Length of a Metre (Q14–26)",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Before the end of the eighteenth century, measurement in France was a thicket of local custom. Units with the same name differed from town to town and sometimes according to what was being measured, a confusion that obstructed trade and offered ample opportunity for cheating. Reformers during the Revolution wanted something better, a system based not on the foot of any monarch but on nature, and therefore available to all peoples for all time. They chose as the unit of length one ten-millionth of the distance from the North Pole to the Equator, measured along the meridian through Paris. Other units were to follow from it, the kilogram being derived from the mass of a cubic tenth of a metre of water. The old units were also bound up with rents and dues, so that whoever controlled the size of the official measure had a direct influence over what ordinary people paid."
+        },
+        {
+          "label": "B",
+          "text": "To determine the figure, two astronomers, Jean-Baptiste Delambre and Pierre Méchain, were sent in 1792 to survey the arc between Dunkirk and Barcelona, from which the full quadrant could be calculated. The task, expected to take about a year, took seven. The surveyors were arrested by suspicious officials, hampered by war and obliged to make their signals from church towers and mountain tops. Méchain discovered an inconsistency in the astronomical observations made at Barcelona and, unable to explain or correct it, concealed it for the rest of life, a secret that caused Méchain much anguish. The fault lay less in any carelessness than in the limits of the instruments and the incomplete understanding of measurement error at the time."
+        },
+        {
+          "label": "C",
+          "text": "The result was that the metre came out slightly short of its intended length, by about a fifth of a millimetre. A platinum bar representing it was deposited in the French national archives in 1799, and when later surveys showed the discrepancy, the bar was not altered. In effect the metre had ceased to be a fraction of the Earth and had become the length of a particular piece of metal. In 1875 seventeen nations signed the Metre Convention, establishing an international bureau near Paris, and in 1889 new prototype bars of a hard platinum-iridium alloy were adopted, with copies distributed to member states. For most practical purposes the error was of no consequence whatever, since what matters in a standard is that everyone uses the same one, but it undermined the claim that the unit could always be recovered from nature."
+        },
+        {
+          "label": "D",
+          "text": "A physical artefact has evident drawbacks. It can be damaged or destroyed, it expands and contracts with temperature, and anyone wishing to check a copy must ultimately compare it with the original. The lines engraved on a bar have a finite width, which limits the precision of any comparison. Physicists had long suggested that light might provide a better standard, and the American Albert Michelson showed in the 1890s that the metre could be measured in terms of wavelengths using an interferometer, an instrument that detects the interference between two beams. In 1960 the bar was finally retired and the metre redefined as a certain number of wavelengths of an orange line emitted by the gas krypton-86."
+        },
+        {
+          "label": "E",
+          "text": "The new definition lasted only twenty-three years. The invention of the laser produced light far more sharply defined than that from a krypton lamp, and it became possible to measure both the frequency and the wavelength of laser light with great accuracy, and hence its speed. In 1983 the logic was reversed. Instead of defining the metre and then measuring the speed of light, the international conference fixed the speed of light at exactly 299,792,458 metres per second and defined the metre as the distance light travels in a vacuum in the corresponding fraction of a second. Since the second is itself defined by the vibrations of the caesium atom, length now rests on time. The unusual fraction was chosen so that the new metre would be, within the limits of experiment, identical in length to the one already in use."
+        },
+        {
+          "label": "F",
+          "text": "The advantage of this arrangement is that any adequately equipped laboratory can realise the metre for itself, without reference to an object in Paris, and that improvements in technique sharpen the measurement without requiring a new definition. The same principle was extended to the kilogram, which until 2019 was still defined by a metal cylinder whose mass appeared to be drifting by minute amounts relative to its copies. It is now tied to a fixed value of the Planck constant. All the base units of the international system are today defined by constants of nature."
+        },
+        {
+          "label": "G",
+          "text": "The revolutionaries' ambition has thus been fulfilled, though not by the route they imagined. The Earth turned out to be an awkward standard, irregular in shape and laborious to measure. Ordinary people noticed nothing when the definitions changed, which was precisely the intention: each new one was chosen to agree with the old as closely as measurement allowed, so that no ruler or map had to be revised. The history is one of progressively removing from the definition anything that could wear out, move or be quarrelled over."
+        }
+      ],
+      "questions": [
+        {
+          "number": 14,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the correct heading for Paragraph A:",
+          "options": [
+            "i. The shortcomings of relying on an object",
+            "ii. The adoption of metric units in the United States",
+            "iii. A revolutionary wish for a universal unit",
+            "iv. Turning the definition the other way round",
+            "v. A survey far harder than expected",
+            "vi. How shopkeepers reacted to the new units"
+          ],
+          "accepted_answers": [
+            "iii",
+            "iii. A revolutionary wish for a universal unit"
+          ],
+          "explanation": "Paragraph A: Reformers sought a unit based on nature."
+        },
+        {
+          "number": 15,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the correct heading for Paragraph B:",
+          "options": [
+            "i. The shortcomings of relying on an object",
+            "ii. The adoption of metric units in the United States",
+            "iii. A revolutionary wish for a universal unit",
+            "iv. Turning the definition the other way round",
+            "v. A survey far harder than expected",
+            "vi. How shopkeepers reacted to the new units"
+          ],
+          "accepted_answers": [
+            "v",
+            "v. A survey far harder than expected"
+          ],
+          "explanation": "Paragraph B: The task took seven years amid war and error."
+        },
+        {
+          "number": 16,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the correct heading for Paragraph D:",
+          "options": [
+            "i. The shortcomings of relying on an object",
+            "ii. The adoption of metric units in the United States",
+            "iii. A revolutionary wish for a universal unit",
+            "iv. Turning the definition the other way round",
+            "v. A survey far harder than expected",
+            "vi. How shopkeepers reacted to the new units"
+          ],
+          "accepted_answers": [
+            "i",
+            "i. The shortcomings of relying on an object"
+          ],
+          "explanation": "Paragraph D: Bars could be damaged and limited precision."
+        },
+        {
+          "number": 17,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the correct heading for Paragraph E:",
+          "options": [
+            "i. The shortcomings of relying on an object",
+            "ii. The adoption of metric units in the United States",
+            "iii. A revolutionary wish for a universal unit",
+            "iv. Turning the definition the other way round",
+            "v. A survey far harder than expected",
+            "vi. How shopkeepers reacted to the new units"
+          ],
+          "accepted_answers": [
+            "iv",
+            "iv. Turning the definition the other way round"
+          ],
+          "explanation": "Paragraph E: The speed of light was fixed and the metre derived."
+        },
+        {
+          "number": 18,
+          "type": "TFNG",
+          "prompt": "The metre obtained from the survey was longer than intended.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "FALSE"
+          ],
+          "explanation": "Paragraph C: It came out slightly short."
+        },
+        {
+          "number": 19,
+          "type": "TFNG",
+          "prompt": "The platinum bar was corrected once the error was found.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "FALSE"
+          ],
+          "explanation": "Paragraph C: The bar was not altered."
+        },
+        {
+          "number": 20,
+          "type": "TFNG",
+          "prompt": "Michelson was the first to propose using light as a standard of length.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "FALSE"
+          ],
+          "explanation": "Paragraph D: Physicists had long suggested it before Michelson showed it could be done."
+        },
+        {
+          "number": 21,
+          "type": "FILL_BLANK",
+          "prompt": "The new prototype bars were made of an alloy of platinum and ______. (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "iridium"
+          ],
+          "explanation": "Paragraph C: A platinum-iridium alloy."
+        },
+        {
+          "number": 22,
+          "type": "FILL_BLANK",
+          "prompt": "Michelson used an instrument called an ______. (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "interferometer"
+          ],
+          "explanation": "Paragraph D: It detects interference between beams."
+        },
+        {
+          "number": 23,
+          "type": "FILL_BLANK",
+          "prompt": "The second is defined using vibrations of the ______ atom. (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "caesium",
+            "cesium"
+          ],
+          "explanation": "Paragraph E: The caesium atom."
+        },
+        {
+          "number": 24,
+          "type": "MCQ",
+          "prompt": "What did Méchain do on finding an inconsistency?",
+          "options": [
+            "A. repeated the whole survey",
+            "B. changed instruments and solved it",
+            "C. reported it to Delambre at once",
+            "D. kept it hidden"
+          ],
+          "accepted_answers": [
+            "D",
+            "D. kept it hidden"
+          ],
+          "explanation": "Paragraph B: Méchain concealed it."
+        },
+        {
+          "number": 25,
+          "type": "MCQ",
+          "prompt": "What is the benefit of the modern definition?",
+          "options": [
+            "A. It requires comparison with a bar in Paris.",
+            "B. Suitable laboratories can reproduce the unit independently.",
+            "C. It makes the Earth's shape easier to measure.",
+            "D. It must be rewritten as techniques improve."
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Suitable laboratories can reproduce the unit independently."
+          ],
+          "explanation": "Paragraph F: Any equipped laboratory can realise it."
+        },
+        {
+          "number": 26,
+          "type": "MCQ",
+          "prompt": "Why did the public not notice the changes?",
+          "options": [
+            "A. The definitions were kept secret.",
+            "B. The metre was rarely used.",
+            "C. Each new definition was matched closely to the previous one.",
+            "D. Rulers were replaced without announcement."
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Each new definition was matched closely to the previous one."
+          ],
+          "explanation": "Paragraph G: Chosen to agree with the old."
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "title": "Passage 3: Is Handwriting Worth the Time? (Q27–40)",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "A school timetable is a zero-sum affair, and every hour spent forming letters is an hour not spent on something else. It is therefore reasonable to ask, as a number of education authorities have, whether children who will spend their adult lives at keyboards still need much practice with a pencil. I think they do, at least in the early years. But the case is frequently made so badly, with so much nostalgia and so much overstatement of what research has shown, that sceptics are entitled to remain unconvinced. The question deserves a direct answer and not an appeal to the way things were done when today's adults were at school."
+        },
+        {
+          "label": "B",
+          "text": "The strongest evidence concerns learning to read. Several experiments with young children have found that those who practise writing new letters by hand later recognise them better than those who practise by selecting them on a keyboard or merely looking at them. A plausible reason is that producing a letter requires attention to the features that distinguish it from others, and that the untidy, variable results a beginner produces may help the child to grasp what every version of a letter has in common. Brain imaging studies have reported related differences. These findings are suggestive, though many rest on small samples and measure effects over short periods. None of them follows children into adulthood, and none can tell us how much practice is enough, which is the question a timetable actually has to settle."
+        },
+        {
+          "label": "C",
+          "text": "Claims about older students are shakier. A widely publicised study published in 2014 reported that university students who took notes by hand answered conceptual questions better than those using laptops, apparently because typists tended to copy the lecturer's words without processing them. The conclusion spread rapidly into advice and policy. A later attempt to repeat the experiment found a much weaker and less consistent effect. It would be wrong to say that the original idea has been disproved, since summarising surely demands more thought than transcribing, but the tool may matter less than what the student does with it. A person can copy mindlessly with a pen. Speed of typing, familiarity with the machine and the temptation of other windows on the screen all differ between students, and any of these could account for part of a difference between groups."
+        },
+        {
+          "label": "D",
+          "text": "There is a consideration on the other side which defenders of handwriting too often neglect. For some children the physical act of writing is so laborious that it consumes the attention they need for deciding what to say. A pupil with a motor coordination difficulty may have interesting ideas and produce three reluctant lines. For such a child a keyboard is not a shortcut but a way of being heard, and a school that insists on the pencil for its own sake is testing the wrong thing. Even for others, slow and effortful handwriting is associated with weaker composition, which is an argument for teaching it well enough to become automatic, not for teaching less of it."
+        },
+        {
+          "label": "E",
+          "text": "What of joined or cursive script, around which passions run particularly high? Here I find the case for compulsion weak. Some children write faster when letters are joined, others when they are not, and many adults settle on a mixture of their own. The argument that without cursive a generation will be unable to read historical documents has some force, but reading a script is a much smaller task than mastering its production and could be taught in a few lessons to those who need it. Schools may of course teach cursive; I merely see no good evidence that they must. Time spent on the elaborate loops of a formal script is time unavailable for spelling, sentence construction or simply writing at length."
+        },
+        {
+          "label": "F",
+          "text": "Nor should the question be framed as pen against keyboard. Typing is also a skill that improves with teaching, and it is curious that schools which debate handwriting at length often leave children to pick out keys with two fingers. A sensible policy would secure fluent, legible handwriting in the first years of school, introduce systematic typing instruction once that foundation is in place, and thereafter let the task decide the tool. Drafting and revising long essays plainly favour a keyboard; sketching a diagram or working through an equation usually favours paper. Children left to work it out for themselves tend to settle into habits that are slow and hard to change later."
+        },
+        {
+          "label": "G",
+          "text": "The deeper mistake on both sides is to treat a technology as either sacred or obsolete. Handwriting is a means, and its value lies in what it helps a child to do: to learn letters, to hold ideas long enough to set them down and to have a way of writing that needs no battery. These are good reasons, and they do not require anyone to believe that a fountain pen builds character. An argument that confines itself to them will be harder to mock and, I suspect, harder to overrule."
+        }
+      ],
+      "questions": [
+        {
+          "number": 27,
+          "type": "YNNG",
+          "prompt": "Defenders of handwriting have usually argued their case convincingly.",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "NO"
+          ],
+          "explanation": "Paragraph A: The case is frequently made badly."
+        },
+        {
+          "number": 28,
+          "type": "YNNG",
+          "prompt": "The research on young children and letter recognition is conclusive.",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "NO"
+          ],
+          "explanation": "Paragraph B: Findings are suggestive, with small samples."
+        },
+        {
+          "number": 29,
+          "type": "YNNG",
+          "prompt": "How students take notes may be more important than the tool they use.",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "YES"
+          ],
+          "explanation": "Paragraph C: The tool may matter less than what the student does."
+        },
+        {
+          "number": 30,
+          "type": "YNNG",
+          "prompt": "Children with coordination difficulties should be allowed to use keyboards.",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "YES"
+          ],
+          "explanation": "Paragraph D: For them a keyboard is a way of being heard."
+        },
+        {
+          "number": 31,
+          "type": "YNNG",
+          "prompt": "Teachers prefer marking typed work to handwritten work.",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "NOT GIVEN"
+          ],
+          "explanation": "Paragraph F: Marking preferences are not discussed."
+        },
+        {
+          "number": 32,
+          "type": "FILL_BLANK",
+          "prompt": "Producing a letter makes a child attend to the ______ that set it apart. (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "features"
+          ],
+          "explanation": "Paragraph B: Attention to distinguishing features."
+        },
+        {
+          "number": 33,
+          "type": "FILL_BLANK",
+          "prompt": "In the 2014 study, students using laptops tended to copy the ______ words. (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "lecturer's",
+            "lecturers"
+          ],
+          "explanation": "Paragraph C: Typists copied the lecturer's words."
+        },
+        {
+          "number": 34,
+          "type": "FILL_BLANK",
+          "prompt": "Handwriting should be taught until it becomes ______. (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "automatic"
+          ],
+          "explanation": "Paragraph D: Well enough to become automatic."
+        },
+        {
+          "number": 35,
+          "type": "FILL_BLANK",
+          "prompt": "The writer's final reason is that handwriting needs no ______. (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "battery"
+          ],
+          "explanation": "Paragraph G: A way of writing that needs no battery."
+        },
+        {
+          "number": 36,
+          "type": "MCQ",
+          "prompt": "What is the writer's overall position?",
+          "options": [
+            "A. Early handwriting is worthwhile but is often poorly defended.",
+            "B. Keyboards damage all learning.",
+            "C. Cursive should be compulsory everywhere.",
+            "D. Handwriting should be abandoned in schools."
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Early handwriting is worthwhile but is often poorly defended."
+          ],
+          "explanation": "Paragraph A: Yes in early years, but case made badly."
+        },
+        {
+          "number": 37,
+          "type": "MCQ",
+          "prompt": "What happened when the note-taking study was repeated?",
+          "options": [
+            "A. The effect appeared considerably weaker.",
+            "B. Laptop users performed far worse.",
+            "C. The original idea was disproved.",
+            "D. The original result was exactly reproduced."
+          ],
+          "accepted_answers": [
+            "A",
+            "A. The effect appeared considerably weaker."
+          ],
+          "explanation": "Paragraph C: A much weaker and less consistent effect."
+        },
+        {
+          "number": 38,
+          "type": "MCQ",
+          "prompt": "What does the writer say about reading historical documents?",
+          "options": [
+            "A. It is of no value to anyone.",
+            "B. It depends on typing skill.",
+            "C. It is impossible without years of cursive practice.",
+            "D. It could be taught without requiring pupils to write cursive."
+          ],
+          "accepted_answers": [
+            "D",
+            "D. It could be taught without requiring pupils to write cursive."
+          ],
+          "explanation": "Paragraph E: Reading is a smaller task."
+        },
+        {
+          "number": 39,
+          "type": "MCQ",
+          "prompt": "What does the writer find odd?",
+          "options": [
+            "A. that essays are still written on paper",
+            "B. that schools ban diagrams",
+            "C. that keyboard skills often receive no teaching",
+            "D. that children type faster than adults"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. that keyboard skills often receive no teaching"
+          ],
+          "explanation": "Paragraph F: Schools leave children to type with two fingers."
+        },
+        {
+          "number": 40,
+          "type": "MCQ",
+          "prompt": "Which approach does the writer recommend after typing has been taught?",
+          "options": [
+            "A. using only paper",
+            "B. choosing the tool according to the task",
+            "C. using only keyboards",
+            "D. letting each school ban one tool"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. choosing the tool according to the task"
+          ],
+          "explanation": "Paragraph F: Let the task decide."
+        }
+      ]
+    }
+  ]
+}

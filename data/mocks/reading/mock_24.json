@@ -1,0 +1,676 @@
+{
+  "mock_number": 24,
+  "exam_standard": "2026 CD-IELTS",
+  "pool_type": "full_mock",
+  "difficulty_tier": "hard_band9",
+  "slug": "academic-full-mock-24",
+  "title": "Reading Mock 24 — The Tacoma Narrows Collapse, the Honeybee Dance & Who May Mine the Moon",
+  "exam_track": "Academic",
+  "duration_minutes": 60,
+  "passages_json": [
+    {
+      "id": "p1",
+      "title": "Passage 1: The Bridge That Twisted Itself Apart (Q1–13)",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "When the Tacoma Narrows Bridge opened to traffic in Washington State on the first day of July 1940, its central span of 853 metres made it the third longest suspension bridge in the world. It was also extraordinarily slender. The roadway carried only two lanes and was stiffened not by a deep open framework of steel but by a pair of solid plate girders a mere two and a half metres deep. Engineers and public alike admired its graceful profile. Almost from the start, however, the deck moved. Even in modest winds it rose and fell in long waves, so that drivers sometimes saw the car ahead dip out of sight. The bridge acquired the nickname Galloping Gertie, and some people crossed it for the sensation."
+        },
+        {
+          "label": "B",
+          "text": "The design reflected the thinking of its time. A theory developed for earlier suspension bridges held that the great weight and tension of the main cables would themselves resist deflection, and that the longer and heavier the structure, the less it needed a stiff deck. Leon Moisseiff, a leading authority who had contributed to several celebrated bridges, applied this reasoning at Tacoma and recommended replacing the deep truss in the original state proposal with shallow girders, which saved a large sum. The calculations dealt competently with the weight of traffic and with the steady sideways push of the wind. What they did not consider was that moving air might do more than push."
+        },
+        {
+          "label": "C",
+          "text": "Attempts to tame the motion began while the bridge was still new. Cables were fixed from the girders to heavy blocks on the ground, and one of these snapped within weeks. Hydraulic buffers were installed to damp the movement, with little effect. Meanwhile Frederick Farquharson, an engineering professor at the University of Washington, built a large model and tested it in a wind tunnel. The tests led to proposals either to cut holes in the solid girders, so that air could pass through them, or to attach curved fairings that would guide the flow around the deck. Work on the second remedy had not begun when the autumn winds arrived."
+        },
+        {
+          "label": "D",
+          "text": "On the morning of 7 November 1940 a wind of about sixty-five kilometres an hour, strong but by no means exceptional, was blowing through the Narrows. The familiar up-and-down motion suddenly gave way to something new. A clamp that held one of the main cables to the deck at midspan slipped, and the roadway began to twist, one edge rising as the other fell, while the centre line stayed almost still. The bridge was closed. Leonard Coatsworth, a newspaper editor, abandoned a car on the span and crawled to safety; a dog left inside was the only fatality. After about an hour of violent twisting, large sections of the deck broke away and fell into the water, and the whole event was recorded on film."
+        },
+        {
+          "label": "E",
+          "text": "Textbooks have often explained the collapse as resonance, comparing the wind to a child being pushed on a swing at just the right moment. The explanation is misleading. Resonance of that kind requires a regular external force whose frequency matches that of the structure, and a steady wind supplies none. Vortices shed alternately from the top and bottom of a blunt shape can provide such a rhythm, and they probably contributed to the earlier vertical waves, but their frequency did not match the fatal twisting. The accepted account is aerodynamic flutter. Once the deck tilted, the flow around it changed in such a way as to push it further, and as it swung back the forces reversed in step. The motion fed itself, drawing more energy from the wind in each cycle than the structure could dissipate."
+        },
+        {
+          "label": "F",
+          "text": "A board of investigation that included the aerodynamicist Theodore von Kármán concluded that the bridge had been well built and had satisfied the standards of the day. The failure lay in the standards themselves, which did not require designers to consider how a structure's shape would interact with the wind. Moisseiff's reputation nevertheless suffered badly. A replacement bridge could not be started until after the Second World War. Opened in 1950, it was wider, had a deep open truss instead of solid girders and included open slots in the roadway, and its design had been checked in a wind tunnel before construction."
+        },
+        {
+          "label": "G",
+          "text": "The lesson spread quickly. Several existing bridges were strengthened, and wind testing became a normal stage in the design of long spans. Later engineers found that depth and weight were not the only answers. Decks shaped in cross-section like a shallow aircraft wing, first used on a large scale on Britain's Severn Bridge in 1966, allow air to stream past with little disturbance while remaining light. The failure at Tacoma is consequently remembered less as an example of careless work than as a warning about what happens when a successful method is extended beyond the conditions under which it had been proved."
+        }
+      ],
+      "questions": [
+        {
+          "number": 1,
+          "type": "TFNG",
+          "prompt": "Unusual movement of the deck was noticed only shortly before the collapse.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "FALSE"
+          ],
+          "explanation": "Paragraph A: The deck moved almost from the start."
+        },
+        {
+          "number": 2,
+          "type": "TFNG",
+          "prompt": "Moisseiff's change to the design reduced its cost.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "TRUE"
+          ],
+          "explanation": "Paragraph B: Shallow girders saved a large sum."
+        },
+        {
+          "number": 3,
+          "type": "TFNG",
+          "prompt": "Farquharson had previously designed a suspension bridge.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "NOT GIVEN"
+          ],
+          "explanation": "Paragraph C: Only the model tests are described."
+        },
+        {
+          "number": 4,
+          "type": "TFNG",
+          "prompt": "The wind on the day of the collapse was unusually violent.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "FALSE"
+          ],
+          "explanation": "Paragraph D: It was strong but by no means exceptional."
+        },
+        {
+          "number": 5,
+          "type": "TFNG",
+          "prompt": "The investigators blamed the failure on poor workmanship.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "FALSE"
+          ],
+          "explanation": "Paragraph F: The bridge had been well built."
+        },
+        {
+          "number": 6,
+          "type": "FILL_BLANK",
+          "prompt": "Drivers could lose sight of the vehicle in front because the roadway moved in long ______. (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "waves"
+          ],
+          "explanation": "Paragraph A: The deck rose and fell in long waves."
+        },
+        {
+          "number": 7,
+          "type": "FILL_BLANK",
+          "prompt": "Hydraulic ______ were fitted but had little effect. (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "buffers"
+          ],
+          "explanation": "Paragraph C: Hydraulic buffers had little effect."
+        },
+        {
+          "number": 8,
+          "type": "FILL_BLANK",
+          "prompt": "The twisting started after a ______ holding a main cable slipped. (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "clamp"
+          ],
+          "explanation": "Paragraph D: A clamp at midspan slipped."
+        },
+        {
+          "number": 9,
+          "type": "FILL_BLANK",
+          "prompt": "The modern explanation of the collapse is aerodynamic ______. (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "flutter"
+          ],
+          "explanation": "Paragraph E: The accepted account is flutter."
+        },
+        {
+          "number": 10,
+          "type": "MCQ",
+          "prompt": "What assumption lay behind the slender deck?",
+          "options": [
+            "A. Heavy cables would provide sufficient stability on their own.",
+            "B. Deep trusses weaken main cables.",
+            "C. Wind has no effect on long bridges.",
+            "D. Traffic would always be very light."
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Heavy cables would provide sufficient stability on their own."
+          ],
+          "explanation": "Paragraph B: Weight and tension of cables would resist deflection."
+        },
+        {
+          "number": 11,
+          "type": "MCQ",
+          "prompt": "Why does the writer reject the simple resonance explanation?",
+          "options": [
+            "A. No vortices form around blunt shapes.",
+            "B. The bridge had no natural frequency.",
+            "C. The deck did not move vertically at any time.",
+            "D. A steady wind does not provide a suitably timed force."
+          ],
+          "accepted_answers": [
+            "D",
+            "D. A steady wind does not provide a suitably timed force."
+          ],
+          "explanation": "Paragraph E: Steady wind supplies no regular force."
+        },
+        {
+          "number": 12,
+          "type": "MCQ",
+          "prompt": "What was different about the 1950 bridge?",
+          "options": [
+            "A. It was narrower than the original.",
+            "B. Air could pass through its stiffening structure and deck.",
+            "C. It used solid girders of the same depth.",
+            "D. It was never tested before building."
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Air could pass through its stiffening structure and deck."
+          ],
+          "explanation": "Paragraph F: Open truss and open slots."
+        },
+        {
+          "number": 13,
+          "type": "MCQ",
+          "prompt": "What general warning does the writer draw?",
+          "options": [
+            "A. Film evidence is unreliable.",
+            "B. Light structures should never be built.",
+            "C. A proven approach may fail when pushed into new territory.",
+            "D. Careless builders cause most collapses."
+          ],
+          "accepted_answers": [
+            "C",
+            "C. A proven approach may fail when pushed into new territory."
+          ],
+          "explanation": "Paragraph G: Extending a method beyond proven conditions."
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "title": "Passage 2: Directions in the Dark: The Dance of the Honeybee (Q14–26)",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "A honeybee that has found a rich patch of flowers returns to the hive and, on the vertical face of the comb, performs a curious manoeuvre. It runs a short straight line while waggling its body from side to side, circles back to the starting point, runs the line again and circles back the other way, tracing something like a figure of eight. Other workers crowd behind it in the darkness. Beekeepers and naturalists had observed such dances for centuries, and Aristotle remarked on bees apparently following one another to food. That the movements might convey where the food was remained unsuspected until the patient experiments of the Austrian zoologist Karl von Frisch."
+        },
+        {
+          "label": "B",
+          "text": "Von Frisch trained marked bees to dishes of sugar water placed at known distances and directions, and watched what they did on returning through a glass-walled hive. In work carried out largely during the 1940s he found that the straight run was the informative part. Its angle relative to the vertical corresponds to the angle of the food relative to the Sun. A run straight up the comb means fly towards the Sun; straight down means fly away from it; a run sixty degrees to the right of vertical means head sixty degrees to the right of the Sun. The bee thus translates a horizontal bearing into a direction measured against gravity. Distance is indicated mainly by the duration of the waggling: the farther the source, the longer each run."
+        },
+        {
+          "label": "C",
+          "text": "The code has further refinements. Since the Sun moves across the sky, a bee that goes on dancing for a long time gradually rotates the angle of its run to compensate. When cloud hides the Sun, bees can still locate it from the pattern of polarised light in any patch of blue sky, which is invisible to the human eye. The number of times the dance is repeated reflects how worthwhile the find is, so that better sources recruit more foragers without any individual bee comparing them. Estimates of distance appear to be based not on energy used but on the amount of visual detail streaming past the eyes during the flight, a conclusion drawn from experiments in which bees flying through narrow patterned tunnels greatly overstated how far they had travelled."
+        },
+        {
+          "label": "D",
+          "text": "Not everyone was persuaded. In the 1960s the American biologist Adrian Wenner and colleagues argued that recruits found food chiefly by its smell and by following other bees, and that the information in the dance, however systematic, might not be used at all. The criticism was a serious one, since a correlation between dance and location does not show that the watching bees read it. James Gould devised an ingenious test in the 1970s, exploiting the fact that bees can be induced to orient their dances to a lamp, so that dancers could be made to indicate one place while having visited another. Recruits tended to fly where the dance pointed. Later, researchers fitted tiny radar reflectors to bees and tracked recruits travelling towards the advertised site."
+        },
+        {
+          "label": "E",
+          "text": "The same radar work showed that the dance is not a precise address. Recruits fly to the general area and then search, relying on sight and scent for the final approach, and many fail to find the target on their first trip. Some ignore the dance altogether and return to places they already know from their own experience. The signal is therefore better thought of as one source of information among several, whose value depends on circumstances. In habitats where flowers are scattered evenly and plentiful, colonies deprived of directional information by having their combs laid flat may collect about as much food as usual; where rich patches are few and far apart, the loss matters considerably."
+        },
+        {
+          "label": "F",
+          "text": "Bees also dance for other purposes. A swarm that has left its old hive must choose a new home, and scouts report possible cavities by dancing on the surface of the hanging cluster. Thomas Seeley and collaborators have shown how a decision emerges from this. Scouts that have found a good site dance for longer and recruit more inspectors, support for poorer sites gradually fades, and when enough bees gather at one location, a threshold is crossed and the swarm prepares to leave. No bee surveys all the options or directs the others."
+        },
+        {
+          "label": "G",
+          "text": "Von Frisch shared the Nobel Prize in 1973. Whether the dance should be called a language is still disputed. It refers to things that are distant in space and uses a consistent code, features once thought to be peculiar to human communication. Yet its range of subjects is very narrow, and it cannot be used to say anything new about anything else. Studies suggest that young bees perform it less accurately if they have had no chance to follow experienced dancers, so that even this apparently inborn behaviour is shaped to some degree by learning."
+        }
+      ],
+      "questions": [
+        {
+          "number": 14,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the correct heading for Paragraph A:",
+          "options": [
+            "i. Decoding direction and distance",
+            "ii. Collective choice without a leader",
+            "iii. An old sight whose meaning went unrecognised",
+            "iv. A challenge and the experiments that answered it",
+            "v. How beekeepers breed more productive colonies",
+            "vi. The decline of bee populations in recent decades"
+          ],
+          "accepted_answers": [
+            "iii",
+            "iii. An old sight whose meaning went unrecognised"
+          ],
+          "explanation": "Paragraph A: Dances were seen for centuries but not understood."
+        },
+        {
+          "number": 15,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the correct heading for Paragraph B:",
+          "options": [
+            "i. Decoding direction and distance",
+            "ii. Collective choice without a leader",
+            "iii. An old sight whose meaning went unrecognised",
+            "iv. A challenge and the experiments that answered it",
+            "v. How beekeepers breed more productive colonies",
+            "vi. The decline of bee populations in recent decades"
+          ],
+          "accepted_answers": [
+            "i",
+            "i. Decoding direction and distance"
+          ],
+          "explanation": "Paragraph B: The straight run encodes angle and duration."
+        },
+        {
+          "number": 16,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the correct heading for Paragraph D:",
+          "options": [
+            "i. Decoding direction and distance",
+            "ii. Collective choice without a leader",
+            "iii. An old sight whose meaning went unrecognised",
+            "iv. A challenge and the experiments that answered it",
+            "v. How beekeepers breed more productive colonies",
+            "vi. The decline of bee populations in recent decades"
+          ],
+          "accepted_answers": [
+            "iv",
+            "iv. A challenge and the experiments that answered it"
+          ],
+          "explanation": "Paragraph D: Wenner's doubts were tested by Gould and radar."
+        },
+        {
+          "number": 17,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the correct heading for Paragraph F:",
+          "options": [
+            "i. Decoding direction and distance",
+            "ii. Collective choice without a leader",
+            "iii. An old sight whose meaning went unrecognised",
+            "iv. A challenge and the experiments that answered it",
+            "v. How beekeepers breed more productive colonies",
+            "vi. The decline of bee populations in recent decades"
+          ],
+          "accepted_answers": [
+            "ii",
+            "ii. Collective choice without a leader"
+          ],
+          "explanation": "Paragraph F: Swarms choose a home through dancing scouts."
+        },
+        {
+          "number": 18,
+          "type": "TFNG",
+          "prompt": "Von Frisch used a hive that allowed returning bees to be observed.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "TRUE"
+          ],
+          "explanation": "Paragraph B: He watched through a glass-walled hive."
+        },
+        {
+          "number": 19,
+          "type": "TFNG",
+          "prompt": "Polarised light patterns can be seen by people with trained eyesight.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "FALSE"
+          ],
+          "explanation": "Paragraph C: They are invisible to the human eye."
+        },
+        {
+          "number": 20,
+          "type": "TFNG",
+          "prompt": "Wenner repeated von Frisch's experiments in Austria.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "NOT GIVEN"
+          ],
+          "explanation": "Paragraph D: His location of work is not mentioned."
+        },
+        {
+          "number": 21,
+          "type": "FILL_BLANK",
+          "prompt": "The direction a bee runs on the comb is measured against ______. (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "gravity"
+          ],
+          "explanation": "Paragraph B: A horizontal bearing is translated against gravity."
+        },
+        {
+          "number": 22,
+          "type": "FILL_BLANK",
+          "prompt": "Bees flying through patterned ______ overestimated their distance. (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "tunnels"
+          ],
+          "explanation": "Paragraph C: Narrow patterned tunnels."
+        },
+        {
+          "number": 23,
+          "type": "FILL_BLANK",
+          "prompt": "Researchers followed recruits by attaching ______ reflectors to them. (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "radar"
+          ],
+          "explanation": "Paragraph D: Tiny radar reflectors were fitted."
+        },
+        {
+          "number": 24,
+          "type": "MCQ",
+          "prompt": "What determines how many foragers are recruited to a source?",
+          "options": [
+            "A. a comparison made by each recruit",
+            "B. how often the dance is repeated",
+            "C. whether the Sun is visible",
+            "D. the age of the dancer"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. how often the dance is repeated"
+          ],
+          "explanation": "Paragraph C: Repetitions reflect how worthwhile the find is."
+        },
+        {
+          "number": 25,
+          "type": "MCQ",
+          "prompt": "What do the experiments with flattened combs suggest?",
+          "options": [
+            "A. Flat combs improve foraging.",
+            "B. Scent is never used by recruits.",
+            "C. The value of the dance depends on how food is distributed.",
+            "D. Bees cannot feed without dancing."
+          ],
+          "accepted_answers": [
+            "C",
+            "C. The value of the dance depends on how food is distributed."
+          ],
+          "explanation": "Paragraph E: Loss matters where patches are few."
+        },
+        {
+          "number": 26,
+          "type": "MCQ",
+          "prompt": "Why is calling the dance a language still debated?",
+          "options": [
+            "A. It can communicate only a very limited range of matters.",
+            "B. It cannot refer to distant places.",
+            "C. It has no consistent code.",
+            "D. It is entirely learned from humans."
+          ],
+          "accepted_answers": [
+            "A",
+            "A. It can communicate only a very limited range of matters."
+          ],
+          "explanation": "Paragraph G: Its range of subjects is narrow."
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "title": "Passage 3: Who Owns the Moon? (Q27–40)",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Not long ago the question of who might mine the Moon could safely be left to novelists. It can be left to them no longer. Water ice has been detected in permanently shadowed craters near the lunar poles, and several governments and private firms have announced plans to land there. The ice matters because it could be split into hydrogen and oxygen to make rocket propellant, sparing missions the expense of lifting all their fuel from the Earth. The law that would govern such activity was written when it was purely hypothetical, and on the central question it is, in my view, unclear enough to invite precisely the kind of scramble it was meant to prevent. Nor is the matter only one of commerce, since whoever sets the first working practices on the surface is likely to shape what later comers come to regard as normal."
+        },
+        {
+          "label": "B",
+          "text": "The Outer Space Treaty of 1967, ratified by all the major space powers, declares that the Moon and other celestial bodies are not subject to national appropriation by claim of sovereignty, by use or occupation or by any other means. No state, then, may plant a flag and call a crater its own. The treaty also says that exploration and use shall be for the benefit of all countries. What it does not say is whether someone who extracts a tonne of ice owns that tonne. A later agreement of 1979, which described lunar resources as the common heritage of mankind and envisaged an international regime to manage them, has been accepted by only a small number of states, none of them a leading space power."
+        },
+        {
+          "label": "C",
+          "text": "Into this gap several countries have stepped with laws of their own. The United States in 2015 and Luxembourg in 2017 recognised the right of companies to own resources they recover from space. Their argument draws on the high seas: no one owns the ocean, yet a fishing vessel owns its catch. The analogy is not foolish, and lawyers of good faith accept it. It is, however, less comforting than it sounds. Unregulated access to fish has been among the clearest recent demonstrations of what happens when everyone may take and no one must conserve, and polar ice accumulated over immense periods will not breed to replace itself."
+        },
+        {
+          "label": "D",
+          "text": "The Artemis Accords, a set of principles first signed in 2020 and since joined by dozens of countries, restate that extracting resources does not amount to national appropriation. They also provide for safety zones around operations, within which others should take care not to interfere. Some coordination of this kind is sensible; a landing rocket throws dust at great speed and could damage equipment nearby. My worry is that the best sites are very small. A safety zone maintained for years around the richest deposit would look, to a later arrival, remarkably like ownership under another name, whatever the accompanying text insists."
+        },
+        {
+          "label": "E",
+          "text": "It is sometimes argued that any rules at this stage would strangle an infant industry, and that we should wait until we know what is technically possible. There is something in this. Detailed regulations drafted in ignorance are likely to be wrong. But the choice is not between a complete code and nothing. Interests harden once money has been spent, and an arrangement that every party could accept while none knows whether it will arrive first becomes unattainable as soon as one of them has. The time to agree on general principles is exactly when the facts are still uncertain. Radio frequencies and satellite positions were brought under international coordination only because states accepted that a disorderly rush would leave all of them worse off."
+        },
+        {
+          "label": "F",
+          "text": "What should those principles be? I would not revive the notion that all proceeds must be shared equally; it has been rejected by those able to go, and a treaty without them governs nothing. More modest commitments seem both useful and achievable: a public register of planned and actual operations; time limits on safety zones, with their size justified by stated hazards; protection for sites of scientific or historical importance, including the first landing places; and an agreed method for settling disputes. Some fraction of any eventual profit might support participation by countries without space programmes, though I would not make agreement depend on it."
+        },
+        {
+          "label": "G",
+          "text": "None of this will happen merely because it is reasonable. The most promising route is probably through the United Nations committee that deals with the peaceful uses of outer space, slow as it is, since it includes both those who have signed the Accords and prominent states that have not. Rules endorsed by only one group of powers will be treated by the other as that group's rules. The Antarctic Treaty shows that rivals can agree to restrain themselves over a region that none of them controls, though it is worth remembering that they did so before anyone had found a way to make money there."
+        }
+      ],
+      "questions": [
+        {
+          "number": 27,
+          "type": "YNNG",
+          "prompt": "The existing law is clear enough to prevent competition for lunar resources.",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "NO"
+          ],
+          "explanation": "Paragraph A: It is unclear enough to invite a scramble."
+        },
+        {
+          "number": 28,
+          "type": "YNNG",
+          "prompt": "The comparison between lunar resources and ocean fish is entirely without merit.",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "NO"
+          ],
+          "explanation": "Paragraph C: The analogy is not foolish."
+        },
+        {
+          "number": 29,
+          "type": "YNNG",
+          "prompt": "Luxembourg's law has attracted more companies than the American one.",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "NOT GIVEN"
+          ],
+          "explanation": "Paragraph C: Both laws are mentioned without this comparison."
+        },
+        {
+          "number": 30,
+          "type": "YNNG",
+          "prompt": "Long-lasting safety zones could in practice resemble ownership.",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "YES"
+          ],
+          "explanation": "Paragraph D: It would look like ownership under another name."
+        },
+        {
+          "number": 31,
+          "type": "YNNG",
+          "prompt": "It would be better to agree on broad principles before anyone knows who will succeed.",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "YES"
+          ],
+          "explanation": "Paragraph E: The time is when facts are uncertain."
+        },
+        {
+          "number": 32,
+          "type": "FILL_BLANK",
+          "prompt": "Lunar ice could be turned into rocket ______. (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "propellant"
+          ],
+          "explanation": "Paragraph A: It could make rocket propellant."
+        },
+        {
+          "number": 33,
+          "type": "FILL_BLANK",
+          "prompt": "The 1967 treaty forbids national ______ of celestial bodies. (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "appropriation"
+          ],
+          "explanation": "Paragraph B: They are not subject to national appropriation."
+        },
+        {
+          "number": 34,
+          "type": "FILL_BLANK",
+          "prompt": "A landing rocket may harm nearby equipment by throwing up ______. (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "dust"
+          ],
+          "explanation": "Paragraph D: It throws dust at great speed."
+        },
+        {
+          "number": 35,
+          "type": "FILL_BLANK",
+          "prompt": "The writer suggests a public ______ of operations. (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "register"
+          ],
+          "explanation": "Paragraph F: A public register of operations."
+        },
+        {
+          "number": 36,
+          "type": "MCQ",
+          "prompt": "Why is lunar water ice considered valuable?",
+          "options": [
+            "A. It proves that life exists on the Moon.",
+            "B. It could be sold as drinking water on Earth.",
+            "C. It is found across the whole surface.",
+            "D. It could reduce the amount of fuel carried from Earth."
+          ],
+          "accepted_answers": [
+            "D",
+            "D. It could reduce the amount of fuel carried from Earth."
+          ],
+          "explanation": "Paragraph A: It spares lifting all fuel."
+        },
+        {
+          "number": 37,
+          "type": "MCQ",
+          "prompt": "What is noted about the 1979 agreement?",
+          "options": [
+            "A. It gave companies ownership rights.",
+            "B. It was signed only by space powers.",
+            "C. It replaced the 1967 treaty.",
+            "D. No major space power has accepted it."
+          ],
+          "accepted_answers": [
+            "D",
+            "D. No major space power has accepted it."
+          ],
+          "explanation": "Paragraph B: None of the leading powers accepted it."
+        },
+        {
+          "number": 38,
+          "type": "MCQ",
+          "prompt": "What does the writer think about sharing all proceeds equally?",
+          "options": [
+            "A. It is the only fair solution.",
+            "B. It has already been adopted.",
+            "C. It is unrealistic because capable states have rejected it.",
+            "D. It should be a condition of any treaty."
+          ],
+          "accepted_answers": [
+            "C",
+            "C. It is unrealistic because capable states have rejected it."
+          ],
+          "explanation": "Paragraph F: Rejected by those able to go."
+        },
+        {
+          "number": 39,
+          "type": "MCQ",
+          "prompt": "Why does the writer favour the United Nations committee?",
+          "options": [
+            "A. Its membership spans both camps.",
+            "B. All its members have signed the Accords.",
+            "C. It acts more quickly than national parliaments.",
+            "D. It has already banned mining."
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Its membership spans both camps."
+          ],
+          "explanation": "Paragraph G: It includes signatories and non-signatories."
+        },
+        {
+          "number": 40,
+          "type": "MCQ",
+          "prompt": "What reservation accompanies the Antarctic example?",
+          "options": [
+            "A. Antarctica is owned by one state.",
+            "B. Agreement there preceded any prospect of profit.",
+            "C. Rivals never signed it.",
+            "D. The treaty has completely failed."
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Agreement there preceded any prospect of profit."
+          ],
+          "explanation": "Paragraph G: They agreed before money could be made."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,676 @@
+{
+  "mock_number": 23,
+  "exam_standard": "2026 CD-IELTS",
+  "pool_type": "full_mock",
+  "difficulty_tier": "hard_band9",
+  "slug": "academic-full-mock-23",
+  "title": "Reading Mock 23 — The Great Oxidation Event, the End of Smallpox & Saving Endangered Languages",
+  "exam_track": "Academic",
+  "duration_minutes": 60,
+  "passages_json": [
+    {
+      "id": "p1",
+      "title": "Passage 1: The Day the Air Changed: Earth's Great Oxidation (Q1–13)",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "A person transported to the Earth of three billion years ago would suffocate within minutes. The atmosphere then contained nitrogen, carbon dioxide, water vapour and probably a good deal of methane, but almost no free oxygen. Life existed, in the form of microbes that obtained energy from chemical reactions or from forms of photosynthesis that released no oxygen at all. The transformation of this world into one with a breathable atmosphere is among the most profound changes in the planet's history. It was not a single day or even a single century, and geologists who call it the Great Oxidation Event use the word event in a generous sense, referring to an interval that began roughly two and a half billion years ago and lasted for hundreds of millions of years. Reconstructing what happened depends entirely on indirect evidence, since no sample of that ancient air survives, and each clue preserved in rock must be interpreted with care."
+        },
+        {
+          "label": "B",
+          "text": "The agents of change were cyanobacteria, microbes that split water to obtain the electrons needed for photosynthesis and discard oxygen as waste. Exactly when this ability evolved is fiercely disputed. Some chemical traces suggest that whiffs of oxygen were present in shallow seas several hundred million years before the atmosphere changed, while other researchers argue that those signals were introduced into the rocks much later and that the invention came only shortly before the rise. If the earlier date is correct, something must have prevented oxygen from accumulating for a very long time, and explaining that delay has become a research problem in its own right."
+        },
+        {
+          "label": "C",
+          "text": "The usual explanation concerns sinks, that is, substances that consume oxygen as fast as it is produced. Volcanoes and hot springs on the sea floor released hydrogen, hydrogen sulphide and dissolved iron, all of which react readily with it. Methane in the air did likewise. Only when the supply of oxygen exceeded the capacity of these sinks could it build up. Suggestions for what tipped the balance include a gradual change in the gases emitted by volcanoes as the planet cooled, the growth of continents, and the steady escape of hydrogen from the top of the atmosphere into space, which would have left the surface slowly more oxidised. These ideas are not mutually exclusive."
+        },
+        {
+          "label": "D",
+          "text": "The evidence is written in stone. Minerals such as pyrite and uraninite are destroyed by exposure to oxygen, yet rounded grains of both, worn smooth by tumbling in ancient rivers, are preserved in sediments older than about two and a half billion years. After that time they largely vanish, and reddish beds coloured by iron oxide become common. The most precise marker is subtler. Ultraviolet light acting on sulphur gases in an oxygen-free atmosphere produces an unusual pattern in the proportions of sulphur isotopes. That pattern is conspicuous in older rocks and disappears sharply around 2.4 billion years ago, when an ozone layer began to screen out the responsible radiation."
+        },
+        {
+          "label": "E",
+          "text": "Banded iron formations are often mentioned in this connection. These deposits, made of alternating layers rich in iron and in silica, supply much of the iron ore mined today. They formed because early oceans could hold large quantities of dissolved iron, which precipitated when it encountered an oxidant. It is tempting to read them as a simple record of oxygen being mopped up, but some of the oldest may owe their iron oxide to bacteria that oxidised iron directly using light, without any free oxygen. Their abundance does not by itself reveal how much of the gas was present at the time."
+        },
+        {
+          "label": "F",
+          "text": "The consequences were dramatic. For many microbes adapted to airless conditions oxygen was a poison, and they retreated to mud, deep water and other refuges where their descendants still live. The loss of methane, a strong greenhouse gas, at a time when the Sun was fainter than it is now, is widely linked to a series of severe glaciations, during which ice may have reached the tropics. Yet the change also opened possibilities. Respiration using oxygen yields far more energy from food than the alternatives, and the large, active organisms that eventually appeared would have been impossible without it. Some researchers have proposed that oxygen levels may even have overshot and then fallen back during this period, which would make the history considerably less smooth than older textbook diagrams suggest."
+        },
+        {
+          "label": "G",
+          "text": "Those organisms did not arrive quickly. Oxygen seems to have remained at a small fraction of its present level for more than a billion years afterwards, a long interval that some have unkindly called the boring billion. A further rise, between about eight hundred and five hundred million years ago, preceded the spread of animals. Whether that second increase caused animal evolution or was partly a result of it remains an open question. The history of the atmosphere, it seems, is not a story of life adapting to a fixed environment, but of life and environment repeatedly reshaping one another."
+        }
+      ],
+      "questions": [
+        {
+          "number": 1,
+          "type": "TFNG",
+          "prompt": "The Great Oxidation Event was completed within a single century.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "FALSE"
+          ],
+          "explanation": "Paragraph A: It lasted for hundreds of millions of years."
+        },
+        {
+          "number": 2,
+          "type": "TFNG",
+          "prompt": "Scientists agree on the date when oxygen-producing photosynthesis first appeared.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "FALSE"
+          ],
+          "explanation": "Paragraph B: The date is fiercely disputed."
+        },
+        {
+          "number": 3,
+          "type": "TFNG",
+          "prompt": "Volcanic gases included substances that react with oxygen.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "TRUE"
+          ],
+          "explanation": "Paragraph C: Hydrogen, hydrogen sulphide and iron react readily with it."
+        },
+        {
+          "number": 4,
+          "type": "TFNG",
+          "prompt": "Uraninite is more common than pyrite in ancient river sediments.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "NOT GIVEN"
+          ],
+          "explanation": "Paragraph D: Both are preserved; no comparison is made."
+        },
+        {
+          "number": 5,
+          "type": "TFNG",
+          "prompt": "The abundance of banded iron formations shows exactly how much oxygen existed.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "FALSE"
+          ],
+          "explanation": "Paragraph E: Their abundance does not by itself reveal this."
+        },
+        {
+          "number": 6,
+          "type": "FILL_BLANK",
+          "prompt": "Substances that use up oxygen as quickly as it forms are described as ______. (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "sinks"
+          ],
+          "explanation": "Paragraph C: Sinks consume oxygen."
+        },
+        {
+          "number": 7,
+          "type": "FILL_BLANK",
+          "prompt": "The unusual sulphur pattern ended once an ______ layer blocked the radiation. (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "ozone"
+          ],
+          "explanation": "Paragraph D: An ozone layer screened the radiation."
+        },
+        {
+          "number": 8,
+          "type": "FILL_BLANK",
+          "prompt": "Banded iron formations consist of layers rich alternately in iron and ______. (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "silica"
+          ],
+          "explanation": "Paragraph E: Alternating iron and silica."
+        },
+        {
+          "number": 9,
+          "type": "FILL_BLANK",
+          "prompt": "The removal of methane is linked to severe ______. (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "glaciations"
+          ],
+          "explanation": "Paragraph F: The loss of methane is linked to glaciations."
+        },
+        {
+          "number": 10,
+          "type": "MCQ",
+          "prompt": "What had the atmosphere three billion years ago most notably lacked?",
+          "options": [
+            "A. water vapour",
+            "B. nitrogen",
+            "C. free oxygen",
+            "D. carbon dioxide"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. free oxygen"
+          ],
+          "explanation": "Paragraph A: Almost no free oxygen."
+        },
+        {
+          "number": 11,
+          "type": "MCQ",
+          "prompt": "What problem arises if oxygen production began early?",
+          "options": [
+            "A. how ozone formed before oxygen",
+            "B. why it took so long for the gas to build up",
+            "C. how cyanobacteria could survive in water",
+            "D. why volcanoes stopped erupting"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. why it took so long for the gas to build up"
+          ],
+          "explanation": "Paragraph B: Something must have prevented accumulation."
+        },
+        {
+          "number": 12,
+          "type": "MCQ",
+          "prompt": "What happened to many microbes unable to tolerate oxygen?",
+          "options": [
+            "A. They evolved into animals.",
+            "B. They all became extinct.",
+            "C. They began to produce methane in the air.",
+            "D. They survived in places the gas did not reach."
+          ],
+          "accepted_answers": [
+            "D",
+            "D. They survived in places the gas did not reach."
+          ],
+          "explanation": "Paragraph F: They retreated to mud and deep water."
+        },
+        {
+          "number": 13,
+          "type": "MCQ",
+          "prompt": "What is said about the second rise in oxygen?",
+          "options": [
+            "A. Its causal relationship with animals is uncertain.",
+            "B. It certainly resulted from animal evolution.",
+            "C. It happened immediately after the first.",
+            "D. It reduced oxygen to a small fraction."
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Its causal relationship with animals is uncertain."
+          ],
+          "explanation": "Paragraph G: Whether cause or result remains open."
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "title": "Passage 2: Ending a Scourge: How Smallpox Was Eradicated (Q14–26)",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Smallpox killed perhaps three hundred million people in the twentieth century alone. It caused high fever and a dense rash of fluid-filled blisters, killed around three in ten of those infected with the major form, and left many survivors scarred or blind. It is also the only human disease that has been deliberately eliminated from the world. The achievement was not inevitable. Attempts to eradicate other infections, including hookworm, yellow fever and malaria, had disappointed their sponsors, and many public health specialists doubted whether any disease could be removed entirely, especially with the limited money available and in countries with few roads and fewer doctors. Earlier campaigns had shown how quickly donors lose patience when a disease that has been reduced to a low level stubbornly refuses to disappear."
+        },
+        {
+          "label": "B",
+          "text": "Smallpox had weaknesses that made it an unusually suitable target. It infected only human beings, so there was no animal reservoir from which it could return once human transmission had stopped. Infection was almost always visible, which meant that cases could be recognised without laboratory tests, and there were no lasting carriers who spread it while appearing well. Survivors were immune for life. Above all, there was an effective vaccine, descended from the method introduced by Edward Jenner in 1796, which by the middle of the twentieth century could be freeze-dried and so kept for long periods without refrigeration in tropical heat."
+        },
+        {
+          "label": "C",
+          "text": "The World Health Assembly had endorsed eradication in 1959, but little was spent and progress was patchy. An intensified programme began in 1967, led from Geneva by the American epidemiologist Donald Henderson. The Soviet Union, which had proposed the original resolution, donated hundreds of millions of doses, and the United States provided money and staff. A simple bifurcated needle, with two prongs that held a droplet of vaccine between them, was adopted. It required only a quarter as much vaccine as the previous technique, and villagers could be taught to use it in a few minutes. The arrangement was notable for being pursued by two rival powers at the height of the Cold War, and the programme's own central staff remained remarkably small, relying on national health services to do most of the work."
+        },
+        {
+          "label": "D",
+          "text": "The original strategy was mass vaccination, aiming to protect at least eighty per cent of each population. In crowded places this was not enough, because the virus could continue to circulate among those who had been missed. An alternative emerged partly from necessity. In eastern Nigeria in late 1966, William Foege, facing an outbreak with too little vaccine to immunise everyone, concentrated instead on finding cases and vaccinating their contacts and the places those contacts were likely to visit. The outbreak stopped, although only a fraction of the population had been protected. This approach, known as surveillance and containment or ring vaccination, became central to the campaign. Foege's team used missionary radio networks to gather reports from villages over a wide area, so that vaccinators could be sent quickly to wherever a new case had appeared."
+        },
+        {
+          "label": "E",
+          "text": "Finding every case demanded ingenuity. Workers carried picture cards showing a child with the rash and asked at markets and schools whether anyone had seen such a thing. Rewards were offered for reports, rising as cases became rarer. In India, where the disease had long been associated with a goddess and was sometimes concealed, teams went from house to house across vast areas, and watchmen were posted at the doors of infected households to prevent the sick from travelling. War, floods and movements of refugees repeatedly undid months of work, particularly in Bangladesh and the Horn of Africa."
+        },
+        {
+          "label": "F",
+          "text": "The last person to contract the severe form naturally was a small girl in Bangladesh in 1975. The last natural case of the milder form was that of Ali Maow Maalin, a hospital cook in Somalia, in October 1977. Maalin recovered and later worked as a volunteer in the campaign against polio. A laboratory accident in Birmingham caused a death in 1978, a reminder that the virus survived in research institutions. After a period of searching for further cases, the World Health Assembly declared in May 1980 that smallpox had been eradicated, and routine vaccination came to an end. The search that followed was painstaking, for a single overlooked chain of infection could have undone a decade of effort, and independent commissions visited formerly affected countries to examine the evidence."
+        },
+        {
+          "label": "G",
+          "text": "The savings from stopping vaccination and quarantine have repaid the cost of the campaign many times over. Whether the lesson transfers to other diseases is less clear. Polio, unlike smallpox, often produces no symptoms in those who carry it, so that it can spread unseen; measles is far more contagious. Smallpox eradication nevertheless showed that a clear objective, a willingness to change tactics in the light of evidence and reliable reporting from the field could achieve what many had considered impossible. Stocks of the virus are still held in two secure laboratories, in the United States and Russia, and whether they should be destroyed has been debated for decades."
+        }
+      ],
+      "questions": [
+        {
+          "number": 14,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the correct heading for Paragraph A:",
+          "options": [
+            "i. Methods for tracking down hidden cases",
+            "ii. The destruction of the final virus samples",
+            "iii. A shortage that inspired a new tactic",
+            "iv. Jenner's early experiments with cowpox",
+            "v. A doubted goal for a deadly disease",
+            "vi. Features that made the target vulnerable"
+          ],
+          "accepted_answers": [
+            "v",
+            "v. A doubted goal for a deadly disease"
+          ],
+          "explanation": "Paragraph A: Smallpox was lethal and many doubted eradication was possible."
+        },
+        {
+          "number": 15,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the correct heading for Paragraph B:",
+          "options": [
+            "i. Methods for tracking down hidden cases",
+            "ii. The destruction of the final virus samples",
+            "iii. A shortage that inspired a new tactic",
+            "iv. Jenner's early experiments with cowpox",
+            "v. A doubted goal for a deadly disease",
+            "vi. Features that made the target vulnerable"
+          ],
+          "accepted_answers": [
+            "vi",
+            "vi. Features that made the target vulnerable"
+          ],
+          "explanation": "Paragraph B: No animal reservoir, visible cases, immunity and vaccine."
+        },
+        {
+          "number": 16,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the correct heading for Paragraph D:",
+          "options": [
+            "i. Methods for tracking down hidden cases",
+            "ii. The destruction of the final virus samples",
+            "iii. A shortage that inspired a new tactic",
+            "iv. Jenner's early experiments with cowpox",
+            "v. A doubted goal for a deadly disease",
+            "vi. Features that made the target vulnerable"
+          ],
+          "accepted_answers": [
+            "iii",
+            "iii. A shortage that inspired a new tactic"
+          ],
+          "explanation": "Paragraph D: Foege's ring vaccination arose from necessity."
+        },
+        {
+          "number": 17,
+          "type": "MATCHING_HEADINGS",
+          "prompt": "Choose the correct heading for Paragraph E:",
+          "options": [
+            "i. Methods for tracking down hidden cases",
+            "ii. The destruction of the final virus samples",
+            "iii. A shortage that inspired a new tactic",
+            "iv. Jenner's early experiments with cowpox",
+            "v. A doubted goal for a deadly disease",
+            "vi. Features that made the target vulnerable"
+          ],
+          "accepted_answers": [
+            "i",
+            "i. Methods for tracking down hidden cases"
+          ],
+          "explanation": "Paragraph E: Picture cards, rewards and house searches."
+        },
+        {
+          "number": 18,
+          "type": "TFNG",
+          "prompt": "The Soviet Union provided large quantities of vaccine.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "TRUE"
+          ],
+          "explanation": "Paragraph C: It donated hundreds of millions of doses."
+        },
+        {
+          "number": 19,
+          "type": "TFNG",
+          "prompt": "Henderson had previously led the campaign against malaria.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "NOT GIVEN"
+          ],
+          "explanation": "Paragraph C: No earlier role is mentioned."
+        },
+        {
+          "number": 20,
+          "type": "TFNG",
+          "prompt": "Maalin died of smallpox.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "FALSE"
+          ],
+          "explanation": "Paragraph F: Maalin recovered and later volunteered against polio."
+        },
+        {
+          "number": 21,
+          "type": "FILL_BLANK",
+          "prompt": "Smallpox could not return from any animal ______ once human spread had ended. (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "reservoir"
+          ],
+          "explanation": "Paragraph B: There was no animal reservoir."
+        },
+        {
+          "number": 22,
+          "type": "FILL_BLANK",
+          "prompt": "Cases became easier to report partly because of ______ that increased over time. (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "rewards"
+          ],
+          "explanation": "Paragraph E: Rewards rose as cases became rarer."
+        },
+        {
+          "number": 23,
+          "type": "FILL_BLANK",
+          "prompt": "Unlike smallpox, ______ frequently causes no symptoms in carriers. (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "polio"
+          ],
+          "explanation": "Paragraph G: Polio often produces no symptoms."
+        },
+        {
+          "number": 24,
+          "type": "MCQ",
+          "prompt": "What was an advantage of the bifurcated needle?",
+          "options": [
+            "A. It needed refrigeration.",
+            "B. It used much less vaccine.",
+            "C. It removed the need for contacts to be traced.",
+            "D. It required trained surgeons."
+          ],
+          "accepted_answers": [
+            "B",
+            "B. It used much less vaccine."
+          ],
+          "explanation": "Paragraph C: A quarter as much vaccine."
+        },
+        {
+          "number": 25,
+          "type": "MCQ",
+          "prompt": "Why did mass vaccination sometimes fail?",
+          "options": [
+            "A. The virus could persist among people not reached.",
+            "B. The vaccine lost all effect in adults.",
+            "C. Eighty per cent was impossible to count.",
+            "D. Crowded places had no vaccine at all."
+          ],
+          "accepted_answers": [
+            "A",
+            "A. The virus could persist among people not reached."
+          ],
+          "explanation": "Paragraph D: It circulated among those missed."
+        },
+        {
+          "number": 26,
+          "type": "MCQ",
+          "prompt": "What did the 1978 event demonstrate?",
+          "options": [
+            "A. Vaccination had never worked.",
+            "B. Natural transmission had resumed.",
+            "C. Polio and smallpox were linked.",
+            "D. The virus still posed a risk from laboratories."
+          ],
+          "accepted_answers": [
+            "D",
+            "D. The virus still posed a risk from laboratories."
+          ],
+          "explanation": "Paragraph F: The virus survived in research institutions."
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "title": "Passage 3: Should We Fight to Keep Languages Alive? (Q27–40)",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Of the roughly seven thousand languages spoken today, a large proportion are used by only a few thousand people or fewer, and many are no longer being learned by children. Linguists expect a substantial number to fall silent within this century. Campaigns to prevent this attract warm support, but also a blunt objection that deserves a better answer than it usually receives. Languages, the objector says, have always died. People abandon them because another language offers work, education and a wider world, and it is not for outsiders to ask them to remain picturesque for the benefit of scholars. The question is not a distant one, since in many families the decision is being taken now, at the kitchen table, each time a grandparent speaks and a child replies in something else."
+        },
+        {
+          "label": "B",
+          "text": "The second half of this objection is right. No community owes its language to science. Arguments that stress what linguistics will lose, such as rare sound systems or unusual ways of building sentences, are true and are reasons to record languages carefully, but they cannot oblige anyone to speak them. The same goes for the appealing claim that each language contains unique knowledge of plants, weather or landscape that would otherwise vanish. Some knowledge is indeed closely bound to particular vocabulary, yet it can often survive translation, and in any case its value to the rest of us gives us no right to direct other people's lives. A person is not a museum, and a village is not an archive maintained for the convenience of visitors."
+        },
+        {
+          "label": "C",
+          "text": "The first half is where the objection goes wrong. To say that people abandon a language suggests a free choice made among open options. In a great many cases the record shows something else: children beaten at school for speaking their mother tongue, families dispersed, land taken, and public services offered only in the language of the powerful. A parent who stops passing on a language in such conditions is making a rational decision, but not one that would have been made in other circumstances. Where the pressure was applied by governments, it is strange to describe the outcome as natural and stranger to argue that governments should now stand aside."
+        },
+        {
+          "label": "D",
+          "text": "Nor is the choice between the old language and the new one. Human beings are perfectly capable of speaking two or more, and most of the world's population already does. The promise of a wider world does not require surrendering the narrower one. What it requires is schooling that teaches the national or international language well while giving the home language a real place, and research in a number of countries suggests that children taught to read first in a language they understand can go on to do well in a second. Poorly designed programmes that offer neither language properly are a genuine risk, and enthusiasts should not wave it away. The idea that a child's mind has room for only one language was once widely taught to parents, and it did real harm by persuading many of them to stop speaking to their children in the language they knew best."
+        },
+        {
+          "label": "E",
+          "text": "Revival efforts have a mixed record, and it helps to be honest about why. Hebrew became an everyday language again in exceptional circumstances that few other groups could reproduce. Māori, Hawaiian and Welsh have gained speakers through immersion schools, broadcasting and legal recognition, though gains in classrooms do not automatically become conversation at the dinner table. A language survives when people want to use it with one another for ordinary purposes. Dictionaries and recordings, however valuable, do not achieve this on their own, and a ceremonial revival confined to greetings and songs is a different thing from a living speech community. The useful measure is therefore not how many pupils have studied a language but how many people reach for it without being asked."
+        },
+        {
+          "label": "F",
+          "text": "I therefore think support should be offered on the community's terms. If its members wish to revive or maintain their language, public money for teachers, materials and broadcasting is a modest form of redress, and usually a cheap one. If they wish only to have it documented, that should be done, with control over the recordings resting with them. If they are indifferent, outsiders may regret it, as I would, but regret is not a mandate. The difficulty, which I do not claim to solve, is that communities are rarely of one mind, and the young may want something different from the old."
+        },
+        {
+          "label": "G",
+          "text": "What I reject is the pose of neutrality. A state whose schools, courts and offices operate only in one language is not standing back while individuals choose; it has already weighted the choice heavily. Removing that weight does not guarantee that any language will survive, and some will not, whatever is done. It does mean that when a language disappears, the loss will reflect what its speakers decided, rather than what was decided for them. That seems to me a standard which even a sceptic about linguistic diversity has good reason to accept, since it rests on fairness and not on sentiment."
+        }
+      ],
+      "questions": [
+        {
+          "number": 27,
+          "type": "YNNG",
+          "prompt": "The objection to language campaigns has usually been answered adequately.",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "NO"
+          ],
+          "explanation": "Paragraph A: It deserves a better answer than it usually receives."
+        },
+        {
+          "number": 28,
+          "type": "YNNG",
+          "prompt": "Scientific interest does not oblige communities to keep speaking a language.",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "YES"
+          ],
+          "explanation": "Paragraph B: No community owes its language to science."
+        },
+        {
+          "number": 29,
+          "type": "YNNG",
+          "prompt": "Using two languages is common among people worldwide.",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "YES"
+          ],
+          "explanation": "Paragraph D: Most of the world's population already does."
+        },
+        {
+          "number": 30,
+          "type": "YNNG",
+          "prompt": "Hawaiian revival has been more successful than Welsh revival.",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "NOT GIVEN"
+          ],
+          "explanation": "Paragraph E: Both have gained speakers without comparison."
+        },
+        {
+          "number": 31,
+          "type": "YNNG",
+          "prompt": "Making recordings is enough to keep a language alive.",
+          "options": [
+            "YES",
+            "NO",
+            "NOT GIVEN"
+          ],
+          "accepted_answers": [
+            "NO"
+          ],
+          "explanation": "Paragraph E: Recordings do not achieve this on their own."
+        },
+        {
+          "number": 32,
+          "type": "FILL_BLANK",
+          "prompt": "Some children were ______ at school for using their mother tongue. (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "beaten"
+          ],
+          "explanation": "Paragraph C: Children were beaten for speaking it."
+        },
+        {
+          "number": 33,
+          "type": "FILL_BLANK",
+          "prompt": "Children who first learn to ______ in a familiar language can later succeed in a second. (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "read"
+          ],
+          "explanation": "Paragraph D: Taught to read first in a language they understand."
+        },
+        {
+          "number": 34,
+          "type": "FILL_BLANK",
+          "prompt": "Some languages have gained speakers through ______ schools. (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "immersion"
+          ],
+          "explanation": "Paragraph E: Immersion schools helped."
+        },
+        {
+          "number": 35,
+          "type": "FILL_BLANK",
+          "prompt": "Where only documentation is wanted, the community should keep ______ of the recordings. (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "control"
+          ],
+          "explanation": "Paragraph F: Control should rest with them."
+        },
+        {
+          "number": 36,
+          "type": "MCQ",
+          "prompt": "What does the writer say about knowledge of nature held in languages?",
+          "options": [
+            "A. It is the strongest reason for compulsion.",
+            "B. It does not exist.",
+            "C. It does not entitle outsiders to control what speakers do.",
+            "D. It can never be translated."
+          ],
+          "accepted_answers": [
+            "C",
+            "C. It does not entitle outsiders to control what speakers do."
+          ],
+          "explanation": "Paragraph B: Its value gives no right to direct lives."
+        },
+        {
+          "number": 37,
+          "type": "MCQ",
+          "prompt": "Why does the writer question the word abandon?",
+          "options": [
+            "A. Languages cannot be lost once written down.",
+            "B. Parents rarely make rational decisions.",
+            "C. Many speakers acted under heavy external pressure.",
+            "D. Most languages are gaining speakers."
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Many speakers acted under heavy external pressure."
+          ],
+          "explanation": "Paragraph C: The record shows coercion."
+        },
+        {
+          "number": 38,
+          "type": "MCQ",
+          "prompt": "What risk does the writer acknowledge?",
+          "options": [
+            "A. Immersion schools always fail.",
+            "B. Badly run schooling may leave children weak in both languages.",
+            "C. National languages are too hard to learn.",
+            "D. Bilingualism harms most children."
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Badly run schooling may leave children weak in both languages."
+          ],
+          "explanation": "Paragraph D: Programmes offering neither language properly."
+        },
+        {
+          "number": 39,
+          "type": "MCQ",
+          "prompt": "What difficulty does the writer admit remains unsolved?",
+          "options": [
+            "A. Members of a community may disagree among themselves.",
+            "B. Governments refuse to fund broadcasting.",
+            "C. Public support is extremely expensive.",
+            "D. Dictionaries cannot be produced."
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Members of a community may disagree among themselves."
+          ],
+          "explanation": "Paragraph F: Communities are rarely of one mind."
+        },
+        {
+          "number": 40,
+          "type": "MCQ",
+          "prompt": "What is meant by the pose of neutrality?",
+          "options": [
+            "A. a parent teaching two languages equally",
+            "B. a linguist refusing to record a language",
+            "C. a community declining outside help",
+            "D. a state claiming not to interfere while favouring one language"
+          ],
+          "accepted_answers": [
+            "D",
+            "D. a state claiming not to interfere while favouring one language"
+          ],
+          "explanation": "Paragraph G: Such a state has already weighted the choice."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1145 @@
+{
+  "mock_number": 25,
+  "exam_standard": "2026 CD-IELTS",
+  "pool_type": "full_mock",
+  "difficulty_tier": "hard_band9",
+  "slug": "listening-full-mock-25",
+  "title": "Listening Mock 25 — Community Choir Tour, Restored Windmill Museum & Insect Navigation by Night",
+  "duration_minutes": 30,
+  "sections_json": [
+    {
+      "part": 1,
+      "title": "Part 1: Arranging Coach Travel for a Choir Tour (Q1–10)",
+      "context": "You will hear a telephone conversation between the secretary of a community choir and a booking agent at a coach company.",
+      "script_turns": [
+        {
+          "speaker": "Agent",
+          "text": "Fernleigh Coaches, group bookings, this is Martin."
+        },
+        {
+          "speaker": "Secretary",
+          "text": "Good morning. I'm secretary of a community choir and we're planning a short tour to Belgium."
+        },
+        {
+          "speaker": "Agent",
+          "text": "Nice part of the world for singing. Have you toured before?"
+        },
+        {
+          "speaker": "Secretary",
+          "text": "Only once, to Dublin, and we flew. It was chaos at the airport, so this time people voted for going by road."
+        },
+        {
+          "speaker": "Agent",
+          "text": "You're not the first to say that. A coach does the whole thing door to door."
+        },
+        {
+          "speaker": "Secretary",
+          "text": "That's the idea. I should say I've never organised one, so tell me if I'm asking the obvious."
+        },
+        {
+          "speaker": "Agent",
+          "text": "Lovely. What's the name of the choir?"
+        },
+        {
+          "speaker": "Secretary",
+          "text": "The Orlanda Singers. That's O-R-L-A-N-D-A. Not Orlando, like the city."
+        },
+        {
+          "speaker": "Agent",
+          "text": "Got it. And your own name?"
+        },
+        {
+          "speaker": "Secretary",
+          "text": "Priya Menon. M-E-N-O-N."
+        },
+        {
+          "speaker": "Agent",
+          "text": "How many will be travelling?"
+        },
+        {
+          "speaker": "Secretary",
+          "text": "We've got 38 singers, but with the accompanist and a few partners the total is 45. Please book for 45."
+        },
+        {
+          "speaker": "Agent",
+          "text": "Is that number likely to change?"
+        },
+        {
+          "speaker": "Secretary",
+          "text": "It could go up by one or two. Our treasurer is still arguing with her employer about leave."
+        },
+        {
+          "speaker": "Agent",
+          "text": "As long as we know a month ahead, a small change makes no difference to the price, since you're hiring the whole vehicle."
+        },
+        {
+          "speaker": "Agent",
+          "text": "And the dates?"
+        },
+        {
+          "speaker": "Secretary",
+          "text": "We'd originally said the 9th of October, but the church in Ghent has a wedding that weekend, so we've moved to the 16th."
+        },
+        {
+          "speaker": "Agent",
+          "text": "The 16th of October. Where would you like to be picked up?"
+        },
+        {
+          "speaker": "Secretary",
+          "text": "People suggested the railway station, but there's nowhere for a coach to wait. Could you collect us outside the library? There's a lay-by."
+        },
+        {
+          "speaker": "Agent",
+          "text": "And on the return, shall we drop you at the same place?"
+        },
+        {
+          "speaker": "Secretary",
+          "text": "Yes, please, although it'll be late."
+        },
+        {
+          "speaker": "Agent",
+          "text": "Probably about nine in the evening, depending on the crossing. Warn people to arrange lifts, because the car park there may be locked."
+        },
+        {
+          "speaker": "Agent",
+          "text": "That's fine. Now, will you have any large items?"
+        },
+        {
+          "speaker": "Secretary",
+          "text": "No instruments to speak of, the churches provide pianos. But we are taking the risers we stand on, three folding sections."
+        },
+        {
+          "speaker": "Agent",
+          "text": "Risers go in the hold, but they push you into our larger vehicle. The standard coach seats 49, which would fit your numbers, but the hold is small. The executive coach has the space."
+        },
+        {
+          "speaker": "Secretary",
+          "text": "What's the difference in price?"
+        },
+        {
+          "speaker": "Agent",
+          "text": "For four days the standard is 2,900 pounds. The executive is 3,400."
+        },
+        {
+          "speaker": "Secretary",
+          "text": "We'd better have the executive. Does that include the ferry?"
+        },
+        {
+          "speaker": "Agent",
+          "text": "You'll find it more comfortable as well. There's a toilet on board, a hot water urn and seats that recline, though I'd ask people not to recline fully when the person behind has long legs."
+        },
+        {
+          "speaker": "Secretary",
+          "text": "We have two basses who'll care very much about that."
+        },
+        {
+          "speaker": "Agent",
+          "text": "Sit them in the row by the middle door. There's more room there."
+        },
+        {
+          "speaker": "Agent",
+          "text": "It includes fuel, road tolls and the ferry crossing. What it doesn't include is the driver's accommodation, which you'd need to arrange. A single room for each night."
+        },
+        {
+          "speaker": "Secretary",
+          "text": "Is there anything we should know about the driver's day? Could the driver take us out in the evening after the concert?"
+        },
+        {
+          "speaker": "Agent",
+          "text": "Possibly, but drivers have legal limits on their hours, so anything late has to be planned in advance. If you tell us the programme, we'll say what can be done. What you can't do is ask on the night."
+        },
+        {
+          "speaker": "Secretary",
+          "text": "Understood. The concerts finish by nine and the hotel is a short walk, so it shouldn't arise."
+        },
+        {
+          "speaker": "Secretary",
+          "text": "We'll add one to our hotel booking. And a deposit?"
+        },
+        {
+          "speaker": "Agent",
+          "text": "Fifteen per cent used to be enough, but for overseas tours it's now 25 per cent, payable within a fortnight."
+        },
+        {
+          "speaker": "Secretary",
+          "text": "And the balance?"
+        },
+        {
+          "speaker": "Agent",
+          "text": "Six weeks before you travel. I'll also need a passenger list with passport details. The port doesn't need it until a few days ahead, but we ask for it a month before, so that any errors can be put right."
+        },
+        {
+          "speaker": "Secretary",
+          "text": "One of our members uses a wheelchair some of the time."
+        },
+        {
+          "speaker": "Agent",
+          "text": "Then please tell me now rather than later, which you have. The executive coach has a lift, but only two of them in the fleet do, so I'll reserve that particular one."
+        },
+        {
+          "speaker": "Secretary",
+          "text": "Can the chair travel in the hold?"
+        },
+        {
+          "speaker": "Agent",
+          "text": "A folding one can. If it doesn't fold, there's a space beside the front seats where it can be strapped down. Send me the make and I'll check."
+        },
+        {
+          "speaker": "Secretary",
+          "text": "I'll ask and email it to you this evening, together with the programme."
+        },
+        {
+          "speaker": "Secretary",
+          "text": "Thank you. What time should we expect to leave?"
+        },
+        {
+          "speaker": "Agent",
+          "text": "For an afternoon rehearsal in Ghent I'd suggest half past five."
+        },
+        {
+          "speaker": "Secretary",
+          "text": "In the morning? Some of them will complain. Could it be seven?"
+        },
+        {
+          "speaker": "Agent",
+          "text": "At seven you'd miss the sailing you need. I could manage quarter to six at the latest."
+        },
+        {
+          "speaker": "Secretary",
+          "text": "Quarter to six it is. I'll bribe them with coffee."
+        },
+        {
+          "speaker": "Agent",
+          "text": "Very wise. I'll email the quotation today. It's held for ten days; after that the ferry fare may change and I'd have to price it again."
+        },
+        {
+          "speaker": "Secretary",
+          "text": "The committee meets on Thursday, so you'll have our answer well within that. Thank you, Martin."
+        },
+        {
+          "speaker": "Agent",
+          "text": "My pleasure. Enjoy the rehearsing."
+        }
+      ],
+      "questions": [
+        {
+          "number": 1,
+          "type": "FILL_BLANK",
+          "prompt": "Name of choir: The ______ Singers (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "Orlanda"
+          ],
+          "explanation": "Spelled O-R-L-A-N-D-A."
+        },
+        {
+          "number": 2,
+          "type": "FILL_BLANK",
+          "prompt": "Number of passengers: ______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "45"
+          ],
+          "explanation": "38 singers, 45 in total."
+        },
+        {
+          "number": 3,
+          "type": "FILL_BLANK",
+          "prompt": "Departure date: ______ October (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "16",
+            "16th"
+          ],
+          "explanation": "Moved from the 9th."
+        },
+        {
+          "number": 4,
+          "type": "FILL_BLANK",
+          "prompt": "Pick-up point: outside the ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "library"
+          ],
+          "explanation": "The station has no waiting space."
+        },
+        {
+          "number": 5,
+          "type": "FILL_BLANK",
+          "prompt": "Equipment to be carried: folding ______ (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "risers"
+          ],
+          "explanation": "Three folding sections."
+        },
+        {
+          "number": 6,
+          "type": "FILL_BLANK",
+          "prompt": "Price of the executive coach: £______ (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "3400",
+            "3,400"
+          ],
+          "explanation": "2,900 is the standard coach."
+        },
+        {
+          "number": 7,
+          "type": "FILL_BLANK",
+          "prompt": "Deposit required: ______ per cent (WRITE A NUMBER)",
+          "options": [],
+          "accepted_answers": [
+            "25"
+          ],
+          "explanation": "Fifteen is the old figure."
+        },
+        {
+          "number": 8,
+          "type": "MCQ",
+          "prompt": "What is not included in the price?",
+          "options": [
+            "A. the ferry crossing",
+            "B. road tolls",
+            "C. a room for the driver"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. a room for the driver"
+          ],
+          "explanation": "The driver's accommodation is extra."
+        },
+        {
+          "number": 9,
+          "type": "MCQ",
+          "prompt": "When does the company want the passenger list?",
+          "options": [
+            "A. one month before travel",
+            "B. six weeks before travel",
+            "C. a few days before travel"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. one month before travel"
+          ],
+          "explanation": "A month before; six weeks is the balance."
+        },
+        {
+          "number": 10,
+          "type": "MCQ",
+          "prompt": "What time will the coach leave?",
+          "options": [
+            "A. 5.30",
+            "B. 5.45",
+            "C. 7.00"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. 5.45"
+          ],
+          "explanation": "Quarter to six is agreed."
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "title": "Part 2: Introduction to a Restored Windmill and Its Site (Q11–20)",
+      "context": "You will hear a guide welcoming visitors to a restored windmill museum.",
+      "script_turns": [
+        {
+          "speaker": "Guide",
+          "text": "Welcome to Cobb's Mill. I'm Alan, one of the volunteer millers, and I'll say a few things before you wander off."
+        },
+        {
+          "speaker": "Guide",
+          "text": "We're run entirely by a charitable trust. There are about thirty of us who give our time, ranging from a retired engineer who can fix almost anything to two sixth-formers who are much better than the rest of us at working the till."
+        },
+        {
+          "speaker": "Guide",
+          "text": "Feel free to stop any of us and ask questions. The only exception is a miller who's actually at the stones, because that needs full attention and, honestly, it's too noisy to hear you."
+        },
+        {
+          "speaker": "Guide",
+          "text": "The mill you see was built in 1821, though there was a mill on this mound long before. It stopped working by wind between the wars. Contrary to what's often said, it wasn't storm damage that finished it. The business simply couldn't compete with large roller mills at the ports, which handled imported grain."
+        },
+        {
+          "speaker": "Guide",
+          "text": "After that the sails were taken down and the building was used to store animal feed, and later for nothing at all. By the nineteen-sixties there were trees growing out of the top. It was very nearly demolished to widen the lane."
+        },
+        {
+          "speaker": "Guide",
+          "text": "The earlier one was a post mill, where the whole wooden building turned on a central post to face the wind. What you see now is a tower mill: only the cap on top turns, and a small fan at the back does the turning automatically. People often take the fan for a second set of sails."
+        },
+        {
+          "speaker": "Guide",
+          "text": "When the restoration trust took over, the biggest challenge wasn't money, although that was never plentiful. It was that no drawings of the machinery existed, so millwrights had to work from a few photographs and from the marks left on the old timbers."
+        },
+        {
+          "speaker": "Guide",
+          "text": "One wear mark on a beam told them the size of a missing wheel. It took the best part of two years to make the gearing, and the teeth are apple wood, as they would have been originally, because wooden teeth are quieter and you can replace one without remaking the whole wheel."
+        },
+        {
+          "speaker": "Guide",
+          "text": "We do still grind flour. We can't promise it on any particular day, because it depends on the wind; there's no electric motor to fall back on. If the sails are turning, you're lucky."
+        },
+        {
+          "speaker": "Guide",
+          "text": "You'll hear a bell ringing now and then. That's not for visitors. It warns the miller that the hopper's nearly empty, since stones that run dry can strike sparks, and in a building full of flour dust that's the last thing anyone wants."
+        },
+        {
+          "speaker": "Guide",
+          "text": "Children are very welcome, but those under eight can't go up to the top floor, because the ladders are steep and the gears are close to the walkway. There's no height rule, whatever you may have read on an old leaflet."
+        },
+        {
+          "speaker": "Guide",
+          "text": "If you want to buy flour, it's sold in the shop. We use wheat from a farm three miles away, which surprises people who assume we grow it ourselves."
+        },
+        {
+          "speaker": "Guide",
+          "text": "The bags are a kilo and a half. It's wholemeal, so it keeps for a shorter time than the white flour you're used to; put it somewhere cool. There are recipe cards by the till, free, though donations are never refused."
+        },
+        {
+          "speaker": "Guide",
+          "text": "Now, your site plan. You've come in by the main gate at the bottom, on the south side. The mill itself is in the middle, on its mound. Immediately to your right as you come through the gate is a low brick building. That was the cart shed, and it's now the Shop, marked A."
+        },
+        {
+          "speaker": "Guide",
+          "text": "Directly opposite, on your left, is what looks like a cottage. People head there expecting tea, but it's the Exhibition Room, marked B."
+        },
+        {
+          "speaker": "Guide",
+          "text": "For tea, follow the path round to the back of the mound. Behind the mill, on the north side, is the old granary on its stone legs, and that's the Tea Room, C."
+        },
+        {
+          "speaker": "Guide",
+          "text": "The Bakehouse, where you can see the bread oven, is in the far north-west corner, beyond the pond. That's D. Please go round the pond, not across the plank, which is for staff."
+        },
+        {
+          "speaker": "Guide",
+          "text": "The toilets are in the north-east corner, E, next to the orchard."
+        },
+        {
+          "speaker": "Guide",
+          "text": "You're welcome to picnic in the orchard itself. The apples are old local varieties, and in September you can buy the windfalls very cheaply. Please don't pick from the branches, and take your litter home, as we have no collection here."
+        },
+        {
+          "speaker": "Guide",
+          "text": "One last thing. The sails can come within a short distance of the ground, and they're quieter than you'd think. Stay outside the white fence at all times, even when they appear to be still, since the mill can start unexpectedly when the wind shifts. Enjoy your visit."
+        }
+      ],
+      "questions": [
+        {
+          "number": 11,
+          "type": "MCQ",
+          "prompt": "Why did the mill stop working by wind?",
+          "options": [
+            "A. It was badly damaged in a storm.",
+            "B. It could not compete with mills at the ports.",
+            "C. There was no local grain."
+          ],
+          "accepted_answers": [
+            "B",
+            "B. It could not compete with mills at the ports."
+          ],
+          "explanation": "The business could not compete."
+        },
+        {
+          "number": 12,
+          "type": "MCQ",
+          "prompt": "What was the greatest difficulty in restoring the mill?",
+          "options": [
+            "A. a shortage of money",
+            "B. finding timber",
+            "C. the lack of plans for the machinery"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. the lack of plans for the machinery"
+          ],
+          "explanation": "No drawings existed."
+        },
+        {
+          "number": 13,
+          "type": "MCQ",
+          "prompt": "What does the guide say about flour grinding?",
+          "options": [
+            "A. It depends on weather conditions.",
+            "B. An electric motor is used when necessary.",
+            "C. It happens every weekend."
+          ],
+          "accepted_answers": [
+            "A",
+            "A. It depends on weather conditions."
+          ],
+          "explanation": "It depends on the wind."
+        },
+        {
+          "number": 14,
+          "type": "MCQ",
+          "prompt": "Who may not visit the top floor?",
+          "options": [
+            "A. children younger than eight",
+            "B. anyone below a certain height",
+            "C. all children"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. children younger than eight"
+          ],
+          "explanation": "The age rule, not height."
+        },
+        {
+          "number": 15,
+          "type": "FILL_BLANK",
+          "prompt": "Visitors must stay outside the white ______. (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "fence"
+          ],
+          "explanation": "Stay outside the white fence."
+        },
+        {
+          "number": 16,
+          "type": "MAP_LABEL",
+          "prompt": "Where is the Shop?",
+          "options": [
+            "A. Area A, right of the main gate",
+            "B. Area B, left of the main gate",
+            "C. Area C, north side behind the mill",
+            "D. Area D, north-west corner beyond the pond",
+            "E. Area E, north-east corner by the orchard",
+            "F. Area F, top of the mound"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Area A, right of the main gate"
+          ],
+          "explanation": "The old cart shed to the right."
+        },
+        {
+          "number": 17,
+          "type": "MAP_LABEL",
+          "prompt": "Where is the Exhibition Room?",
+          "options": [
+            "A. Area A, right of the main gate",
+            "B. Area B, left of the main gate",
+            "C. Area C, north side behind the mill",
+            "D. Area D, north-west corner beyond the pond",
+            "E. Area E, north-east corner by the orchard",
+            "F. Area F, top of the mound"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. Area B, left of the main gate"
+          ],
+          "explanation": "The cottage on the left."
+        },
+        {
+          "number": 18,
+          "type": "MAP_LABEL",
+          "prompt": "Where is the Tea Room?",
+          "options": [
+            "A. Area A, right of the main gate",
+            "B. Area B, left of the main gate",
+            "C. Area C, north side behind the mill",
+            "D. Area D, north-west corner beyond the pond",
+            "E. Area E, north-east corner by the orchard",
+            "F. Area F, top of the mound"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. Area C, north side behind the mill"
+          ],
+          "explanation": "The granary behind the mill."
+        },
+        {
+          "number": 19,
+          "type": "MAP_LABEL",
+          "prompt": "Where is the Bakehouse?",
+          "options": [
+            "A. Area A, right of the main gate",
+            "B. Area B, left of the main gate",
+            "C. Area C, north side behind the mill",
+            "D. Area D, north-west corner beyond the pond",
+            "E. Area E, north-east corner by the orchard",
+            "F. Area F, top of the mound"
+          ],
+          "accepted_answers": [
+            "D",
+            "D. Area D, north-west corner beyond the pond"
+          ],
+          "explanation": "Far north-west, beyond the pond."
+        },
+        {
+          "number": 20,
+          "type": "MAP_LABEL",
+          "prompt": "Where are the toilets?",
+          "options": [
+            "A. Area A, right of the main gate",
+            "B. Area B, left of the main gate",
+            "C. Area C, north side behind the mill",
+            "D. Area D, north-west corner beyond the pond",
+            "E. Area E, north-east corner by the orchard",
+            "F. Area F, top of the mound"
+          ],
+          "accepted_answers": [
+            "E",
+            "E. Area E, north-east corner by the orchard"
+          ],
+          "explanation": "North-east corner by the orchard."
+        }
+      ]
+    },
+    {
+      "part": 3,
+      "title": "Part 3: Reviewing a Project on Moths and Street Lighting (Q21–30)",
+      "context": "You will hear two biology students, Sam and Leila, discussing their project on moths and artificial light with their supervisor, Dr. Ortiz.",
+      "script_turns": [
+        {
+          "speaker": "Supervisor",
+          "text": "You've had your traps out for six weeks. How did it go?"
+        },
+        {
+          "speaker": "Leila",
+          "text": "Better than the pilot, anyway. In the pilot we couldn't even find the traps in the dark."
+        },
+        {
+          "speaker": "Sam",
+          "text": "We've put reflective tape on them now."
+        },
+        {
+          "speaker": "Sam",
+          "text": "Mixed, Dr. Ortiz. The catches were fine, but we lost several nights."
+        },
+        {
+          "speaker": "Supervisor",
+          "text": "To rain?"
+        },
+        {
+          "speaker": "Leila",
+          "text": "Some. But mostly to the battery packs, which failed in the cold. Next time we'd test them outdoors first."
+        },
+        {
+          "speaker": "Supervisor",
+          "text": "Were the lost nights the same for both lanes?"
+        },
+        {
+          "speaker": "Sam",
+          "text": "Not quite. So we've dropped any night where either trap in a pair failed, to keep the comparison fair."
+        },
+        {
+          "speaker": "Supervisor",
+          "text": "How many does that leave?"
+        },
+        {
+          "speaker": "Leila",
+          "text": "Twenty-nine pairs."
+        },
+        {
+          "speaker": "Supervisor",
+          "text": "That's respectable for an undergraduate project. Say clearly in the methods which nights you removed and why, so nobody suspects you of discarding results you didn't like."
+        },
+        {
+          "speaker": "Supervisor",
+          "text": "And your design. Remind me."
+        },
+        {
+          "speaker": "Sam",
+          "text": "Pairs of traps along two lanes, one lit by the old orange lamps and one by new white LEDs."
+        },
+        {
+          "speaker": "Supervisor",
+          "text": "What did you expect?"
+        },
+        {
+          "speaker": "Leila",
+          "text": "That white light would attract far more moths than orange. It did attract more, but the gap was much smaller than the papers led us to expect."
+        },
+        {
+          "speaker": "Supervisor",
+          "text": "Any idea why?"
+        },
+        {
+          "speaker": "Sam",
+          "text": "We thought of temperature, but it was similar on both lanes. My guess is that the hedge on the orange lane is much thicker, so there are simply more moths there to begin with."
+        },
+        {
+          "speaker": "Supervisor",
+          "text": "That's a confounding factor you can't remove afterwards. Could you swap the lamps?"
+        },
+        {
+          "speaker": "Leila",
+          "text": "The council won't move them. What we can do is swap the traps between positions and add an unlit site beside each hedge."
+        },
+        {
+          "speaker": "Supervisor",
+          "text": "Good. Now, what about identification?"
+        },
+        {
+          "speaker": "Sam",
+          "text": "I was confident with the large species. The small ones, the micro-moths, we couldn't name, so we've counted them as a single group and said so."
+        },
+        {
+          "speaker": "Leila",
+          "text": "We released everything in the morning, well away from the traps, so the same moth was less likely to be caught again."
+        },
+        {
+          "speaker": "Supervisor",
+          "text": "Less likely, not certain. Did you mark any?"
+        },
+        {
+          "speaker": "Sam",
+          "text": "No. We read that marking can damage the small ones."
+        },
+        {
+          "speaker": "Supervisor",
+          "text": "That's reasonable, but acknowledge that your totals count captures, not individuals."
+        },
+        {
+          "speaker": "Leila",
+          "text": "I'll put that in the limitations."
+        },
+        {
+          "speaker": "Supervisor",
+          "text": "Honest. Let's go through the background you read. What did you take from the study of flight paths using high-speed cameras?"
+        },
+        {
+          "speaker": "Leila",
+          "text": "That insects don't really fly towards a lamp as a goal. They tilt their backs to the light, as if it were the sky, and that sends them into loops."
+        },
+        {
+          "speaker": "Supervisor",
+          "text": "And the work on caterpillars?"
+        },
+        {
+          "speaker": "Sam",
+          "text": "There were fewer of them under white street lights than in dark stretches, so the harm starts before the adult stage."
+        },
+        {
+          "speaker": "Supervisor",
+          "text": "The pollination experiment?"
+        },
+        {
+          "speaker": "Leila",
+          "text": "Lit meadows had far fewer night visits to flowers and set less fruit, and daytime insects didn't make up the difference."
+        },
+        {
+          "speaker": "Supervisor",
+          "text": "Did that change how you see your own study?"
+        },
+        {
+          "speaker": "Leila",
+          "text": "It made me think counting moths is only part of the story. A moth that's still alive but circling a lamp isn't visiting flowers."
+        },
+        {
+          "speaker": "Supervisor",
+          "text": "Good. That belongs in your discussion, though remember you haven't measured pollination yourselves."
+        },
+        {
+          "speaker": "Supervisor",
+          "text": "Dimming?"
+        },
+        {
+          "speaker": "Sam",
+          "text": "Lowering the brightness late at night helped somewhat and residents mostly didn't notice."
+        },
+        {
+          "speaker": "Supervisor",
+          "text": "And shielding?"
+        },
+        {
+          "speaker": "Leila",
+          "text": "Hoods that direct light downwards shrink the area affected, but moths already under the lamp are still caught."
+        },
+        {
+          "speaker": "Sam",
+          "text": "There was also a paper on the colour of the light suggesting that warmer tones do less harm, but the results varied a lot between species."
+        },
+        {
+          "speaker": "Supervisor",
+          "text": "Which is why I'd avoid saying any colour is safe."
+        },
+        {
+          "speaker": "Supervisor",
+          "text": "Right. For the write-up, what will your main recommendation be?"
+        },
+        {
+          "speaker": "Sam",
+          "text": "I wanted to say replace all the white LEDs."
+        },
+        {
+          "speaker": "Leila",
+          "text": "But our data can't support that. I think we should recommend switching lamps off for part of the night in the lanes where it's safe."
+        },
+        {
+          "speaker": "Supervisor",
+          "text": "I'd phrase it as something worth trialling, not as a conclusion. And what will you do before you submit?"
+        },
+        {
+          "speaker": "Sam",
+          "text": "Run the statistics again."
+        },
+        {
+          "speaker": "Supervisor",
+          "text": "Yes, but first send your identifications to the county moth recorder for checking. Errors there would undermine everything else."
+        },
+        {
+          "speaker": "Leila",
+          "text": "Do we send photographs or the list?"
+        },
+        {
+          "speaker": "Supervisor",
+          "text": "Both. A list on its own can't be checked. And give the recorder at least a fortnight; this is voluntary work, done in the evenings."
+        },
+        {
+          "speaker": "Sam",
+          "text": "We'll send it on Monday."
+        }
+      ],
+      "questions": [
+        {
+          "number": 21,
+          "type": "MCQ",
+          "prompt": "Why were several trapping nights lost?",
+          "options": [
+            "A. The council removed the equipment.",
+            "B. Heavy rain flooded the traps.",
+            "C. The power supply stopped working in low temperatures."
+          ],
+          "accepted_answers": [
+            "C",
+            "C. The power supply stopped working in low temperatures."
+          ],
+          "explanation": "Battery packs failed in the cold."
+        },
+        {
+          "number": 22,
+          "type": "MCQ",
+          "prompt": "What surprised the students about the results?",
+          "options": [
+            "A. No moths came to white light.",
+            "B. The difference between the lamp types was modest.",
+            "C. Orange lamps attracted more moths."
+          ],
+          "accepted_answers": [
+            "B",
+            "B. The difference between the lamp types was modest."
+          ],
+          "explanation": "The gap was smaller than expected."
+        },
+        {
+          "number": 23,
+          "type": "MCQ",
+          "prompt": "What does Sam think explains this?",
+          "options": [
+            "A. a difference in temperature",
+            "B. a difference in the vegetation along the lanes",
+            "C. a fault in the traps"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. a difference in the vegetation along the lanes"
+          ],
+          "explanation": "The hedge is thicker on the orange lane."
+        },
+        {
+          "number": 24,
+          "type": "MCQ",
+          "prompt": "What change will they make?",
+          "options": [
+            "A. include sites without any light",
+            "B. use only one lane",
+            "C. move the lamps"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. include sites without any light"
+          ],
+          "explanation": "They will add unlit sites."
+        },
+        {
+          "number": 25,
+          "type": "FILL_BLANK",
+          "prompt": "Small species were recorded together and called ______. (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "micro-moths",
+            "micro moths"
+          ],
+          "explanation": "Counted as a single group."
+        },
+        {
+          "number": 26,
+          "type": "MATCHING",
+          "prompt": "What did the high-speed camera study show?",
+          "options": [
+            "A. insects turn their upper side to the light and circle",
+            "B. harm appears before insects become adults",
+            "C. fewer flowers produce fruit and daytime insects do not compensate",
+            "D. brightness can fall late at night with little public notice",
+            "E. the affected area shrinks but nearby insects are still caught",
+            "F. lamps have no effect once temperature is considered"
+          ],
+          "accepted_answers": [
+            "A",
+            "A. insects turn their upper side to the light and circle"
+          ],
+          "explanation": "They tilt their backs to the light."
+        },
+        {
+          "number": 27,
+          "type": "MATCHING",
+          "prompt": "What did the caterpillar research show?",
+          "options": [
+            "A. insects turn their upper side to the light and circle",
+            "B. harm appears before insects become adults",
+            "C. fewer flowers produce fruit and daytime insects do not compensate",
+            "D. brightness can fall late at night with little public notice",
+            "E. the affected area shrinks but nearby insects are still caught",
+            "F. lamps have no effect once temperature is considered"
+          ],
+          "accepted_answers": [
+            "B",
+            "B. harm appears before insects become adults"
+          ],
+          "explanation": "Fewer caterpillars under white lights."
+        },
+        {
+          "number": 28,
+          "type": "MATCHING",
+          "prompt": "What did the pollination experiment show?",
+          "options": [
+            "A. insects turn their upper side to the light and circle",
+            "B. harm appears before insects become adults",
+            "C. fewer flowers produce fruit and daytime insects do not compensate",
+            "D. brightness can fall late at night with little public notice",
+            "E. the affected area shrinks but nearby insects are still caught",
+            "F. lamps have no effect once temperature is considered"
+          ],
+          "accepted_answers": [
+            "C",
+            "C. fewer flowers produce fruit and daytime insects do not compensate"
+          ],
+          "explanation": "Less fruit, not made up by day."
+        },
+        {
+          "number": 29,
+          "type": "MATCHING",
+          "prompt": "What was found about dimming?",
+          "options": [
+            "A. insects turn their upper side to the light and circle",
+            "B. harm appears before insects become adults",
+            "C. fewer flowers produce fruit and daytime insects do not compensate",
+            "D. brightness can fall late at night with little public notice",
+            "E. the affected area shrinks but nearby insects are still caught",
+            "F. lamps have no effect once temperature is considered"
+          ],
+          "accepted_answers": [
+            "D",
+            "D. brightness can fall late at night with little public notice"
+          ],
+          "explanation": "Residents mostly did not notice."
+        },
+        {
+          "number": 30,
+          "type": "MATCHING",
+          "prompt": "What was found about shields?",
+          "options": [
+            "A. insects turn their upper side to the light and circle",
+            "B. harm appears before insects become adults",
+            "C. fewer flowers produce fruit and daytime insects do not compensate",
+            "D. brightness can fall late at night with little public notice",
+            "E. the affected area shrinks but nearby insects are still caught",
+            "F. lamps have no effect once temperature is considered"
+          ],
+          "accepted_answers": [
+            "E",
+            "E. the affected area shrinks but nearby insects are still caught"
+          ],
+          "explanation": "Area shrinks but moths below are caught."
+        }
+      ]
+    },
+    {
+      "part": 4,
+      "title": "Part 4: Lecture: How Insects Find Their Way at Night (Q31–40)",
+      "context": "You will hear part of a zoology lecture about the navigation of insects in darkness.",
+      "script_turns": [
+        {
+          "speaker": "Lecturer",
+          "text": "Finding your way at night, with a brain smaller than a grain of rice, sounds improbable. Yet many insects do it, and today I want to look at how."
+        },
+        {
+          "speaker": "Lecturer",
+          "text": "I'll begin with a distinction, take two examples in some detail, a beetle and a moth, say something about eyes, and end with why any of this matters to people who have no particular affection for insects."
+        },
+        {
+          "speaker": "Lecturer",
+          "text": "The first thing to understand is the difference between orientation and navigation. An animal that keeps a straight line is orienting. One that travels to a particular place is navigating, which is a harder task. Keeping straight turns out to matter a great deal. Without some external reference, any walker, including a blindfolded human, drifts into circles."
+        },
+        {
+          "speaker": "Lecturer",
+          "text": "That happens because tiny errors don't cancel out. Each step is a fraction of a degree off, and the errors accumulate. An internal sense of movement helps over short distances, but over longer ones an animal needs something in the world that stays put, or at least changes in a predictable way. For a night-flying insect the best candidates are in the sky."
+        },
+        {
+          "speaker": "Lecturer",
+          "text": "The dung beetle is the best-known example. Having made its ball, it needs to roll it away from competitors at the pile as quickly as possible, and a straight line is the fastest way out. Researchers in South Africa placed beetles in an arena under the night sky and fitted some with little cardboard caps that blocked the view upwards. The capped beetles wandered. Further tests in a planetarium showed that the beetles could keep their course using only the band of the Milky Way, without individual stars."
+        },
+        {
+          "speaker": "Lecturer",
+          "text": "Before setting off, a beetle climbs on top of its ball and turns around, which looks like a little dance. The evidence is that it's taking a snapshot of the sky, which it then compares with what it sees as it rolls. If the experimenters rotated the artificial sky while the beetle was not on top of the ball, it changed course to match."
+        },
+        {
+          "speaker": "Lecturer",
+          "text": "Many species rely on the Moon, but it has drawbacks: it is often absent, and it moves. Some therefore use the pattern of polarised light that moonlight creates across the sky, which is far dimmer than the pattern produced by sunlight but still detectable by their specialised eyes."
+        },
+        {
+          "speaker": "Lecturer",
+          "text": "Polarisation, for those who haven't met it, refers to the direction in which light waves vibrate. Sunlight or moonlight scattered in the atmosphere acquires a regular pattern arranged around the source, so even a small patch of clear sky tells an observer where the source must be, although it has set behind a hill."
+        },
+        {
+          "speaker": "Lecturer",
+          "text": "Then there's the Bogong moth of Australia. Each spring, moths leave their breeding grounds and travel as much as a thousand kilometres to caves in the Snowy Mountains, where they spend the summer clustered on the walls. In autumn they return. No individual has made the journey before. Experiments in outdoor flight simulators indicate that they use the Earth's magnetic field in combination with visual landmarks: when the two were put in conflict, the moths became confused. More recent work suggests that the starry sky alone can also provide a direction."
+        },
+        {
+          "speaker": "Lecturer",
+          "text": "They then breed and die, and it's their offspring that set out the following spring. So whatever tells them which way to go must be inherited, not taught. Their numbers have at times fallen dramatically, notably after severe drought in the breeding areas, which matters to other wildlife, since the moths are an important spring food for the mountain pygmy possum."
+        },
+        {
+          "speaker": "Lecturer",
+          "text": "How can their eyes cope? Nocturnal insects tend to have optics that gather more light, and their nervous systems add up signals over a longer time and across neighbouring points. The price is that the image is blurred and slow to update. For an animal watching the stars, that hardly matters."
+        },
+        {
+          "speaker": "Lecturer",
+          "text": "It would matter a great deal to an animal chasing fast prey, and hunting insects active at night have had to strike a different balance. There's no single best eye; there are eyes suited to particular tasks. This is a point worth remembering whenever someone describes an animal's senses as poor."
+        },
+        {
+          "speaker": "Lecturer",
+          "text": "This brings me to the human side. These cues are faint. Skyglow, the diffuse brightness above towns, can hide the Milky Way entirely, and in one study dung beetles under a light-polluted sky in Johannesburg abandoned the stars and headed for bright buildings instead. The result was that they all went the same way, towards one another's competition."
+        },
+        {
+          "speaker": "Lecturer",
+          "text": "There are broader lessons for engineers. A tiny brain that extracts a reliable heading from a noisy, dim sky is an attractive model for small robots, which have limited power and cannot always depend on satellite signals. Several research groups have built compasses inspired by the insect eye. None yet matches the original for efficiency, which should give us a certain respect for the beetle."
+        }
+      ],
+      "questions": [
+        {
+          "number": 31,
+          "type": "FILL_BLANK",
+          "prompt": "Without an outside reference, walkers tend to move in ______. (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "circles"
+          ],
+          "explanation": "Even a blindfolded human drifts into circles."
+        },
+        {
+          "number": 32,
+          "type": "FILL_BLANK",
+          "prompt": "Some beetles wore small ______ that stopped them looking up. (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "caps"
+          ],
+          "explanation": "Cardboard caps blocked the view."
+        },
+        {
+          "number": 33,
+          "type": "FILL_BLANK",
+          "prompt": "Beetles could hold a course using the ______ Way alone. (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "Milky"
+          ],
+          "explanation": "Planetarium tests."
+        },
+        {
+          "number": 34,
+          "type": "FILL_BLANK",
+          "prompt": "Moonlight produces a faint pattern of ______ light. (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "polarised",
+            "polarized"
+          ],
+          "explanation": "Polarised light from the Moon."
+        },
+        {
+          "number": 35,
+          "type": "FILL_BLANK",
+          "prompt": "Bogong moths spend the summer in mountain ______. (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "caves"
+          ],
+          "explanation": "Caves in the Snowy Mountains."
+        },
+        {
+          "number": 36,
+          "type": "FILL_BLANK",
+          "prompt": "The moths appear to combine the magnetic field with visual ______. (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "landmarks"
+          ],
+          "explanation": "Conflict confused them."
+        },
+        {
+          "number": 37,
+          "type": "FILL_BLANK",
+          "prompt": "Gathering signals over longer periods makes the image ______. (ONE WORD ONLY)",
+          "options": [],
+          "accepted_answers": [
+            "blurred"
+          ],
+          "explanation": "Blurred and slow to update."
+        },
+        {
+          "number": 38,
+          "type": "MCQ",
+          "prompt": "What happened to beetles under the city sky?",
+          "options": [
+            "A. They stopped rolling their balls.",
+            "B. They used the Moon instead.",
+            "C. They moved towards lit buildings."
+          ],
+          "accepted_answers": [
+            "C",
+            "C. They moved towards lit buildings."
+          ],
+          "explanation": "Headed for bright buildings."
+        },
+        {
+          "number": 39,
+          "type": "MCQ",
+          "prompt": "Why are engineers interested in these insects?",
+          "options": [
+            "A. Small robots need efficient ways to find a heading.",
+            "B. Satellites could be replaced entirely by insects.",
+            "C. Beetles can be trained to carry sensors."
+          ],
+          "accepted_answers": [
+            "A",
+            "A. Small robots need efficient ways to find a heading."
+          ],
+          "explanation": "A model for robots with limited power."
+        },
+        {
+          "number": 40,
+          "type": "MCQ",
+          "prompt": "What is the lecturer's view of artificial compasses so far?",
+          "options": [
+            "A. They cannot be built at all.",
+            "B. They are still less efficient than the natural version.",
+            "C. They have surpassed the insect eye."
+          ],
+          "accepted_answers": [
+            "B",
+            "B. They are still less efficient than the natural version."
+          ],
+          "explanation": "None yet matches the original."
+        }
+      ]
+    }
+  ]
+}

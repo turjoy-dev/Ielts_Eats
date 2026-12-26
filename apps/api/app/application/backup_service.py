@@ -30,7 +30,7 @@ from typing import Any
 from sqlalchemy.engine import Engine
 
 from app.config import BACKUP_DIR, STATE_DIR
-from app.infrastructure.db import engine as default_engine
+from app.infrastructure.db import engine as default_engine, ensure_schema_migrations
 
 
 APP_IDENTIFIER = "Ielts_Eats"
@@ -524,6 +524,10 @@ class BackupService:
                     _cleanup_sqlite_sidecars(live_path)
                     os.replace(staged_paths[name], live_path)
                     swapped_names.append(name)
+
+                # A backup from an older version may lack columns this version needs
+                if self.db_engine is not None:
+                    ensure_schema_migrations(self.db_engine)
 
                 # 5. Post-restore live integrity verification
                 for name, live_path in db_paths.items():

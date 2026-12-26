@@ -99,10 +99,10 @@ def test_listening_40q_full_and_section_grading_with_ielts_variants():
         assert body["correct_count"] == 10
         assert body["band_score"] == 9.0
 
-        # Verify Best Band badge & completed flag update immediately after submit
+        # One section is practice: it is counted, but it neither completes the test nor sets its band
         tests_after = client.get("/api/listening/tests").json()
-        assert tests_after[0]["completed"] is True
-        assert tests_after[0]["best_band"] == 9.0
+        assert tests_after[0]["completed"] is False
+        assert tests_after[0]["best_band"] is None
         assert tests_after[0]["attempts_count"] == 1
     finally:
         app.dependency_overrides.clear()
@@ -337,7 +337,7 @@ def test_listening_dual_pool_strict_separation_hard_mode_and_cli_blueprints(tmp_
                     practice_prompts.add(norm_p)
         assert len(practice_prompts) >= 200
 
-        # Submit Part 1 of Hard Practice 01 (Kowalski violin insurance) and confirm band 9.0 + pool-scoped update
+        # Submit Part 1 of Hard Practice 01 (Kowalski violin insurance) and confirm it is counted in its own pool only
         p1_id = practice_tests[0]["id"]
         sub = client.post(
             f"/api/listening/tests/{p1_id}/submit",
@@ -363,10 +363,10 @@ def test_listening_dual_pool_strict_separation_hard_mode_and_cli_blueprints(tmp_
         assert sub.json()["band_score"] == 9.0
 
         practice_after = client.get("/api/listening/tests?pool=practice_bank").json()
-        assert practice_after[0]["completed"] is True
-        assert practice_after[0]["best_band"] == 9.0
+        assert practice_after[0]["completed"] is False
+        assert practice_after[0]["attempts_count"] == 1
         full_after = client.get("/api/listening/tests?pool=full_mock").json()
-        assert all(m["completed"] is False for m in full_after)
+        assert all(m["attempts_count"] == 0 for m in full_after)
     finally:
         app.dependency_overrides.clear()
 

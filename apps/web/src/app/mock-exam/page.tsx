@@ -142,15 +142,16 @@ export default function FullMockExamPage() {
   const activeSlot: MockExamCatalogSlot | null =
     !activeCustom ? slots.find((s) => s.mock_number === selectedSlotNum) || slots[0] || null : null;
 
-  const liveBands = dash?.module_bands;
   const activeBundleId = activeCustom ? activeCustom.id : activeSlot?.bundle_id ?? null;
   const activeTitle = activeCustom ? activeCustom.title : activeSlot?.title || "Full Mock Exam #01";
   const activeTrack = (activeCustom ? activeCustom.exam_track : activeSlot?.exam_track) || "Academic";
 
-  const effectiveL = (activeCustom ? activeCustom.listening_band : activeSlot?.listening_band) ?? liveBands?.listening ?? null;
-  const effectiveR = (activeCustom ? activeCustom.reading_band : activeSlot?.reading_band) ?? liveBands?.reading ?? null;
-  const effectiveW = (activeCustom ? activeCustom.writing_band : activeSlot?.writing_band) ?? liveBands?.writing ?? null;
-  const effectiveS = (activeCustom ? activeCustom.speaking_band : activeSlot?.speaking_band) ?? liveBands?.speaking ?? null;
+  // Only results earned on this mock's own tests, or already saved for it. Bands from other tests never count here.
+  const activeMock = activeCustom ?? activeSlot;
+  const effectiveL = activeMock?.own_bands?.listening ?? activeMock?.listening_band ?? null;
+  const effectiveR = activeMock?.own_bands?.reading ?? activeMock?.reading_band ?? null;
+  const effectiveW = activeMock?.own_bands?.writing ?? activeMock?.writing_band ?? null;
+  const effectiveS = activeMock?.own_bands?.speaking ?? activeMock?.speaking_band ?? null;
 
   const availableBands = [effectiveL, effectiveR, effectiveW, effectiveS].filter(
     (b): b is number => b !== null && b !== undefined
@@ -162,7 +163,7 @@ export default function FullMockExamPage() {
       : null;
 
   const handleSaveBundleScorecard = async () => {
-    if (!activeBundleId || !dash || savingRef.current) return;
+    if (!activeBundleId || savingRef.current) return;
     savingRef.current = true;
     setSaving(true);
     setError(null);

@@ -547,7 +547,7 @@ def test_reading_dual_pool_strict_separation_hard_band9_and_150_topic_cli(tmp_pa
                     practice_prompts.add(norm_p)
         assert len(practice_prompts) >= 200
 
-        # Grade Passage 1 of Hard Practice 01 (Cistercian Ironworks) and confirm pool-scoped Best Band update
+        # Grade Passage 1 of Hard Practice 01 (Cistercian Ironworks) and confirm it is counted in its own pool only
         p1_id = practice_tests[0]["id"]
         sub = client.post(
             f"/api/reading/tests/{p1_id}/submit",
@@ -576,10 +576,10 @@ def test_reading_dual_pool_strict_separation_hard_band9_and_150_topic_cli(tmp_pa
         assert sub.json()["band_score"] == 9.0
 
         practice_after = client.get("/api/reading/tests?pool=practice_bank").json()
-        assert practice_after[0]["completed"] is True
-        assert practice_after[0]["best_band"] == 9.0
+        assert practice_after[0]["completed"] is False
+        assert practice_after[0]["attempts_count"] == 1
         full_after = client.get("/api/reading/tests?pool=full_mock").json()
-        assert all(m["completed"] is False for m in full_after)
+        assert all(m["attempts_count"] == 0 for m in full_after)
     finally:
         app.dependency_overrides.clear()
 

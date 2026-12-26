@@ -28,6 +28,7 @@ from app.application.job_runner_service import (
     get_job_runner,
 )
 from app.application.mistake_bank_service import MistakeBankService
+from app.application.mock_results import attach_own_bands
 from app.application.mock_service import MockTestService
 from app.application.planner_service import PlannerService
 from app.application.ports import AIProviderUnavailableError
@@ -823,11 +824,15 @@ def list_reading_tests(
     if not normalized_pool or normalized_pool == "all":
         rows.sort(key=lambda r: (0 if (r.pool_type or "full_mock") == "full_mock" else 1, r.id))
 
-    attempts = db.query(ReadingAttempt.test_id, ReadingAttempt.band_score).all()
+    attempts = db.query(
+        ReadingAttempt.test_id, ReadingAttempt.band_score, ReadingAttempt.counts_toward_band
+    ).all()
     best_by_test: dict[int, float] = {}
     count_by_test: dict[int, int] = {}
-    for tid, band in attempts:
+    for tid, band, is_full_test in attempts:
         count_by_test[tid] = count_by_test.get(tid, 0) + 1
+        if not is_full_test:
+            continue
         if tid not in best_by_test or band > best_by_test[tid]:
             best_by_test[tid] = float(band)
 
@@ -860,7 +865,7 @@ def list_reading_tests(
                 "word_count": word_count,
                 "best_band": best_by_test.get(t.id),
                 "attempts_count": count_by_test.get(t.id, 0),
-                "completed": count_by_test.get(t.id, 0) > 0,
+                "completed": t.id in best_by_test,
             }
         )
     return out
@@ -925,6 +930,7 @@ def submit_reading_test(
         "correct_count": attempt.correct_count,
         "total_questions": attempt.total_questions,
         "band_score": attempt.band_score,
+        "counts_toward_band": attempt.counts_toward_band,
         "results": attempt.results_json,
         "created_at": _iso(attempt.created_at),
     }
@@ -953,11 +959,15 @@ def list_listening_tests(
         # Keep Pool A (full_mock) first for deterministic default selection, then Pool B (practice_bank)
         rows.sort(key=lambda r: (0 if (r.pool_type or "full_mock") == "full_mock" else 1, r.id))
 
-    attempts = db.query(ListeningAttempt.test_id, ListeningAttempt.band_score).all()
+    attempts = db.query(
+        ListeningAttempt.test_id, ListeningAttempt.band_score, ListeningAttempt.counts_toward_band
+    ).all()
     best_by_test: dict[int, float] = {}
     count_by_test: dict[int, int] = {}
-    for tid, band in attempts:
+    for tid, band, is_full_test in attempts:
         count_by_test[tid] = count_by_test.get(tid, 0) + 1
+        if not is_full_test:
+            continue
         if tid not in best_by_test or band > best_by_test[tid]:
             best_by_test[tid] = float(band)
 
@@ -983,7 +993,7 @@ def list_listening_tests(
                 "question_count": sum(len(s.get("questions", [])) for s in t.sections_json),
                 "best_band": best_by_test.get(t.id),
                 "attempts_count": count_by_test.get(t.id, 0),
-                "completed": count_by_test.get(t.id, 0) > 0,
+                "completed": t.id in best_by_test,
             }
         )
     return out
@@ -1098,6 +1108,7 @@ def submit_listening_test(
         "correct_count": attempt.correct_count,
         "total_questions": attempt.total_questions,
         "band_score": attempt.band_score,
+        "counts_toward_band": attempt.counts_toward_band,
         "results": attempt.results_json,
         "created_at": _iso(attempt.created_at),
     }
@@ -1292,7 +1303,9 @@ def list_50_mock_exam_catalog(
     factory: ContentFactoryService = Depends(get_factory_service),
 ):
     factory.sync_app_db_ids(db)
-    return factory.qb_store.list_50_mock_catalog()
+    catalog = factory.qb_store.list_50_mock_catalog()
+    attach_own_bands(db, [*catalog["slots"], *catalog["custom_bundles"]])
+    return catalog
 
 
 @router.post("/mock-bundles")

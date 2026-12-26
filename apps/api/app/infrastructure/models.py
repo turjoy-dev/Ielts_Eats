@@ -171,6 +171,8 @@ class ReadingAttempt(Base):
     correct_count: Mapped[int] = mapped_column(Integer)
     total_questions: Mapped[int] = mapped_column(Integer)
     band_score: Mapped[float] = mapped_column(Float)
+    # False for one-passage or one-part practice, which is not a full test.
+    counts_toward_band: Mapped[bool] = mapped_column(Boolean, default=True, server_default="1")
     time_spent_seconds: Mapped[int] = mapped_column(Integer, default=0)
     created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), default=_utcnow)
 
@@ -206,6 +208,8 @@ class ListeningAttempt(Base):
     correct_count: Mapped[int] = mapped_column(Integer)
     total_questions: Mapped[int] = mapped_column(Integer)
     band_score: Mapped[float] = mapped_column(Float)
+    # False for one-passage or one-part practice, which is not a full test.
+    counts_toward_band: Mapped[bool] = mapped_column(Boolean, default=True, server_default="1")
     time_spent_seconds: Mapped[int] = mapped_column(Integer, default=0)
     created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), default=_utcnow)
 

@@ -33,6 +33,7 @@ import {
   type ListeningTestSummary,
   type ObjectiveSubmitResult,
 } from "@/lib/api";
+import { ANSWER_SHEET_ID, TestStartCard } from "@/components/TestStartCard";
 import { clearAttempt, lastAttempt, loadAttempt, resumeSeconds, saveAttempt } from "@/lib/attemptDraft";
 
 const REVIEW_WINDOW_SECONDS = 120; // Official 2026 CD-IELTS 2-minute final answer check
@@ -132,6 +133,8 @@ export default function ListeningCbtPage() {
 
   // Exam Timer & Official 2026 CD-IELTS 2-Minute Review Window State
   const [secondsLeft, setSecondsLeft] = useState(1800);
+  // The clock waits for Start, so a page that is only left open never submits anything.
+  const [started, setStarted] = useState(false);
   const [inFinalReview, setInFinalReview] = useState(false);
   const [reviewSecondsLeft, setReviewSecondsLeft] = useState(REVIEW_WINDOW_SECONDS);
   const [showTranscript, setShowTranscript] = useState(false);
@@ -219,6 +222,7 @@ export default function ListeningCbtPage() {
         setInFinalReview(review);
         setReviewSecondsLeft(review ? draft?.reviewSecondsLeft ?? REVIEW_WINDOW_SECONDS : REVIEW_WINDOW_SECONDS);
         setSecondsLeft(resumeSeconds(draft, targetMode, clampedPart, fullSeconds));
+        setStarted(draft !== null);
       })
       .catch((err) => {
         if (seq !== loadSeqRef.current) return;
@@ -248,21 +252,25 @@ export default function ListeningCbtPage() {
     }
   };
 
-  const handlePartDrillFilter = (partIdx: number | null) => {
+  /** Switch between the full test and single parts. Each one gets a fresh clock that waits for Start. */
+  const switchTo = (nextMode: "full" | "part", partIdx = activePart) => {
+    if (!test) return;
+    if (!result && nextMode === mode && (nextMode === "full" || partIdx === activePart)) return;
     stopAudio();
-    setResult(null);
+    if (result) {
+      setResult(null);
+      setAnswers({});
+      setFlagged({});
+      setPlayedParts({});
+    }
     setCurrentTurnIdx(0);
+    setShowTranscript(false);
     setInFinalReview(false);
     setReviewSecondsLeft(REVIEW_WINDOW_SECONDS);
-    if (partIdx === null) {
-      setMode("full");
-      setShowTranscript(false);
-      if (test) setSecondsLeft(test.duration_minutes * 60);
-    } else {
-      setMode("part");
-      setActivePart(partIdx);
-      setSecondsLeft(600);
-    }
+    setMode(nextMode);
+    setActivePart(partIdx);
+    setSecondsLeft(nextMode === "full" ? test.duration_minutes * 60 : 600);
+    setStarted(false);
   };
 
   useEffect(() => {
@@ -356,18 +364,18 @@ export default function ListeningCbtPage() {
   // Main audio exam countdown (pauses once 2-minute final review takes over)
   const hasTimeLeft = secondsLeft > 0;
   useEffect(() => {
-    if (!test || result || inFinalReview || !hasTimeLeft) return;
+    if (!test || !started || result || inFinalReview || !hasTimeLeft) return;
     const t = setInterval(() => setSecondsLeft((s) => Math.max(0, s - 1)), 1000);
     return () => clearInterval(t);
-  }, [test, result, inFinalReview, hasTimeLeft]);
+  }, [test, started, result, inFinalReview, hasTimeLeft]);
 
   // Official 2026 CD-IELTS 2-minute final review countdown after Part 4 finishes
   const hasReviewTimeLeft = reviewSecondsLeft > 0;
   useEffect(() => {
-    if (!test || result || !inFinalReview || !hasReviewTimeLeft) return;
+    if (!test || !started || result || !inFinalReview || !hasReviewTimeLeft) return;
     const t = setInterval(() => setReviewSecondsLeft((s) => Math.max(0, s - 1)), 1000);
     return () => clearInterval(t);
-  }, [test, result, inFinalReview, hasReviewTimeLeft]);
+  }, [test, started, result, inFinalReview, hasReviewTimeLeft]);
 
   useEffect(() => {
     if (!test || result) return;
@@ -385,7 +393,8 @@ export default function ListeningCbtPage() {
 
   // When the clock runs out the attempt is submitted, as in the real computer-delivered test.
   const submitRef = useRef<() => void>(() => {});
-  const timeUp = !!test && !result && (inFinalReview ? reviewSecondsLeft === 0 : secondsLeft === 0 && !isPlaying);
+  const timeUp =
+    !!test && started && !result && (inFinalReview ? reviewSecondsLeft === 0 : secondsLeft === 0 && !isPlaying);
   useEffect(() => {
     if (timeUp) submitRef.current();
   }, [timeUp]);
@@ -722,13 +731,10 @@ export default function ListeningCbtPage() {
   const handleJumpToQuestion = (qNumber: number) => {
     const pIdx = test.sections.findIndex((s) => s.questions.some((q) => q.number === qNumber));
     if (pIdx !== -1 && pIdx !== activePart) {
+      if (mode === "part") return switchTo("part", pIdx);
       stopAudio();
       setActivePart(pIdx);
       setCurrentTurnIdx(0);
-      if (mode === "part") {
-        setResult(null);
-        setSecondsLeft(600);
-      }
     }
     if (scrollTimerRef.current) clearTimeout(scrollTimerRef.current);
     scrollTimerRef.current = setTimeout(() => {
@@ -761,7 +767,26 @@ export default function ListeningCbtPage() {
     }
   };
 
-  submitRef.current = handleSubmit;
+  submitRef.current = () => {
+    if (answeredCount > 0) void handleSubmit();
+  };
+  const ranOutBlank = timeUp && answeredCount === 0;
+  const sheetOpen = started && !ranOutBlank;
+
+  const handleReset = () => {
+    stopAudio();
+    clearAttempt("listening", test.id);
+    setAnswers({});
+    setFlagged({});
+    setResult(null);
+    setPlayedParts({});
+    setCurrentTurnIdx(0);
+    setShowTranscript(false);
+    setInFinalReview(false);
+    setReviewSecondsLeft(REVIEW_WINDOW_SECONDS);
+    setSecondsLeft(mode === "full" ? test.duration_minutes * 60 : 600);
+    setStarted(true);
+  };
 
   const progressPct =
     section.script_turns.length > 0
@@ -846,7 +871,7 @@ export default function ListeningCbtPage() {
           </span>
           <button
             type="button"
-            onClick={() => handlePartDrillFilter(null)}
+            onClick={() => switchTo("full")}
             className={`rounded-lg px-2.5 py-1.5 text-xs font-semibold transition-colors cursor-pointer ${
               mode === "full"
                 ? "bg-indigo-600 text-white"
@@ -861,7 +886,7 @@ export default function ListeningCbtPage() {
               <button
                 key={pIdx}
                 type="button"
-                onClick={() => handlePartDrillFilter(pIdx)}
+                onClick={() => switchTo("part", pIdx)}
                 className={`rounded-lg px-2.5 py-1.5 text-xs font-semibold transition-colors cursor-pointer ${
                   active
                     ? "bg-indigo-600 text-white shadow-xs"
@@ -1004,15 +1029,7 @@ export default function ListeningCbtPage() {
             <div className="inline-flex flex-wrap rounded-lg border border-slate-200 bg-slate-100 p-0.5 text-xs font-semibold">
               <button
                 type="button"
-                onClick={() => {
-                  stopAudio();
-                  setMode("full");
-                  setResult(null);
-                  setShowTranscript(false);
-                  setInFinalReview(false);
-                  setReviewSecondsLeft(REVIEW_WINDOW_SECONDS);
-                  setSecondsLeft(test.duration_minutes * 60);
-                }}
+                onClick={() => switchTo("full")}
                 className={`px-3 py-1 rounded-md cursor-pointer ${
                   mode === "full" ? "bg-white text-indigo-700 shadow-xs" : "text-slate-600"
                 }`}
@@ -1021,13 +1038,7 @@ export default function ListeningCbtPage() {
               </button>
               <button
                 type="button"
-                onClick={() => {
-                  stopAudio();
-                  setMode("part");
-                  setResult(null);
-                  setInFinalReview(false);
-                  setSecondsLeft(600);
-                }}
+                onClick={() => switchTo("part")}
                 className={`px-3 py-1 rounded-md cursor-pointer ${
                   mode === "part" ? "bg-white text-indigo-700 shadow-xs" : "text-slate-600"
                 }`}
@@ -1052,7 +1063,7 @@ export default function ListeningCbtPage() {
               )}
               {inFinalReview ? `Review ${formatClock(reviewSecondsLeft)}` : formatClock(secondsLeft)}
             </div>
-            {!result ? (
+            {!sheetOpen ? null : !result ? (
               <button
                 type="button"
                 disabled={submitting}
@@ -1065,19 +1076,7 @@ export default function ListeningCbtPage() {
             ) : (
               <button
                 type="button"
-                onClick={() => {
-                  stopAudio();
-                  clearAttempt("listening", test.id);
-                  setAnswers({});
-                  setFlagged({});
-                  setResult(null);
-                  setPlayedParts({});
-                  setCurrentTurnIdx(0);
-                  setShowTranscript(false);
-                  setInFinalReview(false);
-                  setReviewSecondsLeft(REVIEW_WINDOW_SECONDS);
-                  setSecondsLeft(mode === "full" ? test.duration_minutes * 60 : 600);
-                }}
+                onClick={handleReset}
                 className="inline-flex items-center gap-2 rounded-lg border border-slate-300 bg-white px-4 py-2 text-sm font-semibold text-slate-700 hover:bg-slate-50 cursor-pointer"
               >
                 <RotateCcw className="h-4 w-4" /> Retake
@@ -1085,17 +1084,19 @@ export default function ListeningCbtPage() {
             )}
           </div>
         </div>
-        <div className="text-xs text-slate-500">
-          Answered <strong className="text-slate-800">{answeredCount}</strong> / {allQuestions.length}, flagged{" "}
-          <strong className="text-amber-700">{flaggedCount}</strong>,{" "}
-          {mode === "full"
-            ? "each recording plays once, and you get two minutes to check at the end."
-            : "Practice Mode: Replay freely, click any transcript turn to jump, and grade Part 1–4 individually."}
-        </div>
+        {sheetOpen && (
+          <div className="text-xs text-slate-500">
+            Answered <strong className="text-slate-800">{answeredCount}</strong> / {allQuestions.length}, flagged{" "}
+            <strong className="text-amber-700">{flaggedCount}</strong>,{" "}
+            {mode === "full"
+              ? "each recording plays once, and you get two minutes to check at the end."
+              : "Practice Mode: Replay freely, click any transcript turn to jump, and grade Part 1–4 individually."}
+          </div>
+        )}
       </div>
 
       {/* Official 2026 CD-IELTS 2-Minute Final Review Banner */}
-      {inFinalReview && !result && (
+      {inFinalReview && !result && !ranOutBlank && (
         <div className="rounded-2xl border border-amber-300 bg-amber-50 px-5 py-4 flex flex-wrap items-center justify-between gap-4">
           <div className="space-y-0.5">
             <div className="text-xs font-bold text-amber-800 flex items-center gap-1.5">
@@ -1130,11 +1131,16 @@ export default function ListeningCbtPage() {
         <div className="rounded-2xl bg-emerald-50 border border-emerald-200 p-5 flex flex-wrap items-center justify-between gap-4">
           <div>
             <div className="text-xs font-bold text-emerald-700">
-              Your listening band ({mode === "part" ? `Part ${section.part} Scaled` : "40 questions"})
+              {result.counts_toward_band ? "Your listening band (full test)" : `Part ${section.part} practice`}
             </div>
             <div className="text-2xl font-bold text-slate-900 tabular-nums mt-0.5">
-              Band {result.band_score.toFixed(1)} ({result.correct_count} / {result.total_questions} Correct)
+              {result.counts_toward_band
+                ? `Band ${result.band_score.toFixed(1)} (${result.correct_count} / ${result.total_questions} correct)`
+                : `${result.correct_count} / ${result.total_questions} correct`}
             </div>
+            {!result.counts_toward_band && (
+              <p className="mt-1 text-sm text-slate-700">One part is practice, so it does not change your band.</p>
+            )}
           </div>
           <span className="text-xs text-emerald-900">
             Transcript unlocked below with accepted answer evidence highlighted in green.
@@ -1142,355 +1148,375 @@ export default function ListeningCbtPage() {
         </div>
       )}
 
-      {/* Official 2026 Part 1–4 Tabs */}
-      <div className="flex flex-wrap items-center gap-2">
-        {test.sections.map((s, idx) => {
-          const partAnswered = s.questions.filter((q) => (answers[String(q.number)] || "").trim().length > 0).length;
-          return (
-            <button
-              key={s.part}
-              type="button"
-              onClick={() => {
-                stopAudio();
-                setActivePart(idx);
-                setCurrentTurnIdx(0);
-                if (mode === "part") {
-                  setResult(null);
-                  setSecondsLeft(600);
-                }
-              }}
-              className={`px-4 py-2 rounded-lg text-sm font-semibold cursor-pointer flex items-center gap-2 ${
-                activePart === idx
-                  ? "bg-indigo-600 text-white"
-                  : "bg-white border border-slate-200 text-slate-700 hover:bg-slate-50"
-              }`}
-            >
-              <span>
-                Part {s.part} ({partAnswered}/{s.questions.length})
-              </span>
-              {playedParts[s.part] && <CheckCircle2 className="h-3.5 w-3.5 text-emerald-400" />}
-            </button>
-          );
-        })}
-      </div>
-
-      {/* Multi-Speaker Audio Player Card */}
-      <div className="rounded-2xl bg-white border border-slate-200 p-5 space-y-3.5 shadow-xs">
-        <div className="flex flex-wrap items-center justify-between gap-4">
-          <div className="space-y-0.5">
-            <div className="text-sm font-bold text-slate-900 flex flex-wrap items-center gap-2">
-              <Headphones className="h-4 w-4 text-indigo-600" />
-              <span>{section.title}</span>
-              <span
-                className={`inline-flex items-center gap-1 rounded-full border px-2.5 py-0.5 text-xs font-semibold ${
-                  activeAudioEngine === "edge_tts"
-                    ? "border-indigo-200 bg-indigo-50 text-indigo-700"
-                    : "border-slate-200 bg-slate-100 text-slate-600"
-                }`}
-              >
-                {activeAudioEngine === "edge_tts" ? (
-                  <>
-                    <Sparkles className="h-3 w-3" /> Neural UK/AU Audio
-                  </>
-                ) : (
-                  "Browser Offline Voice"
-                )}
-              </span>
-            </div>
-            <p className="text-xs text-slate-600">{section.context}</p>
-          </div>
+      {!sheetOpen ? (
+        <TestStartCard
+          {...(ranOutBlank
+            ? {
+                title: "Time is up",
+                detail: "You did not answer any question, so nothing was submitted or saved.",
+                action: "Start again",
+                onStart: handleReset,
+              }
+            : {
+                title: mode === "full" ? "Full listening test" : `Part ${section.part} practice`,
+                detail:
+                  mode === "full"
+                    ? `${allQuestions.length} questions in ${test.duration_minutes} minutes. Each recording plays once, so check your sound first. The clock starts when you press Start, and your answers are submitted when it reaches zero.`
+                    : `${section.questions.length} questions in 10 minutes. The clock starts when you press Start. This is practice, so it does not change your band.`,
+                action: mode === "full" ? "Start test" : `Start part ${section.part}`,
+                onStart: () => setStarted(true),
+              })}
+        />
+      ) : (
+        <div id={ANSWER_SHEET_ID} tabIndex={-1} className="space-y-5 outline-none">
+          {/* Official 2026 Part 1–4 Tabs */}
           <div className="flex flex-wrap items-center gap-2">
-            <select
-              aria-label="Playback Speed"
-              value={rate}
-              disabled={audioLoading || (isPlaying && !audioElRef.current)}
-              onChange={(e) => {
-                const nextRate = Number(e.target.value);
-                setRate(nextRate);
-                if (audioElRef.current) {
-                  audioElRef.current.playbackRate = nextRate;
-                }
-              }}
-              className="rounded-lg border border-slate-300 bg-white px-2.5 py-1.5 text-xs font-semibold text-slate-700 disabled:opacity-50 cursor-pointer"
-            >
-              <option value={0.85}>0.85x (Slow)</option>
-              <option value={1.0}>1.0x (Exam)</option>
-              <option value={1.15}>1.15x (Fast)</option>
-            </select>
-
-            {!isPlaying ? (
-              <button
-                type="button"
-                disabled={(!ttsAvailable && !neuralAvailable) || isLockedSinglePlay || audioLoading}
-                onClick={() => void playFromTurn(0)}
-                className="inline-flex items-center gap-1.5 rounded-lg bg-indigo-600 px-4 py-2 text-xs font-semibold text-white hover:bg-indigo-700 disabled:opacity-50 cursor-pointer"
-              >
-                {audioLoading ? (
-                  <Loader2 className="h-3.5 w-3.5 animate-spin" />
-                ) : isLockedSinglePlay ? (
-                  <Lock className="h-3.5 w-3.5" />
-                ) : (
-                  <Play className="h-3.5 w-3.5" />
-                )}
-                {audioLoading
-                  ? `Preparing Part ${section.part} Audio...`
-                  : isLockedSinglePlay
-                  ? `Part ${section.part} Played Once (Locked)`
-                  : `Play Part ${section.part} Audio`}
-              </button>
-            ) : (
-              <>
+            {test.sections.map((s, idx) => {
+              const partAnswered = s.questions.filter((q) => (answers[String(q.number)] || "").trim().length > 0).length;
+              return (
                 <button
+                  key={s.part}
                   type="button"
-                  onClick={togglePauseResume}
-                  className="inline-flex items-center gap-1.5 rounded-lg border border-indigo-300 bg-indigo-50 px-3.5 py-2 text-xs font-semibold text-indigo-800 hover:bg-indigo-100 cursor-pointer"
+                  onClick={() => {
+                    if (mode === "part") return switchTo("part", idx);
+                    stopAudio();
+                    setActivePart(idx);
+                    setCurrentTurnIdx(0);
+                  }}
+                  className={`px-4 py-2 rounded-lg text-sm font-semibold cursor-pointer flex items-center gap-2 ${
+                    activePart === idx
+                      ? "bg-indigo-600 text-white"
+                      : "bg-white border border-slate-200 text-slate-700 hover:bg-slate-50"
+                  }`}
                 >
-                  {isPaused ? <Play className="h-3.5 w-3.5" /> : <Pause className="h-3.5 w-3.5" />}
-                  {isPaused ? "Resume" : "Pause"}
+                  <span>
+                    Part {s.part} ({partAnswered}/{s.questions.length})
+                  </span>
+                  {playedParts[s.part] && <CheckCircle2 className="h-3.5 w-3.5 text-emerald-400" />}
                 </button>
-                <button
-                  type="button"
-                  onClick={stopAudio}
-                  className="inline-flex items-center gap-1.5 rounded-lg bg-rose-600 px-3.5 py-2 text-xs font-semibold text-white hover:bg-rose-700 cursor-pointer"
-                >
-                  <Square className="h-3.5 w-3.5" /> Stop
-                </button>
-              </>
-            )}
+              );
+            })}
           </div>
-        </div>
 
-        {/* Live Speaker + Progress Bar */}
-        <div className="space-y-1.5">
-          <div className="flex items-center justify-between text-xs">
-            <span className="font-semibold text-slate-700 flex items-center gap-1.5">
-              <Volume2
-                className={`h-3.5 w-3.5 ${
-                  isPlaying && !isPaused ? "text-emerald-600" : "text-slate-500"
-                }`}
-              />
-              {activeSpeaker
-                ? `Speaking now: ${activeSpeaker}${activeVoiceLabel ? ` (${activeVoiceLabel})` : ""}`
-                : audioLoading
-                ? "Synthesizing studio UK/AU neural clips..."
-                : activeAudioEngine === "edge_tts"
-                ? "Ready to play (Neural UK/AU/CA Voices — cached per turn)"
-                : ttsAvailable
-                ? "Ready to play (Offline Multi-Voice Browser TTS)"
-                : "Browser Text-to-Speech (SpeechSynthesis) is unavailable in this browser — switch to Practice Mode to view the transcript."}
-            </span>
-            <span className="font-mono text-slate-500 tabular-nums">
-              Segment {Math.min(currentTurnIdx + (isPlaying ? 1 : 0), section.script_turns.length)} /{" "}
-              {section.script_turns.length}
-            </span>
-          </div>
-          <div className="h-2 w-full rounded-full bg-slate-100 overflow-hidden">
-            <div
-              className="h-full bg-indigo-600 transition-[width] duration-300"
-              style={{ width: `${Math.min(100, progressPct)}%` }}
-            />
-          </div>
-        </div>
-      </div>
-
-      {/* Questions Grid */}
-      <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-        {section.questions.map((q) => {
-          const val = answers[String(q.number)] || "";
-          const isFlagged = !!flagged[q.number];
-          const graded = resultMap.get(q.number);
-          return (
-            <div
-              id={`listening-q-${q.number}`}
-              key={q.number}
-              className={`rounded-2xl border p-5 space-y-3 bg-white ${
-                graded
-                  ? graded.is_correct
-                    ? "border-emerald-300 bg-emerald-50/30"
-                    : "border-rose-300 bg-rose-50/30"
-                  : isFlagged
-                  ? "border-amber-300 bg-amber-50/30"
-                  : "border-slate-200"
-              }`}
-            >
-              <div className="flex items-center justify-between gap-2">
-                <div className="flex items-center gap-2">
-                  <span className="text-xs font-bold text-indigo-700">Question {q.number}</span>
-                  <span className="rounded-full bg-slate-100 px-2 py-0.5 text-xs font-semibold capitalize text-slate-600">
-                    {questionTypeLabel(q.type)}
+          {/* Multi-Speaker Audio Player Card */}
+          <div className="rounded-2xl bg-white border border-slate-200 p-5 space-y-3.5 shadow-xs">
+            <div className="flex flex-wrap items-center justify-between gap-4">
+              <div className="space-y-0.5">
+                <div className="text-sm font-bold text-slate-900 flex flex-wrap items-center gap-2">
+                  <Headphones className="h-4 w-4 text-indigo-600" />
+                  <span>{section.title}</span>
+                  <span
+                    className={`inline-flex items-center gap-1 rounded-full border px-2.5 py-0.5 text-xs font-semibold ${
+                      activeAudioEngine === "edge_tts"
+                        ? "border-indigo-200 bg-indigo-50 text-indigo-700"
+                        : "border-slate-200 bg-slate-100 text-slate-600"
+                    }`}
+                  >
+                    {activeAudioEngine === "edge_tts" ? (
+                      <>
+                        <Sparkles className="h-3 w-3" /> Neural UK/AU Audio
+                      </>
+                    ) : (
+                      "Browser Offline Voice"
+                    )}
                   </span>
                 </div>
-                {!result && (
+                <p className="text-xs text-slate-600">{section.context}</p>
+              </div>
+              <div className="flex flex-wrap items-center gap-2">
+                <select
+                  aria-label="Playback Speed"
+                  value={rate}
+                  disabled={audioLoading || (isPlaying && !audioElRef.current)}
+                  onChange={(e) => {
+                    const nextRate = Number(e.target.value);
+                    setRate(nextRate);
+                    if (audioElRef.current) {
+                      audioElRef.current.playbackRate = nextRate;
+                    }
+                  }}
+                  className="rounded-lg border border-slate-300 bg-white px-2.5 py-1.5 text-xs font-semibold text-slate-700 disabled:opacity-50 cursor-pointer"
+                >
+                  <option value={0.85}>0.85x (Slow)</option>
+                  <option value={1.0}>1.0x (Exam)</option>
+                  <option value={1.15}>1.15x (Fast)</option>
+                </select>
+
+                {!isPlaying ? (
                   <button
                     type="button"
-                    onClick={() => setFlagged((f) => ({ ...f, [q.number]: !f[q.number] }))}
-                    className={`inline-flex items-center gap-1 px-2 py-0.5 rounded text-xs font-semibold cursor-pointer ${
-                      isFlagged
-                        ? "bg-amber-100 text-amber-800"
-                        : "text-slate-500 hover:text-slate-700 hover:bg-slate-100"
-                    }`}
-                    title="Flag question for review"
+                    disabled={(!ttsAvailable && !neuralAvailable) || isLockedSinglePlay || audioLoading}
+                    onClick={() => void playFromTurn(0)}
+                    className="inline-flex items-center gap-1.5 rounded-lg bg-indigo-600 px-4 py-2 text-xs font-semibold text-white hover:bg-indigo-700 disabled:opacity-50 cursor-pointer"
                   >
-                    <Flag className="h-3 w-3" />
-                    {isFlagged ? "Flagged" : "Flag"}
+                    {audioLoading ? (
+                      <Loader2 className="h-3.5 w-3.5 animate-spin" />
+                    ) : isLockedSinglePlay ? (
+                      <Lock className="h-3.5 w-3.5" />
+                    ) : (
+                      <Play className="h-3.5 w-3.5" />
+                    )}
+                    {audioLoading
+                      ? `Preparing Part ${section.part} Audio...`
+                      : isLockedSinglePlay
+                      ? `Part ${section.part} Played Once (Locked)`
+                      : `Play Part ${section.part} Audio`}
                   </button>
+                ) : (
+                  <>
+                    <button
+                      type="button"
+                      onClick={togglePauseResume}
+                      className="inline-flex items-center gap-1.5 rounded-lg border border-indigo-300 bg-indigo-50 px-3.5 py-2 text-xs font-semibold text-indigo-800 hover:bg-indigo-100 cursor-pointer"
+                    >
+                      {isPaused ? <Play className="h-3.5 w-3.5" /> : <Pause className="h-3.5 w-3.5" />}
+                      {isPaused ? "Resume" : "Pause"}
+                    </button>
+                    <button
+                      type="button"
+                      onClick={stopAudio}
+                      className="inline-flex items-center gap-1.5 rounded-lg bg-rose-600 px-3.5 py-2 text-xs font-semibold text-white hover:bg-rose-700 cursor-pointer"
+                    >
+                      <Square className="h-3.5 w-3.5" /> Stop
+                    </button>
+                  </>
                 )}
               </div>
-              <p className="text-sm font-medium text-slate-900">{q.prompt}</p>
-              {q.options.length > 0 ? (
-                <div className="space-y-1.5">
-                  {q.options.map((opt) => (
-                    <label
-                      key={opt}
-                      className={`flex items-center gap-2 rounded-lg border px-3 py-2 text-xs cursor-pointer transition-colors ${
-                        val === opt
-                          ? "border-indigo-500 bg-indigo-50 text-indigo-900 font-semibold"
-                          : "border-slate-200 hover:bg-slate-50"
-                      }`}
-                    >
-                      <input
-                        type="radio"
-                        name={`lq-${q.number}`}
-                        value={opt}
-                        disabled={!!result}
-                        checked={val === opt}
-                        onChange={(e) => setAnswers((a) => ({ ...a, [String(q.number)]: e.target.value }))}
-                        className="accent-indigo-600"
-                      />
-                      <span>{opt}</span>
-                    </label>
-                  ))}
-                </div>
-              ) : (
-                <input
-                  type="text"
-                  disabled={!!result}
-                  aria-label={`Answer to question ${q.number}`}
-                  value={val}
-                  onChange={(e) => setAnswers((a) => ({ ...a, [String(q.number)]: e.target.value }))}
-                  placeholder="Type your exact answer..."
-                  className="w-full rounded-lg border border-slate-300 px-3 py-2 text-sm text-slate-900 focus:outline-none focus:ring-2 focus:ring-indigo-600"
-                />
-              )}
+            </div>
 
-              {graded && (
-                <div className="pt-2 border-t border-slate-200 text-xs space-y-1">
-                  <div className="flex items-center gap-1.5 font-semibold">
-                    {graded.is_correct ? (
-                      <CheckCircle2 className="h-4 w-4 text-emerald-600" />
-                    ) : (
-                      <XCircle className="h-4 w-4 text-rose-600" />
+            {/* Live Speaker + Progress Bar */}
+            <div className="space-y-1.5">
+              <div className="flex items-center justify-between text-xs">
+                <span className="font-semibold text-slate-700 flex items-center gap-1.5">
+                  <Volume2
+                    className={`h-3.5 w-3.5 ${
+                      isPlaying && !isPaused ? "text-emerald-600" : "text-slate-500"
+                    }`}
+                  />
+                  {activeSpeaker
+                    ? `Speaking now: ${activeSpeaker}${activeVoiceLabel ? ` (${activeVoiceLabel})` : ""}`
+                    : audioLoading
+                    ? "Synthesizing studio UK/AU neural clips..."
+                    : activeAudioEngine === "edge_tts"
+                    ? "Ready to play (Neural UK/AU/CA Voices — cached per turn)"
+                    : ttsAvailable
+                    ? "Ready to play (Offline Multi-Voice Browser TTS)"
+                    : "Browser Text-to-Speech (SpeechSynthesis) is unavailable in this browser — switch to Practice Mode to view the transcript."}
+                </span>
+                <span className="font-mono text-slate-500 tabular-nums">
+                  Segment {Math.min(currentTurnIdx + (isPlaying ? 1 : 0), section.script_turns.length)} /{" "}
+                  {section.script_turns.length}
+                </span>
+              </div>
+              <div className="h-2 w-full rounded-full bg-slate-100 overflow-hidden">
+                <div
+                  className="h-full bg-indigo-600 transition-[width] duration-300"
+                  style={{ width: `${Math.min(100, progressPct)}%` }}
+                />
+              </div>
+            </div>
+          </div>
+
+          {/* Questions Grid */}
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+            {section.questions.map((q) => {
+              const val = answers[String(q.number)] || "";
+              const isFlagged = !!flagged[q.number];
+              const graded = resultMap.get(q.number);
+              return (
+                <div
+                  id={`listening-q-${q.number}`}
+                  key={q.number}
+                  className={`rounded-2xl border p-5 space-y-3 bg-white ${
+                    graded
+                      ? graded.is_correct
+                        ? "border-emerald-300 bg-emerald-50/30"
+                        : "border-rose-300 bg-rose-50/30"
+                      : isFlagged
+                      ? "border-amber-300 bg-amber-50/30"
+                      : "border-slate-200"
+                  }`}
+                >
+                  <div className="flex items-center justify-between gap-2">
+                    <div className="flex items-center gap-2">
+                      <span className="text-xs font-bold text-indigo-700">Question {q.number}</span>
+                      <span className="rounded-full bg-slate-100 px-2 py-0.5 text-xs font-semibold capitalize text-slate-600">
+                        {questionTypeLabel(q.type)}
+                      </span>
+                    </div>
+                    {!result && (
+                      <button
+                        type="button"
+                        onClick={() => setFlagged((f) => ({ ...f, [q.number]: !f[q.number] }))}
+                        className={`inline-flex items-center gap-1 px-2 py-0.5 rounded text-xs font-semibold cursor-pointer ${
+                          isFlagged
+                            ? "bg-amber-100 text-amber-800"
+                            : "text-slate-500 hover:text-slate-700 hover:bg-slate-100"
+                        }`}
+                        title="Flag question for review"
+                      >
+                        <Flag className="h-3 w-3" />
+                        {isFlagged ? "Flagged" : "Flag"}
+                      </button>
                     )}
-                    <span className={graded.is_correct ? "text-emerald-800" : "text-rose-800"}>
-                      {graded.is_correct
-                        ? `Correct (${graded.accepted_answers?.[0] ?? "—"})`
-                        : `Your answer: "${graded.user_answer || "(blank)"}". Accepted: ${graded.accepted_answers?.[0] ?? "—"}`}
-                    </span>
                   </div>
-                  <p className="text-slate-600">{graded.explanation}</p>
+                  <p className="text-sm font-medium text-slate-900">{q.prompt}</p>
+                  {q.options.length > 0 ? (
+                    <div className="space-y-1.5">
+                      {q.options.map((opt) => (
+                        <label
+                          key={opt}
+                          className={`flex items-center gap-2 rounded-lg border px-3 py-2 text-xs cursor-pointer transition-colors ${
+                            val === opt
+                              ? "border-indigo-500 bg-indigo-50 text-indigo-900 font-semibold"
+                              : "border-slate-200 hover:bg-slate-50"
+                          }`}
+                        >
+                          <input
+                            type="radio"
+                            name={`lq-${q.number}`}
+                            value={opt}
+                            disabled={!!result}
+                            checked={val === opt}
+                            onChange={(e) => setAnswers((a) => ({ ...a, [String(q.number)]: e.target.value }))}
+                            className="accent-indigo-600"
+                          />
+                          <span>{opt}</span>
+                        </label>
+                      ))}
+                    </div>
+                  ) : (
+                    <input
+                      type="text"
+                      disabled={!!result}
+                      aria-label={`Answer to question ${q.number}`}
+                      value={val}
+                      onChange={(e) => setAnswers((a) => ({ ...a, [String(q.number)]: e.target.value }))}
+                      placeholder="Type your exact answer..."
+                      className="w-full rounded-lg border border-slate-300 px-3 py-2 text-sm text-slate-900 focus:outline-none focus:ring-2 focus:ring-indigo-600"
+                    />
+                  )}
+
+                  {graded && (
+                    <div className="pt-2 border-t border-slate-200 text-xs space-y-1">
+                      <div className="flex items-center gap-1.5 font-semibold">
+                        {graded.is_correct ? (
+                          <CheckCircle2 className="h-4 w-4 text-emerald-600" />
+                        ) : (
+                          <XCircle className="h-4 w-4 text-rose-600" />
+                        )}
+                        <span className={graded.is_correct ? "text-emerald-800" : "text-rose-800"}>
+                          {graded.is_correct
+                            ? `Correct (${graded.accepted_answers?.[0] ?? "—"})`
+                            : `Your answer: "${graded.user_answer || "(blank)"}". Accepted: ${graded.accepted_answers?.[0] ?? "—"}`}
+                        </span>
+                      </div>
+                      <p className="text-slate-600">{graded.explanation}</p>
+                    </div>
+                  )}
                 </div>
+              );
+            })}
+          </div>
+
+          {/* Interactive Q1–Q40 Question Navigator Palette (Answered / Flagged / Unanswered / Graded) */}
+          <div className="rounded-xl bg-white border border-slate-200 px-4 py-3 space-y-2 shadow-xs">
+            <div className="flex flex-wrap items-center justify-between gap-2 text-xs text-slate-500">
+              <span className="font-semibold text-slate-700">Question Navigator (Click to jump)</span>
+              <div className="flex items-center gap-3">
+                <span className="inline-flex items-center gap-1">
+                  <span className="h-2.5 w-2.5 rounded-xs bg-indigo-600" /> Answered
+                </span>
+                <span className="inline-flex items-center gap-1">
+                  <span className="h-2.5 w-2.5 rounded-xs bg-amber-400" /> Flagged
+                </span>
+                <span className="inline-flex items-center gap-1">
+                  <span className="h-2.5 w-2.5 rounded-xs bg-slate-200" /> Unanswered
+                </span>
+              </div>
+            </div>
+            <div className="flex flex-wrap items-center gap-1.5">
+              {allQuestions.map((q) => {
+                const filled = (answers[String(q.number)] || "").trim().length > 0;
+                const isFlagged = !!flagged[q.number];
+                const graded = resultMap.get(q.number);
+                return (
+                  <button
+                    key={q.number}
+                    type="button"
+                    onClick={() => handleJumpToQuestion(q.number)}
+                    className={`relative h-7 w-7 rounded-md text-xs font-bold flex items-center justify-center tabular-nums cursor-pointer transition-transform ${
+                      graded
+                        ? graded.is_correct
+                          ? "bg-emerald-600 text-white"
+                          : "bg-rose-600 text-white"
+                        : filled
+                        ? "bg-indigo-600 text-white"
+                        : "bg-slate-100 text-slate-700 hover:bg-slate-200"
+                    } ${isFlagged && !graded ? "ring-2 ring-amber-400 ring-offset-1" : ""}`}
+                    title={`Jump to Question ${q.number}${isFlagged ? " (Flagged)" : ""}`}
+                  >
+                    {q.number}
+                    {isFlagged && !graded && (
+                      <span className="absolute -top-1 -right-1 h-2 w-2 rounded-full bg-amber-500" />
+                    )}
+                  </button>
+                );
+              })}
+            </div>
+          </div>
+
+          {/* Transcript Card: Locked in Full Exam Mode until submission */}
+          <div className="rounded-2xl bg-white border border-slate-200 p-5 space-y-3">
+            <div className="flex items-center justify-between">
+              <h2 className="text-sm font-bold text-slate-900 flex items-center gap-2">
+                Part {section.part} Audio Transcript (Study Review)
+                {mode === "full" && !result && (
+                  <span className="inline-flex items-center gap-1 text-xs font-semibold text-amber-700 bg-amber-50 px-2 py-0.5 rounded-full">
+                    <Lock className="h-3 w-3" /> Locked until submission
+                  </span>
+                )}
+              </h2>
+              {(result || mode === "part") && (
+                <button
+                  type="button"
+                  onClick={() => setShowTranscript((v) => !v)}
+                  className="text-xs font-semibold text-indigo-600 hover:text-indigo-800 cursor-pointer"
+                >
+                  {showTranscript ? "Hide Transcript" : "Show Transcript"}
+                </button>
               )}
             </div>
-          );
-        })}
-      </div>
 
-      {/* Interactive Q1–Q40 Question Navigator Palette (Answered / Flagged / Unanswered / Graded) */}
-      <div className="rounded-xl bg-white border border-slate-200 px-4 py-3 space-y-2 shadow-xs">
-        <div className="flex flex-wrap items-center justify-between gap-2 text-xs text-slate-500">
-          <span className="font-semibold text-slate-700">Question Navigator (Click to jump)</span>
-          <div className="flex items-center gap-3">
-            <span className="inline-flex items-center gap-1">
-              <span className="h-2.5 w-2.5 rounded-xs bg-indigo-600" /> Answered
-            </span>
-            <span className="inline-flex items-center gap-1">
-              <span className="h-2.5 w-2.5 rounded-xs bg-amber-400" /> Flagged
-            </span>
-            <span className="inline-flex items-center gap-1">
-              <span className="h-2.5 w-2.5 rounded-xs bg-slate-200" /> Unanswered
-            </span>
-          </div>
-        </div>
-        <div className="flex flex-wrap items-center gap-1.5">
-          {allQuestions.map((q) => {
-            const filled = (answers[String(q.number)] || "").trim().length > 0;
-            const isFlagged = !!flagged[q.number];
-            const graded = resultMap.get(q.number);
-            return (
-              <button
-                key={q.number}
-                type="button"
-                onClick={() => handleJumpToQuestion(q.number)}
-                className={`relative h-7 w-7 rounded-md text-xs font-bold flex items-center justify-center tabular-nums cursor-pointer transition-transform ${
-                  graded
-                    ? graded.is_correct
-                      ? "bg-emerald-600 text-white"
-                      : "bg-rose-600 text-white"
-                    : filled
-                    ? "bg-indigo-600 text-white"
-                    : "bg-slate-100 text-slate-700 hover:bg-slate-200"
-                } ${isFlagged && !graded ? "ring-2 ring-amber-400 ring-offset-1" : ""}`}
-                title={`Jump to Question ${q.number}${isFlagged ? " (Flagged)" : ""}`}
-              >
-                {q.number}
-                {isFlagged && !graded && (
-                  <span className="absolute -top-1 -right-1 h-2 w-2 rounded-full bg-amber-500" />
-                )}
-              </button>
-            );
-          })}
-        </div>
-      </div>
-
-      {/* Transcript Card: Locked in Full Exam Mode until submission */}
-      <div className="rounded-2xl bg-white border border-slate-200 p-5 space-y-3">
-        <div className="flex items-center justify-between">
-          <h2 className="text-sm font-bold text-slate-900 flex items-center gap-2">
-            Part {section.part} Audio Transcript (Study Review)
-            {mode === "full" && !result && (
-              <span className="inline-flex items-center gap-1 text-xs font-semibold text-amber-700 bg-amber-50 px-2 py-0.5 rounded-full">
-                <Lock className="h-3 w-3" /> Locked until submission
-              </span>
-            )}
-          </h2>
-          {(result || mode === "part") && (
-            <button
-              type="button"
-              onClick={() => setShowTranscript((v) => !v)}
-              className="text-xs font-semibold text-indigo-600 hover:text-indigo-800 cursor-pointer"
-            >
-              {showTranscript ? "Hide Transcript" : "Show Transcript"}
-            </button>
-          )}
-        </div>
-
-        {showTranscript && (result || mode === "part") && (
-          <div className="space-y-2 text-sm text-slate-700 leading-relaxed pt-2 border-t border-slate-100">
-            {section.script_turns.map((t, i) => (
-              <div
-                key={i}
-                className={`flex items-start justify-between gap-3 rounded-lg p-2 ${
-                  isPlaying && currentTurnIdx === i ? "bg-indigo-50 border border-indigo-200" : ""
-                }`}
-              >
-                <p>
-                  <span className="font-bold text-slate-900">{t.speaker}:</span>{" "}
-                  {result ? highlightEvidence(t.text, sectionEvidenceTerms) : t.text}
-                </p>
-                {mode === "part" && (
-                  <button
-                    type="button"
-                    onClick={() => playFromTurn(i)}
-                    className="shrink-0 text-xs font-semibold text-indigo-600 hover:text-indigo-800 px-2 py-1 rounded bg-indigo-50 cursor-pointer"
+            {showTranscript && (result || mode === "part") && (
+              <div className="space-y-2 text-sm text-slate-700 leading-relaxed pt-2 border-t border-slate-100">
+                {section.script_turns.map((t, i) => (
+                  <div
+                    key={i}
+                    className={`flex items-start justify-between gap-3 rounded-lg p-2 ${
+                      isPlaying && currentTurnIdx === i ? "bg-indigo-50 border border-indigo-200" : ""
+                    }`}
                   >
-                    Play here
-                  </button>
-                )}
+                    <p>
+                      <span className="font-bold text-slate-900">{t.speaker}:</span>{" "}
+                      {result ? highlightEvidence(t.text, sectionEvidenceTerms) : t.text}
+                    </p>
+                    {mode === "part" && (
+                      <button
+                        type="button"
+                        onClick={() => playFromTurn(i)}
+                        className="shrink-0 text-xs font-semibold text-indigo-600 hover:text-indigo-800 px-2 py-1 rounded bg-indigo-50 cursor-pointer"
+                      >
+                        Play here
+                      </button>
+                    )}
+                  </div>
+                ))}
               </div>
-            ))}
+            )}
           </div>
-        )}
-      </div>
+        </div>
+      )}
     </div>
   );
 }

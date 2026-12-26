@@ -356,11 +356,13 @@ class PlannerService:
 
         latest_l = (
             db.query(ListeningAttempt.band_score)
+            .filter(ListeningAttempt.counts_toward_band)
             .order_by(ListeningAttempt.created_at.desc(), ListeningAttempt.id.desc())
             .first()
         )
         latest_r = (
             db.query(ReadingAttempt.band_score)
+            .filter(ReadingAttempt.counts_toward_band)
             .order_by(ReadingAttempt.created_at.desc(), ReadingAttempt.id.desc())
             .first()
         )

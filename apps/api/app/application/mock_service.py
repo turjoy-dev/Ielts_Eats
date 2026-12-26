@@ -24,6 +24,11 @@ from app.infrastructure.models import (
 )
 
 
+def _require_an_answer(results: list[dict]) -> None:
+    if not any(r["user_answer"] for r in results):
+        raise ValueError("Answer at least one question before you submit.")
+
+
 class MockTestService:
     def grade_reading(
         self,
@@ -68,6 +73,7 @@ class MockTestService:
                     }
                 )
 
+        _require_an_answer(results)
         band = academic_reading_raw_to_band(correct, total)
         attempt = ReadingAttempt(
             test_id=test.id,
@@ -76,6 +82,7 @@ class MockTestService:
             correct_count=correct,
             total_questions=total,
             band_score=band,
+            counts_toward_band=part_index is None,
             time_spent_seconds=max(0, int(time_spent_seconds)),
         )
         db.add(attempt)
@@ -127,6 +134,7 @@ class MockTestService:
                     }
                 )
 
+        _require_an_answer(results)
         band = listening_raw_to_band(correct, total)
         attempt = ListeningAttempt(
             test_id=test.id,
@@ -135,6 +143,7 @@ class MockTestService:
             correct_count=correct,
             total_questions=total,
             band_score=band,
+            counts_toward_band=part_index is None,
             time_spent_seconds=max(0, int(time_spent_seconds)),
         )
         db.add(attempt)
@@ -207,11 +216,13 @@ class MockTestService:
         )
         latest_reading_band = db.scalar(
             select(ReadingAttempt.band_score)
+            .where(ReadingAttempt.counts_toward_band)
             .order_by(desc(ReadingAttempt.created_at), desc(ReadingAttempt.id))
             .limit(1)
         )
         latest_listening_band = db.scalar(
             select(ListeningAttempt.band_score)
+            .where(ListeningAttempt.counts_toward_band)
             .order_by(desc(ListeningAttempt.created_at), desc(ListeningAttempt.id))
             .limit(1)
         )

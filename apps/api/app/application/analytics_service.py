@@ -184,8 +184,8 @@ class AnalyticsService:
                 s_criteria["Pronunciation (Est.)"] = compute_overall_band(pr_vals)
 
         modules = {
-            "reading": _mod_summary([r.band_score for r in reading_rows]),
-            "listening": _mod_summary([r.band_score for r in listening_rows]),
+            "reading": _mod_summary([r.band_score for r in reading_rows if r.counts_toward_band]),
+            "listening": _mod_summary([r.band_score for r in listening_rows if r.counts_toward_band]),
             "writing": _mod_summary([r.overall_band for r in writing_rows], w_criteria),
             "speaking": _mod_summary([float(r.overall_band) for r in speaking_rows if r.overall_band is not None], s_criteria),
         }
@@ -215,9 +215,9 @@ class AnalyticsService:
                     "timestamp": _ts_iso(r.created_at),
                     "date": d or today_str,
                     "module": "reading",
-                    "band": r.band_score,
+                    "band": r.band_score if r.counts_toward_band else None,
                     "label": r.test.title if r.test else f"Reading Attempt #{r.id}",
-                    "detail": f"{r.correct_count}/{r.total_questions} correct",
+                    "detail": f"{r.correct_count}/{r.total_questions} correct" + ("" if r.counts_toward_band else ", part practice"),
                     "report_id": None,
                     "href": "/reading",
                 }
@@ -235,9 +235,9 @@ class AnalyticsService:
                     "timestamp": _ts_iso(r.created_at),
                     "date": d or today_str,
                     "module": "listening",
-                    "band": r.band_score,
+                    "band": r.band_score if r.counts_toward_band else None,
                     "label": r.test.title if r.test else f"Listening Attempt #{r.id}",
-                    "detail": f"{r.correct_count}/{r.total_questions} correct",
+                    "detail": f"{r.correct_count}/{r.total_questions} correct" + ("" if r.counts_toward_band else ", part practice"),
                     "report_id": None,
                     "href": "/listening",
                 }
@@ -324,7 +324,9 @@ class AnalyticsService:
                 pass
 
         events.sort(key=lambda e: e["timestamp"])
-        band_trend = events[-30:]
+        # Part practice is study activity, but it has no band.
+        scored = [e for e in events if e["band"] is not None]
+        band_trend = scored[-30:]
         recent_activity = list(reversed(events[-12:]))
 
         # 3. Auto-detect Weakest Area / Criterion
@@ -337,7 +339,7 @@ class AnalyticsService:
         return {
             "overall_band": overall_band,
             "target_band": sp.target_band,
-            "total_attempts": len(events),
+            "total_attempts": len(scored),
             "band_trend": band_trend,
             "modules": modules,
             "weakest_area": weakest_area,

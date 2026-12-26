@@ -33,20 +33,22 @@ def _seed_isolated_three_dbs(tmp_path: Path) -> tuple[Path, Path, BackupService,
         """
         PRAGMA journal_mode = WAL;
         CREATE TABLE user_profiles (id INTEGER PRIMARY KEY, name TEXT);
-        CREATE TABLE reading_tests (id INTEGER PRIMARY KEY, title TEXT);
+        CREATE TABLE reading_tests (id INTEGER PRIMARY KEY, title TEXT, passages_json TEXT);
         CREATE TABLE listening_tests (id INTEGER PRIMARY KEY, title TEXT);
         CREATE TABLE writing_prompts (id INTEGER PRIMARY KEY, title TEXT);
         CREATE TABLE speaking_topics (id INTEGER PRIMARY KEY, title TEXT);
-        CREATE TABLE reading_attempts (id INTEGER PRIMARY KEY, band_score REAL);
+        CREATE TABLE reading_attempts (
+            id INTEGER PRIMARY KEY, test_id INTEGER, results_json TEXT, total_questions INTEGER, band_score REAL
+        );
         CREATE TABLE study_phases (id INTEGER PRIMARY KEY, phase_code TEXT);
         CREATE TABLE resolved_mistakes (mistake_key TEXT PRIMARY KEY, module TEXT);
         INSERT INTO user_profiles VALUES (1, 'Original Candidate');
-        INSERT INTO reading_tests VALUES (1, 'Mock 01');
+        INSERT INTO reading_tests VALUES (1, 'Mock 01', '[{"questions": [{}]}, {"questions": [{}]}]');
         INSERT INTO listening_tests VALUES (1, 'Listening 01');
         INSERT INTO writing_prompts VALUES (1, 'Writing 01');
         INSERT INTO speaking_topics VALUES (1, 'Speaking 01');
-        INSERT INTO reading_attempts VALUES (1, 7.5);
-        INSERT INTO reading_attempts VALUES (2, 8.0);
+        INSERT INTO reading_attempts VALUES (1, 1, '[{"user_answer": "a"}, {"user_answer": ""}]', 2, 7.5);
+        INSERT INTO reading_attempts VALUES (2, 1, '[{"user_answer": "a"}]', 1, 8.0);
         INSERT INTO study_phases VALUES (1, 'Phase-01');
         INSERT INTO resolved_mistakes VALUES ('reading_a1_q1', 'reading');
         """
@@ -267,6 +269,8 @@ def test_backup_preview_is_nondestructive_and_full_roundtrip_restores_with_safet
         assert v1.execute("PRAGMA integrity_check").fetchone()[0] == "ok"
         assert v1.execute("SELECT name FROM user_profiles WHERE id = 1").fetchone()[0] == "Original Candidate"
         assert v1.execute("SELECT COUNT(*) FROM reading_attempts").fetchone()[0] == 2
+        # The backup predates this column; the second attempt covers one of the test's two passages
+        assert v1.execute("SELECT counts_toward_band FROM reading_attempts ORDER BY id").fetchall() == [(1,), (0,)]
         v1.close()
 
         v2 = sqlite3.connect(str(data_dir / "vocab.db"))

@@ -375,9 +375,13 @@ export default function DashboardPage() {
                   <span className="hidden text-sm font-medium text-indigo-700 sm:block">
                     {act.report_id ? "Open report" : "Practise again"}
                   </span>
-                  <span className="w-10 text-right text-xl font-semibold text-slate-900 tabular-nums">
-                    {act.band.toFixed(1)}
-                  </span>
+                  {act.band === null ? (
+                    <span className="text-right text-sm text-slate-600">Practice</span>
+                  ) : (
+                    <span className="w-10 text-right text-xl font-semibold text-slate-900 tabular-nums">
+                      {act.band.toFixed(1)}
+                    </span>
+                  )}
                 </Link>
               </li>
             ))}

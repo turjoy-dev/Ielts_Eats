@@ -68,13 +68,41 @@ _SAFE_COLUMN_MIGRATIONS: tuple[tuple[str, str, str], ...] = (
     ("writing_prompts", "difficulty_tier", "VARCHAR(24) NOT NULL DEFAULT 'standard'"),
     ("speaking_topics", "pool_type", "VARCHAR(24) NOT NULL DEFAULT 'full_mock'"),
     ("speaking_topics", "difficulty_tier", "VARCHAR(24) NOT NULL DEFAULT 'standard'"),
+    ("reading_attempts", "counts_toward_band", "BOOLEAN NOT NULL DEFAULT 1"),
+    ("listening_attempts", "counts_toward_band", "BOOLEAN NOT NULL DEFAULT 1"),
 )
+
+
+def _backfill_counts_toward_band(attempts: str, tests: str, parts: str) -> str:
+    """Older versions saved part practice and blank tests as full results, so mark those attempts."""
+    return f"""
+        UPDATE {attempts} SET counts_toward_band = 0
+        WHERE total_questions < (
+                SELECT SUM(json_array_length(p.value, '$.questions'))
+                FROM {tests} t, json_each(t.{parts}) p WHERE t.id = {attempts}.test_id)
+           OR NOT EXISTS (
+                SELECT 1 FROM json_each({attempts}.results_json) r
+                WHERE TRIM(COALESCE(json_extract(r.value, '$.user_answer'), '')) <> '')
+    """
+
+
+# Run once, together with the column they fill in.
+_COLUMN_BACKFILLS: dict[tuple[str, str], str] = {
+    ("reading_attempts", "counts_toward_band"): _backfill_counts_toward_band(
+        "reading_attempts", "reading_tests", "passages_json"
+    ),
+    ("listening_attempts", "counts_toward_band"): _backfill_counts_toward_band(
+        "listening_attempts", "listening_tests", "sections_json"
+    ),
+}
 
 
 def ensure_schema_migrations(target_engine: Engine | None = None) -> None:
     """Idempotently add backward-compatible columns to existing SQLite tables without touching live data."""
     eng = target_engine or engine
     with eng.begin() as conn:
+        # SQLite would otherwise save the new column at once, and a crash could then skip its backfill for good.
+        conn.exec_driver_sql("BEGIN IMMEDIATE")
         for table_name, col_name, col_ddl in _SAFE_COLUMN_MIGRATIONS:
             exists = conn.execute(
                 text("SELECT name FROM sqlite_master WHERE type='table' AND name=:tbl"),
@@ -85,6 +113,9 @@ def ensure_schema_migrations(target_engine: Engine | None = None) -> None:
             cols = {row[1] for row in conn.execute(text(f"PRAGMA table_info({table_name})")).fetchall()}
             if col_name not in cols:
                 conn.execute(text(f"ALTER TABLE {table_name} ADD COLUMN {col_name} {col_ddl}"))
+                backfill = _COLUMN_BACKFILLS.get((table_name, col_name))
+                if backfill:
+                    conn.execute(text(backfill))
 
 
 def ensure_indexes(target_engine: Engine | None = None) -> None:

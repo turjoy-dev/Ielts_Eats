@@ -463,6 +463,8 @@ export interface ObjectiveSubmitResult {
   correct_count: number;
   total_questions: number;
   band_score: number;
+  /** False for one passage or part, which is practice. */
+  counts_toward_band: boolean;
   results: Array<{
     number: number;
     section?: number;
@@ -628,6 +630,8 @@ export interface MockExamBundle {
   writing_band: number | null;
   speaking_band: number | null;
   overall_band: number | null;
+  /** Latest results on this mock's own tests. Present when it comes from the catalog. */
+  own_bands?: DashboardResponse["module_bands"];
   status: string;
   created_at: string;
 }
@@ -655,6 +659,8 @@ export interface MockExamCatalogSlot {
   writing_band: number | null;
   speaking_band: number | null;
   overall_band: number | null;
+  /** Latest results on this mock's own tests. Present when it comes from the catalog. */
+  own_bands?: DashboardResponse["module_bands"];
 }
 
 export interface MockExamCatalogResponse {
@@ -1104,7 +1110,8 @@ export interface AnalyticsOverview {
     timestamp: string;
     date: string;
     module: "reading" | "listening" | "writing" | "speaking";
-    band: number;
+    /** Null for part practice. */
+    band: number | null;
     label: string;
     detail: string;
     report_id: number | null;

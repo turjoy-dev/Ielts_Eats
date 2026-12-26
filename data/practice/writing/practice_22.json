@@ -1,0 +1,88 @@
+{
+  "mock_number": 22,
+  "slug": "writing-hard-practice-22",
+  "title": "Hard Practice Writing 22: Hospital Waiting Times & Online Anonymity",
+  "exam_track": "Academic",
+  "pool_type": "practice_bank",
+  "difficulty_tier": "hard_band9",
+  "duration_minutes": 60,
+  "task1": {
+    "slug": "t1-p22-bar-chart",
+    "task_type": "TASK_1",
+    "exam_track": "Academic",
+    "pool_type": "practice_bank",
+    "difficulty_tier": "hard_band9",
+    "category": "Bar Chart",
+    "title": "Median Waiting Time for Four Procedures at Five Hospital Groups (2025)",
+    "prompt_text": "The bar chart compares the median number of weeks that patients waited for four planned procedures at five hospital groups in 2025.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.",
+    "chart_data_json": {
+      "type": "bar_chart",
+      "caption": "Median wait by hospital group, 2025 (weeks)",
+      "unit": "weeks",
+      "categories": [
+        "Northgate",
+        "Riverside",
+        "St Aubin",
+        "Kestrel Vale",
+        "Harbour"
+      ],
+      "series": [
+        {
+          "name": "Cataract surgery",
+          "values": [
+            14,
+            22,
+            9,
+            31,
+            17
+          ]
+        },
+        {
+          "name": "Hip replacement",
+          "values": [
+            38,
+            45,
+            27,
+            52,
+            29
+          ]
+        },
+        {
+          "name": "MRI scan",
+          "values": [
+            5,
+            8,
+            4,
+            11,
+            13
+          ]
+        },
+        {
+          "name": "Hernia repair",
+          "values": [
+            18,
+            26,
+            15,
+            29,
+            20
+          ]
+        }
+      ]
+    },
+    "min_words": 150,
+    "recommended_minutes": 20
+  },
+  "task2": {
+    "slug": "t2-p22-anonymity-online",
+    "task_type": "TASK_2",
+    "exam_track": "Academic",
+    "pool_type": "practice_bank",
+    "difficulty_tier": "hard_band9",
+    "category": "Discussion (Both Views)",
+    "title": "Anonymity Online",
+    "prompt_text": "Some people think that requiring users to reveal their real identity would make the internet safer. Others believe that anonymity protects people who could not otherwise speak. Discuss both views and give your own opinion.\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 250 words.",
+    "chart_data_json": null,
+    "min_words": 250,
+    "recommended_minutes": 40
+  }
+}

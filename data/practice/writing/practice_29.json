@@ -1,0 +1,128 @@
+{
+  "mock_number": 29,
+  "slug": "writing-hard-practice-29",
+  "title": "Hard Practice Writing 29: Working Hours by Age & Overreliance on Technology",
+  "exam_track": "Academic",
+  "pool_type": "practice_bank",
+  "difficulty_tier": "hard_band9",
+  "duration_minutes": 60,
+  "task1": {
+    "slug": "t1-p29-pie-chart",
+    "task_type": "TASK_1",
+    "exam_track": "Academic",
+    "pool_type": "practice_bank",
+    "difficulty_tier": "hard_band9",
+    "category": "Pie Chart",
+    "title": "How People in Three Age Groups Divide a Typical Weekday (2025)",
+    "prompt_text": "The pie charts show how people aged 18-29, 30-49 and 50-64 in one country spent a typical weekday in 2025.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.",
+    "chart_data_json": {
+      "type": "pie_chart",
+      "caption": "Share of a 24-hour weekday by activity (%)",
+      "unit": "%",
+      "charts": [
+        {
+          "title": "Aged 18-29",
+          "slices": [
+            {
+              "label": "Sleep",
+              "value": 34
+            },
+            {
+              "label": "Paid work or study",
+              "value": 28
+            },
+            {
+              "label": "Screen leisure",
+              "value": 19
+            },
+            {
+              "label": "Household and care",
+              "value": 6
+            },
+            {
+              "label": "Travel",
+              "value": 6
+            },
+            {
+              "label": "Other",
+              "value": 7
+            }
+          ]
+        },
+        {
+          "title": "Aged 30-49",
+          "slices": [
+            {
+              "label": "Sleep",
+              "value": 30
+            },
+            {
+              "label": "Paid work or study",
+              "value": 33
+            },
+            {
+              "label": "Screen leisure",
+              "value": 10
+            },
+            {
+              "label": "Household and care",
+              "value": 17
+            },
+            {
+              "label": "Travel",
+              "value": 5
+            },
+            {
+              "label": "Other",
+              "value": 5
+            }
+          ]
+        },
+        {
+          "title": "Aged 50-64",
+          "slices": [
+            {
+              "label": "Sleep",
+              "value": 31
+            },
+            {
+              "label": "Paid work or study",
+              "value": 30
+            },
+            {
+              "label": "Screen leisure",
+              "value": 14
+            },
+            {
+              "label": "Household and care",
+              "value": 11
+            },
+            {
+              "label": "Travel",
+              "value": 4
+            },
+            {
+              "label": "Other",
+              "value": 10
+            }
+          ]
+        }
+      ]
+    },
+    "min_words": 150,
+    "recommended_minutes": 20
+  },
+  "task2": {
+    "slug": "t2-p29-losing-practical-skills",
+    "task_type": "TASK_2",
+    "exam_track": "Academic",
+    "pool_type": "practice_bank",
+    "difficulty_tier": "hard_band9",
+    "category": "Problem & Solution",
+    "title": "Losing Practical Skills",
+    "prompt_text": "As software takes over tasks such as navigation, calculation and writing, many people are losing the ability to do these things unaided. What problems could this cause, and how might they be prevented?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 250 words.",
+    "chart_data_json": null,
+    "min_words": 250,
+    "recommended_minutes": 40
+  }
+}

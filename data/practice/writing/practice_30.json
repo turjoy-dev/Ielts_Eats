@@ -1,0 +1,48 @@
+{
+  "mock_number": 30,
+  "slug": "writing-hard-practice-30",
+  "title": "Hard Practice Writing 30: Campus Water Harvesting & Tourism in Fragile Places",
+  "exam_track": "Academic",
+  "pool_type": "practice_bank",
+  "difficulty_tier": "hard_band9",
+  "duration_minutes": 60,
+  "task1": {
+    "slug": "t1-p30-process",
+    "task_type": "TASK_1",
+    "exam_track": "Academic",
+    "pool_type": "practice_bank",
+    "difficulty_tier": "hard_band9",
+    "category": "Process Diagram",
+    "title": "How a University Building Collects and Reuses Rainwater",
+    "prompt_text": "The diagram illustrates how rainwater is collected, treated and reused in a university building.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.",
+    "chart_data_json": {
+      "type": "process",
+      "caption": "Rainwater harvesting and reuse system",
+      "steps": [
+        "Rain falls on a sloped roof planted with low vegetation, which slows the flow.",
+        "Water drains through gutters into a mesh screen that removes leaves and debris.",
+        "The first few litres of each storm are diverted away because they carry the most dirt.",
+        "The remaining water is stored in an underground tank holding 80,000 litres.",
+        "A pump draws water through a sand filter and then an ultraviolet disinfection unit.",
+        "Treated water is piped to toilets and garden irrigation, but not to drinking taps.",
+        "When the tank is full, surplus water overflows into a pond that soaks into the ground.",
+        "In dry periods a valve automatically tops up the system from the city mains."
+      ]
+    },
+    "min_words": 150,
+    "recommended_minutes": 20
+  },
+  "task2": {
+    "slug": "t2-p30-visitors-to-fragile-places",
+    "task_type": "TASK_2",
+    "exam_track": "Academic",
+    "pool_type": "practice_bank",
+    "difficulty_tier": "hard_band9",
+    "category": "Two-Part Question",
+    "title": "Visitors to Fragile Places",
+    "prompt_text": "Remote and ecologically fragile places are attracting far more visitors than in the past. What has caused this, and who should be responsible for limiting the damage?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 250 words.",
+    "chart_data_json": null,
+    "min_words": 250,
+    "recommended_minutes": 40
+  }
+}

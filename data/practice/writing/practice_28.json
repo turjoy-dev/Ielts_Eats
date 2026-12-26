@@ -1,0 +1,82 @@
+{
+  "mock_number": 28,
+  "slug": "writing-hard-practice-28",
+  "title": "Hard Practice Writing 28: Commuting Emissions & Gene-Edited Crops",
+  "exam_track": "Academic",
+  "pool_type": "practice_bank",
+  "difficulty_tier": "hard_band9",
+  "duration_minutes": 60,
+  "task1": {
+    "slug": "t1-p28-table",
+    "task_type": "TASK_1",
+    "exam_track": "Academic",
+    "pool_type": "practice_bank",
+    "difficulty_tier": "hard_band9",
+    "category": "Table",
+    "title": "Emissions, Cost and Journey Time of Five Ways of Commuting (10 km Trip)",
+    "prompt_text": "The table compares five ways of making a ten-kilometre commute in a large city.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.",
+    "chart_data_json": {
+      "type": "table",
+      "caption": "Comparison of commuting modes for a 10 km journey",
+      "columns": [
+        "Mode",
+        "CO2 per passenger (g)",
+        "Average cost (USD)",
+        "Door-to-door time (min)",
+        "Share of commuters (%)"
+      ],
+      "rows": [
+        [
+          "Petrol car (driver only)",
+          "1,920",
+          "5.40",
+          "31",
+          "38"
+        ],
+        [
+          "Electric car (driver only)",
+          "530",
+          "3.10",
+          "31",
+          "7"
+        ],
+        [
+          "Bus",
+          "820",
+          "1.80",
+          "47",
+          "22"
+        ],
+        [
+          "Metro",
+          "280",
+          "2.20",
+          "29",
+          "26"
+        ],
+        [
+          "Bicycle",
+          "0",
+          "0.30",
+          "38",
+          "7"
+        ]
+      ]
+    },
+    "min_words": 150,
+    "recommended_minutes": 20
+  },
+  "task2": {
+    "slug": "t2-p28-gene-edited-food-crops",
+    "task_type": "TASK_2",
+    "exam_track": "Academic",
+    "pool_type": "practice_bank",
+    "difficulty_tier": "hard_band9",
+    "category": "Advantages & Disadvantages",
+    "title": "Gene-Edited Food Crops",
+    "prompt_text": "Scientists can now edit the genes of food crops to make them resist disease or drought. Do the advantages of growing such crops outweigh the disadvantages?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 250 words.",
+    "chart_data_json": null,
+    "min_words": 250,
+    "recommended_minutes": 40
+  }
+}

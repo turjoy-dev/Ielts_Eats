@@ -1,0 +1,72 @@
+{
+  "mock_number": 26,
+  "slug": "writing-hard-practice-26",
+  "title": "Hard Practice Writing 26: Library District Redevelopment & Animal Testing",
+  "exam_track": "Academic",
+  "pool_type": "practice_bank",
+  "difficulty_tier": "hard_band9",
+  "duration_minutes": 60,
+  "task1": {
+    "slug": "t1-p26-map-comparison",
+    "task_type": "TASK_1",
+    "exam_track": "Academic",
+    "pool_type": "practice_bank",
+    "difficulty_tier": "hard_band9",
+    "category": "Map Comparison",
+    "title": "Changes to the Ferrow Central District (2004 and 2025)",
+    "prompt_text": "The maps show how the central district of the town of Ferrow changed between 2004 and 2025.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.",
+    "chart_data_json": {
+      "type": "map_comparison",
+      "caption": "Ferrow central district",
+      "before_year": "2004",
+      "after_year": "2025",
+      "zones": [
+        {
+          "position": "North",
+          "before": "A surface car park for about 300 vehicles",
+          "after": "A six-storey apartment block with shops at street level"
+        },
+        {
+          "position": "North-east",
+          "before": "Disused printing works",
+          "after": "A primary school with a rooftop playground"
+        },
+        {
+          "position": "Centre",
+          "before": "A crossroads with four lanes of traffic",
+          "after": "A pedestrian square with a fountain and seating"
+        },
+        {
+          "position": "West",
+          "before": "A single-storey public library",
+          "after": "An enlarged library joined to a health centre"
+        },
+        {
+          "position": "South",
+          "before": "Terraced houses with private gardens",
+          "after": "Terraced houses retained, with a new shared allotment behind"
+        },
+        {
+          "position": "East",
+          "before": "Open grassland beside the river",
+          "after": "A riverside cycle path and a flood wall"
+        }
+      ]
+    },
+    "min_words": 150,
+    "recommended_minutes": 20
+  },
+  "task2": {
+    "slug": "t2-p26-animals-in-medical-research",
+    "task_type": "TASK_2",
+    "exam_track": "Academic",
+    "pool_type": "practice_bank",
+    "difficulty_tier": "hard_band9",
+    "category": "Opinion (Agree/Disagree)",
+    "title": "Animals in Medical Research",
+    "prompt_text": "Some people believe that testing medicines on animals should be banned even if this slows medical progress. To what extent do you agree or disagree?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 250 words.",
+    "chart_data_json": null,
+    "min_words": 250,
+    "recommended_minutes": 40
+  }
+}

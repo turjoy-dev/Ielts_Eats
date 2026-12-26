@@ -1,0 +1,99 @@
+{
+  "mock_number": 23,
+  "slug": "writing-hard-practice-23",
+  "title": "Hard Practice Writing 23: Household Waste & Four-Day School Week",
+  "exam_track": "Academic",
+  "pool_type": "practice_bank",
+  "difficulty_tier": "hard_band9",
+  "duration_minutes": 60,
+  "task1": {
+    "slug": "t1-p23-pie-chart",
+    "task_type": "TASK_1",
+    "exam_track": "Academic",
+    "pool_type": "practice_bank",
+    "difficulty_tier": "hard_band9",
+    "category": "Pie Chart",
+    "title": "Composition of Household Waste in Elmsworth (2012 and 2025)",
+    "prompt_text": "The two pie charts show what the household waste collected in the town of Elmsworth consisted of in 2012 and in 2025.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.",
+    "chart_data_json": {
+      "type": "pie_chart",
+      "caption": "Household waste by material (%)",
+      "unit": "%",
+      "charts": [
+        {
+          "title": "2012",
+          "slices": [
+            {
+              "label": "Food and garden",
+              "value": 34
+            },
+            {
+              "label": "Paper and card",
+              "value": 27
+            },
+            {
+              "label": "Plastics",
+              "value": 12
+            },
+            {
+              "label": "Glass and metal",
+              "value": 14
+            },
+            {
+              "label": "Textiles",
+              "value": 4
+            },
+            {
+              "label": "Other",
+              "value": 9
+            }
+          ]
+        },
+        {
+          "title": "2025",
+          "slices": [
+            {
+              "label": "Food and garden",
+              "value": 41
+            },
+            {
+              "label": "Paper and card",
+              "value": 16
+            },
+            {
+              "label": "Plastics",
+              "value": 19
+            },
+            {
+              "label": "Glass and metal",
+              "value": 9
+            },
+            {
+              "label": "Textiles",
+              "value": 8
+            },
+            {
+              "label": "Other",
+              "value": 7
+            }
+          ]
+        }
+      ]
+    },
+    "min_words": 150,
+    "recommended_minutes": 20
+  },
+  "task2": {
+    "slug": "t2-p23-a-four-day-school-week",
+    "task_type": "TASK_2",
+    "exam_track": "Academic",
+    "pool_type": "practice_bank",
+    "difficulty_tier": "hard_band9",
+    "category": "Advantages & Disadvantages",
+    "title": "A Four-Day School Week",
+    "prompt_text": "A number of schools are replacing the five-day week with four longer days. Do the advantages of this change outweigh the disadvantages?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 250 words.",
+    "chart_data_json": null,
+    "min_words": 250,
+    "recommended_minutes": 40
+  }
+}

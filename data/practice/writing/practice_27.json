@@ -1,0 +1,104 @@
+{
+  "mock_number": 27,
+  "slug": "writing-hard-practice-27",
+  "title": "Hard Practice Writing 27: Sources of News & Taxing Wealth",
+  "exam_track": "Academic",
+  "pool_type": "practice_bank",
+  "difficulty_tier": "hard_band9",
+  "duration_minutes": 60,
+  "task1": {
+    "slug": "t1-p27-line-graph",
+    "task_type": "TASK_1",
+    "exam_track": "Academic",
+    "pool_type": "practice_bank",
+    "difficulty_tier": "hard_band9",
+    "category": "Line Graph",
+    "title": "Weekly Use of Five News Sources by Adults in Lindgard (2014-2024)",
+    "prompt_text": "The line graph shows the percentage of adults in Lindgard who used five different sources of news at least once a week between 2014 and 2024.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.",
+    "chart_data_json": {
+      "type": "line_graph",
+      "caption": "Weekly news use by source (% of adults)",
+      "unit": "%",
+      "x_labels": [
+        "2014",
+        "2016",
+        "2018",
+        "2020",
+        "2022",
+        "2024"
+      ],
+      "series": [
+        {
+          "name": "Television",
+          "values": [
+            78,
+            74,
+            69,
+            71,
+            60,
+            52
+          ]
+        },
+        {
+          "name": "Printed newspapers",
+          "values": [
+            46,
+            39,
+            30,
+            24,
+            18,
+            13
+          ]
+        },
+        {
+          "name": "News websites and apps",
+          "values": [
+            41,
+            49,
+            55,
+            66,
+            63,
+            61
+          ]
+        },
+        {
+          "name": "Social media",
+          "values": [
+            27,
+            36,
+            44,
+            49,
+            57,
+            64
+          ]
+        },
+        {
+          "name": "Podcasts",
+          "values": [
+            4,
+            7,
+            12,
+            17,
+            25,
+            31
+          ]
+        }
+      ]
+    },
+    "min_words": 150,
+    "recommended_minutes": 20
+  },
+  "task2": {
+    "slug": "t2-p27-taxing-inherited-wealth",
+    "task_type": "TASK_2",
+    "exam_track": "Academic",
+    "pool_type": "practice_bank",
+    "difficulty_tier": "hard_band9",
+    "category": "Discussion (Both Views)",
+    "title": "Taxing Inherited Wealth",
+    "prompt_text": "Some argue that large inheritances should be heavily taxed to give everyone a fairer start in life. Others say people have the right to pass what they have earned to their children. Discuss both views and give your own opinion.\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 250 words.",
+    "chart_data_json": null,
+    "min_words": 250,
+    "recommended_minutes": 40
+  }
+}

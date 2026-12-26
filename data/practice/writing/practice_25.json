@@ -1,0 +1,48 @@
+{
+  "mock_number": 25,
+  "slug": "writing-hard-practice-25",
+  "title": "Hard Practice Writing 25: Coffee-Ground Bricks & Lifelong Careers",
+  "exam_track": "Academic",
+  "pool_type": "practice_bank",
+  "difficulty_tier": "hard_band9",
+  "duration_minutes": 60,
+  "task1": {
+    "slug": "t1-p25-process",
+    "task_type": "TASK_1",
+    "exam_track": "Academic",
+    "pool_type": "practice_bank",
+    "difficulty_tier": "hard_band9",
+    "category": "Process Diagram",
+    "title": "How Used Coffee Grounds Are Turned into Building Bricks",
+    "prompt_text": "The diagram shows the stages by which used coffee grounds from cafes are turned into bricks for construction.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.",
+    "chart_data_json": {
+      "type": "process",
+      "caption": "From coffee grounds to bricks",
+      "steps": [
+        "Cafes place used grounds in sealed bins, which are collected twice a week.",
+        "The grounds are spread on trays and dried at 105 degrees until almost all moisture is gone.",
+        "Dried grounds are heated without oxygen at 350 degrees to produce a charcoal-like powder.",
+        "Gas released during heating is captured and burned to supply heat for the drying stage.",
+        "The powder is mixed with clay and water in a ratio of one part powder to five parts clay.",
+        "The mixture is pressed into moulds and left to air-dry for three days.",
+        "The bricks are fired in a kiln at 1,000 degrees and then cooled slowly.",
+        "Samples are strength-tested; bricks that fail are crushed and returned to the mixer."
+      ]
+    },
+    "min_words": 150,
+    "recommended_minutes": 20
+  },
+  "task2": {
+    "slug": "t2-p25-changing-career-several-times",
+    "task_type": "TASK_2",
+    "exam_track": "Academic",
+    "pool_type": "practice_bank",
+    "difficulty_tier": "hard_band9",
+    "category": "Two-Part Question",
+    "title": "Changing Career Several Times",
+    "prompt_text": "It is increasingly common for people to change not only their employer but their entire profession more than once. Why is this happening, and is it a positive or negative development for society?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 250 words.",
+    "chart_data_json": null,
+    "min_words": 250,
+    "recommended_minutes": 40
+  }
+}

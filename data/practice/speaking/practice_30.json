@@ -1,0 +1,38 @@
+{
+  "mock_number": 30,
+  "slug": "speaking-hard-practice-30-rules-exceptions-judgement",
+  "title": "Rules, Exceptions & Judgement",
+  "category": "Law & Society",
+  "difficulty": "Band 8.5-9.0",
+  "pool_type": "practice_bank",
+  "difficulty_tier": "hard_band9",
+  "part1_questions_json": [
+    "Were the rules in your childhood home strict or relaxed?",
+    "Is there a rule in your daily life that you find pointless?",
+    "Do you usually wait at a red pedestrian light when the road is empty?",
+    "Have you ever been responsible for making others follow instructions?",
+    "Do you think you have become more cautious as you have grown older?"
+  ],
+  "part2_cue_card_json": {
+    "prompt": "Describe a situation in which you believed an exception to a rule should have been made.",
+    "bullets": [
+      "what the rule was and where it applied",
+      "who was affected by it",
+      "what the person in charge decided",
+      "and explain why you thought the circumstances justified an exception"
+    ],
+    "prep_seconds": 60,
+    "speak_seconds": 120,
+    "rounding_off_questions": [
+      "What might have gone wrong if the exception had been allowed?",
+      "Would you have decided differently if you had been in charge?"
+    ]
+  },
+  "part3_questions_json": [
+    "What are the dangers of allowing officials wide discretion over when rules apply?",
+    "Why do some communities queue and obey signs willingly while others treat them as suggestions?",
+    "Could an automated system ever apply rules more justly than a human being?",
+    "When, if ever, is a citizen morally entitled to disobey a law?",
+    "Do organisations create more rules to protect the public or to protect themselves from blame?"
+  ]
+}

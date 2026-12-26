@@ -1,0 +1,82 @@
+{
+  "mock_number": 24,
+  "slug": "writing-hard-practice-24",
+  "title": "Hard Practice Writing 24: Research Funding & Declining Rural Services",
+  "exam_track": "Academic",
+  "pool_type": "practice_bank",
+  "difficulty_tier": "hard_band9",
+  "duration_minutes": 60,
+  "task1": {
+    "slug": "t1-p24-table",
+    "task_type": "TASK_1",
+    "exam_track": "Academic",
+    "pool_type": "practice_bank",
+    "difficulty_tier": "hard_band9",
+    "category": "Table",
+    "title": "Research Spending, Patents and Researchers in Five Fictional Economies (2024)",
+    "prompt_text": "The table gives information about research and development in five economies in 2024.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.",
+    "chart_data_json": {
+      "type": "table",
+      "caption": "Research indicators, 2024",
+      "columns": [
+        "Economy",
+        "R&D spend (% of GDP)",
+        "Share funded by business (%)",
+        "Patents per million people",
+        "Researchers per 1,000 workers"
+      ],
+      "rows": [
+        [
+          "Arvenia",
+          "3.9",
+          "71",
+          "412",
+          "14.2"
+        ],
+        [
+          "Bellmar",
+          "2.8",
+          "48",
+          "196",
+          "11.7"
+        ],
+        [
+          "Coralia",
+          "1.1",
+          "22",
+          "31",
+          "3.4"
+        ],
+        [
+          "Dunvale",
+          "3.1",
+          "79",
+          "508",
+          "9.8"
+        ],
+        [
+          "Estmoor",
+          "0.7",
+          "35",
+          "12",
+          "2.1"
+        ]
+      ]
+    },
+    "min_words": 150,
+    "recommended_minutes": 20
+  },
+  "task2": {
+    "slug": "t2-p24-disappearing-rural-services",
+    "task_type": "TASK_2",
+    "exam_track": "Academic",
+    "pool_type": "practice_bank",
+    "difficulty_tier": "hard_band9",
+    "category": "Problem & Solution",
+    "title": "Disappearing Rural Services",
+    "prompt_text": "In many countries, banks, clinics and shops are closing in villages and small towns. What problems does this cause, and what measures could realistically address them?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 250 words.",
+    "chart_data_json": null,
+    "min_words": 250,
+    "recommended_minutes": 40
+  }
+}

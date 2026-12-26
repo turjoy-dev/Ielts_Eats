@@ -28,27 +28,32 @@ from app.presentation.submit_once import submit_once
 logger = logging.getLogger("ielts_eats.api")
 
 
-def _log_to_file() -> logging.Handler:
-    """Keep warnings and errors after the launcher's window has closed (at most about 4 MB)."""
+def _start_logging() -> list[tuple[str, logging.Handler]]:
+    """Show warnings and errors in the server window, and keep them after it closes (at most about 4 MB)."""
     LOG_PATH.parent.mkdir(parents=True, exist_ok=True)
-    handler = RotatingFileHandler(LOG_PATH, maxBytes=1_000_000, backupCount=3, encoding="utf-8")
-    handler.setLevel(logging.WARNING)
-    handler.setFormatter(logging.Formatter("%(asctime)s %(levelname)s %(name)s: %(message)s"))
-    for name in ("ielts_eats", "app", "uvicorn.error"):
+    log_file = RotatingFileHandler(LOG_PATH, maxBytes=1_000_000, backupCount=3, encoding="utf-8")
+    window = logging.StreamHandler()
+    for handler in (log_file, window):
+        handler.setLevel(logging.WARNING)
+        handler.setFormatter(logging.Formatter("%(asctime)s %(levelname)s %(name)s: %(message)s"))
+    # Uvicorn already prints its own messages, so those only need the file.
+    added = [(name, log_file) for name in ("ielts_eats", "app", "uvicorn.error")]
+    added += [(name, window) for name in ("ielts_eats", "app")]
+    for name, handler in added:
         logging.getLogger(name).addHandler(handler)
-    return handler
+    return added
 
 
-def _stop_logging_to_file(handler: logging.Handler) -> None:
-    for name in ("ielts_eats", "app", "uvicorn.error"):
+def _stop_logging(added: list[tuple[str, logging.Handler]]) -> None:
+    for name, handler in added:
         logging.getLogger(name).removeHandler(handler)
-    handler.close()
+        handler.close()
 
 
 
 @asynccontextmanager
 async def lifespan(_app: FastAPI):
-    log_file = _log_to_file()
+    log_handlers = _start_logging()
     Base.metadata.create_all(bind=engine)
     ensure_indexes(engine)
     db = SessionLocal()
@@ -64,7 +69,7 @@ async def lifespan(_app: FastAPI):
     finally:
         daily_backup.stop()
         get_job_runner().shutdown()
-        _stop_logging_to_file(log_file)
+        _stop_logging(log_handlers)
 
 
 app = FastAPI(title=settings.app_name, version="0.1.0", lifespan=lifespan)

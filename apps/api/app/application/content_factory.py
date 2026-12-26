@@ -495,6 +495,7 @@ class ContentFactoryService:
             model = self.ollama.current_target(model_override=model_override).model
         else:
             model = model_override or (profile.ollama_model if profile else "gemma4:e4b")
+        db.rollback()  # the website and the AI can take minutes: wait without a database connection
 
         # 1. WRITING TASK 1 (World Bank Open Data real numeric time series)
         if mod == "writing" and writing_task_type.upper() == "TASK_1":
@@ -723,6 +724,7 @@ class ContentFactoryService:
             model = self.ollama.current_target(model_override=model_override).model
         else:
             model = model_override or (profile.ollama_model if profile else "gemma4:e4b")
+        db.rollback()  # the AI can take minutes: wait without a database connection
         mod = module.lower()
 
         if mod == "speaking":

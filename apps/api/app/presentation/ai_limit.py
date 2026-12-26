@@ -16,6 +16,8 @@ _AI_PATHS = re.compile(
     r"|speaking/sessions/\d+/(turns|audio-turn)"
     r"|settings/ai/test(-chain)?"
     r"|planner/(generate-phased-plan|checkpoint/record)"
+    r"|factory/(generate|build-from-open-source)"
+    r"|vocab/active-check"
     r"|vocab-course/(day/\d+/cloze/generate|paragraph/evaluate))$"
 )
 

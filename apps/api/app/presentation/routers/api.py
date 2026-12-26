@@ -1071,6 +1071,7 @@ async def get_listening_part_audio_manifest(
             break
     if target_section is None:
         raise HTTPException(status_code=404, detail=f"Part {part_number} not found in Listening test {test_id}.")
+    db.rollback()  # making the voices can take a while: wait without a database connection
 
     return await audio_svc.build_part_audio_manifest(
         part_number=part_number,

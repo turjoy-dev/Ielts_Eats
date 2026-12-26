@@ -188,6 +188,7 @@ async def vocab_active_check(
 ):
     profile = db.get(UserProfile, 1)
     model = profile.ollama_model if profile else "gemma4:e4b"
+    db.rollback()  # the AI can take minutes: wait without a database connection
     try:
         return await bank.active_check(
             vocab_id=payload.vocab_id,

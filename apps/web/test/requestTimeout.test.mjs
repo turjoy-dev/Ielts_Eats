@@ -22,3 +22,7 @@ test("AI grading and slow jobs are given longer than the server's own deadline",
     assert.ok(timeoutFor(path, "POST") >= 400_000, path);
   }
 });
+
+test("checking a sentence with the AI gets the long wait too", () => {
+  assert.ok(timeoutFor("/api/vocab/active-check", "POST") >= 400_000);
+});

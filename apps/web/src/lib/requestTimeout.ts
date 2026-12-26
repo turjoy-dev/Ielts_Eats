@@ -4,7 +4,7 @@ const ORDINARY = 30_000;
 const SLOW = 400_000;
 
 const SLOW_POSTS =
-  /^\/api\/(writing\/evaluate|speaking\/sessions\/\d+\/(turns|audio-turn)|settings\/ai\/test|planner\/(generate|checkpoint)|vocab-course\/(day\/\d+\/cloze\/generate|paragraph)|listening\/\d+\/part\/\d+\/audio-manifest|factory\/|backup\/)/;
+  /^\/api\/(writing\/evaluate|speaking\/sessions\/\d+\/(turns|audio-turn)|settings\/ai\/test|planner\/(generate|checkpoint)|vocab-course\/(day\/\d+\/cloze\/generate|paragraph)|listening\/\d+\/part\/\d+\/audio-manifest|factory\/|vocab\/active-check|backup\/)/;
 
 export function timeoutFor(path: string, method = "GET"): number {
   if (method.toUpperCase() === "GET") return path.startsWith("/api/backup/") ? SLOW : ORDINARY;

@@ -1170,25 +1170,25 @@ export default function VocabCoursePage() {
                                 : "bg-white border-slate-200"
                             }`}
                           >
-                            <div
-                              onClick={() => toggleTargetWordChip(w.vocab_id)}
-                              className="space-y-2"
-                            >
+                            <div className="space-y-2">
                               <div className="flex items-start justify-between gap-2">
                                 <div>
-                                  <div className="text-sm font-extrabold text-slate-900 flex items-center gap-1.5">
+                                  {/* The button covers the whole card. No press shrink: `scale` would pull that cover in mid-click. */}
+                                  <button
+                                    type="button"
+                                    aria-pressed={isPicked}
+                                    onClick={() => toggleTargetWordChip(w.vocab_id)}
+                                    className="text-left text-sm font-extrabold text-slate-900 flex items-center gap-1.5 cursor-pointer after:absolute after:inset-0 after:rounded-2xl active:[scale:none]!"
+                                  >
                                     {w.term}
                                     {isPicked && <CheckCircle2 className="h-3.5 w-3.5 text-indigo-600" />}
-                                  </div>
+                                  </button>
                                   <div className="text-xs font-mono text-slate-500">{w.ipa}, {w.pos}</div>
                                 </div>
                                 <button
                                   type="button"
-                                  onClick={(e) => {
-                                    e.stopPropagation();
-                                    speakWordPronunciation(w.term);
-                                  }}
-                                  className="p-1.5 rounded-lg bg-white/80 border border-slate-200 text-indigo-600 hover:bg-indigo-50 cursor-pointer"
+                                  onClick={() => speakWordPronunciation(w.term)}
+                                  className="relative z-10 p-1.5 rounded-lg bg-white/80 border border-slate-200 text-indigo-600 hover:bg-indigo-50 cursor-pointer"
                                   aria-label={`Pronounce ${w.term}`}
                                 >
                                   <Volume2 className="h-3.5 w-3.5" />

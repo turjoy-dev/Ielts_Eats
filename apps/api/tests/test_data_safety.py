@@ -18,8 +18,18 @@ from app.application import backup_service as backup_mod
 from app.application.analytics_service import AnalyticsService
 from app.application.backup_service import BackupService, get_backup_service
 from app.application.planner_service import PlannerService
+from app.application.ports import AIProviderUnavailableError
+from app.application.writing_service import WritingService
+from app.domain.writing_fallback import deterministic_writing_fallback
 from app.infrastructure.db import Base
-from app.infrastructure.models import CheckpointMock, FullMockExam, StudyPhase, StudyProfile
+from app.infrastructure.models import (
+    CheckpointMock,
+    FullMockExam,
+    StudyPhase,
+    StudyProfile,
+    WritingPrompt,
+    WritingSubmission,
+)
 from app.main import app
 
 BANDS = {"listening_band": 7.0, "reading_band": 7.0, "writing_band": 6.0, "speaking_band": 6.0}
@@ -317,3 +327,50 @@ def test_a_failing_daily_backup_does_not_stop_the_app(monkeypatch):
     with TestClient(app) as client:
         assert client.get("/health").status_code == 200
     assert calls == [1]
+
+
+# ---------------- Writing Task 1 and Task 2 are saved together ----------------
+
+
+class _GraderThatFailsOnTask2:
+    """Grades Task 1, then hits a rate limit on Task 2 until `limited` is switched off."""
+
+    limited = True
+
+    async def grade_writing(self, *, task_type, prompt_text, essay_text, word_count, min_words, model):
+        if task_type == "TASK_2" and self.limited:
+            raise AIProviderUnavailableError("Rate limit reached.", status_code=429)
+        grade, _mode = deterministic_writing_fallback(
+            task_type=task_type,
+            prompt_text=prompt_text,
+            essay_text=essay_text,
+            word_count=word_count,
+            min_words=min_words,
+        )
+        return grade
+
+
+def test_a_failed_task_2_does_not_leave_task_1_saved_alone(file_engine):
+    grader = _GraderThatFailsOnTask2()
+    essay = "Public transport deserves more money because it moves far more people than private cars do. " * 6
+    with Session(file_engine) as db:
+        db.add_all(
+            WritingPrompt(
+                slug=f"task-{n}", title="T", task_type=f"TASK_{n}", exam_track="Academic",
+                category="C", prompt_text="Discuss public transport.", min_words=50,
+            )
+            for n in (1, 2)
+        )
+        db.commit()
+        submit = {
+            "task1_prompt_id": 1, "task1_essay": essay, "task2_prompt_id": 2, "task2_essay": essay,
+        }
+        for _attempt in range(2):
+            with pytest.raises(AIProviderUnavailableError):
+                asyncio.run(WritingService(grader).evaluate_paired_exam(db, **submit))
+            assert db.scalar(select(func.count(WritingSubmission.id))) == 0
+
+        grader.limited = False
+        result = asyncio.run(WritingService(grader).evaluate_paired_exam(db, **submit))
+        assert result["task1"]["submission"].id != result["task2"]["submission"].id
+        assert db.scalar(select(func.count(WritingSubmission.id))) == 2

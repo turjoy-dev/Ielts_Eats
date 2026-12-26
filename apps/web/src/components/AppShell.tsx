@@ -97,8 +97,15 @@ export function AppShell({ children }: { children: React.ReactNode }) {
       if (e.key === "Escape") setMobileMenuOpen(false);
     };
     window.addEventListener("keydown", onKeyDown);
+    // Turning the phone can reach the desktop layout, which hides the drawer but would leave the page behind it locked.
+    const desktop = window.matchMedia("(min-width: 768px)");
+    const onDesktop = () => {
+      if (desktop.matches) setMobileMenuOpen(false);
+    };
+    desktop.addEventListener("change", onDesktop);
     return () => {
       window.removeEventListener("keydown", onKeyDown);
+      desktop.removeEventListener("change", onDesktop);
       // Wait for the page behind the drawer to stop being inert
       requestAnimationFrame(() => menuButton?.focus());
     };

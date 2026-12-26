@@ -130,7 +130,7 @@ export default function ReadingCbtPage() {
         setFlagged(draft?.flagged ?? {});
         setParaHighlights({});
         setPhraseHighlights({});
-        setPassageNotes({});
+        setPassageNotes(draft?.notes ?? {});
         setEvidenceParaKey(null);
         setResult(null);
         setActivePassageIdx(clampedPassage);
@@ -267,8 +267,15 @@ export default function ReadingCbtPage() {
 
   useEffect(() => {
     if (!test || result) return;
-    saveAttempt("reading", test.id, { mode, part: activePassageIdx, answers, flagged, secondsLeft });
-  }, [test, result, mode, activePassageIdx, answers, flagged, secondsLeft]);
+    saveAttempt("reading", test.id, {
+      mode,
+      part: activePassageIdx,
+      answers,
+      flagged,
+      secondsLeft,
+      notes: passageNotes,
+    });
+  }, [test, result, mode, activePassageIdx, answers, flagged, secondsLeft, passageNotes]);
 
   // When the clock runs out the attempt is submitted, as in the real computer-delivered test.
   const submitRef = useRef<() => void>(() => {});
@@ -771,7 +778,7 @@ export default function ReadingCbtPage() {
                 }`}
               >
                 <StickyNote className="h-3.5 w-3.5" />
-                Passage Notes{currentNote.trim() ? " (saved)" : ""}
+                Passage Notes{currentNote.trim() ? " (kept until you submit)" : ""}
               </button>
               {totalHighlightsCount > 0 && (
                 <button

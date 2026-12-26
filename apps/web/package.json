@@ -5,6 +5,7 @@
   "scripts": {
     "dev": "next dev -p 3000 -H 127.0.0.1",
     "build": "next build",
+    "prestart": "node scripts/build-if-needed.mjs",
     "start": "next start -p 3000 -H 127.0.0.1",
     "lint": "next lint",
     "test": "node --test"

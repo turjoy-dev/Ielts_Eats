@@ -29,6 +29,7 @@ import {
   type PlannerTodayResponse,
   type StudyPhaseItem,
 } from "@/lib/api";
+import { readBand } from "@/lib/bandInput";
 import { localDay } from "@/lib/localDay";
 
 const FOUR_MODS = [
@@ -194,16 +195,13 @@ export default function StudyPlannerPage() {
   };
 
   const handleRecordCheckpoint = async () => {
-    if (phaseBusyRef.current) return;
+    const [lVal, rVal, wVal, sVal] = [cpL, cpR, cpW, cpS].map(readBand);
+    if (phaseBusyRef.current || lVal === null || rVal === null || wVal === null || sVal === null) return;
     phaseBusyRef.current = true;
     setPhaseBusy(true);
     setError(null);
     setSavedMsg(null);
     try {
-      const lVal = Math.max(0, Math.min(9, Number(cpL) || 0));
-      const rVal = Math.max(0, Math.min(9, Number(cpR) || 0));
-      const wVal = Math.max(0, Math.min(9, Number(cpW) || 0));
-      const sVal = Math.max(0, Math.min(9, Number(cpS) || 0));
       const res = await api.recordPhaseCheckpoint({
         listening_band: lVal,
         reading_band: rVal,
@@ -271,6 +269,7 @@ export default function StudyPlannerPage() {
     );
   }
 
+  const checkpointReady = [cpL, cpR, cpW, cpS].every((band) => readBand(band) !== null);
   const inspectedPhase: StudyPhaseItem | null =
     phased?.phases.find((p) => p.id === selectedPhaseId) || phased?.active_phase || phased?.phases[0] || null;
   const completedDiagMods = phased
@@ -585,12 +584,19 @@ export default function StudyPlannerPage() {
                       step="0.5"
                       value={f.val}
                       onChange={(e) => f.set(e.target.value)}
-                      className="w-full rounded-lg border border-indigo-200 bg-white px-3 py-2 text-sm font-bold text-slate-900 tabular-nums"
+                      aria-invalid={readBand(f.val) === null}
+                      aria-describedby={checkpointReady ? undefined : "checkpoint-help"}
+                      className="w-full rounded-lg border border-indigo-200 bg-white px-3 py-2 text-sm font-bold text-slate-900 tabular-nums aria-invalid:border-rose-500"
                     />
                   </label>
                 ))}
               </div>
               <div className="flex flex-wrap items-center justify-end gap-2">
+                {!checkpointReady && (
+                  <p id="checkpoint-help" className="mr-auto text-xs font-semibold text-rose-700">
+                    Fill in all four bands, from 0 to 9 in half steps.
+                  </p>
+                )}
                 <button
                   type="button"
                   onClick={() => setShowCheckpointForm(false)}
@@ -600,7 +606,7 @@ export default function StudyPlannerPage() {
                 </button>
                 <button
                   type="button"
-                  disabled={phaseBusy}
+                  disabled={phaseBusy || !checkpointReady}
                   onClick={handleRecordCheckpoint}
                   className="inline-flex items-center gap-1.5 rounded-lg bg-indigo-600 px-4 py-2 text-xs font-bold text-white hover:bg-indigo-700 disabled:opacity-50 cursor-pointer"
                 >
@@ -805,7 +811,8 @@ export default function StudyPlannerPage() {
 
       {/* Goal Setup Header */}
       <section className="rounded-2xl bg-white border border-slate-200 p-5 space-y-4 shadow-xs">
-        <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
+        {/* Locked until the saved goals have loaded, so sample values can't replace them. */}
+        <fieldset disabled={!data} className="grid grid-cols-1 sm:grid-cols-3 gap-4 disabled:opacity-60">
           <label className="space-y-1 text-xs font-semibold text-slate-700">
             <span>Target Band ({targetBand.toFixed(1)})</span>
             <input
@@ -843,7 +850,7 @@ export default function StudyPlannerPage() {
               <option value={120}>120 minutes / day</option>
             </select>
           </label>
-        </div>
+        </fieldset>
 
         <div className="flex flex-wrap items-center justify-between gap-3 pt-1">
           <div className="text-xs text-slate-500">
@@ -855,7 +862,7 @@ export default function StudyPlannerPage() {
           <div className="flex flex-wrap gap-2">
             <button
               type="button"
-              disabled={busy}
+              disabled={busy || !data}
               onClick={() => handleSaveAndGenerate(false)}
               className="inline-flex items-center gap-1.5 rounded-xl border border-slate-300 bg-white px-4 py-2 text-xs font-semibold text-slate-800 hover:bg-slate-50 disabled:opacity-50 cursor-pointer"
             >
@@ -863,7 +870,7 @@ export default function StudyPlannerPage() {
             </button>
             <button
               type="button"
-              disabled={busy}
+              disabled={busy || !data}
               onClick={() => handleSaveAndGenerate(true)}
               className="inline-flex items-center gap-1.5 rounded-xl bg-indigo-600 px-4 py-2 text-xs font-semibold text-white hover:bg-indigo-700 disabled:opacity-50 cursor-pointer"
             >
@@ -917,7 +924,7 @@ export default function StudyPlannerPage() {
             </p>
             <button
               type="button"
-              disabled={busy}
+              disabled={busy || !data}
               onClick={() => handleSaveAndGenerate(true)}
               className="inline-flex items-center gap-1.5 rounded-xl bg-indigo-600 px-5 py-2.5 text-sm font-semibold text-white hover:bg-indigo-700 cursor-pointer"
             >

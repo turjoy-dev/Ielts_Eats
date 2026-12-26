@@ -20,6 +20,7 @@ import {
   X,
 } from "lucide-react";
 import { AnnotatedFeedbackView } from "@/components/AnnotatedFeedbackView";
+import { ConfirmButton } from "@/components/ConfirmButton";
 import { Task1VisualRenderer } from "@/components/Task1VisualRenderer";
 import {
   api,
@@ -1102,14 +1103,20 @@ export default function WritingLabPage() {
                 >
                   {secondsLeft === 0 ? "Restart Clock" : timerRunning ? "Pause" : "Start"}
                 </button>
-                <button
-                  type="button"
-                  onClick={handleResetDraft}
+                <ConfirmButton
+                  key={isPairedMode ? `${selectedMock?.task1.id}-${activePart}` : `single-${selectedSingle?.id}`}
+                  question={
+                    isPairedMode ? `Clear your Task ${activePart === "TASK_1" ? 1 : 2} essay?` : "Clear this essay?"
+                  }
+                  confirmLabel="Clear it"
+                  needsConfirm={Boolean(
+                    (isPairedMode ? (activePart === "TASK_1" ? task1Essay : task2Essay) : singleEssay).trim()
+                  )}
+                  onConfirm={handleResetDraft}
                   className="inline-flex items-center gap-1 text-xs font-semibold px-2.5 py-1 rounded-md border border-slate-200 text-slate-600 hover:bg-slate-50 cursor-pointer"
-                  title="Clear current draft"
                 >
                   <RotateCcw className="h-3 w-3" /> Reset Draft
-                </button>
+                </ConfirmButton>
                 {isStrictExamCbt && (
                   <span className="inline-flex items-center gap-1 text-xs font-semibold px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">
                     Spellcheck is off

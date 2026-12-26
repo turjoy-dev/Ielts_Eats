@@ -1,4 +1,4 @@
-// Keeps an unfinished Reading or Listening attempt in the browser so a reload does not lose it.
+// Keeps an unfinished Reading, Listening or Speaking attempt in the browser so a reload does not lose it.
 // The clock is stored as seconds remaining, so it stands still while the page is closed.
 
 export type AttemptModule = "reading" | "listening";
@@ -9,6 +9,8 @@ export interface AttemptDraft {
   answers: Record<string, string>;
   flagged: Record<number, boolean>;
   secondsLeft: number;
+  /** Reading only: notes by passage id. */
+  notes?: Record<string, string>;
   /** Listening only. */
   playedParts?: Record<number, boolean>;
   inFinalReview?: boolean;
@@ -42,6 +44,7 @@ const read = (module: AttemptModule, key: string, storage?: DraftStorage) =>
 const hasWork = (d: AttemptDraft) =>
   Object.values(d.answers).some((a) => a.trim()) ||
   Object.values(d.flagged).some(Boolean) ||
+  Object.values(d.notes ?? {}).some((n) => n.trim()) ||
   Object.values(d.playedParts ?? {}).some(Boolean);
 
 export function saveAttempt(module: AttemptModule, testId: number, draft: AttemptDraft, storage?: DraftStorage): void {
@@ -80,4 +83,49 @@ export function clearAttempt(module: AttemptModule, testId: number, storage?: Dr
 export function resumeSeconds(draft: AttemptDraft | null, mode: "full" | "part", part: number, fullSeconds: number): number {
   const sameClock = draft && draft.mode === mode && (mode === "full" || draft.part === part);
   return sameClock ? draft.secondsLeft : fullSeconds;
+}
+
+/** Unsent Speaking answers of one topic, and the question that was open. */
+export interface SpeakingDraft {
+  /** Answer by question, keyed "part-question". */
+  answers: Record<string, string>;
+  /** Part 2 preparation notes. */
+  notes: string;
+  part: 1 | 2 | 3;
+  question: number;
+}
+
+const SPEAKING_PREFIX = "ielts_eats_speaking_v1_";
+const SPEAKING_LAST = `${SPEAKING_PREFIX}last`;
+
+export const hasSpeakingWork = (d: SpeakingDraft) =>
+  Boolean(d.notes.trim()) || Object.values(d.answers).some((a) => a.trim());
+
+export function saveSpeaking(topicId: number, draft: SpeakingDraft, storage?: DraftStorage): void {
+  quietly(
+    storage,
+    (s) => {
+      if (hasSpeakingWork(draft)) {
+        s.setItem(`${SPEAKING_PREFIX}${topicId}`, JSON.stringify(draft));
+        s.setItem(SPEAKING_LAST, String(topicId));
+      } else {
+        s.removeItem(`${SPEAKING_PREFIX}${topicId}`);
+        if (s.getItem(SPEAKING_LAST) === String(topicId)) s.removeItem(SPEAKING_LAST);
+      }
+    },
+    undefined
+  );
+}
+
+export function loadSpeaking(topicId: number, storage?: DraftStorage): SpeakingDraft | null {
+  const d = quietly(storage, (s) => JSON.parse(s.getItem(`${SPEAKING_PREFIX}${topicId}`) ?? "null"), null);
+  const usable =
+    d && d.answers && typeof d.answers === "object" && typeof d.notes === "string" &&
+    [1, 2, 3].includes(d.part) && Number.isInteger(d.question) && d.question >= 0;
+  return usable ? (d as SpeakingDraft) : null;
+}
+
+export function lastSpeakingTopic(storage?: DraftStorage): number | null {
+  const id = Number(quietly(storage, (s) => s.getItem(SPEAKING_LAST), null));
+  return Number.isInteger(id) && id > 0 ? id : null;
 }

@@ -96,6 +96,8 @@ export default function SettingsPage() {
     ollama_model: "gemma4:e4b",
   });
   const [health, setHealth] = useState<HealthResponse | null>(null);
+  // The form holds sample values until the real profile arrives, so it can't be saved before then.
+  const [profileLoaded, setProfileLoaded] = useState(false);
   const [profileSaving, setProfileSaving] = useState(false);
   const [profileSaved, setProfileSaved] = useState(false);
   const [profileError, setProfileError] = useState<string | null>(null);
@@ -143,6 +145,7 @@ export default function SettingsPage() {
       }
       if (profRes.status === "fulfilled") {
         setProfile({ ...profRes.value, exam_date: profRes.value.exam_date || "" });
+        setProfileLoaded(true);
       } else {
         setProfileError(profRes.reason instanceof Error ? profRes.reason.message : "Could not load candidate profile");
       }
@@ -388,8 +391,21 @@ export default function SettingsPage() {
     }
   };
 
+  const handleRetryProfile = async () => {
+    setProfileError(null);
+    try {
+      const loaded = await api.getProfile();
+      if (!mountedRef.current) return;
+      setProfile({ ...loaded, exam_date: loaded.exam_date || "" });
+      setProfileLoaded(true);
+    } catch (err) {
+      if (mountedRef.current) setProfileError(err instanceof Error ? err.message : "Could not load your profile");
+    }
+  };
+
   const handleSaveProfile = async (e: React.FormEvent) => {
     e.preventDefault();
+    if (!profileLoaded) return;
     const trimmedName = profile.name.trim();
     if (!trimmedName) {
       setProfileError("Please enter your name before saving your profile.");
@@ -863,7 +879,7 @@ export default function SettingsPage() {
         className="rounded-2xl bg-white border border-slate-200 p-6 space-y-5 shadow-xs"
       >
         <h2 className="text-lg font-bold text-slate-900">Your profile</h2>
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
+        <fieldset disabled={!profileLoaded} className="grid grid-cols-1 md:grid-cols-3 gap-4 disabled:opacity-60">
           <label className="space-y-1.5 text-sm">
             <span className="font-semibold text-slate-700">Your Name</span>
             <input
@@ -898,23 +914,34 @@ export default function SettingsPage() {
               className="w-full accent-indigo-600 mt-2"
             />
           </label>
-        </div>
+        </fieldset>
 
         <div className="flex flex-wrap items-center justify-between gap-3 pt-2">
           {profileError ? (
             <span className="inline-flex items-center gap-1.5 text-sm font-semibold text-rose-700">
-              <AlertCircle className="h-4 w-4" /> {profileError}
+              <AlertCircle className="h-4 w-4 shrink-0" /> {profileError}
+              {!profileLoaded && (
+                <button
+                  type="button"
+                  onClick={handleRetryProfile}
+                  className="shrink-0 rounded-lg border border-rose-200 bg-white px-3 py-1 text-xs text-rose-800 hover:bg-rose-100 cursor-pointer"
+                >
+                  Retry
+                </button>
+              )}
             </span>
           ) : profileSaved ? (
             <span className="inline-flex items-center gap-1.5 text-sm font-semibold text-emerald-700">
               <CheckCircle2 className="h-4 w-4" /> Profile saved locally!
             </span>
           ) : (
-            <span className="text-xs text-slate-500">Saved on this computer.</span>
+            <span className="text-xs text-slate-500">
+              {profileLoaded ? "Saved on this computer." : "Loading your profile..."}
+            </span>
           )}
           <button
             type="submit"
-            disabled={profileSaving}
+            disabled={profileSaving || !profileLoaded}
             className="inline-flex items-center gap-2 rounded-xl bg-indigo-600 px-5 py-2.5 text-sm font-semibold text-white hover:bg-indigo-700 disabled:opacity-50 cursor-pointer"
           >
             {profileSaving ? <Loader2 className="h-4 w-4 animate-spin" /> : <Save className="h-4 w-4" />}

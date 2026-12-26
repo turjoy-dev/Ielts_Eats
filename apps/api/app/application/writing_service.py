@@ -37,6 +37,28 @@ class WritingService:
         time_spent_seconds: int = 0,
         model_override: str | None = None,
     ) -> dict:
+        result = await self._evaluate(
+            db,
+            prompt_id=prompt_id,
+            essay_text=essay_text,
+            time_spent_seconds=time_spent_seconds,
+            model_override=model_override,
+        )
+        db.add(result["submission"])
+        db.commit()
+        db.refresh(result["submission"])
+        return result
+
+    async def _evaluate(
+        self,
+        db: Session,
+        *,
+        prompt_id: int,
+        essay_text: str,
+        time_spent_seconds: int,
+        model_override: str | None,
+    ) -> dict:
+        """Grade one essay. The returned submission is not saved yet."""
         prompt = db.get(WritingPrompt, prompt_id)
         if not prompt:
             raise ValueError(f"Writing prompt {prompt_id} not found.")
@@ -172,9 +194,6 @@ class WritingService:
             band8_rewrite=band9_rewrite,
             model_used=actual_model,
         )
-        db.add(submission)
-        db.commit()
-        db.refresh(submission)
         return {
             "submission": submission,
             "provider_used": provider_used,
@@ -220,20 +239,26 @@ class WritingService:
         t1_time = safe_time // 3
         t2_time = safe_time - t1_time
 
-        t1_res = await self.evaluate_and_save(
+        t1_res = await self._evaluate(
             db,
             prompt_id=task1_prompt_id,
             essay_text=task1_essay,
             time_spent_seconds=t1_time,
             model_override=model_override,
         )
-        t2_res = await self.evaluate_and_save(
+        t2_res = await self._evaluate(
             db,
             prompt_id=task2_prompt_id,
             essay_text=task2_essay,
             time_spent_seconds=t2_time,
             model_override=model_override,
         )
+        # Saved together: if either task can't be graded, a retry must not leave extra copies of the other.
+        submissions = [t1_res["submission"], t2_res["submission"]]
+        db.add_all(submissions)
+        db.commit()
+        for submission in submissions:
+            db.refresh(submission)
         t1_band = float(t1_res["submission"].overall_band)
         t2_band = float(t2_res["submission"].overall_band)
         weighted_overall = compute_weighted_writing_band(t1_band, t2_band)

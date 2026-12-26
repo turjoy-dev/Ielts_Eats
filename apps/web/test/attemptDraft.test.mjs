@@ -1,6 +1,15 @@
 import assert from "node:assert/strict";
 import { beforeEach, test } from "node:test";
-import { clearAttempt, lastAttempt, loadAttempt, resumeSeconds, saveAttempt } from "../src/lib/attemptDraft.ts";
+import {
+  clearAttempt,
+  lastAttempt,
+  lastSpeakingTopic,
+  loadAttempt,
+  loadSpeaking,
+  resumeSeconds,
+  saveAttempt,
+  saveSpeaking,
+} from "../src/lib/attemptDraft.ts";
 
 function memoryStorage() {
   const map = new Map();
@@ -86,4 +95,38 @@ test("damaged or unavailable storage never throws", () => {
   assert.doesNotThrow(() => saveAttempt("reading", 7, attempt(), broken));
   assert.doesNotThrow(() => clearAttempt("reading", 7, broken));
   assert.equal(loadAttempt("reading", 7, broken), null);
+});
+
+test("passage notes come back, even when nothing is answered yet", () => {
+  saveAttempt("reading", 7, attempt({ answers: {}, notes: { p1: "paragraph C: dates" } }), store);
+  assert.deepEqual(loadAttempt("reading", 7, store).notes, { p1: "paragraph C: dates" });
+});
+
+const speaking = (over = {}) => ({ answers: { "2-1": "I moved to Dhaka" }, notes: "", part: 2, question: 1, ...over });
+
+test("an unsent speaking answer comes back with its question", () => {
+  saveSpeaking(4, speaking({ notes: "keywords" }), store);
+  assert.deepEqual(loadSpeaking(4, store), speaking({ notes: "keywords" }));
+  assert.equal(lastSpeakingTopic(store), 4);
+  assert.equal(loadSpeaking(5, store), null);
+});
+
+test("a speaking set with nothing written is not kept", () => {
+  saveSpeaking(4, speaking(), store);
+  saveSpeaking(4, speaking({ answers: { "2-1": "  " } }), store);
+  assert.equal(loadSpeaking(4, store), null);
+  assert.equal(lastSpeakingTopic(store), null);
+});
+
+test("looking at an empty set does not forget the one with an unsent answer", () => {
+  saveSpeaking(4, speaking(), store);
+  saveSpeaking(9, speaking({ answers: {} }), store);
+  assert.equal(lastSpeakingTopic(store), 4);
+});
+
+test("damaged speaking drafts are ignored", () => {
+  store.setItem("ielts_eats_speaking_v1_4", '{"answers":null}');
+  assert.equal(loadSpeaking(4, store), null);
+  store.setItem("ielts_eats_speaking_v1_4", '{"answers":{},"notes":"x","part":7,"question":0}');
+  assert.equal(loadSpeaking(4, store), null);
 });

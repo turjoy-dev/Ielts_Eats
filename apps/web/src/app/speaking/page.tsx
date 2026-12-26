@@ -23,7 +23,15 @@ import {
   X,
 } from "lucide-react";
 import { AnnotatedFeedbackView } from "@/components/AnnotatedFeedbackView";
+import { ConfirmButton } from "@/components/ConfirmButton";
 import { api, type ReportHistoryItem, type SpeakingTopic, type SpeakingTurnResult } from "@/lib/api";
+import {
+  hasSpeakingWork,
+  lastSpeakingTopic,
+  loadSpeaking,
+  saveSpeaking,
+  type SpeakingDraft,
+} from "@/lib/attemptDraft";
 import { localDay } from "@/lib/localDay";
 
 interface SpeechRecognitionInstance {
@@ -37,6 +45,8 @@ interface SpeechRecognitionInstance {
   stop: () => void;
   abort?: () => void;
 }
+
+const EMPTY_DRAFT: SpeakingDraft = { answers: {}, notes: "", part: 1, question: 0 };
 
 const SPEAKING_RANGES = [
   { id: "ALL", label: "All 50", min: 1, max: 9999 },
@@ -169,9 +179,7 @@ export default function SpeakingStudioPage() {
   const [examSecondsLeft, setExamSecondsLeft] = useState(840);
 
   // Voice capture + Part 2 Prep & 2-min Speaking timers + Scratchpad
-  const [transcript, setTranscript] = useState("");
   const [interimText, setInterimText] = useState("");
-  const [part2Notes, setPart2Notes] = useState("");
   const [isRecording, setIsRecording] = useState(false);
   const [recSeconds, setRecSeconds] = useState(0);
   const [prepSeconds, setPrepSeconds] = useState(0);
@@ -185,6 +193,31 @@ export default function SpeakingStudioPage() {
   const [pastReports, setPastReports] = useState<ReportHistoryItem[]>([]);
   const [historyOpen, setHistoryOpen] = useState(false);
   const [speechRecSupported, setSpeechRecSupported] = useState(true);
+
+  // Unsent answers and notes, by topic. Each question keeps its own answer, and a reload brings it back.
+  const [drafts, setDrafts] = useState<Record<number, SpeakingDraft>>({});
+  const topicId = selectedTopic?.id ?? null;
+  const draft = useMemo(
+    () => (topicId === null ? EMPTY_DRAFT : drafts[topicId] ?? loadSpeaking(topicId) ?? EMPTY_DRAFT),
+    [topicId, drafts]
+  );
+  const answerKey = `${activePart}-${qIndex}`;
+  const transcript = draft.answers[answerKey] ?? "";
+  const part2Notes = draft.notes;
+
+  const updateDraft = (change: (current: SpeakingDraft) => SpeakingDraft) => {
+    if (topicId === null) return;
+    setDrafts((all) => ({ ...all, [topicId]: change(all[topicId] ?? loadSpeaking(topicId) ?? EMPTY_DRAFT) }));
+  };
+  const setTranscript = (next: string | ((previous: string) => string)) =>
+    updateDraft((d) => ({
+      ...d,
+      answers: { ...d.answers, [answerKey]: typeof next === "string" ? next : next(d.answers[answerKey] ?? "") },
+    }));
+
+  useEffect(() => {
+    if (topicId !== null) saveSpeaking(topicId, { ...draft, part: activePart, question: qIndex });
+  }, [topicId, draft, activePart, qIndex]);
 
   const recRef = useRef<SpeechRecognitionInstance | null>(null);
   const timerRef = useRef<ReturnType<typeof setInterval> | null>(null);
@@ -337,11 +370,21 @@ export default function SpeakingStudioPage() {
           }
           return;
         }
+        const unfinishedId =
+          requestedMockNumber || requestedReportId || initialFull ? null : lastSpeakingTopic();
+        const unfinished = combined.find(
+          (t) => t.id === unfinishedId && (!requestedPool || t.pool_type === requestedPool)
+        );
         const activeList = requestedPool === "practice_bank" && pracList.length > 0 ? pracList : fullList;
         if (activeList.length > 0) {
           const target =
             (requestedMockNumber && activeList.find((t) => t.mock_number === requestedMockNumber)) ||
+            unfinished ||
             activeList[0];
+          if (unfinished) {
+            setPool(unfinished.pool_type === "practice_bank" ? "practice_bank" : "full_mock");
+            openQuestionOf(unfinished);
+          }
           setSelectedTopic((prev) => prev || target);
           if (initialFull && !requestedReportId) {
             api
@@ -474,16 +517,39 @@ export default function SpeakingStudioPage() {
     return selectedTopic.part3_questions?.[qIndex] || selectedTopic.part3_questions?.[0] || "";
   })();
 
-  const startSessionForTopic = async (topic: SpeakingTopic) => {
+  /** Go to the question left unfinished in a topic, or to its first one. */
+  const openQuestionOf = (topic: SpeakingTopic) => {
+    const saved = loadSpeaking(topic.id);
+    const count = {
+      1: topic.part1_questions.length,
+      2: 1 + (topic.part2_cue_card.rounding_off_questions?.length ?? 0),
+      3: topic.part3_questions.length,
+    };
+    const usable = saved !== null && saved.question < count[saved.part];
+    setActivePart(usable ? saved.part : 1);
+    setQIndex(usable ? saved.question : 0);
+  };
+
+  const handleReset = () => {
+    if (!selectedTopic) return;
     stopRecording({ abort: true });
+    saveSpeaking(selectedTopic.id, EMPTY_DRAFT);
+    setDrafts((all) => ({ ...all, [selectedTopic.id]: EMPTY_DRAFT }));
+    void startSessionForTopic(selectedTopic);
+  };
+
+  const startSessionForTopic = async (topic: SpeakingTopic) => {
+    stopRecording({ abort: true, flushInterim: true });
     stopSpeakingTts();
     setLoadedReportTopicId(null);
     setSelectedTopic(topic);
-    setActivePart(1);
-    setQIndex(0);
-    setTranscript("");
+    if (mode === "full") {
+      setActivePart(1);
+      setQIndex(0);
+    } else {
+      openQuestionOf(topic);
+    }
     setInterimText("");
-    setPart2Notes("");
     setPrepSeconds(0);
     setPart2AutoSpeakActive(false);
     setPart2SpeakSeconds(0);
@@ -586,8 +652,7 @@ export default function SpeakingStudioPage() {
 
   const advanceExamStep = () => {
     if (!selectedTopic) return;
-    stopRecording({ abort: true });
-    setTranscript("");
+    stopRecording({ abort: true, flushInterim: true });
     setInterimText("");
     setRecSeconds(0);
     setPrepSeconds(0);
@@ -736,7 +801,7 @@ export default function SpeakingStudioPage() {
             <button
               type="button"
               onClick={() => {
-                stopRecording({ abort: true });
+                stopRecording({ abort: true, flushInterim: true });
                 stopSpeakingTts();
                 setMode("practice");
                 setPrepSeconds(0);
@@ -752,7 +817,7 @@ export default function SpeakingStudioPage() {
             <button
               type="button"
               onClick={() => {
-                stopRecording({ abort: true });
+                stopRecording({ abort: true, flushInterim: true });
                 stopSpeakingTts();
                 setMode("full");
                 setExamSecondsLeft(840);
@@ -795,13 +860,16 @@ export default function SpeakingStudioPage() {
             Past reports ({pastReports.length})
           </button>
 
-          <button
-            type="button"
-            onClick={() => selectedTopic && startSessionForTopic(selectedTopic)}
+          <ConfirmButton
+            key={selectedTopic?.id}
+            question="Clear your unsent answers and notes for this set?"
+            confirmLabel="Clear them"
+            needsConfirm={hasSpeakingWork(draft) || Boolean(interimText.trim())}
+            onConfirm={handleReset}
             className="inline-flex items-center gap-1.5 rounded-lg border border-slate-300 bg-white px-3 py-1.5 text-xs font-semibold text-slate-700 hover:bg-slate-50 cursor-pointer"
           >
             <RefreshCw className="h-3.5 w-3.5" /> Reset
-          </button>
+          </ConfirmButton>
         </div>
       </div>
 
@@ -1005,7 +1073,7 @@ export default function SpeakingStudioPage() {
             key={part}
             type="button"
             onClick={() => {
-              stopRecording({ abort: true });
+              stopRecording({ abort: true, flushInterim: true });
               setActivePart(part);
               setQIndex(0);
               setRecSeconds(0);
@@ -1088,7 +1156,7 @@ export default function SpeakingStudioPage() {
                       rows={3}
                       aria-label="Preparation notes"
                       value={part2Notes}
-                      onChange={(e) => setPart2Notes(e.target.value)}
+                      onChange={(e) => updateDraft((d) => ({ ...d, notes: e.target.value }))}
                       placeholder="Part 2 Scratchpad Notes (jot down 4-5 keywords & Band 8 idioms during your 1-minute prep)..."
                       className="w-full rounded-lg border border-amber-300 bg-white/90 p-2.5 text-xs text-slate-800 focus:outline-none focus:ring-2 focus:ring-amber-500"
                     />
@@ -1110,7 +1178,7 @@ export default function SpeakingStudioPage() {
                     <button
                       type="button"
                       onClick={() => {
-                        stopRecording({ abort: true });
+                        stopRecording({ abort: true, flushInterim: true });
                         setQIndex(0);
                         setRecSeconds(0);
                       }}
@@ -1125,7 +1193,7 @@ export default function SpeakingStudioPage() {
                         key={idx}
                         type="button"
                         onClick={() => {
-                          stopRecording({ abort: true });
+                          stopRecording({ abort: true, flushInterim: true });
                           setQIndex(idx + 1);
                           setRecSeconds(0);
                           setPrepSeconds(0);
@@ -1157,7 +1225,7 @@ export default function SpeakingStudioPage() {
                     key={idx}
                     type="button"
                     onClick={() => {
-                      stopRecording({ abort: true });
+                      stopRecording({ abort: true, flushInterim: true });
                       setQIndex(idx);
                       setRecSeconds(0);
                     }}
@@ -1178,8 +1246,9 @@ export default function SpeakingStudioPage() {
               <div className="flex items-center gap-3">
                 <button
                   type="button"
+                  disabled={!selectedTopic}
                   onClick={toggleRecording}
-                  className={`inline-flex items-center gap-2 px-4 py-2.5 rounded-xl font-semibold text-sm transition-colors cursor-pointer ${
+                  className={`disabled:opacity-50 inline-flex items-center gap-2 px-4 py-2.5 rounded-xl font-semibold text-sm transition-colors cursor-pointer ${
                     isRecording
                       ? "bg-rose-600 text-white hover:bg-rose-700 shadow-sm"
                       : "bg-indigo-600 text-white hover:bg-indigo-700 shadow-xs"
@@ -1218,6 +1287,7 @@ export default function SpeakingStudioPage() {
             <textarea
               rows={5}
               aria-label="Your spoken or typed answer"
+              disabled={!selectedTopic}
               value={fullLiveTranscript}
               onChange={(e) => {
                 setTranscript(e.target.value);
@@ -1229,7 +1299,7 @@ export default function SpeakingStudioPage() {
 
             <div className="flex flex-wrap items-center justify-between gap-3">
               <span className="text-xs text-slate-500">
-                Answers need at least five words to get a score.
+                Answers need at least five words to get a score. Unsent answers are kept on this computer.
               </span>
               <button
                 type="button"

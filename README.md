@@ -402,7 +402,7 @@ erDiagram
 ```powershell
 .\start_ielts_eats.ps1 -OpenBrowser
 ```
-*(Or double-click `Start-IELTS-Prep.bat` to launch in standalone desktop app mode.)*
+*(Or double-click `Start-IELTS-Prep.bat` to launch in standalone desktop app mode. It builds the app by itself on the first start and after an update, which takes about a minute.)*
 
 ### Option 2 — Manual Local Setup
 
